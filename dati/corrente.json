@@ -1,6 +1,6 @@
 {
   "_generato_da": "sito/genera.py — non modificare a mano",
-  "aggiornato_il": "2026-11-26",
+  "aggiornato_il": "2026-11-30",
   "brand": {
     "nome": "Eventibergamo",
     "handle": "@eventibergamo",
@@ -116,65 +116,45 @@
   ],
   "guide": [
     {
-      "id": "settimana-2026-11-24",
+      "id": "settimana-2026-12-01",
       "formato": "settimana",
       "periodo": {
-        "da": "2026-11-24",
-        "a": "2026-11-26",
-        "etichetta": "24 → 26 novembre"
+        "da": "2026-12-01",
+        "a": "2026-12-03",
+        "etichetta": "1 → 3 dicembre"
       },
       "titolo": "La Settimana",
-      "sottotitolo": "Gigi D'Alessio alla ChorusLife, Recalcati da gres art 671, la Sagra Zola, Taleggio e Bollito all'NXT.",
-      "hook": "Dentro: 32 appuntamenti da martedì a giovedì.\n13 sono gratis, e mercoledì al Donizetti si entra gratis.",
+      "sottotitolo": "Cattelan alla ChorusLife, il Premio Olmi al Lab 80, stand up e sagra all'NXT.",
+      "hook": "Dentro: 28 appuntamenti da martedì a giovedì.\n7 sono gratis, a partire dal Premio Olmi al Lab 80.",
       "giorni": [
         {
-          "data": "2026-11-24",
-          "etichetta": "Martedì 24 novembre",
-          "breve": "Martedì 24",
-          "nota": "Ink Club (Tela Libera): serve la tessera Arci. Aperitivo e tarocchi: prenotazione obbligatoria.",
+          "data": "2026-12-01",
+          "etichetta": "Martedì 1 dicembre",
+          "breve": "Martedì 1",
+          "nota": "Olmi: ingresso gratuito, prenotazione consigliata. Albino: 5 euro a proiezione, ogni martedì.",
           "eventi": [
             {
-              "ora": "17:00",
-              "nome": "Aperitivo e tarocchi",
-              "luogo": "Officina Panarari, Treviglio",
-              "sede": "Officina Panarari",
-              "comune": "Treviglio",
+              "ora": "16:00",
+              "nome": "Vieni ad accendere l'albero di Natale",
+              "luogo": "Sede Bcc, Zanica",
+              "sede": "Sede Bcc",
+              "comune": "Zanica",
               "zona": "Bassa",
-              "categoria": "aperitivo",
+              "categoria": "famiglia",
               "prezzo": {
-                "tipo": "fisso",
-                "valore": 25
+                "tipo": "nd"
               },
-              "fonte": "https://www.instagram.com/p/Df4mJ3tIAP1/",
+              "fonte": "https://www.ecodibergamo.it/eventi/eppen/dettaglio/manifestazioni/zanica/vieni-ad-accendere-lalbero-di-natale_307722/",
               "keyword": [
-                "tarocchi",
-                "finger food"
+                "spettacoli",
+                "merenda",
+                "bambini"
               ],
               "rilevanza": 1
             },
             {
-              "ora": "19:00",
-              "nome": "La Valpolicella di La Dama",
-              "luogo": "Enoteca La Bidule, Treviglio",
-              "sede": "Enoteca La Bidule",
-              "comune": "Treviglio",
-              "zona": "Bassa",
-              "categoria": "cena",
-              "prezzo": {
-                "tipo": "fisso",
-                "valore": 27
-              },
-              "fonte": "https://www.ecodibergamo.it/eventi/eppen/dettaglio/food/treviglio/la-valpolicella-di-la-dama_307398/",
-              "keyword": [
-                "degustazione",
-                "5 vini",
-                "valpolicella"
-              ],
-              "rilevanza": 2
-            },
-            {
               "ora": "20:00",
-              "nome": "L'etica nel pensiero di Nishida",
+              "nome": "Il Bene di Socrate e di Platone",
               "luogo": "Auditorium Liceo Mascheroni, Bergamo",
               "sede": "Auditorium Liceo Mascheroni",
               "comune": "Bergamo",
@@ -184,7 +164,7 @@
                 "tipo": "fisso",
                 "valore": 10
               },
-              "fonte": "https://www.ecodibergamo.it/eventi/eppen/dettaglio/incontri/bergamo/conferenza-noesis-marcello-ghilardi-letica-nel-pensiero-di-nishida_307729/",
+              "fonte": "https://www.ecodibergamo.it/eventi/eppen/dettaglio/incontri/bergamo/il-bene-di-socrate-e-di-platone_307728/",
               "keyword": [
                 "filosofia",
                 "conferenza"
@@ -192,168 +172,60 @@
               "rilevanza": 2
             },
             {
-              "ora": "20:45",
-              "nome": "La Gradiva",
-              "luogo": "CULT! Sala dell'Orologio, Bergamo",
-              "sede": "CULT! Sala dell'Orologio",
+              "ora": "20:15",
+              "nome": "Premio Ermanno Olmi 2026",
+              "luogo": "Sala dell'Orologio, CULT!, Bergamo",
+              "sede": "Sala dell'Orologio, CULT!",
               "comune": "Bergamo",
               "zona": "Centro",
               "categoria": "cinema",
               "prezzo": {
-                "tipo": "nd"
-              },
-              "fonte": "https://lab80.it/it/programmazione/la-gradiva",
-              "keyword": [
-                "versione originale",
-                "prima visione"
-              ],
-              "rilevanza": 2
-            },
-            {
-              "ora": "20:45",
-              "nome": "Camminare il mondo",
-              "luogo": "Sala Civica Mimmo Boninelli, Mozzo",
-              "sede": "Sala Civica Mimmo Boninelli",
-              "comune": "Mozzo",
-              "zona": "Centro",
-              "categoria": "incontro",
-              "prezzo": {
                 "tipo": "gratis"
               },
-              "fonte": "https://www.ecodibergamo.it/eventi/eppen/dettaglio/incontri/mozzo/camminare-il-mondo_307706/",
+              "fonte": "https://lab80.it/it/programmazione/premio-ermanno-olmi-2026",
               "keyword": [
-                "giusi quarenghi",
-                "incontro con l'autrice"
+                "cortometraggi",
+                "premio",
+                "giovani registi"
               ],
-              "rilevanza": 1
+              "rilevanza": 3
             },
             {
-              "ora": "21:00",
-              "nome": "La ballata del re delle api",
-              "luogo": "CULT! Auditorium, Bergamo",
-              "sede": "CULT! Auditorium",
-              "comune": "Bergamo",
-              "zona": "Centro",
-              "categoria": "cinema",
-              "prezzo": {
-                "tipo": "nd"
-              },
-              "fonte": "https://lab80.it/it/programmazione/la-ballata-del-re-delle-api",
-              "keyword": [
-                "versione originale",
-                "prima visione"
-              ],
-              "rilevanza": 2
-            },
-            {
-              "ora": "21:00",
-              "nome": "Tela Libera live",
-              "luogo": "Ink Club, Bergamo",
-              "sede": "Ink Club",
-              "comune": "Bergamo",
-              "zona": "Centro",
-              "categoria": "altro",
-              "prezzo": {
-                "tipo": "gratis"
-              },
-              "fonte": "https://www.instagram.com/p/Df4IjSeAXPv/",
-              "keyword": [
-                "jam session",
-                "creatività"
-              ],
-              "rilevanza": 2
-            },
-            {
-              "ora": "21:00",
-              "nome": "Gioia mia",
-              "luogo": "Nuovo CineTeatro Albino, Albino",
-              "sede": "Nuovo CineTeatro Albino",
-              "comune": "Albino",
+              "ora": "20:30",
+              "nome": "Speed date letterario",
+              "luogo": "Biblioteca, Ranica",
+              "sede": "Biblioteca",
+              "comune": "Ranica",
               "zona": "Valli",
-              "categoria": "cinema",
-              "prezzo": {
-                "tipo": "fisso",
-                "valore": 5
-              },
-              "fonte": "https://www.ecodibergamo.it/eventi/eppen/dettaglio/cinema/albino/il-cileno_306089/",
-              "keyword": [
-                "film di qualità"
-              ],
-              "rilevanza": 1
-            },
-            {
-              "ora": "21:30",
-              "nome": "Tributo Vasco Rossi Vascombriccola",
-              "luogo": "Beer Garden, Barzana",
-              "sede": "Beer Garden",
-              "comune": "Barzana",
-              "zona": "Isola",
-              "categoria": "live",
-              "prezzo": {
-                "tipo": "nd"
-              },
-              "fonte": "https://www.eventi.bergamo.it/evento/%f0%9f%8e%b8-tributo-vasco-rossi-vascombriccola-beergarden-barzana/",
-              "keyword": [
-                "tributo",
-                "vasco rossi"
-              ],
-              "rilevanza": 1
-            }
-          ],
-          "altri": [
-            {
-              "ora": "18:30",
-              "nome": "Fulvio Marino: Nel forno di casa",
-              "luogo": "Mondadori Bookstore, Il Continente, Mapello",
-              "sede": "Mondadori Bookstore, Il Continente",
-              "comune": "Mapello",
-              "zona": "Isola",
               "categoria": "incontro",
               "prezzo": {
                 "tipo": "nd"
               },
-              "fonte": "https://www.bergamonews.it/evento/fulvio-marino-presenta-il-libro-nel-forno-di-casa-a-mapello/",
+              "fonte": "https://www.ecodibergamo.it/eventi/eppen/dettaglio/incontri/ranica/speed-date-letterario_307838/",
               "keyword": [
-                "pane",
-                "libro",
-                "ricette"
-              ]
+                "letture",
+                "presente prossimo"
+              ],
+              "rilevanza": 1
             },
             {
-              "ora": "19:00",
-              "nome": "Bryndiamo in lingua",
-              "luogo": "Unplug, Bergamo",
-              "sede": "Unplug",
+              "ora": "21:00",
+              "nome": "Benvenuto nell'AI! di Alessandro Cattelan",
+              "luogo": "ChorusLife Arena, Bergamo",
+              "sede": "ChorusLife Arena",
               "comune": "Bergamo",
               "zona": "Centro",
-              "categoria": "aperitivo",
-              "prezzo": {
-                "tipo": "fisso",
-                "valore": 30
-              },
-              "fonte": "https://www.instagram.com/p/Dfz3sqENqcC/",
-              "keyword": [
-                "inglese",
-                "conversazione",
-                "madrelingua"
-              ]
-            },
-            {
-              "ora": "20:45",
-              "nome": "Le marocchinate del '44",
-              "luogo": "TNT - Teatro Nuovo Treviglio, Treviglio",
-              "sede": "TNT - Teatro Nuovo Treviglio",
-              "comune": "Treviglio",
-              "zona": "Bassa",
-              "categoria": "incontro",
+              "categoria": "teatro",
               "prezzo": {
                 "tipo": "nd"
               },
-              "fonte": "https://www.ecodibergamo.it/eventi/eppen/dettaglio/cinema/treviglio/25-novembre-le-marocchinate-del-44_307391/",
+              "fonte": "https://www.ecodibergamo.it/eventi/eppen/dettaglio/spettacoli/bergamo/benvenuto-nellai-di-alessandro-cattelan_305635/",
               "keyword": [
-                "25 novembre",
-                "violenza sulle donne"
-              ]
+                "one man show",
+                "intelligenza artificiale",
+                "comicità"
+              ],
+              "rilevanza": 3
             },
             {
               "ora": "21:00",
@@ -364,40 +236,119 @@
               "zona": "Centro",
               "categoria": "cinema",
               "prezzo": {
-                "tipo": "nd"
+                "tipo": "fisso",
+                "valore": 6.5
               },
               "fonte": "https://lab80.it/it/programmazione/l-essere-amato",
               "keyword": [
-                "prima visione"
-              ]
+                "prima visione",
+                "rodrigo sorogoyen"
+              ],
+              "rilevanza": 2
             },
             {
-              "ora": null,
-              "nome": "Martedì latino americano",
-              "luogo": "OpenSpace Discoteque, Curno",
-              "sede": "OpenSpace Discoteque",
-              "comune": "Curno",
+              "ora": "21:00",
+              "nome": "Cos'è l'amore",
+              "luogo": "Nuovo CineTeatro Albino, Albino",
+              "sede": "Nuovo CineTeatro Albino",
+              "comune": "Albino",
+              "zona": "Valli",
+              "categoria": "cinema",
+              "prezzo": {
+                "tipo": "fisso",
+                "valore": 5
+              },
+              "fonte": "https://www.ecodibergamo.it/eventi/eppen/dettaglio/cinema/albino/gioia-mia_306090/",
+              "keyword": [
+                "film di qualità"
+              ],
+              "rilevanza": 1
+            },
+            {
+              "ora": "21:00",
+              "nome": "Radio Praga – Le onde della libertà",
+              "luogo": "Auditorium, CULT!, Bergamo",
+              "sede": "Auditorium, CULT!",
+              "comune": "Bergamo",
               "zona": "Centro",
+              "categoria": "cinema",
+              "prezzo": {
+                "tipo": "fisso",
+                "valore": 6.5
+              },
+              "fonte": "https://lab80.it/it/programmazione/radio-praga-le-onde-della-liberta",
+              "keyword": [
+                "prima visione",
+                "versione originale"
+              ],
+              "rilevanza": 1
+            },
+            {
+              "ora": "21:30",
+              "nome": "LatinoAmericano con Dj Gio El Sabroso",
+              "luogo": "L'Oasi di Terno d'Isola, Terno d'Isola",
+              "sede": "L'Oasi di Terno d'Isola",
+              "comune": "Terno d'Isola",
+              "zona": "Isola",
               "categoria": "dj",
               "prezzo": {
                 "tipo": "nd"
               },
-              "fonte": "https://www.discotechebergamo.it/evento/martedi-sera-discoteca-openspace-curno",
+              "fonte": "https://www.eventi.bergamo.it/evento/%f0%9f%95%ba-latinoamericano-con-dj-gio-el-sabroso-oasi-terno-disola-23/",
               "keyword": [
-                "latino"
+                "latino",
+                "dj set"
+              ],
+              "rilevanza": 1
+            }
+          ],
+          "altri": [
+            {
+              "ora": "20:30",
+              "nome": "Esistono ancora i poeti?",
+              "luogo": "Biblioteca di Albino, Albino",
+              "sede": "Biblioteca di Albino",
+              "comune": "Albino",
+              "zona": "Valli",
+              "categoria": "incontro",
+              "prezzo": {
+                "tipo": "nd"
+              },
+              "fonte": "https://www.ecodibergamo.it/eventi/eppen/dettaglio/manifestazioni/albino/presente-prossimo-esperienza-esistono-ancora-i-poeti_307836/",
+              "keyword": [
+                "poesia",
+                "scrittura",
+                "presente prossimo"
+              ]
+            },
+            {
+              "ora": "20:45",
+              "nome": "Gruppo di lettura di Filosofia",
+              "luogo": "Biblioteca Cavour, Treviglio",
+              "sede": "Biblioteca Cavour",
+              "comune": "Treviglio",
+              "zona": "Bassa",
+              "categoria": "incontro",
+              "prezzo": {
+                "tipo": "nd"
+              },
+              "fonte": "https://www.ecodibergamo.it/eventi/eppen/dettaglio/incontri/treviglio/gruppo-di-lettura-di-filosofia_305733/",
+              "keyword": [
+                "filosofia",
+                "lettura"
               ]
             }
           ]
         },
         {
-          "data": "2026-11-25",
-          "etichetta": "Mercoledì 25 novembre",
-          "breve": "Mercoledì 25",
-          "nota": "Donizetti: gratis con prenotazione su Eventbrite. Daste: incensi su prenotazione. Oggi è la Giornata contro la violenza sulle donne.",
+          "data": "2026-12-02",
+          "etichetta": "Mercoledì 2 dicembre",
+          "breve": "Mercoledì 2",
+          "nota": "Mozzo e Selvino: ingresso gratuito. La Gradiva e La ballata del re delle api: in lingua originale, sottotitolati.",
           "eventi": [
             {
               "ora": "15:00",
-              "nome": "Sotto accusa, con le docenti UniBg",
+              "nome": "Il male non esiste, con le docenti UniBg",
               "luogo": "Cinema San Marco, Bergamo",
               "sede": "Cinema San Marco",
               "comune": "Bergamo",
@@ -406,69 +357,31 @@
               "prezzo": {
                 "tipo": "gratis"
               },
-              "fonte": "https://www.ecodibergamo.it/eventi/eppen/dettaglio/cinema/bergamo/il-confine-tra-consenso-e-giustizia-nel-film-sotto-accusa_307408/",
+              "fonte": "https://www.ecodibergamo.it/eventi/eppen/dettaglio/cinema/bergamo/il-male-non-esiste-lo-scontro-tra-comunita-e-logiche-di-sviluppo_307380/",
               "keyword": [
                 "cinema docet",
-                "dibattito"
+                "dibattito",
+                "hamaguchi"
               ],
-              "rilevanza": 1
+              "rilevanza": 2
             },
             {
-              "ora": "18:30",
-              "nome": "Massimo Recalcati: Il seme santo",
-              "luogo": "Gres art 671, Bergamo",
-              "sede": "Gres art 671",
-              "comune": "Bergamo",
-              "zona": "Centro",
+              "ora": "18:00",
+              "nome": "Donne al sicuro: conosci, previeni",
+              "luogo": "Spazio HUB, Treviglio",
+              "sede": "Spazio HUB",
+              "comune": "Treviglio",
+              "zona": "Bassa",
               "categoria": "incontro",
               "prezzo": {
                 "tipo": "nd"
               },
-              "fonte": "https://www.ecodibergamo.it/eventi/eppen/dettaglio/arte/bergamo/massimo-recalcati_306190/",
+              "fonte": "https://www.ecodibergamo.it/eventi/eppen/dettaglio/incontri/treviglio/25-novembre-donne-al-sicuro-conosci-previeni-difenditi_307386/",
               "keyword": [
-                "psicoanalisi",
-                "anselm kiefer",
-                "libro"
+                "prevenzione",
+                "violenza sulle donne"
               ],
-              "rilevanza": 3
-            },
-            {
-              "ora": "19:30",
-              "nome": "Lab di incensi con aperitivo",
-              "luogo": "Daste, Bergamo",
-              "sede": "Daste",
-              "comune": "Bergamo",
-              "zona": "Centro",
-              "categoria": "laboratorio",
-              "prezzo": {
-                "tipo": "fisso",
-                "valore": 40
-              },
-              "fonte": "https://www.instagram.com/p/Df4YaY9M8pC/",
-              "keyword": [
-                "incensi",
-                "aperitivo",
-                "per adulti"
-              ],
-              "rilevanza": 3
-            },
-            {
-              "ora": "19:30",
-              "nome": "Le convenienze e inconvenienze aziendali",
-              "luogo": "Teatro Donizetti, Bergamo",
-              "sede": "Teatro Donizetti",
-              "comune": "Bergamo",
-              "zona": "Centro",
-              "categoria": "teatro",
-              "prezzo": {
-                "tipo": "gratis"
-              },
-              "fonte": "https://www.teatrodonizetti.it/evento/le-convenienze-e-inconvenienze-aziendali/2026-11-25/",
-              "keyword": [
-                "opera",
-                "spettacolo partecipato"
-              ],
-              "rilevanza": 2
+              "rilevanza": 1
             },
             {
               "ora": "20:00",
@@ -481,109 +394,75 @@
               "prezzo": {
                 "tipo": "nd"
               },
-              "fonte": "https://www.eventi.bergamo.it/evento/%f0%9f%95%ba-tango-argentino-el-ultimo-tren-nxt-piazzale-alpini-bergamo-citta-16/",
+              "fonte": "https://www.eventi.bergamo.it/evento/%f0%9f%95%ba-tango-argentino-el-ultimo-tren-nxt-piazzale-alpini-bergamo-citta-17/",
               "keyword": [
                 "tango",
                 "milonga"
               ],
+              "rilevanza": 3
+            },
+            {
+              "ora": "20:30",
+              "nome": "Oggi Roero: percorso vegetale e vini",
+              "luogo": "Enoteca numero 14, Pedrengo",
+              "sede": "Enoteca numero 14",
+              "comune": "Pedrengo",
+              "zona": "Centro",
+              "categoria": "cena",
+              "prezzo": {
+                "tipo": "fisso",
+                "valore": 40
+              },
+              "fonte": "https://www.ecodibergamo.it/eventi/eppen/dettaglio/food/pedrengo/oggi-roero-percorso-vegetale-e-vini-del-roero_307875/",
+              "keyword": [
+                "cucina vegetale",
+                "vini",
+                "degustazione"
+              ],
               "rilevanza": 2
             },
             {
-              "ora": "20:30",
-              "nome": "Se domani non torno",
-              "luogo": "Anteo spazioCinema, Treviglio",
-              "sede": "Anteo spazioCinema",
-              "comune": "Treviglio",
-              "zona": "Bassa",
+              "ora": "20:45",
+              "nome": "Psycho di Gus Van Sant",
+              "luogo": "Auditorium A.M. Mozzoni, Mozzo",
+              "sede": "Auditorium A.M. Mozzoni",
+              "comune": "Mozzo",
+              "zona": "Centro",
               "categoria": "cinema",
-              "prezzo": {
-                "tipo": "nd"
-              },
-              "fonte": "https://www.ecodibergamo.it/eventi/eppen/dettaglio/cinema/treviglio/25-novembre-se-domani-non-torno_307389/",
-              "keyword": [
-                "25 novembre",
-                "violenza sulle donne"
-              ],
-              "rilevanza": 1
-            },
-            {
-              "ora": "20:30",
-              "nome": "Le cure palliative servono poco?",
-              "luogo": "Auditorium Silvio Benigno Crespi, Capriate San Gervasio",
-              "sede": "Auditorium Silvio Benigno Crespi",
-              "comune": "Capriate San Gervasio",
-              "zona": "Isola",
-              "categoria": "incontro",
               "prezzo": {
                 "tipo": "gratis"
               },
-              "fonte": "https://www.ecodibergamo.it/eventi/eppen/dettaglio/incontri/capriate-san-gervasio/le-cure-palliative-servono-poco-si-applicano-soltanto-ai-malati-di-tumore_305854/",
+              "fonte": "https://www.ecodibergamo.it/eventi/eppen/dettaglio/cinema/mozzo/visioni-di-classici-2026-psycho-di-gus-van-sant_307907/",
               "keyword": [
-                "sanità"
+                "visioni di classici",
+                "remake",
+                "dibattito"
               ],
               "rilevanza": 1
             },
             {
               "ora": "20:45",
-              "nome": "Sorry, Baby",
-              "luogo": "Cinema Teatro Loverini, Gandino",
-              "sede": "Cinema Teatro Loverini",
-              "comune": "Gandino",
+              "nome": "Elevazione musicale con il Wind Queentet",
+              "luogo": "Chiesa dei Santi Filippo e Giacomo, Selvino",
+              "sede": "Chiesa dei Santi Filippo e Giacomo",
+              "comune": "Selvino",
               "zona": "Valli",
-              "categoria": "cinema",
+              "categoria": "live",
               "prezzo": {
-                "tipo": "fisso",
-                "valore": 6
+                "tipo": "gratis"
               },
-              "fonte": "https://www.ecodibergamo.it/eventi/eppen/dettaglio/cinema/gandino/sorry-baby_306077/",
+              "fonte": "https://www.ecodibergamo.it/eventi/eppen/dettaglio/musica/selvino/elevazione-musicale-con-il-wind-queentet_307760/",
               "keyword": [
-                "cineforum"
+                "quintetto di fiati",
+                "musica sacra"
               ],
               "rilevanza": 1
             },
             {
               "ora": "21:00",
-              "nome": "Gigi D'Alessio in concerto",
-              "luogo": "ChorusLife Arena, Bergamo",
-              "sede": "ChorusLife Arena",
-              "comune": "Bergamo",
-              "zona": "Centro",
-              "categoria": "live",
-              "prezzo": {
-                "tipo": "da",
-                "valore": 39
-              },
-              "fonte": "https://www.eventi.bergamo.it/evento/%f0%9f%8e%b8-gigi-dalessio-in-concerto-choruslife-bergamo-citta-biglietti-https-tidd-ly-4uxutcg/",
-              "keyword": [
-                "pop",
-                "cantautore",
-                "gigi palasport"
-              ],
-              "rilevanza": 3
-            },
-            {
-              "ora": "21:00",
-              "nome": "Tributo Pink Floyd: Shine on Project",
-              "luogo": "Seminario Vescovile, Bergamo",
-              "sede": "Seminario Vescovile",
-              "comune": "Bergamo",
-              "zona": "Centro",
-              "categoria": "live",
-              "prezzo": {
-                "tipo": "nd"
-              },
-              "fonte": "https://www.eventi.bergamo.it/evento/%f0%9f%8e%b8-tributo-pink-floyd-shine-on-project-seminario-vescovile-bergamo-citta/",
-              "keyword": [
-                "tributo",
-                "pink floyd"
-              ],
-              "rilevanza": 2
-            },
-            {
-              "ora": "21:00",
-              "nome": "Buon viaggio Marie",
-              "luogo": "CULT! Sala dell'Orologio, Bergamo",
-              "sede": "CULT! Sala dell'Orologio",
+              "nome": "La ballata del re delle api",
+              "luogo": "Sala dell'Orologio, CULT!, Bergamo",
+              "sede": "Sala dell'Orologio, CULT!",
               "comune": "Bergamo",
               "zona": "Centro",
               "categoria": "cinema",
@@ -591,148 +470,67 @@
                 "tipo": "fisso",
                 "valore": 6.5
               },
-              "fonte": "https://www.ecodibergamo.it/eventi/eppen/dettaglio/cinema/bergamo/buon-viaggio_307189/",
+              "fonte": "https://lab80.it/it/programmazione/la-ballata-del-re-delle-api",
               "keyword": [
-                "commedia",
-                "fine vita"
+                "versione originale",
+                "prima visione"
               ],
-              "rilevanza": 2
+              "rilevanza": 3
             },
             {
               "ora": "21:00",
-              "nome": "Le regole del gioco",
+              "nome": "La Gradiva",
               "luogo": "Lo Schermo Bianco, Bergamo",
               "sede": "Lo Schermo Bianco",
               "comune": "Bergamo",
               "zona": "Centro",
               "categoria": "cinema",
               "prezzo": {
-                "tipo": "gratis"
+                "tipo": "fisso",
+                "valore": 6.5
               },
-              "fonte": "https://lab80.it/it/programmazione/le-regole-del-gioco",
+              "fonte": "https://lab80.it/it/programmazione/la-gradiva",
               "keyword": [
-                "ingresso libero"
+                "versione originale",
+                "prima visione"
               ],
               "rilevanza": 2
             },
             {
               "ora": "21:00",
-              "nome": "Nicholas Lecchi Trio in concerto",
-              "luogo": "Marien Platz, Bergamo",
-              "sede": "Marien Platz",
+              "nome": "Wild Roses in concerto",
+              "luogo": "MarienPlatz, Bergamo",
+              "sede": "MarienPlatz",
               "comune": "Bergamo",
               "zona": "Centro",
               "categoria": "live",
               "prezzo": {
                 "tipo": "nd"
               },
-              "fonte": "https://www.eventi.bergamo.it/evento/%f0%9f%8e%b8-nicholas-lecchi-trio-in-concerto-marienplatz-bergamo-citta/",
+              "fonte": "https://www.eventi.bergamo.it/evento/%f0%9f%8e%b8-wild-roses-in-concerto-marienplatz-bergamo-citta/",
               "keyword": [
-                "trio"
+                "rock",
+                "birreria"
               ],
-              "rilevanza": 1
-            },
-            {
-              "ora": null,
-              "nome": "Queen Latin Night",
-              "luogo": "Queen Club, Seriate",
-              "sede": "Queen Club",
-              "comune": "Seriate",
-              "zona": "Centro",
-              "categoria": "dj",
-              "prezzo": {
-                "tipo": "gratis"
-              },
-              "fonte": "https://www.instagram.com/p/Df-L-wXtuZD/",
-              "keyword": [
-                "latino",
-                "bachata"
-              ],
-              "rilevanza": 1
+              "rilevanza": 2
             }
           ],
           "altri": [
             {
-              "ora": "15:00",
-              "nome": "Custodire Memorie al Museo",
-              "luogo": "Accademia Carrara, Bergamo",
-              "sede": "Accademia Carrara",
-              "comune": "Bergamo",
-              "zona": "Centro",
-              "categoria": "incontro",
-              "prezzo": {
-                "tipo": "gratis"
-              },
-              "fonte": "https://www.ecodibergamo.it/eventi/eppen/dettaglio/incontri/bergamo/custodire-memorie-al-museo_305009/",
-              "keyword": [
-                "caregiver",
-                "alzheimer"
-              ]
-            },
-            {
-              "ora": "18:30",
-              "nome": "Orizzonte botanico",
-              "luogo": "Hanami Atelier, Bergamo",
-              "sede": "Hanami Atelier",
-              "comune": "Bergamo",
-              "zona": "Centro",
-              "categoria": "laboratorio",
+              "ora": "20:45",
+              "nome": "Cos'è l'amore? (Cineforum Val Gandino)",
+              "luogo": "Casa Loverini, Gandino",
+              "sede": "Casa Loverini",
+              "comune": "Gandino",
+              "zona": "Valli",
+              "categoria": "cinema",
               "prezzo": {
                 "tipo": "fisso",
-                "valore": 85
+                "valore": 6
               },
-              "fonte": "https://www.ecodibergamo.it/eventi/eppen/dettaglio/corsi/bergamo/orizzonte_305999/",
+              "fonte": "https://www.ecodibergamo.it/eventi/eppen/dettaglio/cinema/gandino/cose-lamore-cineforum-della-val-gandino_306082/",
               "keyword": [
-                "composizione floreale"
-              ]
-            },
-            {
-              "ora": "20:30",
-              "nome": "Riflessioni e testimonianze",
-              "luogo": "Oratorio di Piario, Piario",
-              "sede": "Oratorio di Piario",
-              "comune": "Piario",
-              "zona": "Valli",
-              "categoria": "teatro",
-              "prezzo": {
-                "tipo": "nd"
-              },
-              "fonte": "https://www.eventi.bergamo.it/evento/%f0%9f%8e%aa-riflessioni-e-testimonianze-spettacolo-oratorio-piario/",
-              "keyword": [
-                "25 novembre",
-                "violenza sulle donne"
-              ]
-            },
-            {
-              "ora": "20:45",
-              "nome": "La Morte, uno sguardo sull'oltre",
-              "luogo": "Auditorium Mozzoni, Mozzo",
-              "sede": "Auditorium Mozzoni",
-              "comune": "Mozzo",
-              "zona": "Centro",
-              "categoria": "incontro",
-              "prezzo": {
-                "tipo": "nd"
-              },
-              "fonte": "https://www.eventi.bergamo.it/evento/%f0%9f%a4%93-incontro-la-morte-uno-sguardo-sulloltre-auditorium-mozzoni-mozzo/",
-              "keyword": [
-                "incontro culturale"
-              ]
-            },
-            {
-              "ora": "20:45",
-              "nome": "Parole che restano",
-              "luogo": "Oratorio di Torre de' Roveri, Torre de Roveri",
-              "sede": "Oratorio di Torre de' Roveri",
-              "comune": "Torre de Roveri",
-              "zona": "Centro",
-              "categoria": "teatro",
-              "prezzo": {
-                "tipo": "nd"
-              },
-              "fonte": "https://www.eventi.bergamo.it/evento/%f0%9f%8e%aa-parole-che-restano-spettacolo-oratorio-torre-de-roveri/",
-              "keyword": [
-                "spettacolo"
+                "cineforum"
               ]
             },
             {
@@ -746,351 +544,311 @@
               "prezzo": {
                 "tipo": "nd"
               },
-              "fonte": "https://www.ecodibergamo.it/eventi/eppen/dettaglio/cinema/seriate/video-nasty_306937/",
+              "fonte": "https://www.ecodibergamo.it/eventi/eppen/dettaglio/cinema/seriate/video-nasty_306938/",
               "keyword": [
-                "versione originale"
-              ]
-            },
-            {
-              "ora": null,
-              "nome": "Single Party",
-              "luogo": "Zero Club, Bergamo",
-              "sede": "Zero Club",
-              "comune": "Bergamo",
-              "zona": "Centro",
-              "categoria": "dj",
-              "prezzo": {
-                "tipo": "nd"
-              },
-              "fonte": "https://www.discotechebergamo.it/evento/mercoledi-sera-zero-club-bergamo",
-              "keyword": [
-                "single party"
-              ]
-            },
-            {
-              "ora": null,
-              "nome": "Face2Face Party",
-              "luogo": "Setai Club, Orio al Serio",
-              "sede": "Setai Club",
-              "comune": "Orio al Serio",
-              "zona": "Centro",
-              "categoria": "dj",
-              "prezzo": {
-                "tipo": "nd"
-              },
-              "fonte": "https://www.discotechebergamo.it/evento/mercoledi-discoteca-setai-garden",
-              "keyword": [
-                "mercoledì sera"
-              ]
-            },
-            {
-              "ora": null,
-              "nome": "Tiky Klub del mercoledì",
-              "luogo": "Tiky Klub, Seriate",
-              "sede": "Tiky Klub",
-              "comune": "Seriate",
-              "zona": "Centro",
-              "categoria": "dj",
-              "prezzo": {
-                "tipo": "nd"
-              },
-              "fonte": "https://www.discotechebergamo.it/evento/tiky-klub-mercoledi-sera",
-              "keyword": [
-                "18+"
+                "versione originale",
+                "sottotitoli"
               ]
             }
           ]
         },
         {
-          "data": "2026-11-26",
-          "etichetta": "Giovedì 26 novembre",
-          "breve": "Giovedì 26",
-          "nota": "Ninfea e Ink Club: serve la tessera. Da NXT: Cicconetti gratis con prenotazione, Zola Taleggio e Bollito su prenotazione.",
+          "data": "2026-12-03",
+          "etichetta": "Giovedì 3 dicembre",
+          "breve": "Giovedì 3",
+          "nota": "Stand up all'NXT: prenotazione gratuita. Sagra NXT: ingresso gratuito, menù a pagamento. Mostra San Bartolomeo: fino all'8 dicembre.",
           "eventi": [
             {
-              "ora": "10:45",
-              "nome": "Sapori d'altura",
-              "luogo": "Infopoint Monte Farno, Gandino",
-              "sede": "Infopoint Monte Farno",
-              "comune": "Gandino",
-              "zona": "Valli",
-              "categoria": "cena",
-              "prezzo": {
-                "tipo": "fisso",
-                "valore": 25
-              },
-              "fonte": "https://www.ecodibergamo.it/eventi/eppen/dettaglio/food/gandino/sapori-daltura_306805/",
-              "keyword": [
-                "degustazione",
-                "prodotti di montagna"
-              ],
-              "rilevanza": 1
-            },
-            {
-              "ora": "17:00",
-              "nome": "Thor e il mondo di Glatar",
-              "luogo": "Sala Fallaci, Ponte San Pietro",
-              "sede": "Sala Fallaci",
-              "comune": "Ponte San Pietro",
-              "zona": "Isola",
-              "categoria": "famiglia",
-              "prezzo": {
-                "tipo": "gratis"
-              },
-              "fonte": "https://www.ecodibergamo.it/eventi/eppen/dettaglio/arte/ponte-san-pietro/thor-e-il-mondo-di-glatar_306167/",
-              "keyword": [
-                "bambini"
-              ],
-              "rilevanza": 1
-            },
-            {
-              "ora": "18:30",
-              "nome": "MUSICA 109: musica sperimentale",
-              "luogo": "Sala della Musica, Donizetti, Bergamo",
-              "sede": "Sala della Musica, Donizetti",
+              "ora": "17:30",
+              "nome": "I Tarocchi a Bergamo: sette secoli di storia",
+              "luogo": "Centro Culturale delle Grazie, Bergamo",
+              "sede": "Centro Culturale delle Grazie",
               "comune": "Bergamo",
               "zona": "Centro",
               "categoria": "incontro",
               "prezzo": {
                 "tipo": "gratis"
               },
-              "fonte": "https://www.teatrodonizetti.it/evento/musica-109-lezioni-sulla-musica-sperimentale/2026-11-26/",
+              "fonte": "https://www.ecodibergamo.it/eventi/eppen/dettaglio/incontri/bergamo/tarocchi_306461/",
               "keyword": [
-                "lezioni",
-                "musica sperimentale"
+                "tarocchi",
+                "storia",
+                "dante alighieri"
               ],
               "rilevanza": 2
             },
             {
-              "ora": "20:00",
-              "nome": "Francesco Cicconetti: Luogo comune",
-              "luogo": "NXT Piazzale Alpini, Bergamo",
-              "sede": "NXT Piazzale Alpini",
+              "ora": "17:30",
+              "nome": "La presenza che trasforma",
+              "luogo": "Biblioteca Tiraboschi, Bergamo",
+              "sede": "Biblioteca Tiraboschi",
               "comune": "Bergamo",
               "zona": "Centro",
               "categoria": "incontro",
               "prezzo": {
                 "tipo": "gratis"
               },
-              "fonte": "https://www.eventi.bergamo.it/evento/%f0%9f%a4%93-presentazione-libro-di-francesco-cicconetti-nxt-piazzale-alpini-bergamo-citta/",
+              "fonte": "https://www.ecodibergamo.it/eventi/eppen/dettaglio/letteratura/bergamo/la-presenza-che-trasforma_307804/",
               "keyword": [
                 "libro",
-                "presentazione"
-              ],
-              "rilevanza": 2
-            },
-            {
-              "ora": "20:30",
-              "nome": "Il supplizio dei limiti",
-              "luogo": "Biblioteca Tullio Carrara, Nembro",
-              "sede": "Biblioteca Tullio Carrara",
-              "comune": "Nembro",
-              "zona": "Valli",
-              "categoria": "cinema",
-              "prezzo": {
-                "tipo": "gratis"
-              },
-              "fonte": "https://www.ecodibergamo.it/eventi/eppen/dettaglio/cinema/nembro/il-supplizio-dei-limiti-la-vita-e-larte-di-francesco-coter_307710/",
-              "keyword": [
-                "documentario",
-                "francesco coter"
+                "educazione",
+                "intelligenza artificiale"
               ],
               "rilevanza": 1
             },
             {
-              "ora": "21:00",
+              "ora": "18:00",
               "nome": "Sagra Zola, Taleggio e Bollito",
-              "luogo": "NXT Piazzale Alpini, Bergamo",
-              "sede": "NXT Piazzale Alpini",
+              "luogo": "NXT Station, Bergamo",
+              "sede": "NXT Station",
               "comune": "Bergamo",
               "zona": "Centro",
               "categoria": "sagra",
               "prezzo": {
                 "tipo": "nd"
               },
-              "fonte": "https://www.eventi.bergamo.it/evento/%f0%9f%a5%b3-sagra-zola-taleggio-e-bollito-nxt-piazzale-alpini-bergamo-citta/",
+              "fonte": "https://www.ecodibergamo.it/eventi/eppen/dettaglio/food/bergamo/sagra-zola-taleggio-e-bollito_307901/",
               "keyword": [
-                "formaggi",
-                "bollito",
-                "prenotazione"
+                "zola",
+                "taleggio",
+                "bollito"
               ],
               "rilevanza": 3
             },
             {
-              "ora": "21:00",
-              "nome": "Back in Bad",
-              "luogo": "Ninfea Social Club, Sorisole",
-              "sede": "Ninfea Social Club",
-              "comune": "Sorisole",
-              "zona": "Centro",
-              "categoria": "live",
+              "ora": "20:00",
+              "nome": "La New Hollywood con Andrea Chimento",
+              "luogo": "Treviglio Anteo spazioCinema, Treviglio",
+              "sede": "Treviglio Anteo spazioCinema",
+              "comune": "Treviglio",
+              "zona": "Bassa",
+              "categoria": "cinema",
               "prezzo": {
-                "tipo": "gratis"
+                "tipo": "fisso",
+                "valore": 9
               },
-              "fonte": "https://www.instagram.com/p/Df7qpo8Gzyf/",
+              "fonte": "https://www.ecodibergamo.it/eventi/eppen/dettaglio/cinema/treviglio/masterclass-la-new-hollywood-con-andrea-chimento_305517/",
               "keyword": [
-                "duo folk",
-                "torneo di freccette"
+                "masterclass",
+                "anni settanta"
               ],
               "rilevanza": 2
             },
             {
-              "ora": "21:00",
-              "nome": "Origini: dal Big Bang a noi",
-              "luogo": "Parco Astronomico Torre del Sole, Brembate di Sopra",
-              "sede": "Parco Astronomico Torre del Sole",
-              "comune": "Brembate di Sopra",
-              "zona": "Isola",
-              "categoria": "incontro",
+              "ora": "20:30",
+              "nome": "Tributo Gem Boy Baraman",
+              "luogo": "Revel, Treviglio",
+              "sede": "Revel",
+              "comune": "Treviglio",
+              "zona": "Bassa",
+              "categoria": "live",
               "prezzo": {
                 "tipo": "nd"
               },
-              "fonte": "https://www.ecodibergamo.it/eventi/eppen/dettaglio/scienza/brembate-di-sopra/conferenza-origini-dal-big-bang-a-noi_307087/",
+              "fonte": "https://www.eventi.bergamo.it/evento/%f0%9f%8e%b8-tributo-gem-boy-baraman-revel-treviglio/",
               "keyword": [
-                "astronomia",
-                "conferenza"
+                "tributo"
               ],
-              "rilevanza": 2
+              "rilevanza": 1
             },
             {
-              "ora": "21:30",
-              "nome": "Bubusettete",
-              "luogo": "Ink Club, Bergamo",
-              "sede": "Ink Club",
+              "ora": "21:00",
+              "nome": "Stand up open mic con Giò Fattoruso",
+              "luogo": "NXT Piazzale Alpini, Bergamo",
+              "sede": "NXT Piazzale Alpini",
               "comune": "Bergamo",
               "zona": "Centro",
               "categoria": "teatro",
               "prezzo": {
                 "tipo": "gratis"
               },
-              "fonte": "https://www.instagram.com/p/DfzkDFcxPyY/",
+              "fonte": "https://www.eventi.bergamo.it/evento/%f0%9f%8e%aa-gio-fattoruso-cabaret-nxt-piazzale-alpini-bergamo-citta-3/",
               "keyword": [
-                "mimo",
-                "clownerie",
-                "spettacolo"
+                "stand up comedy",
+                "open mic"
+              ],
+              "rilevanza": 3
+            },
+            {
+              "ora": "21:00",
+              "nome": "U2 50 – The story, tributo agli U2",
+              "luogo": "Cineteatro Gavazzeni, Seriate",
+              "sede": "Cineteatro Gavazzeni",
+              "comune": "Seriate",
+              "zona": "Centro",
+              "categoria": "live",
+              "prezzo": {
+                "tipo": "nd"
+              },
+              "fonte": "https://www.bergamonews.it/evento/al-cineteatro-gavazzeni-tributo-agli-u2/",
+              "keyword": [
+                "tributo",
+                "u2"
+              ],
+              "rilevanza": 2
+            },
+            {
+              "ora": "21:00",
+              "nome": "Rose & The Captain in concerto",
+              "luogo": "Fly Pub, Bergamo",
+              "sede": "Fly Pub",
+              "comune": "Bergamo",
+              "zona": "Centro",
+              "categoria": "live",
+              "prezzo": {
+                "tipo": "nd"
+              },
+              "fonte": "https://www.eventi.bergamo.it/evento/%f0%9f%8e%b8-rose-the-captain-in-concerto-fly-pub-bergamo-citta-3/",
+              "keyword": [
+                "rock",
+                "pub"
+              ],
+              "rilevanza": 2
+            },
+            {
+              "ora": "21:30",
+              "nome": "Tributo Vasco Rossi Vascombriccola",
+              "luogo": "Officina del Luppolo, Seriate",
+              "sede": "Officina del Luppolo",
+              "comune": "Seriate",
+              "zona": "Centro",
+              "categoria": "live",
+              "prezzo": {
+                "tipo": "nd"
+              },
+              "fonte": "https://www.eventi.bergamo.it/evento/%f0%9f%8e%b8-tributo-vasco-rossi-vascombriccola-in-concerto-officina-del-luppolo-seriate/",
+              "keyword": [
+                "tributo",
+                "vasco rossi"
+              ],
+              "rilevanza": 2
+            },
+            {
+              "ora": null,
+              "nome": "Pittura a Bergamo: Cinquecento-Ottocento",
+              "luogo": "Centro Culturale San Bartolomeo, Bergamo",
+              "sede": "Centro Culturale San Bartolomeo",
+              "comune": "Bergamo",
+              "zona": "Centro",
+              "categoria": "mostra",
+              "prezzo": {
+                "tipo": "nd"
+              },
+              "fonte": "https://www.bergamonews.it/evento/al-san-bartolomeo-la-mostra-pittura-a-bergamo-dal-cinquecento-allottocento/",
+              "keyword": [
+                "pittura antica",
+                "galleria ars antiqua"
               ],
               "rilevanza": 2
             }
           ],
           "altri": [
             {
-              "ora": "15:30",
-              "nome": "Il Codice Nascosto: GDR in biblioteca",
-              "luogo": "Biblioteca di Seriate, Seriate",
-              "sede": "Biblioteca di Seriate",
-              "comune": "Seriate",
+              "ora": "18:30",
+              "nome": "Workshop Pinch & Paint",
+              "luogo": "Di terra di mani di fuoco, Torre de' Roveri",
+              "sede": "Di terra di mani di fuoco",
+              "comune": "Torre de' Roveri",
               "zona": "Centro",
-              "categoria": "torneo",
+              "categoria": "laboratorio",
               "prezzo": {
-                "tipo": "gratis"
+                "tipo": "fisso",
+                "valore": 70
               },
-              "fonte": "https://www.ecodibergamo.it/eventi/eppen/dettaglio/incontri/seriate/il-codice-nascosto-avventura-gdr-in-biblioteca_306422/",
+              "fonte": "https://www.ecodibergamo.it/eventi/eppen/dettaglio/corsi/torre-de-roveri/i-giovedi-in-bottega-workshop-pinch-paint_307385/",
               "keyword": [
-                "gioco di ruolo"
+                "ceramica",
+                "engobbio"
               ]
             },
             {
               "ora": "20:30",
-              "nome": "Filosofare dalla Ripa",
-              "luogo": "Convento della Ripa, Albino",
-              "sede": "Convento della Ripa",
-              "comune": "Albino",
+              "nome": "Storie officinali",
+              "luogo": "Biblioteca Centro Cultura, Nembro",
+              "sede": "Biblioteca Centro Cultura",
+              "comune": "Nembro",
               "zona": "Valli",
               "categoria": "incontro",
               "prezzo": {
                 "tipo": "nd"
               },
-              "fonte": "https://www.ecodibergamo.it/eventi/eppen/dettaglio/incontri/albino/filosofare-dalla-ripa-bernard-williams-e-i-limiti-delletica_307173/",
+              "fonte": "https://www.ecodibergamo.it/eventi/eppen/dettaglio/manifestazioni/nembro/presente-prossimo-esperienza-storie-officinali_307840/",
               "keyword": [
-                "filosofia"
+                "biblioterapia",
+                "lettura",
+                "presente prossimo"
               ]
             },
             {
-              "ora": "20:30",
-              "nome": "Violenza di genere: incontro",
-              "luogo": "Sala Consiliare, Sant’Omobono Terme",
-              "sede": "Sala Consiliare",
-              "comune": "Sant’Omobono Terme",
+              "ora": "20:45",
+              "nome": "Questo non è amore",
+              "luogo": "Sala Consiliare del Comune di Onore, Onore",
+              "sede": "Sala Consiliare del Comune di Onore",
+              "comune": "Onore",
               "zona": "Valli",
-              "categoria": "incontro",
-              "prezzo": {
-                "tipo": "gratis"
-              },
-              "fonte": "https://www.bergamonews.it/evento/a-santomobono-incontro-sulla-violenza-di-genere/",
-              "keyword": [
-                "violenza di genere"
-              ]
-            },
-            {
-              "ora": "21:00",
-              "nome": "Quiz Il Cervellone",
-              "luogo": "Non Solo Burger, Clusone",
-              "sede": "Non Solo Burger",
-              "comune": "Clusone",
-              "zona": "Valli",
-              "categoria": "torneo",
+              "categoria": "teatro",
               "prezzo": {
                 "tipo": "nd"
               },
-              "fonte": "https://www.eventi.bergamo.it/evento/%f0%9f%8e%aa-quiz-il-cervellone-non-solo-burger-clusone-8/",
+              "fonte": "https://www.ecodibergamo.it/eventi/eppen/dettaglio/spettacoli/onore/reading-teatrale-questo-non-e-amore_307897/",
               "keyword": [
-                "quiz"
+                "reading teatrale",
+                "violenza sulle donne"
+              ]
+            },
+            {
+              "ora": "20:45",
+              "nome": "Viaggio tra opere e storie",
+              "luogo": "Pinacoteca Gianni Bellini, Sarnico",
+              "sede": "Pinacoteca Gianni Bellini",
+              "comune": "Sarnico",
+              "zona": "Valli",
+              "categoria": "incontro",
+              "prezzo": {
+                "tipo": "nd"
+              },
+              "fonte": "https://www.ecodibergamo.it/eventi/eppen/dettaglio/incontri/sarnico/viaggio-tra-opere-e-storiche_305851/",
+              "keyword": [
+                "arte",
+                "conversazioni"
               ]
             },
             {
               "ora": "21:00",
-              "nome": "Sorry, Baby",
+              "nome": "Il bene comune",
               "luogo": "Cinema Garden, Clusone",
               "sede": "Cinema Garden",
               "comune": "Clusone",
               "zona": "Valli",
               "categoria": "cinema",
               "prezzo": {
-                "tipo": "fisso",
-                "valore": 6
+                "tipo": "nd"
               },
-              "fonte": "https://www.ecodibergamo.it/eventi/eppen/dettaglio/cinema/clusone/sorry-baby_305576/",
+              "fonte": "https://www.ecodibergamo.it/eventi/eppen/dettaglio/cinema/clusone/rassegna-dautunno-10-appuntamento_305577/",
               "keyword": [
                 "rassegna d'autunno"
               ]
-            },
-            {
-              "ora": null,
-              "nome": "Ogni giovedì We Dance!",
-              "luogo": "Batik, Orio al Serio",
-              "sede": "Batik",
-              "comune": "Orio al Serio",
-              "zona": "Centro",
-              "categoria": "dj",
-              "prezzo": {
-                "tipo": "nd"
-              },
-              "fonte": "https://www.discotechebergamo.it/evento/giovedi-luxury-batik-orio",
-              "keyword": [
-                "giovedì sera"
-              ]
-            },
-            {
-              "ora": null,
-              "nome": "Fermenti Sonori",
-              "luogo": "Totem Brewing, Scanzorosciate",
-              "sede": "Totem Brewing",
-              "comune": "Scanzorosciate",
-              "zona": "Centro",
-              "categoria": "live",
-              "prezzo": {
-                "tipo": "nd"
-              },
-              "fonte": "https://www.instagram.com/p/DfURGBtI135/"
             }
           ]
         }
       ],
       "sempre_aperte": [
         {
-          "nome": "Francesco Jodice. Luoghi comuni",
-          "luogo": "Monastero di Astino, Bergamo",
-          "quando": "fino al 29 novembre",
+          "nome": "Bergamo on Ice & Star Garden",
+          "luogo": "NXT Piazzale Alpini, Bergamo",
+          "quando": "fino al 10 gennaio 2027",
+          "categoria": "sport"
+        },
+        {
+          "nome": "Villaggio di Natale",
+          "luogo": "Piazzale Alpini, Bergamo",
+          "quando": "fino al 27 dicembre",
+          "categoria": "mercatino"
+        },
+        {
+          "nome": "Una notte a Betlemme",
+          "luogo": "Aula Picta, Bergamo",
+          "quando": "fino al 7 febbraio 2027",
           "categoria": "mostra"
         },
         {
@@ -1104,30 +862,13 @@
           "luogo": "The Place, Bergamo",
           "quando": "fino al 28 febbraio 2027",
           "categoria": "mostra"
-        },
-        {
-          "nome": "Villaggio di Natale",
-          "luogo": "Piazzale degli Alpini, Bergamo",
-          "quando": "fino al 27 dicembre",
-          "categoria": "mercatino"
-        },
-        {
-          "nome": "Bergamo on Ice",
-          "luogo": "NXT Piazzale Alpini, Bergamo",
-          "quando": "fino al 10 gennaio 2027",
-          "categoria": "sport"
         }
       ],
       "categorie": [
         {
-          "chiave": "aperitivo",
-          "etichetta": "Aperitivi e serate",
-          "icona": "🍹"
-        },
-        {
-          "chiave": "cena",
-          "etichetta": "Cene e degustazioni",
-          "icona": "🍷"
+          "chiave": "famiglia",
+          "etichetta": "Con i bambini",
+          "icona": "🧸"
         },
         {
           "chiave": "incontro",
@@ -1140,29 +881,9 @@
           "icona": "🎬"
         },
         {
-          "chiave": "altro",
-          "etichetta": "Altro",
-          "icona": "✨"
-        },
-        {
-          "chiave": "live",
-          "etichetta": "Concerti e live",
-          "icona": "🎸"
-        },
-        {
-          "chiave": "laboratorio",
-          "etichetta": "Laboratori",
-          "icona": "🛠️"
-        },
-        {
           "chiave": "teatro",
           "etichetta": "Teatro e spettacoli",
           "icona": "🎭"
-        },
-        {
-          "chiave": "danza",
-          "etichetta": "Danza",
-          "icona": "💃"
         },
         {
           "chiave": "dj",
@@ -1170,9 +891,19 @@
           "icona": "🎧"
         },
         {
-          "chiave": "famiglia",
-          "etichetta": "Con i bambini",
-          "icona": "🧸"
+          "chiave": "danza",
+          "etichetta": "Danza",
+          "icona": "💃"
+        },
+        {
+          "chiave": "cena",
+          "etichetta": "Cene e degustazioni",
+          "icona": "🍷"
+        },
+        {
+          "chiave": "live",
+          "etichetta": "Concerti e live",
+          "icona": "🎸"
         },
         {
           "chiave": "sagra",
@@ -1185,26 +916,21 @@
           "icona": "🖼️"
         },
         {
-          "chiave": "mercatino",
-          "etichetta": "Mercatini",
-          "icona": "🛍️"
-        },
-        {
           "chiave": "sport",
           "etichetta": "Sport e outdoor",
           "icona": "🥾"
+        },
+        {
+          "chiave": "mercatino",
+          "etichetta": "Mercatini",
+          "icona": "🛍️"
         }
       ],
       "categorie_tutte": [
         {
-          "chiave": "aperitivo",
-          "etichetta": "Aperitivi e serate",
-          "icona": "🍹"
-        },
-        {
-          "chiave": "cena",
-          "etichetta": "Cene e degustazioni",
-          "icona": "🍷"
+          "chiave": "famiglia",
+          "etichetta": "Con i bambini",
+          "icona": "🧸"
         },
         {
           "chiave": "incontro",
@@ -1217,3754 +943,19 @@
           "icona": "🎬"
         },
         {
-          "chiave": "altro",
-          "etichetta": "Altro",
-          "icona": "✨"
-        },
-        {
-          "chiave": "live",
-          "etichetta": "Concerti e live",
-          "icona": "🎸"
+          "chiave": "teatro",
+          "etichetta": "Teatro e spettacoli",
+          "icona": "🎭"
         },
         {
           "chiave": "dj",
           "etichetta": "Dj set / party",
           "icona": "🎧"
-        },
-        {
-          "chiave": "laboratorio",
-          "etichetta": "Laboratori",
-          "icona": "🛠️"
-        },
-        {
-          "chiave": "teatro",
-          "etichetta": "Teatro e spettacoli",
-          "icona": "🎭"
         },
         {
           "chiave": "danza",
           "etichetta": "Danza",
           "icona": "💃"
-        },
-        {
-          "chiave": "famiglia",
-          "etichetta": "Con i bambini",
-          "icona": "🧸"
-        },
-        {
-          "chiave": "sagra",
-          "etichetta": "Sagre e feste",
-          "icona": "🎉"
-        },
-        {
-          "chiave": "torneo",
-          "etichetta": "Giochi e tornei",
-          "icona": "🎲"
-        }
-      ],
-      "permalink": "https://www.instagram.com/p/DgGhKG3jgWg/"
-    },
-    {
-      "id": "weekend-2026-11-27",
-      "formato": "weekend",
-      "periodo": {
-        "da": "2026-11-27",
-        "a": "2026-11-29",
-        "etichetta": "27 → 29 novembre"
-      },
-      "titolo": "Il Weekend",
-      "sottotitolo": "Alahor in Granata al Sociale, Savana Funk al Druso, Malpaga Winter Night gratis. Ink e Ninfea con la tessera.",
-      "hook": "Dentro: 46 serate da venerdì a domenica, tra città e provincia.\nOrari, zone e prezzi dove le fonti li pubblicano.",
-      "giorni": [
-        {
-          "data": "2026-11-27",
-          "etichetta": "Venerdì 27 novembre",
-          "breve": "Venerdì 27",
-          "nota": "Ink Club ed Elektro Jam: serve la tessera. Torcio's: cena dalle 19.",
-          "eventi": [
-            {
-              "ora": "00:00",
-              "nome": "Crystal Castles Night",
-              "luogo": "Zero Club, Bergamo",
-              "sede": "Zero Club",
-              "comune": "Bergamo",
-              "zona": "Centro",
-              "categoria": "dj",
-              "prezzo": {
-                "tipo": "fisso",
-                "valore": 15
-              },
-              "fonte": "https://www.instagram.com/p/DgKhM3biGT_/",
-              "keyword": [
-                "house"
-              ],
-              "rilevanza": 3
-            },
-            {
-              "ora": "18:30",
-              "nome": "Il libro salvato: i 33 finalisti",
-              "luogo": "Gres Art 671, Bergamo",
-              "sede": "Gres Art 671",
-              "comune": "Bergamo",
-              "zona": "Centro",
-              "categoria": "incontro",
-              "prezzo": {
-                "tipo": "nd"
-              },
-              "fonte": "https://www.instagram.com/p/Dfmwwgpl-WH/",
-              "keyword": [
-                "alessandro bergonzoni",
-                "libri"
-              ],
-              "rilevanza": 3
-            },
-            {
-              "ora": "20:00",
-              "nome": "Alahor in Granata",
-              "luogo": "Teatro Sociale, Bergamo",
-              "sede": "Teatro Sociale",
-              "comune": "Bergamo",
-              "zona": "Centro",
-              "categoria": "teatro",
-              "prezzo": {
-                "tipo": "da",
-                "valore": 65
-              },
-              "fonte": "https://www.instagram.com/p/DfPnKwOEdAG/",
-              "keyword": [
-                "opera lirica",
-                "donizetti opera"
-              ],
-              "rilevanza": 3
-            },
-            {
-              "ora": "21:00",
-              "nome": "Safiye + Corinna",
-              "luogo": "Ink Club, Bergamo",
-              "sede": "Ink Club",
-              "comune": "Bergamo",
-              "zona": "Centro",
-              "categoria": "live",
-              "prezzo": {
-                "tipo": "nd"
-              },
-              "fonte": "https://www.instagram.com/p/Df4_gCcl2Wi/",
-              "keyword": [
-                "cantautorato",
-                "elettronica",
-                "release party"
-              ],
-              "rilevanza": 3
-            },
-            {
-              "ora": "21:00",
-              "nome": "Elektro Jam - live set",
-              "luogo": "Ninfea Social Club, Sorisole",
-              "sede": "Ninfea Social Club",
-              "comune": "Sorisole",
-              "zona": "Centro",
-              "categoria": "live",
-              "prezzo": {
-                "tipo": "gratis"
-              },
-              "fonte": "https://www.instagram.com/p/Df-FgJqm9Hq/",
-              "keyword": [
-                "elettronica",
-                "live set"
-              ],
-              "rilevanza": 2
-            },
-            {
-              "ora": "21:00",
-              "nome": "Filagosto Band Battle",
-              "luogo": "Druso, Ranica",
-              "sede": "Druso",
-              "comune": "Ranica",
-              "zona": "Valli",
-              "categoria": "live",
-              "prezzo": {
-                "tipo": "gratis"
-              },
-              "fonte": "https://www.instagram.com/p/DgDms8ZAOxY/",
-              "keyword": [
-                "band emergenti",
-                "concorso"
-              ],
-              "rilevanza": 2
-            },
-            {
-              "ora": "21:30",
-              "nome": "Maison Groove x Fluid",
-              "luogo": "Fluid, Orio al Serio",
-              "sede": "Fluid",
-              "comune": "Orio al Serio",
-              "zona": "Centro",
-              "categoria": "dj",
-              "prezzo": {
-                "tipo": "nd"
-              },
-              "fonte": "https://www.instagram.com/p/DfkY46Rouz6/",
-              "keyword": [
-                "house",
-                "dinner show",
-                "live"
-              ],
-              "rilevanza": 3
-            },
-            {
-              "ora": "21:30",
-              "nome": "IBR Jam, Zonca Legramandi",
-              "luogo": "NXT Bergamo, Bergamo",
-              "sede": "NXT Bergamo",
-              "comune": "Bergamo",
-              "zona": "Centro",
-              "categoria": "live",
-              "prezzo": {
-                "tipo": "gratis"
-              },
-              "fonte": "https://www.instagram.com/p/DgF5YpVC1VS/",
-              "keyword": [
-                "blues",
-                "jam session"
-              ],
-              "rilevanza": 2
-            },
-            {
-              "ora": "21:30",
-              "nome": "Blascover, tributo a Vasco Rossi",
-              "luogo": "Torcio's Live, Villa di Serio",
-              "sede": "Torcio's Live",
-              "comune": "Villa di Serio",
-              "zona": "Valli",
-              "categoria": "live",
-              "prezzo": {
-                "tipo": "fisso",
-                "valore": 10
-              },
-              "fonte": "https://www.instagram.com/p/Dfudp8wh_96/",
-              "keyword": [
-                "tribute band",
-                "vasco rossi"
-              ],
-              "rilevanza": 2
-            },
-            {
-              "ora": "22:00",
-              "nome": "Conejo Night",
-              "luogo": "Daste, Bergamo",
-              "sede": "Daste",
-              "comune": "Bergamo",
-              "zona": "Centro",
-              "categoria": "dj",
-              "prezzo": {
-                "tipo": "fisso",
-                "valore": 10
-              },
-              "fonte": "https://www.instagram.com/p/Df4eqXwsxDJ/",
-              "keyword": [
-                "reggaeton",
-                "latin trap"
-              ],
-              "rilevanza": 3
-            },
-            {
-              "ora": "22:00",
-              "nome": "Druso Vampires + Brilliperi",
-              "luogo": "UFO Rock Pub, Mozzo",
-              "sede": "UFO Rock Pub",
-              "comune": "Mozzo",
-              "zona": "Centro",
-              "categoria": "live",
-              "prezzo": {
-                "tipo": "gratis"
-              },
-              "fonte": "https://www.instagram.com/p/DfaGJ-HovIl/",
-              "keyword": [
-                "rock"
-              ],
-              "rilevanza": 2
-            },
-            {
-              "ora": "22:30",
-              "nome": "Disco Dance History",
-              "luogo": "Discoteca Queen, Seriate",
-              "sede": "Discoteca Queen",
-              "comune": "Seriate",
-              "zona": "Centro",
-              "categoria": "dj",
-              "prezzo": {
-                "tipo": "fisso",
-                "valore": 13
-              },
-              "fonte": "https://www.instagram.com/p/DgDCtNlN38W/",
-              "keyword": [
-                "disco dance",
-                "anni 80"
-              ],
-              "rilevanza": 2
-            },
-            {
-              "ora": "23:30",
-              "nome": "4TG for the Groovers",
-              "luogo": "Tiky Klub, Seriate",
-              "sede": "Tiky Klub",
-              "comune": "Seriate",
-              "zona": "Centro",
-              "categoria": "dj",
-              "prezzo": {
-                "tipo": "nd"
-              },
-              "fonte": "https://www.instagram.com/p/DgDVhKcggGd/",
-              "keyword": [
-                "tech house"
-              ],
-              "rilevanza": 2
-            },
-            {
-              "ora": "23:30",
-              "nome": "Vanity - The Divas Night",
-              "luogo": "CaPoGiRo Joy Club, Curno",
-              "sede": "CaPoGiRo Joy Club",
-              "comune": "Curno",
-              "zona": "Centro",
-              "categoria": "dj",
-              "prezzo": {
-                "tipo": "nd"
-              },
-              "fonte": "https://www.instagram.com/p/DgDPRidDM6R/",
-              "keyword": [
-                "divas night",
-                "house"
-              ],
-              "rilevanza": 2
-            },
-            {
-              "ora": "23:30",
-              "nome": "Afro Vibes",
-              "luogo": "Sabbie Mobili, Chignolo d'Isola",
-              "sede": "Sabbie Mobili",
-              "comune": "Chignolo d'Isola",
-              "zona": "Isola",
-              "categoria": "dj",
-              "prezzo": {
-                "tipo": "fisso",
-                "valore": 10
-              },
-              "fonte": "https://www.instagram.com/p/DgDf3i9KQjU/",
-              "keyword": [
-                "afro",
-                "world music"
-              ],
-              "rilevanza": 2
-            },
-            {
-              "ora": "23:30",
-              "nome": "Underground - Hardcore",
-              "luogo": "Oronero, Nembro",
-              "sede": "Oronero",
-              "comune": "Nembro",
-              "zona": "Valli",
-              "categoria": "dj",
-              "prezzo": {
-                "tipo": "da",
-                "valore": 12
-              },
-              "fonte": "https://www.instagram.com/p/DfzSAoCgDxs/",
-              "keyword": [
-                "hardcore",
-                "underground"
-              ],
-              "rilevanza": 2
-            }
-          ],
-          "altri": [
-            {
-              "ora": "00:00",
-              "nome": "Crazy Party",
-              "luogo": "Vibe Club, Treviolo",
-              "sede": "Vibe Club",
-              "comune": "Treviolo",
-              "zona": "Centro",
-              "categoria": "dj",
-              "prezzo": {
-                "tipo": "nd"
-              },
-              "fonte": "https://www.instagram.com/p/DgKhM3biGT_/"
-            },
-            {
-              "ora": "09:30",
-              "nome": "Mercatino Villaggio di Natale",
-              "luogo": "Piazzale degli Alpini, Bergamo",
-              "sede": "Piazzale degli Alpini",
-              "comune": "Bergamo",
-              "zona": "Centro",
-              "categoria": "mercatino",
-              "prezzo": {
-                "tipo": "nd"
-              },
-              "fonte": "https://www.eventi.bergamo.it/evento/%f0%9f%9b%8d%ef%b8%8f-mercatino-villaggio-di-natale-piazzale-alpini-bergamo-citta-14/",
-              "keyword": [
-                "natale",
-                "artigianato"
-              ]
-            },
-            {
-              "ora": "13:00",
-              "nome": "Bergamo On Ice & Star Garden",
-              "luogo": "NXT Station, Bergamo",
-              "sede": "NXT Station",
-              "comune": "Bergamo",
-              "zona": "Centro",
-              "categoria": "altro",
-              "prezzo": {
-                "tipo": "nd"
-              },
-              "fonte": "https://www.eventi.bergamo.it/evento/%f0%9f%8e%aa-pista-pattinaggio-su-ghiaccio-nxt-piazzale-alpini-bergamo-citta-8/",
-              "keyword": [
-                "pattinaggio",
-                "natale"
-              ]
-            },
-            {
-              "ora": "17:00",
-              "nome": "Val del Riso Fest",
-              "luogo": "Area Feste, Gorno",
-              "sede": "Area Feste",
-              "comune": "Gorno",
-              "zona": "Valli",
-              "categoria": "sagra",
-              "prezzo": {
-                "tipo": "nd"
-              },
-              "fonte": "https://www.ecodibergamo.it/eventi/eppen/dettaglio/manifestazioni/gorno/val-del-riso-fest_307844/",
-              "keyword": [
-                "cucina locale",
-                "musica"
-              ]
-            },
-            {
-              "ora": "18:00",
-              "nome": "Karaoke anni '90 con Kararoby",
-              "luogo": "Le Pupe Bistrò, Ambivere",
-              "sede": "Le Pupe Bistrò",
-              "comune": "Ambivere",
-              "zona": "Isola",
-              "categoria": "altro",
-              "prezzo": {
-                "tipo": "nd"
-              },
-              "fonte": "https://www.instagram.com/p/DgD9nW-tG23/",
-              "keyword": [
-                "karaoke",
-                "anni 90"
-              ]
-            },
-            {
-              "ora": "19:00",
-              "nome": "Tributo Band & Dj Set",
-              "luogo": "Like It, Cenate Sotto",
-              "sede": "Like It",
-              "comune": "Cenate Sotto",
-              "zona": "Valli",
-              "categoria": "live",
-              "prezzo": {
-                "tipo": "gratis"
-              },
-              "fonte": "https://www.instagram.com/p/DgKhM3biGT_/",
-              "keyword": [
-                "blues",
-                "tributo",
-                "dj set"
-              ]
-            },
-            {
-              "ora": "19:30",
-              "nome": "Festa di Sant'Andrea",
-              "luogo": "Sede Alpini, Gorlago",
-              "sede": "Sede Alpini",
-              "comune": "Gorlago",
-              "zona": "Bassa",
-              "categoria": "sagra",
-              "prezzo": {
-                "tipo": "nd"
-              },
-              "fonte": "https://www.eventi.bergamo.it/evento/%f0%9f%a5%b3-sagra-di-santandrea-sede-alpini-gorlago-4/",
-              "keyword": [
-                "alpini",
-                "tradizione"
-              ]
-            },
-            {
-              "ora": "20:00",
-              "nome": "Zola, Taleggio, Bollito",
-              "luogo": "Nxt, Bergamo",
-              "sede": "Nxt",
-              "comune": "Bergamo",
-              "zona": "Centro",
-              "categoria": "sagra",
-              "prezzo": {
-                "tipo": "gratis"
-              },
-              "fonte": "https://www.instagram.com/p/DgKhM3biGT_/"
-            },
-            {
-              "ora": "20:00",
-              "nome": "Serata con il produttore: tartufo bianco",
-              "luogo": "Bolle Restaurant, Lallio",
-              "sede": "Bolle Restaurant",
-              "comune": "Lallio",
-              "zona": "Centro",
-              "categoria": "cena",
-              "prezzo": {
-                "tipo": "fisso",
-                "valore": 150
-              },
-              "fonte": "https://www.instagram.com/p/DfreTidG8MG/",
-              "keyword": [
-                "tartufo bianco",
-                "degustazione vini"
-              ]
-            },
-            {
-              "ora": "20:00",
-              "nome": "L'Aperitivo Musicale",
-              "luogo": "Cantina Magri Sereno, Scanzorosciate",
-              "sede": "Cantina Magri Sereno",
-              "comune": "Scanzorosciate",
-              "zona": "Centro",
-              "categoria": "aperitivo",
-              "prezzo": {
-                "tipo": "fisso",
-                "valore": 35
-              },
-              "fonte": "https://www.instagram.com/p/Dfj8crtux-T/",
-              "keyword": [
-                "anni 80",
-                "music teller",
-                "vini"
-              ]
-            },
-            {
-              "ora": "20:00",
-              "nome": "Karaoke Dinner Show",
-              "luogo": "Into the Woods, Torre Boldone",
-              "sede": "Into the Woods",
-              "comune": "Torre Boldone",
-              "zona": "Centro",
-              "categoria": "cena",
-              "prezzo": {
-                "tipo": "gratis"
-              },
-              "fonte": "https://www.instagram.com/p/DgKhM3biGT_/",
-              "keyword": [
-                "karaoke"
-              ]
-            },
-            {
-              "ora": "20:00",
-              "nome": "Universitime",
-              "luogo": "Charleston, Treviglio",
-              "sede": "Charleston",
-              "comune": "Treviglio",
-              "zona": "Bassa",
-              "categoria": "aperitivo",
-              "prezzo": {
-                "tipo": "nd"
-              },
-              "fonte": "https://www.instagram.com/p/DgIEAWWRSc_/",
-              "keyword": [
-                "universitari",
-                "cena"
-              ]
-            },
-            {
-              "ora": "20:30",
-              "nome": "Stonechild Circle",
-              "luogo": "Khalè Music Bistrot, Curno",
-              "sede": "Khalè Music Bistrot",
-              "comune": "Curno",
-              "zona": "Centro",
-              "categoria": "live",
-              "prezzo": {
-                "tipo": "nd"
-              },
-              "fonte": "https://www.eventi.bergamo.it/evento/%f0%9f%8e%b8-stonechild-circle-in-concerto-khale-music-curno/"
-            },
-            {
-              "ora": "21:00",
-              "nome": "Live Dinner Show",
-              "luogo": "Casa Costez, Bergamo",
-              "sede": "Casa Costez",
-              "comune": "Bergamo",
-              "zona": "Centro",
-              "categoria": "cena",
-              "prezzo": {
-                "tipo": "nd"
-              },
-              "fonte": "https://www.instagram.com/p/DgKhM3biGT_/",
-              "keyword": [
-                "dj set",
-                "musica dal vivo"
-              ]
-            },
-            {
-              "ora": "21:00",
-              "nome": "Rudy Smaila",
-              "luogo": "Bro', Bergamo",
-              "sede": "Bro'",
-              "comune": "Bergamo",
-              "zona": "Centro",
-              "categoria": "cena",
-              "prezzo": {
-                "tipo": "gratis"
-              },
-              "fonte": "https://www.instagram.com/p/DgKhM3biGT_/"
-            },
-            {
-              "ora": "21:00",
-              "nome": "Vittoria & Assa",
-              "luogo": "Dieci10, Bergamo",
-              "sede": "Dieci10",
-              "comune": "Bergamo",
-              "zona": "Centro",
-              "categoria": "live",
-              "prezzo": {
-                "tipo": "gratis"
-              },
-              "fonte": "https://www.instagram.com/p/DgKhM3biGT_/",
-              "keyword": [
-                "blues"
-              ]
-            },
-            {
-              "ora": "21:00",
-              "nome": "Karaoke night",
-              "luogo": "Eleven 11, Bonate Sotto",
-              "sede": "Eleven 11",
-              "comune": "Bonate Sotto",
-              "zona": "Isola",
-              "categoria": "aperitivo",
-              "prezzo": {
-                "tipo": "gratis"
-              },
-              "fonte": "https://www.instagram.com/p/DgKhM3biGT_/",
-              "keyword": [
-                "karaoke"
-              ]
-            },
-            {
-              "ora": "21:00",
-              "nome": "Unusual Cocktail Bar",
-              "luogo": "Mint Lounge, Chiuduno",
-              "sede": "Mint Lounge",
-              "comune": "Chiuduno",
-              "zona": "Bassa",
-              "categoria": "aperitivo",
-              "prezzo": {
-                "tipo": "gratis"
-              },
-              "fonte": "https://www.instagram.com/p/DgFpY0jAtyB/",
-              "keyword": [
-                "cocktail",
-                "drink list"
-              ]
-            },
-            {
-              "ora": "21:00",
-              "nome": "Una Corsa Per L'emancipazione",
-              "luogo": "Auditorium Bolchini, Fara Gera d'Adda",
-              "sede": "Auditorium Bolchini",
-              "comune": "Fara Gera d'Adda",
-              "zona": "Bassa",
-              "categoria": "altro",
-              "prezzo": {
-                "tipo": "nd"
-              },
-              "fonte": "https://www.instagram.com/p/DgKhM3biGT_/"
-            },
-            {
-              "ora": "21:00",
-              "nome": "Divina",
-              "luogo": "Divina, Grassobbio",
-              "sede": "Divina",
-              "comune": "Grassobbio",
-              "zona": "Centro",
-              "categoria": "dj",
-              "prezzo": {
-                "tipo": "gratis"
-              },
-              "fonte": "https://www.instagram.com/p/DgKhM3biGT_/"
-            },
-            {
-              "ora": "21:00",
-              "nome": "Guccini",
-              "luogo": "Misma Brewery, Nembro",
-              "sede": "Misma Brewery",
-              "comune": "Nembro",
-              "zona": "Valli",
-              "categoria": "altro",
-              "prezzo": {
-                "tipo": "gratis"
-              },
-              "fonte": "https://www.instagram.com/p/DgKhM3biGT_/"
-            },
-            {
-              "ora": "21:00",
-              "nome": "Flex It - Friday Night Mode",
-              "luogo": "Arya Lounge, Romano di Lombardia",
-              "sede": "Arya Lounge",
-              "comune": "Romano di Lombardia",
-              "zona": "Bassa",
-              "categoria": "dj",
-              "prezzo": {
-                "tipo": "gratis"
-              },
-              "fonte": "https://www.instagram.com/reel/DgF5DIhKR_R/",
-              "keyword": [
-                "trap",
-                "hip hop"
-              ]
-            },
-            {
-              "ora": "21:00",
-              "nome": "Il Bollito, commedia tenera",
-              "luogo": "Teatro Filodrammatici, Treviglio",
-              "sede": "Teatro Filodrammatici",
-              "comune": "Treviglio",
-              "zona": "Bassa",
-              "categoria": "teatro",
-              "prezzo": {
-                "tipo": "nd"
-              },
-              "fonte": "https://www.eventi.bergamo.it/evento/%f0%9f%8e%aa-il-bollito-una-commedia-tenera-spettacolo-teatro-filodrammatici-treviglio/",
-              "keyword": [
-                "commedia"
-              ]
-            },
-            {
-              "ora": "21:00",
-              "nome": "Karma Lounge",
-              "luogo": "Karma Lounge, Treviolo",
-              "sede": "Karma Lounge",
-              "comune": "Treviolo",
-              "zona": "Centro",
-              "categoria": "dj",
-              "prezzo": {
-                "tipo": "gratis"
-              },
-              "fonte": "https://www.instagram.com/p/DgKhM3biGT_/"
-            },
-            {
-              "ora": "21:00",
-              "nome": "Rossella Ferrari e i Casanova",
-              "luogo": "Amadeus Dancing, Urgnano",
-              "sede": "Amadeus Dancing",
-              "comune": "Urgnano",
-              "zona": "Bassa",
-              "categoria": "live",
-              "prezzo": {
-                "tipo": "nd"
-              },
-              "fonte": "https://www.instagram.com/p/DgFZFGbAxuz/",
-              "keyword": [
-                "orchestra",
-                "musica dal vivo",
-                "ballo"
-              ]
-            },
-            {
-              "ora": "21:30",
-              "nome": "Hi-Fi Fever",
-              "luogo": "Sprint, Bergamo",
-              "sede": "Sprint",
-              "comune": "Bergamo",
-              "zona": "Centro",
-              "categoria": "live",
-              "prezzo": {
-                "tipo": "gratis"
-              },
-              "fonte": "https://www.instagram.com/p/DgKhM3biGT_/"
-            },
-            {
-              "ora": "21:30",
-              "nome": "Housed",
-              "luogo": "Balzer, Bergamo",
-              "sede": "Balzer",
-              "comune": "Bergamo",
-              "zona": "Centro",
-              "categoria": "altro",
-              "prezzo": {
-                "tipo": "gratis"
-              },
-              "fonte": "https://www.instagram.com/p/DgKhM3biGT_/"
-            },
-            {
-              "ora": "21:30",
-              "nome": "Tributo 883, Cisco Band",
-              "luogo": "Wiener Haus, Curno",
-              "sede": "Wiener Haus",
-              "comune": "Curno",
-              "zona": "Centro",
-              "categoria": "live",
-              "prezzo": {
-                "tipo": "nd"
-              },
-              "fonte": "https://www.eventi.bergamo.it/evento/%f0%9f%8e%b8-tributo-883-cisco-band-wiener-haus-curno-2/",
-              "keyword": [
-                "tributo",
-                "883"
-              ]
-            },
-            {
-              "ora": "21:30",
-              "nome": "Dream Up",
-              "luogo": "Dream Cafe, Seriate",
-              "sede": "Dream Cafe",
-              "comune": "Seriate",
-              "zona": "Centro",
-              "categoria": "dj",
-              "prezzo": {
-                "tipo": "gratis"
-              },
-              "fonte": "https://www.instagram.com/p/DgKhM3biGT_/",
-              "keyword": [
-                "dj set"
-              ]
-            },
-            {
-              "ora": "21:30",
-              "nome": "Matalo",
-              "luogo": "Officina Panarari, Treviglio",
-              "sede": "Officina Panarari",
-              "comune": "Treviglio",
-              "zona": "Bassa",
-              "categoria": "danza",
-              "prezzo": {
-                "tipo": "gratis"
-              },
-              "fonte": "https://www.instagram.com/p/DgKhM3biGT_/",
-              "keyword": [
-                "latino",
-                "house",
-                "dj set"
-              ]
-            },
-            {
-              "ora": "22:00",
-              "nome": "Flag",
-              "luogo": "Barry's, Bergamo",
-              "sede": "Barry's",
-              "comune": "Bergamo",
-              "zona": "Centro",
-              "categoria": "dj",
-              "prezzo": {
-                "tipo": "gratis"
-              },
-              "fonte": "https://www.instagram.com/p/DgKhM3biGT_/"
-            },
-            {
-              "ora": "22:00",
-              "nome": "Side A",
-              "luogo": "In Croissanteria Lab, Carobbio degli Angeli",
-              "sede": "In Croissanteria Lab",
-              "comune": "Carobbio degli Angeli",
-              "zona": "Bassa",
-              "categoria": "dj",
-              "prezzo": {
-                "tipo": "gratis"
-              },
-              "fonte": "https://www.instagram.com/p/DgKhM3biGT_/"
-            },
-            {
-              "ora": "22:00",
-              "nome": "Latin Night",
-              "luogo": "Decibel Club, Chignolo d'Isola",
-              "sede": "Decibel Club",
-              "comune": "Chignolo d'Isola",
-              "zona": "Isola",
-              "categoria": "dj",
-              "prezzo": {
-                "tipo": "fisso",
-                "valore": 13
-              },
-              "fonte": "https://www.instagram.com/p/DgGjZLbEqkK/",
-              "keyword": [
-                "latino"
-              ]
-            },
-            {
-              "ora": "22:00",
-              "nome": "Back To The Future",
-              "luogo": "Keller Factory, Curno",
-              "sede": "Keller Factory",
-              "comune": "Curno",
-              "zona": "Centro",
-              "categoria": "live",
-              "prezzo": {
-                "tipo": "gratis"
-              },
-              "fonte": "https://www.instagram.com/p/DgKhM3biGT_/",
-              "keyword": [
-                "anni '80"
-              ]
-            },
-            {
-              "ora": "22:00",
-              "nome": "Numax",
-              "luogo": "Batik, Orio al Serio",
-              "sede": "Batik",
-              "comune": "Orio al Serio",
-              "zona": "Centro",
-              "categoria": "dj",
-              "prezzo": {
-                "tipo": "nd"
-              },
-              "fonte": "https://www.instagram.com/p/DgKhM3biGT_/",
-              "keyword": [
-                "house"
-              ]
-            },
-            {
-              "ora": "22:00",
-              "nome": "Nova",
-              "luogo": "Zen Lounge Bar, Romano di Lombardia",
-              "sede": "Zen Lounge Bar",
-              "comune": "Romano di Lombardia",
-              "zona": "Bassa",
-              "categoria": "dj",
-              "prezzo": {
-                "tipo": "gratis"
-              },
-              "fonte": "https://www.instagram.com/reel/DgLT34wtDKY/",
-              "keyword": [
-                "dj set",
-                "pasticcini"
-              ]
-            },
-            {
-              "ora": "22:00",
-              "nome": "Bar San Marco",
-              "luogo": "Bar San Marco, Sarnico",
-              "sede": "Bar San Marco",
-              "comune": "Sarnico",
-              "zona": "Valli",
-              "categoria": "dj",
-              "prezzo": {
-                "tipo": "gratis"
-              },
-              "fonte": "https://www.instagram.com/p/DgKhM3biGT_/"
-            },
-            {
-              "ora": "22:30",
-              "nome": "BAIA - DJ set",
-              "luogo": "Baia, Brignano Gera d'Adda",
-              "sede": "Baia",
-              "comune": "Brignano Gera d'Adda",
-              "zona": "Bassa",
-              "categoria": "dj",
-              "prezzo": {
-                "tipo": "gratis"
-              },
-              "fonte": "https://www.instagram.com/p/DgF4zOCjLge/",
-              "keyword": [
-                "dj set"
-              ]
-            },
-            {
-              "ora": "22:30",
-              "nome": "Special performance DJ Charlie",
-              "luogo": "Cascina del Sole, Carobbio degli Angeli",
-              "sede": "Cascina del Sole",
-              "comune": "Carobbio degli Angeli",
-              "zona": "Bassa",
-              "categoria": "dj",
-              "prezzo": {
-                "tipo": "gratis"
-              },
-              "fonte": "https://www.instagram.com/p/DfnHlL2xNpx/",
-              "keyword": [
-                "cena",
-                "dj set"
-              ]
-            },
-            {
-              "ora": "22:30",
-              "nome": "Take Over",
-              "luogo": "Nikita, Grumello del Monte",
-              "sede": "Nikita",
-              "comune": "Grumello del Monte",
-              "zona": "Bassa",
-              "categoria": "dj",
-              "prezzo": {
-                "tipo": "nd"
-              },
-              "fonte": "https://www.instagram.com/p/DgKhM3biGT_/"
-            },
-            {
-              "ora": "22:30",
-              "nome": "DJ set di Robbie Dox",
-              "luogo": "Jam Live Studio, Nembro",
-              "sede": "Jam Live Studio",
-              "comune": "Nembro",
-              "zona": "Valli",
-              "categoria": "dj",
-              "prezzo": {
-                "tipo": "gratis"
-              },
-              "fonte": "https://www.instagram.com/p/DfHR80kiHf4/",
-              "keyword": [
-                "dj set"
-              ]
-            },
-            {
-              "ora": "22:30",
-              "nome": "Noche Latina",
-              "luogo": "Thanka, Seriate",
-              "sede": "Thanka",
-              "comune": "Seriate",
-              "zona": "Centro",
-              "categoria": "danza",
-              "prezzo": {
-                "tipo": "fisso",
-                "valore": 10
-              },
-              "fonte": "https://www.instagram.com/p/DgKhM3biGT_/",
-              "keyword": [
-                "latino"
-              ]
-            },
-            {
-              "ora": "23:00",
-              "nome": "Euphoria",
-              "luogo": "Iama, Bergamo",
-              "sede": "Iama",
-              "comune": "Bergamo",
-              "zona": "Centro",
-              "categoria": "cena",
-              "prezzo": {
-                "tipo": "gratis"
-              },
-              "fonte": "https://www.instagram.com/p/DgKhM3biGT_/"
-            },
-            {
-              "ora": "23:00",
-              "nome": "Groove Code",
-              "luogo": "Movida The Club, Chiuduno",
-              "sede": "Movida The Club",
-              "comune": "Chiuduno",
-              "zona": "Bassa",
-              "categoria": "dj",
-              "prezzo": {
-                "tipo": "gratis"
-              },
-              "fonte": "https://www.instagram.com/p/DgKhM3biGT_/",
-              "keyword": [
-                "house"
-              ]
-            },
-            {
-              "ora": "23:00",
-              "nome": "Friday Latin Party",
-              "luogo": "Ritrovo Brasil, Ponte San Pietro",
-              "sede": "Ritrovo Brasil",
-              "comune": "Ponte San Pietro",
-              "zona": "Isola",
-              "categoria": "danza",
-              "prezzo": {
-                "tipo": "nd"
-              },
-              "fonte": "https://www.instagram.com/p/DgKhM3biGT_/",
-              "keyword": [
-                "latino"
-              ]
-            },
-            {
-              "ora": "23:30",
-              "nome": "Novan Time",
-              "luogo": "Sabbie Mobili, Chignolo d'Isola",
-              "sede": "Sabbie Mobili",
-              "comune": "Chignolo d'Isola",
-              "zona": "Isola",
-              "categoria": "dj",
-              "prezzo": {
-                "tipo": "nd"
-              },
-              "fonte": "https://www.instagram.com/p/DgDf3i9KQjU/",
-              "keyword": [
-                "anni 90",
-                "anni 2000",
-                "dance"
-              ]
-            },
-            {
-              "ora": null,
-              "nome": "Traviesa",
-              "luogo": "Garota de Ipanema, Curno",
-              "sede": "Garota de Ipanema",
-              "comune": "Curno",
-              "zona": "Centro",
-              "categoria": "danza",
-              "prezzo": {
-                "tipo": "nd"
-              },
-              "fonte": "https://www.instagram.com/p/DgKhM3biGT_/",
-              "keyword": [
-                "latino"
-              ]
-            },
-            {
-              "ora": null,
-              "nome": "Cena Con Angy",
-              "luogo": "Officina del Luppolo, Dalmine",
-              "sede": "Officina del Luppolo",
-              "comune": "Dalmine",
-              "zona": "Bassa",
-              "categoria": "cena",
-              "prezzo": {
-                "tipo": "gratis"
-              },
-              "fonte": "https://www.instagram.com/p/DgKhM3biGT_/"
-            },
-            {
-              "ora": null,
-              "nome": "Vinyasa Yoga",
-              "luogo": "Ninfea Social Club, Sorisole",
-              "sede": "Ninfea Social Club",
-              "comune": "Sorisole",
-              "zona": "Centro",
-              "categoria": "sport",
-              "prezzo": {
-                "tipo": "gratis"
-              },
-              "fonte": "https://www.instagram.com/p/DgFQPCRlu2q/",
-              "keyword": [
-                "yoga"
-              ]
-            },
-            {
-              "ora": null,
-              "nome": "Active",
-              "luogo": "Vibe Club, Treviolo",
-              "sede": "Vibe Club",
-              "comune": "Treviolo",
-              "zona": "Centro",
-              "categoria": "dj",
-              "prezzo": {
-                "tipo": "nd"
-              },
-              "fonte": "https://www.instagram.com/p/DgDT_qojmfr/",
-              "keyword": [
-                "club"
-              ]
-            },
-            {
-              "ora": null,
-              "nome": "Hello weekend",
-              "luogo": "Cafeteria, Treviolo",
-              "sede": "Cafeteria",
-              "comune": "Treviolo",
-              "zona": "Centro",
-              "categoria": "altro",
-              "prezzo": {
-                "tipo": "gratis"
-              },
-              "fonte": "https://www.instagram.com/p/DgKhM3biGT_/"
-            },
-            {
-              "ora": null,
-              "nome": "Karaoke",
-              "luogo": "Oasi Fiorita, Villongo",
-              "sede": "Oasi Fiorita",
-              "comune": "Villongo",
-              "zona": "Valli",
-              "categoria": "aperitivo",
-              "prezzo": {
-                "tipo": "gratis"
-              },
-              "fonte": "https://www.instagram.com/p/DgKhM3biGT_/",
-              "keyword": [
-                "karaoke"
-              ]
-            }
-          ]
-        },
-        {
-          "data": "2026-11-28",
-          "etichetta": "Sabato 28 novembre",
-          "breve": "Sabato 28",
-          "nota": "Ink Club e Ninfea: serve la tessera. Savana Funk: porte 20:30.",
-          "eventi": [
-            {
-              "ora": "00:30",
-              "nome": "Bar Florio con BSK Sound",
-              "luogo": "Zero Club, Bergamo",
-              "sede": "Zero Club",
-              "comune": "Bergamo",
-              "zona": "Centro",
-              "categoria": "dj",
-              "prezzo": {
-                "tipo": "fisso",
-                "valore": 18
-              },
-              "fonte": "https://www.instagram.com/reel/Df2kLG_Rfmx/",
-              "keyword": [
-                "club room",
-                "dj set"
-              ],
-              "rilevanza": 3
-            },
-            {
-              "ora": "11:00",
-              "nome": "Oriente Day",
-              "luogo": "Spazio Fase, Alzano Lombardo",
-              "sede": "Spazio Fase",
-              "comune": "Alzano Lombardo",
-              "zona": "Valli",
-              "categoria": "mostra",
-              "prezzo": {
-                "tipo": "da",
-                "valore": 7
-              },
-              "fonte": "https://www.instagram.com/p/Dfmk-0GlaUg/",
-              "keyword": [
-                "artigianato",
-                "benessere",
-                "street food"
-              ],
-              "rilevanza": 2
-            },
-            {
-              "ora": "14:00",
-              "nome": "Mercatino vintage di Baroneostu",
-              "luogo": "Daste Bergamo, Bergamo",
-              "sede": "Daste Bergamo",
-              "comune": "Bergamo",
-              "zona": "Centro",
-              "categoria": "mercatino",
-              "prezzo": {
-                "tipo": "gratis"
-              },
-              "fonte": "https://www.instagram.com/p/Df9wejRM57R/",
-              "keyword": [
-                "vintage",
-                "second hand"
-              ],
-              "rilevanza": 2
-            },
-            {
-              "ora": "15:00",
-              "nome": "Top Events, ginnastica ritmica",
-              "luogo": "ChorusLife Arena, Bergamo",
-              "sede": "ChorusLife Arena",
-              "comune": "Bergamo",
-              "zona": "Centro",
-              "categoria": "sport",
-              "prezzo": {
-                "tipo": "nd"
-              },
-              "fonte": "https://www.bergamonews.it/evento/le-stelle-della-ritmica-italiana-incantano-la-choruslife-arena/",
-              "keyword": [
-                "ginnastica ritmica",
-                "serie a"
-              ],
-              "rilevanza": 2
-            },
-            {
-              "ora": "15:00",
-              "nome": "Tornado Agata",
-              "luogo": "Teatro Donizetti, Bergamo",
-              "sede": "Teatro Donizetti",
-              "comune": "Bergamo",
-              "zona": "Centro",
-              "categoria": "famiglia",
-              "prezzo": {
-                "tipo": "da",
-                "valore": 5
-              },
-              "fonte": "https://www.instagram.com/p/DfPnKwOEdAG/",
-              "keyword": [
-                "bambini",
-                "opera family"
-              ],
-              "rilevanza": 2
-            },
-            {
-              "ora": "20:00",
-              "nome": "Le convenienze ed inconvenienze teatrali",
-              "luogo": "Teatro Donizetti, Bergamo",
-              "sede": "Teatro Donizetti",
-              "comune": "Bergamo",
-              "zona": "Centro",
-              "categoria": "teatro",
-              "prezzo": {
-                "tipo": "da",
-                "valore": 38
-              },
-              "fonte": "https://www.instagram.com/p/DfPnKwOEdAG/",
-              "keyword": [
-                "opera lirica",
-                "donizetti opera"
-              ],
-              "rilevanza": 3
-            },
-            {
-              "ora": "20:30",
-              "nome": "Vipers e New Pop Orchestra, tributo Queen",
-              "luogo": "Teatro Vescovile, Bergamo",
-              "sede": "Teatro Vescovile",
-              "comune": "Bergamo",
-              "zona": "Centro",
-              "categoria": "live",
-              "prezzo": {
-                "tipo": "nd"
-              },
-              "fonte": "https://www.eventi.bergamo.it/evento/%f0%9f%8e%b8-tributo-queen-vipers-e-new-pop-orchestra-seminario-vescovile-bergamo-citta/",
-              "keyword": [
-                "tributo",
-                "queen",
-                "orchestra"
-              ],
-              "rilevanza": 3
-            },
-            {
-              "ora": "21:00",
-              "nome": "Skinhead Fest",
-              "luogo": "Ink Club, Bergamo",
-              "sede": "Ink Club",
-              "comune": "Bergamo",
-              "zona": "Centro",
-              "categoria": "live",
-              "prezzo": {
-                "tipo": "gratis"
-              },
-              "fonte": "https://www.instagram.com/reel/DgKMWA3xHt-/",
-              "keyword": [
-                "punk",
-                "oi"
-              ],
-              "rilevanza": 3
-            },
-            {
-              "ora": "21:00",
-              "nome": "What's My Age Again? 2000 Party",
-              "luogo": "NXT Bergamo, Bergamo",
-              "sede": "NXT Bergamo",
-              "comune": "Bergamo",
-              "zona": "Centro",
-              "categoria": "dj",
-              "prezzo": {
-                "tipo": "gratis"
-              },
-              "fonte": "https://www.instagram.com/p/DfpN2UxG9wi/",
-              "keyword": [
-                "anni 2000",
-                "party"
-              ],
-              "rilevanza": 3
-            },
-            {
-              "ora": "21:00",
-              "nome": "Duo Bucolico: Champagne Tour",
-              "luogo": "Ninfea Social Club, Sorisole",
-              "sede": "Ninfea Social Club",
-              "comune": "Sorisole",
-              "zona": "Centro",
-              "categoria": "live",
-              "prezzo": {
-                "tipo": "gratis"
-              },
-              "fonte": "https://www.instagram.com/p/Dfkja3NjzoH/",
-              "keyword": [
-                "cantautorato",
-                "folk",
-                "cabaret"
-              ],
-              "rilevanza": 2
-            },
-            {
-              "ora": "21:30",
-              "nome": "2 Mondi, la musica di Lucio Battisti",
-              "luogo": "Torcio's Live, Villa di Serio",
-              "sede": "Torcio's Live",
-              "comune": "Villa di Serio",
-              "zona": "Valli",
-              "categoria": "live",
-              "prezzo": {
-                "tipo": "fisso",
-                "valore": 10
-              },
-              "fonte": "https://www.instagram.com/p/Dfudp8wh_96/",
-              "keyword": [
-                "lucio battisti"
-              ],
-              "rilevanza": 2
-            },
-            {
-              "ora": "22:00",
-              "nome": "Savana Funk",
-              "luogo": "Druso, Ranica",
-              "sede": "Druso",
-              "comune": "Ranica",
-              "zona": "Valli",
-              "categoria": "live",
-              "prezzo": {
-                "tipo": "fisso",
-                "valore": 15
-              },
-              "fonte": "https://www.instagram.com/reel/Df71ERpAVju/",
-              "keyword": [
-                "funk",
-                "jazz"
-              ],
-              "rilevanza": 3
-            },
-            {
-              "ora": "23:30",
-              "nome": "Marie Vaunt special guest",
-              "luogo": "Bolgia, Osio Sopra",
-              "sede": "Bolgia",
-              "comune": "Osio Sopra",
-              "zona": "Bassa",
-              "categoria": "dj",
-              "prezzo": {
-                "tipo": "fisso",
-                "valore": 20
-              },
-              "fonte": "https://www.instagram.com/reel/DfmlzJmIigC/",
-              "rilevanza": 3
-            },
-            {
-              "ora": "23:30",
-              "nome": "Chéri",
-              "luogo": "CaPoGiRo Joy Club, Curno",
-              "sede": "CaPoGiRo Joy Club",
-              "comune": "Curno",
-              "zona": "Centro",
-              "categoria": "dj",
-              "prezzo": {
-                "tipo": "nd"
-              },
-              "fonte": "https://www.instagram.com/p/DgDPRidDM6R/",
-              "keyword": [
-                "house"
-              ],
-              "rilevanza": 2
-            },
-            {
-              "ora": "23:30",
-              "nome": "Fluo Party",
-              "luogo": "Sabbie Mobili, Chignolo d'Isola",
-              "sede": "Sabbie Mobili",
-              "comune": "Chignolo d'Isola",
-              "zona": "Isola",
-              "categoria": "dj",
-              "prezzo": {
-                "tipo": "fisso",
-                "valore": 15
-              },
-              "fonte": "https://www.instagram.com/p/DgDpB_Hq2m4/",
-              "keyword": [
-                "afro",
-                "world music",
-                "fluo"
-              ],
-              "rilevanza": 2
-            },
-            {
-              "ora": "23:30",
-              "nome": "La notte delle classi, coscritti",
-              "luogo": "Life Club, Rovetta",
-              "sede": "Life Club",
-              "comune": "Rovetta",
-              "zona": "Valli",
-              "categoria": "dj",
-              "prezzo": {
-                "tipo": "fisso",
-                "valore": 18
-              },
-              "fonte": "https://www.instagram.com/reel/DgDK8MwxPQ_/",
-              "keyword": [
-                "coscritti",
-                "anni 70 80 90"
-              ],
-              "rilevanza": 2
-            }
-          ],
-          "altri": [
-            {
-              "ora": "00:00",
-              "nome": "LOVA",
-              "luogo": "Hype Club, Cortenuova",
-              "sede": "Hype Club",
-              "comune": "Cortenuova",
-              "zona": "Bassa",
-              "categoria": "dj",
-              "prezzo": {
-                "tipo": "nd"
-              },
-              "fonte": "https://www.instagram.com/p/DgGCMsGIyPY/",
-              "keyword": [
-                "latino",
-                "commerciale"
-              ]
-            },
-            {
-              "ora": "00:00",
-              "nome": "Nikita",
-              "luogo": "Nikita, Grumello del Monte",
-              "sede": "Nikita",
-              "comune": "Grumello del Monte",
-              "zona": "Bassa",
-              "categoria": "dj",
-              "prezzo": {
-                "tipo": "nd"
-              },
-              "fonte": "https://www.instagram.com/p/DgKhOb7CJcl/",
-              "keyword": [
-                "trap"
-              ]
-            },
-            {
-              "ora": "00:00",
-              "nome": "Momento Lab",
-              "luogo": "Vibe Club, Treviolo",
-              "sede": "Vibe Club",
-              "comune": "Treviolo",
-              "zona": "Centro",
-              "categoria": "dj",
-              "prezzo": {
-                "tipo": "nd"
-              },
-              "fonte": "https://www.instagram.com/p/DgDT_qojmfr/",
-              "keyword": [
-                "club"
-              ]
-            },
-            {
-              "ora": "08:00",
-              "nome": "Mercatino dell'antiquariato",
-              "luogo": "Piazza Libertà, Albino",
-              "sede": "Piazza Libertà",
-              "comune": "Albino",
-              "zona": "Valli",
-              "categoria": "mercatino",
-              "prezzo": {
-                "tipo": "nd"
-              },
-              "fonte": "https://www.eventi.bergamo.it/evento/%f0%9f%9b%8d%ef%b8%8f-mercatino-dellantiquariato-piazza-comune-albino-15/",
-              "keyword": [
-                "antiquariato"
-              ]
-            },
-            {
-              "ora": "09:00",
-              "nome": "Rievocazione storica Coppa della Presolana",
-              "luogo": "Piazzale Donizetti, Castione della Presolana",
-              "sede": "Piazzale Donizetti",
-              "comune": "Castione della Presolana",
-              "zona": "Valli",
-              "categoria": "altro",
-              "prezzo": {
-                "tipo": "nd"
-              },
-              "fonte": "https://www.ecodibergamo.it/eventi/eppen/dettaglio/manifestazioni/castione-della-presolana/rievocazione-storica-della-coppa-della-presolana_307849/",
-              "keyword": [
-                "auto storiche"
-              ]
-            },
-            {
-              "ora": "10:00",
-              "nome": "La Casa di Babbo Natale",
-              "luogo": "Agriturismo Sadira, Calusco d'Adda",
-              "sede": "Agriturismo Sadira",
-              "comune": "Calusco d'Adda",
-              "zona": "Isola",
-              "categoria": "famiglia",
-              "prezzo": {
-                "tipo": "nd"
-              },
-              "fonte": "https://www.instagram.com/p/DfuF1IZEVqX/",
-              "keyword": [
-                "natale",
-                "bambini",
-                "babbo natale"
-              ]
-            },
-            {
-              "ora": "10:00",
-              "nome": "Mercatino di Natale",
-              "luogo": "Centro paese, Selvino",
-              "sede": "Centro paese",
-              "comune": "Selvino",
-              "zona": "Valli",
-              "categoria": "mercatino",
-              "prezzo": {
-                "tipo": "nd"
-              },
-              "fonte": "https://www.eventi.bergamo.it/evento/%f0%9f%9b%8d%ef%b8%8f-mercatino-di-natale-centro-paese-selvino-17/",
-              "keyword": [
-                "natale"
-              ]
-            },
-            {
-              "ora": "14:00",
-              "nome": "Safari Urbano di Bergamo Alta",
-              "luogo": "Colle Aperto, Bergamo",
-              "sede": "Colle Aperto",
-              "comune": "Bergamo",
-              "zona": "Centro",
-              "categoria": "famiglia",
-              "prezzo": {
-                "tipo": "fisso",
-                "valore": 13
-              },
-              "fonte": "https://www.ecodibergamo.it/eventi/eppen/dettaglio/bambini/bergamo/safari-urbano-di-bergamo-alta_307801/",
-              "keyword": [
-                "bambini",
-                "visita guidata"
-              ]
-            },
-            {
-              "ora": "14:30",
-              "nome": "Passeggiata agronomica guidata",
-              "luogo": "Ninfea Social Club, Sorisole",
-              "sede": "Ninfea Social Club",
-              "comune": "Sorisole",
-              "zona": "Centro",
-              "categoria": "altro",
-              "prezzo": {
-                "tipo": "gratis"
-              },
-              "fonte": "https://www.instagram.com/p/DgCy2ODiMlg/",
-              "keyword": [
-                "passeggiata",
-                "natura",
-                "guidata"
-              ]
-            },
-            {
-              "ora": "15:00",
-              "nome": "Caccia al tesoro di Natale",
-              "luogo": "Vie del paese, Alzano Lombardo",
-              "sede": "Vie del paese",
-              "comune": "Alzano Lombardo",
-              "zona": "Valli",
-              "categoria": "famiglia",
-              "prezzo": {
-                "tipo": "nd"
-              },
-              "fonte": "https://www.bergamonews.it/evento/ad-alzano-torna-la-caccia-al-tesoro-di-natale/",
-              "keyword": [
-                "caccia al tesoro",
-                "natale"
-              ]
-            },
-            {
-              "ora": "16:30",
-              "nome": "Punto e Punta",
-              "luogo": "Teatro di Loreto, Bergamo",
-              "sede": "Teatro di Loreto",
-              "comune": "Bergamo",
-              "zona": "Centro",
-              "categoria": "famiglia",
-              "prezzo": {
-                "tipo": "fisso",
-                "valore": 7
-              },
-              "fonte": "https://www.eventi.bergamo.it/evento/%f0%9f%8e%aa-punto-e-punta-spettacolo-teatro-di-loreto-bergamo-citta/",
-              "keyword": [
-                "teatro ragazzi"
-              ]
-            },
-            {
-              "ora": "18:00",
-              "nome": "Karaoke con Karaoby",
-              "luogo": "Le Pupe Bistrò, via Marconi 44, Ambivere",
-              "sede": "Le Pupe Bistrò, via Marconi 44",
-              "comune": "Ambivere",
-              "zona": "Isola",
-              "categoria": "aperitivo",
-              "prezzo": {
-                "tipo": "fisso",
-                "valore": 20
-              },
-              "fonte": "https://www.instagram.com/p/DgJ9X-2tagK/",
-              "keyword": [
-                "karaoke",
-                "pizza"
-              ]
-            },
-            {
-              "ora": "18:00",
-              "nome": "Donizetti Direttore Della Musica",
-              "luogo": "Teatro Donizetti, Bergamo",
-              "sede": "Teatro Donizetti",
-              "comune": "Bergamo",
-              "zona": "Centro",
-              "categoria": "altro",
-              "prezzo": {
-                "tipo": "gratis"
-              },
-              "fonte": "https://www.instagram.com/p/DgKhOb7CJcl/"
-            },
-            {
-              "ora": "19:00",
-              "nome": "Cena Cantata + Dj Set",
-              "luogo": "Like It, Cenate Sotto",
-              "sede": "Like It",
-              "comune": "Cenate Sotto",
-              "zona": "Valli",
-              "categoria": "cena",
-              "prezzo": {
-                "tipo": "gratis"
-              },
-              "fonte": "https://www.instagram.com/p/DgKhOb7CJcl/",
-              "keyword": [
-                "dj set",
-                "cena cantata"
-              ]
-            },
-            {
-              "ora": "19:00",
-              "nome": "Si mangia con le mani, si beve naturale",
-              "luogo": "Ninfea Social Club, Sorisole",
-              "sede": "Ninfea Social Club",
-              "comune": "Sorisole",
-              "zona": "Centro",
-              "categoria": "cena",
-              "prezzo": {
-                "tipo": "nd"
-              },
-              "fonte": "https://www.instagram.com/p/DgF1VUyIYBv/",
-              "keyword": [
-                "vino naturale",
-                "cucina stellata"
-              ]
-            },
-            {
-              "ora": "19:30",
-              "nome": "Festa di Sant'Andrea",
-              "luogo": "Sede Alpini, Gorlago",
-              "sede": "Sede Alpini",
-              "comune": "Gorlago",
-              "zona": "Bassa",
-              "categoria": "sagra",
-              "prezzo": {
-                "tipo": "nd"
-              },
-              "fonte": "https://www.eventi.bergamo.it/evento/%f0%9f%a5%b3-sagra-di-santandrea-sede-alpini-gorlago-4/",
-              "keyword": [
-                "alpini",
-                "tradizione"
-              ]
-            },
-            {
-              "ora": "20:00",
-              "nome": "Zola, Taleggio, Bollito",
-              "luogo": "Nxt, Bergamo",
-              "sede": "Nxt",
-              "comune": "Bergamo",
-              "zona": "Centro",
-              "categoria": "sagra",
-              "prezzo": {
-                "tipo": "gratis"
-              },
-              "fonte": "https://www.instagram.com/p/DgKhOb7CJcl/"
-            },
-            {
-              "ora": "20:00",
-              "nome": "utopia x Tassino",
-              "luogo": "Tassino Cafè, Bergamo",
-              "sede": "Tassino Cafè",
-              "comune": "Bergamo",
-              "zona": "Centro",
-              "categoria": "dj",
-              "prezzo": {
-                "tipo": "gratis"
-              },
-              "fonte": "https://www.instagram.com/p/DgFL4THoa40/",
-              "keyword": [
-                "dj set",
-                "aperitivo"
-              ]
-            },
-            {
-              "ora": "20:00",
-              "nome": "La cena spettacolo del Brina",
-              "luogo": "Brina Bistrot, Brignano Gera d'Adda",
-              "sede": "Brina Bistrot",
-              "comune": "Brignano Gera d'Adda",
-              "zona": "Bassa",
-              "categoria": "cena",
-              "prezzo": {
-                "tipo": "fisso",
-                "valore": 35
-              },
-              "fonte": "https://www.instagram.com/p/Df4Zu8HCPUu/",
-              "keyword": [
-                "cena spettacolo",
-                "musica"
-              ]
-            },
-            {
-              "ora": "20:00",
-              "nome": "Serata Bolliti",
-              "luogo": "Arturo Lounge Bar, Levate",
-              "sede": "Arturo Lounge Bar",
-              "comune": "Levate",
-              "zona": "Bassa",
-              "categoria": "cena",
-              "prezzo": {
-                "tipo": "fisso",
-                "valore": 45
-              },
-              "fonte": "https://www.instagram.com/p/DgIICvnt3L0/",
-              "keyword": [
-                "bollito",
-                "tradizione"
-              ]
-            },
-            {
-              "ora": "20:00",
-              "nome": "Cena Cantata",
-              "luogo": "Into the Woods, Torre Boldone",
-              "sede": "Into the Woods",
-              "comune": "Torre Boldone",
-              "zona": "Centro",
-              "categoria": "cena",
-              "prezzo": {
-                "tipo": "gratis"
-              },
-              "fonte": "https://www.instagram.com/p/DgKhOb7CJcl/",
-              "keyword": [
-                "dj set",
-                "cena cantata"
-              ]
-            },
-            {
-              "ora": "20:30",
-              "nome": "Cena cantata anni 80-90-2000",
-              "luogo": "Bro Eat Drinks, Bergamo",
-              "sede": "Bro Eat Drinks",
-              "comune": "Bergamo",
-              "zona": "Centro",
-              "categoria": "cena",
-              "prezzo": {
-                "tipo": "gratis"
-              },
-              "fonte": "https://www.instagram.com/reel/DfrlezPu5i9/",
-              "keyword": [
-                "cena cantata",
-                "karaoke"
-              ]
-            },
-            {
-              "ora": "20:45",
-              "nome": "Tributo Zucchero, L'Urlo",
-              "luogo": "Auditorium Cuminetti, Albino",
-              "sede": "Auditorium Cuminetti",
-              "comune": "Albino",
-              "zona": "Valli",
-              "categoria": "live",
-              "prezzo": {
-                "tipo": "nd"
-              },
-              "fonte": "https://www.eventi.bergamo.it/evento/%f0%9f%8e%b8-tributo-zucchero-lurlo-auditorium-cuminetti-albino/",
-              "keyword": [
-                "tributo",
-                "zucchero"
-              ]
-            },
-            {
-              "ora": "21:00",
-              "nome": "Loft Hi-Fi Bar e Premium Club",
-              "luogo": "Loft, Azzano San Paolo",
-              "sede": "Loft",
-              "comune": "Azzano San Paolo",
-              "zona": "Centro",
-              "categoria": "dj",
-              "prezzo": {
-                "tipo": "gratis"
-              },
-              "fonte": "https://www.instagram.com/reel/DfzPZPrtGfJ/",
-              "keyword": [
-                "deep house",
-                "vinyl",
-                "apericena"
-              ]
-            },
-            {
-              "ora": "21:00",
-              "nome": "Dinner Show",
-              "luogo": "Casa Costez, Bergamo",
-              "sede": "Casa Costez",
-              "comune": "Bergamo",
-              "zona": "Centro",
-              "categoria": "cena",
-              "prezzo": {
-                "tipo": "nd"
-              },
-              "fonte": "https://www.instagram.com/p/DgKhOb7CJcl/",
-              "keyword": [
-                "dj set",
-                "musica dal vivo"
-              ]
-            },
-            {
-              "ora": "21:00",
-              "nome": "Terra Di Mezzo - Atalanta",
-              "luogo": "Teatro San Fedele, Calusco d'Adda",
-              "sede": "Teatro San Fedele",
-              "comune": "Calusco d'Adda",
-              "zona": "Isola",
-              "categoria": "live",
-              "prezzo": {
-                "tipo": "nd"
-              },
-              "fonte": "https://www.instagram.com/p/DgKhOb7CJcl/"
-            },
-            {
-              "ora": "21:00",
-              "nome": "Karaoke 2.0: canta che ti passa",
-              "luogo": "Easy Drink & Food, Capriate San Gervasio",
-              "sede": "Easy Drink & Food",
-              "comune": "Capriate San Gervasio",
-              "zona": "Isola",
-              "categoria": "altro",
-              "prezzo": {
-                "tipo": "gratis"
-              },
-              "fonte": "https://www.instagram.com/reel/Df2zL_iOYi0/",
-              "keyword": [
-                "karaoke"
-              ]
-            },
-            {
-              "ora": "21:00",
-              "nome": "Unusual Cocktail Bar",
-              "luogo": "Mint Lounge, Chiuduno",
-              "sede": "Mint Lounge",
-              "comune": "Chiuduno",
-              "zona": "Bassa",
-              "categoria": "aperitivo",
-              "prezzo": {
-                "tipo": "gratis"
-              },
-              "fonte": "https://www.instagram.com/p/DgFpY0jAtyB/",
-              "keyword": [
-                "cocktail",
-                "drink list"
-              ]
-            },
-            {
-              "ora": "21:00",
-              "nome": "Divina",
-              "luogo": "Divina, Grassobbio",
-              "sede": "Divina",
-              "comune": "Grassobbio",
-              "zona": "Centro",
-              "categoria": "dj",
-              "prezzo": {
-                "tipo": "gratis"
-              },
-              "fonte": "https://www.instagram.com/p/DgKhOb7CJcl/"
-            },
-            {
-              "ora": "21:00",
-              "nome": "Fuori tendenza",
-              "luogo": "Paprika Jazz Club, Mariano al Brembo",
-              "sede": "Paprika Jazz Club",
-              "comune": "Mariano al Brembo",
-              "zona": "Bassa",
-              "categoria": "live",
-              "prezzo": {
-                "tipo": "nd"
-              },
-              "fonte": "https://www.eventi.bergamo.it/evento/%f0%9f%8e%b8-fuori-tendenza-in-concerto-paprika-dalmine-2/"
-            },
-            {
-              "ora": "21:00",
-              "nome": "Music Night",
-              "luogo": "Posto Fisso, Palosco",
-              "sede": "Posto Fisso",
-              "comune": "Palosco",
-              "zona": "Bassa",
-              "categoria": "dj",
-              "prezzo": {
-                "tipo": "gratis"
-              },
-              "fonte": "https://www.instagram.com/p/DgKhOb7CJcl/",
-              "keyword": [
-                "dj set"
-              ]
-            },
-            {
-              "ora": "21:00",
-              "nome": "Berghem Arena",
-              "luogo": "Arya Lounge, Romano di Lombardia",
-              "sede": "Arya Lounge",
-              "comune": "Romano di Lombardia",
-              "zona": "Bassa",
-              "categoria": "dj",
-              "prezzo": {
-                "tipo": "fisso",
-                "valore": 10
-              },
-              "fonte": "https://www.instagram.com/p/DgKhOb7CJcl/"
-            },
-            {
-              "ora": "21:00",
-              "nome": "Aura",
-              "luogo": "Karma Lounge, Treviolo",
-              "sede": "Karma Lounge",
-              "comune": "Treviolo",
-              "zona": "Centro",
-              "categoria": "dj",
-              "prezzo": {
-                "tipo": "gratis"
-              },
-              "fonte": "https://www.instagram.com/p/DgKhOb7CJcl/"
-            },
-            {
-              "ora": "21:00",
-              "nome": "Sister Act",
-              "luogo": "Teatro Serassi, Villa d'Almè",
-              "sede": "Teatro Serassi",
-              "comune": "Villa d'Almè",
-              "zona": "Centro",
-              "categoria": "teatro",
-              "prezzo": {
-                "tipo": "fisso",
-                "valore": 10
-              },
-              "fonte": "https://www.ecodibergamo.it/eventi/eppen/dettaglio/spettacoli/villa-dalme/sister-act_306303/",
-              "keyword": [
-                "commedia musicale",
-                "aido"
-              ]
-            },
-            {
-              "ora": "21:30",
-              "nome": "Play Your Music",
-              "luogo": "Be Up, Albino",
-              "sede": "Be Up",
-              "comune": "Albino",
-              "zona": "Valli",
-              "categoria": "dj",
-              "prezzo": {
-                "tipo": "gratis"
-              },
-              "fonte": "https://www.instagram.com/p/DgKhOb7CJcl/"
-            },
-            {
-              "ora": "21:30",
-              "nome": "Tributo Litfiba, Arriba Litfiba",
-              "luogo": "Kraken Factory, Alzano Lombardo",
-              "sede": "Kraken Factory",
-              "comune": "Alzano Lombardo",
-              "zona": "Valli",
-              "categoria": "live",
-              "prezzo": {
-                "tipo": "nd"
-              },
-              "fonte": "https://www.eventi.bergamo.it/evento/%f0%9f%8e%b8-tributo-litfiba-arriba-litfiba-kraken-factory-alzano-lombardo-2/",
-              "keyword": [
-                "tributo",
-                "litfiba"
-              ]
-            },
-            {
-              "ora": "21:30",
-              "nome": "Hi-Fi Fever",
-              "luogo": "Sprint, Bergamo",
-              "sede": "Sprint",
-              "comune": "Bergamo",
-              "zona": "Centro",
-              "categoria": "live",
-              "prezzo": {
-                "tipo": "gratis"
-              },
-              "fonte": "https://www.instagram.com/p/DgKhOb7CJcl/"
-            },
-            {
-              "ora": "21:30",
-              "nome": "Melophiles Band",
-              "luogo": "Dieci10, Bergamo",
-              "sede": "Dieci10",
-              "comune": "Bergamo",
-              "zona": "Centro",
-              "categoria": "live",
-              "prezzo": {
-                "tipo": "gratis"
-              },
-              "fonte": "https://www.instagram.com/p/DgKhOb7CJcl/",
-              "keyword": [
-                "rock"
-              ]
-            },
-            {
-              "ora": "21:30",
-              "nome": "Ruvido Tributo Rock Italiano",
-              "luogo": "Dieci10, Bergamo",
-              "sede": "Dieci10",
-              "comune": "Bergamo",
-              "zona": "Centro",
-              "categoria": "live",
-              "prezzo": {
-                "tipo": "gratis"
-              },
-              "fonte": "https://www.instagram.com/p/DgKhOb7CJcl/",
-              "keyword": [
-                "tributo",
-                "dj set",
-                "rock"
-              ]
-            },
-            {
-              "ora": "21:30",
-              "nome": "The Swing Home",
-              "luogo": "Daste, Bergamo",
-              "sede": "Daste",
-              "comune": "Bergamo",
-              "zona": "Centro",
-              "categoria": "altro",
-              "prezzo": {
-                "tipo": "fisso",
-                "valore": 15
-              },
-              "fonte": "https://www.instagram.com/p/DgKhOb7CJcl/",
-              "keyword": [
-                "rock"
-              ]
-            },
-            {
-              "ora": "21:30",
-              "nome": "Karaoke night",
-              "luogo": "Eleven 11, Bonate Sotto",
-              "sede": "Eleven 11",
-              "comune": "Bonate Sotto",
-              "zona": "Isola",
-              "categoria": "aperitivo",
-              "prezzo": {
-                "tipo": "gratis"
-              },
-              "fonte": "https://www.instagram.com/p/DgKhOb7CJcl/",
-              "keyword": [
-                "karaoke"
-              ]
-            },
-            {
-              "ora": "21:30",
-              "nome": "Ladies of Jazz",
-              "luogo": "Trattoria Pascoletto, Mozzo",
-              "sede": "Trattoria Pascoletto",
-              "comune": "Mozzo",
-              "zona": "Centro",
-              "categoria": "live",
-              "prezzo": {
-                "tipo": "nd"
-              },
-              "fonte": "https://www.eventi.bergamo.it/evento/%f0%9f%8e%b8-ladies-of-jazz-in-concerto-trattoria-pascoletto-mozzo-2/",
-              "keyword": [
-                "jazz"
-              ]
-            },
-            {
-              "ora": "21:30",
-              "nome": "Dream Up",
-              "luogo": "Dream Cafe, Seriate",
-              "sede": "Dream Cafe",
-              "comune": "Seriate",
-              "zona": "Centro",
-              "categoria": "dj",
-              "prezzo": {
-                "tipo": "gratis"
-              },
-              "fonte": "https://www.instagram.com/p/DgKhOb7CJcl/",
-              "keyword": [
-                "dj set"
-              ]
-            },
-            {
-              "ora": "21:30",
-              "nome": "Preset by Vibe - Logic",
-              "luogo": "Vibe Club, Treviolo",
-              "sede": "Vibe Club",
-              "comune": "Treviolo",
-              "zona": "Centro",
-              "categoria": "dj",
-              "prezzo": {
-                "tipo": "nd"
-              },
-              "fonte": "https://www.instagram.com/p/DgDT_qojmfr/",
-              "keyword": [
-                "pre serata"
-              ]
-            },
-            {
-              "ora": "22:00",
-              "nome": "Night of Eagles",
-              "luogo": "Majorelle Lounge, Bergamo",
-              "sede": "Majorelle Lounge",
-              "comune": "Bergamo",
-              "zona": "Centro",
-              "categoria": "dj",
-              "prezzo": {
-                "tipo": "gratis"
-              },
-              "fonte": "https://www.instagram.com/reel/DgGQAelsrT-/",
-              "keyword": [
-                "musica albanese"
-              ]
-            },
-            {
-              "ora": "22:00",
-              "nome": "Side A",
-              "luogo": "In Croissanteria Lab, Carobbio degli Angeli",
-              "sede": "In Croissanteria Lab",
-              "comune": "Carobbio degli Angeli",
-              "zona": "Bassa",
-              "categoria": "dj",
-              "prezzo": {
-                "tipo": "gratis"
-              },
-              "fonte": "https://www.instagram.com/p/DgKhOb7CJcl/"
-            },
-            {
-              "ora": "22:00",
-              "nome": "Latin Night",
-              "luogo": "Decibel Club, Chignolo d'Isola",
-              "sede": "Decibel Club",
-              "comune": "Chignolo d'Isola",
-              "zona": "Isola",
-              "categoria": "dj",
-              "prezzo": {
-                "tipo": "fisso",
-                "valore": 13
-              },
-              "fonte": "https://www.instagram.com/p/DgGhr_6jxOE/",
-              "keyword": [
-                "latino"
-              ]
-            },
-            {
-              "ora": "22:00",
-              "nome": "Yuppi Band e Dj Set",
-              "luogo": "Keller Factory, Curno",
-              "sede": "Keller Factory",
-              "comune": "Curno",
-              "zona": "Centro",
-              "categoria": "live",
-              "prezzo": {
-                "tipo": "gratis"
-              },
-              "fonte": "https://www.instagram.com/p/DgKhOb7CJcl/",
-              "keyword": [
-                "tributo",
-                "dj set"
-              ]
-            },
-            {
-              "ora": "22:00",
-              "nome": "Smart Pong",
-              "luogo": "Smart24, Nembro",
-              "sede": "Smart24",
-              "comune": "Nembro",
-              "zona": "Valli",
-              "categoria": "torneo",
-              "prezzo": {
-                "tipo": "gratis"
-              },
-              "fonte": "https://www.instagram.com/p/DgKhOb7CJcl/"
-            },
-            {
-              "ora": "22:00",
-              "nome": "Parasson",
-              "luogo": "JClub, Ponte San Pietro",
-              "sede": "JClub",
-              "comune": "Ponte San Pietro",
-              "zona": "Isola",
-              "categoria": "dj",
-              "prezzo": {
-                "tipo": "fisso",
-                "valore": 15
-              },
-              "fonte": "https://www.instagram.com/p/DgKhOb7CJcl/"
-            },
-            {
-              "ora": "22:00",
-              "nome": "Over Time",
-              "luogo": "Bar San Marco, Sarnico",
-              "sede": "Bar San Marco",
-              "comune": "Sarnico",
-              "zona": "Valli",
-              "categoria": "dj",
-              "prezzo": {
-                "tipo": "gratis"
-              },
-              "fonte": "https://www.instagram.com/p/DgIdmEfq6Ui/",
-              "keyword": [
-                "dj set"
-              ]
-            },
-            {
-              "ora": "22:00",
-              "nome": "Tributo Ligabue, LigaStory",
-              "luogo": "Fabbrica in Pedavena, Treviglio",
-              "sede": "Fabbrica in Pedavena",
-              "comune": "Treviglio",
-              "zona": "Bassa",
-              "categoria": "live",
-              "prezzo": {
-                "tipo": "nd"
-              },
-              "fonte": "https://www.eventi.bergamo.it/evento/%f0%9f%8e%b8-tributo-ligabue-ligastory-fabbrica-pedavena-treviglio-3/",
-              "keyword": [
-                "tributo",
-                "ligabue"
-              ]
-            },
-            {
-              "ora": "22:00",
-              "nome": "Ritmo Latino School Party",
-              "luogo": "Amadeus, Urgnano",
-              "sede": "Amadeus",
-              "comune": "Urgnano",
-              "zona": "Bassa",
-              "categoria": "dj",
-              "prezzo": {
-                "tipo": "fisso",
-                "valore": 13
-              },
-              "fonte": "https://www.instagram.com/p/DgH-BkzAMH8/",
-              "keyword": [
-                "latino",
-                "school party"
-              ]
-            },
-            {
-              "ora": "22:00",
-              "nome": "Tonda Bonita",
-              "luogo": "Caffetteria Nuova Rotonda, Urgnano",
-              "sede": "Caffetteria Nuova Rotonda",
-              "comune": "Urgnano",
-              "zona": "Bassa",
-              "categoria": "dj",
-              "prezzo": {
-                "tipo": "gratis"
-              },
-              "fonte": "https://www.instagram.com/p/DgKhOb7CJcl/",
-              "keyword": [
-                "dj set"
-              ]
-            },
-            {
-              "ora": "22:30",
-              "nome": "Kontrol",
-              "luogo": "Balzer, Bergamo",
-              "sede": "Balzer",
-              "comune": "Bergamo",
-              "zona": "Centro",
-              "categoria": "dj",
-              "prezzo": {
-                "tipo": "gratis"
-              },
-              "fonte": "https://www.instagram.com/p/DgKhOb7CJcl/",
-              "keyword": [
-                "house"
-              ]
-            },
-            {
-              "ora": "22:30",
-              "nome": "BAIA - DJ set",
-              "luogo": "Baia, Brignano Gera d'Adda",
-              "sede": "Baia",
-              "comune": "Brignano Gera d'Adda",
-              "zona": "Bassa",
-              "categoria": "dj",
-              "prezzo": {
-                "tipo": "gratis"
-              },
-              "fonte": "https://www.instagram.com/p/DgF4zOCjLge/",
-              "keyword": [
-                "dj set"
-              ]
-            },
-            {
-              "ora": "22:30",
-              "nome": "Sabato alla Cascina: cena, musica e ballo",
-              "luogo": "Cascina del Sole, Carobbio degli Angeli",
-              "sede": "Cascina del Sole",
-              "comune": "Carobbio degli Angeli",
-              "zona": "Bassa",
-              "categoria": "cena",
-              "prezzo": {
-                "tipo": "gratis"
-              },
-              "fonte": "https://www.instagram.com/p/Dfm2odpG2Ux/",
-              "keyword": [
-                "musica",
-                "ballo"
-              ]
-            },
-            {
-              "ora": "22:30",
-              "nome": "Afrostation",
-              "luogo": "Al Campe, Isola di Fondra",
-              "sede": "Al Campe",
-              "comune": "Isola di Fondra",
-              "zona": "Valli",
-              "categoria": "danza",
-              "prezzo": {
-                "tipo": "gratis"
-              },
-              "fonte": "https://www.instagram.com/p/DgKhOb7CJcl/",
-              "keyword": [
-                "afro"
-              ]
-            },
-            {
-              "ora": "22:30",
-              "nome": "DJ set di Kino DJ",
-              "luogo": "Jam Live Studio, Nembro",
-              "sede": "Jam Live Studio",
-              "comune": "Nembro",
-              "zona": "Valli",
-              "categoria": "dj",
-              "prezzo": {
-                "tipo": "gratis"
-              },
-              "fonte": "https://www.instagram.com/p/DfHR80kiHf4/",
-              "keyword": [
-                "dj set"
-              ]
-            },
-            {
-              "ora": "22:30",
-              "nome": "Boomer 90/2000 Party - Il Super Show",
-              "luogo": "Discoteca Queen, Seriate",
-              "sede": "Discoteca Queen",
-              "comune": "Seriate",
-              "zona": "Centro",
-              "categoria": "dj",
-              "prezzo": {
-                "tipo": "nd"
-              },
-              "fonte": "https://www.instagram.com/reel/DgDTN_5tMpz/",
-              "keyword": [
-                "anni 90",
-                "anni 2000",
-                "show"
-              ]
-            },
-            {
-              "ora": "23:00",
-              "nome": "Groove Code",
-              "luogo": "Movida The Club, Chiuduno",
-              "sede": "Movida The Club",
-              "comune": "Chiuduno",
-              "zona": "Bassa",
-              "categoria": "dj",
-              "prezzo": {
-                "tipo": "gratis"
-              },
-              "fonte": "https://www.instagram.com/p/DgKhOb7CJcl/",
-              "keyword": [
-                "house"
-              ]
-            },
-            {
-              "ora": "23:00",
-              "nome": "Urban",
-              "luogo": "Bobadilla, Dalmine",
-              "sede": "Bobadilla",
-              "comune": "Dalmine",
-              "zona": "Bassa",
-              "categoria": "dj",
-              "prezzo": {
-                "tipo": "nd"
-              },
-              "fonte": "https://www.instagram.com/p/DgKhOb7CJcl/",
-              "keyword": [
-                "trap"
-              ]
-            },
-            {
-              "ora": "23:00",
-              "nome": "Sabado Latino",
-              "luogo": "Ritrovo Brasil, Ponte San Pietro",
-              "sede": "Ritrovo Brasil",
-              "comune": "Ponte San Pietro",
-              "zona": "Isola",
-              "categoria": "danza",
-              "prezzo": {
-                "tipo": "nd"
-              },
-              "fonte": "https://www.instagram.com/p/DgKhOb7CJcl/",
-              "keyword": [
-                "latino"
-              ]
-            },
-            {
-              "ora": "23:00",
-              "nome": "Cocorita",
-              "luogo": "Coco Clubbing, Rogno",
-              "sede": "Coco Clubbing",
-              "comune": "Rogno",
-              "zona": "Valli",
-              "categoria": "danza",
-              "prezzo": {
-                "tipo": "fisso",
-                "valore": 12
-              },
-              "fonte": "https://www.instagram.com/p/DgKhOb7CJcl/",
-              "keyword": [
-                "latino",
-                "trap"
-              ]
-            },
-            {
-              "ora": "23:30",
-              "nome": "Face2face",
-              "luogo": "Setai Club, Orio al Serio",
-              "sede": "Setai Club",
-              "comune": "Orio al Serio",
-              "zona": "Centro",
-              "categoria": "dj",
-              "prezzo": {
-                "tipo": "nd"
-              },
-              "fonte": "https://www.instagram.com/p/DgKhOb7CJcl/"
-            },
-            {
-              "ora": "23:30",
-              "nome": "Gloss",
-              "luogo": "Thanka, Seriate",
-              "sede": "Thanka",
-              "comune": "Seriate",
-              "zona": "Centro",
-              "categoria": "dj",
-              "prezzo": {
-                "tipo": "nd"
-              },
-              "fonte": "https://www.instagram.com/p/DgH5QXzhP10/",
-              "keyword": [
-                "nuovo format"
-              ]
-            },
-            {
-              "ora": null,
-              "nome": "Liscio con orchestra",
-              "luogo": "Decibel Club, Chignolo d'Isola",
-              "sede": "Decibel Club",
-              "comune": "Chignolo d'Isola",
-              "zona": "Isola",
-              "categoria": "danza",
-              "prezzo": {
-                "tipo": "fisso",
-                "valore": 13
-              },
-              "fonte": "https://www.instagram.com/p/DgGhr_6jxOE/",
-              "keyword": [
-                "liscio",
-                "orchestra"
-              ]
-            },
-            {
-              "ora": null,
-              "nome": "Pikete",
-              "luogo": "Garota de Ipanema, Curno",
-              "sede": "Garota de Ipanema",
-              "comune": "Curno",
-              "zona": "Centro",
-              "categoria": "dj",
-              "prezzo": {
-                "tipo": "nd"
-              },
-              "fonte": "https://www.instagram.com/p/DgKhOb7CJcl/"
-            },
-            {
-              "ora": null,
-              "nome": "Sabado De Salseros",
-              "luogo": "Khale Music, Curno",
-              "sede": "Khale Music",
-              "comune": "Curno",
-              "zona": "Centro",
-              "categoria": "danza",
-              "prezzo": {
-                "tipo": "gratis"
-              },
-              "fonte": "https://www.instagram.com/p/DgKhOb7CJcl/",
-              "keyword": [
-                "latino"
-              ]
-            },
-            {
-              "ora": null,
-              "nome": "Saturday vibes",
-              "luogo": "Cafeteria, Treviolo",
-              "sede": "Cafeteria",
-              "comune": "Treviolo",
-              "zona": "Centro",
-              "categoria": "altro",
-              "prezzo": {
-                "tipo": "gratis"
-              },
-              "fonte": "https://www.instagram.com/p/DgKhOb7CJcl/"
-            },
-            {
-              "ora": null,
-              "nome": "Bazzooka",
-              "luogo": "Oasi Fiorita, Villongo",
-              "sede": "Oasi Fiorita",
-              "comune": "Villongo",
-              "zona": "Valli",
-              "categoria": "live",
-              "prezzo": {
-                "tipo": "gratis"
-              },
-              "fonte": "https://www.instagram.com/p/DgKhOb7CJcl/",
-              "keyword": [
-                "anni '80"
-              ]
-            }
-          ]
-        },
-        {
-          "data": "2026-11-29",
-          "etichetta": "Domenica 29 novembre",
-          "breve": "Domenica 29",
-          "nota": "Malpaga Winter Night: gratis, 16-21. Ninfea: serve la tessera.",
-          "eventi": [
-            {
-              "ora": "10:00",
-              "nome": "Fiera di Sant'Andrea",
-              "luogo": "Centro paese, Gorlago",
-              "sede": "Centro paese",
-              "comune": "Gorlago",
-              "zona": "Bassa",
-              "categoria": "mercatino",
-              "prezzo": {
-                "tipo": "nd"
-              },
-              "fonte": "https://www.ecodibergamo.it/eventi/eppen/dettaglio/handmade/gorlago/mercatini-di-santandrea_307403/",
-              "keyword": [
-                "bancarelle",
-                "km0"
-              ],
-              "rilevanza": 2
-            },
-            {
-              "ora": "10:30",
-              "nome": "Dixit",
-              "luogo": "Santa Maria Maggiore, Bergamo",
-              "sede": "Santa Maria Maggiore",
-              "comune": "Bergamo",
-              "zona": "Centro",
-              "categoria": "live",
-              "prezzo": {
-                "tipo": "nd"
-              },
-              "fonte": "https://www.instagram.com/p/DfPnKwOEdAG/",
-              "keyword": [
-                "musica sacra",
-                "donizetti"
-              ],
-              "rilevanza": 3
-            },
-            {
-              "ora": "10:30",
-              "nome": "In mezzo ai villaggi d'Europa",
-              "luogo": "Daste, Bergamo",
-              "sede": "Daste",
-              "comune": "Bergamo",
-              "zona": "Centro",
-              "categoria": "live",
-              "prezzo": {
-                "tipo": "nd"
-              },
-              "fonte": "https://www.instagram.com/p/DgK6PCkDO4m/",
-              "keyword": [
-                "musica popolare",
-                "concerto",
-                "incontro"
-              ],
-              "rilevanza": 2
-            },
-            {
-              "ora": "11:00",
-              "nome": "The Donizetti Brunch: Songs III",
-              "luogo": "Teatro Donizetti, Bergamo",
-              "sede": "Teatro Donizetti",
-              "comune": "Bergamo",
-              "zona": "Centro",
-              "categoria": "altro",
-              "prezzo": {
-                "tipo": "da",
-                "valore": 15
-              },
-              "fonte": "https://www.instagram.com/p/DgKhOb7CJcl/",
-              "rilevanza": 3
-            },
-            {
-              "ora": "12:00",
-              "nome": "Pomeriggissimo in Pista",
-              "luogo": "In Croissanteria Lab, Carobbio degli Angeli",
-              "sede": "In Croissanteria Lab",
-              "comune": "Carobbio degli Angeli",
-              "zona": "Bassa",
-              "categoria": "dj",
-              "prezzo": {
-                "tipo": "gratis"
-              },
-              "fonte": "https://www.instagram.com/p/DgFwKawBHT0/",
-              "keyword": [
-                "soft clubbing",
-                "daytime"
-              ],
-              "rilevanza": 2
-            },
-            {
-              "ora": "15:00",
-              "nome": "Liscio con Gianni Cosmai",
-              "luogo": "Amadeus Dancing, Urgnano",
-              "sede": "Amadeus Dancing",
-              "comune": "Urgnano",
-              "zona": "Bassa",
-              "categoria": "danza",
-              "prezzo": {
-                "tipo": "nd"
-              },
-              "fonte": "https://www.eventi.bergamo.it/evento/%f0%9f%95%ba-liscio-con-orchestra-gianni-cosmai-amadeus-urgnano-2/",
-              "keyword": [
-                "liscio",
-                "orchestra"
-              ],
-              "rilevanza": 1
-            },
-            {
-              "ora": "15:30",
-              "nome": "L'esule di Roma",
-              "luogo": "Teatro Donizetti, Bergamo",
-              "sede": "Teatro Donizetti",
-              "comune": "Bergamo",
-              "zona": "Centro",
-              "categoria": "teatro",
-              "prezzo": {
-                "tipo": "da",
-                "valore": 38
-              },
-              "fonte": "https://www.instagram.com/p/DfPnKwOEdAG/",
-              "keyword": [
-                "opera lirica",
-                "donizetti opera"
-              ],
-              "rilevanza": 3
-            },
-            {
-              "ora": "16:00",
-              "nome": "Malpaga Winter Night",
-              "luogo": "Druso, Ranica",
-              "sede": "Druso",
-              "comune": "Ranica",
-              "zona": "Valli",
-              "categoria": "live",
-              "prezzo": {
-                "tipo": "gratis"
-              },
-              "fonte": "https://www.instagram.com/p/DgFVpfxAE83/",
-              "keyword": [
-                "cinque band",
-                "food truck"
-              ],
-              "rilevanza": 3
-            },
-            {
-              "ora": "16:30",
-              "nome": "Natalie Clein, violoncello",
-              "luogo": "Aula Magna Università, Bergamo",
-              "sede": "Aula Magna Università",
-              "comune": "Bergamo",
-              "zona": "Centro",
-              "categoria": "live",
-              "prezzo": {
-                "tipo": "nd"
-              },
-              "fonte": "https://www.eventi.bergamo.it/evento/%f0%9f%8e%b8-natalie-clein-in-concerto-aula-magna-universita-bergamo-citta/",
-              "keyword": [
-                "classica",
-                "violoncello"
-              ],
-              "rilevanza": 2
-            },
-            {
-              "ora": "16:30",
-              "nome": "Il Brutto Anatroccolo",
-              "luogo": "Teatro di Loreto, Bergamo",
-              "sede": "Teatro di Loreto",
-              "comune": "Bergamo",
-              "zona": "Centro",
-              "categoria": "famiglia",
-              "prezzo": {
-                "tipo": "fisso",
-                "valore": 7
-              },
-              "fonte": "https://www.eventi.bergamo.it/evento/%f0%9f%8e%aa-il-brutto-anatroccolo-spettacolo-teatro-di-loreto-bergamo-citta/",
-              "keyword": [
-                "teatro ragazzi"
-              ],
-              "rilevanza": 2
-            },
-            {
-              "ora": "18:30",
-              "nome": "Tutti Frutti",
-              "luogo": "Zero Club, Bergamo",
-              "sede": "Zero Club",
-              "comune": "Bergamo",
-              "zona": "Centro",
-              "categoria": "dj",
-              "prezzo": {
-                "tipo": "nd"
-              },
-              "fonte": "https://www.instagram.com/p/Df4--iNCHyO/",
-              "keyword": [
-                "rock'n'roll",
-                "rockabilly",
-                "swing"
-              ],
-              "rilevanza": 2
-            },
-            {
-              "ora": "19:30",
-              "nome": "Aperitivo con lab di macramè",
-              "luogo": "Daste, Bergamo",
-              "sede": "Daste",
-              "comune": "Bergamo",
-              "zona": "Centro",
-              "categoria": "laboratorio",
-              "prezzo": {
-                "tipo": "fisso",
-                "valore": 31
-              },
-              "fonte": "https://www.instagram.com/p/DgDNPFnsuSc/",
-              "keyword": [
-                "macramè",
-                "decorazioni natalizie",
-                "aperitivo"
-              ],
-              "rilevanza": 2
-            },
-            {
-              "ora": "21:00",
-              "nome": "Meri Lu Jacket live",
-              "luogo": "Ninfea Social Club, Sorisole",
-              "sede": "Ninfea Social Club",
-              "comune": "Sorisole",
-              "zona": "Centro",
-              "categoria": "live",
-              "prezzo": {
-                "tipo": "nd"
-              },
-              "fonte": "https://www.instagram.com/p/Dfm6T3SK1g_/",
-              "keyword": [
-                "blues rock",
-                "cantautrice"
-              ],
-              "rilevanza": 2
-            },
-            {
-              "ora": "21:30",
-              "nome": "Bachata Sensual",
-              "luogo": "Decibel Club, Chignolo d'Isola",
-              "sede": "Decibel Club",
-              "comune": "Chignolo d'Isola",
-              "zona": "Isola",
-              "categoria": "dj",
-              "prezzo": {
-                "tipo": "fisso",
-                "valore": 10
-              },
-              "fonte": "https://www.instagram.com/p/DgGgQHvF_Zu/",
-              "keyword": [
-                "bachata"
-              ],
-              "rilevanza": 1
-            }
-          ],
-          "altri": [
-            {
-              "ora": "09:00",
-              "nome": "Mercatino dell'antiquariato",
-              "luogo": "Viale Papa Giovanni XXIII, San Pellegrino Terme",
-              "sede": "Viale Papa Giovanni XXIII",
-              "comune": "San Pellegrino Terme",
-              "zona": "Valli",
-              "categoria": "mercatino",
-              "prezzo": {
-                "tipo": "nd"
-              },
-              "fonte": "https://www.eventi.bergamo.it/evento/%f0%9f%9b%8d%ef%b8%8f-mercatino-antiquariato-viale-papa-giovanni-san-pellegrino-terme-17/",
-              "keyword": [
-                "antiquariato"
-              ]
-            },
-            {
-              "ora": "09:00",
-              "nome": "Torneo Dilettanti",
-              "luogo": "Crazy Padel, Treviolo",
-              "sede": "Crazy Padel",
-              "comune": "Treviolo",
-              "zona": "Centro",
-              "categoria": "torneo",
-              "prezzo": {
-                "tipo": "fisso",
-                "valore": 25
-              },
-              "fonte": "https://www.instagram.com/p/DgA7swVCP8L/",
-              "keyword": [
-                "padel",
-                "dilettanti"
-              ]
-            },
-            {
-              "ora": "10:00",
-              "nome": "Oriente Day",
-              "luogo": "Spazio Fase, Alzano Lombardo",
-              "sede": "Spazio Fase",
-              "comune": "Alzano Lombardo",
-              "zona": "Valli",
-              "categoria": "mostra",
-              "prezzo": {
-                "tipo": "da",
-                "valore": 7
-              },
-              "fonte": "https://www.instagram.com/p/DfUYTyAjT8t/",
-              "keyword": [
-                "artigianato",
-                "benessere",
-                "street food"
-              ]
-            },
-            {
-              "ora": "10:00",
-              "nome": "La Casa di Babbo Natale",
-              "luogo": "Agriturismo Sadira, Calusco d'Adda",
-              "sede": "Agriturismo Sadira",
-              "comune": "Calusco d'Adda",
-              "zona": "Isola",
-              "categoria": "famiglia",
-              "prezzo": {
-                "tipo": "nd"
-              },
-              "fonte": "https://www.instagram.com/p/DfuF1IZEVqX/",
-              "keyword": [
-                "natale",
-                "bambini",
-                "babbo natale"
-              ]
-            },
-            {
-              "ora": "10:00",
-              "nome": "Mercatini di Natale",
-              "luogo": "Lungolago Garibaldi, Sarnico",
-              "sede": "Lungolago Garibaldi",
-              "comune": "Sarnico",
-              "zona": "Valli",
-              "categoria": "mercatino",
-              "prezzo": {
-                "tipo": "nd"
-              },
-              "fonte": "https://www.ecodibergamo.it/eventi/eppen/dettaglio/incontri/sarnico/mercatini-di-natale-a-sarnico_306963/",
-              "keyword": [
-                "natale",
-                "lago"
-              ]
-            },
-            {
-              "ora": "10:00",
-              "nome": "Mercatino di Natale",
-              "luogo": "Centro paese, Selvino",
-              "sede": "Centro paese",
-              "comune": "Selvino",
-              "zona": "Valli",
-              "categoria": "mercatino",
-              "prezzo": {
-                "tipo": "nd"
-              },
-              "fonte": "https://www.eventi.bergamo.it/evento/%f0%9f%9b%8d%ef%b8%8f-mercatino-di-natale-centro-paese-selvino-18/",
-              "keyword": [
-                "natale"
-              ]
-            },
-            {
-              "ora": "10:45",
-              "nome": "Ratablòtt",
-              "luogo": "Teatro Prova, Albino",
-              "sede": "Teatro Prova",
-              "comune": "Albino",
-              "zona": "Valli",
-              "categoria": "altro",
-              "prezzo": {
-                "tipo": "fisso",
-                "valore": 7
-              },
-              "fonte": "https://www.instagram.com/p/DgKhOb7CJcl/"
-            },
-            {
-              "ora": "11:00",
-              "nome": "Domenichissima",
-              "luogo": "Bombonera Social Pub, Bergamo",
-              "sede": "Bombonera Social Pub",
-              "comune": "Bergamo",
-              "zona": "Centro",
-              "categoria": "mercatino",
-              "prezzo": {
-                "tipo": "gratis"
-              },
-              "fonte": "https://www.instagram.com/p/DgKhOb7CJcl/"
-            },
-            {
-              "ora": "11:00",
-              "nome": "Visita al Villaggio operaio di Crespi d'Adda",
-              "luogo": "Crespi d'Adda, Capriate San Gervasio",
-              "sede": "Crespi d'Adda",
-              "comune": "Capriate San Gervasio",
-              "zona": "Isola",
-              "categoria": "visita",
-              "prezzo": {
-                "tipo": "fisso",
-                "valore": 8
-              },
-              "fonte": "https://www.ecodibergamo.it/eventi/eppen/dettaglio/visite_guidate/capriate-san-gervasio/scopri-il-villaggio-operaio-di-crespi-dadda_306341/",
-              "keyword": [
-                "unesco"
-              ]
-            },
-            {
-              "ora": "11:00",
-              "nome": "Liberamente Bimbi",
-              "luogo": "Parco Avventura, Torre Boldone",
-              "sede": "Parco Avventura",
-              "comune": "Torre Boldone",
-              "zona": "Centro",
-              "categoria": "famiglia",
-              "prezzo": {
-                "tipo": "gratis"
-              },
-              "fonte": "https://www.ecodibergamo.it/eventi/eppen/dettaglio/bambini/torre-boldone/liberamente-bimbi_307882/",
-              "keyword": [
-                "bambini"
-              ]
-            },
-            {
-              "ora": "12:00",
-              "nome": "Festa VinAnima",
-              "luogo": "Convento dei Neveri, Bariano",
-              "sede": "Convento dei Neveri",
-              "comune": "Bariano",
-              "zona": "Bassa",
-              "categoria": "cena",
-              "prezzo": {
-                "tipo": "fisso",
-                "valore": 35
-              },
-              "fonte": "https://www.eventi.bergamo.it/evento/%f0%9f%a5%b3-festa-vinanima-enogastronomico-convento-dei-neveri-bariano/",
-              "keyword": [
-                "enogastronomia"
-              ]
-            },
-            {
-              "ora": "12:00",
-              "nome": "Pranzo e degustazione di panettoni",
-              "luogo": "Badaboom, via Francesca 20, Verdellino",
-              "sede": "Badaboom, via Francesca 20",
-              "comune": "Verdellino",
-              "zona": "Bassa",
-              "categoria": "cena",
-              "prezzo": {
-                "tipo": "fisso",
-                "valore": 10
-              },
-              "fonte": "https://www.instagram.com/reel/DgJ8HOpihUX/",
-              "keyword": [
-                "panettone",
-                "pranzo",
-                "truccabimbi"
-              ]
-            },
-            {
-              "ora": "12:30",
-              "nome": "Pranzo della domenica",
-              "luogo": "Retrobottega, Curno",
-              "sede": "Retrobottega",
-              "comune": "Curno",
-              "zona": "Centro",
-              "categoria": "cena",
-              "prezzo": {
-                "tipo": "fisso",
-                "valore": 36
-              },
-              "fonte": "https://www.instagram.com/p/Df65MRCDKhT/",
-              "keyword": [
-                "menù bergamasco",
-                "domenica a tavola"
-              ]
-            },
-            {
-              "ora": "14:00",
-              "nome": "Cibi e Cultura Del Territorio",
-              "luogo": "Sapori & Cultura, Zogno",
-              "sede": "Sapori & Cultura",
-              "comune": "Zogno",
-              "zona": "Valli",
-              "categoria": "mercatino",
-              "prezzo": {
-                "tipo": "gratis"
-              },
-              "fonte": "https://www.instagram.com/p/DgKhOb7CJcl/"
-            },
-            {
-              "ora": "15:00",
-              "nome": "Liscio con la Mauri Band",
-              "luogo": "Decibel Club, Chignolo d'Isola",
-              "sede": "Decibel Club",
-              "comune": "Chignolo d'Isola",
-              "zona": "Isola",
-              "categoria": "danza",
-              "prezzo": {
-                "tipo": "nd"
-              },
-              "fonte": "https://www.eventi.bergamo.it/evento/%f0%9f%95%ba-liscio-con-orchestra-mauri-band-discoteca-decibel-chignolo-disola-2/",
-              "keyword": [
-                "liscio",
-                "orchestra"
-              ]
-            },
-            {
-              "ora": "15:00",
-              "nome": "Frozen",
-              "luogo": "Centro Sportivo Vivalavida, Entratico",
-              "sede": "Centro Sportivo Vivalavida",
-              "comune": "Entratico",
-              "zona": "Valli",
-              "categoria": "famiglia",
-              "prezzo": {
-                "tipo": "nd"
-              },
-              "fonte": "https://www.eventi.bergamo.it/evento/%f0%9f%8e%aa-frozen-spettacolo-centro-sportivo-entratico/",
-              "keyword": [
-                "spettacolo bambini"
-              ]
-            },
-            {
-              "ora": "15:00",
-              "nome": "Robin Hood",
-              "luogo": "Sala Multifunzionale, Grassobbio",
-              "sede": "Sala Multifunzionale",
-              "comune": "Grassobbio",
-              "zona": "Centro",
-              "categoria": "famiglia",
-              "prezzo": {
-                "tipo": "nd"
-              },
-              "fonte": "https://www.eventi.bergamo.it/evento/%f0%9f%8e%aa-robin-hood-spettacolo-sala-multifunzionale-grassobbio/",
-              "keyword": [
-                "spettacolo bambini"
-              ]
-            },
-            {
-              "ora": "15:00",
-              "nome": "LEI balla, suona e canta",
-              "luogo": "Ninfea Social Club, Sorisole",
-              "sede": "Ninfea Social Club",
-              "comune": "Sorisole",
-              "zona": "Centro",
-              "categoria": "incontro",
-              "prezzo": {
-                "tipo": "nd"
-              },
-              "fonte": "https://www.instagram.com/p/DgF9XM0n3TH/",
-              "keyword": [
-                "violenza sulle donne",
-                "musica dal vivo"
-              ]
-            },
-            {
-              "ora": "16:00",
-              "nome": "Cappuccetto Rosso",
-              "luogo": "Teatro Nuovo, Treviglio",
-              "sede": "Teatro Nuovo",
-              "comune": "Treviglio",
-              "zona": "Bassa",
-              "categoria": "altro",
-              "prezzo": {
-                "tipo": "fisso",
-                "valore": 7
-              },
-              "fonte": "https://www.instagram.com/p/DgKhOb7CJcl/"
-            },
-            {
-              "ora": "16:15",
-              "nome": "Dalla rampa di lancio: voliamo nello spazio",
-              "luogo": "Parco Astronomico La Torre del Sole, Brembate di Sopra",
-              "sede": "Parco Astronomico La Torre del Sole",
-              "comune": "Brembate di Sopra",
-              "zona": "Isola",
-              "categoria": "famiglia",
-              "prezzo": {
-                "tipo": "fisso",
-                "valore": 15
-              },
-              "fonte": "https://www.ecodibergamo.it/eventi/eppen/dettaglio/scienza/brembate-di-sopra/dalla-rampa-di-lancio-voliamo-nello-spazio-al-planetario_307229/",
-              "keyword": [
-                "planetario"
-              ]
-            },
-            {
-              "ora": "16:30",
-              "nome": "È vietato piangere",
-              "luogo": "Teatro degli Storti, Alzano Lombardo",
-              "sede": "Teatro degli Storti",
-              "comune": "Alzano Lombardo",
-              "zona": "Valli",
-              "categoria": "teatro",
-              "prezzo": {
-                "tipo": "fisso",
-                "valore": 7
-              },
-              "fonte": "https://www.ecodibergamo.it/eventi/eppen/dettaglio/teatro/alzano-lombardo/e-vietato-piangere-domenica-29-novembre-2026_304908/",
-              "keyword": [
-                "commedia"
-              ]
-            },
-            {
-              "ora": "16:30",
-              "nome": "Internet non è un posto per femmine",
-              "luogo": "Ninfea Social Club, Sorisole",
-              "sede": "Ninfea Social Club",
-              "comune": "Sorisole",
-              "zona": "Centro",
-              "categoria": "incontro",
-              "prezzo": {
-                "tipo": "nd"
-              },
-              "fonte": "https://www.instagram.com/p/DgF9XM0n3TH/",
-              "keyword": [
-                "lettura",
-                "confronto"
-              ]
-            },
-            {
-              "ora": "17:00",
-              "nome": "Baci&Abbracci",
-              "luogo": "Caffe' del Colleoni, Bergamo",
-              "sede": "Caffe' del Colleoni",
-              "comune": "Bergamo",
-              "zona": "Centro",
-              "categoria": "altro",
-              "prezzo": {
-                "tipo": "nd"
-              },
-              "fonte": "https://www.instagram.com/p/DgKhOb7CJcl/"
-            },
-            {
-              "ora": "17:00",
-              "nome": "Ti Amo Da Morire",
-              "luogo": "Biblioteca Comunale, Pontida",
-              "sede": "Biblioteca Comunale",
-              "comune": "Pontida",
-              "zona": "Isola",
-              "categoria": "teatro",
-              "prezzo": {
-                "tipo": "gratis"
-              },
-              "fonte": "https://www.instagram.com/p/DgKhOb7CJcl/"
-            },
-            {
-              "ora": "17:30",
-              "nome": "Auto ritratto, laboratorio di pittura",
-              "luogo": "Ninfea Social Club, Sorisole",
-              "sede": "Ninfea Social Club",
-              "comune": "Sorisole",
-              "zona": "Centro",
-              "categoria": "laboratorio",
-              "prezzo": {
-                "tipo": "nd"
-              },
-              "fonte": "https://www.instagram.com/p/DgF9XM0n3TH/",
-              "keyword": [
-                "pittura"
-              ]
-            },
-            {
-              "ora": "17:30",
-              "nome": "DJ set Giulia Santori",
-              "luogo": "Ninfea Social Club, Sorisole",
-              "sede": "Ninfea Social Club",
-              "comune": "Sorisole",
-              "zona": "Centro",
-              "categoria": "dj",
-              "prezzo": {
-                "tipo": "nd"
-              },
-              "fonte": "https://www.instagram.com/p/DgF9XM0n3TH/"
-            },
-            {
-              "ora": "18:30",
-              "nome": "Gli attimi, non i giorni",
-              "luogo": "NXT Bergamo, Bergamo",
-              "sede": "NXT Bergamo",
-              "comune": "Bergamo",
-              "zona": "Centro",
-              "categoria": "incontro",
-              "prezzo": {
-                "tipo": "nd"
-              },
-              "fonte": "https://www.instagram.com/p/Dfmd9AgtYkN/",
-              "keyword": [
-                "reading",
-                "montagna",
-                "musica"
-              ]
-            },
-            {
-              "ora": "18:30",
-              "nome": "Ballo emozionale",
-              "luogo": "Ninfea Social Club, Sorisole",
-              "sede": "Ninfea Social Club",
-              "comune": "Sorisole",
-              "zona": "Centro",
-              "categoria": "danza",
-              "prezzo": {
-                "tipo": "nd"
-              },
-              "fonte": "https://www.instagram.com/p/DgF9XM0n3TH/",
-              "keyword": [
-                "ichnos didymos"
-              ]
-            },
-            {
-              "ora": "18:30",
-              "nome": "Vino naturale e Krapfen",
-              "luogo": "Ninfea Social Club, Sorisole",
-              "sede": "Ninfea Social Club",
-              "comune": "Sorisole",
-              "zona": "Centro",
-              "categoria": "aperitivo",
-              "prezzo": {
-                "tipo": "nd"
-              },
-              "fonte": "https://www.instagram.com/p/DgF9XM0n3TH/",
-              "keyword": [
-                "vino naturale",
-                "krapfen"
-              ]
-            },
-            {
-              "ora": "18:30",
-              "nome": "l'Aperitif by Earth",
-              "luogo": "Cafeteria, Treviolo",
-              "sede": "Cafeteria",
-              "comune": "Treviolo",
-              "zona": "Centro",
-              "categoria": "aperitivo",
-              "prezzo": {
-                "tipo": "gratis"
-              },
-              "fonte": "https://www.instagram.com/p/DgKhOb7CJcl/"
-            },
-            {
-              "ora": "19:00",
-              "nome": "Serata Latina",
-              "luogo": "Dieci10, Bergamo",
-              "sede": "Dieci10",
-              "comune": "Bergamo",
-              "zona": "Centro",
-              "categoria": "danza",
-              "prezzo": {
-                "tipo": "nd"
-              },
-              "fonte": "https://www.instagram.com/p/DgKhOb7CJcl/",
-              "keyword": [
-                "latino"
-              ]
-            },
-            {
-              "ora": "19:30",
-              "nome": "Karaoke e Latin Night",
-              "luogo": "Cascina del Sole, Carobbio degli Angeli",
-              "sede": "Cascina del Sole",
-              "comune": "Carobbio degli Angeli",
-              "zona": "Bassa",
-              "categoria": "dj",
-              "prezzo": {
-                "tipo": "gratis"
-              },
-              "fonte": "https://www.instagram.com/p/Df5ghfjxckF/",
-              "keyword": [
-                "karaoke",
-                "salsa",
-                "bachata"
-              ]
-            },
-            {
-              "ora": "19:30",
-              "nome": "Festa di Sant'Andrea",
-              "luogo": "Sede Alpini, Gorlago",
-              "sede": "Sede Alpini",
-              "comune": "Gorlago",
-              "zona": "Bassa",
-              "categoria": "sagra",
-              "prezzo": {
-                "tipo": "nd"
-              },
-              "fonte": "https://www.eventi.bergamo.it/evento/%f0%9f%a5%b3-sagra-di-santandrea-sede-alpini-gorlago-4/",
-              "keyword": [
-                "alpini",
-                "tradizione"
-              ]
-            },
-            {
-              "ora": "19:30",
-              "nome": "Columbia, tributo Oasis",
-              "luogo": "Revel, Treviglio",
-              "sede": "Revel",
-              "comune": "Treviglio",
-              "zona": "Bassa",
-              "categoria": "live",
-              "prezzo": {
-                "tipo": "nd"
-              },
-              "fonte": "https://www.bergamonews.it/evento/al-revel-tributo-agli-oasis/",
-              "keyword": [
-                "tributo",
-                "oasis"
-              ]
-            },
-            {
-              "ora": "20:00",
-              "nome": "Zola, Taleggio e bollito",
-              "luogo": "Nxt, Bergamo",
-              "sede": "Nxt",
-              "comune": "Bergamo",
-              "zona": "Centro",
-              "categoria": "sagra",
-              "prezzo": {
-                "tipo": "gratis"
-              },
-              "fonte": "https://www.instagram.com/p/DgKhOb7CJcl/"
-            },
-            {
-              "ora": "20:00",
-              "nome": "San-Day",
-              "luogo": "Bar San Marco, Sarnico",
-              "sede": "Bar San Marco",
-              "comune": "Sarnico",
-              "zona": "Valli",
-              "categoria": "dj",
-              "prezzo": {
-                "tipo": "nd"
-              },
-              "fonte": "https://www.instagram.com/p/DgLGyUlNSwz/",
-              "keyword": [
-                "dj set",
-                "domenica"
-              ]
-            },
-            {
-              "ora": "20:30",
-              "nome": "The swing home",
-              "luogo": "Zero Club, Bergamo",
-              "sede": "Zero Club",
-              "comune": "Bergamo",
-              "zona": "Centro",
-              "categoria": "aperitivo",
-              "prezzo": {
-                "tipo": "gratis"
-              },
-              "fonte": "https://www.instagram.com/p/DgKhOb7CJcl/"
-            },
-            {
-              "ora": "21:00",
-              "nome": "Top Events, ginnastica ritmica",
-              "luogo": "ChorusLife Arena, Bergamo",
-              "sede": "ChorusLife Arena",
-              "comune": "Bergamo",
-              "zona": "Centro",
-              "categoria": "sport",
-              "prezzo": {
-                "tipo": "nd"
-              },
-              "fonte": "https://www.bergamonews.it/evento/le-stelle-della-ritmica-italiana-incantano-la-choruslife-arena/",
-              "keyword": [
-                "ginnastica ritmica",
-                "serie a"
-              ]
-            },
-            {
-              "ora": "21:00",
-              "nome": "Karaoke",
-              "luogo": "Eleven 11, Bonate Sotto",
-              "sede": "Eleven 11",
-              "comune": "Bonate Sotto",
-              "zona": "Isola",
-              "categoria": "aperitivo",
-              "prezzo": {
-                "tipo": "gratis"
-              },
-              "fonte": "https://www.instagram.com/p/DgKhOb7CJcl/",
-              "keyword": [
-                "karaoke"
-              ]
-            },
-            {
-              "ora": "21:30",
-              "nome": "Latino 360°",
-              "luogo": "Decibel Club, Chignolo d'Isola",
-              "sede": "Decibel Club",
-              "comune": "Chignolo d'Isola",
-              "zona": "Isola",
-              "categoria": "dj",
-              "prezzo": {
-                "tipo": "nd"
-              },
-              "fonte": "https://www.instagram.com/p/DgGgQHvF_Zu/",
-              "keyword": [
-                "latino"
-              ]
-            },
-            {
-              "ora": "21:30",
-              "nome": "Apericena Latino",
-              "luogo": "Batik Food & Drink, Orio al Serio",
-              "sede": "Batik Food & Drink",
-              "comune": "Orio al Serio",
-              "zona": "Centro",
-              "categoria": "aperitivo",
-              "prezzo": {
-                "tipo": "fisso",
-                "valore": 18
-              },
-              "fonte": "https://www.instagram.com/p/DgHye0HoGwb/",
-              "keyword": [
-                "latino",
-                "apericena"
-              ]
-            },
-            {
-              "ora": "22:30",
-              "nome": "NO FILTER! DJ set di DJ Potto",
-              "luogo": "Jam Live Studio, Nembro",
-              "sede": "Jam Live Studio",
-              "comune": "Nembro",
-              "zona": "Valli",
-              "categoria": "dj",
-              "prezzo": {
-                "tipo": "gratis"
-              },
-              "fonte": "https://www.instagram.com/p/DfHR80kiHf4/",
-              "keyword": [
-                "dj set"
-              ]
-            },
-            {
-              "ora": "23:00",
-              "nome": "Aperitivo Martini",
-              "luogo": "Bobadilla, Dalmine",
-              "sede": "Bobadilla",
-              "comune": "Dalmine",
-              "zona": "Bassa",
-              "categoria": "aperitivo",
-              "prezzo": {
-                "tipo": "nd"
-              },
-              "fonte": "https://www.instagram.com/p/DgKhOb7CJcl/",
-              "keyword": [
-                "buffet"
-              ]
-            },
-            {
-              "ora": null,
-              "nome": "Le vie del riso Carnaroli",
-              "luogo": "Frontemura, Bergamo",
-              "sede": "Frontemura",
-              "comune": "Bergamo",
-              "zona": "Centro",
-              "categoria": "cena",
-              "prezzo": {
-                "tipo": "nd"
-              },
-              "fonte": "https://www.instagram.com/p/DgFruwOjsHt/",
-              "keyword": [
-                "riso carnaroli",
-                "vino bio"
-              ]
-            },
-            {
-              "ora": null,
-              "nome": "Karaoke con Paolo Winner",
-              "luogo": "Ranch Cascina del Sole, Carobbio degli Angeli",
-              "sede": "Ranch Cascina del Sole",
-              "comune": "Carobbio degli Angeli",
-              "zona": "Bassa",
-              "categoria": "aperitivo",
-              "prezzo": {
-                "tipo": "nd"
-              },
-              "fonte": "https://www.instagram.com/p/DgLUqUDR0w4/",
-              "keyword": [
-                "karaoke"
-              ]
-            },
-            {
-              "ora": null,
-              "nome": "Pomeriggissimo cinepanettone",
-              "luogo": "In Croissanteria Lab, Carobbio degli Angeli",
-              "sede": "In Croissanteria Lab",
-              "comune": "Carobbio degli Angeli",
-              "zona": "Bassa",
-              "categoria": "dj",
-              "prezzo": {
-                "tipo": "nd"
-              },
-              "fonte": "https://www.instagram.com/reel/Dfz0be4xIGA/",
-              "keyword": [
-                "brunch",
-                "soft clubbing"
-              ]
-            }
-          ]
-        }
-      ],
-      "sempre_aperte": [
-        {
-          "nome": "Bergamo On Ice & Star Garden",
-          "luogo": "NXT Station, Bergamo",
-          "quando": "ven → dom",
-          "categoria": "altro"
-        },
-        {
-          "nome": "Mercatino Villaggio di Natale",
-          "luogo": "Piazzale Alpini, Bergamo",
-          "quando": "ven → dom · dalle 9:30",
-          "categoria": "mercatino"
-        },
-        {
-          "nome": "Zola, Taleggio, Bollito",
-          "luogo": "NXT, Bergamo",
-          "quando": "ven → dom · dalle 20:00",
-          "categoria": "sagra"
-        },
-        {
-          "nome": "Festa di Sant'Andrea",
-          "luogo": "Sede Alpini, Gorlago",
-          "quando": "ven → dom · dalle 19:30",
-          "categoria": "sagra"
-        },
-        {
-          "nome": "Val del Riso Fest",
-          "luogo": "Area Feste, Gorno",
-          "quando": "ven → sab · dalle 17:00",
-          "categoria": "sagra"
-        }
-      ],
-      "categorie": [
-        {
-          "chiave": "dj",
-          "etichetta": "Dj set / party",
-          "icona": "🎧"
-        },
-        {
-          "chiave": "incontro",
-          "etichetta": "Incontri e libri",
-          "icona": "📚"
-        },
-        {
-          "chiave": "teatro",
-          "etichetta": "Teatro e spettacoli",
-          "icona": "🎭"
-        },
-        {
-          "chiave": "live",
-          "etichetta": "Concerti e live",
-          "icona": "🎸"
-        },
-        {
-          "chiave": "mostra",
-          "etichetta": "Mostre e arte",
-          "icona": "🖼️"
-        },
-        {
-          "chiave": "mercatino",
-          "etichetta": "Mercatini",
-          "icona": "🛍️"
-        },
-        {
-          "chiave": "sport",
-          "etichetta": "Sport e outdoor",
-          "icona": "🥾"
-        },
-        {
-          "chiave": "famiglia",
-          "etichetta": "Con i bambini",
-          "icona": "🧸"
-        },
-        {
-          "chiave": "altro",
-          "etichetta": "Altro",
-          "icona": "✨"
-        },
-        {
-          "chiave": "danza",
-          "etichetta": "Danza",
-          "icona": "💃"
-        },
-        {
-          "chiave": "laboratorio",
-          "etichetta": "Laboratori",
-          "icona": "🛠️"
-        },
-        {
-          "chiave": "sagra",
-          "etichetta": "Sagre e feste",
-          "icona": "🎉"
-        }
-      ],
-      "categorie_tutte": [
-        {
-          "chiave": "dj",
-          "etichetta": "Dj set / party",
-          "icona": "🎧"
-        },
-        {
-          "chiave": "incontro",
-          "etichetta": "Incontri e libri",
-          "icona": "📚"
-        },
-        {
-          "chiave": "teatro",
-          "etichetta": "Teatro e spettacoli",
-          "icona": "🎭"
-        },
-        {
-          "chiave": "live",
-          "etichetta": "Concerti e live",
-          "icona": "🎸"
-        },
-        {
-          "chiave": "mercatino",
-          "etichetta": "Mercatini",
-          "icona": "🛍️"
-        },
-        {
-          "chiave": "altro",
-          "etichetta": "Altro",
-          "icona": "✨"
-        },
-        {
-          "chiave": "sagra",
-          "etichetta": "Sagre e feste",
-          "icona": "🎉"
         },
         {
           "chiave": "cena",
@@ -4972,19 +963,14 @@
           "icona": "🍷"
         },
         {
-          "chiave": "aperitivo",
-          "etichetta": "Aperitivi e serate",
-          "icona": "🍹"
+          "chiave": "live",
+          "etichetta": "Concerti e live",
+          "icona": "🎸"
         },
         {
-          "chiave": "danza",
-          "etichetta": "Danza",
-          "icona": "💃"
-        },
-        {
-          "chiave": "sport",
-          "etichetta": "Sport e outdoor",
-          "icona": "🥾"
+          "chiave": "sagra",
+          "etichetta": "Sagre e feste",
+          "icona": "🎉"
         },
         {
           "chiave": "mostra",
@@ -4992,27 +978,11 @@
           "icona": "🖼️"
         },
         {
-          "chiave": "famiglia",
-          "etichetta": "Con i bambini",
-          "icona": "🧸"
-        },
-        {
-          "chiave": "torneo",
-          "etichetta": "Giochi e tornei",
-          "icona": "🎲"
-        },
-        {
           "chiave": "laboratorio",
           "etichetta": "Laboratori",
           "icona": "🛠️"
-        },
-        {
-          "chiave": "visita",
-          "etichetta": "Visite guidate",
-          "icona": "🏛️"
         }
-      ],
-      "permalink": "https://www.instagram.com/p/DgNLbjcjoPQ/"
+      ]
     }
   ],
   "cinema": [
