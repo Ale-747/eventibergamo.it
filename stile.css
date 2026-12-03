@@ -1054,3 +1054,7 @@ details.cine { background: var(--carta); }
 .pannello .pill small { font-weight: 500; color: var(--mut); margin-left: 4px; font-size: 12px; }
 .pannello .pill.sel small { color: var(--on-acc); opacity: .7; }
 .testata .marchio + h1 { margin-top: 22px; }
+
+/* La barra fissa è piena: semitrasparente lasciava vedere la mappa (e le icone) che le scorre sotto. */
+.barra { background: var(--bg); -webkit-backdrop-filter: none; backdrop-filter: none; z-index: 30; }
+.mappa-cornice { isolation: isolate; }
