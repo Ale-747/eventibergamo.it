@@ -1,8 +1,14 @@
-/* Il sito decide da solo cosa mostrare.
-   Il JSON porta l'elenco delle guide ancora utili con le loro date; il confronto
-   con oggi avviene qui, nel browser. Così quando un periodo passa il sito si
-   riallinea da solo, anche se nessuno ha rigenerato niente: una pagina statica
-   che dice il falso è peggio di una pagina che dice "torna venerdì". */
+/* La pagina unica di Eventibergamo (dal 3/12/2026 il sito non è più fatto a guide).
+
+   Legge /dati/corrente.json — le giornate da ieri in avanti, con tutti gli eventi, e
+   il cinema in programma — e decide qui, nel browser, cos'è "oggi": così il sito si
+   riallinea da solo anche se nessuno lo rigenera. Le stesse righe sono già scritte
+   nell'HTML da statico.py (per Google); questo script le riscrive e ci mette sopra
+   filtri, ricerca e mappa.
+
+   Tre porte, un solo script: / (tutto), /oggi/ e /weekend/. Cambia solo il filtro
+   "quando" di partenza, che statico.py scrive in `data-quando` su #app. I filtri
+   finiscono anche nell'indirizzo (?quando=…&zona=…), così una ricerca si condivide. */
 
 const ROMA = "Europe/Rome";
 const $ = (sel) => document.querySelector(sel);
@@ -17,7 +23,11 @@ function esc(s) {
     ({ "&": "&amp;", "<": "&lt;", ">": "&gt;", '"': "&quot;" }[c]));
 }
 
-function nl(s) { return esc(s).replace(/\n/g, "<br>"); }
+/* Per cercare: minuscolo, senza accenti e senza punteggiatura. */
+function norm(s) {
+  return String(s ?? "").normalize("NFD").replace(/[̀-ͯ]/g, "")
+    .toLowerCase().replace(/[^a-z0-9]+/g, " ").trim();
+}
 
 function badgePrezzo(p) {
   const tipo = p?.tipo ?? "nd";
@@ -31,104 +41,146 @@ const GIORNI_IT = ["domenica", "lunedì", "martedì", "mercoledì", "giovedì", 
 const MESI_IT = ["gennaio", "febbraio", "marzo", "aprile", "maggio", "giugno",
                  "luglio", "agosto", "settembre", "ottobre", "novembre", "dicembre"];
 
-function giornoMese(iso) {
-  const [, m, g] = iso.split("-").map(Number);
-  return `${g} ${MESI_IT[m - 1]}`;
-}
-function nomeGiorno(iso) {
+function dataUTC(iso) {
   const [a, m, g] = iso.split("-").map(Number);
-  return GIORNI_IT[new Date(Date.UTC(a, m - 1, g)).getUTCDay()];
+  return new Date(Date.UTC(a, m - 1, g));
+}
+function piuGiorni(iso, n) {
+  const x = dataUTC(iso);
+  x.setUTCDate(x.getUTCDate() + n);
+  return x.toISOString().slice(0, 10);
+}
+function nomeGiorno(iso) { return GIORNI_IT[dataUTC(iso).getUTCDay()]; }
+function giornoMese(iso) {
+  const x = dataUTC(iso);
+  return `${x.getUTCDate()} ${MESI_IT[x.getUTCMonth()]}`;
 }
 /* Lo slug delle pagine giorno, uguale a GIORNI_SLUG di statico.py: se i due
-   divergono, il rimando al secondo livello punta a un 404. */
+   divergono, i titoli dei giorni portano a un 404. */
 const GIORNI_SLUG = ["domenica", "lunedi", "martedi", "mercoledi", "giovedi", "venerdi", "sabato"];
 function urlGiorno(iso) {
-  const [a, m, g] = iso.split("-").map(Number);
-  const s = GIORNI_SLUG[new Date(Date.UTC(a, m - 1, g)).getUTCDay()];
-  return `/${a}/${String(m).padStart(2, "0")}/${String(g).padStart(2, "0")}-${s}/`;
-}
-function etichettaPeriodo(p) {
-  return p.etichetta ?? `${p.da} → ${p.a}`;
+  const [a, m, g] = iso.split("-");
+  return `/${a}/${m}/${g}-${GIORNI_SLUG[dataUTC(iso).getUTCDay()]}/`;
 }
 
-/* ------------------------------------------------------------------ scelta
+/* ------------------------------------------------------------------ quando
 
-   Si tengono le guide non ancora finite, in ordine di data d'inizio, e si apre su
-   quella che COPRE OGGI. Se oggi non è coperto da nessuna — capita nei buchi tra
-   una guida e l'altra — si apre sulla prima che comincia, cioè la più vicina nel
-   futuro, non la più lontana.
+   I filtri di data. "Weekend" è venerdì–domenica di questa settimana (da sabato o
+   domenica, quello in corso); "Stasera" è oggi dalle 17 in poi, più quelli senza
+   ora. Stessi conti di giorni_vetrina() in statico.py. */
 
-   `valide` è ordinata per data d'inizio e le guide finite sono già fuori, quindi
-   una guida in corso (da <= oggi) sta sempre prima di una futura (da > oggi):
-   `valide[0]` è di per sé "quella in corso, altrimenti la prossima". `inCorso`
-   resta esplicito perché serve comunque a etichettare il bottone "Adesso".
+const QUANDO = [
+  ["tutto", "Tutto"], ["oggi", "Oggi"], ["stasera", "Stasera"], ["domani", "Domani"],
+  ["weekend", "Weekend"],
+];
 
-   Le altre guide restano tutte raggiungibili dai bottoni in cima. */
-
-function scegli(guide, oggi) {
-  const valide = [...guide]
-    .filter((g) => g.periodo.a >= oggi)          // finite: fuori
-    .sort((a, b) => a.periodo.da.localeCompare(b.periodo.da));
-  const inCorso = valide.find((g) => g.periodo.da <= oggi && oggi <= g.periodo.a) ?? null;
-  const attiva = inCorso ?? valide[0] ?? null;
-  return { valide, inCorso, attiva };
+function giorniDi(quando, oggi, disponibili) {
+  if (quando === "oggi" || quando === "stasera") return [oggi];
+  if (quando === "domani") return [piuGiorni(oggi, 1)];
+  if (quando === "7") return disponibili.filter((d) => d >= oggi && d <= piuGiorni(oggi, 6));
+  if (quando === "weekend") {
+    const wd = dataUTC(oggi).getUTCDay();           // 0 domenica … 6 sabato
+    const ven = wd === 6 ? piuGiorni(oggi, -1) : wd === 0 ? piuGiorni(oggi, -2) : piuGiorni(oggi, 5 - wd);
+    return [ven, piuGiorni(ven, 1), piuGiorni(ven, 2)].filter((d) => d >= oggi);
+  }
+  if (/^\d{4}-\d\d-\d\d$/.test(quando)) return [quando];
+  return disponibili.filter((d) => d >= oggi);      // "tutto"
 }
 
-/* La settimana di cinema "di adesso", scelta come le guide: quella in corso,
-   altrimenti la prossima. Il cinema sta in una lista sua dentro corrente.json
-   (`dati.cinema`) perché lì l'unità è il film e non la serata — vedi
-   sito/genera.py, compila_cinema(). */
-
-function scegliCinema(settimane, oggi) {
-  return [...(settimane ?? [])]
-    .filter((c) => c.periodo.a >= oggi)
-    .sort((a, b) => a.periodo.da.localeCompare(b.periodo.da))
-    .find((c) => c.periodo.da <= oggi) ?? null;
+/* Le fasce orarie contano l'ora d'inizio. Le 5 del mattino chiudono la notte. */
+const FASCE = [
+  ["mattina", "Mattina", "prima delle 12"],
+  ["pomeriggio", "Pomeriggio", "12–18"],
+  ["sera", "Sera", "18–22"],
+  ["notte", "Notte", "dalle 22"],
+];
+function fasciaDi(ora) {
+  if (!ora) return "";
+  const h = Number(String(ora).slice(0, 2));
+  if (h < 5 || h >= 22) return "notte";
+  if (h < 12) return "mattina";
+  if (h < 18) return "pomeriggio";
+  return "sera";
 }
 
-/* Il ponte verso /cinema/. Stesso markup di rimando_cinema() in statico.py: la
-   home viene ricostruita da qui, e un blocco che esistesse solo nel pre-render
-   sparirebbe appena questa funzione gira. Senza, dalla home non si arriva più
-   alla sezione cinema in nessun modo — il piede qui sotto non ha la trama di
-   link che scrive statico.py. */
+const ZONE = ["Centro", "Bassa", "Valli", "Isola"];
 
-function rimandoCinema(cin) {
-  if (!cin) return "";
-  const nFilm = (cin.film ?? []).length;
-  const nSale = (cin.sale ?? []).length;
-  const comuni = new Set((cin.sale ?? []).map((s) => s.comune).filter(Boolean)).size;
-  return `<a class="rimando" href="/cinema/">
-      <span class="occhiello"><span>Anche al cinema</span></span>
-      <b>${esc(etichettaPeriodo(cin.periodo))}</b>
-      <span class="dettaglio">${nFilm} film in ${nSale} sale di ${comuni} comuni, con orari e prezzi</span>
-      <span class="freccia">Vai alla programmazione &rarr;</span></a>`;
+/* ------------------------------------------------------------------ righe */
+
+function ore(e) {
+  if (!e.ora) return '<div class="ora">—</div>';
+  return `<div class="ora">${esc(e.ora)}${e.ora_fine ? `<small>→ ${esc(e.ora_fine)}</small>` : ""}</div>`;
 }
 
-/* Le keyword di un evento, sotto il luogo. Sono bottoni: un click mostra solo
-   gli eventi con quella parola, un secondo click la toglie. Stessa classe di
-   parole() in statico.py, dove invece sono testo — lì il filtro non c'è. */
-function parole(e) {
-  const kw = e.keyword ?? [];
-  if (!kw.length) return "";
-  return `<div class="kw">${kw.map((k) =>
-    `<button type="button" data-kw="${esc(k)}" aria-pressed="false">${esc(k)}</button>`).join("")}</div>`;
+/* Il nome è un link che copre tutta la riga (stile.css, `.vai::after`): alla fonte
+   dell'evento, o a una ricerca Google quando la fonte è un concorrente
+   (tools/link_eventi.py lo decide, qui arriva già `link`). Le parole chiave
+   restano bottoni sopra il link. Stesso markup di riga_evento() in statico.py. */
+function riga(e, i, icona) {
+  const p = badgePrezzo(e.prezzo);
+  const zona = e.zona ? `<span class="zona">${esc(e.zona)}</span>` : "";
+  const verso = e.link ? `<span class="verso">${e.cerca ? "cerca su Google ↗" : "fonte ↗"}</span>` : "";
+  const nome = e.link
+    ? `<a class="vai" href="${esc(e.link)}" target="_blank" rel="noopener nofollow">${esc(e.nome)}</a>`
+    : esc(e.nome);
+  const kw = e.keyword?.length
+    ? `<div class="kw">${e.keyword.map((k) =>
+        `<button type="button" data-kw="${esc(k)}" aria-pressed="false">${esc(k)}</button>`).join("")}</div>` : "";
+  const testo = norm([e.nome, e.luogo, e.comune, e.zona, ...(e.keyword ?? [])].join(" "));
+  return `<li data-i="${i}" data-cat="${esc(e.categoria)}" data-zona="${esc(e.zona ?? "")}"
+      data-f="${fasciaDi(e.ora)}" data-ora="${esc(e.ora ?? "")}"${e.prezzo?.tipo === "gratis" ? ' data-gratis="1"' : ""}${
+      e.top ? ' data-top="1"' : ""}${e.keyword?.length ? ` data-kw="${esc(e.keyword.join("|"))}"` : ""} data-t="${esc(testo)}">
+      ${ore(e)}
+      <div class="corpo">
+        <div class="nome"><i>${esc(icona)}</i>${nome}${e.top ? '<span class="top">da non perdere</span>' : ""}</div>
+        <div class="dove">${esc(e.luogo ?? "")} ${zona} ${verso}</div>${kw}
+      </div>
+      <div class="${p.cls}">${esc(p.testo)}</div>
+    </li>`;
+}
+
+/* "Al cinema" dentro una giornata: i film di quel giorno, con sale e orari. Ogni
+   orario porta la sua fascia e ogni sala la sua zona: i filtri li leggono. */
+function cinemaDelGiorno(data) {
+  const cin = [...(STATO.dati.cinema ?? [])]
+    .filter((c) => c.periodo.da <= data && data <= c.periodo.a)
+    .sort((a, b) => a.periodo.da.localeCompare(b.periodo.da)).pop();
+  if (!cin) return [];
+  return (cin.film ?? []).map((f) => ({
+    f,
+    sale: (f.sale ?? []).map((v) => ({
+      v, orari: [...new Set((v.spettacoli ?? []).filter((o) => o.data === data && o.ora).map((o) => o.ora))].sort(),
+    })).filter((s) => s.orari.length),
+  })).filter((x) => x.sale.length);
+}
+
+function bloccoCinema(data) {
+  const films = cinemaDelGiorno(data);
+  if (!films.length) return "";
+  const gen = STATO.generi;
+  const voci = films.map(({ f, sale }) => {
+    const g = gen[f.genere] ?? {};
+    const meta = [g.etichetta ?? f.genere, f.durata].filter(Boolean).map(esc).join(" · ");
+    const dove = sale.map(({ v, orari }) =>
+      `<span class="sala-g" data-zona="${esc(v.zona ?? "")}"><a href="/cinema/sala/${esc(v.id)}/">${esc(v.nome)}</a>${
+        v.comune ? ` <span class="comune">${esc(v.comune)}</span>` : ""} ${orari.map((o) =>
+        `<b data-f="${fasciaDi(o)}">${esc(o)}</b>`).join(" ")}</span>`).join("");
+    return `<li class="film" data-t="${esc(norm([f.titolo, f.regia, g.etichetta].join(" ")))}">
+        <div class="corpo"><div class="nome"><i>${esc(g.icona ?? "🎬")}</i>${esc(f.titolo)}</div>
+        <div class="dove">${meta}</div><p class="sale-giorno">${dove}</p></div></li>`;
+  }).join("");
+  return `<details class="cine"><summary><span>Al cinema</span> <em class="n-cine"></em></summary>
+      <ul class="lista cine-lista">${voci}</ul>
+      <p class="piu"><a href="/cinema/">Tutta la programmazione delle sale →</a></p></details>`;
 }
 
 /* ------------------------------------------------------------------ profilo
 
-   Chi visita può dire una volta cosa gli interessa — le categorie, e se partire
-   da "solo la guida" o da "tutti gli eventi" — e ritrovarlo già impostato ogni
-   volta che torna. Nessun account e nessun server: sta tutto in un cookie su
-   questo dispositivo. GitHub Pages se lo vede arrivare con le richieste e lo
-   ignora, perché lì non c'è niente che lo legga.
-
-   È un cookie tecnico di funzionalità, chiesto da chi lo salva: per questo non
-   serve il banner del consenso. Proprio per restare tale si scrive solo a un
-   click ("Salva" o "No grazie"), mai all'arrivo. Chi cancella i cookie riparte
-   da zero, e va bene così.
-
-   Il profilo decide da dove si parte, non chiude niente: chip e switch restano
-   cliccabili, e quei click valgono per la visita, non toccano il profilo. */
+   Chi visita può dire una volta quali categorie gli interessano e ritrovarle già
+   accese ogni volta che torna. Nessun account e nessun server: un cookie tecnico
+   su questo dispositivo, scritto solo a un click ("Salva" o "No grazie"), mai
+   all'arrivo — per questo non serve il banner. Un cookie scritto prima del
+   3/12/2026 può avere anche `tutti` (lo switch tolto): si ignora. */
 
 const COOKIE = "eb_profilo";
 const UN_ANNO = 60 * 60 * 24 * 365;
@@ -138,59 +190,24 @@ function leggiProfilo() {
     const riga = document.cookie.split("; ").find((c) => c.startsWith(COOKIE + "="));
     if (!riga) return null;
     const p = JSON.parse(decodeURIComponent(riga.slice(COOKIE.length + 1)));
-    return { cat: Array.isArray(p.cat) ? p.cat.map(String) : [], tutti: !!p.tutti, no: !!p.no };
+    return { cat: Array.isArray(p.cat) ? p.cat.map(String) : [], no: !!p.no };
   } catch {
-    return null;   // un cookie rotto vale come nessun profilo
+    return null;
   }
 }
-
 function scriviProfilo(p) {
   const sicuro = location.protocol === "https:" ? "; Secure" : "";
   document.cookie = `${COOKIE}=${encodeURIComponent(JSON.stringify(p))}; Max-Age=${UN_ANNO}; Path=/; SameSite=Lax${sicuro}`;
   STATO.profilo = leggiProfilo();
 }
-
 function cancellaProfilo() {
   document.cookie = `${COOKIE}=; Max-Age=0; Path=/; SameSite=Lax`;
   STATO.profilo = null;
 }
-
-/* Un profilo vero, cioè non il solo "No grazie" all'invito. */
 function profiloAttivo() {
   return STATO.profilo && !STATO.profilo.no ? STATO.profilo : null;
 }
 
-/* Il punto di partenza di una guida: all'arrivo, al cambio di guida, dopo un
-   salvataggio. Le categorie del profilo che in questa guida non ci sono si
-   lasciano fuori dal filtro — altrimenti accenderebbero chip invisibili — e se
-   non ne resta nessuna si mostra tutto, dicendo perché: una pagina vuota con
-   scritto "nessun evento" sembrerebbe un sito rotto. */
-function ripartiDalProfilo(catsGuida, tutteCat) {
-  const p = profiloAttivo();
-  if (!p) { STATO.filtri = new Set(); return null; }
-  STATO.tutti = p.tutti;
-  const presenti = new Set(p.tutti ? tutteCat.map((c) => c.chiave) : catsGuida);
-  STATO.filtri = new Set(p.cat.filter((c) => presenti.has(c)));
-  if (!p.cat.length || STATO.filtri.size) return null;
-  const fuori = p.cat.some((c) => tutteCat.some((t) => t.chiave === c));
-  return fuori
-    ? "Le categorie del tuo profilo questa volta stanno fuori dalla guida: le trovi in «Tutti gli eventi»."
-    : "In questa guida non c'è niente delle categorie del tuo profilo: ti mostro tutto.";
-}
-
-/* Tutte le categorie del registro, anche quelle senza eventi in vetrina: una
-   preferenza vale per le prossime guide. Il registro lo scrive genera.py in
-   corrente.json; un file generato prima di quel campo ripiega sulle categorie
-   delle guide in vetrina. */
-function categorieProfilo() {
-  if (STATO.dati.categorie?.length) return STATO.dati.categorie;
-  const viste = new Map();
-  STATO.valide.forEach((g) => (g.categorie_tutte ?? g.categorie).forEach((c) => viste.set(c.chiave, c)));
-  return [...viste.values()];
-}
-
-/* Il pannello sta fuori da #app: un render della guida non lo cancella, e i
-   suoi chip e switch non si confondono con quelli dei filtri. */
 function apriProfilo() {
   let dlg = $("dialog.profilo");
   if (!dlg) {
@@ -198,28 +215,18 @@ function apriProfilo() {
     dlg.className = "profilo";
     dlg.setAttribute("aria-labelledby", "profilo-titolo");
     document.body.append(dlg);
-    // Il click sullo sfondo chiude, come Esc.
     dlg.addEventListener("click", (e) => { if (e.target === dlg) dlg.close(); });
   }
-  // Si parte dal profilo salvato; senza, da quello che si sta guardando adesso.
   const p = profiloAttivo();
-  const scelte = new Set(p ? p.cat : STATO.filtri);
-  let tutti = p ? p.tutti : STATO.tutti;
-
-  const chips = categorieProfilo().map((c) =>
+  const scelte = new Set(p ? p.cat : STATO.f.cat);
+  const chips = STATO.dati.categorie.map((c) =>
     `<button type="button" class="chip${scelte.has(c.chiave) ? " sel" : ""}" data-cat="${esc(c.chiave)}"
       aria-pressed="${scelte.has(c.chiave)}"><i>${esc(c.icona)}</i>${esc(c.etichetta)}</button>`).join("");
-  const sw = (v, testo) => `<button type="button" class="sw${tutti === v ? " sel" : ""}"
-      data-tutti="${v ? 1 : 0}" aria-pressed="${tutti === v}">${testo}</button>`;
-
   dlg.innerHTML = `
     <div class="occhiello"><span id="profilo-titolo">Il tuo profilo</span></div>
     <h2>Cosa ti interessa?</h2>
-    <p class="aiuto">Scegline quante vuoi: quando entri trovi la guida già filtrata. Nessuna vuol dire tutto.</p>
+    <p class="aiuto">Scegline quante vuoi: quando entri le trovi già accese nei filtri. Nessuna vuol dire tutto.</p>
     <div class="chips">${chips}</div>
-    <h2>Quando entri, mostrami</h2>
-    <div class="switch" role="group" aria-label="Cosa mostrare all'arrivo">${sw(false, "Solo la guida")}${sw(true, "Tutti gli eventi")}</div>
-    <p class="aiuto">La guida è la nostra selezione. Tutti gli eventi sono anche quelli che abbiamo trovato e non scelto.</p>
     <div class="azioni">
       <button type="button" class="bott pieno" data-azione="salva">Salva</button>
       <button type="button" class="bott" data-azione="chiudi">Annulla</button>
@@ -228,44 +235,31 @@ function apriProfilo() {
       Niente account, e non le legge nessuno: se cancelli i cookie si riparte da zero.
       <a href="/privacy/">Privacy e cookie</a>.
       ${p ? '<button type="button" class="link" data-azione="cancella">Cancella il profilo</button>' : ""}</p>`;
-
   dlg.querySelectorAll(".chip").forEach((b) => b.addEventListener("click", () => {
     const c = b.dataset.cat;
     if (scelte.has(c)) scelte.delete(c); else scelte.add(c);
     b.classList.toggle("sel", scelte.has(c));
     b.setAttribute("aria-pressed", scelte.has(c));
   }));
-  dlg.querySelectorAll(".sw").forEach((b) => b.addEventListener("click", () => {
-    tutti = b.dataset.tutti === "1";
-    dlg.querySelectorAll(".sw").forEach((x) => {
-      const on = (x.dataset.tutti === "1") === tutti;
-      x.classList.toggle("sel", on);
-      x.setAttribute("aria-pressed", on);
-    });
-  }));
   dlg.querySelector('[data-azione="salva"]').addEventListener("click", () => {
-    scriviProfilo({ cat: [...scelte], tutti });
+    scriviProfilo({ cat: [...scelte] });
+    STATO.f.cat = new Set(scelte);
     dlg.close();
-    STATO.riparti = true;
-    renderGuida();
+    render();
   });
   dlg.querySelector('[data-azione="chiudi"]').addEventListener("click", () => dlg.close());
   dlg.querySelector('[data-azione="cancella"]')?.addEventListener("click", () => {
     cancellaProfilo();
     dlg.close();
-    STATO.tutti = false;
-    STATO.riparti = true;
-    renderGuida();
+    render();
   });
-
   dlg.showModal();
 }
 
-/* L'invito compare finché non c'è un cookie: né profilo né "No grazie". */
 function invito() {
   if (STATO.profilo) return "";
   return `<div class="invito">
-      <p><b>Fatti la tua guida.</b> Scegli cosa ti interessa e ogni volta che torni la trovi già filtrata.</p>
+      <p><b>Fatti il tuo filtro.</b> Scegli le categorie che ti interessano e ogni volta che torni le trovi già accese.</p>
       <div class="azioni">
         <button type="button" class="bott pieno" data-azione="profilo">Crea il profilo</button>
         <button type="button" class="bott" data-azione="no-profilo">No grazie</button>
@@ -273,355 +267,364 @@ function invito() {
     </div>`;
 }
 
-/* ------------------------------------------------------------------ render */
+/* ------------------------------------------------------------------ stato e indirizzo */
 
 let STATO = null;
 
-function selettore() {
-  const { valide, inCorso, attiva, cinema } = STATO;
-  // La tab del cinema c'è anche quando la guida è una sola: è l'altra linea del
-  // sito, non un'alternativa fra guide, e va raggiungibile comunque.
-  const alCinema = cinema
-    ? `<a class="tab cinema" href="/cinema/">Al cinema · ${esc(etichettaPeriodo(cinema.periodo))}</a>`
-    : "";
-  if (valide.length < 2) return alCinema ? `<nav class="tabs" aria-label="Sezioni">${alCinema}</nav>` : "";
-  // In ordine cronologico da sinistra: la guida in corso si chiama "Adesso", le
-  // altre si presentano con il loro periodo — un'etichetta è più utile di "prima/poi".
-  // Ci vanno TUTTE le guide valide: se ne mostrassimo solo due, quella aperta
-  // potrebbe non avere il suo bottone e non ci si potrebbe più tornare.
-  const voce = (g) => {
-    const testo = g.id === inCorso?.id ? "Adesso" : etichettaPeriodo(g.periodo);
-    return `<button type="button" class="tab${g.id === attiva.id ? " sel" : ""}"
-      data-id="${esc(g.id)}" aria-pressed="${g.id === attiva.id}">${esc(testo)}</button>`;
-  };
-  return `<nav class="tabs" aria-label="Quale guida">${valide.map(voce).join("")}${alCinema}</nav>`;
+const TITOLI = {
+  tutto: ["Eventi", "a Bergamo"], oggi: ["Oggi", "a Bergamo"], stasera: ["Stasera", "a Bergamo"],
+  domani: ["Domani", "a Bergamo"], weekend: ["Weekend", "a Bergamo"], 7: ["Questa", "settimana"],
+};
+
+function filtriVuoti(quando) {
+  return { quando, q: "", cat: new Set(), zona: new Set(), fascia: new Set(),
+           gratis: false, top: false, kw: null };
 }
 
-/* I dati strutturati della home sono scritti in pagina da statico.py e stanno
-   fuori da #app, quindi il render non li tocca. Se però qui si finisce per
-   mostrare una guida diversa da quella pre-renderizzata — la data è cambiata,
-   o si è cliccato un altro periodo — quel markup descrive eventi che non sono
-   più a schermo, e dati strutturati che non corrispondono alla pagina fanno più
-   danno che bene: si buttano. */
-function allineaDatiStrutturati(idAttiva) {
-  document.querySelectorAll('script[type="application/ld+json"][data-guida]')
-    .forEach((s) => { if (s.dataset.guida !== idAttiva) s.remove(); });
+function leggiIndirizzo(f) {
+  const u = new URLSearchParams(location.search);
+  const lista = (k) => (u.get(k) ? u.get(k).split(",").filter(Boolean) : []);
+  if (u.get("quando")) f.quando = u.get("quando");
+  if (u.get("q")) f.q = u.get("q");
+  if (u.has("cat")) f.cat = new Set(lista("cat"));
+  f.zona = new Set(lista("zona").filter((z) => ZONE.includes(z)));
+  f.fascia = new Set(lista("fascia"));
+  f.gratis = u.get("gratis") === "1";
+  f.top = u.get("top") === "1";
+  f.kw = u.get("kw") || null;
+  return u.has("cat");
 }
 
-/* Lo switch in cima: la guida e' quello che si e' scelto, "tutti" quello che si
-   e' trovato. Parte da "solo la guida" perche' la selezione e' il prodotto, ma
-   l'altra meta' non deve stare dietro a un link d'archivio per vedersi. */
-function interruttore(g) {
-  const nGuida = g.giorni.reduce((n, d) => n + (d.eventi?.length ?? 0), 0);
-  const nTutti = nGuida + g.giorni.reduce((n, d) => n + (d.altri?.length ?? 0), 0);
-  if (nTutti === nGuida) return "";
-  const b = (tutti, testo, n) =>
-    `<button type="button" class="sw${STATO.tutti === tutti ? " sel" : ""}"
-      data-tutti="${tutti ? 1 : 0}" aria-pressed="${STATO.tutti === tutti}">${testo} <em>${n}</em></button>`;
-  return `<div class="switch" role="group" aria-label="Quanti eventi mostrare"
-    >${b(false, "Solo la guida", nGuida)}${b(true, "Tutti gli eventi", nTutti)}</div>`;
+function scriviIndirizzo() {
+  const f = STATO.f;
+  const u = new URLSearchParams();
+  if (f.quando !== STATO.quandoPagina) u.set("quando", f.quando);
+  if (f.q) u.set("q", f.q);
+  if (f.cat.size) u.set("cat", [...f.cat].join(","));
+  if (f.zona.size) u.set("zona", [...f.zona].join(","));
+  if (f.fascia.size) u.set("fascia", [...f.fascia].join(","));
+  if (f.gratis) u.set("gratis", "1");
+  if (f.top) u.set("top", "1");
+  if (f.kw) u.set("kw", f.kw);
+  const s = u.toString();
+  history.replaceState(null, "", location.pathname + (s ? "?" + s : "") + location.hash);
 }
 
-function renderGuida() {
-  const { dati, attiva, inCorso, oggi } = STATO;
-  document.documentElement.dataset.tema = attiva.formato;
-  allineaDatiStrutturati(attiva.id);
+/* ------------------------------------------------------------------ render */
 
-  const futura = attiva.periodo.da > oggi;
-  const avviso = futura
-    ? `Questa guida vale da ${nomeGiorno(attiva.periodo.da)} ${giornoMese(attiva.periodo.da)}.`
-    : null;
+function chip(attr, val, testo, on, icona = "") {
+  return `<button type="button" class="chip${on ? " sel" : ""}" data-${attr}="${esc(val)}" aria-pressed="${on}">${
+    icona ? `<i>${esc(icona)}</i>` : ""}${testo}</button>`;
+}
 
-  const titolo = esc(attiva.titolo).split(" ");
-  const primo = titolo.shift();
+function render() {
+  if (STATO.mappa) { STATO.mappa.remove(); STATO.mappa = null; }   // il suo contenitore sta per sparire
+  const { dati, oggi, f } = STATO;
+  const disponibili = dati.giorni.map((g) => g.data).filter((d) => d >= oggi);
+  const icona = (c) => STATO.icone[c] ?? "✨";
 
-  /* I chip coprono anche le categorie del solo secondo livello: in "solo la
-     guida" non accenderebbero niente, e applicaFiltri() li nasconde. */
-  const catsGuida = new Set(attiva.categorie.map((c) => c.chiave));
-  const tutteCat = attiva.categorie_tutte ?? attiva.categorie;
-  const chips = tutteCat.map((c) =>
-    `<button type="button" class="chip" data-cat="${esc(c.chiave)}" aria-pressed="false"${
-      catsGuida.has(c.chiave) ? "" : ' data-extra-cat="1"'}
-      ><i>${esc(c.icona)}</i>${esc(c.etichetta)}</button>`).join("");
+  // Le categorie dei chip: solo quelle che hanno eventi da oggi in avanti, dalla più presente.
+  const conta = new Map();
+  dati.giorni.filter((g) => g.data >= oggi).forEach((g) => g.eventi.forEach((e) =>
+    conta.set(e.categoria, (conta.get(e.categoria) ?? 0) + 1)));
+  const cats = dati.categorie.filter((c) => conta.has(c.chiave))
+    .sort((a, b) => conta.get(b.chiave) - conta.get(a.chiave));
+  // Una categoria del profilo che non ha eventi si lascia fuori: accenderebbe una pagina vuota.
+  f.cat = new Set([...f.cat].filter((c) => conta.has(c) || c === "_sala"));
 
-  const icona = (chiave) => tutteCat.find((c) => c.chiave === chiave)?.icona ?? "✨";
+  const kwConta = new Map();
+  dati.giorni.filter((g) => g.data >= oggi).forEach((g) => g.eventi.forEach((e) =>
+    (e.keyword ?? []).forEach((k) => kwConta.set(k, (kwConta.get(k) ?? 0) + 1))));
+  const kw = [...kwConta.keys()].sort((a, b) => kwConta.get(b) - kwConta.get(a) || a.localeCompare(b, "it"));
 
-  /* Il secondo filtro: le parole chiave della guida, dalla più frequente. Come
-     per i chip, quelle che esistono solo nel secondo livello si marcano e in
-     "solo la guida" applicaFiltri() le nasconde. Oltre le prime KW_APERTE
-     restano dietro a "tutte le parole": sono decine, e un muro di bottoni
-     sopra la guida la spingerebbe sotto lo schermo. */
-  const conta = (eventi) => {
-    const m = new Map();
-    eventi.forEach((e) => (e.keyword ?? []).forEach((k) => m.set(k, (m.get(k) ?? 0) + 1)));
-    return m;
-  };
-  const evGuida = attiva.giorni.flatMap((g) => g.eventi ?? []);
-  const kwGuida = conta(evGuida);
-  const kwTutti = conta(evGuida.concat(attiva.giorni.flatMap((g) => g.altri ?? [])));
-  const paroleFiltro = [...kwTutti.keys()]
-    .sort((a, b) => (kwGuida.get(b) ?? 0) - (kwGuida.get(a) ?? 0)
-                    || kwTutti.get(b) - kwTutti.get(a) || a.localeCompare(b, "it"))
-    .map((k) => `<button type="button" data-kw="${esc(k)}" aria-pressed="false"${
-      kwGuida.has(k) ? "" : ' data-extra-kw="1"'}>${esc(k)}</button>`).join("");
-  const filtroParole = paroleFiltro ? `<div class="filtro" id="filtro-parole">
-        <p class="filtro-tit"><b>Filtro 2 · Parola chiave</b>
-          <span>Com'è la serata: genere, pubblico, formato. Una parola alla volta.</span></p>
-        <div class="kw kw-filtro">${paroleFiltro}</div>
-        <button type="button" class="link altre-kw" data-azione="altre-kw" hidden></button>
-        <p class="filtro-kw" id="filtro-kw" hidden>Solo gli eventi con «<b></b>»
-          <button type="button" class="link" data-azione="togli-kw">togli</button></p>
-        <p class="filtro-kw" id="kw-tolta" hidden>«<b></b>» non c'è nelle categorie scelte: filtro tolto.</p>
-      </div>` : "";
-
-  let notaProfilo = null;
-  if (STATO.riparti) {
-    STATO.kw = null;
-    notaProfilo = ripartiDalProfilo(catsGuida, tutteCat);
-    STATO.riparti = false;
-  }
-
-  /* Guida e secondo livello si mescolano in ordine di orario: con lo switch su
-     "tutti" uno sta leggendo la serata, e una serata ha un orologio solo. Che
-     una riga venga dalla guida resta visibile lo stesso — le altre sono
-     smorzate — ma non si spezzano in due elenchi. */
-  const giorni = attiva.giorni.map((g) => {
-    const eOggi = g.data === oggi;
-    const tutte = (g.eventi ?? []).map((e) => [e, false])
-      .concat((g.altri ?? []).map((e) => [e, true]))
-      .sort((a, b) => (a[0].ora ?? "99:99").localeCompare(b[0].ora ?? "99:99")
-                      || (a[0].nome ?? "").localeCompare(b[0].nome ?? ""));
-    const righe = tutte.map(([e, extra]) => {
-      const p = badgePrezzo(e.prezzo);
-      const zona = e.zona ? `<span class="zona">${esc(e.zona)}</span>` : "";
-      // Le keyword stanno anche sulla riga, separate da "|": il filtro legge quelle.
-      const kw = e.keyword?.length ? ` data-kw="${esc(e.keyword.join("|"))}"` : "";
-      return `<li data-cat="${esc(e.categoria)}"${kw}${extra ? ' class="extra" data-extra="1"' : ""}>
-        <div class="ora">${esc(e.ora ?? "—")}</div>
-        <div class="corpo">
-          <div class="nome"><i>${esc(icona(e.categoria))}</i>${esc(e.nome)}</div>
-          <div class="dove">${esc(e.luogo ?? "")} ${zona}</div>${parole(e)}
-        </div>
-        <div class="${p.cls}">${esc(p.testo)}</div>
-      </li>`;
+  STATO.righe = [];
+  const sezioni = dati.giorni.filter((g) => g.data >= oggi).map((g) => {
+    const righe = g.eventi.map((e) => {
+      const i = STATO.righe.push({ e, data: g.data }) - 1;
+      return riga(e, i, icona(e.categoria));
     }).join("");
-
-    return `<section class="giorno${eOggi ? " oggi" : ""}" id="g-${g.data}">
-      <h2>${esc(g.etichetta)}${eOggi ? '<span class="oggi-bollo">oggi</span>' : ""}</h2>
-      <ul class="lista">${righe}</ul>
-      ${g.nota ? `<p class="nota">${esc(g.nota)}</p>` : ""}
-      ${g.altri?.length ? `<p class="piu" data-solo="1"><a href="${urlGiorno(g.data)}#tutto-il-resto"
-        >e altri ${g.altri.length} eventi di ${esc(nomeGiorno(g.data))} →</a></p>` : ""}
-    </section>`;
+    const eOggi = g.data === oggi;
+    return `<section class="giorno${eOggi ? " oggi" : ""}" id="g-${g.data}" data-d="${g.data}">
+        <h2><a href="${urlGiorno(g.data)}">${esc(g.etichetta)}</a>${eOggi ? '<span class="oggi-bollo">oggi</span>' : ""}</h2>
+        <ul class="lista">${righe}</ul>
+        ${g.nota ? `<p class="nota">${esc(g.nota)}</p>` : ""}
+        ${bloccoCinema(g.data)}
+      </section>`;
   }).join("");
 
-  const sempre = attiva.sempre_aperte.length ? `<section class="giorno">
-      <h2>Aperte tutto il periodo</h2>
-      <ul class="lista">${attiva.sempre_aperte.map((v) => `<li data-cat="${esc(v.categoria ?? "")}">
-          <div class="corpo">
-            <div class="nome"><i>${esc(icona(v.categoria))}</i>${esc(v.nome)}</div>
-            <div class="dove">${esc(v.luogo ?? "")}</div>
-          </div>
-          <div class="quando">${esc(v.quando ?? "")}</div>
-        </li>`).join("")}</ul>
-    </section>` : "";
+  const sempre = (dati.sempre ?? []).filter((v) => v.a >= oggi);
+  const bloccoSempre = sempre.length ? `<section class="giorno sempre" id="sempre">
+      <h2>Aperti più giorni</h2>
+      <ul class="lista">${sempre.map((v) => `<li data-cat="${esc(v.categoria ?? "")}" data-da="${v.da}" data-a="${v.a}"
+          data-t="${esc(norm([v.nome, v.luogo].join(" ")))}">
+          <div class="corpo"><div class="nome"><i>${esc(icona(v.categoria))}</i>${esc(v.nome)}</div>
+          <div class="dove">${esc(v.luogo ?? "")}</div></div>
+          <div class="quando">${esc(v.quando ?? "")}</div></li>`).join("")}</ul></section>` : "";
 
-  // Se non c'è niente in corso, va detto: senza una riga chi arriva pensa che il
-  // sito stia sbagliando data, non che sia in anticipo. Qui la guida aperta è già
-  // la prima che comincia, quindi prima di lei non c'è nient'altro da segnalare.
-  const anticipo = !inCorso && futura
-    ? "Per stasera non c'è niente in programma. Questa è la prossima guida."
-    : null;
+  const titolo = TITOLI[f.quando] ?? [nomeGiorno(f.quando), giornoMese(f.quando)];
+  const nEventi = dati.giorni.filter((g) => g.data >= oggi).reduce((n, g) => n + g.eventi.length, 0);
+
+  // Quando: le scorciatoie, poi un riquadro per ogni giorno con eventi.
+  const rapidi = QUANDO.map(([k, t]) => `<button type="button" class="pill${f.quando === k ? " sel" : ""}"
+      data-quando="${k}" aria-pressed="${f.quando === k}">${t}</button>`).join("");
+  const giorniBtn = disponibili.map((d) => {
+    const x = dataUTC(d);
+    return `<button type="button" class="dì${f.quando === d ? " sel" : ""}" data-quando="${d}" aria-pressed="${f.quando === d}">
+        <small>${esc(nomeGiorno(d).slice(0, 3))}</small><b>${x.getUTCDate()}</b><small>${esc(MESI_IT[x.getUTCMonth()].slice(0, 3))}</small></button>`;
+  }).join("");
+  const tessere = cats.map((c) => `<button type="button" class="tessera${f.cat.has(c.chiave) ? " sel" : ""}"
+      data-cat="${esc(c.chiave)}" aria-pressed="${f.cat.has(c.chiave)}"><i>${esc(c.icona)}</i>
+      <span>${esc(c.etichetta)}</span><em>${conta.get(c.chiave)}</em></button>`).join("")
+    + ((dati.cinema ?? []).length ? `<button type="button" class="tessera${f.cat.has("_sala") ? " sel" : ""}"
+      data-cat="_sala" aria-pressed="${f.cat.has("_sala")}"><i>🍿</i><span>Film in sala</span><em>al cinema</em></button>` : "");
+  const tag = kw.slice(0, 30).map((k) => `<button type="button" data-kw="${esc(k)}" aria-pressed="false">#${esc(k)}</button>`).join("");
+  const scelta = (id, vuota, voci, attivo) => `<label class="tendina"><span class="vh">${vuota}</span>
+      <select id="${id}"><option value="">${vuota}</option>${voci.map(([v, t]) =>
+        `<option value="${esc(v)}"${attivo.has(v) ? " selected" : ""}>${esc(t)}</option>`).join("")}</select></label>`;
 
   $("#app").innerHTML = `
-    <header>
-      <div class="marchio"><span class="punto"></span><b>${esc(dati.brand.nome)}</b>
+    <header class="testata">
+      <div class="marchio"><a href="/"><span class="punto"></span><b>${esc(dati.brand.nome)}</b></a>
         <button type="button" class="bott apri-profilo" data-azione="profilo"
           >${profiloAttivo() ? "Il tuo profilo" : "Profilo"}</button></div>
-      ${selettore()}
+      <nav class="tabs" aria-label="Sezioni">
+        <a class="tab${location.pathname === "/oggi/" ? " sel" : ""}" href="/oggi/">Oggi</a>
+        <a class="tab${location.pathname === "/weekend/" ? " sel" : ""}" href="/weekend/">Weekend</a>
+        <a class="tab${location.pathname === "/" ? " sel" : ""}" href="/">Tutti i giorni</a>
+        <a class="tab" href="/cinema/">Cinema</a>
+        <a class="tab" href="/archivio/">Archivio</a>
+      </nav>
+      <h1>${esc(titolo[0])} <em>${esc(titolo[1])}</em></h1>
+      <p class="sottotitolo">${nEventi} eventi in città e provincia, più i film in sala. Tocca un evento per la sua fonte.</p>
       ${invito()}
-      <div class="occhiello"><span>${attiva.formato === "weekend" ? "Guida del weekend" : "Guida della settimana"}</span></div>
-      <h1>${primo}<em>${titolo.join(" ")}</em></h1>
-      <div class="pillola">${esc(etichettaPeriodo(attiva.periodo))}</div>
-      ${anticipo ? `<p class="anticipo">${esc(anticipo)}</p>` : ""}
-      <p class="sommario">${nl(attiva.sottotitolo)}</p>
-      <p class="gancio">${nl(attiva.hook)}</p>
-      ${interruttore(attiva)}
-      <div class="filtri">
-        <div class="filtro" id="filtro-cat">
-          <p class="filtro-tit"><b>Filtro 1 · Categoria</b>
-            <span>Che tipo di evento è: concerti, sagre, teatro… Accendine quante vuoi.</span></p>
-          <div class="chips">${chips}</div>
-          ${notaProfilo ? `<p class="nota-profilo">${esc(notaProfilo)}</p>` : ""}
-        </div>
-        ${filtroParole}
-        ${filtroParole ? `<p class="filtri-nota">Sono due filtri separati e si sommano: con una categoria
-          e una parola accese restano solo gli eventi che hanno tutte e due.</p>` : ""}
-      </div>
     </header>
-    <p class="vuoto" id="vuoto" hidden>Nessun evento con questi filtri. Togline uno.</p>
-    ${giorni}
-    ${sempre}
-    ${rimandoCinema(STATO.cinema)}
-    ${piede(dati, attiva, avviso)}
+
+    <div class="barra" id="barra">
+      <div class="cerca">
+        <label for="cerca" class="vh">Cerca</label>
+        <input type="search" id="cerca" value="${esc(f.q)}" autocomplete="off"
+          placeholder="Cerca eventi, locali, film…" enterkeyhint="search">
+      </div>
+      <div class="quando-riga" id="filtro-quando" role="group" aria-label="Quando">${rapidi}<span class="sep"></span>${giorniBtn}</div>
+      <div class="vista" role="group" aria-label="Come vedere gli eventi">
+        <button type="button" class="${STATO.mappaAperta ? "" : "sel"}" data-vista="lista" aria-pressed="${!STATO.mappaAperta}">☰ Lista</button>
+        <button type="button" class="${STATO.mappaAperta ? "sel" : ""}" data-vista="mappa" aria-pressed="${!!STATO.mappaAperta}">⌖ Mappa</button>
+      </div>
+    </div>
+    ${bloccoMappa()}
+
+    <section class="filtri" aria-label="Filtri">
+      <div class="tessere" id="filtro-cat" role="group" aria-label="Categoria">${tessere}</div>
+      ${tag ? `<div class="tag kw" id="filtro-parole" role="group" aria-label="Parola chiave">${tag}</div>` : ""}
+      <div class="riga-opzioni" id="filtro-extra">
+        ${scelta("zona", "Tutte le zone", ZONE.map((z) => [z, z]), f.zona)}
+        ${scelta("fascia", "A ogni ora", FASCE.map(([k, t, x]) => [k, `${t} (${x})`]), f.fascia)}
+        <button type="button" class="pill${f.gratis ? " sel" : ""}" data-gratis="1" aria-pressed="${f.gratis}">Gratis</button>
+        <button type="button" class="pill${f.top ? " sel" : ""}" data-top="1" aria-pressed="${f.top}">★ Da non perdere</button>
+      </div>
+      <div class="esito">
+        <p id="conteggio" aria-live="polite"></p>
+        <button type="button" class="link" data-azione="azzera" hidden>Azzera i filtri</button>
+      </div>
+    </section>
+    <p class="vuoto" id="vuoto" hidden></p>
+    ${sezioni}
+    ${bloccoSempre}
+    ${piede(dati)}
   `;
 
-  document.querySelectorAll("button.tab").forEach((b) => b.addEventListener("click", () => {
-    const g = STATO.valide.find((x) => x.id === b.dataset.id);
-    if (!g || g.id === STATO.attiva.id) return;
-    STATO.attiva = g;
-    STATO.riparti = true;   // le categorie di un'altra guida non sono le stesse
-    renderGuida();
-    window.scrollTo({ top: 0 });
-  }));
+  collega();
+  applicaFiltri();
+  if (STATO.mappaAperta) apriMappa();
+  document.title = `${titolo.join(" ")} — ${dati.brand.nome}`;
+}
 
-  document.querySelector('#app [data-azione="tour"]')?.addEventListener("click", avviaTour);
-  document.querySelectorAll('#app [data-azione="profilo"]').forEach((b) =>
-    b.addEventListener("click", apriProfilo));
+function collega() {
+  const f = STATO.f;
+  document.querySelectorAll('#app [data-azione="profilo"]').forEach((b) => b.addEventListener("click", apriProfilo));
   document.querySelector('#app [data-azione="no-profilo"]')?.addEventListener("click", () => {
     scriviProfilo({ no: 1 });
     document.querySelector("#app .invito")?.remove();
   });
-
-  document.querySelectorAll("#app button.sw").forEach((b) => b.addEventListener("click", () => {
-    const tutti = b.dataset.tutti === "1";
-    if (tutti === STATO.tutti) return;
-    STATO.tutti = tutti;
-    /* Un filtro acceso su una categoria che in "solo la guida" non esiste
-       lascerebbe la pagina vuota senza che si capisca perché: si spegne. */
-    if (!tutti) {
-      STATO.filtri = new Set([...STATO.filtri].filter((c) => catsGuida.has(c)));
+  document.querySelector('#app [data-azione="tour"]')?.addEventListener("click", avviaTour);
+  document.querySelectorAll("#app [data-vista]").forEach((b) => b.addEventListener("click", () => {
+    if (b.dataset.vista === "mappa") {
+      apriMappa();
+      $("#mappa-blocco").scrollIntoView({ block: "start" });
+    } else {
+      chiudiMappa();
     }
+  }));
+  let attesa = null;
+  $("#cerca").addEventListener("input", (e) => {
+    clearTimeout(attesa);
+    attesa = setTimeout(() => { f.q = e.target.value.trim(); applicaFiltri(); }, 150);
+  });
+
+  document.querySelectorAll("#app button[data-quando]").forEach((b) => b.addEventListener("click", () => {
+    f.quando = b.dataset.quando;
+    render();                                   // cambia il titolo e i giorni a vista
+  }));
+  document.querySelectorAll("#app .tessera[data-cat]").forEach((b) => b.addEventListener("click", () => {
+    const v = b.dataset.cat;
+    if (f.cat.has(v)) f.cat.delete(v); else f.cat.add(v);
     applicaFiltri();
   }));
-
+  // Zona e orario: una scelta per volta (tendina).
+  $("#zona").addEventListener("change", (e) => { f.zona = new Set(e.target.value ? [e.target.value] : []); applicaFiltri(); });
+  $("#fascia").addEventListener("change", (e) => { f.fascia = new Set(e.target.value ? [e.target.value] : []); applicaFiltri(); });
+  document.querySelector("#app [data-gratis]")?.addEventListener("click", () => { f.gratis = !f.gratis; applicaFiltri(); });
+  document.querySelector("#app [data-top]")?.addEventListener("click", () => { f.top = !f.top; applicaFiltri(); });
   document.querySelectorAll("#app .kw button").forEach((b) => b.addEventListener("click", () => {
-    STATO.kw = STATO.kw === b.dataset.kw ? null : b.dataset.kw;
+    f.kw = f.kw === b.dataset.kw ? null : b.dataset.kw;
     applicaFiltri();
-    // Il filtro si spiega in cima: chi ha cliccato in fondo alla pagina ci torna.
-    if (STATO.kw && !b.closest(".filtri")) $("#filtro-kw").scrollIntoView({ block: "center" });
+    // Toccata in una scheda: si torna su, dove il filtro si vede acceso.
+    if (f.kw && !b.closest("#filtro-parole")) $("#filtro-parole")?.scrollIntoView({ block: "center" });
   }));
-  document.querySelector('#app [data-azione="altre-kw"]')?.addEventListener("click", () => {
-    STATO.kwAperte = !STATO.kwAperte;
-    applicaFiltri();
+  document.querySelector('#app [data-azione="azzera"]').addEventListener("click", () => {
+    STATO.f = filtriVuoti(STATO.quandoPagina);
+    render();
   });
-  document.querySelector('#app [data-azione="togli-kw"]')?.addEventListener("click", () => {
-    STATO.kw = null;
-    applicaFiltri();
-  });
-
-  document.querySelectorAll("#app .chip").forEach((b) => b.addEventListener("click", () => {
-    const c = b.dataset.cat;
-    if (STATO.filtri.has(c)) STATO.filtri.delete(c); else STATO.filtri.add(c);
-    applicaFiltri();
-  }));
-
-  applicaFiltri();
-
-  document.title = `${dati.brand.nome} — ${etichettaPeriodo(attiva.periodo)}`;
 }
 
-/* I filtri non rifanno il render: nascondono. Rifare il render rimanderebbe la
-   pagina in cima a ogni click, e chi sta leggendo il sabato sera
-   perderebbe il segno. Qui si tocca solo l'attributo `hidden`.
-
-   Nessun filtro attivo = tutti gli eventi. Un chip acceso ne lascia passare uno
-   solo, due chip due: si somma, non si restringe. Le sezioni che restano senza
-   eventi spariscono, altrimenti resterebbe un titolo di giorno con sotto il nulla. */
-
-const KW_APERTE = 14;
-
+/* I filtri non rifanno il render: nascondono. Rifarlo rimanderebbe la pagina in
+   cima a ogni click. Tutti i filtri si sommano (E), dentro uno stesso filtro le
+   scelte si sommano (O): "Live" + "Dj" = concerti o dj set; + "Valli" = in valle. */
 function applicaFiltri() {
-  const f = STATO.filtri;
-  const tutti = STATO.tutti;
+  const { f, oggi } = STATO;
+  const giorni = new Set(giorniDi(f.quando, oggi, STATO.dati.giorni.map((g) => g.data)));
+  const q = norm(f.q).split(" ").filter(Boolean);
+  const testoOk = (t) => q.every((p) => t.includes(p));
+  const stasera = f.quando === "stasera";
+  // "Film in sala" è un chip di categoria come gli altri: da solo spegne gli eventi,
+  // un'altra categoria senza di lui spegne i film.
+  const soloSala = f.cat.size === 1 && f.cat.has("_sala");
+  const catEventi = new Set([...f.cat].filter((c) => c !== "_sala"));
+  const salaSi = !f.gratis && !f.top && !f.kw && (f.cat.size === 0 || f.cat.has("_sala"));
 
-  /* Il filtro 2 segue il filtro 1: offre solo le parole degli eventi che la
-     modalità e le categorie accese lasciano passare. Se la parola accesa non
-     c'è più, si spegne e lo si dice — tenerla accesa darebbe una pagina vuota
-     senza motivo apparente. */
-  const kwDisponibili = new Set();
-  document.querySelectorAll("#app .giorno li[data-kw]").forEach((li) => {
-    if ((tutti || !li.dataset.extra) && (f.size === 0 || f.has(li.dataset.cat)))
-      li.dataset.kw.split("|").forEach((k) => kwDisponibili.add(k));
-  });
-  const tolta = $("#kw-tolta");
-  if (tolta) tolta.hidden = true;
-  if (STATO.kw && !kwDisponibili.has(STATO.kw)) {
-    if (tolta) {
-      tolta.querySelector("b").textContent = STATO.kw;
-      tolta.hidden = false;
-    }
-    STATO.kw = null;
-  }
-  const kw = STATO.kw;
-
-  // La keyword si somma ai chip: categoria E parola, non o.
-  const barra = $("#filtro-kw");
-  if (barra) {
-    barra.hidden = !kw;
-    barra.querySelector("b").textContent = kw ?? "";
-  }
-  document.querySelectorAll("#app .kw button").forEach((b) => {
-    const on = b.dataset.kw === kw;
-    b.classList.toggle("sel", on);
-    b.setAttribute("aria-pressed", on);
-  });
-
-  /* Le parole del filtro 2: solo quelle degli eventi che modalità e categorie
-     lasciano passare, e oltre le prime KW_APERTE solo se si è chiesto di vederle
-     tutte. Quella accesa resta sempre a vista, sennò non si saprebbe come spegnerla. */
-  const visibiliKw = [...document.querySelectorAll("#app .kw-filtro button")]
-    .filter((b) => kwDisponibili.has(b.dataset.kw));
-  document.querySelectorAll("#app .kw-filtro button").forEach((b) => { b.hidden = true; });
-  visibiliKw.forEach((b, i) => {
-    b.hidden = !(STATO.kwAperte || i < KW_APERTE || b.dataset.kw === kw);
-  });
-  const altre = $("#app .altre-kw");
-  if (altre) {
-    altre.hidden = visibiliKw.length <= KW_APERTE;
-    altre.textContent = STATO.kwAperte ? "Meno parole" : `Tutte le parole (${visibiliKw.length})`;
-  }
-
-  document.querySelectorAll("#app button.sw").forEach((b) => {
-    const on = (b.dataset.tutti === "1") === tutti;
-    b.classList.toggle("sel", on);
-    b.setAttribute("aria-pressed", on);
-  });
-  // Il rimando "e altri N eventi di venerdì" serve solo quando quegli N non sono
-  // già a schermo.
-  document.querySelectorAll("p.piu[data-solo]").forEach((p) => { p.hidden = tutti; });
-
-  document.querySelectorAll("#app .chip").forEach((b) => {
-    // Un chip che in questa modalità non accende niente non si mostra.
-    if (b.dataset.extraCat && !tutti) { b.hidden = true; return; }
-    b.hidden = false;
-    const acceso = f.has(b.dataset.cat);
-    b.classList.toggle("sel", acceso);
-    b.setAttribute("aria-pressed", acceso);
-  });
-
-  let visibili = 0;
-  document.querySelectorAll("#app .giorno").forEach((sezione) => {
+  let nEv = 0, nFilm = 0;
+  const kwVisti = new Set();
+  document.querySelectorAll("#app section.giorno[data-d]").forEach((sez) => {
+    const inData = giorni.has(sez.dataset.d);
     let n = 0;
-    sezione.querySelectorAll("li[data-cat]").forEach((li) => {
-      const mostra = (tutti || !li.dataset.extra) && (f.size === 0 || f.has(li.dataset.cat))
-        && (!kw || (li.dataset.kw ?? "").split("|").includes(kw));
+    sez.querySelectorAll("ul.lista:not(.cine-lista) > li[data-i]").forEach((li) => {
+      const d = li.dataset;
+      const base = inData && !soloSala
+        && (catEventi.size === 0 || catEventi.has(d.cat))
+        && (f.zona.size === 0 || f.zona.has(d.zona))
+        && (f.fascia.size === 0 || f.fascia.has(d.f))
+        && (!stasera || !d.ora || d.ora >= "17:00" || d.f === "notte")
+        && (!f.gratis || d.gratis) && (!f.top || d.top) && testoOk(d.t);
+      if (base && d.kw) d.kw.split("|").forEach((k) => kwVisti.add(k));
+      const mostra = base && (!f.kw || (d.kw ?? "").split("|").includes(f.kw));
       li.hidden = !mostra;
       if (mostra) n += 1;
-      // Il filo rosso sopra la lista sta sulla prima riga *visibile*, non sulla prima.
       li.classList.toggle("primo", mostra && n === 1);
     });
-    sezione.hidden = n === 0;
-    visibili += n;
+    // Il cinema del giorno: film per titolo, sale per zona, orari per fascia.
+    let nf = 0;
+    const cine = sez.querySelector("details.cine");
+    if (cine) {
+      cine.querySelectorAll("li.film").forEach((film) => {
+        let saleOk = 0;
+        film.querySelectorAll(".sala-g").forEach((s) => {
+          let oo = 0;
+          s.querySelectorAll("b[data-f]").forEach((o) => {
+            const ok = (f.fascia.size === 0 || f.fascia.has(o.dataset.f)) && (!stasera || o.textContent >= "17:00");
+            o.hidden = !ok;
+            if (ok) oo += 1;
+          });
+          const ok = oo > 0 && (f.zona.size === 0 || f.zona.has(s.dataset.zona));
+          s.hidden = !ok;
+          if (ok) saleOk += 1;
+        });
+        const ok = inData && salaSi && saleOk > 0 && testoOk(film.dataset.t);
+        film.hidden = !ok;
+        if (ok) nf += 1;
+      });
+      cine.hidden = nf === 0;
+      cine.querySelector(".n-cine").textContent = `${nf} film`;
+      // Chi cerca un titolo o ha chiesto i soli film li vuole vedere, non dentro una tendina chiusa.
+      if (nf && (q.length || soloSala)) cine.open = true;
+    }
+    sez.hidden = n + nf === 0;
+    nEv += n;
+    nFilm += nf;
   });
 
+  // Le cose aperte più giorni: se il periodo tocca i giorni scelti e passano i filtri che le riguardano.
+  const tocca = (da, a) => [...giorni].some((g) => da <= g && g <= a);
+  let nSempre = 0;
+  document.querySelectorAll("#sempre li").forEach((li) => {
+    const ok = !soloSala && tocca(li.dataset.da, li.dataset.a) && (catEventi.size === 0 || catEventi.has(li.dataset.cat))
+      && !f.gratis && !f.top && !f.kw && f.zona.size === 0 && f.fascia.size === 0 && testoOk(li.dataset.t);
+    li.hidden = !ok;
+    if (ok) nSempre += 1;
+  });
+  const sempre = $("#sempre");
+  if (sempre) sempre.hidden = nSempre === 0;
+
+  // Il filtro "parola chiave" offre solo le parole degli eventi che gli altri filtri lasciano passare.
+  if (f.kw && !kwVisti.has(f.kw)) f.kw = null;
+  document.querySelectorAll("#app .kw button").forEach((b) => {
+    const on = b.dataset.kw === f.kw;
+    b.classList.toggle("sel", on);
+    b.setAttribute("aria-pressed", on);
+  });
+  // Le parole che con gli altri filtri non trovano niente si nascondono.
+  document.querySelectorAll("#filtro-parole button[data-kw]").forEach((b) => {
+    b.hidden = !kwVisti.has(b.dataset.kw) && b.dataset.kw !== f.kw;
+  });
+
+  const accendi = (attr, on) => document.querySelectorAll(`#app .filtri [data-${attr}]`).forEach((b) => {
+    const s = on(b.dataset[attr]);
+    b.classList.toggle("sel", s);
+    b.setAttribute("aria-pressed", s);
+  });
+  accendi("cat", (v) => f.cat.has(v));
+  accendi("gratis", () => f.gratis);
+  accendi("top", () => f.top);
+
+  const nAttivi = f.cat.size + f.zona.size + f.fascia.size + f.gratis + f.top + (f.kw ? 1 : 0);
+  const parti = [`<b>${nEv}</b> ${nEv === 1 ? "evento" : "eventi"}`];
+  if (nFilm) parti.push(`<b>${nFilm}</b> film al cinema`);
+  if (nSempre) parti.push(`<b>${nSempre}</b> aperti più giorni`);
+  $("#conteggio").innerHTML = parti.join(" · ");
+  $('#app [data-azione="azzera"]').hidden = !(nAttivi || f.q || f.quando !== STATO.quandoPagina);
+
   const vuoto = $("#vuoto");
-  if (vuoto) vuoto.hidden = visibili > 0;
+  const totale = nEv + nFilm + nSempre;
+  vuoto.hidden = totale > 0;
+  if (!totale) {
+    const nessunGiorno = [...giorni].every((g) => !STATO.dati.giorni.some((x) => x.data === g));
+    vuoto.innerHTML = nessunGiorno
+      ? "Per questi giorni non abbiamo ancora eventi: le guide nuove escono il lunedì e il venerdì."
+      : 'Nessun evento con questi filtri. <button type="button" class="link" data-azione="azzera2">Azzerali</button>.';
+    vuoto.querySelector('[data-azione="azzera2"]')?.addEventListener("click", () => {
+      STATO.f = filtriVuoti(STATO.quandoPagina);
+      render();
+    });
+  }
+
+  scriviIndirizzo();
+  aggiornaMappa();
 }
 
-function renderRiposo(dati, cinema = null) {
-  document.documentElement.dataset.tema = "weekend";
-  allineaDatiStrutturati(null);
+function piede(dati) {
+  const contatti = (dati.contatti ?? []).map((c) =>
+    `<a href="${esc(c.url)}" rel="noopener">${esc(c.valore)}</a>`).join("");
+  return `<footer class="piede">
+    <div class="occhiello"><span>Scrivici</span></div>
+    <div class="contatti">${contatti}</div>
+    <p class="minuto">Tocca un evento per andare alla sua fonte. Dove c'è scritto <strong>n.d.</strong> il prezzo
+      non è pubblicato dalle fonti: chiedi all'ingresso. Gli orari possono cambiare — verifica sempre sul canale
+      dell'organizzatore.</p>
+    <p class="minuto"><button type="button" class="link" data-azione="tour">Come funziona il sito</button> ·
+      <a href="/archivio/">Archivio</a> · <a href="/privacy/">Privacy e cookie</a></p>
+  </footer>`;
+}
+
+function renderRiposo(dati) {
   const r = dati?.riposo ?? {};
   const brand = dati?.brand ?? { nome: "Eventibergamo" };
   const [primo, ...resto] = (r.titolo ?? "Ci vediamo\npresto").split("\n");
@@ -633,99 +636,365 @@ function renderRiposo(dati, cinema = null) {
         <h1>${esc(primo)}<em>${esc(resto.join(" "))}</em></h1>
         <p class="lead">${esc(r.lead ?? "")}</p>
         <p class="cta">${esc(r.cta ?? "")}</p>
+        <p class="cta"><a href="/archivio/">Le serate passate</a> · <a href="/cinema/">Cinema</a></p>
       </header>
-      ${rimandoCinema(cinema)}
-      ${piede(dati, null, null, { minimale: true })}
     </div>`;
-  document.title = `${brand.nome} — Bergamo, città e provincia`;
 }
 
-function piede(dati, guida, avviso, opz = {}) {
-  // Il bottone Instagram porta al carosello di *questa* guida, quando è già uscito:
-  // chi arriva dal sito trova il post giusto, non il profilo da cui ripescarlo.
-  // La guida è quella aperta, cioè quella in corso o — se non ce n'è — la prossima;
-  // senza permalink (post non ancora pubblicato, o pagina di riposo) resta il profilo.
-  const post = guida?.permalink || null;
-  const contatti = (dati?.contatti ?? []).map((c) => {
-    const ig = /instagram\.com/.test(c.url ?? "");
-    const url = ig && post ? post : c.url;
-    const titolo = ig && post ? ' title="Il carosello di questa guida su Instagram"' : "";
-    return `<a href="${esc(url)}" rel="noopener"${titolo}>${esc(c.valore)}</a>`;
+/* ------------------------------------------------------------------ mappa
+
+   La mappa degli eventi a vista: un punto per luogo, che segue i filtri. Tutto è
+   servito da qui (sito/mappa/): la libreria (MapLibre), la mappa della provincia
+   in un file solo (bergamo.pmtiles, dati OpenStreetMap estratti da Protomaps), i
+   caratteri delle etichette. Nessun server di terzi vede chi la apre.
+   Si carica solo quando la si apre: sono più di un mega di JavaScript.
+   Le coordinate stanno in /dati/luoghi.json (tools/luoghi.py). Un luogo che
+   OpenStreetMap non conosce sta sul centro del suo comune e il punto lo dice
+   ("posizione approssimativa"); uno senza coordinate non c'è, e lo si dice. */
+
+const MAPPA = "/mappa/";
+const RIQUADRO = [[9.25, 45.40], [10.30, 46.15]];   // stesso di tools/luoghi.py e di bergamo.pmtiles
+
+/* La chiave di un luogo, uguale a chiave() di tools/luoghi.py. */
+function chiaveLuogo(e) {
+  const n = (s) => String(s ?? "").split(/\s+/).filter(Boolean).join(" ").toLowerCase();
+  let sede = e.sede;
+  if (!sede) {
+    sede = e.luogo ?? "";
+    const pezzi = sede.split(",");
+    if (e.comune && pezzi.length > 1 && pezzi.at(-1).trim().toLowerCase() === e.comune.trim().toLowerCase()) {
+      sede = pezzi.slice(0, -1).join(",");
+    }
+  }
+  return `${n(sede)}|${n(e.comune)}`;
+}
+
+/* La mappa sta sotto la barra fissa e si apre dall'interruttore "Lista | Mappa",
+   che segue chi scorre. Aperta, mostra gli eventi che i filtri lasciano a vista. */
+function bloccoMappa() {
+  return `<div class="mappa-blocco" id="mappa-blocco" hidden>
+      <div class="mappa" id="mappa"></div>
+      <p class="mappa-nota" id="mappa-nota" hidden></p>
+    </div>`;
+}
+
+function segnaVista() {
+  document.querySelectorAll("#app [data-vista]").forEach((b) => {
+    const on = (b.dataset.vista === "mappa") === !!STATO.mappaAperta;
+    b.classList.toggle("sel", on);
+    b.setAttribute("aria-pressed", on);
+  });
+}
+
+let CARICAMENTO_MAPPA = null;
+
+function caricaScript(src) {
+  return new Promise((ok, ko) => {
+    const s = document.createElement("script");
+    s.src = src;
+    s.onload = ok;
+    s.onerror = () => ko(new Error(src));
+    document.head.append(s);
+  });
+}
+
+function caricaMappa() {
+  if (!CARICAMENTO_MAPPA) {
+    const css = document.createElement("link");
+    css.rel = "stylesheet";
+    css.href = MAPPA + "maplibre-gl.css";
+    document.head.append(css);
+    CARICAMENTO_MAPPA = Promise.all([
+      import(MAPPA + "maplibre-gl.mjs"),
+      caricaScript(MAPPA + "pmtiles.js"),
+      caricaScript(MAPPA + "basemaps.js"),
+      fetch("/dati/luoghi.json", { cache: "no-cache" }).then((r) => (r.ok ? r.json() : {})),
+    ]).then(([ml, , , luoghi]) => {
+      ml.addProtocol("pmtiles", new window.pmtiles.Protocol().tile);
+      STATO.luoghi = luoghi;
+      return ml;
+    });
+    CARICAMENTO_MAPPA.catch(() => { CARICAMENTO_MAPPA = null; });
+  }
+  return CARICAMENTO_MAPPA;
+}
+
+const chiaro = () => matchMedia("(prefers-color-scheme: light)").matches;
+function colore(nome) {
+  return getComputedStyle(document.documentElement).getPropertyValue(nome).trim();
+}
+
+function stileMappa() {
+  const tema = chiaro() ? "light" : "dark";
+  const base = location.origin + MAPPA;
+  return {
+    version: 8,
+    glyphs: base + "font/{fontstack}/{range}.pbf",
+    sprite: base + "sprite/" + tema,
+    sources: {
+      protomaps: {
+        type: "vector",
+        url: "pmtiles://" + base + "bergamo.pmtiles",
+        attribution: '<a href="https://www.openstreetmap.org/copyright" rel="noopener">© OpenStreetMap</a>'
+          + ' · <a href="https://protomaps.com" rel="noopener">Protomaps</a>',
+      },
+    },
+    layers: window.basemaps.layers("protomaps", window.basemaps.namedFlavor(tema), { lang: "it" }),
+  };
+}
+
+function puntiMappa() {
+  const per = new Map();
+  let senza = 0;
+  document.querySelectorAll("#app .giorno li[data-i]").forEach((li) => {
+    if (li.hidden || li.closest(".giorno")?.hidden) return;
+    const r = STATO.righe[Number(li.dataset.i)];
+    const pos = STATO.luoghi?.[chiaveLuogo(r.e)];
+    if (!pos) { senza += 1; return; }
+    const k = `${pos[0]},${pos[1]}`;
+    if (!per.has(k)) per.set(k, { pos, ids: [] });
+    per.get(k).ids.push(Number(li.dataset.i));
+  });
+  const features = [...per.values()].map(({ pos, ids }) => ({
+    type: "Feature",
+    geometry: { type: "Point", coordinates: [pos[1], pos[0]] },
+    // L'icona del punto è la categoria più presente fra i suoi eventi.
+    properties: { ids: ids.join(","), n: ids.length, esatto: pos[2] === "l" ? 1 : 0, cat: catPrevalente(ids) },
+  }));
+  return { geo: { type: "FeatureCollection", features }, senza };
+}
+
+function catPrevalente(ids) {
+  const c = new Map();
+  ids.forEach((i) => { const k = STATO.righe[i].e.categoria; c.set(k, (c.get(k) ?? 0) + 1); });
+  return [...c.entries()].sort((a, b) => b[1] - a[1])[0][0];
+}
+
+/* Le icone dei punti: l'emoji della categoria in un disco, disegnata su un canvas
+   (MapLibre non sa scrivere emoji a colori nei suoi testi). Due versioni per
+   categoria: bordo pieno = posto esatto, bordo tratteggiato = centro del comune. */
+function iconeMappa(m) {
+  const acc = colore("--acc") || "#D8FA3C";
+  const fondo = colore("--bg") || "#141110";
+  const R = 2;                               // disegnate a doppia risoluzione
+  const lato = 44 * R;
+  const fai = (emoji, esatto) => {
+    const c = document.createElement("canvas");
+    c.width = c.height = lato;
+    const x = c.getContext("2d");
+    const centro = lato / 2, raggio = lato / 2 - 3 * R;
+    x.beginPath();
+    x.arc(centro, centro, raggio, 0, Math.PI * 2);
+    x.fillStyle = fondo;
+    x.shadowColor = "rgba(0,0,0,.45)";
+    x.shadowBlur = 6 * R;
+    x.fill();
+    x.shadowBlur = 0;
+    x.lineWidth = 3 * R;
+    x.strokeStyle = acc;
+    if (!esatto) x.setLineDash([5 * R, 4 * R]);
+    x.stroke();
+    x.font = `${22 * R}px "Apple Color Emoji","Segoe UI Emoji","Noto Color Emoji",sans-serif`;
+    x.textAlign = "center";
+    x.textBaseline = "middle";
+    x.fillText(emoji, centro, centro + 1.5 * R);
+    return x.getImageData(0, 0, lato, lato);
+  };
+  const tutte = Object.entries(STATO.icone).concat([["", "✨"]]);
+  tutte.forEach(([k, emoji]) => {
+    for (const esatto of [1, 0]) {
+      const id = `cat-${k}-${esatto}`;
+      if (!m.hasImage(id)) m.addImage(id, fai(emoji, esatto), { pixelRatio: R });
+    }
+  });
+}
+
+function aggiornaMappa() {
+  const m = STATO?.mappa;
+  if (!m || !m.getSource("eventi")) return;
+  const { geo, senza } = puntiMappa();
+  m.getSource("eventi").setData(geo);
+  const nota = $("#mappa-nota");
+  if (nota) {
+    nota.hidden = !senza;
+    nota.textContent = senza === 1
+      ? "1 evento a vista non ha una posizione e sulla mappa non c'è."
+      : `${senza} eventi a vista non hanno una posizione e sulla mappa non ci sono.`;
+  }
+}
+
+function schedaPunto(props) {
+  const ids = String(props.ids).split(",").map(Number);
+  const primo = STATO.righe[ids[0]].e;
+  const luoghi = [...new Set(ids.map((i) => STATO.righe[i].e.sede || STATO.righe[i].e.luogo).filter(Boolean))];
+  const dove = props.esatto
+    ? `<p class="dove-mappa"><b>${esc(luoghi[0] ?? "")}</b>${primo.comune ? ` · ${esc(primo.comune)}` : ""}</p>`
+    : `<p class="dove-mappa"><b>${esc(primo.comune ?? "")}</b></p><span class="approssimata">Posizione approssimativa: il centro del comune</span>`;
+  const righe = ids.map((i) => {
+    const { e, data } = STATO.righe[i];
+    const p = badgePrezzo(e.prezzo);
+    return `<li><button type="button" data-vai="${i}">
+        <span class="quando">${esc(nomeGiorno(data).slice(0, 3))} ${esc(e.ora ?? "")}</span>
+        <span class="cosa">${esc(e.nome)}${props.esatto ? "" : `<small>${esc(e.sede || e.luogo || "")}</small>`}</span>
+        <span class="${p.cls}">${esc(p.testo)}</span></button></li>`;
   }).join("");
-  // Sulla pagina di riposo il piede resta essenziale: citare il periodo di una guida
-  // già finita, o spiegare i badge prezzo che nessuno sta vedendo, è solo rumore.
-  const minuto = opz.minimale ? "" : `
-      ${avviso ? esc(avviso) + "<br>" : ""}
-      Guida ${esc(guida.formato)} ${esc(guida.periodo.da)} → ${esc(guida.periodo.a)}.
-      Dove c'è scritto <strong>n.d.</strong> il prezzo non è pubblicato dalle fonti: chiedi all'ingresso.
-      Gli orari possono cambiare — verifica sempre sul canale dell'organizzatore.`;
-  // Il tour vive solo sulla home con una guida: sulla pagina di riposo non ha
-  // niente da mostrare.
-  const tour = opz.minimale ? ""
-    : '<button type="button" class="link" data-azione="tour">Come funziona il sito</button> · ';
-  // Il link all'informativa sta su tutte le pagine, anche quella di riposo:
-  // statico.py lo mette nel suo piede, e questo lo sostituisce sulla home.
-  const legale = `<p class="minuto">${tour}<a href="/privacy/">Privacy e cookie</a></p>`;
-  return `<footer class="piede">
-    <div class="occhiello"><span>Scrivici</span></div>
-    <div class="contatti">${contatti}</div>
-    ${minuto ? `<p class="minuto">${minuto}</p>` : ""}
-    ${legale}
-  </footer>`;
+  return `<div class="scheda-mappa">${dove}<ul>${righe}</ul></div>`;
+}
+
+async function apriMappa() {
+  const box = $("#mappa");
+  if (!box) return;
+  STATO.mappaAperta = true;
+  $("#mappa-blocco").hidden = false;
+  segnaVista();
+  if (STATO.mappa) { STATO.mappa.resize(); aggiornaMappa(); return; }
+
+  let ml;
+  try {
+    ml = await caricaMappa();
+  } catch {
+    box.innerHTML = '<p class="mappa-errore">La mappa non si è caricata. Riprova tra poco.</p>';
+    return;
+  }
+  if (!STATO.mappaAperta || STATO.mappa || $("#mappa") !== box) return;
+  box.innerHTML = "";
+
+  const m = new ml.Map({
+    container: box,
+    style: stileMappa(),
+    bounds: RIQUADRO,
+    maxBounds: [[RIQUADRO[0][0] - 0.3, RIQUADRO[0][1] - 0.2], [RIQUADRO[1][0] + 0.3, RIQUADRO[1][1] + 0.2]],
+    maxZoom: 17,
+    attributionControl: { compact: true },
+    cooperativeGestures: true,     // su telefono la pagina scorre: la mappa si muove con due dita
+    locale: {
+      "CooperativeGesturesHandler.WindowsHelpText": "Usa Ctrl + rotella per lo zoom",
+      "CooperativeGesturesHandler.MacHelpText": "Usa ⌘ + rotella per lo zoom",
+      "CooperativeGesturesHandler.MobileHelpText": "Usa due dita per muovere la mappa",
+      "NavigationControl.ZoomIn": "Avvicina",
+      "NavigationControl.ZoomOut": "Allontana",
+      "NavigationControl.ResetBearing": "Orienta a nord",
+    },
+  });
+  STATO.mappa = m;
+  m.addControl(new ml.NavigationControl({ showCompass: false }), "top-right");
+
+  m.on("load", () => {
+    const acc = colore("--acc") || "#D8FA3C";
+    const fondo = colore("--bg") || "#141110";
+    const testo = colore("--on-acc") || fondo;
+    m.addSource("eventi", { type: "geojson", data: { type: "FeatureCollection", features: [] } });
+    iconeMappa(m);
+    const icona = ["concat", "cat-",
+      ["case", ["has", ["get", "cat"], ["literal", STATO.icone]], ["get", "cat"], ""],
+      "-", ["to-string", ["get", "esatto"]]];
+    m.addLayer({
+      id: "eventi-punti", type: "symbol", source: "eventi",
+      layout: {
+        "icon-image": icona,
+        "icon-size": ["step", ["get", "n"], 1, 2, 1.12, 5, 1.25],
+        "icon-allow-overlap": true,
+        "symbol-sort-key": ["-", 0, ["get", "n"]],
+      },
+    });
+    // Più eventi nello stesso posto: un bollino col numero, in alto a destra.
+    m.addLayer({
+      id: "eventi-conta", type: "circle", source: "eventi",
+      filter: [">", ["get", "n"], 1],
+      paint: { "circle-radius": 9, "circle-color": colore("--hot") || "#FF2E93",
+               "circle-translate": [15, -15], "circle-stroke-width": 2, "circle-stroke-color": fondo },
+    });
+    m.addLayer({
+      id: "eventi-numeri", type: "symbol", source: "eventi",
+      filter: [">", ["get", "n"], 1],
+      layout: {
+        "text-field": ["to-string", ["get", "n"]],
+        "text-font": ["Noto Sans Medium"],
+        "text-size": 11,
+        "text-allow-overlap": true,
+        "icon-allow-overlap": true,
+      },
+      paint: { "text-color": testo, "text-translate": [15, -15] },
+    });
+    aggiornaMappa();
+    const fs = puntiMappa().geo.features;
+    if (fs.length) {
+      const b = new ml.LngLatBounds();
+      fs.forEach((f) => b.extend(f.geometry.coordinates));
+      m.fitBounds(b, { padding: 50, maxZoom: 13, duration: 0 });
+    }
+  });
+
+  m.on("click", "eventi-punti", (ev) => {
+    const f = ev.features?.[0];
+    if (!f) return;
+    const pop = new ml.Popup({ maxWidth: "320px", className: "popup-eventi" })
+      .setLngLat(f.geometry.coordinates)
+      .setHTML(schedaPunto(f.properties))
+      .addTo(m);
+    pop.getElement().addEventListener("click", (e) => {
+      const b = e.target.closest("[data-vai]");
+      if (!b) return;
+      const li = document.querySelector(`#app li[data-i="${b.dataset.vai}"]`);
+      if (!li) return;
+      li.scrollIntoView({ block: "center" });
+      li.classList.remove("lampo");
+      void li.offsetWidth;
+      li.classList.add("lampo");
+    });
+  });
+  m.on("mouseenter", "eventi-punti", () => { m.getCanvas().style.cursor = "pointer"; });
+  m.on("mouseleave", "eventi-punti", () => { m.getCanvas().style.cursor = ""; });
+}
+
+function chiudiMappa() {
+  STATO.mappaAperta = false;
+  const blocco = $("#mappa-blocco");
+  if (blocco) blocco.hidden = true;
+  segnaVista();
 }
 
 /* ------------------------------------------------------------------ tour
 
-   Chi entra per la prima volta vede un giro guidato: la pagina si scurisce, una
-   cornice illumina un pezzo alla volta e un riquadro spiega cosa fa. Si salta in
-   qualsiasi momento (bottone, Esc o click fuori), e si rivede da "Come funziona
-   il sito" nel piede.
+   Chi entra per la prima volta vede un giro guidato. Si salta in qualsiasi
+   momento (bottone, Esc o click fuori), e si rivede da "Come funziona il sito"
+   nel piede. Che sia già stato visto lo ricorda un cookie tecnico, `eb_tour`,
+   scritto solo alla chiusura.
 
-   Che sia già stato visto lo ricorda un cookie tecnico, `eb_tour`, come il
-   profilo: niente server, e si scrive solo quando lo si chiude — a "Fine" o a
-   "Salta" — mai all'arrivo. Chi cancella i cookie lo rivede, ed è giusto così.
-
-   !! TOUR va tenuto allineato al sito. Ogni modifica che aggiunge, toglie o
-   cambia una funzione della home — un filtro, un bottone, una sezione, il modo
-   in cui si legge una riga — aggiorna anche i passi qui sotto, nella stessa
-   modifica. Il controllo meccanico è `python3 tools/prova-tour.py`: apre la home
-   e fallisce se un passo non trova più il suo pezzo di pagina. Che un passo
-   *manchi* invece non lo vede nessun codice: quello resta un'abitudine, scritta
-   anche in CLAUDE.md.
-
-   Ogni passo: `cerca` è una lista di selettori in ordine di preferenza (vince il
-   primo con un elemento visibile); senza `cerca` il riquadro sta al centro.
-   `facoltativo` vuol dire che quel pezzo può legittimamente mancare — niente
-   cinema questa settimana, nessun evento fuori guida — e allora il passo si
-   salta invece di fallire. Testi corti: è un tour, non un manuale. */
+   !! TOUR va tenuto allineato al sito: ogni modifica a una funzione della pagina
+   aggiorna anche i passi qui sotto, nella stessa modifica. Il controllo meccanico
+   è `tools/prova-tour.py`. `facoltativo` = quel pezzo può legittimamente mancare. */
 
 const TOUR = [
   { titolo: "Benvenuto su Eventibergamo",
-    testo: "Ogni settimana scegliamo gli eventi di Bergamo e provincia. Ti mostriamo come usare il sito: ci vogliono trenta secondi." },
-  { cerca: [".tabs"], facoltativo: true,
-    titolo: "Le guide e il cinema",
-    testo: "Quando due guide si sovrappongono le trovi qui. «Al cinema» porta ai film in sala, con orari e prezzi sala per sala, e filtri per genere, giorno, orario e sala." },
-  { cerca: [".switch"], facoltativo: true,
-    titolo: "Solo la guida, o tutto",
-    testo: "La guida è la nostra selezione. «Tutti gli eventi» aggiunge anche quelli che abbiamo trovato e non scelto, più chiari." },
+    testo: "Tutti gli eventi di Bergamo e provincia dei prossimi giorni, più i film in sala, in una pagina sola. Ti mostriamo come usarla: trenta secondi." },
+  { cerca: [".tabs"],
+    titolo: "Oggi, weekend, cinema",
+    testo: "Scorciatoie: gli eventi di oggi, quelli del weekend, tutti i giorni. «Cinema» porta alla programmazione completa delle sale, «Archivio» alle serate passate, mese per mese." },
+  { cerca: [".barra"],
+    titolo: "Cerca e scegli il giorno",
+    testo: "Scrivi un nome, un locale, un comune o un film. Sotto, quando: tutto, oggi, stasera (dalle 17), domani, il weekend, o un giorno preciso. La barra ti segue mentre scorri." },
   { cerca: ["#filtro-cat"],
-    titolo: "Filtro 1: la categoria",
-    testo: "Che tipo di evento è: concerti, sagre, teatro… Tocca una categoria per vedere solo quella; se ne accendi più di una si sommano, ritocca per spegnerla." },
+    titolo: "Categorie",
+    testo: "Tocca una o più categorie: concerti, sagre, teatro… «Film in sala» mostra i film del giorno. Ritocca per spegnerle." },
   { cerca: ["#filtro-parole"], facoltativo: true,
-    titolo: "Filtro 2: la parola chiave",
-    testo: "Com'è la serata: genere, pubblico, formato. Una parola alla volta. Mostra solo le parole delle categorie che hai acceso. È un filtro separato: se usi tutti e due restano gli eventi che hanno sia la categoria sia la parola." },
-  { cerca: [".giorno li[data-cat]"],
+    titolo: "Parole chiave",
+    testo: "Com'è la serata: genere, pubblico, formato. Una alla volta. Restano solo le parole che con gli altri filtri trovano qualcosa." },
+  { cerca: ["#filtro-extra"],
+    titolo: "Zona, orario, gratis",
+    testo: "Zona e fascia oraria dalle tendine, poi solo gratis o solo quelli da non perdere. I filtri si sommano; «Azzera i filtri» rimette tutto." },
+  { cerca: [".vista"],
+    titolo: "Lista o mappa",
+    testo: "«Mappa» mostra dove sono gli eventi a vista, e segue i filtri. Ogni punto ha l'icona della categoria; toccalo per vedere cosa c'è lì. Bordo tratteggiato = sappiamo solo il comune, non il posto esatto. «Lista» la richiude." },
+  { cerca: [".giorno li[data-i]"], facoltativo: true,
     titolo: "Come si legge un evento",
-    testo: "Ora, nome, luogo e zona. A destra il prezzo: «n.d.» vuol dire che le fonti non lo pubblicano, chiedi all'ingresso." },
-  { cerca: [".giorno .kw"], facoltativo: true,
-    titolo: "Le parole sotto ogni evento",
-    testo: "Sono le stesse del filtro 2: toccane una e il filtro si accende su quella parola. In cima compare «togli» per spegnerlo." },
-  { cerca: [".piu a"], facoltativo: true,
-    titolo: "Tutto il resto del giorno",
-    testo: "Ogni giorno ha la sua pagina, con anche gli eventi rimasti fuori dalla guida." },
+    testo: "Ora d'inizio (e di fine, se la sappiamo), nome, luogo e zona, prezzo: «n.d.» vuol dire che le fonti non lo pubblicano. Tocca l'evento per andare alla sua fonte; dove non possiamo linkarla ti portiamo a una ricerca." },
+  { cerca: ["details.cine"], facoltativo: true,
+    titolo: "Al cinema",
+    testo: "In fondo a ogni giorno, i film in sala quel giorno, con sale e orari. Seguono zona, orario e ricerca." },
   { cerca: [".invito", ".apri-profilo"],
     titolo: "Il tuo profilo",
-    testo: "Scegli le categorie che ti interessano: quando torni trovi la guida già filtrata. Resta su questo dispositivo, senza account." },
+    testo: "Scegli le categorie che ti interessano: quando torni le trovi già accese. Resta su questo dispositivo, senza account." },
   { titolo: "Tutto qui",
     testo: "Puoi rivedere questo giro quando vuoi da «Come funziona il sito», in fondo alla pagina. Lì accanto c'è anche cosa facciamo, e non facciamo, con i tuoi dati." },
 ];
@@ -735,14 +1004,11 @@ const COOKIE_TOUR = "eb_tour";
 function tourVisto() {
   return document.cookie.split("; ").some((c) => c.startsWith(COOKIE_TOUR + "="));
 }
-
 function segnaTourVisto() {
   const sicuro = location.protocol === "https:" ? "; Secure" : "";
   document.cookie = `${COOKIE_TOUR}=1; Max-Age=${UN_ANNO}; Path=/; SameSite=Lax${sicuro}`;
 }
 
-/* Il primo elemento *visibile* fra quelli che il passo accetta: una riga
-   nascosta da un filtro ha un rettangolo vuoto, e illuminerebbe il nulla. */
 function bersaglio(passo) {
   for (const sel of passo.cerca ?? []) {
     const el = [...document.querySelectorAll(`#app ${sel}`)].find((x) => x.getClientRects().length);
@@ -753,8 +1019,6 @@ function bersaglio(passo) {
 
 function avviaTour() {
   if (!STATO || document.querySelector(".tour-velo")) return;
-  // I passi si decidono adesso, sulla pagina com'è: un pezzo che manca non si
-  // illumina a vuoto, si salta.
   const passi = TOUR.filter((p) => !p.cerca || bersaglio(p));
   let i = 0;
 
@@ -770,8 +1034,6 @@ function avviaTour() {
   document.body.append(velo, luce, box);
   const prima = document.activeElement;
 
-  // `behavior: "instant"` perché html ha scroll-behavior: smooth, e con lo
-  // scorrimento morbido il rettangolo misurato subito dopo sarebbe quello vecchio.
   function centra(el) {
     const r = el.getBoundingClientRect();
     const y = scrollY + r.top - Math.max(16, (innerHeight - r.height) / 2 - 80);
@@ -783,7 +1045,6 @@ function avviaTour() {
     const bw = Math.min(380, innerWidth - 32);
     box.style.width = `${bw}px`;
     if (!el) {
-      // Passo senza bersaglio: niente cornice, riquadro al centro.
       luce.style.cssText = `top:${innerHeight / 2}px;left:${innerWidth / 2}px;width:0;height:0;border-width:0`;
       box.style.left = `${(innerWidth - bw) / 2}px`;
       box.style.top = `${Math.max(16, (innerHeight - box.offsetHeight) / 2)}px`;
@@ -796,7 +1057,7 @@ function avviaTour() {
     const sotto = innerHeight - r.bottom - m - 14;
     const top = sotto >= bh ? r.bottom + m + 14
       : r.top - m - 14 >= bh ? r.top - m - 14 - bh
-      : innerHeight - bh - 16;                        // non ci sta da nessuna parte: in basso
+      : innerHeight - bh - 16;
     box.style.top = `${Math.max(16, top)}px`;
     box.style.left = `${Math.min(Math.max(16, r.left), innerWidth - bw - 16)}px`;
   }
@@ -825,7 +1086,6 @@ function avviaTour() {
     velo.remove(); luce.remove(); box.remove();
     removeEventListener("resize", posiziona);
     removeEventListener("keydown", tasti);
-    // Si torna dove si era partiti, cioè in cima: è lì che si arriva sul sito.
     scrollTo({ top: 0, behavior: "instant" });
     prima?.focus?.();
   }
@@ -848,8 +1108,6 @@ function avviaTour() {
     else if (a === "avanti") vai(1);
     else if (a === "indietro") vai(-1);
   });
-  // Il velo prende i click fuori dal riquadro: durante il tour la pagina non si
-  // tocca, e un click fuori vale come "salta".
   velo.addEventListener("click", chiudi);
   addEventListener("resize", posiziona);
   addEventListener("keydown", tasti);
@@ -862,20 +1120,21 @@ fetch("/dati/corrente.json", { cache: "no-cache" })
   .then((r) => (r.ok ? r.json() : Promise.reject(new Error(r.status))))
   .then((dati) => {
     const oggi = oggiRoma();
-    const { valide, inCorso, attiva } = scegli(dati.guide ?? [], oggi);
-    const cinema = scegliCinema(dati.cinema, oggi);
-    if (!attiva) return renderRiposo(dati, cinema);
-    STATO = { dati, oggi, valide, inCorso, attiva, cinema, filtri: new Set(), tutti: false,
-              profilo: leggiProfilo(), riparti: true, kw: null, kwAperte: false };
-    renderGuida();
-    // Il tour parte a font caricati: con i font di ripiego le misure dei pezzi
-    // da illuminare sarebbero altre, e la cornice cadrebbe di traverso.
+    if (!(dati.giorni ?? []).some((g) => g.data >= oggi)) return renderRiposo(dati);
+    const quandoPagina = $("#app")?.dataset.quando || "tutto";
+    const generi = {};
+    (dati.cinema ?? []).forEach((c) => (c.generi ?? []).forEach((g) => { generi[g.chiave] = g; }));
+    STATO = { dati, oggi, quandoPagina, f: filtriVuoti(quandoPagina), profilo: leggiProfilo(),
+              icone: Object.fromEntries(dati.categorie.map((c) => [c.chiave, c.icona])), generi,
+              righe: [], mappa: null, mappaAperta: false };
+    // Le categorie del profilo valgono all'arrivo, se l'indirizzo non ne dice altre.
+    const daIndirizzo = leggiIndirizzo(STATO.f);
+    if (!daIndirizzo && profiloAttivo()) STATO.f.cat = new Set(profiloAttivo().cat);
+    render();
     if (!tourVisto()) document.fonts.ready.then(() => requestAnimationFrame(avviaTour));
   })
-  /* Se il JSON non arriva non si cancella niente: in pagina c'è già la guida
-     scritta da statico.py, ed è comunque più utile di un cartello di scuse.
-     Solo se davvero non c'è nulla — pagina servita senza pre-render — si ricade
-     sulla schermata di riposo. */
+  /* Se il JSON non arriva non si cancella niente: in pagina c'è già quello che ha
+     scritto statico.py, ed è più utile di un cartello di scuse. */
   .catch(() => {
     if (!document.querySelector("#app header")) renderRiposo(null);
   });

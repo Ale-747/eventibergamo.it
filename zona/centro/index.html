@@ -1,5 +1,5 @@
 <!doctype html>
-<html lang="it" data-tema="weekend">
+<html lang="it">
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
@@ -21,7 +21,9 @@
 <link rel="icon" href="/favicon.svg" type="image/svg+xml">
 <link rel="apple-touch-icon" href="/apple-touch-icon.png">
 <link rel="manifest" href="/site.webmanifest">
-<meta name="theme-color" content="#141110">
+<meta name="color-scheme" content="dark light">
+<meta name="theme-color" content="#141110" media="(prefers-color-scheme: dark)">
+<meta name="theme-color" content="#EFE6D6" media="(prefers-color-scheme: light)">
 <link rel="preload" href="/font/archivo-latin-400-normal.woff2" as="font" type="font/woff2" crossorigin>
 <link rel="stylesheet" href="/stile.css">
 </head>
@@ -31,782 +33,719 @@
       <div class="marchio"><a href="/"><span class="punto"></span><b>Eventibergamo</b></a></div>
       <div class="occhiello"><span>Zona</span></div>
       <h1>Centro<em>a Bergamo</em></h1>
-      <div class="pillola">17 in arrivo · 896 in tutto</div>
+      <div class="pillola">9 in arrivo · 896 in tutto</div>
       <p class="sommario">Bergamo città: Città Alta, il centro, i locali e i palchi dentro le mura e appena fuori.</p>
     </header>
-    <section class="giorno" id="arrivo"><h2>In arrivo</h2><ul class="lista"><li data-cat="cinema" class="primo">
-        <div class="ora">15:00</div>
-        <div class="corpo">
-          <div class="nome"><i>🎬</i>Il male non esiste, con le docenti UniBg</div>
-          <div class="dove"><a href="/2026/12/02-mercoledi/">mercoledì 2 dicembre 2026</a> · Cinema San Marco, Bergamo <span class="zona">Centro</span></div>
-          <div class="kw"><span>cinema docet</span><span>dibattito</span><span>hamaguchi</span></div>
-        </div>
-        <div class="prezzo">gratis</div>
-      </li><li data-cat="danza">
-        <div class="ora">20:00</div>
-        <div class="corpo">
-          <div class="nome"><i>💃</i>Tango argentino El Último Tren</div>
-          <div class="dove"><a href="/2026/12/02-mercoledi/">mercoledì 2 dicembre 2026</a> · NXT Piazzale Alpini, Bergamo <span class="zona">Centro</span></div>
-          <div class="kw"><span>tango</span><span>milonga</span></div>
-        </div>
-        <div class="prezzo nd">n.d.</div>
-      </li><li data-cat="cena">
-        <div class="ora">20:30</div>
-        <div class="corpo">
-          <div class="nome"><i>🍷</i>Oggi Roero: percorso vegetale e vini</div>
-          <div class="dove"><a href="/2026/12/02-mercoledi/">mercoledì 2 dicembre 2026</a> · Enoteca numero 14, Pedrengo <span class="zona">Centro</span></div>
-          <div class="kw"><span>cucina vegetale</span><span>vini</span><span>degustazione</span></div>
-        </div>
-        <div class="prezzo pay">40€</div>
-      </li><li data-cat="cinema">
-        <div class="ora">20:45</div>
-        <div class="corpo">
-          <div class="nome"><i>🎬</i>Psycho di Gus Van Sant</div>
-          <div class="dove"><a href="/2026/12/02-mercoledi/">mercoledì 2 dicembre 2026</a> · Auditorium A.M. Mozzoni, Mozzo <span class="zona">Centro</span></div>
-          <div class="kw"><span>visioni di classici</span><span>remake</span><span>dibattito</span></div>
-        </div>
-        <div class="prezzo">gratis</div>
-      </li><li data-cat="cinema">
-        <div class="ora">21:00</div>
-        <div class="corpo">
-          <div class="nome"><i>🎬</i>La ballata del re delle api</div>
-          <div class="dove"><a href="/2026/12/02-mercoledi/">mercoledì 2 dicembre 2026</a> · Sala dell'Orologio, CULT!, Bergamo <span class="zona">Centro</span></div>
-          <div class="kw"><span>versione originale</span><span>prima visione</span></div>
-        </div>
-        <div class="prezzo pay">6,5€</div>
-      </li><li data-cat="cinema">
-        <div class="ora">21:00</div>
-        <div class="corpo">
-          <div class="nome"><i>🎬</i>La Gradiva</div>
-          <div class="dove"><a href="/2026/12/02-mercoledi/">mercoledì 2 dicembre 2026</a> · Lo Schermo Bianco, Bergamo <span class="zona">Centro</span></div>
-          <div class="kw"><span>versione originale</span><span>prima visione</span></div>
-        </div>
-        <div class="prezzo pay">6,5€</div>
-      </li><li data-cat="live">
-        <div class="ora">21:00</div>
-        <div class="corpo">
-          <div class="nome"><i>🎸</i>Wild Roses in concerto</div>
-          <div class="dove"><a href="/2026/12/02-mercoledi/">mercoledì 2 dicembre 2026</a> · MarienPlatz, Bergamo <span class="zona">Centro</span></div>
-          <div class="kw"><span>rock</span><span>birreria</span></div>
-        </div>
-        <div class="prezzo nd">n.d.</div>
-      </li><li data-cat="cinema">
-        <div class="ora">21:00</div>
-        <div class="corpo">
-          <div class="nome"><i>🎬</i>Video Nasty</div>
-          <div class="dove"><a href="/2026/12/02-mercoledi/">mercoledì 2 dicembre 2026</a> · Biblioteca di Seriate, Seriate <span class="zona">Centro</span></div>
-          <div class="kw"><span>versione originale</span><span>sottotitoli</span></div>
-        </div>
-        <div class="prezzo nd">n.d.</div>
-      </li><li data-cat="incontro">
+    <section class="giorno" id="arrivo"><h2>In arrivo</h2><ul class="lista"><li data-cat="incontro" class="primo">
         <div class="ora">17:30</div>
         <div class="corpo">
-          <div class="nome"><i>📚</i>I Tarocchi a Bergamo: sette secoli di storia</div>
-          <div class="dove"><a href="/2026/12/03-giovedi/">giovedì 3 dicembre 2026</a> · Centro Culturale delle Grazie, Bergamo <span class="zona">Centro</span></div>
+          <div class="nome"><i>📚</i><a class="vai" href="https://www.ecodibergamo.it/eventi/eppen/dettaglio/incontri/bergamo/tarocchi_306461/" target="_blank" rel="noopener nofollow">I Tarocchi a Bergamo: sette secoli di storia</a></div>
+          <div class="dove"><a href="/2026/12/03-giovedi/">giovedì 3 dicembre 2026</a> · Centro Culturale delle Grazie, Bergamo <span class="zona">Centro</span> <span class="verso">fonte ↗</span></div>
           <div class="kw"><span>tarocchi</span><span>storia</span><span>dante alighieri</span></div>
         </div>
         <div class="prezzo">gratis</div>
       </li><li data-cat="incontro">
         <div class="ora">17:30</div>
         <div class="corpo">
-          <div class="nome"><i>📚</i>La presenza che trasforma</div>
-          <div class="dove"><a href="/2026/12/03-giovedi/">giovedì 3 dicembre 2026</a> · Biblioteca Tiraboschi, Bergamo <span class="zona">Centro</span></div>
+          <div class="nome"><i>📚</i><a class="vai" href="https://www.ecodibergamo.it/eventi/eppen/dettaglio/letteratura/bergamo/la-presenza-che-trasforma_307804/" target="_blank" rel="noopener nofollow">La presenza che trasforma</a></div>
+          <div class="dove"><a href="/2026/12/03-giovedi/">giovedì 3 dicembre 2026</a> · Biblioteca Tiraboschi, Bergamo <span class="zona">Centro</span> <span class="verso">fonte ↗</span></div>
           <div class="kw"><span>libro</span><span>educazione</span><span>intelligenza artificiale</span></div>
         </div>
         <div class="prezzo">gratis</div>
       </li><li data-cat="sagra">
         <div class="ora">18:00</div>
         <div class="corpo">
-          <div class="nome"><i>🎉</i>Sagra Zola, Taleggio e Bollito</div>
-          <div class="dove"><a href="/2026/12/03-giovedi/">giovedì 3 dicembre 2026</a> · NXT Station, Bergamo <span class="zona">Centro</span></div>
+          <div class="nome"><i>🎉</i><a class="vai" href="https://www.ecodibergamo.it/eventi/eppen/dettaglio/food/bergamo/sagra-zola-taleggio-e-bollito_307901/" target="_blank" rel="noopener nofollow">Sagra Zola, Taleggio e Bollito</a><span class="top">da non perdere</span></div>
+          <div class="dove"><a href="/2026/12/03-giovedi/">giovedì 3 dicembre 2026</a> · NXT Station, Bergamo <span class="zona">Centro</span> <span class="verso">fonte ↗</span></div>
           <div class="kw"><span>zola</span><span>taleggio</span><span>bollito</span></div>
         </div>
         <div class="prezzo nd">n.d.</div>
       </li><li data-cat="laboratorio">
         <div class="ora">18:30</div>
         <div class="corpo">
-          <div class="nome"><i>🛠️</i>Workshop Pinch &amp; Paint</div>
-          <div class="dove"><a href="/2026/12/03-giovedi/">giovedì 3 dicembre 2026</a> · Di terra di mani di fuoco, Torre de' Roveri <span class="zona">Centro</span></div>
+          <div class="nome"><i>🛠️</i><a class="vai" href="https://www.ecodibergamo.it/eventi/eppen/dettaglio/corsi/torre-de-roveri/i-giovedi-in-bottega-workshop-pinch-paint_307385/" target="_blank" rel="noopener nofollow">Workshop Pinch &amp; Paint</a></div>
+          <div class="dove"><a href="/2026/12/03-giovedi/">giovedì 3 dicembre 2026</a> · Di terra di mani di fuoco, Torre de' Roveri <span class="zona">Centro</span> <span class="verso">fonte ↗</span></div>
           <div class="kw"><span>ceramica</span><span>engobbio</span></div>
         </div>
         <div class="prezzo pay">70€</div>
       </li><li data-cat="teatro">
         <div class="ora">21:00</div>
         <div class="corpo">
-          <div class="nome"><i>🎭</i>Stand up open mic con Giò Fattoruso</div>
-          <div class="dove"><a href="/2026/12/03-giovedi/">giovedì 3 dicembre 2026</a> · NXT Piazzale Alpini, Bergamo <span class="zona">Centro</span></div>
+          <div class="nome"><i>🎭</i><a class="vai" href="https://www.eventi.bergamo.it/evento/%f0%9f%8e%aa-gio-fattoruso-cabaret-nxt-piazzale-alpini-bergamo-citta-3/" target="_blank" rel="noopener nofollow">Stand up open mic con Giò Fattoruso</a><span class="top">da non perdere</span></div>
+          <div class="dove"><a href="/2026/12/03-giovedi/">giovedì 3 dicembre 2026</a> · NXT Piazzale Alpini, Bergamo <span class="zona">Centro</span> <span class="verso">fonte ↗</span></div>
           <div class="kw"><span>stand up comedy</span><span>open mic</span></div>
         </div>
         <div class="prezzo">gratis</div>
       </li><li data-cat="live">
         <div class="ora">21:00</div>
         <div class="corpo">
-          <div class="nome"><i>🎸</i>U2 50 – The story, tributo agli U2</div>
-          <div class="dove"><a href="/2026/12/03-giovedi/">giovedì 3 dicembre 2026</a> · Cineteatro Gavazzeni, Seriate <span class="zona">Centro</span></div>
+          <div class="nome"><i>🎸</i><a class="vai" href="https://www.bergamonews.it/evento/al-cineteatro-gavazzeni-tributo-agli-u2/" target="_blank" rel="noopener nofollow">U2 50 – The story, tributo agli U2</a></div>
+          <div class="dove"><a href="/2026/12/03-giovedi/">giovedì 3 dicembre 2026</a> · Cineteatro Gavazzeni, Seriate <span class="zona">Centro</span> <span class="verso">fonte ↗</span></div>
           <div class="kw"><span>tributo</span><span>u2</span></div>
         </div>
         <div class="prezzo nd">n.d.</div>
       </li><li data-cat="live">
         <div class="ora">21:00</div>
         <div class="corpo">
-          <div class="nome"><i>🎸</i>Rose &amp; The Captain in concerto</div>
-          <div class="dove"><a href="/2026/12/03-giovedi/">giovedì 3 dicembre 2026</a> · Fly Pub, Bergamo <span class="zona">Centro</span></div>
+          <div class="nome"><i>🎸</i><a class="vai" href="https://www.eventi.bergamo.it/evento/%f0%9f%8e%b8-rose-the-captain-in-concerto-fly-pub-bergamo-citta-3/" target="_blank" rel="noopener nofollow">Rose &amp; The Captain in concerto</a></div>
+          <div class="dove"><a href="/2026/12/03-giovedi/">giovedì 3 dicembre 2026</a> · Fly Pub, Bergamo <span class="zona">Centro</span> <span class="verso">fonte ↗</span></div>
           <div class="kw"><span>rock</span><span>pub</span></div>
         </div>
         <div class="prezzo nd">n.d.</div>
       </li><li data-cat="live">
         <div class="ora">21:30</div>
         <div class="corpo">
-          <div class="nome"><i>🎸</i>Tributo Vasco Rossi Vascombriccola</div>
-          <div class="dove"><a href="/2026/12/03-giovedi/">giovedì 3 dicembre 2026</a> · Officina del Luppolo, Seriate <span class="zona">Centro</span></div>
+          <div class="nome"><i>🎸</i><a class="vai" href="https://www.eventi.bergamo.it/evento/%f0%9f%8e%b8-tributo-vasco-rossi-vascombriccola-in-concerto-officina-del-luppolo-seriate/" target="_blank" rel="noopener nofollow">Tributo Vasco Rossi Vascombriccola</a></div>
+          <div class="dove"><a href="/2026/12/03-giovedi/">giovedì 3 dicembre 2026</a> · Officina del Luppolo, Seriate <span class="zona">Centro</span> <span class="verso">fonte ↗</span></div>
           <div class="kw"><span>tributo</span><span>vasco rossi</span></div>
         </div>
         <div class="prezzo nd">n.d.</div>
       </li><li data-cat="mostra">
         <div class="ora">—</div>
         <div class="corpo">
-          <div class="nome"><i>🖼️</i>Pittura a Bergamo: Cinquecento-Ottocento</div>
-          <div class="dove"><a href="/2026/12/03-giovedi/">giovedì 3 dicembre 2026</a> · Centro Culturale San Bartolomeo, Bergamo <span class="zona">Centro</span></div>
+          <div class="nome"><i>🖼️</i><a class="vai" href="https://www.bergamonews.it/evento/al-san-bartolomeo-la-mostra-pittura-a-bergamo-dal-cinquecento-allottocento/" target="_blank" rel="noopener nofollow">Pittura a Bergamo: Cinquecento-Ottocento</a></div>
+          <div class="dove"><a href="/2026/12/03-giovedi/">giovedì 3 dicembre 2026</a> · Centro Culturale San Bartolomeo, Bergamo <span class="zona">Centro</span> <span class="verso">fonte ↗</span></div>
           <div class="kw"><span>pittura antica</span><span>galleria ars antiqua</span></div>
         </div>
         <div class="prezzo nd">n.d.</div>
       </li></ul></section>
-    <section class="giorno" id="passati"><h2>Già passati</h2><ul class="lista"><li data-cat="teatro" class="primo">
+    <section class="giorno" id="passati"><h2>Già passati</h2><ul class="lista"><li data-cat="cinema" class="primo">
         <div class="ora">21:00</div>
         <div class="corpo">
-          <div class="nome"><i>🎭</i>Benvenuto nell'AI! di Alessandro Cattelan</div>
-          <div class="dove"><a href="/2026/12/01-martedi/">martedì 1 dicembre 2026</a> · ChorusLife Arena, Bergamo <span class="zona">Centro</span></div>
+          <div class="nome"><i>🎬</i><a class="vai" href="https://lab80.it/it/programmazione/la-ballata-del-re-delle-api" target="_blank" rel="noopener nofollow">La ballata del re delle api</a><span class="top">da non perdere</span></div>
+          <div class="dove"><a href="/2026/12/02-mercoledi/">mercoledì 2 dicembre 2026</a> · Sala dell'Orologio, CULT!, Bergamo <span class="zona">Centro</span> <span class="verso">fonte ↗</span></div>
+          <div class="kw"><span>versione originale</span><span>prima visione</span></div>
+        </div>
+        <div class="prezzo pay">6,5€</div>
+      </li><li data-cat="cinema">
+        <div class="ora">21:00</div>
+        <div class="corpo">
+          <div class="nome"><i>🎬</i><a class="vai" href="https://lab80.it/it/programmazione/la-gradiva" target="_blank" rel="noopener nofollow">La Gradiva</a></div>
+          <div class="dove"><a href="/2026/12/02-mercoledi/">mercoledì 2 dicembre 2026</a> · Lo Schermo Bianco, Bergamo <span class="zona">Centro</span> <span class="verso">fonte ↗</span></div>
+          <div class="kw"><span>versione originale</span><span>prima visione</span></div>
+        </div>
+        <div class="prezzo pay">6,5€</div>
+      </li><li data-cat="live">
+        <div class="ora">21:00</div>
+        <div class="corpo">
+          <div class="nome"><i>🎸</i><a class="vai" href="https://www.eventi.bergamo.it/evento/%f0%9f%8e%b8-wild-roses-in-concerto-marienplatz-bergamo-citta/" target="_blank" rel="noopener nofollow">Wild Roses in concerto</a></div>
+          <div class="dove"><a href="/2026/12/02-mercoledi/">mercoledì 2 dicembre 2026</a> · MarienPlatz, Bergamo <span class="zona">Centro</span> <span class="verso">fonte ↗</span></div>
+          <div class="kw"><span>rock</span><span>birreria</span></div>
+        </div>
+        <div class="prezzo nd">n.d.</div>
+      </li><li data-cat="cinema">
+        <div class="ora">21:00</div>
+        <div class="corpo">
+          <div class="nome"><i>🎬</i><a class="vai" href="https://www.ecodibergamo.it/eventi/eppen/dettaglio/cinema/seriate/video-nasty_306938/" target="_blank" rel="noopener nofollow">Video Nasty</a></div>
+          <div class="dove"><a href="/2026/12/02-mercoledi/">mercoledì 2 dicembre 2026</a> · Biblioteca di Seriate, Seriate <span class="zona">Centro</span> <span class="verso">fonte ↗</span></div>
+          <div class="kw"><span>versione originale</span><span>sottotitoli</span></div>
+        </div>
+        <div class="prezzo nd">n.d.</div>
+      </li><li data-cat="cinema">
+        <div class="ora">20:45</div>
+        <div class="corpo">
+          <div class="nome"><i>🎬</i><a class="vai" href="https://www.ecodibergamo.it/eventi/eppen/dettaglio/cinema/mozzo/visioni-di-classici-2026-psycho-di-gus-van-sant_307907/" target="_blank" rel="noopener nofollow">Psycho di Gus Van Sant</a></div>
+          <div class="dove"><a href="/2026/12/02-mercoledi/">mercoledì 2 dicembre 2026</a> · Auditorium A.M. Mozzoni, Mozzo <span class="zona">Centro</span> <span class="verso">fonte ↗</span></div>
+          <div class="kw"><span>visioni di classici</span><span>remake</span><span>dibattito</span></div>
+        </div>
+        <div class="prezzo">gratis</div>
+      </li><li data-cat="cena">
+        <div class="ora">20:30</div>
+        <div class="corpo">
+          <div class="nome"><i>🍷</i><a class="vai" href="https://www.ecodibergamo.it/eventi/eppen/dettaglio/food/pedrengo/oggi-roero-percorso-vegetale-e-vini-del-roero_307875/" target="_blank" rel="noopener nofollow">Oggi Roero: percorso vegetale e vini</a></div>
+          <div class="dove"><a href="/2026/12/02-mercoledi/">mercoledì 2 dicembre 2026</a> · Enoteca numero 14, Pedrengo <span class="zona">Centro</span> <span class="verso">fonte ↗</span></div>
+          <div class="kw"><span>cucina vegetale</span><span>vini</span><span>degustazione</span></div>
+        </div>
+        <div class="prezzo pay">40€</div>
+      </li><li data-cat="danza">
+        <div class="ora">20:00</div>
+        <div class="corpo">
+          <div class="nome"><i>💃</i><a class="vai" href="https://www.eventi.bergamo.it/evento/%f0%9f%95%ba-tango-argentino-el-ultimo-tren-nxt-piazzale-alpini-bergamo-citta-17/" target="_blank" rel="noopener nofollow">Tango argentino El Último Tren</a><span class="top">da non perdere</span></div>
+          <div class="dove"><a href="/2026/12/02-mercoledi/">mercoledì 2 dicembre 2026</a> · NXT Piazzale Alpini, Bergamo <span class="zona">Centro</span> <span class="verso">fonte ↗</span></div>
+          <div class="kw"><span>tango</span><span>milonga</span></div>
+        </div>
+        <div class="prezzo nd">n.d.</div>
+      </li><li data-cat="cinema">
+        <div class="ora">15:00</div>
+        <div class="corpo">
+          <div class="nome"><i>🎬</i><a class="vai" href="https://www.ecodibergamo.it/eventi/eppen/dettaglio/cinema/bergamo/il-male-non-esiste-lo-scontro-tra-comunita-e-logiche-di-sviluppo_307380/" target="_blank" rel="noopener nofollow">Il male non esiste, con le docenti UniBg</a></div>
+          <div class="dove"><a href="/2026/12/02-mercoledi/">mercoledì 2 dicembre 2026</a> · Cinema San Marco, Bergamo <span class="zona">Centro</span> <span class="verso">fonte ↗</span></div>
+          <div class="kw"><span>cinema docet</span><span>dibattito</span><span>hamaguchi</span></div>
+        </div>
+        <div class="prezzo">gratis</div>
+      </li><li data-cat="teatro">
+        <div class="ora">21:00</div>
+        <div class="corpo">
+          <div class="nome"><i>🎭</i><a class="vai" href="https://www.ecodibergamo.it/eventi/eppen/dettaglio/spettacoli/bergamo/benvenuto-nellai-di-alessandro-cattelan_305635/" target="_blank" rel="noopener nofollow">Benvenuto nell'AI! di Alessandro Cattelan</a><span class="top">da non perdere</span></div>
+          <div class="dove"><a href="/2026/12/01-martedi/">martedì 1 dicembre 2026</a> · ChorusLife Arena, Bergamo <span class="zona">Centro</span> <span class="verso">fonte ↗</span></div>
           <div class="kw"><span>one man show</span><span>intelligenza artificiale</span><span>comicità</span></div>
         </div>
         <div class="prezzo nd">n.d.</div>
       </li><li data-cat="cinema">
         <div class="ora">21:00</div>
         <div class="corpo">
-          <div class="nome"><i>🎬</i>L'essere amato</div>
-          <div class="dove"><a href="/2026/12/01-martedi/">martedì 1 dicembre 2026</a> · Lo Schermo Bianco, Bergamo <span class="zona">Centro</span></div>
+          <div class="nome"><i>🎬</i><a class="vai" href="https://lab80.it/it/programmazione/l-essere-amato" target="_blank" rel="noopener nofollow">L'essere amato</a></div>
+          <div class="dove"><a href="/2026/12/01-martedi/">martedì 1 dicembre 2026</a> · Lo Schermo Bianco, Bergamo <span class="zona">Centro</span> <span class="verso">fonte ↗</span></div>
           <div class="kw"><span>prima visione</span><span>rodrigo sorogoyen</span></div>
         </div>
         <div class="prezzo pay">6,5€</div>
       </li><li data-cat="cinema">
         <div class="ora">21:00</div>
         <div class="corpo">
-          <div class="nome"><i>🎬</i>Radio Praga – Le onde della libertà</div>
-          <div class="dove"><a href="/2026/12/01-martedi/">martedì 1 dicembre 2026</a> · Auditorium, CULT!, Bergamo <span class="zona">Centro</span></div>
+          <div class="nome"><i>🎬</i><a class="vai" href="https://lab80.it/it/programmazione/radio-praga-le-onde-della-liberta" target="_blank" rel="noopener nofollow">Radio Praga – Le onde della libertà</a></div>
+          <div class="dove"><a href="/2026/12/01-martedi/">martedì 1 dicembre 2026</a> · Auditorium, CULT!, Bergamo <span class="zona">Centro</span> <span class="verso">fonte ↗</span></div>
           <div class="kw"><span>prima visione</span><span>versione originale</span></div>
         </div>
         <div class="prezzo pay">6,5€</div>
       </li><li data-cat="cinema">
         <div class="ora">20:15</div>
         <div class="corpo">
-          <div class="nome"><i>🎬</i>Premio Ermanno Olmi 2026</div>
-          <div class="dove"><a href="/2026/12/01-martedi/">martedì 1 dicembre 2026</a> · Sala dell'Orologio, CULT!, Bergamo <span class="zona">Centro</span></div>
+          <div class="nome"><i>🎬</i><a class="vai" href="https://lab80.it/it/programmazione/premio-ermanno-olmi-2026" target="_blank" rel="noopener nofollow">Premio Ermanno Olmi 2026</a><span class="top">da non perdere</span></div>
+          <div class="dove"><a href="/2026/12/01-martedi/">martedì 1 dicembre 2026</a> · Sala dell'Orologio, CULT!, Bergamo <span class="zona">Centro</span> <span class="verso">fonte ↗</span></div>
           <div class="kw"><span>cortometraggi</span><span>premio</span><span>giovani registi</span></div>
         </div>
         <div class="prezzo">gratis</div>
       </li><li data-cat="incontro">
         <div class="ora">20:00</div>
         <div class="corpo">
-          <div class="nome"><i>📚</i>Il Bene di Socrate e di Platone</div>
-          <div class="dove"><a href="/2026/12/01-martedi/">martedì 1 dicembre 2026</a> · Auditorium Liceo Mascheroni, Bergamo <span class="zona">Centro</span></div>
+          <div class="nome"><i>📚</i><a class="vai" href="https://www.ecodibergamo.it/eventi/eppen/dettaglio/incontri/bergamo/il-bene-di-socrate-e-di-platone_307728/" target="_blank" rel="noopener nofollow">Il Bene di Socrate e di Platone</a></div>
+          <div class="dove"><a href="/2026/12/01-martedi/">martedì 1 dicembre 2026</a> · Auditorium Liceo Mascheroni, Bergamo <span class="zona">Centro</span> <span class="verso">fonte ↗</span></div>
           <div class="kw"><span>filosofia</span><span>conferenza</span></div>
         </div>
         <div class="prezzo pay">10€</div>
       </li><li data-cat="cena">
         <div class="ora">—</div>
         <div class="corpo">
-          <div class="nome"><i>🍷</i>Le vie del riso Carnaroli</div>
-          <div class="dove"><a href="/2026/11/29-domenica/">domenica 29 novembre 2026</a> · Frontemura, Bergamo <span class="zona">Centro</span></div>
+          <div class="nome"><i>🍷</i><a class="vai" href="https://www.instagram.com/p/DgFruwOjsHt/" target="_blank" rel="noopener nofollow">Le vie del riso Carnaroli</a></div>
+          <div class="dove"><a href="/2026/11/29-domenica/">domenica 29 novembre 2026</a> · Frontemura, Bergamo <span class="zona">Centro</span> <span class="verso">fonte ↗</span></div>
           <div class="kw"><span>riso carnaroli</span><span>vino bio</span></div>
         </div>
         <div class="prezzo nd">n.d.</div>
       </li><li data-cat="aperitivo">
         <div class="ora">21:30</div>
         <div class="corpo">
-          <div class="nome"><i>🍹</i>Apericena Latino</div>
-          <div class="dove"><a href="/2026/11/29-domenica/">domenica 29 novembre 2026</a> · Batik Food &amp; Drink, Orio al Serio <span class="zona">Centro</span></div>
+          <div class="nome"><i>🍹</i><a class="vai" href="https://www.instagram.com/p/DgHye0HoGwb/" target="_blank" rel="noopener nofollow">Apericena Latino</a></div>
+          <div class="dove"><a href="/2026/11/29-domenica/">domenica 29 novembre 2026</a> · Batik Food &amp; Drink, Orio al Serio <span class="zona">Centro</span> <span class="verso">fonte ↗</span></div>
           <div class="kw"><span>latino</span><span>apericena</span></div>
         </div>
         <div class="prezzo pay">18€</div>
       </li><li data-cat="live">
         <div class="ora">21:00</div>
         <div class="corpo">
-          <div class="nome"><i>🎸</i>Meri Lu Jacket live</div>
-          <div class="dove"><a href="/2026/11/29-domenica/">domenica 29 novembre 2026</a> · Ninfea Social Club, Sorisole <span class="zona">Centro</span></div>
+          <div class="nome"><i>🎸</i><a class="vai" href="https://www.instagram.com/p/Dfm6T3SK1g_/" target="_blank" rel="noopener nofollow">Meri Lu Jacket live</a></div>
+          <div class="dove"><a href="/2026/11/29-domenica/">domenica 29 novembre 2026</a> · Ninfea Social Club, Sorisole <span class="zona">Centro</span> <span class="verso">fonte ↗</span></div>
           <div class="kw"><span>blues rock</span><span>cantautrice</span></div>
         </div>
         <div class="prezzo nd">n.d.</div>
       </li><li data-cat="sport">
         <div class="ora">21:00</div>
         <div class="corpo">
-          <div class="nome"><i>🥾</i>Top Events, ginnastica ritmica</div>
-          <div class="dove"><a href="/2026/11/29-domenica/">domenica 29 novembre 2026</a> · ChorusLife Arena, Bergamo <span class="zona">Centro</span></div>
+          <div class="nome"><i>🥾</i><a class="vai" href="https://www.bergamonews.it/evento/le-stelle-della-ritmica-italiana-incantano-la-choruslife-arena/" target="_blank" rel="noopener nofollow">Top Events, ginnastica ritmica</a></div>
+          <div class="dove"><a href="/2026/11/29-domenica/">domenica 29 novembre 2026</a> · ChorusLife Arena, Bergamo <span class="zona">Centro</span> <span class="verso">fonte ↗</span></div>
           <div class="kw"><span>ginnastica ritmica</span><span>serie a</span></div>
         </div>
         <div class="prezzo nd">n.d.</div>
       </li><li data-cat="aperitivo">
         <div class="ora">20:30</div>
         <div class="corpo">
-          <div class="nome"><i>🍹</i>The swing home</div>
-          <div class="dove"><a href="/2026/11/29-domenica/">domenica 29 novembre 2026</a> · Zero Club, Bergamo <span class="zona">Centro</span></div>
+          <div class="nome"><i>🍹</i><a class="vai" href="https://www.instagram.com/p/Df4--iNCHyO/" target="_blank" rel="noopener nofollow">The swing home</a></div>
+          <div class="dove"><a href="/2026/11/29-domenica/">domenica 29 novembre 2026</a> · Zero Club, Bergamo <span class="zona">Centro</span> <span class="verso">fonte ↗</span></div>
         </div>
         <div class="prezzo">gratis</div>
       </li><li data-cat="sagra">
         <div class="ora">20:00</div>
         <div class="corpo">
-          <div class="nome"><i>🎉</i>Zola, Taleggio e bollito</div>
-          <div class="dove"><a href="/2026/11/29-domenica/">domenica 29 novembre 2026</a> · Nxt, Bergamo <span class="zona">Centro</span></div>
+          <div class="nome"><i>🎉</i><a class="vai" href="https://www.instagram.com/p/Dfmd9AgtYkN/" target="_blank" rel="noopener nofollow">Zola, Taleggio e bollito</a></div>
+          <div class="dove"><a href="/2026/11/29-domenica/">domenica 29 novembre 2026</a> · Nxt, Bergamo <span class="zona">Centro</span> <span class="verso">fonte ↗</span></div>
         </div>
         <div class="prezzo">gratis</div>
       </li><li data-cat="laboratorio">
         <div class="ora">19:30</div>
         <div class="corpo">
-          <div class="nome"><i>🛠️</i>Aperitivo con lab di macramè</div>
-          <div class="dove"><a href="/2026/11/29-domenica/">domenica 29 novembre 2026</a> · Daste, Bergamo <span class="zona">Centro</span></div>
+          <div class="nome"><i>🛠️</i><a class="vai" href="https://www.instagram.com/p/DgDNPFnsuSc/" target="_blank" rel="noopener nofollow">Aperitivo con lab di macramè</a></div>
+          <div class="dove"><a href="/2026/11/29-domenica/">domenica 29 novembre 2026</a> · Daste, Bergamo <span class="zona">Centro</span> <span class="verso">fonte ↗</span></div>
           <div class="kw"><span>macramè</span><span>decorazioni natalizie</span><span>aperitivo</span></div>
         </div>
         <div class="prezzo pay">31€</div>
       </li><li data-cat="danza">
         <div class="ora">19:00</div>
         <div class="corpo">
-          <div class="nome"><i>💃</i>Serata Latina</div>
-          <div class="dove"><a href="/2026/11/29-domenica/">domenica 29 novembre 2026</a> · Dieci10, Bergamo <span class="zona">Centro</span></div>
+          <div class="nome"><i>💃</i><a class="vai" href="https://www.google.com/search?q=Serata+Latina+Dieci10+Bergamo+29+novembre+2026" target="_blank" rel="noopener nofollow">Serata Latina</a></div>
+          <div class="dove"><a href="/2026/11/29-domenica/">domenica 29 novembre 2026</a> · Dieci10, Bergamo <span class="zona">Centro</span> <span class="verso">cerca su Google ↗</span></div>
           <div class="kw"><span>latino</span></div>
         </div>
         <div class="prezzo nd">n.d.</div>
       </li><li data-cat="dj">
         <div class="ora">18:30</div>
         <div class="corpo">
-          <div class="nome"><i>🎧</i>Tutti Frutti</div>
-          <div class="dove"><a href="/2026/11/29-domenica/">domenica 29 novembre 2026</a> · Zero Club, Bergamo <span class="zona">Centro</span></div>
+          <div class="nome"><i>🎧</i><a class="vai" href="https://www.instagram.com/p/Df4--iNCHyO/" target="_blank" rel="noopener nofollow">Tutti Frutti</a></div>
+          <div class="dove"><a href="/2026/11/29-domenica/">domenica 29 novembre 2026</a> · Zero Club, Bergamo <span class="zona">Centro</span> <span class="verso">fonte ↗</span></div>
           <div class="kw"><span>rock'n'roll</span><span>rockabilly</span><span>swing</span></div>
         </div>
         <div class="prezzo nd">n.d.</div>
       </li><li data-cat="incontro">
         <div class="ora">18:30</div>
         <div class="corpo">
-          <div class="nome"><i>📚</i>Gli attimi, non i giorni</div>
-          <div class="dove"><a href="/2026/11/29-domenica/">domenica 29 novembre 2026</a> · NXT Bergamo, Bergamo <span class="zona">Centro</span></div>
+          <div class="nome"><i>📚</i><a class="vai" href="https://www.instagram.com/p/Dfmd9AgtYkN/" target="_blank" rel="noopener nofollow">Gli attimi, non i giorni</a></div>
+          <div class="dove"><a href="/2026/11/29-domenica/">domenica 29 novembre 2026</a> · NXT Bergamo, Bergamo <span class="zona">Centro</span> <span class="verso">fonte ↗</span></div>
           <div class="kw"><span>reading</span><span>montagna</span><span>musica</span></div>
         </div>
         <div class="prezzo nd">n.d.</div>
       </li><li data-cat="danza">
         <div class="ora">18:30</div>
         <div class="corpo">
-          <div class="nome"><i>💃</i>Ballo emozionale</div>
-          <div class="dove"><a href="/2026/11/29-domenica/">domenica 29 novembre 2026</a> · Ninfea Social Club, Sorisole <span class="zona">Centro</span></div>
+          <div class="nome"><i>💃</i><a class="vai" href="https://www.instagram.com/p/DgF9XM0n3TH/" target="_blank" rel="noopener nofollow">Ballo emozionale</a></div>
+          <div class="dove"><a href="/2026/11/29-domenica/">domenica 29 novembre 2026</a> · Ninfea Social Club, Sorisole <span class="zona">Centro</span> <span class="verso">fonte ↗</span></div>
           <div class="kw"><span>ichnos didymos</span></div>
         </div>
         <div class="prezzo nd">n.d.</div>
       </li><li data-cat="aperitivo">
         <div class="ora">18:30</div>
         <div class="corpo">
-          <div class="nome"><i>🍹</i>Vino naturale e Krapfen</div>
-          <div class="dove"><a href="/2026/11/29-domenica/">domenica 29 novembre 2026</a> · Ninfea Social Club, Sorisole <span class="zona">Centro</span></div>
+          <div class="nome"><i>🍹</i><a class="vai" href="https://www.instagram.com/p/DgF9XM0n3TH/" target="_blank" rel="noopener nofollow">Vino naturale e Krapfen</a></div>
+          <div class="dove"><a href="/2026/11/29-domenica/">domenica 29 novembre 2026</a> · Ninfea Social Club, Sorisole <span class="zona">Centro</span> <span class="verso">fonte ↗</span></div>
           <div class="kw"><span>vino naturale</span><span>krapfen</span></div>
         </div>
         <div class="prezzo nd">n.d.</div>
       </li><li data-cat="aperitivo">
         <div class="ora">18:30</div>
         <div class="corpo">
-          <div class="nome"><i>🍹</i>l'Aperitif by Earth</div>
-          <div class="dove"><a href="/2026/11/29-domenica/">domenica 29 novembre 2026</a> · Cafeteria, Treviolo <span class="zona">Centro</span></div>
+          <div class="nome"><i>🍹</i><a class="vai" href="https://www.google.com/search?q=l%27Aperitif+by+Earth+Cafeteria+Treviolo+29+novembre+2026" target="_blank" rel="noopener nofollow">l'Aperitif by Earth</a></div>
+          <div class="dove"><a href="/2026/11/29-domenica/">domenica 29 novembre 2026</a> · Cafeteria, Treviolo <span class="zona">Centro</span> <span class="verso">cerca su Google ↗</span></div>
         </div>
         <div class="prezzo">gratis</div>
       </li><li data-cat="laboratorio">
         <div class="ora">17:30</div>
         <div class="corpo">
-          <div class="nome"><i>🛠️</i>Auto ritratto, laboratorio di pittura</div>
-          <div class="dove"><a href="/2026/11/29-domenica/">domenica 29 novembre 2026</a> · Ninfea Social Club, Sorisole <span class="zona">Centro</span></div>
+          <div class="nome"><i>🛠️</i><a class="vai" href="https://www.instagram.com/p/DgF9XM0n3TH/" target="_blank" rel="noopener nofollow">Auto ritratto, laboratorio di pittura</a></div>
+          <div class="dove"><a href="/2026/11/29-domenica/">domenica 29 novembre 2026</a> · Ninfea Social Club, Sorisole <span class="zona">Centro</span> <span class="verso">fonte ↗</span></div>
           <div class="kw"><span>pittura</span></div>
         </div>
         <div class="prezzo nd">n.d.</div>
       </li><li data-cat="dj">
         <div class="ora">17:30</div>
         <div class="corpo">
-          <div class="nome"><i>🎧</i>DJ set Giulia Santori</div>
-          <div class="dove"><a href="/2026/11/29-domenica/">domenica 29 novembre 2026</a> · Ninfea Social Club, Sorisole <span class="zona">Centro</span></div>
+          <div class="nome"><i>🎧</i><a class="vai" href="https://www.instagram.com/p/DgF9XM0n3TH/" target="_blank" rel="noopener nofollow">DJ set Giulia Santori</a></div>
+          <div class="dove"><a href="/2026/11/29-domenica/">domenica 29 novembre 2026</a> · Ninfea Social Club, Sorisole <span class="zona">Centro</span> <span class="verso">fonte ↗</span></div>
         </div>
         <div class="prezzo nd">n.d.</div>
       </li><li data-cat="altro">
         <div class="ora">17:00</div>
         <div class="corpo">
-          <div class="nome"><i>✨</i>Baci&amp;Abbracci</div>
-          <div class="dove"><a href="/2026/11/29-domenica/">domenica 29 novembre 2026</a> · Caffe' del Colleoni, Bergamo <span class="zona">Centro</span></div>
+          <div class="nome"><i>✨</i><a class="vai" href="https://www.google.com/search?q=Baci%26Abbracci+Caffe%27+del+Colleoni+Bergamo+29+novembre+2026" target="_blank" rel="noopener nofollow">Baci&amp;Abbracci</a></div>
+          <div class="dove"><a href="/2026/11/29-domenica/">domenica 29 novembre 2026</a> · Caffe' del Colleoni, Bergamo <span class="zona">Centro</span> <span class="verso">cerca su Google ↗</span></div>
         </div>
         <div class="prezzo nd">n.d.</div>
       </li><li data-cat="live">
         <div class="ora">16:30</div>
         <div class="corpo">
-          <div class="nome"><i>🎸</i>Natalie Clein, violoncello</div>
-          <div class="dove"><a href="/2026/11/29-domenica/">domenica 29 novembre 2026</a> · Aula Magna Università, Bergamo <span class="zona">Centro</span></div>
+          <div class="nome"><i>🎸</i><a class="vai" href="https://www.eventi.bergamo.it/evento/%f0%9f%8e%b8-natalie-clein-in-concerto-aula-magna-universita-bergamo-citta/" target="_blank" rel="noopener nofollow">Natalie Clein, violoncello</a></div>
+          <div class="dove"><a href="/2026/11/29-domenica/">domenica 29 novembre 2026</a> · Aula Magna Università, Bergamo <span class="zona">Centro</span> <span class="verso">fonte ↗</span></div>
           <div class="kw"><span>classica</span><span>violoncello</span></div>
         </div>
         <div class="prezzo nd">n.d.</div>
       </li><li data-cat="famiglia">
         <div class="ora">16:30</div>
         <div class="corpo">
-          <div class="nome"><i>🧸</i>Il Brutto Anatroccolo</div>
-          <div class="dove"><a href="/2026/11/29-domenica/">domenica 29 novembre 2026</a> · Teatro di Loreto, Bergamo <span class="zona">Centro</span></div>
+          <div class="nome"><i>🧸</i><a class="vai" href="https://www.eventi.bergamo.it/evento/%f0%9f%8e%aa-il-brutto-anatroccolo-spettacolo-teatro-di-loreto-bergamo-citta/" target="_blank" rel="noopener nofollow">Il Brutto Anatroccolo</a></div>
+          <div class="dove"><a href="/2026/11/29-domenica/">domenica 29 novembre 2026</a> · Teatro di Loreto, Bergamo <span class="zona">Centro</span> <span class="verso">fonte ↗</span></div>
           <div class="kw"><span>teatro ragazzi</span></div>
         </div>
         <div class="prezzo pay">7€</div>
       </li><li data-cat="incontro">
         <div class="ora">16:30</div>
         <div class="corpo">
-          <div class="nome"><i>📚</i>Internet non è un posto per femmine</div>
-          <div class="dove"><a href="/2026/11/29-domenica/">domenica 29 novembre 2026</a> · Ninfea Social Club, Sorisole <span class="zona">Centro</span></div>
+          <div class="nome"><i>📚</i><a class="vai" href="https://www.instagram.com/p/DgF9XM0n3TH/" target="_blank" rel="noopener nofollow">Internet non è un posto per femmine</a></div>
+          <div class="dove"><a href="/2026/11/29-domenica/">domenica 29 novembre 2026</a> · Ninfea Social Club, Sorisole <span class="zona">Centro</span> <span class="verso">fonte ↗</span></div>
           <div class="kw"><span>lettura</span><span>confronto</span></div>
         </div>
         <div class="prezzo nd">n.d.</div>
       </li><li data-cat="teatro">
         <div class="ora">15:30</div>
         <div class="corpo">
-          <div class="nome"><i>🎭</i>L'esule di Roma</div>
-          <div class="dove"><a href="/2026/11/29-domenica/">domenica 29 novembre 2026</a> · Teatro Donizetti, Bergamo <span class="zona">Centro</span></div>
+          <div class="nome"><i>🎭</i><a class="vai" href="https://www.instagram.com/p/DfPnKwOEdAG/" target="_blank" rel="noopener nofollow">L'esule di Roma</a><span class="top">da non perdere</span></div>
+          <div class="dove"><a href="/2026/11/29-domenica/">domenica 29 novembre 2026</a> · Teatro Donizetti, Bergamo <span class="zona">Centro</span> <span class="verso">fonte ↗</span></div>
           <div class="kw"><span>opera lirica</span><span>donizetti opera</span></div>
         </div>
         <div class="prezzo pay">da 38€</div>
       </li><li data-cat="famiglia">
         <div class="ora">15:00</div>
         <div class="corpo">
-          <div class="nome"><i>🧸</i>Robin Hood</div>
-          <div class="dove"><a href="/2026/11/29-domenica/">domenica 29 novembre 2026</a> · Sala Multifunzionale, Grassobbio <span class="zona">Centro</span></div>
+          <div class="nome"><i>🧸</i><a class="vai" href="https://www.eventi.bergamo.it/evento/%f0%9f%8e%aa-robin-hood-spettacolo-sala-multifunzionale-grassobbio/" target="_blank" rel="noopener nofollow">Robin Hood</a></div>
+          <div class="dove"><a href="/2026/11/29-domenica/">domenica 29 novembre 2026</a> · Sala Multifunzionale, Grassobbio <span class="zona">Centro</span> <span class="verso">fonte ↗</span></div>
           <div class="kw"><span>spettacolo bambini</span></div>
         </div>
         <div class="prezzo nd">n.d.</div>
       </li><li data-cat="incontro">
         <div class="ora">15:00</div>
         <div class="corpo">
-          <div class="nome"><i>📚</i>LEI balla, suona e canta</div>
-          <div class="dove"><a href="/2026/11/29-domenica/">domenica 29 novembre 2026</a> · Ninfea Social Club, Sorisole <span class="zona">Centro</span></div>
+          <div class="nome"><i>📚</i><a class="vai" href="https://www.instagram.com/p/DgF9XM0n3TH/" target="_blank" rel="noopener nofollow">LEI balla, suona e canta</a></div>
+          <div class="dove"><a href="/2026/11/29-domenica/">domenica 29 novembre 2026</a> · Ninfea Social Club, Sorisole <span class="zona">Centro</span> <span class="verso">fonte ↗</span></div>
           <div class="kw"><span>violenza sulle donne</span><span>musica dal vivo</span></div>
         </div>
         <div class="prezzo nd">n.d.</div>
       </li><li data-cat="cena">
         <div class="ora">12:30</div>
         <div class="corpo">
-          <div class="nome"><i>🍷</i>Pranzo della domenica</div>
-          <div class="dove"><a href="/2026/11/29-domenica/">domenica 29 novembre 2026</a> · Retrobottega, Curno <span class="zona">Centro</span></div>
+          <div class="nome"><i>🍷</i><a class="vai" href="https://www.instagram.com/p/Df65MRCDKhT/" target="_blank" rel="noopener nofollow">Pranzo della domenica</a></div>
+          <div class="dove"><a href="/2026/11/29-domenica/">domenica 29 novembre 2026</a> · Retrobottega, Curno <span class="zona">Centro</span> <span class="verso">fonte ↗</span></div>
           <div class="kw"><span>menù bergamasco</span><span>domenica a tavola</span></div>
         </div>
         <div class="prezzo pay">36€</div>
       </li><li data-cat="altro">
         <div class="ora">11:00</div>
         <div class="corpo">
-          <div class="nome"><i>✨</i>The Donizetti Brunch: Songs III</div>
-          <div class="dove"><a href="/2026/11/29-domenica/">domenica 29 novembre 2026</a> · Teatro Donizetti, Bergamo <span class="zona">Centro</span></div>
+          <div class="nome"><i>✨</i><a class="vai" href="https://www.instagram.com/p/DfPnKwOEdAG/" target="_blank" rel="noopener nofollow">The Donizetti Brunch: Songs III</a><span class="top">da non perdere</span></div>
+          <div class="dove"><a href="/2026/11/29-domenica/">domenica 29 novembre 2026</a> · Teatro Donizetti, Bergamo <span class="zona">Centro</span> <span class="verso">fonte ↗</span></div>
         </div>
         <div class="prezzo pay">da 15€</div>
       </li><li data-cat="mercatino">
         <div class="ora">11:00</div>
         <div class="corpo">
-          <div class="nome"><i>🛍️</i>Domenichissima</div>
-          <div class="dove"><a href="/2026/11/29-domenica/">domenica 29 novembre 2026</a> · Bombonera Social Pub, Bergamo <span class="zona">Centro</span></div>
+          <div class="nome"><i>🛍️</i><a class="vai" href="https://www.google.com/search?q=Domenichissima+Bombonera+Social+Pub+Bergamo+29+novembre+2026" target="_blank" rel="noopener nofollow">Domenichissima</a></div>
+          <div class="dove"><a href="/2026/11/29-domenica/">domenica 29 novembre 2026</a> · Bombonera Social Pub, Bergamo <span class="zona">Centro</span> <span class="verso">cerca su Google ↗</span></div>
         </div>
         <div class="prezzo">gratis</div>
       </li><li data-cat="famiglia">
         <div class="ora">11:00</div>
         <div class="corpo">
-          <div class="nome"><i>🧸</i>Liberamente Bimbi</div>
-          <div class="dove"><a href="/2026/11/29-domenica/">domenica 29 novembre 2026</a> · Parco Avventura, Torre Boldone <span class="zona">Centro</span></div>
+          <div class="nome"><i>🧸</i><a class="vai" href="https://www.ecodibergamo.it/eventi/eppen/dettaglio/bambini/torre-boldone/liberamente-bimbi_307882/" target="_blank" rel="noopener nofollow">Liberamente Bimbi</a></div>
+          <div class="dove"><a href="/2026/11/29-domenica/">domenica 29 novembre 2026</a> · Parco Avventura, Torre Boldone <span class="zona">Centro</span> <span class="verso">fonte ↗</span></div>
           <div class="kw"><span>bambini</span></div>
         </div>
         <div class="prezzo">gratis</div>
       </li><li data-cat="live">
         <div class="ora">10:30</div>
         <div class="corpo">
-          <div class="nome"><i>🎸</i>Dixit</div>
-          <div class="dove"><a href="/2026/11/29-domenica/">domenica 29 novembre 2026</a> · Santa Maria Maggiore, Bergamo <span class="zona">Centro</span></div>
+          <div class="nome"><i>🎸</i><a class="vai" href="https://www.instagram.com/p/DfPnKwOEdAG/" target="_blank" rel="noopener nofollow">Dixit</a><span class="top">da non perdere</span></div>
+          <div class="dove"><a href="/2026/11/29-domenica/">domenica 29 novembre 2026</a> · Santa Maria Maggiore, Bergamo <span class="zona">Centro</span> <span class="verso">fonte ↗</span></div>
           <div class="kw"><span>musica sacra</span><span>donizetti</span></div>
         </div>
         <div class="prezzo nd">n.d.</div>
       </li><li data-cat="live">
         <div class="ora">10:30</div>
         <div class="corpo">
-          <div class="nome"><i>🎸</i>In mezzo ai villaggi d'Europa</div>
-          <div class="dove"><a href="/2026/11/29-domenica/">domenica 29 novembre 2026</a> · Daste, Bergamo <span class="zona">Centro</span></div>
+          <div class="nome"><i>🎸</i><a class="vai" href="https://www.instagram.com/p/DgK6PCkDO4m/" target="_blank" rel="noopener nofollow">In mezzo ai villaggi d'Europa</a></div>
+          <div class="dove"><a href="/2026/11/29-domenica/">domenica 29 novembre 2026</a> · Daste, Bergamo <span class="zona">Centro</span> <span class="verso">fonte ↗</span></div>
           <div class="kw"><span>musica popolare</span><span>concerto</span><span>incontro</span></div>
         </div>
         <div class="prezzo nd">n.d.</div>
       </li><li data-cat="torneo">
         <div class="ora">09:00</div>
         <div class="corpo">
-          <div class="nome"><i>🎲</i>Torneo Dilettanti</div>
-          <div class="dove"><a href="/2026/11/29-domenica/">domenica 29 novembre 2026</a> · Crazy Padel, Treviolo <span class="zona">Centro</span></div>
+          <div class="nome"><i>🎲</i><a class="vai" href="https://www.instagram.com/p/DgA7swVCP8L/" target="_blank" rel="noopener nofollow">Torneo Dilettanti</a></div>
+          <div class="dove"><a href="/2026/11/29-domenica/">domenica 29 novembre 2026</a> · Crazy Padel, Treviolo <span class="zona">Centro</span> <span class="verso">fonte ↗</span></div>
           <div class="kw"><span>padel</span><span>dilettanti</span></div>
         </div>
         <div class="prezzo pay">25€</div>
       </li><li data-cat="dj">
         <div class="ora">—</div>
         <div class="corpo">
-          <div class="nome"><i>🎧</i>Pikete</div>
-          <div class="dove"><a href="/2026/11/28-sabato/">sabato 28 novembre 2026</a> · Garota de Ipanema, Curno <span class="zona">Centro</span></div>
+          <div class="nome"><i>🎧</i><a class="vai" href="https://www.google.com/search?q=Pikete+Garota+de+Ipanema+Curno+28+novembre+2026" target="_blank" rel="noopener nofollow">Pikete</a></div>
+          <div class="dove"><a href="/2026/11/28-sabato/">sabato 28 novembre 2026</a> · Garota de Ipanema, Curno <span class="zona">Centro</span> <span class="verso">cerca su Google ↗</span></div>
         </div>
         <div class="prezzo nd">n.d.</div>
       </li><li data-cat="danza">
         <div class="ora">—</div>
         <div class="corpo">
-          <div class="nome"><i>💃</i>Sabado De Salseros</div>
-          <div class="dove"><a href="/2026/11/28-sabato/">sabato 28 novembre 2026</a> · Khale Music, Curno <span class="zona">Centro</span></div>
+          <div class="nome"><i>💃</i><a class="vai" href="https://www.google.com/search?q=Sabado+De+Salseros+Khale+Music+Curno+28+novembre+2026" target="_blank" rel="noopener nofollow">Sabado De Salseros</a></div>
+          <div class="dove"><a href="/2026/11/28-sabato/">sabato 28 novembre 2026</a> · Khale Music, Curno <span class="zona">Centro</span> <span class="verso">cerca su Google ↗</span></div>
           <div class="kw"><span>latino</span></div>
         </div>
         <div class="prezzo">gratis</div>
       </li><li data-cat="altro">
         <div class="ora">—</div>
         <div class="corpo">
-          <div class="nome"><i>✨</i>Saturday vibes</div>
-          <div class="dove"><a href="/2026/11/28-sabato/">sabato 28 novembre 2026</a> · Cafeteria, Treviolo <span class="zona">Centro</span></div>
+          <div class="nome"><i>✨</i><a class="vai" href="https://www.google.com/search?q=Saturday+vibes+Cafeteria+Treviolo+28+novembre+2026" target="_blank" rel="noopener nofollow">Saturday vibes</a></div>
+          <div class="dove"><a href="/2026/11/28-sabato/">sabato 28 novembre 2026</a> · Cafeteria, Treviolo <span class="zona">Centro</span> <span class="verso">cerca su Google ↗</span></div>
         </div>
         <div class="prezzo">gratis</div>
       </li><li data-cat="dj">
         <div class="ora">23:30</div>
         <div class="corpo">
-          <div class="nome"><i>🎧</i>Chéri</div>
-          <div class="dove"><a href="/2026/11/28-sabato/">sabato 28 novembre 2026</a> · CaPoGiRo Joy Club, Curno <span class="zona">Centro</span></div>
+          <div class="nome"><i>🎧</i><a class="vai" href="https://www.instagram.com/p/DgDPRidDM6R/" target="_blank" rel="noopener nofollow">Chéri</a></div>
+          <div class="dove"><a href="/2026/11/28-sabato/">sabato 28 novembre 2026</a> · CaPoGiRo Joy Club, Curno <span class="zona">Centro</span> <span class="verso">fonte ↗</span></div>
           <div class="kw"><span>house</span></div>
         </div>
         <div class="prezzo nd">n.d.</div>
       </li><li data-cat="dj">
         <div class="ora">23:30</div>
         <div class="corpo">
-          <div class="nome"><i>🎧</i>Face2face</div>
-          <div class="dove"><a href="/2026/11/28-sabato/">sabato 28 novembre 2026</a> · Setai Club, Orio al Serio <span class="zona">Centro</span></div>
+          <div class="nome"><i>🎧</i><a class="vai" href="https://www.google.com/search?q=Face2face+Setai+Club+Orio+al+Serio+28+novembre+2026" target="_blank" rel="noopener nofollow">Face2face</a></div>
+          <div class="dove"><a href="/2026/11/28-sabato/">sabato 28 novembre 2026</a> · Setai Club, Orio al Serio <span class="zona">Centro</span> <span class="verso">cerca su Google ↗</span></div>
         </div>
         <div class="prezzo nd">n.d.</div>
       </li><li data-cat="dj">
         <div class="ora">23:30</div>
         <div class="corpo">
-          <div class="nome"><i>🎧</i>Gloss</div>
-          <div class="dove"><a href="/2026/11/28-sabato/">sabato 28 novembre 2026</a> · Thanka, Seriate <span class="zona">Centro</span></div>
+          <div class="nome"><i>🎧</i><a class="vai" href="https://www.instagram.com/p/DgH5QXzhP10/" target="_blank" rel="noopener nofollow">Gloss</a></div>
+          <div class="dove"><a href="/2026/11/28-sabato/">sabato 28 novembre 2026</a> · Thanka, Seriate <span class="zona">Centro</span> <span class="verso">fonte ↗</span></div>
           <div class="kw"><span>nuovo format</span></div>
         </div>
         <div class="prezzo nd">n.d.</div>
       </li><li data-cat="dj">
         <div class="ora">22:30</div>
         <div class="corpo">
-          <div class="nome"><i>🎧</i>Kontrol</div>
-          <div class="dove"><a href="/2026/11/28-sabato/">sabato 28 novembre 2026</a> · Balzer, Bergamo <span class="zona">Centro</span></div>
+          <div class="nome"><i>🎧</i><a class="vai" href="https://www.google.com/search?q=Kontrol+Balzer+Bergamo+28+novembre+2026" target="_blank" rel="noopener nofollow">Kontrol</a></div>
+          <div class="dove"><a href="/2026/11/28-sabato/">sabato 28 novembre 2026</a> · Balzer, Bergamo <span class="zona">Centro</span> <span class="verso">cerca su Google ↗</span></div>
           <div class="kw"><span>house</span></div>
         </div>
         <div class="prezzo">gratis</div>
       </li><li data-cat="dj">
         <div class="ora">22:30</div>
         <div class="corpo">
-          <div class="nome"><i>🎧</i>Boomer 90/2000 Party - Il Super Show</div>
-          <div class="dove"><a href="/2026/11/28-sabato/">sabato 28 novembre 2026</a> · Discoteca Queen, Seriate <span class="zona">Centro</span></div>
+          <div class="nome"><i>🎧</i><a class="vai" href="https://www.instagram.com/reel/DgDTN_5tMpz/" target="_blank" rel="noopener nofollow">Boomer 90/2000 Party - Il Super Show</a></div>
+          <div class="dove"><a href="/2026/11/28-sabato/">sabato 28 novembre 2026</a> · Discoteca Queen, Seriate <span class="zona">Centro</span> <span class="verso">fonte ↗</span></div>
           <div class="kw"><span>anni 90</span><span>anni 2000</span><span>show</span></div>
         </div>
         <div class="prezzo nd">n.d.</div>
       </li><li data-cat="dj">
         <div class="ora">22:00</div>
         <div class="corpo">
-          <div class="nome"><i>🎧</i>Night of Eagles</div>
-          <div class="dove"><a href="/2026/11/28-sabato/">sabato 28 novembre 2026</a> · Majorelle Lounge, Bergamo <span class="zona">Centro</span></div>
+          <div class="nome"><i>🎧</i><a class="vai" href="https://www.instagram.com/reel/DgGQAelsrT-/" target="_blank" rel="noopener nofollow">Night of Eagles</a></div>
+          <div class="dove"><a href="/2026/11/28-sabato/">sabato 28 novembre 2026</a> · Majorelle Lounge, Bergamo <span class="zona">Centro</span> <span class="verso">fonte ↗</span></div>
           <div class="kw"><span>musica albanese</span></div>
         </div>
         <div class="prezzo">gratis</div>
       </li><li data-cat="live">
         <div class="ora">22:00</div>
         <div class="corpo">
-          <div class="nome"><i>🎸</i>Yuppi Band e Dj Set</div>
-          <div class="dove"><a href="/2026/11/28-sabato/">sabato 28 novembre 2026</a> · Keller Factory, Curno <span class="zona">Centro</span></div>
+          <div class="nome"><i>🎸</i><a class="vai" href="https://www.google.com/search?q=Yuppi+Band+e+Dj+Set+Keller+Factory+Curno+28+novembre+2026" target="_blank" rel="noopener nofollow">Yuppi Band e Dj Set</a></div>
+          <div class="dove"><a href="/2026/11/28-sabato/">sabato 28 novembre 2026</a> · Keller Factory, Curno <span class="zona">Centro</span> <span class="verso">cerca su Google ↗</span></div>
           <div class="kw"><span>tributo</span><span>dj set</span></div>
         </div>
         <div class="prezzo">gratis</div>
       </li><li data-cat="live">
         <div class="ora">21:30</div>
         <div class="corpo">
-          <div class="nome"><i>🎸</i>Hi-Fi Fever</div>
-          <div class="dove"><a href="/2026/11/28-sabato/">sabato 28 novembre 2026</a> · Sprint, Bergamo <span class="zona">Centro</span></div>
+          <div class="nome"><i>🎸</i><a class="vai" href="https://www.google.com/search?q=Hi-Fi+Fever+Sprint+Bergamo+28+novembre+2026" target="_blank" rel="noopener nofollow">Hi-Fi Fever</a></div>
+          <div class="dove"><a href="/2026/11/28-sabato/">sabato 28 novembre 2026</a> · Sprint, Bergamo <span class="zona">Centro</span> <span class="verso">cerca su Google ↗</span></div>
         </div>
         <div class="prezzo">gratis</div>
       </li><li data-cat="live">
         <div class="ora">21:30</div>
         <div class="corpo">
-          <div class="nome"><i>🎸</i>Melophiles Band</div>
-          <div class="dove"><a href="/2026/11/28-sabato/">sabato 28 novembre 2026</a> · Dieci10, Bergamo <span class="zona">Centro</span></div>
+          <div class="nome"><i>🎸</i><a class="vai" href="https://www.google.com/search?q=Melophiles+Band+Dieci10+Bergamo+28+novembre+2026" target="_blank" rel="noopener nofollow">Melophiles Band</a></div>
+          <div class="dove"><a href="/2026/11/28-sabato/">sabato 28 novembre 2026</a> · Dieci10, Bergamo <span class="zona">Centro</span> <span class="verso">cerca su Google ↗</span></div>
           <div class="kw"><span>rock</span></div>
         </div>
         <div class="prezzo">gratis</div>
       </li><li data-cat="live">
         <div class="ora">21:30</div>
         <div class="corpo">
-          <div class="nome"><i>🎸</i>Ruvido Tributo Rock Italiano</div>
-          <div class="dove"><a href="/2026/11/28-sabato/">sabato 28 novembre 2026</a> · Dieci10, Bergamo <span class="zona">Centro</span></div>
+          <div class="nome"><i>🎸</i><a class="vai" href="https://www.google.com/search?q=Ruvido+Tributo+Rock+Italiano+Dieci10+Bergamo+28+novembre+2026" target="_blank" rel="noopener nofollow">Ruvido Tributo Rock Italiano</a></div>
+          <div class="dove"><a href="/2026/11/28-sabato/">sabato 28 novembre 2026</a> · Dieci10, Bergamo <span class="zona">Centro</span> <span class="verso">cerca su Google ↗</span></div>
           <div class="kw"><span>tributo</span><span>dj set</span><span>rock</span></div>
         </div>
         <div class="prezzo">gratis</div>
       </li><li data-cat="altro">
         <div class="ora">21:30</div>
         <div class="corpo">
-          <div class="nome"><i>✨</i>The Swing Home</div>
-          <div class="dove"><a href="/2026/11/28-sabato/">sabato 28 novembre 2026</a> · Daste, Bergamo <span class="zona">Centro</span></div>
+          <div class="nome"><i>✨</i><a class="vai" href="https://www.instagram.com/p/Df9wejRM57R/" target="_blank" rel="noopener nofollow">The Swing Home</a></div>
+          <div class="dove"><a href="/2026/11/28-sabato/">sabato 28 novembre 2026</a> · Daste, Bergamo <span class="zona">Centro</span> <span class="verso">fonte ↗</span></div>
           <div class="kw"><span>rock</span></div>
         </div>
         <div class="prezzo pay">15€</div>
       </li><li data-cat="live">
         <div class="ora">21:30</div>
         <div class="corpo">
-          <div class="nome"><i>🎸</i>Ladies of Jazz</div>
-          <div class="dove"><a href="/2026/11/28-sabato/">sabato 28 novembre 2026</a> · Trattoria Pascoletto, Mozzo <span class="zona">Centro</span></div>
+          <div class="nome"><i>🎸</i><a class="vai" href="https://www.eventi.bergamo.it/evento/%f0%9f%8e%b8-ladies-of-jazz-in-concerto-trattoria-pascoletto-mozzo-2/" target="_blank" rel="noopener nofollow">Ladies of Jazz</a></div>
+          <div class="dove"><a href="/2026/11/28-sabato/">sabato 28 novembre 2026</a> · Trattoria Pascoletto, Mozzo <span class="zona">Centro</span> <span class="verso">fonte ↗</span></div>
           <div class="kw"><span>jazz</span></div>
         </div>
         <div class="prezzo nd">n.d.</div>
       </li><li data-cat="dj">
         <div class="ora">21:30</div>
         <div class="corpo">
-          <div class="nome"><i>🎧</i>Dream Up</div>
-          <div class="dove"><a href="/2026/11/28-sabato/">sabato 28 novembre 2026</a> · Dream Cafe, Seriate <span class="zona">Centro</span></div>
+          <div class="nome"><i>🎧</i><a class="vai" href="https://www.google.com/search?q=Dream+Up+Dream+Cafe+Seriate+28+novembre+2026" target="_blank" rel="noopener nofollow">Dream Up</a></div>
+          <div class="dove"><a href="/2026/11/28-sabato/">sabato 28 novembre 2026</a> · Dream Cafe, Seriate <span class="zona">Centro</span> <span class="verso">cerca su Google ↗</span></div>
           <div class="kw"><span>dj set</span></div>
         </div>
         <div class="prezzo">gratis</div>
       </li><li data-cat="dj">
         <div class="ora">21:30</div>
         <div class="corpo">
-          <div class="nome"><i>🎧</i>Preset by Vibe - Logic</div>
-          <div class="dove"><a href="/2026/11/28-sabato/">sabato 28 novembre 2026</a> · Vibe Club, Treviolo <span class="zona">Centro</span></div>
+          <div class="nome"><i>🎧</i><a class="vai" href="https://www.instagram.com/p/DgDT_qojmfr/" target="_blank" rel="noopener nofollow">Preset by Vibe - Logic</a></div>
+          <div class="dove"><a href="/2026/11/28-sabato/">sabato 28 novembre 2026</a> · Vibe Club, Treviolo <span class="zona">Centro</span> <span class="verso">fonte ↗</span></div>
           <div class="kw"><span>pre serata</span></div>
         </div>
         <div class="prezzo nd">n.d.</div>
       </li><li data-cat="live">
         <div class="ora">21:00</div>
         <div class="corpo">
-          <div class="nome"><i>🎸</i>Skinhead Fest</div>
-          <div class="dove"><a href="/2026/11/28-sabato/">sabato 28 novembre 2026</a> · Ink Club, Bergamo <span class="zona">Centro</span></div>
+          <div class="nome"><i>🎸</i><a class="vai" href="https://www.instagram.com/reel/DgKMWA3xHt-/" target="_blank" rel="noopener nofollow">Skinhead Fest</a><span class="top">da non perdere</span></div>
+          <div class="dove"><a href="/2026/11/28-sabato/">sabato 28 novembre 2026</a> · Ink Club, Bergamo <span class="zona">Centro</span> <span class="verso">fonte ↗</span></div>
           <div class="kw"><span>punk</span><span>oi</span></div>
         </div>
         <div class="prezzo">gratis</div>
       </li><li data-cat="dj">
         <div class="ora">21:00</div>
         <div class="corpo">
-          <div class="nome"><i>🎧</i>What's My Age Again? 2000 Party</div>
-          <div class="dove"><a href="/2026/11/28-sabato/">sabato 28 novembre 2026</a> · NXT Bergamo, Bergamo <span class="zona">Centro</span></div>
+          <div class="nome"><i>🎧</i><a class="vai" href="https://www.instagram.com/p/DfpN2UxG9wi/" target="_blank" rel="noopener nofollow">What's My Age Again? 2000 Party</a><span class="top">da non perdere</span></div>
+          <div class="dove"><a href="/2026/11/28-sabato/">sabato 28 novembre 2026</a> · NXT Bergamo, Bergamo <span class="zona">Centro</span> <span class="verso">fonte ↗</span></div>
           <div class="kw"><span>anni 2000</span><span>party</span></div>
         </div>
         <div class="prezzo">gratis</div>
       </li><li data-cat="live">
         <div class="ora">21:00</div>
         <div class="corpo">
-          <div class="nome"><i>🎸</i>Duo Bucolico: Champagne Tour</div>
-          <div class="dove"><a href="/2026/11/28-sabato/">sabato 28 novembre 2026</a> · Ninfea Social Club, Sorisole <span class="zona">Centro</span></div>
+          <div class="nome"><i>🎸</i><a class="vai" href="https://www.instagram.com/p/Dfkja3NjzoH/" target="_blank" rel="noopener nofollow">Duo Bucolico: Champagne Tour</a></div>
+          <div class="dove"><a href="/2026/11/28-sabato/">sabato 28 novembre 2026</a> · Ninfea Social Club, Sorisole <span class="zona">Centro</span> <span class="verso">fonte ↗</span></div>
           <div class="kw"><span>cantautorato</span><span>folk</span><span>cabaret</span></div>
         </div>
         <div class="prezzo">gratis</div>
       </li><li data-cat="dj">
         <div class="ora">21:00</div>
         <div class="corpo">
-          <div class="nome"><i>🎧</i>Loft Hi-Fi Bar e Premium Club</div>
-          <div class="dove"><a href="/2026/11/28-sabato/">sabato 28 novembre 2026</a> · Loft, Azzano San Paolo <span class="zona">Centro</span></div>
+          <div class="nome"><i>🎧</i><a class="vai" href="https://www.instagram.com/reel/DfzPZPrtGfJ/" target="_blank" rel="noopener nofollow">Loft Hi-Fi Bar e Premium Club</a></div>
+          <div class="dove"><a href="/2026/11/28-sabato/">sabato 28 novembre 2026</a> · Loft, Azzano San Paolo <span class="zona">Centro</span> <span class="verso">fonte ↗</span></div>
           <div class="kw"><span>deep house</span><span>vinyl</span><span>apericena</span></div>
         </div>
         <div class="prezzo">gratis</div>
       </li><li data-cat="cena">
         <div class="ora">21:00</div>
         <div class="corpo">
-          <div class="nome"><i>🍷</i>Dinner Show</div>
-          <div class="dove"><a href="/2026/11/28-sabato/">sabato 28 novembre 2026</a> · Casa Costez, Bergamo <span class="zona">Centro</span></div>
+          <div class="nome"><i>🍷</i><a class="vai" href="https://www.google.com/search?q=Dinner+Show+Casa+Costez+Bergamo+28+novembre+2026" target="_blank" rel="noopener nofollow">Dinner Show</a></div>
+          <div class="dove"><a href="/2026/11/28-sabato/">sabato 28 novembre 2026</a> · Casa Costez, Bergamo <span class="zona">Centro</span> <span class="verso">cerca su Google ↗</span></div>
           <div class="kw"><span>dj set</span><span>musica dal vivo</span></div>
         </div>
         <div class="prezzo nd">n.d.</div>
       </li><li data-cat="dj">
         <div class="ora">21:00</div>
         <div class="corpo">
-          <div class="nome"><i>🎧</i>Divina</div>
-          <div class="dove"><a href="/2026/11/28-sabato/">sabato 28 novembre 2026</a> · Divina, Grassobbio <span class="zona">Centro</span></div>
+          <div class="nome"><i>🎧</i><a class="vai" href="https://www.google.com/search?q=Divina+Grassobbio+28+novembre+2026" target="_blank" rel="noopener nofollow">Divina</a></div>
+          <div class="dove"><a href="/2026/11/28-sabato/">sabato 28 novembre 2026</a> · Divina, Grassobbio <span class="zona">Centro</span> <span class="verso">cerca su Google ↗</span></div>
         </div>
         <div class="prezzo">gratis</div>
       </li><li data-cat="dj">
         <div class="ora">21:00</div>
         <div class="corpo">
-          <div class="nome"><i>🎧</i>Aura</div>
-          <div class="dove"><a href="/2026/11/28-sabato/">sabato 28 novembre 2026</a> · Karma Lounge, Treviolo <span class="zona">Centro</span></div>
+          <div class="nome"><i>🎧</i><a class="vai" href="https://www.google.com/search?q=Aura+Karma+Lounge+Treviolo+28+novembre+2026" target="_blank" rel="noopener nofollow">Aura</a></div>
+          <div class="dove"><a href="/2026/11/28-sabato/">sabato 28 novembre 2026</a> · Karma Lounge, Treviolo <span class="zona">Centro</span> <span class="verso">cerca su Google ↗</span></div>
         </div>
         <div class="prezzo">gratis</div>
       </li><li data-cat="teatro">
         <div class="ora">21:00</div>
         <div class="corpo">
-          <div class="nome"><i>🎭</i>Sister Act</div>
-          <div class="dove"><a href="/2026/11/28-sabato/">sabato 28 novembre 2026</a> · Teatro Serassi, Villa d'Almè <span class="zona">Centro</span></div>
+          <div class="nome"><i>🎭</i><a class="vai" href="https://www.ecodibergamo.it/eventi/eppen/dettaglio/spettacoli/villa-dalme/sister-act_306303/" target="_blank" rel="noopener nofollow">Sister Act</a></div>
+          <div class="dove"><a href="/2026/11/28-sabato/">sabato 28 novembre 2026</a> · Teatro Serassi, Villa d'Almè <span class="zona">Centro</span> <span class="verso">fonte ↗</span></div>
           <div class="kw"><span>commedia musicale</span><span>aido</span></div>
         </div>
         <div class="prezzo pay">10€</div>
       </li><li data-cat="live">
         <div class="ora">20:30</div>
         <div class="corpo">
-          <div class="nome"><i>🎸</i>Vipers e New Pop Orchestra, tributo Queen</div>
-          <div class="dove"><a href="/2026/11/28-sabato/">sabato 28 novembre 2026</a> · Teatro Vescovile, Bergamo <span class="zona">Centro</span></div>
+          <div class="nome"><i>🎸</i><a class="vai" href="https://www.eventi.bergamo.it/evento/%f0%9f%8e%b8-tributo-queen-vipers-e-new-pop-orchestra-seminario-vescovile-bergamo-citta/" target="_blank" rel="noopener nofollow">Vipers e New Pop Orchestra, tributo Queen</a><span class="top">da non perdere</span></div>
+          <div class="dove"><a href="/2026/11/28-sabato/">sabato 28 novembre 2026</a> · Teatro Vescovile, Bergamo <span class="zona">Centro</span> <span class="verso">fonte ↗</span></div>
           <div class="kw"><span>tributo</span><span>queen</span><span>orchestra</span></div>
         </div>
         <div class="prezzo nd">n.d.</div>
       </li><li data-cat="cena">
         <div class="ora">20:30</div>
         <div class="corpo">
-          <div class="nome"><i>🍷</i>Cena cantata anni 80-90-2000</div>
-          <div class="dove"><a href="/2026/11/28-sabato/">sabato 28 novembre 2026</a> · Bro Eat Drinks, Bergamo <span class="zona">Centro</span></div>
+          <div class="nome"><i>🍷</i><a class="vai" href="https://www.instagram.com/reel/DfrlezPu5i9/" target="_blank" rel="noopener nofollow">Cena cantata anni 80-90-2000</a></div>
+          <div class="dove"><a href="/2026/11/28-sabato/">sabato 28 novembre 2026</a> · Bro Eat Drinks, Bergamo <span class="zona">Centro</span> <span class="verso">fonte ↗</span></div>
           <div class="kw"><span>cena cantata</span><span>karaoke</span></div>
         </div>
         <div class="prezzo">gratis</div>
       </li><li data-cat="teatro">
         <div class="ora">20:00</div>
         <div class="corpo">
-          <div class="nome"><i>🎭</i>Le convenienze ed inconvenienze teatrali</div>
-          <div class="dove"><a href="/2026/11/28-sabato/">sabato 28 novembre 2026</a> · Teatro Donizetti, Bergamo <span class="zona">Centro</span></div>
+          <div class="nome"><i>🎭</i><a class="vai" href="https://www.instagram.com/p/DfPnKwOEdAG/" target="_blank" rel="noopener nofollow">Le convenienze ed inconvenienze teatrali</a><span class="top">da non perdere</span></div>
+          <div class="dove"><a href="/2026/11/28-sabato/">sabato 28 novembre 2026</a> · Teatro Donizetti, Bergamo <span class="zona">Centro</span> <span class="verso">fonte ↗</span></div>
           <div class="kw"><span>opera lirica</span><span>donizetti opera</span></div>
         </div>
         <div class="prezzo pay">da 38€</div>
       </li><li data-cat="sagra">
         <div class="ora">20:00</div>
         <div class="corpo">
-          <div class="nome"><i>🎉</i>Zola, Taleggio, Bollito</div>
-          <div class="dove"><a href="/2026/11/28-sabato/">sabato 28 novembre 2026</a> · Nxt, Bergamo <span class="zona">Centro</span></div>
+          <div class="nome"><i>🎉</i><a class="vai" href="https://www.instagram.com/p/DfpN2UxG9wi/" target="_blank" rel="noopener nofollow">Zola, Taleggio, Bollito</a></div>
+          <div class="dove"><a href="/2026/11/28-sabato/">sabato 28 novembre 2026</a> · Nxt, Bergamo <span class="zona">Centro</span> <span class="verso">fonte ↗</span></div>
         </div>
         <div class="prezzo">gratis</div>
       </li><li data-cat="dj">
         <div class="ora">20:00</div>
         <div class="corpo">
-          <div class="nome"><i>🎧</i>utopia x Tassino</div>
-          <div class="dove"><a href="/2026/11/28-sabato/">sabato 28 novembre 2026</a> · Tassino Cafè, Bergamo <span class="zona">Centro</span></div>
+          <div class="nome"><i>🎧</i><a class="vai" href="https://www.instagram.com/p/DgFL4THoa40/" target="_blank" rel="noopener nofollow">utopia x Tassino</a></div>
+          <div class="dove"><a href="/2026/11/28-sabato/">sabato 28 novembre 2026</a> · Tassino Cafè, Bergamo <span class="zona">Centro</span> <span class="verso">fonte ↗</span></div>
           <div class="kw"><span>dj set</span><span>aperitivo</span></div>
         </div>
         <div class="prezzo">gratis</div>
       </li><li data-cat="cena">
         <div class="ora">20:00</div>
         <div class="corpo">
-          <div class="nome"><i>🍷</i>Cena Cantata</div>
-          <div class="dove"><a href="/2026/11/28-sabato/">sabato 28 novembre 2026</a> · Into the Woods, Torre Boldone <span class="zona">Centro</span></div>
+          <div class="nome"><i>🍷</i><a class="vai" href="https://www.google.com/search?q=Cena+Cantata+Into+the+Woods+Torre+Boldone+28+novembre+2026" target="_blank" rel="noopener nofollow">Cena Cantata</a></div>
+          <div class="dove"><a href="/2026/11/28-sabato/">sabato 28 novembre 2026</a> · Into the Woods, Torre Boldone <span class="zona">Centro</span> <span class="verso">cerca su Google ↗</span></div>
           <div class="kw"><span>dj set</span><span>cena cantata</span></div>
         </div>
         <div class="prezzo">gratis</div>
       </li><li data-cat="cena">
         <div class="ora">19:00</div>
         <div class="corpo">
-          <div class="nome"><i>🍷</i>Si mangia con le mani, si beve naturale</div>
-          <div class="dove"><a href="/2026/11/28-sabato/">sabato 28 novembre 2026</a> · Ninfea Social Club, Sorisole <span class="zona">Centro</span></div>
+          <div class="nome"><i>🍷</i><a class="vai" href="https://www.instagram.com/p/DgF1VUyIYBv/" target="_blank" rel="noopener nofollow">Si mangia con le mani, si beve naturale</a></div>
+          <div class="dove"><a href="/2026/11/28-sabato/">sabato 28 novembre 2026</a> · Ninfea Social Club, Sorisole <span class="zona">Centro</span> <span class="verso">fonte ↗</span></div>
           <div class="kw"><span>vino naturale</span><span>cucina stellata</span></div>
         </div>
         <div class="prezzo nd">n.d.</div>
       </li><li data-cat="altro">
         <div class="ora">18:00</div>
         <div class="corpo">
-          <div class="nome"><i>✨</i>Donizetti Direttore Della Musica</div>
-          <div class="dove"><a href="/2026/11/28-sabato/">sabato 28 novembre 2026</a> · Teatro Donizetti, Bergamo <span class="zona">Centro</span></div>
+          <div class="nome"><i>✨</i><a class="vai" href="https://www.instagram.com/p/DfPnKwOEdAG/" target="_blank" rel="noopener nofollow">Donizetti Direttore Della Musica</a></div>
+          <div class="dove"><a href="/2026/11/28-sabato/">sabato 28 novembre 2026</a> · Teatro Donizetti, Bergamo <span class="zona">Centro</span> <span class="verso">fonte ↗</span></div>
         </div>
         <div class="prezzo">gratis</div>
       </li><li data-cat="famiglia">
         <div class="ora">16:30</div>
         <div class="corpo">
-          <div class="nome"><i>🧸</i>Punto e Punta</div>
-          <div class="dove"><a href="/2026/11/28-sabato/">sabato 28 novembre 2026</a> · Teatro di Loreto, Bergamo <span class="zona">Centro</span></div>
+          <div class="nome"><i>🧸</i><a class="vai" href="https://www.eventi.bergamo.it/evento/%f0%9f%8e%aa-punto-e-punta-spettacolo-teatro-di-loreto-bergamo-citta/" target="_blank" rel="noopener nofollow">Punto e Punta</a></div>
+          <div class="dove"><a href="/2026/11/28-sabato/">sabato 28 novembre 2026</a> · Teatro di Loreto, Bergamo <span class="zona">Centro</span> <span class="verso">fonte ↗</span></div>
           <div class="kw"><span>teatro ragazzi</span></div>
         </div>
         <div class="prezzo pay">7€</div>
       </li><li data-cat="sport">
         <div class="ora">15:00</div>
         <div class="corpo">
-          <div class="nome"><i>🥾</i>Top Events, ginnastica ritmica</div>
-          <div class="dove"><a href="/2026/11/28-sabato/">sabato 28 novembre 2026</a> · ChorusLife Arena, Bergamo <span class="zona">Centro</span></div>
+          <div class="nome"><i>🥾</i><a class="vai" href="https://www.bergamonews.it/evento/le-stelle-della-ritmica-italiana-incantano-la-choruslife-arena/" target="_blank" rel="noopener nofollow">Top Events, ginnastica ritmica</a></div>
+          <div class="dove"><a href="/2026/11/28-sabato/">sabato 28 novembre 2026</a> · ChorusLife Arena, Bergamo <span class="zona">Centro</span> <span class="verso">fonte ↗</span></div>
           <div class="kw"><span>ginnastica ritmica</span><span>serie a</span></div>
         </div>
         <div class="prezzo nd">n.d.</div>
       </li><li data-cat="famiglia">
         <div class="ora">15:00</div>
         <div class="corpo">
-          <div class="nome"><i>🧸</i>Tornado Agata</div>
-          <div class="dove"><a href="/2026/11/28-sabato/">sabato 28 novembre 2026</a> · Teatro Donizetti, Bergamo <span class="zona">Centro</span></div>
+          <div class="nome"><i>🧸</i><a class="vai" href="https://www.instagram.com/p/DfPnKwOEdAG/" target="_blank" rel="noopener nofollow">Tornado Agata</a></div>
+          <div class="dove"><a href="/2026/11/28-sabato/">sabato 28 novembre 2026</a> · Teatro Donizetti, Bergamo <span class="zona">Centro</span> <span class="verso">fonte ↗</span></div>
           <div class="kw"><span>bambini</span><span>opera family</span></div>
         </div>
         <div class="prezzo pay">da 5€</div>
       </li><li data-cat="altro">
         <div class="ora">14:30</div>
         <div class="corpo">
-          <div class="nome"><i>✨</i>Passeggiata agronomica guidata</div>
-          <div class="dove"><a href="/2026/11/28-sabato/">sabato 28 novembre 2026</a> · Ninfea Social Club, Sorisole <span class="zona">Centro</span></div>
+          <div class="nome"><i>✨</i><a class="vai" href="https://www.instagram.com/p/DgCy2ODiMlg/" target="_blank" rel="noopener nofollow">Passeggiata agronomica guidata</a></div>
+          <div class="dove"><a href="/2026/11/28-sabato/">sabato 28 novembre 2026</a> · Ninfea Social Club, Sorisole <span class="zona">Centro</span> <span class="verso">fonte ↗</span></div>
           <div class="kw"><span>passeggiata</span><span>natura</span><span>guidata</span></div>
         </div>
         <div class="prezzo">gratis</div>
       </li><li data-cat="mercatino">
         <div class="ora">14:00</div>
         <div class="corpo">
-          <div class="nome"><i>🛍️</i>Mercatino vintage di Baroneostu</div>
-          <div class="dove"><a href="/2026/11/28-sabato/">sabato 28 novembre 2026</a> · Daste Bergamo, Bergamo <span class="zona">Centro</span></div>
+          <div class="nome"><i>🛍️</i><a class="vai" href="https://www.instagram.com/p/Df9wejRM57R/" target="_blank" rel="noopener nofollow">Mercatino vintage di Baroneostu</a></div>
+          <div class="dove"><a href="/2026/11/28-sabato/">sabato 28 novembre 2026</a> · Daste Bergamo, Bergamo <span class="zona">Centro</span> <span class="verso">fonte ↗</span></div>
           <div class="kw"><span>vintage</span><span>second hand</span></div>
         </div>
         <div class="prezzo">gratis</div>
-      </li><li data-cat="famiglia">
-        <div class="ora">14:00</div>
-        <div class="corpo">
-          <div class="nome"><i>🧸</i>Safari Urbano di Bergamo Alta</div>
-          <div class="dove"><a href="/2026/11/28-sabato/">sabato 28 novembre 2026</a> · Colle Aperto, Bergamo <span class="zona">Centro</span></div>
-          <div class="kw"><span>bambini</span><span>visita guidata</span></div>
-        </div>
-        <div class="prezzo pay">13€</div>
-      </li><li data-cat="dj">
-        <div class="ora">00:30</div>
-        <div class="corpo">
-          <div class="nome"><i>🎧</i>Bar Florio con BSK Sound</div>
-          <div class="dove"><a href="/2026/11/28-sabato/">sabato 28 novembre 2026</a> · Zero Club, Bergamo <span class="zona">Centro</span></div>
-          <div class="kw"><span>club room</span><span>dj set</span></div>
-        </div>
-        <div class="prezzo pay">18€</div>
-      </li><li data-cat="dj">
-        <div class="ora">00:00</div>
-        <div class="corpo">
-          <div class="nome"><i>🎧</i>Momento Lab</div>
-          <div class="dove"><a href="/2026/11/28-sabato/">sabato 28 novembre 2026</a> · Vibe Club, Treviolo <span class="zona">Centro</span></div>
-          <div class="kw"><span>club</span></div>
-        </div>
-        <div class="prezzo nd">n.d.</div>
-      </li><li data-cat="danza">
-        <div class="ora">—</div>
-        <div class="corpo">
-          <div class="nome"><i>💃</i>Traviesa</div>
-          <div class="dove"><a href="/2026/11/27-venerdi/">venerdì 27 novembre 2026</a> · Garota de Ipanema, Curno <span class="zona">Centro</span></div>
-          <div class="kw"><span>latino</span></div>
-        </div>
-        <div class="prezzo nd">n.d.</div>
-      </li><li data-cat="sport">
-        <div class="ora">—</div>
-        <div class="corpo">
-          <div class="nome"><i>🥾</i>Vinyasa Yoga</div>
-          <div class="dove"><a href="/2026/11/27-venerdi/">venerdì 27 novembre 2026</a> · Ninfea Social Club, Sorisole <span class="zona">Centro</span></div>
-          <div class="kw"><span>yoga</span></div>
-        </div>
-        <div class="prezzo">gratis</div>
-      </li><li data-cat="dj">
-        <div class="ora">—</div>
-        <div class="corpo">
-          <div class="nome"><i>🎧</i>Active</div>
-          <div class="dove"><a href="/2026/11/27-venerdi/">venerdì 27 novembre 2026</a> · Vibe Club, Treviolo <span class="zona">Centro</span></div>
-          <div class="kw"><span>club</span></div>
-        </div>
-        <div class="prezzo nd">n.d.</div>
-      </li><li data-cat="altro">
-        <div class="ora">—</div>
-        <div class="corpo">
-          <div class="nome"><i>✨</i>Hello weekend</div>
-          <div class="dove"><a href="/2026/11/27-venerdi/">venerdì 27 novembre 2026</a> · Cafeteria, Treviolo <span class="zona">Centro</span></div>
-        </div>
-        <div class="prezzo">gratis</div>
-      </li><li data-cat="dj">
-        <div class="ora">23:30</div>
-        <div class="corpo">
-          <div class="nome"><i>🎧</i>4TG for the Groovers</div>
-          <div class="dove"><a href="/2026/11/27-venerdi/">venerdì 27 novembre 2026</a> · Tiky Klub, Seriate <span class="zona">Centro</span></div>
-          <div class="kw"><span>tech house</span></div>
-        </div>
-        <div class="prezzo nd">n.d.</div>
       </li></ul></section>
     <footer class="piede">
     <div class="occhiello"><span>Scrivici</span></div>
     <div class="contatti"><a href="https://instagram.com/eventibergamo" rel="noopener">@eventibergamo</a></div>
-    <div class="trame"><a href="/cinema/">Cinema</a><a href="/zona/centro/">Centro</a><a href="/zona/valli/">Valli</a><a href="/zona/bassa/">Bassa</a><a href="/zona/isola/">Isola</a><a href="/categoria/dj/">Dj set / party</a><a href="/categoria/live/">Concerti e live</a><a href="/categoria/incontro/">Incontri e libri</a><a href="/categoria/sagra/">Sagre e feste</a><a href="/categoria/cinema/">Cinema e proiezioni</a><a href="/categoria/teatro/">Teatro e spettacoli</a><a href="/categoria/danza/">Danza</a><a href="/categoria/famiglia/">Con i bambini</a><a href="/categoria/altro/">Altro</a><a href="/categoria/visita/">Visite guidate</a><a href="/categoria/cena/">Cene e degustazioni</a><a href="/categoria/mercatino/">Mercatini</a><a href="/categoria/aperitivo/">Aperitivi e serate</a><a href="/categoria/laboratorio/">Laboratori</a><a href="/categoria/sport/">Sport e outdoor</a><a href="/categoria/mostra/">Mostre e arte</a><a href="/categoria/torneo/">Giochi e tornei</a><a href="/archivio/">Archivio</a></div>
+    <div class="trame"><a href="/oggi/">Oggi</a><a href="/weekend/">Weekend</a><a href="/2026/12/">Dicembre 2026</a><a href="/cinema/">Cinema</a><a href="/zona/centro/">Centro</a><a href="/zona/valli/">Valli</a><a href="/zona/bassa/">Bassa</a><a href="/zona/isola/">Isola</a><a href="/categoria/dj/">Dj set / party</a><a href="/categoria/live/">Concerti e live</a><a href="/categoria/incontro/">Incontri e libri</a><a href="/categoria/sagra/">Sagre e feste</a><a href="/categoria/cinema/">Cinema e proiezioni</a><a href="/categoria/teatro/">Teatro e spettacoli</a><a href="/categoria/danza/">Danza</a><a href="/categoria/famiglia/">Con i bambini</a><a href="/categoria/altro/">Altro</a><a href="/categoria/visita/">Visite guidate</a><a href="/categoria/cena/">Cene e degustazioni</a><a href="/categoria/mercatino/">Mercatini</a><a href="/categoria/aperitivo/">Aperitivi e serate</a><a href="/categoria/laboratorio/">Laboratori</a><a href="/categoria/sport/">Sport e outdoor</a><a href="/categoria/mostra/">Mostre e arte</a><a href="/categoria/torneo/">Giochi e tornei</a><a href="/archivio/">Archivio</a></div>
     <p class="minuto">
       Dove c'è scritto <strong>n.d.</strong> il prezzo non è pubblicato dalle fonti: chiedi all'ingresso.
       Gli orari possono cambiare — verifica sempre sul canale dell'organizzatore.<br>
       <a href="/">Home</a> · <a href="/archivio/">Archivio</a> · <a href="/privacy/">Privacy e cookie</a> · Bergamo, città e provincia.</p>
   </footer>
   </main>
-<script type="application/ld+json">{"@context":"https://schema.org","@type":"ItemList","name":"Centro a Bergamo","itemListElement":[{"@type":"ListItem","position":1,"item":{"@type":"Event","name":"Il male non esiste, con le docenti UniBg","startDate":"2026-12-02T15:00:00+01:00","eventStatus":"https://schema.org/EventScheduled","eventAttendanceMode":"https://schema.org/OfflineEventAttendanceMode","location":{"@type":"Place","name":"Cinema San Marco","address":{"@type":"PostalAddress","addressRegion":"BG","addressCountry":"IT","addressLocality":"Bergamo"}},"url":"https://eventibergamo.it/2026/12/02-mercoledi/","offers":{"@type":"Offer","priceCurrency":"EUR","availability":"https://schema.org/InStock","url":"https://www.ecodibergamo.it/eventi/eppen/dettaglio/cinema/bergamo/il-male-non-esiste-lo-scontro-tra-comunita-e-logiche-di-sviluppo_307380/","price":"0"},"keywords":"cinema docet, dibattito, hamaguchi"}},{"@type":"ListItem","position":2,"item":{"@type":"Event","name":"Tango argentino El Último Tren","startDate":"2026-12-02T20:00:00+01:00","eventStatus":"https://schema.org/EventScheduled","eventAttendanceMode":"https://schema.org/OfflineEventAttendanceMode","location":{"@type":"Place","name":"NXT Piazzale Alpini","address":{"@type":"PostalAddress","addressRegion":"BG","addressCountry":"IT","addressLocality":"Bergamo"}},"url":"https://eventibergamo.it/2026/12/02-mercoledi/","keywords":"tango, milonga"}},{"@type":"ListItem","position":3,"item":{"@type":"Event","name":"Oggi Roero: percorso vegetale e vini","startDate":"2026-12-02T20:30:00+01:00","eventStatus":"https://schema.org/EventScheduled","eventAttendanceMode":"https://schema.org/OfflineEventAttendanceMode","location":{"@type":"Place","name":"Enoteca numero 14","address":{"@type":"PostalAddress","addressRegion":"BG","addressCountry":"IT","addressLocality":"Pedrengo"}},"url":"https://eventibergamo.it/2026/12/02-mercoledi/","offers":{"@type":"Offer","priceCurrency":"EUR","availability":"https://schema.org/InStock","url":"https://www.ecodibergamo.it/eventi/eppen/dettaglio/food/pedrengo/oggi-roero-percorso-vegetale-e-vini-del-roero_307875/","price":"40"},"keywords":"cucina vegetale, vini, degustazione"}},{"@type":"ListItem","position":4,"item":{"@type":"Event","name":"Psycho di Gus Van Sant","startDate":"2026-12-02T20:45:00+01:00","eventStatus":"https://schema.org/EventScheduled","eventAttendanceMode":"https://schema.org/OfflineEventAttendanceMode","location":{"@type":"Place","name":"Auditorium A.M. Mozzoni","address":{"@type":"PostalAddress","addressRegion":"BG","addressCountry":"IT","addressLocality":"Mozzo"}},"url":"https://eventibergamo.it/2026/12/02-mercoledi/","offers":{"@type":"Offer","priceCurrency":"EUR","availability":"https://schema.org/InStock","url":"https://www.ecodibergamo.it/eventi/eppen/dettaglio/cinema/mozzo/visioni-di-classici-2026-psycho-di-gus-van-sant_307907/","price":"0"},"keywords":"visioni di classici, remake, dibattito"}},{"@type":"ListItem","position":5,"item":{"@type":"Event","name":"La ballata del re delle api","startDate":"2026-12-02T21:00:00+01:00","eventStatus":"https://schema.org/EventScheduled","eventAttendanceMode":"https://schema.org/OfflineEventAttendanceMode","location":{"@type":"Place","name":"Sala dell'Orologio, CULT!","address":{"@type":"PostalAddress","addressRegion":"BG","addressCountry":"IT","addressLocality":"Bergamo"}},"url":"https://eventibergamo.it/2026/12/02-mercoledi/","offers":{"@type":"Offer","priceCurrency":"EUR","availability":"https://schema.org/InStock","url":"https://lab80.it/it/programmazione/la-ballata-del-re-delle-api","price":"6.5"},"keywords":"versione originale, prima visione"}},{"@type":"ListItem","position":6,"item":{"@type":"Event","name":"La Gradiva","startDate":"2026-12-02T21:00:00+01:00","eventStatus":"https://schema.org/EventScheduled","eventAttendanceMode":"https://schema.org/OfflineEventAttendanceMode","location":{"@type":"Place","name":"Lo Schermo Bianco","address":{"@type":"PostalAddress","addressRegion":"BG","addressCountry":"IT","addressLocality":"Bergamo"}},"url":"https://eventibergamo.it/2026/12/02-mercoledi/","offers":{"@type":"Offer","priceCurrency":"EUR","availability":"https://schema.org/InStock","url":"https://lab80.it/it/programmazione/la-gradiva","price":"6.5"},"keywords":"versione originale, prima visione"}},{"@type":"ListItem","position":7,"item":{"@type":"Event","name":"Wild Roses in concerto","startDate":"2026-12-02T21:00:00+01:00","eventStatus":"https://schema.org/EventScheduled","eventAttendanceMode":"https://schema.org/OfflineEventAttendanceMode","location":{"@type":"Place","name":"MarienPlatz","address":{"@type":"PostalAddress","addressRegion":"BG","addressCountry":"IT","addressLocality":"Bergamo"}},"url":"https://eventibergamo.it/2026/12/02-mercoledi/","keywords":"rock, birreria"}},{"@type":"ListItem","position":8,"item":{"@type":"Event","name":"Video Nasty","startDate":"2026-12-02T21:00:00+01:00","eventStatus":"https://schema.org/EventScheduled","eventAttendanceMode":"https://schema.org/OfflineEventAttendanceMode","location":{"@type":"Place","name":"Biblioteca di Seriate","address":{"@type":"PostalAddress","addressRegion":"BG","addressCountry":"IT","addressLocality":"Seriate"}},"url":"https://eventibergamo.it/2026/12/02-mercoledi/","keywords":"versione originale, sottotitoli"}},{"@type":"ListItem","position":9,"item":{"@type":"Event","name":"I Tarocchi a Bergamo: sette secoli di storia","startDate":"2026-12-03T17:30:00+01:00","eventStatus":"https://schema.org/EventScheduled","eventAttendanceMode":"https://schema.org/OfflineEventAttendanceMode","location":{"@type":"Place","name":"Centro Culturale delle Grazie","address":{"@type":"PostalAddress","addressRegion":"BG","addressCountry":"IT","addressLocality":"Bergamo"}},"url":"https://eventibergamo.it/2026/12/03-giovedi/","offers":{"@type":"Offer","priceCurrency":"EUR","availability":"https://schema.org/InStock","url":"https://www.ecodibergamo.it/eventi/eppen/dettaglio/incontri/bergamo/tarocchi_306461/","price":"0"},"keywords":"tarocchi, storia, dante alighieri"}},{"@type":"ListItem","position":10,"item":{"@type":"Event","name":"La presenza che trasforma","startDate":"2026-12-03T17:30:00+01:00","eventStatus":"https://schema.org/EventScheduled","eventAttendanceMode":"https://schema.org/OfflineEventAttendanceMode","location":{"@type":"Place","name":"Biblioteca Tiraboschi","address":{"@type":"PostalAddress","addressRegion":"BG","addressCountry":"IT","addressLocality":"Bergamo"}},"url":"https://eventibergamo.it/2026/12/03-giovedi/","offers":{"@type":"Offer","priceCurrency":"EUR","availability":"https://schema.org/InStock","url":"https://www.ecodibergamo.it/eventi/eppen/dettaglio/letteratura/bergamo/la-presenza-che-trasforma_307804/","price":"0"},"keywords":"libro, educazione, intelligenza artificiale"}},{"@type":"ListItem","position":11,"item":{"@type":"Event","name":"Sagra Zola, Taleggio e Bollito","startDate":"2026-12-03T18:00:00+01:00","eventStatus":"https://schema.org/EventScheduled","eventAttendanceMode":"https://schema.org/OfflineEventAttendanceMode","location":{"@type":"Place","name":"NXT Station","address":{"@type":"PostalAddress","addressRegion":"BG","addressCountry":"IT","addressLocality":"Bergamo"}},"url":"https://eventibergamo.it/2026/12/03-giovedi/","keywords":"zola, taleggio, bollito"}},{"@type":"ListItem","position":12,"item":{"@type":"Event","name":"Workshop Pinch & Paint","startDate":"2026-12-03T18:30:00+01:00","eventStatus":"https://schema.org/EventScheduled","eventAttendanceMode":"https://schema.org/OfflineEventAttendanceMode","location":{"@type":"Place","name":"Di terra di mani di fuoco","address":{"@type":"PostalAddress","addressRegion":"BG","addressCountry":"IT","addressLocality":"Torre de' Roveri"}},"url":"https://eventibergamo.it/2026/12/03-giovedi/","offers":{"@type":"Offer","priceCurrency":"EUR","availability":"https://schema.org/InStock","url":"https://www.ecodibergamo.it/eventi/eppen/dettaglio/corsi/torre-de-roveri/i-giovedi-in-bottega-workshop-pinch-paint_307385/","price":"70"},"keywords":"ceramica, engobbio"}},{"@type":"ListItem","position":13,"item":{"@type":"Event","name":"Stand up open mic con Giò Fattoruso","startDate":"2026-12-03T21:00:00+01:00","eventStatus":"https://schema.org/EventScheduled","eventAttendanceMode":"https://schema.org/OfflineEventAttendanceMode","location":{"@type":"Place","name":"NXT Piazzale Alpini","address":{"@type":"PostalAddress","addressRegion":"BG","addressCountry":"IT","addressLocality":"Bergamo"}},"url":"https://eventibergamo.it/2026/12/03-giovedi/","offers":{"@type":"Offer","priceCurrency":"EUR","availability":"https://schema.org/InStock","url":"https://www.eventi.bergamo.it/evento/%f0%9f%8e%aa-gio-fattoruso-cabaret-nxt-piazzale-alpini-bergamo-citta-3/","price":"0"},"keywords":"stand up comedy, open mic"}},{"@type":"ListItem","position":14,"item":{"@type":"Event","name":"U2 50 – The story, tributo agli U2","startDate":"2026-12-03T21:00:00+01:00","eventStatus":"https://schema.org/EventScheduled","eventAttendanceMode":"https://schema.org/OfflineEventAttendanceMode","location":{"@type":"Place","name":"Cineteatro Gavazzeni","address":{"@type":"PostalAddress","addressRegion":"BG","addressCountry":"IT","addressLocality":"Seriate"}},"url":"https://eventibergamo.it/2026/12/03-giovedi/","keywords":"tributo, u2"}},{"@type":"ListItem","position":15,"item":{"@type":"Event","name":"Rose & The Captain in concerto","startDate":"2026-12-03T21:00:00+01:00","eventStatus":"https://schema.org/EventScheduled","eventAttendanceMode":"https://schema.org/OfflineEventAttendanceMode","location":{"@type":"Place","name":"Fly Pub","address":{"@type":"PostalAddress","addressRegion":"BG","addressCountry":"IT","addressLocality":"Bergamo"}},"url":"https://eventibergamo.it/2026/12/03-giovedi/","keywords":"rock, pub"}},{"@type":"ListItem","position":16,"item":{"@type":"Event","name":"Tributo Vasco Rossi Vascombriccola","startDate":"2026-12-03T21:30:00+01:00","eventStatus":"https://schema.org/EventScheduled","eventAttendanceMode":"https://schema.org/OfflineEventAttendanceMode","location":{"@type":"Place","name":"Officina del Luppolo","address":{"@type":"PostalAddress","addressRegion":"BG","addressCountry":"IT","addressLocality":"Seriate"}},"url":"https://eventibergamo.it/2026/12/03-giovedi/","keywords":"tributo, vasco rossi"}},{"@type":"ListItem","position":17,"item":{"@type":"Event","name":"Pittura a Bergamo: Cinquecento-Ottocento","startDate":"2026-12-03","eventStatus":"https://schema.org/EventScheduled","eventAttendanceMode":"https://schema.org/OfflineEventAttendanceMode","location":{"@type":"Place","name":"Centro Culturale San Bartolomeo","address":{"@type":"PostalAddress","addressRegion":"BG","addressCountry":"IT","addressLocality":"Bergamo"}},"url":"https://eventibergamo.it/2026/12/03-giovedi/","keywords":"pittura antica, galleria ars antiqua"}}]}</script>
+<script type="application/ld+json">{"@context":"https://schema.org","@type":"ItemList","name":"Centro a Bergamo","itemListElement":[{"@type":"ListItem","position":1,"item":{"@type":"Event","name":"I Tarocchi a Bergamo: sette secoli di storia","startDate":"2026-12-03T17:30:00+01:00","eventStatus":"https://schema.org/EventScheduled","eventAttendanceMode":"https://schema.org/OfflineEventAttendanceMode","location":{"@type":"Place","name":"Centro Culturale delle Grazie","address":{"@type":"PostalAddress","addressRegion":"BG","addressCountry":"IT","addressLocality":"Bergamo"}},"url":"https://eventibergamo.it/2026/12/03-giovedi/","offers":{"@type":"Offer","priceCurrency":"EUR","availability":"https://schema.org/InStock","url":"https://www.ecodibergamo.it/eventi/eppen/dettaglio/incontri/bergamo/tarocchi_306461/","price":"0"},"keywords":"tarocchi, storia, dante alighieri"}},{"@type":"ListItem","position":2,"item":{"@type":"Event","name":"La presenza che trasforma","startDate":"2026-12-03T17:30:00+01:00","eventStatus":"https://schema.org/EventScheduled","eventAttendanceMode":"https://schema.org/OfflineEventAttendanceMode","location":{"@type":"Place","name":"Biblioteca Tiraboschi","address":{"@type":"PostalAddress","addressRegion":"BG","addressCountry":"IT","addressLocality":"Bergamo"}},"url":"https://eventibergamo.it/2026/12/03-giovedi/","offers":{"@type":"Offer","priceCurrency":"EUR","availability":"https://schema.org/InStock","url":"https://www.ecodibergamo.it/eventi/eppen/dettaglio/letteratura/bergamo/la-presenza-che-trasforma_307804/","price":"0"},"keywords":"libro, educazione, intelligenza artificiale"}},{"@type":"ListItem","position":3,"item":{"@type":"Event","name":"Sagra Zola, Taleggio e Bollito","startDate":"2026-12-03T18:00:00+01:00","eventStatus":"https://schema.org/EventScheduled","eventAttendanceMode":"https://schema.org/OfflineEventAttendanceMode","location":{"@type":"Place","name":"NXT Station","address":{"@type":"PostalAddress","addressRegion":"BG","addressCountry":"IT","addressLocality":"Bergamo"}},"url":"https://eventibergamo.it/2026/12/03-giovedi/","keywords":"zola, taleggio, bollito"}},{"@type":"ListItem","position":4,"item":{"@type":"Event","name":"Workshop Pinch & Paint","startDate":"2026-12-03T18:30:00+01:00","eventStatus":"https://schema.org/EventScheduled","eventAttendanceMode":"https://schema.org/OfflineEventAttendanceMode","location":{"@type":"Place","name":"Di terra di mani di fuoco","address":{"@type":"PostalAddress","addressRegion":"BG","addressCountry":"IT","addressLocality":"Torre de' Roveri"}},"url":"https://eventibergamo.it/2026/12/03-giovedi/","offers":{"@type":"Offer","priceCurrency":"EUR","availability":"https://schema.org/InStock","url":"https://www.ecodibergamo.it/eventi/eppen/dettaglio/corsi/torre-de-roveri/i-giovedi-in-bottega-workshop-pinch-paint_307385/","price":"70"},"keywords":"ceramica, engobbio"}},{"@type":"ListItem","position":5,"item":{"@type":"Event","name":"Stand up open mic con Giò Fattoruso","startDate":"2026-12-03T21:00:00+01:00","eventStatus":"https://schema.org/EventScheduled","eventAttendanceMode":"https://schema.org/OfflineEventAttendanceMode","location":{"@type":"Place","name":"NXT Piazzale Alpini","address":{"@type":"PostalAddress","addressRegion":"BG","addressCountry":"IT","addressLocality":"Bergamo"}},"url":"https://eventibergamo.it/2026/12/03-giovedi/","offers":{"@type":"Offer","priceCurrency":"EUR","availability":"https://schema.org/InStock","url":"https://www.eventi.bergamo.it/evento/%f0%9f%8e%aa-gio-fattoruso-cabaret-nxt-piazzale-alpini-bergamo-citta-3/","price":"0"},"keywords":"stand up comedy, open mic"}},{"@type":"ListItem","position":6,"item":{"@type":"Event","name":"U2 50 – The story, tributo agli U2","startDate":"2026-12-03T21:00:00+01:00","eventStatus":"https://schema.org/EventScheduled","eventAttendanceMode":"https://schema.org/OfflineEventAttendanceMode","location":{"@type":"Place","name":"Cineteatro Gavazzeni","address":{"@type":"PostalAddress","addressRegion":"BG","addressCountry":"IT","addressLocality":"Seriate"}},"url":"https://eventibergamo.it/2026/12/03-giovedi/","keywords":"tributo, u2"}},{"@type":"ListItem","position":7,"item":{"@type":"Event","name":"Rose & The Captain in concerto","startDate":"2026-12-03T21:00:00+01:00","eventStatus":"https://schema.org/EventScheduled","eventAttendanceMode":"https://schema.org/OfflineEventAttendanceMode","location":{"@type":"Place","name":"Fly Pub","address":{"@type":"PostalAddress","addressRegion":"BG","addressCountry":"IT","addressLocality":"Bergamo"}},"url":"https://eventibergamo.it/2026/12/03-giovedi/","keywords":"rock, pub"}},{"@type":"ListItem","position":8,"item":{"@type":"Event","name":"Tributo Vasco Rossi Vascombriccola","startDate":"2026-12-03T21:30:00+01:00","eventStatus":"https://schema.org/EventScheduled","eventAttendanceMode":"https://schema.org/OfflineEventAttendanceMode","location":{"@type":"Place","name":"Officina del Luppolo","address":{"@type":"PostalAddress","addressRegion":"BG","addressCountry":"IT","addressLocality":"Seriate"}},"url":"https://eventibergamo.it/2026/12/03-giovedi/","keywords":"tributo, vasco rossi"}},{"@type":"ListItem","position":9,"item":{"@type":"Event","name":"Pittura a Bergamo: Cinquecento-Ottocento","startDate":"2026-12-03","eventStatus":"https://schema.org/EventScheduled","eventAttendanceMode":"https://schema.org/OfflineEventAttendanceMode","location":{"@type":"Place","name":"Centro Culturale San Bartolomeo","address":{"@type":"PostalAddress","addressRegion":"BG","addressCountry":"IT","addressLocality":"Bergamo"}},"url":"https://eventibergamo.it/2026/12/03-giovedi/","keywords":"pittura antica, galleria ars antiqua"}}]}</script>
 <script type="application/ld+json">{"@context":"https://schema.org","@type":"BreadcrumbList","itemListElement":[{"@type":"ListItem","position":1,"name":"Eventibergamo","item":"https://eventibergamo.it/"},{"@type":"ListItem","position":2,"name":"Archivio","item":"https://eventibergamo.it/archivio/"},{"@type":"ListItem","position":3,"name":"Centro","item":"https://eventibergamo.it/zona/centro/"}]}</script>
 
 <script data-goatcounter="https://eventibergamo.goatcounter.com/count" async src="/conta.js"></script>

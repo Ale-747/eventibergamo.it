@@ -51,22 +51,25 @@
 /* Palette e caratteri arrivano da render/build.py: se cambi lì, cambia anche qui,
    altrimenti il sito e le slide smettono di sembrare la stessa cosa. */
 
+/* Il tema lo sceglie il dispositivo (3/12/2026): scuro = palette del weekend,
+   chiaro = palette della settimana. Vale per tutte le pagine, cinema compreso. */
 :root {
+  color-scheme: dark;
   --acc: #D8FA3C; --hot: #FF2E93; --mut: #8C877D;
   --line: #2B2723; --bg: #141110; --fg: #EFE9DE; --on-acc: #141110;
   --grana: #fff; --grana-op: .055;
 }
-:root[data-tema="settimana"] {
-  --acc: #C8202B; --hot: #E8730F; --mut: #7A7268;
-  --line: #D6CBB6; --bg: #EFE6D6; --fg: #141110; --on-acc: #EFE6D6;
-  --grana: #000; --grana-op: .07;
-}
-/* Sala buia, per la linea cinema: ricopiata da .cinema in render/build.py.
-   È il secondo punto di copia manuale della palette, come il tema settimana. */
-:root[data-tema="cinema"] {
-  --acc: #F2C14E; --hot: #FF5C39; --mut: #7E8798;
-  --line: #25314A; --bg: #101826; --fg: #ECE6DA; --on-acc: #101826;
-  --grana: #fff; --grana-op: .05;
+@media (prefers-color-scheme: light) {
+  :root {
+    color-scheme: light;
+    --acc: #C8202B; --hot: #E8730F; --mut: #7A7268;
+    --line: #D6CBB6; --bg: #EFE6D6; --fg: #141110; --on-acc: #EFE6D6;
+    --grana: #000; --grana-op: .07;
+  }
+  .pillola { background: var(--acc); color: var(--on-acc); }
+  .chip i, .nome i { background: none; }
+  .prezzo.pay { color: var(--on-acc); }
+  .contatti a:hover { color: var(--on-acc); }
 }
 
 * { margin: 0; padding: 0; box-sizing: border-box; }
@@ -145,7 +148,6 @@ h1 em { font-style: normal; color: var(--acc); display: block; }
   background: var(--hot); color: var(--on-acc);
   font-family: 'Anton', sans-serif; font-size: 22px; letter-spacing: .04em;
 }
-[data-tema="settimana"] .pillola { background: var(--acc); color: var(--on-acc); }
 
 .sommario { margin-top: 22px; font-size: 19px; line-height: 1.45; color: var(--mut); font-weight: 500; }
 .gancio { margin-top: 14px; font-size: 19px; line-height: 1.45; font-weight: 600; }
@@ -173,7 +175,6 @@ h1 em { font-style: normal; color: var(--acc); display: block; }
   /* Sui fondi scuri un disco chiaro, come sulle slide: la 🎧 è grigio scuro e sparirebbe. */
   border-radius: 50%; background: #EFE9DE;
 }
-[data-tema="settimana"] .chip i, [data-tema="settimana"] .nome i { background: none; }
 .nome i { margin-right: 7px; }
 .chip:hover { border-color: var(--mut); }
 .chip.sel { background: var(--acc); border-color: var(--acc); color: var(--on-acc); }
@@ -237,7 +238,6 @@ ul.lista li.primo { border-top: 3px solid var(--hot); }
   border: 2px solid var(--acc); color: var(--acc); padding: 7px 10px 4px; line-height: 1;
 }
 .prezzo.pay { background: var(--hot); border-color: var(--hot); color: #141110; }
-[data-tema="settimana"] .prezzo.pay { color: var(--on-acc); }
 .prezzo.nd { border-color: var(--mut); color: var(--mut); opacity: .75; }
 
 .nota {
@@ -435,7 +435,6 @@ dialog.profilo .privacy { margin-top: 18px; font-size: 13px; line-height: 1.5; c
   font-size: 17px; letter-spacing: .14em; text-transform: uppercase;
 }
 .contatti a:hover { background: var(--hot); }
-[data-tema="settimana"] .contatti a:hover { color: var(--on-acc); }
 .minuto { margin-top: 24px; font-size: 13px; color: var(--mut); line-height: 1.6; }
 .minuto a { color: var(--mut); }
 
@@ -593,4 +592,320 @@ ul.sale .orari {
 @media (max-width: 560px) {
   .filtri-cinema { grid-template-columns: 1fr; gap: 16px; }
   .campo { font-size: 16px; }   /* sotto i 16px iOS fa lo zoom sul campo */
+}
+
+/* ---------------------------------------------------------------- mappa
+   Il blocco sotto i filtri della home (app.js, apriMappa). La libreria e la
+   mappa della provincia stanno in /mappa/, servite da qui come i caratteri. */
+
+.mappa-blocco { margin-top: 22px; }
+.mappa {
+  margin-top: 14px; height: min(62vh, 520px); border: 2px solid var(--line);
+  background: var(--bg);
+}
+.mappa-nota, .mappa-errore { margin-top: 8px; font-size: 14px; color: var(--mut); }
+.mappa-errore { padding: 20px; }
+.mappa .maplibregl-ctrl-attrib { font-size: 11px; }
+
+.popup-eventi .maplibregl-popup-content {
+  background: var(--bg); color: var(--fg); border: 2px solid var(--acc);
+  border-radius: 0; padding: 12px 14px; font: 14px/1.35 'Archivo', system-ui, sans-serif;
+  max-height: 46vh; overflow-y: auto;
+}
+.popup-eventi .maplibregl-popup-tip { display: none; }
+.popup-eventi .maplibregl-popup-close-button { color: var(--fg); font-size: 20px; padding: 0 6px; }
+.scheda-mappa .dove-mappa { margin: 0; font-size: 15px; padding-right: 18px; }
+.scheda-mappa .approssimata { display: block; font-size: 12px; color: var(--mut); margin-top: 2px; }
+.scheda-mappa ul { list-style: none; margin: 8px 0 0; padding: 0; }
+.scheda-mappa li + li { border-top: 1px solid var(--line); }
+.scheda-mappa button {
+  display: grid; grid-template-columns: auto 1fr auto; gap: 8px; align-items: baseline;
+  width: 100%; padding: 7px 0; background: none; border: 0; color: inherit;
+  font: inherit; text-align: left; cursor: pointer;
+}
+.scheda-mappa button:hover .cosa { text-decoration: underline; }
+.scheda-mappa .quando { color: var(--mut); font-size: 12px; white-space: nowrap; text-transform: uppercase; }
+.scheda-mappa .cosa small { display: block; color: var(--mut); font-size: 12px; }
+.scheda-mappa .prezzo { font-size: 12px; white-space: nowrap; min-width: 0; padding: 2px 6px; }
+
+/* La riga raggiunta dalla mappa si accende un attimo. */
+@keyframes lampo { from { background: color-mix(in srgb, var(--acc) 35%, transparent); } to { background: transparent; } }
+ul.lista li.lampo { animation: lampo 1.6s ease-out; }
+
+/* ---------------------------------------------------------------- pagina unica
+   (3/12/2026) Ricerca, quando, altri filtri, righe cliccabili, cinema del giorno. */
+
+/* La riga intera porta alla fonte: il link del nome si allarga a tutta la riga.
+   Le parole chiave (bottoni) e i link nella riga stanno sopra. */
+ul.lista li { position: relative; }
+.vai { color: inherit; text-decoration: none; }
+.vai::after { content: ""; position: absolute; inset: 0; z-index: 0; }
+ul.lista li:hover .vai { text-decoration: underline; text-underline-offset: 4px; text-decoration-thickness: 2px; }
+.vai:focus-visible { outline: 3px solid var(--hot); outline-offset: 3px; }
+ul.lista li .kw, ul.lista li .dove a { position: relative; z-index: 1; }
+.verso { font-size: 12px; color: var(--mut); letter-spacing: .02em; white-space: nowrap; }
+.ora small { display: block; font-family: 'Archivo', sans-serif; font-size: 13px; font-weight: 600;
+  color: var(--mut); letter-spacing: 0; margin-top: 2px; }
+.top {
+  display: inline-block; margin-left: 10px; vertical-align: 3px;
+  font-family: 'Barlow Condensed', sans-serif; font-weight: 800; font-size: 12px;
+  letter-spacing: .14em; text-transform: uppercase; color: var(--hot);
+  border: 1.5px solid var(--hot); padding: 2px 6px 1px;
+}
+
+.cerca { margin-top: 26px; }
+.cerca input {
+  display: block; width: 100%; margin-top: 8px; padding: 12px 14px;
+  font: inherit; font-size: 18px; color: var(--fg); background: transparent;
+  border: 2px solid var(--line); border-radius: 0;
+}
+.cerca input:focus { outline: none; border-color: var(--acc); }
+.cerca input::placeholder { color: var(--mut); }
+
+#filtro-quando { margin-top: 22px; }
+.giorni-striscia { flex-wrap: nowrap; overflow-x: auto; padding-bottom: 4px; scrollbar-width: thin; }
+.giorni-striscia .chip { flex: none; }
+.giorni-striscia .chip b { font-family: 'Anton', sans-serif; font-weight: 400; font-size: 17px; letter-spacing: 0; }
+.chip em { font-style: normal; opacity: .65; font-size: 13px; letter-spacing: .04em; text-transform: none; }
+
+.filtri-piu { margin-top: 22px; border-top: 2px solid var(--line); padding-top: 14px; }
+.filtri-piu > summary {
+  cursor: pointer; list-style: none;
+  font-family: 'Barlow Condensed', sans-serif; font-weight: 800;
+  font-size: 17px; letter-spacing: .14em; text-transform: uppercase;
+}
+.filtri-piu > summary::-webkit-details-marker { display: none; }
+.filtri-piu > summary::before { content: "+ "; color: var(--acc); }
+.filtri-piu[open] > summary::before { content: "– "; }
+.filtri-piu > summary em { font-style: normal; color: var(--acc); margin-left: 8px; }
+.filtri-piu .filtro { margin-top: 16px; }
+.kw-filtro button:disabled { opacity: .35; cursor: default; }
+
+.esito { margin-top: 22px; display: flex; align-items: baseline; gap: 16px; flex-wrap: wrap; font-size: 17px; }
+.esito b { font-family: 'Anton', sans-serif; font-weight: 400; color: var(--acc); font-size: 22px; }
+.esito .link { font-size: 15px; color: var(--mut); }
+
+/* Il cinema in fondo a ogni giorno: chiuso, si apre. */
+details.cine { margin-top: 22px; border: 2px solid var(--line); padding: 12px 14px; }
+details.cine > summary {
+  cursor: pointer; list-style: none;
+  font-family: 'Barlow Condensed', sans-serif; font-weight: 800;
+  font-size: 17px; letter-spacing: .12em; text-transform: uppercase;
+}
+details.cine > summary::-webkit-details-marker { display: none; }
+details.cine > summary span { color: var(--acc); }
+details.cine > summary::after { content: " +"; color: var(--mut); }
+details.cine[open] > summary::after { content: " –"; }
+details.cine > summary em { font-style: normal; color: var(--mut); }
+.cine-lista { margin-top: 8px; }
+.cine-lista li { padding: 12px 0; }
+.cine-lista .nome { font-size: 17px; }
+.sale-giorno { margin-top: 6px; font-size: 14px; line-height: 1.6; color: var(--mut); }
+.sala-g { display: inline; }
+.sala-g + .sala-g::before { content: " · "; }
+.sala-g a, .sale-giorno a { color: var(--fg); text-decoration: none; position: relative; z-index: 1; }
+.sala-g a:hover, .sale-giorno a:hover { text-decoration: underline; }
+.sala-g b, .sale-giorno b { color: var(--fg); font-weight: 700; }
+.sala-g .comune { color: var(--mut); }
+details.cine .piu { margin-top: 10px; font-size: 14px; }
+
+/* L'archivio: anni, mesi, giorni. */
+h2.anno { margin-top: 54px; font-family: 'Anton', sans-serif; font-weight: 400; font-size: clamp(40px, 10vw, 64px); }
+.giorno.mese { margin-top: 26px; }
+.giorno.mese h3 {
+  font-family: 'Barlow Condensed', sans-serif; font-weight: 800; font-size: 24px;
+  letter-spacing: .06em; text-transform: uppercase;
+}
+.giorno.mese h3 a { color: inherit; }
+.giorno.mese h3 span { color: var(--mut); font-size: 15px; letter-spacing: .1em; margin-left: 8px; }
+a.chip { text-decoration: none; }
+a.chip em { margin-left: 6px; }
+a.chip.futuro { border-color: var(--acc); }
+.indice-mese .chip { padding: 5px 10px; min-width: 40px; justify-content: center; }
+.giorno h2 a { color: inherit; text-decoration: none; }
+.giorno h2 a:hover { color: var(--acc); }
+a.tab { text-decoration: none; display: inline-block; }
+
+/* ================================================================ v2 (3/12/2026)
+   Pagina unica più semplice: testata corta, barra di ricerca e giorni che resta in
+   alto, categorie a tessere, eventi a schede. Vale anche per le pagine giorno,
+   mese, zona e categoria (stesso markup delle righe). Colori solo dai token. */
+
+:root { --carta: color-mix(in srgb, var(--fg) 5%, var(--bg)); --raggio: 14px; }
+.guscio { max-width: 1100px; }
+.vh { position: absolute; width: 1px; height: 1px; overflow: hidden; clip: rect(0 0 0 0); white-space: nowrap; }
+
+/* testata */
+.testata h1, header h1 { font-size: clamp(44px, 9vw, 88px); line-height: .95; margin-top: 26px; }
+.testata h1 em { display: inline; }
+.sottotitolo { margin-top: 10px; font-size: 17px; color: var(--mut); font-weight: 500; }
+.tabs { gap: 6px; }
+.tab { border-radius: 999px; padding: 7px 14px 5px; font-size: 14px; }
+
+/* barra: ricerca + quando, resta in alto */
+.barra {
+  position: sticky; top: 0; z-index: 20; margin: 22px -22px 0; padding: 12px 22px 10px;
+  background: color-mix(in srgb, var(--bg) 90%, transparent);
+  -webkit-backdrop-filter: blur(10px); backdrop-filter: blur(10px);
+  border-bottom: 1px solid var(--line);
+}
+.cerca { position: relative; margin: 0; }
+.cerca::before {
+  content: ""; position: absolute; left: 16px; top: 50%; width: 14px; height: 14px; margin-top: -9px;
+  border: 2.5px solid var(--mut); border-radius: 50%;
+}
+.cerca::after {
+  content: ""; position: absolute; left: 30px; top: 50%; width: 7px; height: 2.5px; margin-top: 5px;
+  background: var(--mut); transform: rotate(45deg);
+}
+.cerca input {
+  margin: 0; padding: 13px 16px 13px 46px; border-radius: 999px; font-size: 17px;
+  background: var(--carta); border: 2px solid transparent;
+}
+.cerca input:focus { border-color: var(--acc); }
+
+.quando-riga, .tessere, .tag {
+  display: flex; gap: 8px; overflow-x: auto; scrollbar-width: none; -webkit-overflow-scrolling: touch;
+  padding-bottom: 2px;
+}
+.quando-riga::-webkit-scrollbar, .tessere::-webkit-scrollbar, .tag::-webkit-scrollbar { display: none; }
+.quando-riga { margin-top: 10px; align-items: stretch; }
+.quando-riga .sep { flex: none; width: 2px; background: var(--line); margin: 4px 2px; }
+
+.pill {
+  flex: none; font: inherit; cursor: pointer; color: var(--fg); background: var(--carta);
+  border: 2px solid transparent; border-radius: 999px; padding: 9px 16px 8px;
+  font-weight: 700; font-size: 15px; white-space: nowrap;
+  transition: background .15s, color .15s, border-color .15s;
+}
+.pill:hover { border-color: var(--line); }
+.pill.sel { background: var(--acc); color: var(--on-acc); }
+.pill:focus-visible, .dì:focus-visible, .tessera:focus-visible { outline: 3px solid var(--hot); outline-offset: 2px; }
+
+.dì {
+  flex: none; display: flex; flex-direction: column; align-items: center; justify-content: center;
+  width: 54px; padding: 4px 0; font: inherit; cursor: pointer; color: var(--fg);
+  background: var(--carta); border: 2px solid transparent; border-radius: 12px; line-height: 1;
+}
+.dì small { font-size: 11px; font-weight: 700; text-transform: uppercase; letter-spacing: .08em; color: var(--mut); }
+.dì b { font-family: 'Anton', sans-serif; font-weight: 400; font-size: 22px; margin: 2px 0; }
+.dì:hover { border-color: var(--line); }
+.dì.sel { background: var(--acc); color: var(--on-acc); }
+.dì.sel small { color: var(--on-acc); opacity: .75; }
+
+/* filtri */
+.filtri { margin-top: 18px; display: block; }
+.tessere { gap: 10px; }
+.tessera {
+  flex: none; width: 112px; display: flex; flex-direction: column; align-items: flex-start; gap: 6px;
+  padding: 12px 12px 10px; font: inherit; text-align: left; cursor: pointer; color: var(--fg);
+  background: var(--carta); border: 2px solid transparent; border-radius: var(--raggio);
+  transition: transform .15s, background .15s, border-color .15s;
+}
+.tessera:hover { transform: translateY(-2px); border-color: var(--line); }
+.tessera i {
+  font-style: normal; font-size: 24px; line-height: 40px; width: 40px; height: 40px; text-align: center;
+  border-radius: 50%; background: color-mix(in srgb, var(--fg) 10%, transparent);
+  font-family: 'Apple Color Emoji', 'Segoe UI Emoji', 'Noto Color Emoji', sans-serif;
+}
+.tessera span { font-weight: 700; font-size: 14px; line-height: 1.2; }
+.tessera em { font-style: normal; font-size: 12px; color: var(--mut); }
+.tessera.sel { background: var(--acc); color: var(--on-acc); }
+.tessera.sel em { color: var(--on-acc); opacity: .75; }
+.tessera.sel i { background: color-mix(in srgb, var(--on-acc) 15%, transparent); }
+
+.tag { margin-top: 12px; }
+.tag button {
+  flex: none; font: inherit; font-size: 14px; font-weight: 600; cursor: pointer;
+  color: var(--mut); background: none; border: 1.5px solid var(--line); border-radius: 999px; padding: 6px 12px;
+}
+.tag button:hover { color: var(--fg); border-color: var(--mut); }
+.tag button.sel { color: var(--on-acc); background: var(--hot); border-color: var(--hot); }
+
+.riga-opzioni { display: flex; flex-wrap: wrap; gap: 8px; margin-top: 12px; }
+.tendina { position: relative; }
+.tendina::after {
+  content: ""; position: absolute; right: 16px; top: 50%; margin-top: -3px; pointer-events: none;
+  border: 5px solid transparent; border-top-color: var(--mut);
+}
+.tendina select {
+  appearance: none; -webkit-appearance: none; font: inherit; font-weight: 700; font-size: 15px;
+  color: var(--fg); background: var(--carta); border: 2px solid transparent; border-radius: 999px;
+  padding: 9px 36px 8px 16px; cursor: pointer;
+}
+.tendina select:hover { border-color: var(--line); }
+.tendina select:focus-visible { outline: 3px solid var(--hot); outline-offset: 2px; }
+.tendina select option { background: var(--bg); color: var(--fg); }
+
+.esito { margin-top: 18px; }
+.mappa-blocco { margin-top: 12px; }
+.mappa-blocco .bott { border-radius: 999px; }
+.mappa { border-radius: var(--raggio); overflow: hidden; }
+
+/* giorni ed eventi a schede */
+.giorno { margin-top: 44px; }
+.giorno h2 { font-size: clamp(28px, 6vw, 40px); }
+ul.lista:not(.cine-lista) {
+  display: grid; grid-template-columns: repeat(auto-fill, minmax(320px, 1fr)); gap: 12px; margin-top: 16px;
+}
+ul.lista:not(.cine-lista) > li:not(.film) {
+  display: grid; grid-template-columns: auto 1fr auto; grid-template-areas: "ora . prezzo" "corpo corpo corpo";
+  gap: 8px 12px; align-items: start; padding: 14px 16px 14px;
+  background: var(--carta); border: 2px solid transparent; border-radius: var(--raggio);
+  transition: transform .15s, border-color .15s;
+}
+ul.lista:not(.cine-lista) > li:not(.film).primo { border-top: 2px solid transparent; }
+ul.lista:not(.cine-lista) > li:not(.film):hover { transform: translateY(-2px); border-color: var(--acc); }
+ul.lista:not(.cine-lista) > li:not(.film):has(.top) { border-color: color-mix(in srgb, var(--hot) 55%, transparent); }
+ul.lista:not(.cine-lista) > li > .ora { grid-area: ora; width: auto; font-size: 24px; line-height: 1; }
+ul.lista:not(.cine-lista) > li > .ora small { display: inline; margin-left: 6px; font-size: 13px; }
+ul.lista:not(.cine-lista) > li > .corpo { grid-area: corpo; }
+ul.lista:not(.cine-lista) > li > .prezzo, ul.lista:not(.cine-lista) > li > .quando {
+  grid-area: prezzo; min-width: 0; font-size: 15px; padding: 5px 10px 3px; border-radius: 999px; align-self: start;
+}
+ul.lista:not(.cine-lista) > li .nome { font-size: 18px; }
+ul.lista:not(.cine-lista) > li .dove { margin-top: 4px; font-size: 14px; }
+ul.lista:not(.cine-lista) > li .zona { border-radius: 999px; padding: 3px 9px 1px; font-size: 11px; }
+ul.lista:not(.cine-lista) > li .kw span, ul.lista:not(.cine-lista) > li .kw button { border-radius: 999px; }
+.top { border-radius: 999px; }
+details.cine { border-radius: var(--raggio); border: 0; background: var(--carta); padding: 14px 16px; }
+.sempre ul.lista > li { grid-template-areas: "corpo corpo prezzo"; }
+
+@media (max-width: 560px) {
+  .barra { margin: 18px -18px 0; padding: 10px 18px 8px; }
+  ul.lista:not(.cine-lista) { grid-template-columns: 1fr; }
+  ul.lista:not(.cine-lista) > li > .ora { width: auto; font-size: 22px; }
+  .tessera { width: 100px; }
+}
+
+/* Lista | Mappa: nella barra fissa, sempre a portata. */
+.barra { display: grid; grid-template-columns: 1fr auto; gap: 10px 12px; align-items: center; }
+.barra .cerca { grid-column: 1; }
+.barra .vista { grid-column: 2; grid-row: 1; }
+.barra .quando-riga { grid-column: 1 / -1; margin-top: 0; }
+.vista { display: inline-flex; background: var(--carta); border-radius: 999px; padding: 4px; }
+.vista button {
+  font: inherit; font-weight: 800; font-size: 15px; cursor: pointer; border: 0; border-radius: 999px;
+  padding: 9px 16px 8px; background: none; color: var(--mut); white-space: nowrap;
+}
+.vista button.sel { background: var(--acc); color: var(--on-acc); }
+.vista button:focus-visible { outline: 3px solid var(--hot); outline-offset: 2px; }
+.mappa-blocco { margin-top: 14px; scroll-margin-top: 150px; }
+.mappa { height: min(68vh, 620px); margin-top: 0; border: 0; }
+@media (max-width: 560px) {
+  .vista button { padding: 9px 12px 8px; font-size: 14px; }
+  .mappa { height: 62vh; }
+}
+.quando-riga { align-items: center; }
+.quando-riga .pill { align-self: center; }
+.quando-riga .sep { align-self: stretch; }
+.tag { flex-wrap: nowrap; }
+@media (max-width: 560px) {
+  .barra { grid-template-columns: 1fr auto; gap: 8px; }
+  .cerca input { font-size: 16px; padding: 11px 12px 11px 40px; }
+  .cerca::before { left: 13px; }
+  .cerca::after { left: 27px; }
+  .vista { padding: 3px; }
+  .vista button { padding: 8px 10px 7px; }
+  .pill { padding: 8px 13px 7px; font-size: 14px; }
 }
