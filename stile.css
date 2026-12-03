@@ -1132,3 +1132,29 @@ dialog.profilo .azioni, .tour-box .azioni { display: flex; gap: 10px; flex-wrap:
 .dì b { font-family: 'Archivo', sans-serif; font-weight: 800; font-size: 15px; margin: 0; }
 .dì:hover { border-color: var(--line); }
 .quando-riga .sep { margin: 6px 2px; }
+
+/* salva, calendario, condividi: una barra in fondo alla scheda, staccata da una riga, tre
+   bottoni larghi e alti 44 px (la misura di un dito), sopra il link che copre la scheda. */
+ul.lista:not(.cine-lista) > li > .gesti { position: relative; z-index: 1; display: grid; grid-template-columns: repeat(3, 1fr);
+  grid-column: 1 / -1; grid-area: auto / 1 / auto / -1; margin: 2px -16px -15px; border-top: 1px solid var(--line); }
+@media (min-width: 701px) { ul.lista:not(.cine-lista) > li > .gesti { margin: 2px -18px -16px; } }
+.gesto { min-height: 44px; display: flex; align-items: center; justify-content: center; gap: 6px;
+  font: 600 13px/1.2 'Archivo', system-ui, sans-serif; color: var(--mut); background: none; border: 0;
+  cursor: pointer; transition: color .15s, background .15s; -webkit-tap-highlight-color: transparent; }
+.gesto + .gesto { border-left: 1px solid var(--line); }
+.gesto:hover, .gesto:active { color: var(--fg); background: var(--carta2); }
+.gesto[aria-pressed="true"] { color: var(--acc); }
+.gesto:focus-visible { outline: 3px solid var(--hot); outline-offset: -3px; }
+.gesto svg { width: 16px; height: 16px; flex: none; }
+#solo-salvati b { min-width: 22px; height: 22px; border-radius: 999px; background: var(--acc); color: var(--on-acc);
+  display: inline-flex; align-items: center; justify-content: center; font-size: 13px; padding: 0 6px; }
+#solo-salvati.acceso { background: var(--acc); color: var(--on-acc); }
+#solo-salvati.acceso b { background: var(--on-acc); color: var(--acc); }
+/* /discoteche/: l'elenco dei locali da ballo */
+.locali-disco { list-style: none; padding: 0; display: grid; gap: 8px; grid-template-columns: repeat(auto-fill, minmax(160px, 1fr)); }
+.locali-disco li { background: var(--carta); border-radius: 12px; padding: 10px 12px; font-weight: 700; font-size: 14px; line-height: 1.25; }
+.locali-disco a { color: var(--fg); text-decoration: none; }
+.locali-disco a:hover { color: var(--acc); }
+.locali-disco small { display: block; color: var(--mut); font-weight: 500; margin-top: 2px; }
+/* schede affiancate (computer) alte uguali: la barra resta sul fondo */
+ul.lista:not(.cine-lista) > li[data-i] { grid-template-rows: auto 1fr auto; }

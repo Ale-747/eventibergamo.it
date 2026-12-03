@@ -116,8 +116,12 @@ function ore(e) {
    dell'evento, o a una ricerca Google quando la fonte è un concorrente
    (tools/link_eventi.py lo decide, qui arriva già `link`). Le parole chiave
    restano bottoni sopra il link. Stesso markup di riga_evento() in statico.py. */
-function riga(e, i, icona) {
+function riga(e, i, icona, data) {
   const p = badgePrezzo(e.prezzo);
+  const k = `${data}|${e.nome}`;
+  const salvato = SALVATI.has(k);
+  const locale = e.luogo && STATO.dati.locali?.[e.luogo];
+  const luogo = locale ? `<a href="/locale/${esc(locale)}/">${esc(e.luogo)}</a>` : esc(e.luogo ?? "");
   const zona = e.zona ? `<span class="zona">${esc(e.zona)}</span>` : "";
   const verso = e.link ? `<span class="verso">${e.cerca ? "cerca su Google ↗" : "fonte ↗"}</span>` : "";
   const nome = e.link
@@ -127,16 +131,21 @@ function riga(e, i, icona) {
     ? `<div class="kw">${e.keyword.map((k) =>
         `<button type="button" data-kw="${esc(k)}" aria-pressed="false">${esc(k)}</button>`).join("")}</div>` : "";
   const testo = norm([e.nome, e.luogo, e.comune, e.zona, ...(e.keyword ?? [])].join(" "));
-  return `<li data-i="${i}" data-cat="${esc(e.categoria)}" data-zona="${esc(e.zona ?? "")}"
+  return `<li data-i="${i}" data-k="${esc(k)}" data-cat="${esc(e.categoria)}" data-zona="${esc(e.zona ?? "")}"
       data-f="${fasciaDi(e.ora)}" data-ora="${esc(e.ora ?? "")}"${
       ["gratis", "nd", undefined].includes(e.prezzo?.tipo) ? ' data-gratis="1"' : ""}${
       ""}${e.keyword?.length ? ` data-kw="${esc(e.keyword.join("|"))}"` : ""} data-t="${esc(testo)}">
       ${ore(e)}
       <div class="corpo">
         <div class="nome"><i>${esc(icona)}</i>${nome}</div>
-        <div class="dove">${esc(e.luogo ?? "")} ${zona} ${verso}</div>${kw}
+        <div class="dove">${luogo} ${zona} ${verso}</div>${kw}
       </div>
       <div class="${p.cls}">${esc(p.testo)}</div>
+      <div class="gesti">
+          <button type="button" class="gesto" data-gesto="salva" aria-pressed="${salvato}">${salvato ? "★ Salvato" : "☆ Salva"}</button>
+          <button type="button" class="gesto" data-gesto="calendario">${ICONA_CAL}Calendario</button>
+          <button type="button" class="gesto" data-gesto="condividi">${ICONA_COND}<span>Condividi</span></button>
+        </div>
     </li>`;
 }
 
@@ -318,7 +327,7 @@ const TITOLI = {
 
 function filtriVuoti(quando) {
   return { quando, q: "", cat: new Set(), zona: new Set(), fascia: new Set(),
-           gratis: false, top: false, kw: new Set() };
+           gratis: false, top: false, kw: new Set(), salvati: false };
 }
 
 function leggiIndirizzo(f) {
@@ -384,7 +393,7 @@ function render() {
   const sezioni = dati.giorni.filter((g) => g.data >= oggi).map((g) => {
     const righe = g.eventi.map((e) => {
       const i = STATO.righe.push({ e, data: g.data }) - 1;
-      return riga(e, i, icona(e.categoria));
+      return riga(e, i, icona(e.categoria), g.data);
     }).join("");
     const eOggi = g.data === oggi;
     return `<section class="giorno${eOggi ? " oggi" : ""}" id="g-${g.data}" data-d="${g.data}">
@@ -452,6 +461,7 @@ function render() {
       <div class="esito">
         <button type="button" class="bott-filtri" id="apri-filtri" aria-controls="pannello-filtri">
           <span class="icona-filtri" aria-hidden="true"></span>Filtri<b id="n-filtri" hidden></b></button>
+        <button type="button" class="bott-filtri" id="solo-salvati" aria-pressed="false" hidden>★ Salvati <b></b></button>
         <p id="conteggio" aria-live="polite"></p>
         <button type="button" class="link" data-azione="azzera" hidden>Azzera i filtri</button>
       </div>
@@ -537,6 +547,11 @@ function collega() {
       applicaFiltri();
     }));
   }
+  $("#solo-salvati")?.addEventListener("click", () => {
+    f.salvati = !f.salvati;
+    applicaFiltri();
+    if (f.salvati) $("#app .filtri").scrollIntoView({ block: "start" });
+  });
   document.querySelector("#app [data-gratis]")?.addEventListener("click", () => { f.gratis = !f.gratis; applicaFiltri(); });
   document.querySelector("#app [data-top]")?.addEventListener("click", () => { f.top = !f.top; applicaFiltri(); });
   // Parole chiave: se ne possono accendere più d'una, e passa un evento che ne ha almeno una.
@@ -567,6 +582,113 @@ function collega() {
   });
 }
 
+/* ------------------------------------------------------------------ salva, calendario, condividi
+
+   Sotto ogni evento. «Salva» mette la stella: la lista dei salvati sta solo su questo dispositivo
+   (localStorage `eb_salvati`, chiavi "AAAA-MM-GG|nome"; quelli passati si tolgono da soli), e il
+   bottone «★ Salvati» accanto a «Filtri» mostra solo loro. «Calendario» scarica un file .ics che
+   il telefono apre nel suo calendario. «Condividi» usa la condivisione del telefono (WhatsApp &c.)
+   con il link alla pagina del giorno; dove non c'è, copia il link. Niente esce dal browser. */
+const CHIAVE_SALVATI = "eb_salvati";
+const ICONA_CAL = '<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><rect x="3" y="5" width="18" height="16" rx="2"/><path d="M3 10h18M8 3v4M16 3v4"/></svg>';
+const ICONA_COND = '<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><path d="M12 3v13M7 8l5-5 5 5M5 14v5a2 2 0 0 0 2 2h10a2 2 0 0 0 2-2v-5"/></svg>';
+const SALVATI = (() => {
+  try { return new Set(JSON.parse(localStorage.getItem(CHIAVE_SALVATI) || "[]")); } catch { return new Set(); }
+})();
+function scriviSalvati() {
+  try {
+    if (SALVATI.size) localStorage.setItem(CHIAVE_SALVATI, JSON.stringify([...SALVATI]));
+    else localStorage.removeItem(CHIAVE_SALVATI);
+  } catch { /* navigazione privata: la stella vale finché la pagina è aperta */ }
+}
+function aggiornaSalvati() {
+  const b = $("#solo-salvati");
+  if (!b) return;
+  const n = [...SALVATI].filter((k) => k.slice(0, 10) >= STATO.oggi).length;
+  if (!n) STATO.f.salvati = false;
+  b.hidden = !n;
+  b.querySelector("b").textContent = n;
+  b.classList.toggle("acceso", STATO.f.salvati);
+  b.setAttribute("aria-pressed", STATO.f.salvati);
+}
+
+// L'ora di Bergamo in UTC, qualunque sia il fuso del telefono (il file .ics la vuole in UTC).
+function romaUTC(data, ora) {
+  const [a, m, g] = data.split("-").map(Number), [h, mi] = ora.split(":").map(Number);
+  const ipotesi = Date.UTC(a, m - 1, g, h, mi);
+  const parti = Object.fromEntries(new Intl.DateTimeFormat("en-GB", { timeZone: "Europe/Rome", hourCycle: "h23",
+    year: "numeric", month: "2-digit", day: "2-digit", hour: "2-digit", minute: "2-digit" })
+    .formatToParts(new Date(ipotesi)).map((p) => [p.type, p.value]));
+  const muro = Date.UTC(+parti.year, +parti.month - 1, +parti.day, +parti.hour, +parti.minute);
+  return new Date(ipotesi - (muro - ipotesi));
+}
+const icsData = (d) => d.toISOString().replace(/[-:]/g, "").slice(0, 15) + "Z";
+const icsTesto = (t) => String(t ?? "").replace(/[\\;,]/g, (c) => "\\" + c).replace(/\n/g, "\\n");
+
+function fileCalendario(e, data) {
+  const url = `${location.origin}${urlGiorno(data)}`;
+  const quando = [];
+  if (e.ora) {
+    const inizio = romaUTC(data, e.ora);
+    let fine = e.ora_fine ? romaUTC(data, e.ora_fine) : new Date(+inizio + (e.categoria === "dj" ? 4 : 2) * 3600e3);
+    if (fine <= inizio) fine = new Date(+fine + 24 * 3600e3);   // finisce dopo mezzanotte
+    quando.push(`DTSTART:${icsData(inizio)}`, `DTEND:${icsData(fine)}`);
+  } else {
+    const dopo = dataUTC(data); dopo.setUTCDate(dopo.getUTCDate() + 1);
+    quando.push(`DTSTART;VALUE=DATE:${data.replace(/-/g, "")}`,
+                `DTEND;VALUE=DATE:${dopo.toISOString().slice(0, 10).replace(/-/g, "")}`);
+  }
+  const righe = ["BEGIN:VCALENDAR", "VERSION:2.0", "PRODID:-//eventibergamo.it//IT", "CALSCALE:GREGORIAN",
+    "BEGIN:VEVENT", `UID:${data}-${norm(e.nome).replace(/\W+/g, "-").slice(0, 40)}@eventibergamo.it`,
+    `DTSTAMP:${icsData(new Date())}`, ...quando, `SUMMARY:${icsTesto(e.nome)}`,
+    `LOCATION:${icsTesto([e.luogo, e.comune && !(e.luogo ?? "").includes(e.comune) ? e.comune : ""].filter(Boolean).join(", "))}`,
+    `DESCRIPTION:${icsTesto(`${e.link ? "Fonte: " + e.link + "\n" : ""}Su Eventibergamo: ${url}`)}`,
+    `URL:${url}`, "END:VEVENT", "END:VCALENDAR"];
+  const blob = new Blob([righe.join("\r\n") + "\r\n"], { type: "text/calendar;charset=utf-8" });
+  const a = document.createElement("a");
+  a.href = URL.createObjectURL(blob);
+  a.download = `${norm(e.nome).replace(/\W+/g, "-").slice(0, 40) || "evento"}.ics`;
+  document.body.append(a); a.click(); a.remove();
+  setTimeout(() => URL.revokeObjectURL(a.href), 5000);
+}
+
+async function condividi(e, data, b) {
+  const url = `${location.origin}${urlGiorno(data)}?ref=condividi`;
+  const quando = `${data === STATO.oggi ? "oggi" : nomeGiorno(data) + " " + giornoMese(data)}${e.ora ? " alle " + e.ora : ""}`;
+  const testo = `${e.nome}: ${quando}${e.luogo ? ", " + e.luogo : ""}`;
+  if (navigator.share) {
+    try { await navigator.share({ title: e.nome, text: testo, url }); } catch { /* annullato */ }
+    return;
+  }
+  try {
+    await navigator.clipboard.writeText(`${testo}\n${url}`);
+    const t = b.querySelector("span");
+    t.textContent = "Link copiato";
+    setTimeout(() => { t.textContent = "Condividi"; }, 2000);
+  } catch { prompt("Copia il link:", url); }
+}
+
+document.addEventListener("click", (ev) => {
+  const b = ev.target.closest("[data-gesto]");
+  if (!b) return;
+  const li = b.closest("li[data-i]");
+  const r = li && STATO.righe[+li.dataset.i];
+  if (!r) return;
+  const k = li.dataset.k;
+  if (b.dataset.gesto === "salva") {
+    if (SALVATI.has(k)) SALVATI.delete(k); else SALVATI.add(k);
+    scriviSalvati();
+    const on = SALVATI.has(k);
+    b.setAttribute("aria-pressed", on);
+    b.textContent = on ? "★ Salvato" : "☆ Salva";
+    if (STATO.f.salvati) applicaFiltri(); else aggiornaSalvati();
+  } else if (b.dataset.gesto === "calendario") {
+    fileCalendario(r.e, r.data);
+  } else if (b.dataset.gesto === "condividi") {
+    condividi(r.e, r.data, b);
+  }
+});
+
 /* I filtri non rifanno il render: nascondono. Rifarlo rimanderebbe la pagina in
    cima a ogni click. Tutti i filtri si sommano (E), dentro uno stesso filtro le
    scelte si sommano (O): "Live" + "Dj" = concerti o dj set; + "Valli" = in valle. */
@@ -583,7 +705,9 @@ function aggiornaMostraKw() {
 
 function applicaFiltri() {
   const { f, oggi } = STATO;
-  const giorni = new Set(giorniDi(f.quando, oggi, STATO.dati.giorni.map((g) => g.data)));
+  // «Salvati»: tutti i giorni, solo gli eventi con la stella.
+  const giorni = new Set(f.salvati ? STATO.dati.giorni.map((g) => g.data)
+                                   : giorniDi(f.quando, oggi, STATO.dati.giorni.map((g) => g.data)));
   const q = norm(f.q).split(" ").filter(Boolean);
   const testoOk = (t) => q.every((p) => t.includes(p));
   const stasera = f.quando === "stasera";
@@ -591,7 +715,7 @@ function applicaFiltri() {
   // un'altra categoria senza di lui spegne i film.
   const soloSala = f.cat.size === 1 && f.cat.has("_sala");
   const catEventi = new Set([...f.cat].filter((c) => c !== "_sala"));
-  const salaSi = !f.gratis && !f.top && !f.kw.size && (f.cat.size === 0 || f.cat.has("_sala"));
+  const salaSi = !f.salvati && !f.gratis && !f.top && !f.kw.size && (f.cat.size === 0 || f.cat.has("_sala"));
   const kwOk = (d) => f.kw.size === 0 || (d.kw ?? "").split("|").some((k) => f.kw.has(k));
 
   let nEv = 0, nFilm = 0;
@@ -619,7 +743,7 @@ function applicaFiltri() {
         && (!stasera || !d.ora || d.ora >= "17:00" || d.f === "notte")
         && (!f.gratis || d.gratis) && (!f.top || d.top) && testoOk(d.t);
       if (base && d.kw) d.kw.split("|").forEach((k) => kwVisti.add(k));
-      const mostra = base && kwOk(d);
+      const mostra = base && kwOk(d) && (!f.salvati || SALVATI.has(d.k));
       li.hidden = !mostra;
       if (mostra) n += 1;
       li.classList.toggle("primo", mostra && n === 1);
@@ -651,6 +775,8 @@ function applicaFiltri() {
       if (nf && (q.length || soloSala)) cine.open = true;
     }
     sez.hidden = n + nf === 0;
+    const nota = sez.querySelector(".nota");
+    if (nota) nota.hidden = f.salvati;   // tra i salvati conta solo cosa hai scelto
     nEv += n;
     nFilm += nf;
   });
@@ -659,7 +785,7 @@ function applicaFiltri() {
   const tocca = (da, a) => [...giorni].some((g) => da <= g && g <= a);
   let nSempre = 0;
   document.querySelectorAll("#sempre li").forEach((li) => {
-    const ok = !soloSala && tocca(li.dataset.da, li.dataset.a) && (catEventi.size === 0 || catEventi.has(li.dataset.cat))
+    const ok = !soloSala && !f.salvati && tocca(li.dataset.da, li.dataset.a) && (catEventi.size === 0 || catEventi.has(li.dataset.cat))
       && !f.gratis && !f.top && !f.kw.size && f.zona.size === 0 && f.fascia.size === 0 && testoOk(li.dataset.t);
     li.hidden = !ok;
     if (ok) nSempre += 1;
@@ -697,7 +823,8 @@ function applicaFiltri() {
   accendi("gratis", () => f.gratis);
   accendi("top", () => f.top);
 
-  const nAttivi = f.cat.size + f.zona.size + f.fascia.size + f.gratis + f.top + f.kw.size;
+  const nAttivi = f.cat.size + f.zona.size + f.fascia.size + f.gratis + f.top + f.kw.size + f.salvati;
+  aggiornaSalvati();
   const parti = [`<b>${nEv}</b> ${nEv === 1 ? "evento" : "eventi"}`];
   if (nFilm) parti.push(`<b>${nFilm}</b> film al cinema`);
   if (nSempre) parti.push(`<b>${nSempre}</b> aperti più giorni`);
@@ -1291,6 +1418,9 @@ const TOUR = [
   { cerca: [".giorno li[data-i]"], facoltativo: true,
     titolo: "Come si legge un evento",
     testo: "Ora d'inizio (e di fine, se la sappiamo), nome, luogo e zona, prezzo: «n.d.» vuol dire che le fonti non lo pubblicano. Tocca l'evento per andare alla sua fonte; dove non possiamo linkarla ti portiamo a una ricerca." },
+  { cerca: [".giorno li[data-i] .gesti"], facoltativo: true,
+    titolo: "Salva, calendario, condividi",
+    testo: "«Salva» mette la stella all'evento: «★ Salvati», accanto a «Filtri», mostra solo quelli. Restano su questo dispositivo, senza account, e quelli passati spariscono da soli. «Calendario» lo aggiunge al calendario del telefono; «Condividi» manda il link a chi vuoi. Il luogo sottolineato porta alla pagina del locale, con tutte le sue serate." },
   { cerca: ["details.cine"], facoltativo: true,
     titolo: "Al cinema",
     testo: "In fondo a ogni giorno, i film in sala quel giorno, con sale e orari. Seguono zona, orario e ricerca." },
@@ -1429,6 +1559,8 @@ fetch("/dati/corrente.json", { cache: "no-cache" })
     const quandoPagina = $("#app")?.dataset.quando || "tutto";
     const generi = {};
     (dati.cinema ?? []).forEach((c) => (c.generi ?? []).forEach((g) => { generi[g.chiave] = g; }));
+    for (const k of [...SALVATI]) if (k.slice(0, 10) < oggi) SALVATI.delete(k);
+    scriviSalvati();
     STATO = { dati, oggi, quandoPagina, f: filtriVuoti(quandoPagina), profilo: leggiProfilo(),
               icone: Object.fromEntries(dati.categorie.map((c) => [c.chiave, c.icona])), generi,
               righe: [], mappa: null, mappaAperta: false, locandine };
