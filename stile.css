@@ -932,3 +932,125 @@ details.cine { border-radius: var(--raggio); border: 0; background: var(--carta)
   .vista button { padding: 8px 10px 7px; }
   .pill { padding: 8px 13px 7px; font-size: 14px; }
 }
+
+/* ================================================================ stile 2 (anteprima, 3/12/2026)
+   Dopo il feedback: sfondo grigio caldo invece del quasi nero, schede che si staccano dallo
+   sfondo (tre toni vicini: fondo, scheda, scheda accesa), più aria, lime solo per le scelte
+   accese e pochi accenti, filtri secondari in un pannello. */
+:root {
+  --bg: #1F1D1B; --carta: #2B2825; --carta2: #36322E; --line: #3D3934;
+  --fg: #ECE6DB; --mut: #A39C91; --raggio: 16px;
+}
+@media (prefers-color-scheme: light) {
+  :root { --bg: #EDE5D6; --carta: #F8F3EA; --carta2: #FFFFFF; --line: #DCD1BE; --fg: #1F1B17; --mut: #786F64; }
+}
+
+/* testata: meno peso, più ordine */
+.tab.sel { background: var(--fg); border-color: var(--fg); color: var(--bg); }
+.tab { background: var(--carta); border-color: transparent; }
+.sottotitolo { font-size: 16px; line-height: 1.45; }
+.invito { margin-top: 18px; border-left: 0; background: var(--carta); border-radius: var(--raggio); padding: 14px 16px; }
+.invito p { font-size: 15px; }
+.invito b { color: var(--fg); }
+.invito .azioni { margin-top: 10px; }
+
+/* barra */
+.barra { background: color-mix(in srgb, var(--bg) 92%, transparent); border-bottom-color: transparent;
+  box-shadow: 0 8px 20px -14px rgba(0,0,0,.6); padding-top: 14px; padding-bottom: 12px; gap: 12px; }
+.vista button.sel { background: var(--carta2); color: var(--fg); box-shadow: inset 0 0 0 2px var(--line); }
+.pill, .dì, .tendina select, .cerca input { background: var(--carta); }
+
+/* categorie e riga dei filtri */
+.filtri { margin-top: 26px; }
+.tessere { gap: 12px; padding-bottom: 4px; }
+.tessera { background: var(--carta); padding: 14px 14px 12px; gap: 8px; }
+.tessera i { background: var(--carta2); }
+.esito { margin-top: 18px; display: flex; align-items: center; gap: 14px; flex-wrap: wrap; }
+.esito p { font-size: 15px; color: var(--mut); }
+.esito b { color: var(--fg); font-size: 20px; }
+.bott-filtri {
+  display: inline-flex; align-items: center; gap: 8px; font: inherit; font-weight: 800; font-size: 15px;
+  color: var(--fg); background: var(--carta); border: 2px solid var(--line); border-radius: 999px;
+  padding: 9px 16px 8px; cursor: pointer;
+}
+.bott-filtri:hover { border-color: var(--mut); }
+.bott-filtri.acceso { border-color: var(--acc); }
+.bott-filtri b { min-width: 22px; height: 22px; border-radius: 999px; background: var(--acc); color: var(--on-acc);
+  font-size: 13px; line-height: 22px; text-align: center; padding: 0 6px; }
+.icona-filtri { width: 16px; height: 12px; border-top: 2px solid currentColor; border-bottom: 2px solid currentColor; position: relative; }
+.icona-filtri::after { content: ""; position: absolute; left: 3px; right: 3px; top: 3px; border-top: 2px solid currentColor; }
+
+/* il pannello: dal basso sul telefono, al centro sul computer */
+dialog.pannello {
+  margin: auto; width: min(560px, calc(100% - 32px)); max-height: min(80vh, 760px); padding: 0;
+  background: var(--bg); color: var(--fg); border: 0; border-radius: 22px; overflow: hidden;
+  display: none; flex-direction: column; box-shadow: 0 30px 80px rgba(0,0,0,.5);
+}
+dialog.pannello[open] { display: flex; }
+dialog.pannello::backdrop { background: rgba(0,0,0,.55); }
+.pannello-testa { display: flex; align-items: center; justify-content: space-between; padding: 18px 20px 10px; }
+.pannello-testa h2 { font-family: 'Anton', sans-serif; font-weight: 400; text-transform: uppercase; font-size: 30px; }
+.chiudi-pannello { width: 40px; height: 40px; border-radius: 999px; border: 0; background: var(--carta); color: var(--fg);
+  font-size: 24px; line-height: 1; cursor: pointer; }
+.pannello-corpo { overflow-y: auto; padding: 4px 20px 20px; overscroll-behavior: contain; }
+.pannello h3 { flex: 1 0 100%; margin: 18px 0 2px; font-family: 'Barlow Condensed', sans-serif; font-weight: 800;
+  font-size: 14px; letter-spacing: .16em; text-transform: uppercase; color: var(--mut); }
+.pannello .riga-opzioni { margin-top: 0; gap: 10px; }
+.pannello .tag { flex-wrap: wrap; overflow: hidden; max-height: 136px; margin-top: 10px; }
+.pannello .tag.aperte { max-height: none; }
+.pannello .tag button { background: var(--carta); border-color: transparent; color: var(--fg); }
+.pannello .tag button.sel { background: var(--hot); color: #141110; }
+.pannello-piede { display: flex; align-items: center; justify-content: space-between; gap: 12px;
+  padding: 14px 20px calc(14px + env(safe-area-inset-bottom)); border-top: 1px solid var(--line); background: var(--bg); }
+.pannello-piede .bott.pieno { flex: 1; max-width: 300px; border-radius: 999px; padding: 13px 18px 11px; }
+@media (max-width: 560px) {
+  dialog.pannello { margin: auto 0 0; width: 100%; max-width: 100%; max-height: 86vh; border-radius: 22px 22px 0 0; }
+}
+
+/* giorni ed eventi: schede staccate dal fondo, più aria, lime solo dove serve */
+.giorno { margin-top: 60px; }
+.giorno h2 { margin-bottom: 4px; }
+ul.lista:not(.cine-lista) { gap: 14px; margin-top: 18px; }
+ul.lista:not(.cine-lista) > li:not(.film) {
+  background: var(--carta); padding: 16px 18px; gap: 10px 14px; border: 1px solid transparent;
+  box-shadow: 0 1px 0 rgba(255,255,255,.03) inset, 0 6px 16px -12px rgba(0,0,0,.6);
+}
+ul.lista:not(.cine-lista) > li:not(.film):hover { border-color: var(--line); background: var(--carta2); }
+ul.lista:not(.cine-lista) > li:not(.film):has(.top) { border-color: color-mix(in srgb, var(--hot) 45%, transparent); }
+.ora { color: var(--fg); }
+ul.lista li.extra .ora { color: var(--mut); }
+.zona { background: var(--carta2); color: var(--mut); }
+.nome i { color: inherit; }
+.prezzo { border-color: var(--line); color: var(--fg); }
+.prezzo.nd { color: var(--mut); }
+.prezzo.pay { background: var(--carta2); border-color: var(--carta2); color: var(--fg); }
+ul.lista:not(.cine-lista) > li .dove { margin-top: 6px; line-height: 1.4; }
+ul.lista:not(.cine-lista) > li .kw button:not(.sel), ul.lista:not(.cine-lista) > li .kw span { background: var(--carta2); border-color: transparent; }
+details.cine { background: var(--carta); }
+.piu a { color: var(--fg); text-decoration: underline; text-underline-offset: 4px; }
+@media (max-width: 560px) {
+  .giorno { margin-top: 48px; }
+  ul.lista:not(.cine-lista) > li:not(.film) { padding: 15px 16px; }
+}
+
+/* invito al profilo in una riga, titolo più contenuto sul telefono */
+.invito { display: flex; align-items: center; gap: 6px; padding: 4px 4px 4px 0; margin-top: 16px; }
+.invito-apri { flex: 1; min-width: 0; display: flex; align-items: center; gap: 10px; text-align: left;
+  font: inherit; color: var(--fg); background: none; border: 0; padding: 10px 6px 10px 16px; cursor: pointer; }
+.invito-apri b { font-weight: 800; font-size: 15px; white-space: nowrap; }
+.invito-apri span { font-size: 14px; color: var(--mut); white-space: nowrap; overflow: hidden; text-overflow: ellipsis; }
+.invito-apri i { margin-left: auto; font-style: normal; color: var(--acc); font-weight: 800; font-size: 18px; }
+.invito-no { flex: none; width: 38px; height: 38px; border-radius: 999px; border: 0; background: var(--carta2);
+  color: var(--mut); font-size: 20px; line-height: 1; cursor: pointer; }
+.invito-apri:focus-visible, .invito-no:focus-visible { outline: 3px solid var(--hot); outline-offset: 2px; }
+@media (max-width: 560px) {
+  .testata h1, header h1 { font-size: 40px; margin-top: 20px; }
+  .sottotitolo { font-size: 15px; margin-top: 8px; }
+  .tabs { margin-top: 14px; }
+}
+
+/* zona e orario a bottoni (più d'uno), le schede in alto tolte */
+.pannello .a-capo { flex-basis: 100%; height: 0; }
+.pannello .pill small { font-weight: 500; color: var(--mut); margin-left: 4px; font-size: 12px; }
+.pannello .pill.sel small { color: var(--on-acc); opacity: .7; }
+.testata .marchio + h1 { margin-top: 22px; }

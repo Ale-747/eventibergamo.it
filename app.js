@@ -237,17 +237,17 @@ function apriProfilo() {
   const p = profiloAttivo();
   const f = STATO.f;
   // Si parte dal profilo salvato, o dai filtri accesi adesso.
-  const sc = p ? { cat: new Set(p.cat), zona: p.zona[0] ?? "", fascia: p.fascia[0] ?? "", gratis: p.gratis,
+  const sc = p ? { cat: new Set(p.cat), zona: new Set(p.zona), fascia: new Set(p.fascia), gratis: p.gratis,
                    top: p.top, quando: p.quando || "tutto" }
-               : { cat: new Set(f.cat), zona: [...f.zona][0] ?? "", fascia: [...f.fascia][0] ?? "", gratis: f.gratis,
+               : { cat: new Set(f.cat), zona: new Set(f.zona), fascia: new Set(f.fascia), gratis: f.gratis,
                    top: f.top, quando: QUANDO.some(([k]) => k === f.quando) ? f.quando : "tutto" };
   const bott = (gruppo, val, testo, on, icona = "") =>
     `<button type="button" class="chip${on ? " sel" : ""}" data-gruppo="${gruppo}" data-val="${esc(val)}"
       aria-pressed="${on}">${icona ? `<i>${esc(icona)}</i>` : ""}${esc(testo)}</button>`;
   const quando = QUANDO.map(([k, t]) => bott("quando", k, t, sc.quando === k)).join("");
   const chips = STATO.dati.categorie.map((c) => bott("cat", c.chiave, c.etichetta, sc.cat.has(c.chiave), c.icona)).join("");
-  const zone = [["", "Tutte"], ...ZONE.map((z) => [z, z])].map(([v, t]) => bott("zona", v, t, sc.zona === v)).join("");
-  const fasce = [["", "A ogni ora"], ...FASCE.map(([k, t]) => [k, t])].map(([v, t]) => bott("fascia", v, t, sc.fascia === v)).join("");
+  const zone = ZONE.map((z) => bott("zona", z, z, sc.zona.has(z))).join("");
+  const fasce = FASCE.map(([k, t]) => bott("fascia", k, t, sc.fascia.has(k))).join("");
   const extra = bott("gratis", "1", "Gratis / n.d.", sc.gratis) + bott("top", "1", "★ Da non perdere", sc.top);
   dlg.innerHTML = `
     <div class="occhiello"><span id="profilo-titolo">Il tuo profilo</span></div>
@@ -255,8 +255,8 @@ function apriProfilo() {
     <p class="aiuto">Scegli i filtri che vuoi trovare già accesi quando entri. Niente scelto vuol dire tutto.</p>
     <h3>Quando</h3><p class="aiuto">Vale sulla pagina con tutti i giorni.</p><div class="chips">${quando}</div>
     <h3>Categorie</h3><div class="chips">${chips}</div>
-    <h3>Zona</h3><div class="chips">${zone}</div>
-    <h3>Orario</h3><div class="chips">${fasce}</div>
+    <h3>Zona</h3><p class="aiuto">Anche più d'una; nessuna vuol dire tutte.</p><div class="chips">${zone}</div>
+    <h3>Orario</h3><p class="aiuto">Anche più d'uno; nessuno vuol dire a ogni ora.</p><div class="chips">${fasce}</div>
     <h3>Prezzo e scelta</h3><div class="chips">${extra}</div>
     <div class="azioni">
       <button type="button" class="bott pieno" data-azione="salva">Salva</button>
@@ -268,19 +268,20 @@ function apriProfilo() {
       ${p ? '<button type="button" class="link" data-azione="cancella">Cancella il profilo</button>' : ""}</p>`;
   const segna = (gruppo) => dlg.querySelectorAll(`.chip[data-gruppo="${gruppo}"]`).forEach((b) => {
     const v = b.dataset.val;
-    const on = gruppo === "cat" ? sc.cat.has(v) : (gruppo === "gratis" || gruppo === "top") ? sc[gruppo] : sc[gruppo] === v;
+    const on = ["cat", "zona", "fascia"].includes(gruppo) ? sc[gruppo].has(v)
+      : (gruppo === "gratis" || gruppo === "top") ? sc[gruppo] : sc[gruppo] === v;
     b.classList.toggle("sel", on);
     b.setAttribute("aria-pressed", on);
   });
   dlg.querySelectorAll(".chip[data-gruppo]").forEach((b) => b.addEventListener("click", () => {
     const g = b.dataset.gruppo, v = b.dataset.val;
-    if (g === "cat") { if (sc.cat.has(v)) sc.cat.delete(v); else sc.cat.add(v); }
+    if (["cat", "zona", "fascia"].includes(g)) { if (sc[g].has(v)) sc[g].delete(v); else sc[g].add(v); }
     else if (g === "gratis" || g === "top") sc[g] = !sc[g];
     else sc[g] = v;
     segna(g);
   }));
   dlg.querySelector('[data-azione="salva"]').addEventListener("click", () => {
-    scriviProfilo({ cat: [...sc.cat], zona: sc.zona ? [sc.zona] : [], fascia: sc.fascia ? [sc.fascia] : [],
+    scriviProfilo({ cat: [...sc.cat], zona: [...sc.zona], fascia: [...sc.fascia],
                     gratis: sc.gratis, top: sc.top, quando: sc.quando === "tutto" ? "" : sc.quando });
     f.kw = new Set();
     applicaProfilo(f, profiloAttivo());
@@ -298,12 +299,11 @@ function apriProfilo() {
 
 function invito() {
   if (STATO.profilo) return "";
+  // Una riga sola: l'invito non deve spingere gli eventi giù.
   return `<div class="invito">
-      <p><b>Fatti il tuo filtro.</b> Scegli categorie, zona, orario e il resto: ogni volta che torni li trovi già accesi.</p>
-      <div class="azioni">
-        <button type="button" class="bott pieno" data-azione="profilo">Crea il profilo</button>
-        <button type="button" class="bott" data-azione="no-profilo">No grazie</button>
-      </div>
+      <button type="button" class="invito-apri" data-azione="profilo"><b>Fatti il tuo filtro</b>
+        <span>salva le tue scelte</span><i aria-hidden="true">→</i></button>
+      <button type="button" class="invito-no" data-azione="no-profilo" aria-label="No grazie">×</button>
     </div>`;
 }
 
@@ -420,22 +420,12 @@ function render() {
     + ((dati.cinema ?? []).length ? `<button type="button" class="tessera${f.cat.has("_sala") ? " sel" : ""}"
       data-cat="_sala" aria-pressed="${f.cat.has("_sala")}"><i>🍿</i><span>Film in sala</span><em>al cinema</em></button>` : "");
   const tag = kw.map((k) => `<button type="button" data-kw="${esc(k)}" aria-pressed="false">#${esc(k)}</button>`).join("");
-  const scelta = (id, vuota, voci, attivo) => `<label class="tendina"><span class="vh">${vuota}</span>
-      <select id="${id}"><option value="">${vuota}</option>${voci.map(([v, t]) =>
-        `<option value="${esc(v)}"${attivo.has(v) ? " selected" : ""}>${esc(t)}</option>`).join("")}</select></label>`;
 
   $("#app").innerHTML = `
     <header class="testata">
       <div class="marchio"><a href="/"><span class="punto"></span><b>${esc(dati.brand.nome)}</b></a>
         <button type="button" class="bott apri-profilo" data-azione="profilo"
           >${profiloAttivo() ? "Il tuo profilo" : "Profilo"}</button></div>
-      <nav class="tabs" aria-label="Sezioni">
-        <a class="tab${location.pathname === "/oggi/" ? " sel" : ""}" href="/oggi/">Oggi</a>
-        <a class="tab${location.pathname === "/weekend/" ? " sel" : ""}" href="/weekend/">Weekend</a>
-        <a class="tab${location.pathname === "/" ? " sel" : ""}" href="/">Tutti i giorni</a>
-        <a class="tab" href="/cinema/">Cinema</a>
-        <a class="tab" href="/archivio/">Archivio</a>
-      </nav>
       <h1>${esc(titolo[0])} <em>${esc(titolo[1])}</em></h1>
       <p class="sottotitolo">${nEventi} eventi in città e provincia, più i film in sala. Tocca un evento per la sua fonte.</p>
       ${invito()}
@@ -457,20 +447,38 @@ function render() {
 
     <section class="filtri" aria-label="Filtri">
       <div class="tessere" id="filtro-cat" role="group" aria-label="Categoria">${tessere}</div>
-      ${tag ? `<div class="tag kw${STATO.kwAperte ? " aperte" : ""}" id="filtro-parole" role="group" aria-label="Parole chiave">${tag}</div>
-      <button type="button" class="link mostra-kw" id="mostra-kw" aria-controls="filtro-parole"
-        aria-expanded="${!!STATO.kwAperte}" hidden></button>` : ""}
+      <div class="esito">
+        <button type="button" class="bott-filtri" id="apri-filtri" aria-controls="pannello-filtri">
+          <span class="icona-filtri" aria-hidden="true"></span>Filtri<b id="n-filtri" hidden></b></button>
+        <p id="conteggio" aria-live="polite"></p>
+        <button type="button" class="link" data-azione="azzera" hidden>Azzera i filtri</button>
+      </div>
+      <!-- Il resto dei filtri sta in un pannello: in pagina restano quando e cosa, poi gli eventi. -->
+      <dialog class="pannello" id="pannello-filtri" aria-labelledby="pannello-titolo">
+        <div class="pannello-testa"><h2 id="pannello-titolo">Filtri</h2>
+          <button type="button" class="chiudi-pannello" data-azione="chiudi-filtri" aria-label="Chiudi">×</button></div>
+        <div class="pannello-corpo">
       <div class="riga-opzioni" id="filtro-extra">
-        ${scelta("zona", "Tutte le zone", ZONE.map((z) => [z, z]), f.zona)}
-        ${scelta("fascia", "A ogni ora", FASCE.map(([k, t, x]) => [k, `${t} (${x})`]), f.fascia)}
+        <h3>Dove e quando</h3>
+        ${ZONE.map((z) => `<button type="button" class="pill" data-zona="${z}" aria-pressed="false">${z}</button>`).join("")}
+        <span class="a-capo"></span>
+        ${FASCE.map(([k, t, x]) => `<button type="button" class="pill" data-fascia="${k}" aria-pressed="false"
+          title="${esc(x)}">${t} <small>${esc(x)}</small></button>`).join("")}
+        <h3>Prezzo e scelta</h3>
         <button type="button" class="pill${f.gratis ? " sel" : ""}" data-gratis="1" aria-pressed="${f.gratis}"
           title="Gratis, o prezzo non pubblicato dalle fonti">Gratis / n.d.</button>
         <button type="button" class="pill${f.top ? " sel" : ""}" data-top="1" aria-pressed="${f.top}">★ Da non perdere</button>
       </div>
-      <div class="esito">
-        <p id="conteggio" aria-live="polite"></p>
-        <button type="button" class="link" data-azione="azzera" hidden>Azzera i filtri</button>
-      </div>
+      ${tag ? `<h3>Com'è la serata</h3>
+      <div class="tag kw${STATO.kwAperte ? " aperte" : ""}" id="filtro-parole" role="group" aria-label="Parole chiave">${tag}</div>
+      <button type="button" class="link mostra-kw" id="mostra-kw" aria-controls="filtro-parole"
+        aria-expanded="${!!STATO.kwAperte}" hidden></button>` : ""}
+        </div>
+        <div class="pannello-piede">
+          <button type="button" class="link" data-azione="azzera-pannello">Azzera</button>
+          <button type="button" class="bott pieno" data-azione="chiudi-filtri" id="mostra-esito">Mostra</button>
+        </div>
+      </dialog>
     </section>
     <p class="vuoto" id="vuoto" hidden></p>
     ${sezioni}
@@ -515,9 +523,14 @@ function collega() {
     if (f.cat.has(v)) f.cat.delete(v); else f.cat.add(v);
     applicaFiltri();
   }));
-  // Zona e orario: una scelta per volta (tendina).
-  $("#zona").addEventListener("change", (e) => { f.zona = new Set(e.target.value ? [e.target.value] : []); applicaFiltri(); });
-  $("#fascia").addEventListener("change", (e) => { f.fascia = new Set(e.target.value ? [e.target.value] : []); applicaFiltri(); });
+  // Zona e orario: se ne possono accendere più d'uno (basta uno).
+  for (const k of ["zona", "fascia"]) {
+    document.querySelectorAll(`#app .filtri [data-${k}]`).forEach((b) => b.addEventListener("click", () => {
+      const v = b.dataset[k];
+      if (f[k].has(v)) f[k].delete(v); else f[k].add(v);
+      applicaFiltri();
+    }));
+  }
   document.querySelector("#app [data-gratis]")?.addEventListener("click", () => { f.gratis = !f.gratis; applicaFiltri(); });
   document.querySelector("#app [data-top]")?.addEventListener("click", () => { f.top = !f.top; applicaFiltri(); });
   // Parole chiave: se ne possono accendere più d'una, e passa un evento che ne ha almeno una.
@@ -533,6 +546,14 @@ function collega() {
     STATO.kwAperte = !STATO.kwAperte;
     $("#filtro-parole").classList.toggle("aperte", STATO.kwAperte);
     aggiornaMostraKw();
+  });
+  const pannello = $("#pannello-filtri");
+  $("#apri-filtri").addEventListener("click", () => { pannello.showModal(); aggiornaMostraKw(); });
+  pannello.addEventListener("click", (e) => { if (e.target === pannello) pannello.close(); });
+  pannello.querySelectorAll('[data-azione="chiudi-filtri"]').forEach((b) => b.addEventListener("click", () => pannello.close()));
+  pannello.querySelector('[data-azione="azzera-pannello"]').addEventListener("click", () => {
+    Object.assign(f, { zona: new Set(), fascia: new Set(), gratis: false, top: false, kw: new Set() });
+    applicaFiltri();
   });
   document.querySelector('#app [data-azione="azzera"]').addEventListener("click", () => {
     STATO.f = filtriVuoti(STATO.quandoPagina);
@@ -551,7 +572,7 @@ function aggiornaMostraKw() {
   const aperte = !!STATO.kwAperte;
   b.textContent = aperte ? "Mostra meno" : `Mostra tutti (${n})`;
   b.setAttribute("aria-expanded", aperte);
-  b.hidden = !aperte && riga.scrollWidth <= riga.clientWidth + 2;
+  b.hidden = !aperte && riga.scrollWidth <= riga.clientWidth + 2 && riga.scrollHeight <= riga.clientHeight + 2;
 }
 
 function applicaFiltri() {
@@ -665,6 +686,8 @@ function applicaFiltri() {
     b.querySelector("em").textContent = n;
     b.classList.toggle("zero", n === 0 && !f.cat.has(b.dataset.cat));
   });
+  accendi("zona", (v) => f.zona.has(v));
+  accendi("fascia", (v) => f.fascia.has(v));
   accendi("gratis", () => f.gratis);
   accendi("top", () => f.top);
 
@@ -673,6 +696,13 @@ function applicaFiltri() {
   if (nFilm) parti.push(`<b>${nFilm}</b> film al cinema`);
   if (nSempre) parti.push(`<b>${nSempre}</b> aperti più giorni`);
   $("#conteggio").innerHTML = parti.join(" · ");
+  // Il bottone "Filtri" dice quanti filtri del pannello sono accesi; il pannello quanti eventi escono.
+  const nPannello = f.zona.size + f.fascia.size + f.gratis + f.top + f.kw.size;
+  $("#n-filtri").hidden = !nPannello;
+  $("#n-filtri").textContent = nPannello;
+  $("#apri-filtri").classList.toggle("acceso", nPannello > 0);
+  const tot = nEv + nFilm + nSempre;
+  $("#mostra-esito").textContent = tot ? `Mostra ${tot} ${tot === 1 ? "risultato" : "risultati"}` : "Nessun risultato";
   $('#app [data-azione="azzera"]').hidden = !(nAttivi || f.q || f.quando !== STATO.quandoPagina);
 
   const vuoto = $("#vuoto");
@@ -703,7 +733,7 @@ function piede(dati) {
       non è pubblicato dalle fonti: chiedi all'ingresso. Gli orari possono cambiare — verifica sempre sul canale
       dell'organizzatore.</p>
     <p class="minuto"><button type="button" class="link" data-azione="tour">Come funziona il sito</button> ·
-      <a href="/archivio/">Archivio</a> · <a href="/privacy/">Privacy e cookie</a></p>
+      <a href="/cinema/">Cinema</a> · <a href="/archivio/">Archivio</a> · <a href="/privacy/">Privacy e cookie</a></p>
   </footer>`;
 }
 
@@ -1117,21 +1147,15 @@ function chiudiMappa() {
 const TOUR = [
   { titolo: "Benvenuto su Eventibergamo",
     testo: "Tutti gli eventi di Bergamo e provincia dei prossimi giorni, più i film in sala, in una pagina sola. Ti mostriamo come usarla: trenta secondi." },
-  { cerca: [".tabs"],
-    titolo: "Oggi, weekend, cinema",
-    testo: "Scorciatoie: gli eventi di oggi, quelli del weekend, tutti i giorni. «Cinema» porta alla programmazione completa delle sale, «Archivio» alle serate passate, mese per mese." },
   { cerca: [".barra"],
     titolo: "Cerca e scegli il giorno",
-    testo: "Scrivi un nome, un locale, un comune o un film. Sotto, quando: tutto, oggi, stasera (dalle 17), domani, il weekend, o un giorno preciso. La barra ti segue mentre scorri." },
+    testo: "Scrivi un nome, un locale, un comune o un film. Sotto, quando: tutto, oggi, stasera (dalle 17), domani, il weekend, o un giorno preciso. La barra ti segue mentre scorri. Cinema e archivio delle serate passate sono in fondo alla pagina." },
   { cerca: ["#filtro-cat"],
     titolo: "Categorie",
     testo: "Tocca una o più categorie: concerti, sagre, teatro… Il numero dice quanti eventi ci sono con il giorno e gli altri filtri che hai scelto. «Film in sala» mostra i film del giorno. Ritocca per spegnerle." },
-  { cerca: ["#filtro-parole"], facoltativo: true,
-    titolo: "Parole chiave",
-    testo: "Com'è la serata: genere, pubblico, formato. Puoi accenderne più d'una: vedi gli eventi che ne hanno almeno una. «Mostra tutti» le apre tutte a vista. Restano solo le parole che con gli altri filtri trovano qualcosa." },
-  { cerca: ["#filtro-extra"],
-    titolo: "Zona, orario, gratis",
-    testo: "Zona e fascia oraria dalle tendine, poi «Gratis / n.d.» (gratis, o prezzo non pubblicato dalle fonti) o solo quelli da non perdere. I filtri si sommano; «Azzera i filtri» rimette tutto." },
+  { cerca: ["#apri-filtri"],
+    titolo: "Altri filtri",
+    testo: "«Filtri» apre il pannello con zona e orario (anche più d'uno), «Gratis / n.d.» (gratis, o prezzo non pubblicato dalle fonti), «Da non perdere» e le parole chiave (puoi accenderne più d'una: basta che l'evento ne abbia una). Il numero dice quanti ne hai accesi; «Azzera i filtri» rimette tutto." },
   { cerca: [".vista"],
     titolo: "Lista o mappa",
     testo: "«Mappa» mostra dove sono gli eventi a vista, e segue i filtri. Da lontano i posti vicini si raggruppano in un cerchio col numero degli eventi: toccalo per avvicinarti. Ogni punto ha l'icona della categoria; toccalo: si accende e in fondo alla mappa appare la scheda con cosa c'è lì. Bordo tratteggiato = sappiamo solo il comune, non il posto esatto. «Lista» la richiude." },
