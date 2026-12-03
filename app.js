@@ -128,7 +128,8 @@ function riga(e, i, icona) {
         `<button type="button" data-kw="${esc(k)}" aria-pressed="false">${esc(k)}</button>`).join("")}</div>` : "";
   const testo = norm([e.nome, e.luogo, e.comune, e.zona, ...(e.keyword ?? [])].join(" "));
   return `<li data-i="${i}" data-cat="${esc(e.categoria)}" data-zona="${esc(e.zona ?? "")}"
-      data-f="${fasciaDi(e.ora)}" data-ora="${esc(e.ora ?? "")}"${e.prezzo?.tipo === "gratis" ? ' data-gratis="1"' : ""}${
+      data-f="${fasciaDi(e.ora)}" data-ora="${esc(e.ora ?? "")}"${
+      ["gratis", "nd", undefined].includes(e.prezzo?.tipo) ? ' data-gratis="1"' : ""}${
       e.top ? ' data-top="1"' : ""}${e.keyword?.length ? ` data-kw="${esc(e.keyword.join("|"))}"` : ""} data-t="${esc(testo)}">
       ${ore(e)}
       <div class="corpo">
@@ -180,7 +181,9 @@ function bloccoCinema(data) {
    accese ogni volta che torna. Nessun account e nessun server: un cookie tecnico
    su questo dispositivo, scritto solo a un click ("Salva" o "No grazie"), mai
    all'arrivo — per questo non serve il banner. Un cookie scritto prima del
-   3/12/2026 può avere anche `tutti` (lo switch tolto): si ignora. */
+   3/12/2026 può avere anche `tutti` (lo switch tolto): si ignora.
+   Dal 3/12/2026 il profilo preseleziona tutti i filtri tranne le parole chiave: quando
+   (solo sulla pagina "tutti i giorni"), categorie, zona, orario, gratis / n.d., da non perdere. */
 
 const COOKIE = "eb_profilo";
 const UN_ANNO = 60 * 60 * 24 * 365;
@@ -190,7 +193,11 @@ function leggiProfilo() {
     const riga = document.cookie.split("; ").find((c) => c.startsWith(COOKIE + "="));
     if (!riga) return null;
     const p = JSON.parse(decodeURIComponent(riga.slice(COOKIE.length + 1)));
-    return { cat: Array.isArray(p.cat) ? p.cat.map(String) : [], no: !!p.no };
+    const arr = (x) => (Array.isArray(x) ? x.map(String) : []);
+    return { cat: arr(p.cat), zona: arr(p.zona).filter((z) => ZONE.includes(z)),
+             fascia: arr(p.fascia).filter((k) => FASCE.some(([f]) => f === k)),
+             gratis: !!p.gratis, top: !!p.top,
+             quando: QUANDO.some(([k]) => k === p.quando) ? p.quando : "", no: !!p.no };
   } catch {
     return null;
   }
@@ -207,6 +214,16 @@ function cancellaProfilo() {
 function profiloAttivo() {
   return STATO.profilo && !STATO.profilo.no ? STATO.profilo : null;
 }
+// Mette i filtri del profilo in f. Il "quando" vale solo sulla pagina con tutti i giorni:
+// /oggi/ e /weekend/ dicono già da sé quando.
+function applicaProfilo(f, p) {
+  f.cat = new Set(p.cat);
+  f.zona = new Set(p.zona);
+  f.fascia = new Set(p.fascia);
+  f.gratis = p.gratis;
+  f.top = p.top;
+  if (p.quando && STATO.quandoPagina === "tutto") f.quando = p.quando;
+}
 
 function apriProfilo() {
   let dlg = $("dialog.profilo");
@@ -218,15 +235,29 @@ function apriProfilo() {
     dlg.addEventListener("click", (e) => { if (e.target === dlg) dlg.close(); });
   }
   const p = profiloAttivo();
-  const scelte = new Set(p ? p.cat : STATO.f.cat);
-  const chips = STATO.dati.categorie.map((c) =>
-    `<button type="button" class="chip${scelte.has(c.chiave) ? " sel" : ""}" data-cat="${esc(c.chiave)}"
-      aria-pressed="${scelte.has(c.chiave)}"><i>${esc(c.icona)}</i>${esc(c.etichetta)}</button>`).join("");
+  const f = STATO.f;
+  // Si parte dal profilo salvato, o dai filtri accesi adesso.
+  const sc = p ? { cat: new Set(p.cat), zona: p.zona[0] ?? "", fascia: p.fascia[0] ?? "", gratis: p.gratis,
+                   top: p.top, quando: p.quando || "tutto" }
+               : { cat: new Set(f.cat), zona: [...f.zona][0] ?? "", fascia: [...f.fascia][0] ?? "", gratis: f.gratis,
+                   top: f.top, quando: QUANDO.some(([k]) => k === f.quando) ? f.quando : "tutto" };
+  const bott = (gruppo, val, testo, on, icona = "") =>
+    `<button type="button" class="chip${on ? " sel" : ""}" data-gruppo="${gruppo}" data-val="${esc(val)}"
+      aria-pressed="${on}">${icona ? `<i>${esc(icona)}</i>` : ""}${esc(testo)}</button>`;
+  const quando = QUANDO.map(([k, t]) => bott("quando", k, t, sc.quando === k)).join("");
+  const chips = STATO.dati.categorie.map((c) => bott("cat", c.chiave, c.etichetta, sc.cat.has(c.chiave), c.icona)).join("");
+  const zone = [["", "Tutte"], ...ZONE.map((z) => [z, z])].map(([v, t]) => bott("zona", v, t, sc.zona === v)).join("");
+  const fasce = [["", "A ogni ora"], ...FASCE.map(([k, t]) => [k, t])].map(([v, t]) => bott("fascia", v, t, sc.fascia === v)).join("");
+  const extra = bott("gratis", "1", "Gratis / n.d.", sc.gratis) + bott("top", "1", "★ Da non perdere", sc.top);
   dlg.innerHTML = `
     <div class="occhiello"><span id="profilo-titolo">Il tuo profilo</span></div>
     <h2>Cosa ti interessa?</h2>
-    <p class="aiuto">Scegline quante vuoi: quando entri le trovi già accese nei filtri. Nessuna vuol dire tutto.</p>
-    <div class="chips">${chips}</div>
+    <p class="aiuto">Scegli i filtri che vuoi trovare già accesi quando entri. Niente scelto vuol dire tutto.</p>
+    <h3>Quando</h3><p class="aiuto">Vale sulla pagina con tutti i giorni.</p><div class="chips">${quando}</div>
+    <h3>Categorie</h3><div class="chips">${chips}</div>
+    <h3>Zona</h3><div class="chips">${zone}</div>
+    <h3>Orario</h3><div class="chips">${fasce}</div>
+    <h3>Prezzo e scelta</h3><div class="chips">${extra}</div>
     <div class="azioni">
       <button type="button" class="bott pieno" data-azione="salva">Salva</button>
       <button type="button" class="bott" data-azione="chiudi">Annulla</button>
@@ -235,15 +266,24 @@ function apriProfilo() {
       Niente account, e non le legge nessuno: se cancelli i cookie si riparte da zero.
       <a href="/privacy/">Privacy e cookie</a>.
       ${p ? '<button type="button" class="link" data-azione="cancella">Cancella il profilo</button>' : ""}</p>`;
-  dlg.querySelectorAll(".chip").forEach((b) => b.addEventListener("click", () => {
-    const c = b.dataset.cat;
-    if (scelte.has(c)) scelte.delete(c); else scelte.add(c);
-    b.classList.toggle("sel", scelte.has(c));
-    b.setAttribute("aria-pressed", scelte.has(c));
+  const segna = (gruppo) => dlg.querySelectorAll(`.chip[data-gruppo="${gruppo}"]`).forEach((b) => {
+    const v = b.dataset.val;
+    const on = gruppo === "cat" ? sc.cat.has(v) : (gruppo === "gratis" || gruppo === "top") ? sc[gruppo] : sc[gruppo] === v;
+    b.classList.toggle("sel", on);
+    b.setAttribute("aria-pressed", on);
+  });
+  dlg.querySelectorAll(".chip[data-gruppo]").forEach((b) => b.addEventListener("click", () => {
+    const g = b.dataset.gruppo, v = b.dataset.val;
+    if (g === "cat") { if (sc.cat.has(v)) sc.cat.delete(v); else sc.cat.add(v); }
+    else if (g === "gratis" || g === "top") sc[g] = !sc[g];
+    else sc[g] = v;
+    segna(g);
   }));
   dlg.querySelector('[data-azione="salva"]').addEventListener("click", () => {
-    scriviProfilo({ cat: [...scelte] });
-    STATO.f.cat = new Set(scelte);
+    scriviProfilo({ cat: [...sc.cat], zona: sc.zona ? [sc.zona] : [], fascia: sc.fascia ? [sc.fascia] : [],
+                    gratis: sc.gratis, top: sc.top, quando: sc.quando === "tutto" ? "" : sc.quando });
+    f.kw = null;
+    applicaProfilo(f, profiloAttivo());
     dlg.close();
     render();
   });
@@ -259,7 +299,7 @@ function apriProfilo() {
 function invito() {
   if (STATO.profilo) return "";
   return `<div class="invito">
-      <p><b>Fatti il tuo filtro.</b> Scegli le categorie che ti interessano e ogni volta che torni le trovi già accese.</p>
+      <p><b>Fatti il tuo filtro.</b> Scegli categorie, zona, orario e il resto: ogni volta che torni li trovi già accesi.</p>
       <div class="azioni">
         <button type="button" class="bott pieno" data-azione="profilo">Crea il profilo</button>
         <button type="button" class="bott" data-azione="no-profilo">No grazie</button>
@@ -292,7 +332,8 @@ function leggiIndirizzo(f) {
   f.gratis = u.get("gratis") === "1";
   f.top = u.get("top") === "1";
   f.kw = u.get("kw") || null;
-  return u.has("cat");
+  // L'indirizzo dice dei filtri? Allora vincono loro sul profilo.
+  return ["cat", "zona", "fascia", "gratis", "top", "kw", "q", "quando"].some((k) => u.has(k));
 }
 
 function scriviIndirizzo() {
@@ -420,7 +461,8 @@ function render() {
       <div class="riga-opzioni" id="filtro-extra">
         ${scelta("zona", "Tutte le zone", ZONE.map((z) => [z, z]), f.zona)}
         ${scelta("fascia", "A ogni ora", FASCE.map(([k, t, x]) => [k, `${t} (${x})`]), f.fascia)}
-        <button type="button" class="pill${f.gratis ? " sel" : ""}" data-gratis="1" aria-pressed="${f.gratis}">Gratis</button>
+        <button type="button" class="pill${f.gratis ? " sel" : ""}" data-gratis="1" aria-pressed="${f.gratis}"
+          title="Gratis, o prezzo non pubblicato dalle fonti">Gratis / n.d.</button>
         <button type="button" class="pill${f.top ? " sel" : ""}" data-top="1" aria-pressed="${f.top}">★ Da non perdere</button>
       </div>
       <div class="esito">
@@ -1066,7 +1108,7 @@ const TOUR = [
     testo: "Com'è la serata: genere, pubblico, formato. Una alla volta. Restano solo le parole che con gli altri filtri trovano qualcosa." },
   { cerca: ["#filtro-extra"],
     titolo: "Zona, orario, gratis",
-    testo: "Zona e fascia oraria dalle tendine, poi solo gratis o solo quelli da non perdere. I filtri si sommano; «Azzera i filtri» rimette tutto." },
+    testo: "Zona e fascia oraria dalle tendine, poi «Gratis / n.d.» (gratis, o prezzo non pubblicato dalle fonti) o solo quelli da non perdere. I filtri si sommano; «Azzera i filtri» rimette tutto." },
   { cerca: [".vista"],
     titolo: "Lista o mappa",
     testo: "«Mappa» mostra dove sono gli eventi a vista, e segue i filtri. Da lontano i posti vicini si raggruppano in un cerchio col numero degli eventi: toccalo per avvicinarti. Ogni punto ha l'icona della categoria; toccalo: si accende e in fondo alla mappa appare la scheda con cosa c'è lì. Bordo tratteggiato = sappiamo solo il comune, non il posto esatto. «Lista» la richiude." },
@@ -1078,7 +1120,7 @@ const TOUR = [
     testo: "In fondo a ogni giorno, i film in sala quel giorno, con sale e orari. Seguono zona, orario e ricerca." },
   { cerca: [".invito", ".apri-profilo"],
     titolo: "Il tuo profilo",
-    testo: "Scegli le categorie che ti interessano: quando torni le trovi già accese. Resta su questo dispositivo, senza account." },
+    testo: "Scegli i filtri che vuoi trovare già accesi quando torni: quando, categorie, zona, orario, gratis / n.d., da non perdere (le parole chiave no). Resta su questo dispositivo, senza account." },
   { titolo: "Tutto qui",
     testo: "Puoi rivedere questo giro quando vuoi da «Come funziona il sito», in fondo alla pagina. Lì accanto c'è anche cosa facciamo, e non facciamo, con i tuoi dati." },
 ];
@@ -1211,9 +1253,9 @@ fetch("/dati/corrente.json", { cache: "no-cache" })
     STATO = { dati, oggi, quandoPagina, f: filtriVuoti(quandoPagina), profilo: leggiProfilo(),
               icone: Object.fromEntries(dati.categorie.map((c) => [c.chiave, c.icona])), generi,
               righe: [], mappa: null, mappaAperta: false };
-    // Le categorie del profilo valgono all'arrivo, se l'indirizzo non ne dice altre.
+    // I filtri del profilo valgono all'arrivo, se l'indirizzo non ne dice altri.
     const daIndirizzo = leggiIndirizzo(STATO.f);
-    if (!daIndirizzo && profiloAttivo()) STATO.f.cat = new Set(profiloAttivo().cat);
+    if (!daIndirizzo && profiloAttivo()) applicaProfilo(STATO.f, profiloAttivo());
     render();
     if (!tourVisto()) document.fonts.ready.then(() => requestAnimationFrame(avviaTour));
   })

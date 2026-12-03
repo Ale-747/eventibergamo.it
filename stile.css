@@ -347,7 +347,10 @@ dialog.profilo h2 {
   font-size: 22px; letter-spacing: .03em; text-transform: uppercase;
 }
 dialog.profilo .aiuto { margin-top: 6px; font-size: 15px; line-height: 1.4; color: var(--mut); }
-dialog.profilo .chips { margin-top: 14px; }
+dialog.profilo .chips { margin-top: 10px; }
+dialog.profilo h3 { margin-top: 20px; font: 800 13px/1.2 'Barlow Condensed', 'Archivo', sans-serif;
+  text-transform: uppercase; letter-spacing: .14em; color: var(--mut); }
+dialog.profilo h3 + .aiuto { margin-top: 2px; font-size: 13px; }
 dialog.profilo .switch { margin-top: 12px; }
 dialog.profilo .azioni { margin-top: 26px; }
 dialog.profilo .privacy { margin-top: 18px; font-size: 13px; line-height: 1.5; color: var(--mut); }
