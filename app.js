@@ -319,6 +319,7 @@ function chip(attr, val, testo, on, icona = "") {
 
 function render() {
   if (STATO.mappa) { STATO.mappa.remove(); STATO.mappa = null; }   // il suo contenitore sta per sparire
+  STATO.puntoSel = null;
   const { dati, oggi, f } = STATO;
   const disponibili = dati.giorni.map((g) => g.data).filter((d) => d >= oggi);
   const icona = (c) => STATO.icone[c] ?? "✨";
@@ -504,11 +505,22 @@ function applicaFiltri() {
 
   let nEv = 0, nFilm = 0;
   const kwVisti = new Set();
+  // I numeri sulle tessere: quanti eventi avrebbe ogni categoria con tutti gli altri filtri
+  // così come sono (giorno, zona, orario, gratis, ricerca, parola chiave). Prima contavano
+  // tutti i giorni e non cambiavano mai.
+  const perCat = new Map();
   document.querySelectorAll("#app section.giorno[data-d]").forEach((sez) => {
     const inData = giorni.has(sez.dataset.d);
     let n = 0;
     sez.querySelectorAll("ul.lista:not(.cine-lista) > li[data-i]").forEach((li) => {
       const d = li.dataset;
+      const resto = inData
+        && (f.zona.size === 0 || f.zona.has(d.zona))
+        && (f.fascia.size === 0 || f.fascia.has(d.f))
+        && (!stasera || !d.ora || d.ora >= "17:00" || d.f === "notte")
+        && (!f.gratis || d.gratis) && (!f.top || d.top) && testoOk(d.t)
+        && (!f.kw || (d.kw ?? "").split("|").includes(f.kw));
+      if (resto) perCat.set(d.cat, (perCat.get(d.cat) ?? 0) + 1);
       const base = inData && !soloSala
         && (catEventi.size === 0 || catEventi.has(d.cat))
         && (f.zona.size === 0 || f.zona.has(d.zona))
@@ -582,6 +594,12 @@ function applicaFiltri() {
     b.setAttribute("aria-pressed", s);
   });
   accendi("cat", (v) => f.cat.has(v));
+  document.querySelectorAll("#filtro-cat .tessera[data-cat]").forEach((b) => {
+    if (b.dataset.cat === "_sala") return;
+    const n = perCat.get(b.dataset.cat) ?? 0;
+    b.querySelector("em").textContent = n;
+    b.classList.toggle("zero", n === 0 && !f.cat.has(b.dataset.cat));
+  });
   accendi("gratis", () => f.gratis);
   accendi("top", () => f.top);
 
@@ -673,7 +691,10 @@ function chiaveLuogo(e) {
    che segue chi scorre. Aperta, mostra gli eventi che i filtri lasciano a vista. */
 function bloccoMappa() {
   return `<div class="mappa-blocco" id="mappa-blocco" hidden>
-      <div class="mappa" id="mappa"></div>
+      <div class="mappa-cornice">
+        <div class="mappa" id="mappa"></div>
+        <div class="mappa-scheda" id="mappa-scheda" hidden></div>
+      </div>
       <p class="mappa-nota" id="mappa-nota" hidden></p>
     </div>`;
 }
@@ -777,7 +798,7 @@ function iconeMappa(m) {
   const acc = colore("--acc") || "#D8FA3C";
   const fondo = colore("--bg") || "#141110";
   const R = 2;                               // disegnate a doppia risoluzione
-  const lato = 44 * R;
+  const lato = 38 * R;
   const fai = (emoji, esatto) => {
     const c = document.createElement("canvas");
     c.width = c.height = lato;
@@ -790,11 +811,11 @@ function iconeMappa(m) {
     x.shadowBlur = 6 * R;
     x.fill();
     x.shadowBlur = 0;
-    x.lineWidth = 3 * R;
+    x.lineWidth = 2.5 * R;
     x.strokeStyle = acc;
     if (!esatto) x.setLineDash([5 * R, 4 * R]);
     x.stroke();
-    x.font = `${22 * R}px "Apple Color Emoji","Segoe UI Emoji","Noto Color Emoji",sans-serif`;
+    x.font = `${19 * R}px "Apple Color Emoji","Segoe UI Emoji","Noto Color Emoji",sans-serif`;
     x.textAlign = "center";
     x.textBaseline = "middle";
     x.fillText(emoji, centro, centro + 1.5 * R);
@@ -814,6 +835,8 @@ function aggiornaMappa() {
   if (!m || !m.getSource("eventi")) return;
   const { geo, senza } = puntiMappa();
   m.getSource("eventi").setData(geo);
+  // I filtri cambiati possono aver tolto il punto aperto: la scheda si chiude.
+  if (STATO.puntoSel && !geo.features.some((f) => f.properties.ids === STATO.puntoSel)) chiudiScheda();
   const nota = $("#mappa-nota");
   if (nota) {
     nota.hidden = !senza;
@@ -838,7 +861,34 @@ function schedaPunto(props) {
         <span class="cosa">${esc(e.nome)}${props.esatto ? "" : `<small>${esc(e.sede || e.luogo || "")}</small>`}</span>
         <span class="${p.cls}">${esc(p.testo)}</span></button></li>`;
   }).join("");
-  return `<div class="scheda-mappa">${dove}<ul>${righe}</ul></div>`;
+  return `<div class="scheda-mappa">
+      <button type="button" class="chiudi-scheda" data-azione="chiudi-scheda" aria-label="Chiudi">×</button>
+      ${dove}<ul>${righe}</ul></div>`;
+}
+
+/* La scheda di un punto non è un fumetto attaccato al punto (sul telefono usciva dallo
+   schermo): sta ferma in fondo alla mappa, a tutta larghezza, e il punto scelto si accende
+   (layer "eventi-sel") e si sposta sopra la scheda. */
+function apriScheda(f) {
+  const m = STATO.mappa;
+  const box = $("#mappa-scheda");
+  if (!m || !box) return;
+  STATO.puntoSel = f.properties.ids;
+  m.setFilter("eventi-sel", ["all", ["!", ["has", "point_count"]], ["==", ["get", "ids"], STATO.puntoSel]]);
+  box.innerHTML = schedaPunto(f.properties);
+  box.hidden = false;
+  box.scrollTop = 0;
+  const alta = box.offsetHeight;
+  m.easeTo({ center: f.geometry.coordinates, offset: [0, -Math.round(alta / 2)], duration: 350 });
+}
+
+function chiudiScheda() {
+  STATO.puntoSel = null;
+  const box = $("#mappa-scheda");
+  if (box) { box.hidden = true; box.innerHTML = ""; }
+  if (STATO.mappa?.getLayer("eventi-sel")) {
+    STATO.mappa.setFilter("eventi-sel", ["all", ["!", ["has", "point_count"]], ["==", ["get", "ids"], ""]]);
+  }
 }
 
 async function apriMappa() {
@@ -883,13 +933,41 @@ async function apriMappa() {
     const acc = colore("--acc") || "#D8FA3C";
     const fondo = colore("--bg") || "#141110";
     const testo = colore("--on-acc") || fondo;
-    m.addSource("eventi", { type: "geojson", data: { type: "FeatureCollection", features: [] } });
+    // I punti vicini si raggruppano in un cerchio col totale degli eventi: da lontano la
+    // provincia era un mucchio di icone una sopra l'altra. Toccato, il cerchio avvicina.
+    m.addSource("eventi", {
+      type: "geojson", data: { type: "FeatureCollection", features: [] },
+      cluster: true, clusterRadius: 46, clusterMaxZoom: 14,
+      clusterProperties: { tot: ["+", ["get", "n"]] },
+    });
+    const singolo = ["!", ["has", "point_count"]];
+    m.addLayer({
+      id: "gruppi", type: "circle", source: "eventi", filter: ["has", "point_count"],
+      paint: {
+        "circle-color": acc, "circle-opacity": 0.95,
+        "circle-radius": ["step", ["get", "tot"], 17, 10, 21, 30, 26, 80, 31],
+        "circle-stroke-width": 4, "circle-stroke-color": fondo, "circle-stroke-opacity": 0.85,
+      },
+    });
+    m.addLayer({
+      id: "gruppi-num", type: "symbol", source: "eventi", filter: ["has", "point_count"],
+      layout: { "text-field": ["to-string", ["get", "tot"]], "text-font": ["Noto Sans Medium"],
+                "text-size": 14, "text-allow-overlap": true },
+      paint: { "text-color": testo },
+    });
     iconeMappa(m);
     const icona = ["concat", "cat-",
       ["case", ["has", ["get", "cat"], ["literal", STATO.icone]], ["get", "cat"], ""],
       "-", ["to-string", ["get", "esatto"]]];
+    // Il punto scelto: un alone pieno sotto l'icona, nel colore caldo.
     m.addLayer({
-      id: "eventi-punti", type: "symbol", source: "eventi",
+      id: "eventi-sel", type: "circle", source: "eventi",
+      filter: ["all", singolo, ["==", ["get", "ids"], ""]],
+      paint: { "circle-radius": 26, "circle-color": colore("--hot") || "#FF2E93", "circle-opacity": 0.9,
+               "circle-stroke-width": 3, "circle-stroke-color": acc },
+    });
+    m.addLayer({
+      id: "eventi-punti", type: "symbol", source: "eventi", filter: singolo,
       layout: {
         "icon-image": icona,
         "icon-size": ["step", ["get", "n"], 1, 2, 1.12, 5, 1.25],
@@ -900,13 +978,13 @@ async function apriMappa() {
     // Più eventi nello stesso posto: un bollino col numero, in alto a destra.
     m.addLayer({
       id: "eventi-conta", type: "circle", source: "eventi",
-      filter: [">", ["get", "n"], 1],
+      filter: ["all", singolo, [">", ["get", "n"], 1]],
       paint: { "circle-radius": 9, "circle-color": colore("--hot") || "#FF2E93",
-               "circle-translate": [15, -15], "circle-stroke-width": 2, "circle-stroke-color": fondo },
+               "circle-translate": [13, -13], "circle-stroke-width": 2, "circle-stroke-color": fondo },
     });
     m.addLayer({
       id: "eventi-numeri", type: "symbol", source: "eventi",
-      filter: [">", ["get", "n"], 1],
+      filter: ["all", singolo, [">", ["get", "n"], 1]],
       layout: {
         "text-field": ["to-string", ["get", "n"]],
         "text-font": ["Noto Sans Medium"],
@@ -914,7 +992,7 @@ async function apriMappa() {
         "text-allow-overlap": true,
         "icon-allow-overlap": true,
       },
-      paint: { "text-color": testo, "text-translate": [15, -15] },
+      paint: { "text-color": testo, "text-translate": [13, -13] },
     });
     aggiornaMappa();
     const fs = puntiMappa().geo.features;
@@ -925,26 +1003,32 @@ async function apriMappa() {
     }
   });
 
-  m.on("click", "eventi-punti", (ev) => {
-    const f = ev.features?.[0];
-    if (!f) return;
-    const pop = new ml.Popup({ maxWidth: "320px", className: "popup-eventi" })
-      .setLngLat(f.geometry.coordinates)
-      .setHTML(schedaPunto(f.properties))
-      .addTo(m);
-    pop.getElement().addEventListener("click", (e) => {
-      const b = e.target.closest("[data-vai]");
-      if (!b) return;
-      const li = document.querySelector(`#app li[data-i="${b.dataset.vai}"]`);
-      if (!li) return;
-      li.scrollIntoView({ block: "center" });
-      li.classList.remove("lampo");
-      void li.offsetWidth;
-      li.classList.add("lampo");
-    });
+  m.on("click", async (ev) => {
+    const g = m.queryRenderedFeatures(ev.point, { layers: ["gruppi"] })[0];
+    if (g) {
+      chiudiScheda();
+      const z = await m.getSource("eventi").getClusterExpansionZoom(g.properties.cluster_id);
+      m.easeTo({ center: g.geometry.coordinates, zoom: Math.min(z + 0.3, 16), duration: 450 });
+      return;
+    }
+    const f = m.queryRenderedFeatures(ev.point, { layers: ["eventi-punti"] })[0];
+    if (f) apriScheda(f); else chiudiScheda();
   });
-  m.on("mouseenter", "eventi-punti", () => { m.getCanvas().style.cursor = "pointer"; });
-  m.on("mouseleave", "eventi-punti", () => { m.getCanvas().style.cursor = ""; });
+  $("#mappa-scheda").addEventListener("click", (e) => {
+    if (e.target.closest('[data-azione="chiudi-scheda"]')) { chiudiScheda(); return; }
+    const b = e.target.closest("[data-vai]");
+    if (!b) return;
+    const li = document.querySelector(`#app li[data-i="${b.dataset.vai}"]`);
+    if (!li) return;
+    li.scrollIntoView({ block: "center" });
+    li.classList.remove("lampo");
+    void li.offsetWidth;
+    li.classList.add("lampo");
+  });
+  for (const l of ["eventi-punti", "gruppi"]) {
+    m.on("mouseenter", l, () => { m.getCanvas().style.cursor = "pointer"; });
+    m.on("mouseleave", l, () => { m.getCanvas().style.cursor = ""; });
+  }
 }
 
 function chiudiMappa() {
@@ -976,7 +1060,7 @@ const TOUR = [
     testo: "Scrivi un nome, un locale, un comune o un film. Sotto, quando: tutto, oggi, stasera (dalle 17), domani, il weekend, o un giorno preciso. La barra ti segue mentre scorri." },
   { cerca: ["#filtro-cat"],
     titolo: "Categorie",
-    testo: "Tocca una o più categorie: concerti, sagre, teatro… «Film in sala» mostra i film del giorno. Ritocca per spegnerle." },
+    testo: "Tocca una o più categorie: concerti, sagre, teatro… Il numero dice quanti eventi ci sono con il giorno e gli altri filtri che hai scelto. «Film in sala» mostra i film del giorno. Ritocca per spegnerle." },
   { cerca: ["#filtro-parole"], facoltativo: true,
     titolo: "Parole chiave",
     testo: "Com'è la serata: genere, pubblico, formato. Una alla volta. Restano solo le parole che con gli altri filtri trovano qualcosa." },
@@ -985,7 +1069,7 @@ const TOUR = [
     testo: "Zona e fascia oraria dalle tendine, poi solo gratis o solo quelli da non perdere. I filtri si sommano; «Azzera i filtri» rimette tutto." },
   { cerca: [".vista"],
     titolo: "Lista o mappa",
-    testo: "«Mappa» mostra dove sono gli eventi a vista, e segue i filtri. Ogni punto ha l'icona della categoria; toccalo per vedere cosa c'è lì. Bordo tratteggiato = sappiamo solo il comune, non il posto esatto. «Lista» la richiude." },
+    testo: "«Mappa» mostra dove sono gli eventi a vista, e segue i filtri. Da lontano i posti vicini si raggruppano in un cerchio col numero degli eventi: toccalo per avvicinarti. Ogni punto ha l'icona della categoria; toccalo: si accende e in fondo alla mappa appare la scheda con cosa c'è lì. Bordo tratteggiato = sappiamo solo il comune, non il posto esatto. «Lista» la richiude." },
   { cerca: [".giorno li[data-i]"], facoltativo: true,
     titolo: "Come si legge un evento",
     testo: "Ora d'inizio (e di fine, se la sappiamo), nome, luogo e zona, prezzo: «n.d.» vuol dire che le fonti non lo pubblicano. Tocca l'evento per andare alla sua fonte; dove non possiamo linkarla ti portiamo a una ricerca." },

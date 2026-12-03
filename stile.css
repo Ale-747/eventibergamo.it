@@ -607,6 +607,24 @@ ul.sale .orari {
 .mappa-errore { padding: 20px; }
 .mappa .maplibregl-ctrl-attrib { font-size: 11px; }
 
+/* La scheda di un punto: ferma in fondo alla mappa, a tutta larghezza (app.js, apriScheda). */
+.mappa-cornice { position: relative; }
+.mappa-scheda {
+  position: absolute; left: 10px; right: 10px; bottom: 10px; z-index: 3;
+  max-height: 46%; overflow-y: auto; overscroll-behavior: contain;
+  background: var(--bg); color: var(--fg); border: 2px solid var(--acc); border-radius: var(--raggio, 0);
+  padding: 12px 14px; font: 14px/1.35 'Archivo', system-ui, sans-serif;
+  box-shadow: 0 10px 30px rgba(0,0,0,.35);
+}
+@media (min-width: 700px) { .mappa-scheda { left: auto; width: 360px; } }
+.scheda-mappa { position: relative; }
+.scheda-mappa .chiudi-scheda {
+  position: absolute; top: -6px; right: -6px; width: 34px; height: 34px; padding: 0; border: 0; border-radius: 999px;
+  display: flex; align-items: center; justify-content: center;
+  background: var(--carta, transparent); color: var(--fg); font-size: 22px; line-height: 1; cursor: pointer;
+}
+.scheda-mappa .chiudi-scheda:focus-visible { outline: 3px solid var(--hot); outline-offset: 2px; }
+.tessera.zero { opacity: .45; }
 .popup-eventi .maplibregl-popup-content {
   background: var(--bg); color: var(--fg); border: 2px solid var(--acc);
   border-radius: 0; padding: 12px 14px; font: 14px/1.35 'Archivo', system-ui, sans-serif;
@@ -614,7 +632,7 @@ ul.sale .orari {
 }
 .popup-eventi .maplibregl-popup-tip { display: none; }
 .popup-eventi .maplibregl-popup-close-button { color: var(--fg); font-size: 20px; padding: 0 6px; }
-.scheda-mappa .dove-mappa { margin: 0; font-size: 15px; padding-right: 18px; }
+.scheda-mappa .dove-mappa { margin: 0; font-size: 15px; padding-right: 36px; }
 .scheda-mappa .approssimata { display: block; font-size: 12px; color: var(--mut); margin-top: 2px; }
 .scheda-mappa ul { list-style: none; margin: 8px 0 0; padding: 0; }
 .scheda-mappa li + li { border-top: 1px solid var(--line); }
