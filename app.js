@@ -282,7 +282,7 @@ function apriProfilo() {
   dlg.querySelector('[data-azione="salva"]').addEventListener("click", () => {
     scriviProfilo({ cat: [...sc.cat], zona: sc.zona ? [sc.zona] : [], fascia: sc.fascia ? [sc.fascia] : [],
                     gratis: sc.gratis, top: sc.top, quando: sc.quando === "tutto" ? "" : sc.quando });
-    f.kw = null;
+    f.kw = new Set();
     applicaProfilo(f, profiloAttivo());
     dlg.close();
     render();
@@ -318,7 +318,7 @@ const TITOLI = {
 
 function filtriVuoti(quando) {
   return { quando, q: "", cat: new Set(), zona: new Set(), fascia: new Set(),
-           gratis: false, top: false, kw: null };
+           gratis: false, top: false, kw: new Set() };
 }
 
 function leggiIndirizzo(f) {
@@ -331,7 +331,7 @@ function leggiIndirizzo(f) {
   f.fascia = new Set(lista("fascia"));
   f.gratis = u.get("gratis") === "1";
   f.top = u.get("top") === "1";
-  f.kw = u.get("kw") || null;
+  f.kw = new Set(lista("kw"));
   // L'indirizzo dice dei filtri? Allora vincono loro sul profilo.
   return ["cat", "zona", "fascia", "gratis", "top", "kw", "q", "quando"].some((k) => u.has(k));
 }
@@ -346,7 +346,7 @@ function scriviIndirizzo() {
   if (f.fascia.size) u.set("fascia", [...f.fascia].join(","));
   if (f.gratis) u.set("gratis", "1");
   if (f.top) u.set("top", "1");
-  if (f.kw) u.set("kw", f.kw);
+  if (f.kw.size) u.set("kw", [...f.kw].join(","));
   const s = u.toString();
   history.replaceState(null, "", location.pathname + (s ? "?" + s : "") + location.hash);
 }
@@ -419,7 +419,7 @@ function render() {
       <span>${esc(c.etichetta)}</span><em>${conta.get(c.chiave)}</em></button>`).join("")
     + ((dati.cinema ?? []).length ? `<button type="button" class="tessera${f.cat.has("_sala") ? " sel" : ""}"
       data-cat="_sala" aria-pressed="${f.cat.has("_sala")}"><i>🍿</i><span>Film in sala</span><em>al cinema</em></button>` : "");
-  const tag = kw.slice(0, 30).map((k) => `<button type="button" data-kw="${esc(k)}" aria-pressed="false">#${esc(k)}</button>`).join("");
+  const tag = kw.map((k) => `<button type="button" data-kw="${esc(k)}" aria-pressed="false">#${esc(k)}</button>`).join("");
   const scelta = (id, vuota, voci, attivo) => `<label class="tendina"><span class="vh">${vuota}</span>
       <select id="${id}"><option value="">${vuota}</option>${voci.map(([v, t]) =>
         `<option value="${esc(v)}"${attivo.has(v) ? " selected" : ""}>${esc(t)}</option>`).join("")}</select></label>`;
@@ -457,7 +457,9 @@ function render() {
 
     <section class="filtri" aria-label="Filtri">
       <div class="tessere" id="filtro-cat" role="group" aria-label="Categoria">${tessere}</div>
-      ${tag ? `<div class="tag kw" id="filtro-parole" role="group" aria-label="Parola chiave">${tag}</div>` : ""}
+      ${tag ? `<div class="tag kw${STATO.kwAperte ? " aperte" : ""}" id="filtro-parole" role="group" aria-label="Parole chiave">${tag}</div>
+      <button type="button" class="link mostra-kw" id="mostra-kw" aria-controls="filtro-parole"
+        aria-expanded="${!!STATO.kwAperte}" hidden></button>` : ""}
       <div class="riga-opzioni" id="filtro-extra">
         ${scelta("zona", "Tutte le zone", ZONE.map((z) => [z, z]), f.zona)}
         ${scelta("fascia", "A ogni ora", FASCE.map(([k, t, x]) => [k, `${t} (${x})`]), f.fascia)}
@@ -518,12 +520,20 @@ function collega() {
   $("#fascia").addEventListener("change", (e) => { f.fascia = new Set(e.target.value ? [e.target.value] : []); applicaFiltri(); });
   document.querySelector("#app [data-gratis]")?.addEventListener("click", () => { f.gratis = !f.gratis; applicaFiltri(); });
   document.querySelector("#app [data-top]")?.addEventListener("click", () => { f.top = !f.top; applicaFiltri(); });
+  // Parole chiave: se ne possono accendere più d'una, e passa un evento che ne ha almeno una.
   document.querySelectorAll("#app .kw button").forEach((b) => b.addEventListener("click", () => {
-    f.kw = f.kw === b.dataset.kw ? null : b.dataset.kw;
+    const k = b.dataset.kw, accesa = !f.kw.has(k);
+    if (accesa) f.kw.add(k); else f.kw.delete(k);
     applicaFiltri();
     // Toccata in una scheda: si torna su, dove il filtro si vede acceso.
-    if (f.kw && !b.closest("#filtro-parole")) $("#filtro-parole")?.scrollIntoView({ block: "center" });
+    if (accesa && !b.closest("#filtro-parole")) $("#filtro-parole")?.scrollIntoView({ block: "center" });
   }));
+  // "Mostra tutti": la riga che scorre diventa un blocco a capo, con tutte le parole a vista.
+  $("#mostra-kw")?.addEventListener("click", () => {
+    STATO.kwAperte = !STATO.kwAperte;
+    $("#filtro-parole").classList.toggle("aperte", STATO.kwAperte);
+    aggiornaMostraKw();
+  });
   document.querySelector('#app [data-azione="azzera"]').addEventListener("click", () => {
     STATO.f = filtriVuoti(STATO.quandoPagina);
     render();
@@ -533,6 +543,17 @@ function collega() {
 /* I filtri non rifanno il render: nascondono. Rifarlo rimanderebbe la pagina in
    cima a ogni click. Tutti i filtri si sommano (E), dentro uno stesso filtro le
    scelte si sommano (O): "Live" + "Dj" = concerti o dj set; + "Valli" = in valle. */
+// Il bottone sotto le parole chiave: c'è solo se la riga non le mostra già tutte.
+function aggiornaMostraKw() {
+  const riga = $("#filtro-parole"), b = $("#mostra-kw");
+  if (!riga || !b) return;
+  const n = riga.querySelectorAll("button[data-kw]:not([hidden])").length;
+  const aperte = !!STATO.kwAperte;
+  b.textContent = aperte ? "Mostra meno" : `Mostra tutti (${n})`;
+  b.setAttribute("aria-expanded", aperte);
+  b.hidden = !aperte && riga.scrollWidth <= riga.clientWidth + 2;
+}
+
 function applicaFiltri() {
   const { f, oggi } = STATO;
   const giorni = new Set(giorniDi(f.quando, oggi, STATO.dati.giorni.map((g) => g.data)));
@@ -543,7 +564,8 @@ function applicaFiltri() {
   // un'altra categoria senza di lui spegne i film.
   const soloSala = f.cat.size === 1 && f.cat.has("_sala");
   const catEventi = new Set([...f.cat].filter((c) => c !== "_sala"));
-  const salaSi = !f.gratis && !f.top && !f.kw && (f.cat.size === 0 || f.cat.has("_sala"));
+  const salaSi = !f.gratis && !f.top && !f.kw.size && (f.cat.size === 0 || f.cat.has("_sala"));
+  const kwOk = (d) => f.kw.size === 0 || (d.kw ?? "").split("|").some((k) => f.kw.has(k));
 
   let nEv = 0, nFilm = 0;
   const kwVisti = new Set();
@@ -561,7 +583,7 @@ function applicaFiltri() {
         && (f.fascia.size === 0 || f.fascia.has(d.f))
         && (!stasera || !d.ora || d.ora >= "17:00" || d.f === "notte")
         && (!f.gratis || d.gratis) && (!f.top || d.top) && testoOk(d.t)
-        && (!f.kw || (d.kw ?? "").split("|").includes(f.kw));
+        && kwOk(d);
       if (resto) perCat.set(d.cat, (perCat.get(d.cat) ?? 0) + 1);
       const base = inData && !soloSala
         && (catEventi.size === 0 || catEventi.has(d.cat))
@@ -570,7 +592,7 @@ function applicaFiltri() {
         && (!stasera || !d.ora || d.ora >= "17:00" || d.f === "notte")
         && (!f.gratis || d.gratis) && (!f.top || d.top) && testoOk(d.t);
       if (base && d.kw) d.kw.split("|").forEach((k) => kwVisti.add(k));
-      const mostra = base && (!f.kw || (d.kw ?? "").split("|").includes(f.kw));
+      const mostra = base && kwOk(d);
       li.hidden = !mostra;
       if (mostra) n += 1;
       li.classList.toggle("primo", mostra && n === 1);
@@ -611,7 +633,7 @@ function applicaFiltri() {
   let nSempre = 0;
   document.querySelectorAll("#sempre li").forEach((li) => {
     const ok = !soloSala && tocca(li.dataset.da, li.dataset.a) && (catEventi.size === 0 || catEventi.has(li.dataset.cat))
-      && !f.gratis && !f.top && !f.kw && f.zona.size === 0 && f.fascia.size === 0 && testoOk(li.dataset.t);
+      && !f.gratis && !f.top && !f.kw.size && f.zona.size === 0 && f.fascia.size === 0 && testoOk(li.dataset.t);
     li.hidden = !ok;
     if (ok) nSempre += 1;
   });
@@ -619,16 +641,17 @@ function applicaFiltri() {
   if (sempre) sempre.hidden = nSempre === 0;
 
   // Il filtro "parola chiave" offre solo le parole degli eventi che gli altri filtri lasciano passare.
-  if (f.kw && !kwVisti.has(f.kw)) f.kw = null;
+  f.kw = new Set([...f.kw].filter((k) => kwVisti.has(k)));
   document.querySelectorAll("#app .kw button").forEach((b) => {
-    const on = b.dataset.kw === f.kw;
+    const on = f.kw.has(b.dataset.kw);
     b.classList.toggle("sel", on);
     b.setAttribute("aria-pressed", on);
   });
   // Le parole che con gli altri filtri non trovano niente si nascondono.
   document.querySelectorAll("#filtro-parole button[data-kw]").forEach((b) => {
-    b.hidden = !kwVisti.has(b.dataset.kw) && b.dataset.kw !== f.kw;
+    b.hidden = !kwVisti.has(b.dataset.kw) && !f.kw.has(b.dataset.kw);
   });
+  aggiornaMostraKw();
 
   const accendi = (attr, on) => document.querySelectorAll(`#app .filtri [data-${attr}]`).forEach((b) => {
     const s = on(b.dataset[attr]);
@@ -645,7 +668,7 @@ function applicaFiltri() {
   accendi("gratis", () => f.gratis);
   accendi("top", () => f.top);
 
-  const nAttivi = f.cat.size + f.zona.size + f.fascia.size + f.gratis + f.top + (f.kw ? 1 : 0);
+  const nAttivi = f.cat.size + f.zona.size + f.fascia.size + f.gratis + f.top + f.kw.size;
   const parti = [`<b>${nEv}</b> ${nEv === 1 ? "evento" : "eventi"}`];
   if (nFilm) parti.push(`<b>${nFilm}</b> film al cinema`);
   if (nSempre) parti.push(`<b>${nSempre}</b> aperti più giorni`);
@@ -1105,7 +1128,7 @@ const TOUR = [
     testo: "Tocca una o più categorie: concerti, sagre, teatro… Il numero dice quanti eventi ci sono con il giorno e gli altri filtri che hai scelto. «Film in sala» mostra i film del giorno. Ritocca per spegnerle." },
   { cerca: ["#filtro-parole"], facoltativo: true,
     titolo: "Parole chiave",
-    testo: "Com'è la serata: genere, pubblico, formato. Una alla volta. Restano solo le parole che con gli altri filtri trovano qualcosa." },
+    testo: "Com'è la serata: genere, pubblico, formato. Puoi accenderne più d'una: vedi gli eventi che ne hanno almeno una. «Mostra tutti» le apre tutte a vista. Restano solo le parole che con gli altri filtri trovano qualcosa." },
   { cerca: ["#filtro-extra"],
     titolo: "Zona, orario, gratis",
     testo: "Zona e fascia oraria dalle tendine, poi «Gratis / n.d.» (gratis, o prezzo non pubblicato dalle fonti) o solo quelli da non perdere. I filtri si sommano; «Azzera i filtri» rimette tutto." },
