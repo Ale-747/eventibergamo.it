@@ -1158,3 +1158,15 @@ ul.lista:not(.cine-lista) > li > .gesti { position: relative; z-index: 1; displa
 .locali-disco small { display: block; color: var(--mut); font-weight: 500; margin-top: 2px; }
 /* schede affiancate (computer) alte uguali: la barra resta sul fondo */
 ul.lista:not(.cine-lista) > li[data-i] { grid-template-rows: auto 1fr auto; }
+
+/* vicino a me (app.js) */
+#vicino { gap: 6px; }
+#vicino .icona-pos { width: 17px; height: 17px; }
+#vicino.acceso { background: var(--acc); color: var(--on-acc); }
+.dove .km { display: inline-block; margin-right: 6px; padding: 2px 8px 1px; border-radius: 999px;
+  background: color-mix(in srgb, var(--acc) 18%, transparent); color: var(--fg); font-size: 12px; font-weight: 700; }
+.esito { flex-wrap: wrap; row-gap: 10px; }
+/* mappa che non si carica: il messaggio sopra la tela (app.js, salvagenteMappa) */
+.mappa .mappa-errore { position: absolute; z-index: 3; left: 16px; right: 16px; top: 40%; margin: 0; text-align: center;
+  background: var(--carta); color: var(--fg); border-radius: var(--raggio); box-shadow: 0 10px 30px -10px rgba(0,0,0,.6); }
+.mappa .mappa-errore .bott { margin-top: 10px; }

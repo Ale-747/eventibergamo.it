@@ -327,7 +327,7 @@ const TITOLI = {
 
 function filtriVuoti(quando) {
   return { quando, q: "", cat: new Set(), zona: new Set(), fascia: new Set(),
-           gratis: false, top: false, kw: new Set(), salvati: false };
+           gratis: false, top: false, kw: new Set(), salvati: false, vicino: false };
 }
 
 function leggiIndirizzo(f) {
@@ -462,6 +462,7 @@ function render() {
         <button type="button" class="bott-filtri" id="apri-filtri" aria-controls="pannello-filtri">
           <span class="icona-filtri" aria-hidden="true"></span>Filtri<b id="n-filtri" hidden></b></button>
         <button type="button" class="bott-filtri" id="solo-salvati" aria-pressed="false" hidden>★ Salvati <b></b></button>
+        <button type="button" class="bott-filtri" id="vicino" aria-pressed="${f.vicino}">${ICONA_POS}<span>Vicino a me</span></button>
         <p id="conteggio" aria-live="polite"></p>
         <button type="button" class="link" data-azione="azzera" hidden>Azzera i filtri</button>
       </div>
@@ -547,6 +548,7 @@ function collega() {
       applicaFiltri();
     }));
   }
+  $("#vicino")?.addEventListener("click", alternaVicino);
   $("#solo-salvati")?.addEventListener("click", () => {
     f.salvati = !f.salvati;
     applicaFiltri();
@@ -689,6 +691,62 @@ document.addEventListener("click", (ev) => {
   }
 });
 
+/* ------------------------------------------------------------------ vicino a me
+
+   «Vicino a me» chiede la posizione al telefono e mette, dentro ogni giorno, prima gli eventi
+   più vicini, con la distanza in linea d'aria. La posizione resta nella pagina: non si salva e
+   non si manda a nessuno (le coordinate dei posti arrivano da /dati/luoghi.json, uguali per
+   tutti). Gli eventi senza un posto sulla mappa vanno in fondo. Ritoccato, torna l'ordine per ora. */
+const ICONA_POS = '<svg class="icona-pos" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" aria-hidden="true"><path d="M12 21s-7-6.2-7-11.5a7 7 0 0 1 14 0C19 14.8 12 21 12 21z"/><circle cx="12" cy="9.5" r="2.5"/></svg>';
+function km(a, b) {
+  const r = Math.PI / 180, dLa = (b[0] - a[0]) * r, dLo = (b[1] - a[1]) * r;
+  const x = Math.sin(dLa / 2) ** 2 + Math.cos(a[0] * r) * Math.cos(b[0] * r) * Math.sin(dLo / 2) ** 2;
+  return 12742 * Math.asin(Math.sqrt(x));
+}
+function ordinaVicino() {
+  const io = STATO.posizione;
+  document.querySelectorAll("#app section.giorno ul.lista:not(.cine-lista)").forEach((ul) => {
+    const righe = [...ul.querySelectorAll(":scope > li[data-i]")];
+    righe.forEach((li) => {
+      const pos = STATO.luoghi?.[chiaveLuogo(STATO.righe[+li.dataset.i].e)];
+      const d = pos ? km(io, pos) : Infinity;
+      li.dataset.km = d;
+      let b = li.querySelector(".km");
+      if (!b && pos) { b = document.createElement("span"); b.className = "km"; li.querySelector(".dove")?.prepend(b); }
+      if (b) b.textContent = d < 1 ? "qui vicino" : `${d < 10 ? d.toFixed(1).replace(".", ",") : Math.round(d)} km`;
+    });
+    righe.sort((a, b) => a.dataset.km - b.dataset.km || a.dataset.i - b.dataset.i).forEach((li) => ul.append(li));
+  });
+}
+function ordinePerOra() {
+  document.querySelectorAll("#app section.giorno ul.lista:not(.cine-lista)").forEach((ul) => {
+    const righe = [...ul.querySelectorAll(":scope > li[data-i]")];
+    righe.forEach((li) => { li.querySelector(".km")?.remove(); delete li.dataset.km; });
+    righe.sort((a, b) => a.dataset.i - b.dataset.i).forEach((li) => ul.append(li));
+  });
+}
+async function alternaVicino() {
+  const f = STATO.f, b = $("#vicino"), t = b.querySelector("span");
+  if (f.vicino) { f.vicino = false; ordinePerOra(); applicaFiltri(); return; }
+  if (!navigator.geolocation) { t.textContent = "Posizione non disponibile"; return; }
+  t.textContent = "Cerco dove sei…";
+  try {
+    const [pos, luoghi] = await Promise.all([
+      new Promise((ok, no) => navigator.geolocation.getCurrentPosition(ok, no,
+        { enableHighAccuracy: false, timeout: 12000, maximumAge: 600000 })),
+      STATO.luoghi ?? fetch("/dati/luoghi.json", { cache: "no-cache" }).then((r) => (r.ok ? r.json() : {})),
+    ]);
+    STATO.luoghi = STATO.luoghi ?? luoghi;
+    STATO.posizione = [pos.coords.latitude, pos.coords.longitude];
+    f.vicino = true;
+    t.textContent = "Vicino a me";
+    applicaFiltri();
+  } catch (err) {
+    t.textContent = err?.code === 1 ? "Posizione negata" : "Posizione non trovata";
+    setTimeout(() => { t.textContent = "Vicino a me"; }, 2500);
+  }
+}
+
 /* I filtri non rifanno il render: nascondono. Rifarlo rimanderebbe la pagina in
    cima a ogni click. Tutti i filtri si sommano (E), dentro uno stesso filtro le
    scelte si sommano (O): "Live" + "Dj" = concerti o dj set; + "Valli" = in valle. */
@@ -705,6 +763,9 @@ function aggiornaMostraKw() {
 
 function applicaFiltri() {
   const { f, oggi } = STATO;
+  if (f.vicino && STATO.posizione) ordinaVicino();
+  $("#vicino")?.classList.toggle("acceso", !!f.vicino);
+  $("#vicino")?.setAttribute("aria-pressed", !!f.vicino);
   // «Salvati»: tutti i giorni, solo gli eventi con la stella.
   const giorni = new Set(f.salvati ? STATO.dati.giorni.map((g) => g.data)
                                    : giorniDi(f.quando, oggi, STATO.dati.giorni.map((g) => g.data)));
@@ -1272,6 +1333,7 @@ async function apriMappa() {
   });
   STATO.mappa = m;
   m.addControl(new ml.NavigationControl({ showCompass: false }), "top-right");
+  salvagenteMappa(m, box);
 
   m.on("load", () => {
     const acc = colore("--acc") || "#D8FA3C";
@@ -1375,6 +1437,42 @@ async function apriMappa() {
   }
 }
 
+/* A volte, sul telefono, la mappa si apriva vuota. Tre cause, tre rimedi:
+   - nasce mentre il riquadro cambia misura (schermo intero, barra del browser che sparisce):
+     ResizeObserver e due resize ai frame dopo, così la tela prende la misura vera;
+   - il telefono butta via la grafica (WebGL) quando la pagina va in secondo piano o è a corto di
+     memoria, soprattutto su iPhone: se non torna da sola in un attimo, la mappa si rifà;
+   - le tessere non arrivano e la mappa non finisce mai di caricarsi: dopo 12 secondi si dice, con
+     un bottone per riprovare. */
+function rifaiMappa() {
+  if (STATO.mappa) { try { STATO.mappa.remove(); } catch { /* già andata */ } STATO.mappa = null; }
+  if (STATO.mappaAperta) apriMappa();
+}
+function salvagenteMappa(m, box) {
+  const ro = new ResizeObserver(() => { if (STATO.mappa === m && box.offsetWidth && box.offsetHeight) m.resize(); });
+  ro.observe(box);
+  m.on("remove", () => ro.disconnect());
+  requestAnimationFrame(() => requestAnimationFrame(() => { if (STATO.mappa === m) m.resize(); }));
+  let persa = null;
+  m.on("webglcontextlost", () => { persa = setTimeout(() => { if (STATO.mappa === m) rifaiMappa(); }, 800); });
+  m.on("webglcontextrestored", () => { clearTimeout(persa); persa = null; });
+  const guardia = setTimeout(() => {
+    if (STATO.mappa !== m || m.loaded() || m.isStyleLoaded()) return;
+    box.insertAdjacentHTML("beforeend", '<p class="mappa-errore">La mappa ci mette troppo a caricarsi. '
+      + '<button type="button" class="bott" data-azione="riprova-mappa">Riprova</button></p>');
+    box.querySelector('[data-azione="riprova-mappa"]').addEventListener("click", rifaiMappa);
+  }, 12000);
+  m.on("load", () => clearTimeout(guardia));
+}
+// Tornando alla pagina (app riaperta, schermo sbloccato) con la mappa aperta: se la grafica è
+// andata persa nel frattempo, la mappa si rifà; se no basta rimisurarla.
+document.addEventListener("visibilitychange", () => {
+  const m = STATO?.mappa;
+  if (document.visibilityState !== "visible" || !m || !STATO.mappaAperta) return;
+  const gl = m.getCanvas().getContext("webgl2") || m.getCanvas().getContext("webgl");
+  if (!gl || gl.isContextLost()) rifaiMappa(); else m.resize();
+});
+
 function chiudiMappa(daIndietro = false) {
   const piena = document.body.classList.contains("mappa-piena");
   STATO.mappaAperta = false;
@@ -1420,7 +1518,7 @@ const TOUR = [
     testo: "Ora d'inizio (e di fine, se la sappiamo), nome, luogo e zona, prezzo: «n.d.» vuol dire che le fonti non lo pubblicano. Tocca l'evento per andare alla sua fonte; dove non possiamo linkarla ti portiamo a una ricerca." },
   { cerca: [".giorno li[data-i] .gesti"], facoltativo: true,
     titolo: "Salva, calendario, condividi",
-    testo: "«Salva» mette la stella all'evento: «★ Salvati», accanto a «Filtri», mostra solo quelli. Restano su questo dispositivo, senza account, e quelli passati spariscono da soli. «Calendario» lo aggiunge al calendario del telefono; «Condividi» manda il link a chi vuoi. Il luogo sottolineato porta alla pagina del locale, con tutte le sue serate." },
+    testo: "«Salva» mette la stella all'evento: «★ Salvati», accanto a «Filtri», mostra solo quelli. Restano su questo dispositivo, senza account, e quelli passati spariscono da soli. «Calendario» lo aggiunge al calendario del telefono; «Condividi» manda il link a chi vuoi. «Vicino a me», accanto a «Filtri», mette prima gli eventi più vicini a dove sei. Il luogo sottolineato porta alla pagina del locale, con tutte le sue serate." },
   { cerca: ["details.cine"], facoltativo: true,
     titolo: "Al cinema",
     testo: "In fondo a ogni giorno, i film in sala quel giorno, con sale e orari. Seguono zona, orario e ricerca." },
