@@ -500,6 +500,7 @@ function collega() {
     document.querySelector("#app .invito")?.remove();
   });
   document.querySelector('#app [data-azione="tour"]')?.addEventListener("click", avviaTour);
+  collegaInstalla();
   document.querySelectorAll("#app [data-vista]").forEach((b) => b.addEventListener("click", () => {
     if (b.dataset.vista === "mappa") {
       apriMappa();
@@ -734,7 +735,46 @@ function piede(dati) {
       dell'organizzatore.</p>
     <p class="minuto"><button type="button" class="link" data-azione="tour">Come funziona il sito</button> ·
       <a href="/cinema/">Cinema</a> · <a href="/archivio/">Archivio</a> · <a href="/privacy/">Privacy e cookie</a></p>
+    ${bloccoInstalla()}
   </footer>`;
+}
+
+/* ------------------------------------------------------------------ app installabile
+
+   Il sito si può mettere sulla schermata Home come un'app (manifest + sw.js). Su Android e sui
+   computer il browser lo propone da sé: qui c'è anche un bottone, che compare solo quando il
+   browser dice che si può (evento beforeinstallprompt). Su iPhone non c'è un modo automatico:
+   si scrive come fare. Già installato (display-mode standalone): niente. */
+
+let PROPOSTA = null;
+const INSTALLATO = () => matchMedia("(display-mode: standalone)").matches || navigator.standalone === true;
+const IPHONE = /iphone|ipad|ipod/i.test(navigator.userAgent) && !window.MSStream;
+
+function bloccoInstalla() {
+  if (INSTALLATO()) return "";
+  return `<p class="minuto installa">
+      <button type="button" class="link" data-azione="installa" ${PROPOSTA ? "" : "hidden"}>Installa l'app sul telefono</button>
+      ${IPHONE ? `<span class="installa-iphone">Su iPhone: tocca <b>Condividi</b> e poi <b>Aggiungi alla schermata Home</b>, e lo apri come un'app.</span>` : ""}
+    </p>`;
+}
+
+function collegaInstalla() {
+  document.querySelectorAll('[data-azione="installa"]').forEach((b) => {
+    b.hidden = !PROPOSTA;
+    b.onclick = async () => {
+      if (!PROPOSTA) return;
+      PROPOSTA.prompt();
+      await PROPOSTA.userChoice.catch(() => null);
+      PROPOSTA = null;
+      collegaInstalla();
+    };
+  });
+}
+
+window.addEventListener("beforeinstallprompt", (e) => { e.preventDefault(); PROPOSTA = e; collegaInstalla(); });
+window.addEventListener("appinstalled", () => { PROPOSTA = null; collegaInstalla(); });
+if ("serviceWorker" in navigator && (location.protocol === "https:" || location.hostname === "localhost")) {
+  window.addEventListener("load", () => navigator.serviceWorker.register("/sw.js").catch(() => {}));
 }
 
 function renderRiposo(dati) {
@@ -1169,7 +1209,7 @@ const TOUR = [
     titolo: "Il tuo profilo",
     testo: "Scegli i filtri che vuoi trovare già accesi quando torni: quando, categorie, zona, orario, gratis / n.d., da non perdere (le parole chiave no). Resta su questo dispositivo, senza account." },
   { titolo: "Tutto qui",
-    testo: "Puoi rivedere questo giro quando vuoi da «Come funziona il sito», in fondo alla pagina. Lì accanto c'è anche cosa facciamo, e non facciamo, con i tuoi dati." },
+    testo: "Puoi rivedere questo giro quando vuoi da «Come funziona il sito», in fondo alla pagina. Lì accanto c'è anche cosa facciamo, e non facciamo, con i tuoi dati, e come mettere il sito sulla schermata Home come un'app." },
 ];
 
 const COOKIE_TOUR = "eb_tour";

@@ -22,7 +22,7 @@
 <link rel="apple-touch-icon" href="/apple-touch-icon.png">
 <link rel="manifest" href="/site.webmanifest">
 <meta name="color-scheme" content="dark light">
-<meta name="theme-color" content="#141110" media="(prefers-color-scheme: dark)">
+<meta name="theme-color" content="#1F1D1B" media="(prefers-color-scheme: dark)">
 <meta name="theme-color" content="#EFE6D6" media="(prefers-color-scheme: light)">
 <link rel="preload" href="/font/archivo-latin-400-normal.woff2" as="font" type="font/woff2" crossorigin>
 <link rel="stylesheet" href="/stile.css?v=db6b906147">
@@ -61,8 +61,8 @@
         dello schermo. La lingua del browser non la registriamo (è spenta nelle impostazioni del contatore).
         Dall'indirizzo IP GoatCounter ricava solo il paese.</p>
       <ul class="elenco-privacy">
-        <li><strong>Nessun cookie</strong> e nient'altro salvato sul tuo dispositivo: per questo non ti
-          chiediamo il consenso e non c'è un banner.</li>
+        <li><strong>Nessun cookie</strong> e niente che ti identifichi salvato sul tuo dispositivo: per
+          questo non ti chiediamo il consenso e non c'è un banner.</li>
         <li>L'indirizzo IP e la stringa completa del browser <strong>non vengono salvati</strong>: restano in
           memoria al massimo 8 ore, solo per non contare due volte la stessa visita, e non sono legati a
           un identificativo che ti segua da un sito all'altro.</li>
@@ -74,6 +74,18 @@
       <p>La base è il nostro legittimo interesse a capire se il sito serve e quali pagine vengono lette
         (art. 6.1.f GDPR). Se preferisci non essere contato, un blocco degli script o la protezione
         antitracciamento del browser fermano il contatore senza toccare il resto del sito.</p>
+    </section>
+
+    <section>
+      <h2>Il sito come app</h2>
+      <p>Il sito si può installare sulla schermata Home. Per aprirsi in fretta e funzionare anche senza
+        rete, il browser conserva sul tuo dispositivo una <strong>copia dei file pubblici del sito</strong>
+        (pagine, stile, elenco degli eventi, caratteri): le stesse cose che vede chiunque apra il sito,
+        nessun dato su di te, e non le manda a nessuno. È la memoria tecnica che serve al servizio che
+        hai chiesto, quindi non richiede il consenso. Le pagine e gli eventi si riscaricano ogni volta
+        che c'è rete; la copia serve solo quando la rete manca.</p>
+      <p>Si cancella con i dati del sito dalle impostazioni del browser, disinstallando l'app, o dal
+        pulsante «Cancella» in fondo a questa pagina.</p>
     </section>
 
     <section>
@@ -91,7 +103,7 @@
           riparte. Si scrive quando lo chiudi. Dura un anno.</li>
       </ul>
       <p>Puoi cancellarli dalle impostazioni del browser, dal pannello del profilo o da qui:</p>
-      <p><button type="button" class="bott pieno" id="cancella-cookie" hidden>Cancella le mie preferenze</button></p>
+      <p><button type="button" class="bott pieno" id="cancella-cookie" hidden>Cancella preferenze e copia del sito</button></p>
     </section>
 
     <section>
@@ -144,7 +156,9 @@ var b=document.getElementById("cancella-cookie");if(!b)return;
 b.hidden=false;
 b.addEventListener("click",function(){
   ["eb_profilo","eb_tour"].forEach(function(n){document.cookie=n+"=; Max-Age=0; Path=/; SameSite=Lax";});
-  b.textContent="Fatto: preferenze cancellate";b.disabled=true;
+  if(window.caches)caches.keys().then(function(k){k.forEach(function(n){caches.delete(n);});});
+  if(navigator.serviceWorker)navigator.serviceWorker.getRegistrations().then(function(r){r.forEach(function(x){x.unregister();});});
+  b.textContent="Fatto: preferenze e copia cancellate";b.disabled=true;
 });
 })();
 </script>
