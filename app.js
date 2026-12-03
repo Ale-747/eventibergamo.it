@@ -348,7 +348,8 @@ function scriviIndirizzo() {
   if (f.top) u.set("top", "1");
   if (f.kw.size) u.set("kw", [...f.kw].join(","));
   const s = u.toString();
-  history.replaceState(null, "", location.pathname + (s ? "?" + s : "") + location.hash);
+  // Lo stato della voce di cronologia resta: con la mappa a schermo intero c'è {mappa: 1}.
+  history.replaceState(history.state, "", location.pathname + (s ? "?" + s : "") + location.hash);
 }
 
 /* ------------------------------------------------------------------ render */
@@ -501,10 +502,14 @@ function collega() {
   });
   document.querySelector('#app [data-azione="tour"]')?.addEventListener("click", avviaTour);
   collegaInstalla();
+  document.querySelector('#app [data-azione="chiudi-mappa"]')?.addEventListener("click", () => chiudiMappa());
+  document.querySelector('#app [data-azione="filtri-mappa"]')?.addEventListener("click", () => {
+    $("#pannello-filtri").showModal(); aggiornaMostraKw();
+  });
   document.querySelectorAll("#app [data-vista]").forEach((b) => b.addEventListener("click", () => {
     if (b.dataset.vista === "mappa") {
       apriMappa();
-      $("#mappa-blocco").scrollIntoView({ block: "start" });
+      if (!TELEFONO()) $("#mappa-blocco").scrollIntoView({ block: "start" });
     } else {
       chiudiMappa();
     }
@@ -701,6 +706,9 @@ function applicaFiltri() {
   const nPannello = f.zona.size + f.fascia.size + f.gratis + f.top + f.kw.size;
   $("#n-filtri").hidden = !nPannello;
   $("#n-filtri").textContent = nPannello;
+  document.querySelectorAll(".mappa-testa .n-filtri").forEach((b) => { b.hidden = !nPannello; b.textContent = nPannello; });
+  document.querySelector(".mappa-testa .bott-filtri")?.classList.toggle("acceso", nPannello > 0);
+  if (document.body.classList.contains("mappa-piena")) centraGiorno();   // il bottone filtri può essersi allargato
   $("#apri-filtri").classList.toggle("acceso", nPannello > 0);
   const tot = nEv + nFilm + nSempre;
   $("#mostra-esito").textContent = tot ? `Mostra ${tot} ${tot === 1 ? "risultato" : "risultati"}` : "Nessun risultato";
@@ -825,7 +833,17 @@ function chiaveLuogo(e) {
 /* La mappa sta sotto la barra fissa e si apre dall'interruttore "Lista | Mappa",
    che segue chi scorre. Aperta, mostra gli eventi che i filtri lasciano a vista. */
 function bloccoMappa() {
+  const f = STATO.f;
+  // La testa c'è solo a schermo intero (telefono): chiudi, quando, filtri.
+  const quando = QUANDO.map(([k, t]) => `<button type="button" class="pill${f.quando === k ? " sel" : ""}"
+      data-quando="${k}" aria-pressed="${f.quando === k}">${t}</button>`).join("");
   return `<div class="mappa-blocco" id="mappa-blocco" hidden>
+      <div class="mappa-testa">
+        <button type="button" class="mappa-chiudi" data-azione="chiudi-mappa" aria-label="Chiudi la mappa">×</button>
+        <div class="mappa-quando" role="group" aria-label="Quando">${quando}</div>
+        <button type="button" class="bott-filtri" data-azione="filtri-mappa" aria-controls="pannello-filtri">
+          <span class="icona-filtri" aria-hidden="true"></span><span class="vh">Filtri</span><b class="n-filtri" hidden></b></button>
+      </div>
       <div class="mappa-cornice">
         <div class="mappa" id="mappa"></div>
         <div class="mappa-scheda" id="mappa-scheda" hidden></div>
@@ -1026,11 +1044,34 @@ function chiudiScheda() {
   }
 }
 
+/* Sul telefono la mappa si apre a schermo intero (dentro la pagina il dito spostava la mappa
+   invece di scorrere): la pagina sotto si ferma, e il tasto indietro la richiude. */
+const TELEFONO = () => matchMedia("(max-width: 700px)").matches;
+// Il giorno scelto si vede nella testa anche se è in fondo alla riga (Weekend, Domani…).
+function centraGiorno() {
+  const sel = document.querySelector(".mappa-quando .sel");
+  if (sel) sel.parentElement.scrollLeft = sel.offsetLeft - (sel.parentElement.clientWidth - sel.offsetWidth) / 2;
+}
+function schermoIntero(on) {
+  document.body.classList.toggle("mappa-piena", on);
+  if (on && !(history.state && history.state.mappa)) history.pushState({ mappa: 1 }, "", location.href);
+}
+window.addEventListener("popstate", () => {
+  if (document.body.classList.contains("mappa-piena") && !(history.state && history.state.mappa)) {
+    chiudiMappa(true);
+    scriviIndirizzo();   // i filtri scelti con la mappa aperta restano anche nell'indirizzo
+  }
+});
+
 async function apriMappa() {
   const box = $("#mappa");
   if (!box) return;
   STATO.mappaAperta = true;
   $("#mappa-blocco").hidden = false;
+  if (TELEFONO()) {
+    schermoIntero(true);
+    centraGiorno();
+  }
   segnaVista();
   if (STATO.mappa) { STATO.mappa.resize(); aggiornaMappa(); return; }
 
@@ -1166,10 +1207,14 @@ async function apriMappa() {
   }
 }
 
-function chiudiMappa() {
+function chiudiMappa(daIndietro = false) {
+  const piena = document.body.classList.contains("mappa-piena");
   STATO.mappaAperta = false;
   const blocco = $("#mappa-blocco");
   if (blocco) blocco.hidden = true;
+  document.body.classList.remove("mappa-piena");
+  // Chiusa col bottone: si toglie anche la voce di cronologia aggiunta all'apertura.
+  if (piena && !daIndietro && history.state && history.state.mappa) history.back();
   segnaVista();
 }
 
@@ -1198,7 +1243,7 @@ const TOUR = [
     testo: "«Filtri» apre il pannello con zona e orario (anche più d'uno), «Gratis / n.d.» (gratis, o prezzo non pubblicato dalle fonti), «Da non perdere» e le parole chiave (puoi accenderne più d'una: basta che l'evento ne abbia una). Il numero dice quanti ne hai accesi; «Azzera i filtri» rimette tutto." },
   { cerca: [".vista"],
     titolo: "Lista o mappa",
-    testo: "«Mappa» mostra dove sono gli eventi a vista, e segue i filtri. Da lontano i posti vicini si raggruppano in un cerchio col numero degli eventi: toccalo per avvicinarti. Ogni punto ha l'icona della categoria; toccalo: si accende e in fondo alla mappa appare la scheda con cosa c'è lì. Bordo tratteggiato = sappiamo solo il comune, non il posto esatto. «Lista» la richiude." },
+    testo: "«Mappa» mostra dove sono gli eventi a vista, e segue i filtri. Da lontano i posti vicini si raggruppano in un cerchio col numero degli eventi: toccalo per avvicinarti. Ogni punto ha l'icona della categoria; toccalo: si accende e in fondo alla mappa appare la scheda con cosa c'è lì. Bordo tratteggiato = sappiamo solo il comune, non il posto esatto. «Lista» la richiude. Sul telefono la mappa si apre a tutto schermo, con giorni e filtri in alto: «×» o il tasto indietro la chiudono." },
   { cerca: [".giorno li[data-i]"], facoltativo: true,
     titolo: "Come si legge un evento",
     testo: "Ora d'inizio (e di fine, se la sappiamo), nome, luogo e zona, prezzo: «n.d.» vuol dire che le fonti non lo pubblicano. Tocca l'evento per andare alla sua fonte; dove non possiamo linkarla ti portiamo a una ricerca." },
