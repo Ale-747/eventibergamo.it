@@ -28,7 +28,7 @@
 <link rel="stylesheet" href="/stile.css?v=9b9d5cebeb">
 </head>
 <body>
-  <main class="guscio" id="app">
+  <main class="guscio" id="app" data-giorno="2026-11-01">
     <header>
       <div class="marchio"><a href="/"><span class="punto"></span><b>Eventibergamo</b></a></div>
       <nav class="tabs" aria-label="Giorni vicini"><a class="tab" href="/2026/10/31-sabato/">← sabato 31 ottobre 2026</a><a class="tab" href="/2026/11/">novembre 2026</a><a class="tab" href="/2026/11/02-lunedi/">lunedì 2 novembre 2026 →</a></nav>
@@ -36,7 +36,7 @@
       <h1>Domenica 1<em>novembre 2026</em></h1>
       <div class="pillola">14 eventi e 15 film al cinema</div>
       <p class="anticipo" id="passata" hidden>Questa giornata è passata: la trovi qui perché resti consultabile. <a href="/">Vai agli eventi di adesso</a>.</p>
-      <p class="anticipo" id="e-oggi" hidden>È oggi. <a href="/oggi/">Filtra per fascia, zona e categoria</a>.</p>
+      <p class="anticipo" id="e-oggi" hidden>È oggi.</p>
       <p class="sommario">Concerti, dj set, sagre, mostre e feste a Bergamo città e in provincia
         — domenica 1 novembre. Tocca un evento per andare alla sua fonte.</p>
     </header>
@@ -175,6 +175,7 @@ if(v)v.hidden=false;
 if(o===q){var h=document.querySelector(".giorno.corrente");if(h)h.classList.add("oggi");}
 })();
 </script>
+<script src="/app.js?v=86fcdf87b7"></script>
 <script>(function(){var r=new URLSearchParams(location.search).get("ref");if(r&&/^[a-z0-9-]{1,30}$/i.test(r))window.goatcounter={referrer:r};})();</script><script data-goatcounter="https://eventibergamo.goatcounter.com/count" async src="/conta.js"></script>
 </body>
 </html>

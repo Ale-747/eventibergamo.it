@@ -8,7 +8,14 @@
 
    Tre porte, un solo script: / (tutto), /oggi/ e /weekend/. Cambia solo il filtro
    "quando" di partenza, che statico.py scrive in `data-quando` su #app. I filtri
-   finiscono anche nell'indirizzo (?quando=…&zona=…), così una ricerca si condivide. */
+   finiscono anche nell'indirizzo (?quando=…&zona=…), così una ricerca si condivide.
+
+   Dal 4/12/2026 anche le pagine giorno (/2026/12/04-venerdi/): statico.py scrive
+   `data-giorno` su #app e qui si montano gli stessi filtri (categorie, Filtri con zona,
+   orario, prezzo e parole chiave, ricerca, mappa, Salvati, Vicino a me), sugli eventi di
+   quel giorno soli. Restano la testata e il piede della pagina (giorni vicini, mese, trama
+   di link); niente riga "quando", niente fila delle locandine, niente tour. Una giornata
+   che non è in corrente.json (più vecchia di ieri) resta com'è, senza filtri. */
 
 const ROMA = "Europe/Rome";
 const $ = (sel) => document.querySelector(sel);
@@ -113,8 +120,8 @@ function ore(e) {
 }
 
 /* Il nome è un link che copre tutta la riga (stile.css, `.vai::after`): alla fonte
-   dell'evento, o a una ricerca Google quando la fonte è un concorrente
-   (tools/link_eventi.py lo decide, qui arriva già `link`). Le parole chiave
+   dell'evento; se la fonte è un concorrente, a un'altra fonte dello stesso evento o al
+   post del concorrente (tools/link_eventi.py lo decide, qui arriva già `link`). Le parole chiave
    restano bottoni sopra il link. Stesso markup di riga_evento() in statico.py. */
 function riga(e, i, icona, data) {
   const p = badgePrezzo(e.prezzo);
@@ -371,13 +378,15 @@ function chip(attr, val, testo, on, icona = "") {
 function render() {
   if (STATO.mappa) { STATO.mappa.remove(); STATO.mappa = null; }   // il suo contenitore sta per sparire
   STATO.puntoSel = null;
-  const { dati, oggi, f } = STATO;
+  const { dati, oggi, f, giorno } = STATO;
   const disponibili = dati.giorni.map((g) => g.data).filter((d) => d >= oggi);
+  // Le giornate a vista: da oggi in avanti, o solo quella della pagina giorno.
+  const giorniVista = dati.giorni.filter((g) => (giorno ? g.data === giorno : g.data >= oggi));
   const icona = (c) => STATO.icone[c] ?? "✨";
 
   // Le categorie dei chip: solo quelle che hanno eventi da oggi in avanti, dalla più presente.
   const conta = new Map();
-  dati.giorni.filter((g) => g.data >= oggi).forEach((g) => g.eventi.forEach((e) =>
+  giorniVista.forEach((g) => g.eventi.forEach((e) =>
     conta.set(e.categoria, (conta.get(e.categoria) ?? 0) + 1)));
   const cats = dati.categorie.filter((c) => conta.has(c.chiave))
     .sort((a, b) => conta.get(b.chiave) - conta.get(a.chiave));
@@ -385,12 +394,12 @@ function render() {
   f.cat = new Set([...f.cat].filter((c) => conta.has(c) || c === "_sala"));
 
   const kwConta = new Map();
-  dati.giorni.filter((g) => g.data >= oggi).forEach((g) => g.eventi.forEach((e) =>
+  giorniVista.forEach((g) => g.eventi.forEach((e) =>
     (e.keyword ?? []).forEach((k) => kwConta.set(k, (kwConta.get(k) ?? 0) + 1))));
   const kw = [...kwConta.keys()].sort((a, b) => kwConta.get(b) - kwConta.get(a) || a.localeCompare(b, "it"));
 
   STATO.righe = [];
-  const sezioni = dati.giorni.filter((g) => g.data >= oggi).map((g) => {
+  const sezioni = giorniVista.map((g) => {
     const righe = g.eventi.map((e) => {
       const i = STATO.righe.push({ e, data: g.data }) - 1;
       return riga(e, i, icona(e.categoria), g.data);
@@ -404,7 +413,7 @@ function render() {
       </section>`;
   }).join("");
 
-  const sempre = (dati.sempre ?? []).filter((v) => v.a >= oggi);
+  const sempre = (dati.sempre ?? []).filter((v) => (giorno ? v.da <= giorno && giorno <= v.a : v.a >= oggi));
   const bloccoSempre = sempre.length ? `<section class="giorno sempre" id="sempre">
       <h2>Aperti più giorni</h2>
       <ul class="lista">${sempre.map((v) => `<li data-cat="${esc(v.categoria ?? "")}" data-da="${v.da}" data-a="${v.a}"
@@ -414,7 +423,7 @@ function render() {
           <div class="quando">${esc(v.quando ?? "")}</div></li>`).join("")}</ul></section>` : "";
 
   const titolo = TITOLI[f.quando] ?? [nomeGiorno(f.quando), giornoMese(f.quando)];
-  const nEventi = dati.giorni.filter((g) => g.data >= oggi).reduce((n, g) => n + g.eventi.length, 0);
+  const nEventi = giorniVista.reduce((n, g) => n + g.eventi.length, 0);
 
   // Quando: le scorciatoie, poi un riquadro per ogni giorno con eventi.
   const rapidi = QUANDO.map(([k, t]) => `<button type="button" class="pill${f.quando === k ? " sel" : ""}"
@@ -431,7 +440,9 @@ function render() {
       data-cat="_sala" aria-pressed="${f.cat.has("_sala")}"><i>🍿</i><span>Film in sala</span><em>al cinema</em></button>` : "");
   const tag = kw.map((k) => `<button type="button" data-kw="${esc(k)}" aria-pressed="false">#${esc(k)}</button>`).join("");
 
-  $("#app").innerHTML = `
+  // Pagina giorno: la testata e il piede scritti da statico.py restano (giorni vicini, mese,
+  // avvisi "oggi"/"passata", trama di link); sotto, la stessa barra e gli stessi filtri della home.
+  const testata = STATO.testa ?? `
     <header class="testata">
       <div class="marchio"><a href="/"><span class="punto"></span><b>${esc(dati.brand.nome)}</b></a>
         <button type="button" class="bott apri-profilo" data-azione="profilo"
@@ -439,8 +450,10 @@ function render() {
       <h1>${esc(titolo[0])} <em>${esc(titolo[1])}</em></h1>
       <p class="sottotitolo">${nEventi} eventi in città e provincia, più i film in sala. Tocca un evento per la sua fonte.</p>
       ${invito()}
-    </header>
-    ${filaLocandine()}
+    </header>`;
+  $("#app").innerHTML = `
+    ${testata}
+    ${giorno ? "" : filaLocandine()}
 
     <div class="barra" id="barra">
       <div class="cerca">
@@ -448,7 +461,7 @@ function render() {
         <input type="search" id="cerca" value="${esc(f.q)}" autocomplete="off"
           placeholder="Cerca eventi, locali, film…" enterkeyhint="search">
       </div>
-      <div class="quando-riga" id="filtro-quando" role="group" aria-label="Quando">${rapidi}<span class="sep"></span>${giorniBtn}</div>
+      ${giorno ? "" : `<div class="quando-riga" id="filtro-quando" role="group" aria-label="Quando">${rapidi}<span class="sep"></span>${giorniBtn}</div>`}
       <div class="vista" role="group" aria-label="Come vedere gli eventi">
         <button type="button" class="${STATO.mappaAperta ? "" : "sel"}" data-vista="lista" aria-pressed="${!STATO.mappaAperta}">☰ Lista</button>
         <button type="button" class="${STATO.mappaAperta ? "sel" : ""}" data-vista="mappa" aria-pressed="${!!STATO.mappaAperta}">⌖ Mappa</button>
@@ -495,13 +508,13 @@ function render() {
     <p class="vuoto" id="vuoto" hidden></p>
     ${sezioni}
     ${bloccoSempre}
-    ${piede(dati)}
+    ${STATO.piede ?? piede(dati)}
   `;
 
   collega();
   applicaFiltri();
   if (STATO.mappaAperta) apriMappa();
-  document.title = `${titolo.join(" ")} — ${dati.brand.nome}`;
+  if (!giorno) document.title = `${titolo.join(" ")} — ${dati.brand.nome}`;
 }
 
 function collega() {
@@ -1503,7 +1516,7 @@ const TOUR = [
     testo: "In cima, le serate da ballare dei prossimi giorni, con la loro locandina. Scorri di lato e tocca una locandina per andare alla fonte. Con ricerca o filtri accesi la fila si nasconde." },
   { cerca: [".barra"],
     titolo: "Cerca e scegli il giorno",
-    testo: "Scrivi un nome, un locale, un comune o un film. Sotto, quando: tutto, oggi, stasera (dalle 17), domani, il weekend, o un giorno preciso. La barra ti segue mentre scorri. Cinema e archivio delle serate passate sono in fondo alla pagina." },
+    testo: "Scrivi un nome, un locale, un comune o un film. Sotto, quando: tutto, oggi, stasera (dalle 17), domani, il weekend, o un giorno preciso. La barra ti segue mentre scorri. Anche la pagina di ogni giorno (tocca il titolo di un giorno) ha questi filtri. Cinema e archivio delle serate passate sono in fondo alla pagina." },
   { cerca: ["#filtro-cat"],
     titolo: "Categorie",
     testo: "Tocca una o più categorie: concerti, sagre, teatro… Il numero dice quanti eventi ci sono con il giorno e gli altri filtri che hai scelto. «Film in sala» mostra i film del giorno. Ritocca per spegnerle." },
@@ -1515,7 +1528,7 @@ const TOUR = [
     testo: "«Mappa» mostra dove sono gli eventi a vista, e segue i filtri. Da lontano i posti vicini si raggruppano in un cerchio col numero degli eventi: toccalo per avvicinarti. Ogni punto ha l'icona della categoria; toccalo: si accende e in fondo alla mappa appare la scheda con cosa c'è lì. Bordo tratteggiato = sappiamo solo il comune, non il posto esatto. «Lista» la richiude. Sul telefono la mappa si apre a tutto schermo, con giorni e filtri in alto: «×» o il tasto indietro la chiudono." },
   { cerca: [".giorno li[data-i]"], facoltativo: true,
     titolo: "Come si legge un evento",
-    testo: "Ora d'inizio (e di fine, se la sappiamo), nome, luogo e zona, prezzo: «n.d.» vuol dire che le fonti non lo pubblicano. Tocca l'evento per andare alla sua fonte; dove non possiamo linkarla ti portiamo a una ricerca." },
+    testo: "Ora d'inizio (e di fine, se la sappiamo), nome, luogo e zona, prezzo: «n.d.» vuol dire che le fonti non lo pubblicano. Tocca l'evento per andare alla sua fonte: il post o il sito del locale o dell'organizzatore, un portale, o il post di una pagina che raccoglie eventi quando è l'unica fonte." },
   { cerca: [".giorno li[data-i] .gesti"], facoltativo: true,
     titolo: "Salva, calendario, condividi",
     testo: "«Salva» mette la stella all'evento: «★ Salvati», accanto a «Filtri», mostra solo quelli. Restano su questo dispositivo, senza account, e quelli passati spariscono da soli. «Calendario» lo aggiunge al calendario del telefono; «Condividi» manda il link a chi vuoi. «Vicino a me», accanto a «Filtri», mette prima gli eventi più vicini a dove sei. Il luogo sottolineato porta alla pagina del locale, con tutte le sue serate." },
@@ -1653,20 +1666,26 @@ fetch("/dati/corrente.json", { cache: "no-cache" })
   .then(async (dati) => {
     const locandine = await LOCANDINE;
     const oggi = oggiRoma();
-    if (!(dati.giorni ?? []).some((g) => g.data >= oggi)) return renderRiposo(dati);
-    const quandoPagina = $("#app")?.dataset.quando || "tutto";
+    // Pagina giorno: i filtri solo se la giornata è nella vetrina; se no resta l'HTML di statico.py.
+    const giorno = $("#app")?.dataset.giorno || null;
+    if (giorno && !(dati.giorni ?? []).some((g) => g.data === giorno)) return;
+    if (!giorno && !(dati.giorni ?? []).some((g) => g.data >= oggi)) return renderRiposo(dati);
+    const quandoPagina = giorno || $("#app")?.dataset.quando || "tutto";
     const generi = {};
     (dati.cinema ?? []).forEach((c) => (c.generi ?? []).forEach((g) => { generi[g.chiave] = g; }));
     for (const k of [...SALVATI]) if (k.slice(0, 10) < oggi) SALVATI.delete(k);
     scriviSalvati();
     STATO = { dati, oggi, quandoPagina, f: filtriVuoti(quandoPagina), profilo: leggiProfilo(),
               icone: Object.fromEntries(dati.categorie.map((c) => [c.chiave, c.icona])), generi,
-              righe: [], mappa: null, mappaAperta: false, locandine };
+              righe: [], mappa: null, mappaAperta: false, locandine, giorno,
+              testa: giorno ? $("#app > header")?.outerHTML : null,
+              piede: giorno ? $("#app > footer")?.outerHTML : null };
     // I filtri del profilo valgono all'arrivo, se l'indirizzo non ne dice altri.
     const daIndirizzo = leggiIndirizzo(STATO.f);
+    if (giorno) STATO.f.quando = giorno;        // sulla pagina giorno il giorno non si cambia
     if (!daIndirizzo && profiloAttivo()) applicaProfilo(STATO.f, profiloAttivo());
     render();
-    if (!tourVisto()) document.fonts.ready.then(() => requestAnimationFrame(avviaTour));
+    if (!giorno && !tourVisto()) document.fonts.ready.then(() => requestAnimationFrame(avviaTour));
   })
   /* Se il JSON non arriva non si cancella niente: in pagina c'è già quello che ha
      scritto statico.py, ed è più utile di un cartello di scuse. */
