@@ -119,9 +119,15 @@ function ore(e) {
   return `<div class="ora">${esc(e.ora)}${e.ora_fine ? `<small>→ ${esc(e.ora_fine)}</small>` : ""}</div>`;
 }
 
-/* Il nome è un link che copre tutta la riga (stile.css, `.vai::after`): alla fonte
-   dell'evento; se la fonte è un concorrente, a un'altra fonte dello stesso evento o al
-   post del concorrente (tools/link_eventi.py lo decide, qui arriva già `link`). Le parole chiave
+/* Dove porta un evento toccato in una lista (dal 7/12/2026): alla sua pagina (`pagina`,
+   /evento/…), nella stessa scheda; da lì si va alla fonte. Solo un evento senza pagina porta
+   fuori, alla fonte (`link`, lo decide tools/link_eventi.py). Senza nessuno dei due, niente link. */
+function versoEvento(e) {
+  if (e.pagina) return `href="${esc(e.pagina)}"`;
+  return e.link ? `href="${esc(e.link)}" target="_blank" rel="noopener nofollow"` : "";
+}
+
+/* Il nome è un link che copre tutta la riga (stile.css, `.vai::after`). Le parole chiave
    restano bottoni sopra il link. Stesso markup di riga_evento() in statico.py. */
 function riga(e, i, icona, data) {
   const p = badgePrezzo(e.prezzo);
@@ -130,10 +136,10 @@ function riga(e, i, icona, data) {
   const locale = e.luogo && STATO.dati.locali?.[e.luogo];
   const luogo = locale ? `<a href="/locale/${esc(locale)}/">${esc(e.luogo)}</a>` : esc(e.luogo ?? "");
   const zona = e.zona ? `<span class="zona">${esc(e.zona)}</span>` : "";
-  const verso = e.link ? `<span class="verso">${e.cerca ? "cerca su Google ↗" : "fonte ↗"}</span>` : "";
-  const nome = e.link
-    ? `<a class="vai" href="${esc(e.link)}" target="_blank" rel="noopener nofollow">${esc(e.nome)}</a>`
-    : esc(e.nome);
+  // "fonte ↗" solo quando la riga porta fuori dal sito (evento senza pagina).
+  const verso = !e.pagina && e.link ? `<span class="verso">${e.cerca ? "cerca su Google ↗" : "fonte ↗"}</span>` : "";
+  const dest = versoEvento(e);
+  const nome = dest ? `<a class="vai" ${dest}>${esc(e.nome)}</a>` : esc(e.nome);
   const kw = e.keyword?.length
     ? `<div class="kw">${e.keyword.map((k) =>
         `<button type="button" data-kw="${esc(k)}" aria-pressed="false">${esc(k)}</button>`).join("")}</div>` : "";
@@ -448,7 +454,7 @@ function render() {
         <button type="button" class="bott apri-profilo" data-azione="profilo"
           >${profiloAttivo() ? "Il tuo profilo" : "Profilo"}</button></div>
       <h1>${esc(titolo[0])} <em>${esc(titolo[1])}</em></h1>
-      <p class="sottotitolo">${nEventi} eventi in città e provincia, più i film in sala. Tocca un evento per la sua fonte.</p>
+      <p class="sottotitolo">${nEventi} eventi in città e provincia, più i film in sala. Tocca un evento per i dettagli e la fonte.</p>
       ${invito()}
     </header>`;
   $("#app").innerHTML = `
@@ -942,7 +948,7 @@ function piede(dati) {
   return `<footer class="piede">
     <div class="occhiello"><span>Scrivici</span></div>
     <div class="contatti">${contatti}</div>
-    <p class="minuto">Tocca un evento per andare alla sua fonte. Dove c'è scritto <strong>n.d.</strong> il prezzo
+    <p class="minuto">Tocca un evento per aprire la sua pagina, con il link alla fonte. Dove c'è scritto <strong>n.d.</strong> il prezzo
       non è pubblicato dalle fonti: chiedi all'ingresso. Gli orari possono cambiare — verifica sempre sul canale
       dell'organizzatore.</p>
     <p class="minuto"><button type="button" class="link" data-azione="tour">Come funziona il sito</button> ·
@@ -1018,7 +1024,7 @@ function filaLocandine() {
   const quando = (d, e) => `${d === oggi ? "Oggi" : esc(nomeGiorno(d).slice(0, 3))}${e.ora ? " " + esc(e.ora) : ""}`;
   const carte = voci.map(({ e, d, src }) => {
     const b = badgePrezzo(e.prezzo);
-    return `<a class="vcarta" href="${esc(e.link)}" target="_blank" rel="noopener nofollow">
+    return `<a class="vcarta" ${versoEvento(e)}>
         <div class="vimg"><img src="${esc(src)}" alt="" loading="lazy" decoding="async">${
           b.testo !== "n.d." ? `<span class="vprezzo">${esc(b.testo)}</span>` : ""}</div>
         <div class="vtesto"><small>${quando(d, e)} · ${esc(e.comune ?? "")}</small><b>${esc(e.nome)}</b></div></a>`;
@@ -1250,10 +1256,11 @@ function schedaPunto(props) {
   const righe = ids.map((i) => {
     const { e, data } = STATO.righe[i];
     const p = badgePrezzo(e.prezzo);
-    return `<li><button type="button" data-vai="${i}">
+    const dest = versoEvento(e);
+    return `<li><${dest ? `a ${dest}` : "div"} class="voce">
         <span class="quando">${esc(nomeGiorno(data).slice(0, 3))} ${esc(e.ora ?? "")}</span>
         <span class="cosa">${esc(e.nome)}${props.esatto ? "" : `<small>${esc(e.sede || e.luogo || "")}</small>`}</span>
-        <span class="${p.cls}">${esc(p.testo)}</span></button></li>`;
+        <span class="${p.cls}">${esc(p.testo)}</span></${dest ? "a" : "div"}></li>`;
   }).join("");
   return `<div class="scheda-mappa">
       <button type="button" class="chiudi-scheda" data-azione="chiudi-scheda" aria-label="Chiudi">×</button>
@@ -1421,6 +1428,14 @@ async function apriMappa() {
       fs.forEach((f) => b.extend(f.geometry.coordinates));
       m.fitBounds(b, { padding: 50, maxZoom: 13, duration: 0 });
     }
+    // Si torna da una pagina evento: stessa inquadratura e stessa scheda aperta.
+    const v = STATO.vistaMappa;
+    if (v?.centro) {
+      STATO.vistaMappa = null;
+      m.jumpTo({ center: v.centro, zoom: v.zoom });
+      const punto = fs.find((f) => f.properties.ids === v.punto);
+      if (punto) apriScheda(punto);
+    }
   });
 
   m.on("click", async (ev) => {
@@ -1435,15 +1450,7 @@ async function apriMappa() {
     if (f) apriScheda(f); else chiudiScheda();
   });
   $("#mappa-scheda").addEventListener("click", (e) => {
-    if (e.target.closest('[data-azione="chiudi-scheda"]')) { chiudiScheda(); return; }
-    const b = e.target.closest("[data-vai]");
-    if (!b) return;
-    const li = document.querySelector(`#app li[data-i="${b.dataset.vai}"]`);
-    if (!li) return;
-    li.scrollIntoView({ block: "center" });
-    li.classList.remove("lampo");
-    void li.offsetWidth;
-    li.classList.add("lampo");
+    if (e.target.closest('[data-azione="chiudi-scheda"]')) chiudiScheda();
   });
   for (const l of ["eventi-punti", "gruppi"]) {
     m.on("mouseenter", l, () => { m.getCanvas().style.cursor = "pointer"; });
@@ -1514,7 +1521,7 @@ const TOUR = [
     testo: "Tutti gli eventi di Bergamo e provincia dei prossimi giorni, più i film in sala, in una pagina sola. Ti mostriamo come usarla: trenta secondi." },
   { cerca: ["#vetrine"], facoltativo: true,
     titolo: "Dj set e discoteche",
-    testo: "In cima, le serate da ballare dei prossimi giorni, con la loro locandina. Scorri di lato e tocca una locandina per andare alla fonte. Con ricerca o filtri accesi la fila si nasconde." },
+    testo: "In cima, le serate da ballare dei prossimi giorni, con la loro locandina. Scorri di lato e tocca una locandina per aprire la pagina della serata. Con ricerca o filtri accesi la fila si nasconde." },
   { cerca: [".barra"],
     titolo: "Cerca e scegli il giorno",
     testo: "Scrivi un nome, un locale, un comune o un film. Sotto, quando: tutto, oggi, stasera (dalle 17), domani, il weekend, o un giorno preciso. La barra ti segue mentre scorri. Anche la pagina di ogni giorno (tocca il titolo di un giorno) ha questi filtri. Cinema e archivio delle serate passate sono in fondo alla pagina." },
@@ -1526,13 +1533,13 @@ const TOUR = [
     testo: "«Filtri» apre il pannello con zona e orario (anche più d'uno), «Gratis / n.d.» (gratis, o prezzo non pubblicato dalle fonti) e le parole chiave (puoi accenderne più d'una: basta che l'evento ne abbia una). Il numero dice quanti ne hai accesi; «Azzera i filtri» rimette tutto." },
   { cerca: [".vista"],
     titolo: "Lista o mappa",
-    testo: "«Mappa» mostra dove sono gli eventi a vista, e segue i filtri. Da lontano i posti vicini si raggruppano in un cerchio col numero degli eventi: toccalo per avvicinarti. Ogni punto ha l'icona della categoria; toccalo: si accende e in fondo alla mappa appare la scheda con cosa c'è lì. Bordo tratteggiato = sappiamo solo il comune, non il posto esatto. «Lista» la richiude. Sul telefono la mappa si apre a tutto schermo, con giorni e filtri in alto: «×» o il tasto indietro la chiudono." },
+    testo: "«Mappa» mostra dove sono gli eventi a vista, e segue i filtri. Da lontano i posti vicini si raggruppano in un cerchio col numero degli eventi: toccalo per avvicinarti. Ogni punto ha l'icona della categoria; toccalo: si accende e in fondo alla mappa appare la scheda con cosa c'è lì, e da lì tocchi un evento per aprirne la pagina. Bordo tratteggiato = sappiamo solo il comune, non il posto esatto. «Lista» la richiude. Sul telefono la mappa si apre a tutto schermo, con giorni e filtri in alto: «×» o il tasto indietro la chiudono." },
   { cerca: [".giorno li[data-i]"], facoltativo: true,
     titolo: "Come si legge un evento",
-    testo: "Ora d'inizio (e di fine, se la sappiamo), nome, luogo e zona, prezzo: «n.d.» vuol dire che le fonti non lo pubblicano. Tocca l'evento per andare alla sua fonte: il post o il sito del locale o dell'organizzatore, un portale, o il post di una pagina che raccoglie eventi quando è l'unica fonte." },
+    testo: "Ora d'inizio (e di fine, se la sappiamo), nome, luogo e zona, prezzo: «n.d.» vuol dire che le fonti non lo pubblicano. Tocca l'evento per aprire la sua pagina: lì il bottone «Vai alla fonte» porta al post o al sito del locale o dell'organizzatore, a un portale, o al post di una pagina che raccoglie eventi quando è l'unica fonte. Tornando indietro ritrovi la lista com'era." },
   { cerca: [".giorno li[data-i] .gesti"], facoltativo: true,
     titolo: "Salva, calendario, condividi",
-    testo: "«Salva» mette la stella all'evento: «★ Salvati», accanto a «Filtri», mostra solo quelli. Restano su questo dispositivo, senza account, e quelli passati spariscono da soli. «Calendario» lo aggiunge al calendario del telefono; «Condividi» manda a chi vuoi il link alla pagina di quel singolo evento, con data, luogo, prezzo e fonte. «Vicino a me», accanto a «Filtri», mette prima gli eventi più vicini a dove sei. Il luogo sottolineato porta alla pagina del locale, con tutte le sue serate." },
+    testo: "«Salva» mette la stella all'evento: «★ Salvati», accanto a «Filtri», mostra solo quelli. Restano su questo dispositivo, senza account, e quelli passati spariscono da soli. «Calendario» lo aggiunge al calendario del telefono; «Condividi» manda a chi vuoi il link alla pagina di quell'evento. «Vicino a me», accanto a «Filtri», mette prima gli eventi più vicini a dove sei. Il luogo sottolineato porta alla pagina del locale, con tutte le sue serate." },
   { cerca: ["details.cine"], facoltativo: true,
     titolo: "Al cinema",
     testo: "In fondo a ogni giorno, i film in sala quel giorno, con sale e orari. Seguono zona, orario e ricerca." },
@@ -1658,6 +1665,74 @@ function avviaTour() {
   mostra();
 }
 
+/* ------------------------------------------------------------------ tornare alla lista
+
+   Da una pagina evento «indietro» deve ridare la lista com'era. Se il browser tiene la pagina
+   in memoria non c'è niente da fare; se la ricarica, i dati arrivano dopo e filtri, salvati,
+   mappa e punto di lettura andrebbero persi. Uscendo si scrivono quindi nella voce di
+   cronologia (history.state: sta nel browser, niente cookie né memoria del sito) e al ritorno
+   si rimettono. La posizione di «Vicino a me» non si scrive mai. */
+const STRISCE = [".vscorri", ".quando-riga", ".tessere"];
+
+function fotografa() {
+  if (!STATO || !$("#cerca")) return;
+  const f = STATO.f, m = STATO.mappa;
+  const li = [...document.querySelectorAll("#app section.giorno li[data-k]")]
+    .find((x) => x.getClientRects().length && x.getBoundingClientRect().bottom > 80);
+  const eb = {
+    f: { ...f, cat: [...f.cat], zona: [...f.zona], fascia: [...f.fascia], kw: [...f.kw] },
+    y: scrollY,
+    ancora: li ? { k: li.dataset.k, top: li.getBoundingClientRect().top } : null,
+    cine: [...document.querySelectorAll("#app details.cine[open]")].map((x) => x.closest("section").dataset.d),
+    kwAperte: !!STATO.kwAperte,
+    strisce: STRISCE.map((s) => $(`#app ${s}`)?.scrollLeft ?? 0),
+    mappa: STATO.mappaAperta
+      ? (m ? { centro: m.getCenter().toArray(), zoom: m.getZoom(), punto: STATO.puntoSel } : {}) : null,
+  };
+  history.scrollRestoration = "manual";
+  history.replaceState({ ...(history.state ?? {}), eb }, "");
+}
+document.addEventListener("click", (ev) => {
+  const a = ev.target.closest?.("a[href]");
+  if (a && !a.target) fotografa();
+}, true);
+window.addEventListener("pagehide", fotografa);
+
+// Lo stato lasciato uscendo, solo se si sta tornando (indietro/avanti) o ricaricando.
+function daRimettere() {
+  const tipo = performance.getEntriesByType("navigation")[0]?.type;
+  return tipo === "back_forward" || tipo === "reload" ? history.state?.eb ?? null : null;
+}
+function rimettiFiltri(eb) {
+  const f = { ...filtriVuoti(STATO.quandoPagina), ...eb.f, vicino: false,
+              cat: new Set(eb.f.cat), zona: new Set(eb.f.zona), fascia: new Set(eb.f.fascia), kw: new Set(eb.f.kw) };
+  if (STATO.giorno || (/^\d{4}-/.test(f.quando) && f.quando < STATO.oggi)) f.quando = STATO.quandoPagina;
+  STATO.f = f;
+  STATO.kwAperte = eb.kwAperte;
+  STATO.mappaAperta = !!eb.mappa;
+  STATO.vistaMappa = eb.mappa;
+}
+function rimettiPosizione(eb) {
+  document.querySelectorAll("#app details.cine").forEach((x) => {
+    if (eb.cine.includes(x.closest("section").dataset.d)) x.open = true;
+  });
+  const scorri = () => {
+    STRISCE.forEach((s, i) => { const el = $(`#app ${s}`); if (el) el.scrollLeft = eb.strisce[i]; });
+    // Si riparte dalla scheda che si aveva davanti: vale anche se sopra è cambiato qualcosa.
+    const li = eb.ancora && [...document.querySelectorAll("#app section.giorno li[data-k]")]
+      .find((x) => x.dataset.k === eb.ancora.k && x.getClientRects().length);
+    scrollTo({ top: li ? scrollY + li.getBoundingClientRect().top - eb.ancora.top : eb.y, behavior: "instant" });
+  };
+  scorri();
+  document.fonts.ready.then(scorri);
+  // «Vicino a me» si riaccende solo se il permesso c'è già: nessuna richiesta a sorpresa.
+  if (eb.f.vicino) navigator.permissions?.query({ name: "geolocation" }).then(async (p) => {
+    if (p.state !== "granted") return;
+    await alternaVicino();
+    scorri();
+  }).catch(() => {});
+}
+
 /* ------------------------------------------------------------------ avvio */
 
 const LOCANDINE = fetch("/dati/locandine.json", { cache: "no-cache" })
@@ -1685,8 +1760,11 @@ fetch("/dati/corrente.json", { cache: "no-cache" })
     const daIndirizzo = leggiIndirizzo(STATO.f);
     if (giorno) STATO.f.quando = giorno;        // sulla pagina giorno il giorno non si cambia
     if (!daIndirizzo && profiloAttivo()) applicaProfilo(STATO.f, profiloAttivo());
+    const prima = daRimettere();
+    if (prima) rimettiFiltri(prima);
     render();
-    if (!giorno && !tourVisto()) document.fonts.ready.then(() => requestAnimationFrame(avviaTour));
+    if (prima) rimettiPosizione(prima);
+    if (!giorno && !prima && !tourVisto()) document.fonts.ready.then(() => requestAnimationFrame(avviaTour));
   })
   /* Se il JSON non arriva non si cancella niente: in pagina c'è già quello che ha
      scritto statico.py, ed è più utile di un cartello di scuse. */

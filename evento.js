@@ -1,5 +1,5 @@
-/* La pagina di un singolo evento (/evento/…, la scrive statico.py): solo «Condividi» e
-   «Calendario». I dati dell'evento stanno nella pagina (#dati-evento). Niente esce dal browser. */
+/* La pagina di un singolo evento (/evento/…, la scrive statico.py): «Condividi»,
+   «Calendario» e, se si arriva da una pagina del sito, «Torna alla lista». I dati dell'evento stanno nella pagina (#dati-evento). Niente esce dal browser. */
 (() => {
   const el = document.getElementById("dati-evento");
   if (!el) return;
@@ -54,6 +54,20 @@
       b.textContent = "Link copiato";
       setTimeout(() => { b.textContent = "Condividi"; }, 2000);
     } catch { prompt("Copia il link:", link); }
+  }
+
+  // «Torna alla lista» è il tasto indietro del browser: ridà la lista coi filtri e al punto di
+  // prima (app.js). Serve anche all'app installata, dove il tasto può non esserci.
+  const nav = document.querySelector("#app .tabs");
+  if (nav && history.length > 1 && document.referrer.startsWith(location.origin + "/")) {
+    const giorno = nav.querySelector("a.tab");
+    giorno.textContent = giorno.textContent.replace("← ", "");
+    const torna = document.createElement("a");
+    torna.className = "tab torna";
+    torna.href = document.referrer;
+    torna.textContent = new URL(document.referrer).pathname.startsWith("/evento/") ? "← Indietro" : "← Torna alla lista";
+    torna.addEventListener("click", (ev) => { ev.preventDefault(); history.back(); });
+    nav.prepend(torna);
   }
 
   for (const b of document.querySelectorAll("[data-azione]")) {
