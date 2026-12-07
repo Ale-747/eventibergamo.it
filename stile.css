@@ -1170,3 +1170,21 @@ ul.lista:not(.cine-lista) > li[data-i] { grid-template-rows: auto 1fr auto; }
 .mappa .mappa-errore { position: absolute; z-index: 3; left: 16px; right: 16px; top: 40%; margin: 0; text-align: center;
   background: var(--carta); color: var(--fg); border-radius: var(--raggio); box-shadow: 0 10px 30px -10px rgba(0,0,0,.6); }
 .mappa .mappa-errore .bott { margin-top: 10px; }
+
+/* ---------------------------------------------------------------- la pagina di un evento (/evento/) */
+.scheda { margin-top: 28px; max-width: 680px; }
+.scheda h1, .scheda h1.lungo, h1.lungo { margin-top: 16px; overflow-wrap: break-word; }
+h1.lungo, .scheda h1.lungo { font-size: clamp(34px, 7.5vw, 60px); line-height: 1.05; }
+.scheda .fatti { margin: 22px 0 0; display: grid; gap: 8px; }
+.scheda .fatti > div {
+  display: grid; grid-template-columns: 82px 1fr; gap: 12px; align-items: baseline;
+  background: var(--carta); border-radius: var(--raggio); padding: 13px 16px;
+}
+.scheda .fatti dt { font-size: 12px; font-weight: 700; letter-spacing: .12em; text-transform: uppercase; color: var(--mut); }
+.scheda .fatti dd { margin: 0; font-size: 17px; font-weight: 600; line-height: 1.35; overflow-wrap: anywhere; }
+.scheda .fatti dd a { color: inherit; text-underline-offset: 3px; }
+.scheda .kw { margin-top: 14px; }
+.scheda .azioni { display: flex; flex-wrap: wrap; gap: 10px; margin-top: 20px; }
+.scheda .azioni .bott { min-height: 44px; display: inline-flex; align-items: center; border-radius: 999px; text-decoration: none; }
+.scheda .azioni .bott[hidden] { display: none; }
+.scheda-locandina { display: block; width: 100%; max-width: 420px; height: auto; margin-top: 24px; border-radius: var(--raggio); }

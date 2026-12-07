@@ -1,0 +1,63 @@
+/* La pagina di un singolo evento (/evento/…, la scrive statico.py): solo «Condividi» e
+   «Calendario». I dati dell'evento stanno nella pagina (#dati-evento). Niente esce dal browser. */
+(() => {
+  const el = document.getElementById("dati-evento");
+  if (!el) return;
+  const e = JSON.parse(el.textContent);
+  const url = location.origin + e.pagina;
+
+  // L'ora di Bergamo in UTC, qualunque sia il fuso del telefono (stesso conto di app.js).
+  function romaUTC(data, ora) {
+    const [a, m, g] = data.split("-").map(Number), [h, mi] = ora.split(":").map(Number);
+    const ipotesi = Date.UTC(a, m - 1, g, h, mi);
+    const parti = Object.fromEntries(new Intl.DateTimeFormat("en-GB", { timeZone: "Europe/Rome", hourCycle: "h23",
+      year: "numeric", month: "2-digit", day: "2-digit", hour: "2-digit", minute: "2-digit" })
+      .formatToParts(new Date(ipotesi)).map((p) => [p.type, p.value]));
+    const muro = Date.UTC(+parti.year, +parti.month - 1, +parti.day, +parti.hour, +parti.minute);
+    return new Date(ipotesi - (muro - ipotesi));
+  }
+  const icsData = (d) => d.toISOString().replace(/[-:]/g, "").slice(0, 15) + "Z";
+  const icsTesto = (t) => String(t ?? "").replace(/[\\;,]/g, (c) => "\\" + c).replace(/\n/g, "\\n");
+
+  function calendario() {
+    const quando = [];
+    if (e.ora) {
+      const inizio = romaUTC(e.data, e.ora);
+      let fine = e.ora_fine ? romaUTC(e.data, e.ora_fine) : new Date(+inizio + (e.categoria === "dj" ? 4 : 2) * 3600e3);
+      if (fine <= inizio) fine = new Date(+fine + 24 * 3600e3);   // finisce dopo mezzanotte
+      quando.push(`DTSTART:${icsData(inizio)}`, `DTEND:${icsData(fine)}`);
+    } else {
+      const dopo = new Date(`${e.data}T00:00:00Z`); dopo.setUTCDate(dopo.getUTCDate() + 1);
+      quando.push(`DTSTART;VALUE=DATE:${e.data.replace(/-/g, "")}`,
+                  `DTEND;VALUE=DATE:${dopo.toISOString().slice(0, 10).replace(/-/g, "")}`);
+    }
+    const righe = ["BEGIN:VCALENDAR", "VERSION:2.0", "PRODID:-//eventibergamo.it//IT", "CALSCALE:GREGORIAN",
+      "BEGIN:VEVENT", `UID:${e.pagina.split("/")[2]}@eventibergamo.it`, `DTSTAMP:${icsData(new Date())}`,
+      ...quando, `SUMMARY:${icsTesto(e.nome)}`, `LOCATION:${icsTesto(e.luogo)}`,
+      `DESCRIPTION:${icsTesto(`${e.fonte ? "Fonte: " + e.fonte + "\n" : ""}Su Eventibergamo: ${url}`)}`,
+      `URL:${url}`, "END:VEVENT", "END:VCALENDAR"];
+    const a = document.createElement("a");
+    a.href = URL.createObjectURL(new Blob([righe.join("\r\n") + "\r\n"], { type: "text/calendar;charset=utf-8" }));
+    a.download = `${e.pagina.split("/")[2]}.ics`;
+    document.body.append(a); a.click(); a.remove();
+    setTimeout(() => URL.revokeObjectURL(a.href), 5000);
+  }
+
+  async function condividi(b) {
+    const link = `${url}?ref=condividi`;
+    if (navigator.share) {
+      try { await navigator.share({ title: e.nome, text: e.testo, url: link }); } catch { /* annullato */ }
+      return;
+    }
+    try {
+      await navigator.clipboard.writeText(`${e.testo}\n${link}`);
+      b.textContent = "Link copiato";
+      setTimeout(() => { b.textContent = "Condividi"; }, 2000);
+    } catch { prompt("Copia il link:", link); }
+  }
+
+  for (const b of document.querySelectorAll("[data-azione]")) {
+    b.hidden = false;
+    b.addEventListener("click", () => (b.dataset.azione === "condividi" ? condividi(b) : calendario()));
+  }
+})();

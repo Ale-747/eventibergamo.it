@@ -603,7 +603,8 @@ function collega() {
    (localStorage `eb_salvati`, chiavi "AAAA-MM-GG|nome"; quelli passati si tolgono da soli), e il
    bottone «★ Salvati» accanto a «Filtri» mostra solo loro. «Calendario» scarica un file .ics che
    il telefono apre nel suo calendario. «Condividi» usa la condivisione del telefono (WhatsApp &c.)
-   con il link alla pagina del giorno; dove non c'è, copia il link. Niente esce dal browser. */
+   con il link alla pagina di quell'evento (/evento/…, `pagina` in corrente.json); dove non c'è,
+   copia il link. Niente esce dal browser. */
 const CHIAVE_SALVATI = "eb_salvati";
 const ICONA_CAL = '<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><rect x="3" y="5" width="18" height="16" rx="2"/><path d="M3 10h18M8 3v4M16 3v4"/></svg>';
 const ICONA_COND = '<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><path d="M12 3v13M7 8l5-5 5 5M5 14v5a2 2 0 0 0 2 2h10a2 2 0 0 0 2-2v-5"/></svg>';
@@ -641,7 +642,7 @@ const icsData = (d) => d.toISOString().replace(/[-:]/g, "").slice(0, 15) + "Z";
 const icsTesto = (t) => String(t ?? "").replace(/[\\;,]/g, (c) => "\\" + c).replace(/\n/g, "\\n");
 
 function fileCalendario(e, data) {
-  const url = `${location.origin}${urlGiorno(data)}`;
+  const url = `${location.origin}${e.pagina || urlGiorno(data)}`;
   const quando = [];
   if (e.ora) {
     const inizio = romaUTC(data, e.ora);
@@ -668,7 +669,7 @@ function fileCalendario(e, data) {
 }
 
 async function condividi(e, data, b) {
-  const url = `${location.origin}${urlGiorno(data)}?ref=condividi`;
+  const url = `${location.origin}${e.pagina || urlGiorno(data)}?ref=condividi`;
   const quando = `${data === STATO.oggi ? "oggi" : nomeGiorno(data) + " " + giornoMese(data)}${e.ora ? " alle " + e.ora : ""}`;
   const testo = `${e.nome}: ${quando}${e.luogo ? ", " + e.luogo : ""}`;
   if (navigator.share) {
@@ -1531,7 +1532,7 @@ const TOUR = [
     testo: "Ora d'inizio (e di fine, se la sappiamo), nome, luogo e zona, prezzo: «n.d.» vuol dire che le fonti non lo pubblicano. Tocca l'evento per andare alla sua fonte: il post o il sito del locale o dell'organizzatore, un portale, o il post di una pagina che raccoglie eventi quando è l'unica fonte." },
   { cerca: [".giorno li[data-i] .gesti"], facoltativo: true,
     titolo: "Salva, calendario, condividi",
-    testo: "«Salva» mette la stella all'evento: «★ Salvati», accanto a «Filtri», mostra solo quelli. Restano su questo dispositivo, senza account, e quelli passati spariscono da soli. «Calendario» lo aggiunge al calendario del telefono; «Condividi» manda il link a chi vuoi. «Vicino a me», accanto a «Filtri», mette prima gli eventi più vicini a dove sei. Il luogo sottolineato porta alla pagina del locale, con tutte le sue serate." },
+    testo: "«Salva» mette la stella all'evento: «★ Salvati», accanto a «Filtri», mostra solo quelli. Restano su questo dispositivo, senza account, e quelli passati spariscono da soli. «Calendario» lo aggiunge al calendario del telefono; «Condividi» manda a chi vuoi il link alla pagina di quel singolo evento, con data, luogo, prezzo e fonte. «Vicino a me», accanto a «Filtri», mette prima gli eventi più vicini a dove sei. Il luogo sottolineato porta alla pagina del locale, con tutte le sue serate." },
   { cerca: ["details.cine"], facoltativo: true,
     titolo: "Al cinema",
     testo: "In fondo a ogni giorno, i film in sala quel giorno, con sale e orari. Seguono zona, orario e ricerca." },
