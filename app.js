@@ -555,7 +555,6 @@ function render() {
   collega();
   applicaFiltri();
   if (STATO.mappaAperta) apriMappa();
-  if (!giorno) document.title = `${titolo.join(" ")} — ${dati.brand.nome}`;
 }
 
 function collega() {
