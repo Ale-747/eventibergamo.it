@@ -112,6 +112,19 @@ function fasciaDi(ora) {
 
 const ZONE = ["Centro", "Bassa", "Valli", "Isola"];
 
+/* Il sito ha due settimane di eventi. In «Tutto» se ne mostrano 7 giorni (il prossimo weekend c'è
+   sempre dentro dal lunedì al venerdì), gli altri col bottone in fondo: la pagina resta leggera.
+   Stesso numero di GIORNI_A_VISTA in statico.py. */
+const GIORNI_A_VISTA = 7;
+
+/* «Weekend» (e «Oggi») non restano mai vuoti: senza eventi in quei giorni, i primi che vengono. */
+function giorniScelti(f, oggi, disponibili) {
+  const scelti = giorniDi(f.quando, oggi, disponibili);
+  const vivi = disponibili.filter((d) => d >= oggi);
+  const ripiego = ["weekend", "oggi"].includes(f.quando) && vivi.length > 0 && !scelti.some((d) => vivi.includes(d));
+  return { giorni: ripiego ? vivi.slice(0, 4) : scelti, ripiego };
+}
+
 /* ------------------------------------------------------------------ righe */
 
 function ore(e) {
@@ -131,7 +144,10 @@ function versoEvento(e) {
    restano bottoni sopra il link. Stesso markup di riga_evento() in statico.py. */
 function riga(e, i, icona, data) {
   const p = badgePrezzo(e.prezzo);
-  const k = `${data}|${e.nome}`;
+  // La chiave di Salva e del ritorno alla lista. Due eventi con lo stesso nome lo stesso giorno
+  // («Mercatino di Natale» in cinque paesi) si distinguono con comune e ora.
+  const k = STATO.omonimi.has(`${data}|${e.nome}`)
+    ? `${data}|${e.nome}|${e.comune ?? ""}|${e.ora ?? ""}` : `${data}|${e.nome}`;
   const salvato = SALVATI.has(k);
   const locale = e.luogo && STATO.dati.locali?.[e.luogo];
   const luogo = locale ? `<a href="/locale/${esc(locale)}/">${esc(e.luogo)}</a>` : esc(e.luogo ?? "");
@@ -405,6 +421,11 @@ function render() {
   const kw = [...kwConta.keys()].sort((a, b) => kwConta.get(b) - kwConta.get(a) || a.localeCompare(b, "it"));
 
   STATO.righe = [];
+  STATO.omonimi = new Set();
+  giorniVista.forEach((g) => {
+    const visti = new Set();
+    g.eventi.forEach((e) => (visti.has(e.nome) ? STATO.omonimi.add(`${g.data}|${e.nome}`) : visti.add(e.nome)));
+  });
   const sezioni = giorniVista.map((g) => {
     const righe = g.eventi.map((e) => {
       const i = STATO.righe.push({ e, data: g.data }) - 1;
@@ -429,7 +450,9 @@ function render() {
           <div class="quando">${esc(v.quando ?? "")}</div></li>`).join("")}</ul></section>` : "";
 
   const titolo = TITOLI[f.quando] ?? [nomeGiorno(f.quando), giornoMese(f.quando)];
-  const nEventi = giorniVista.reduce((n, g) => n + g.eventi.length, 0);
+  // Il numero sotto il titolo è dei giorni scelti: sul weekend si contano quelli del weekend.
+  const nelPeriodo = new Set(giorniScelti(f, oggi, disponibili).giorni);
+  const nEventi = giorniVista.reduce((n, g) => n + (giorno || nelPeriodo.has(g.data) ? g.eventi.length : 0), 0);
 
   // Quando: le scorciatoie, poi un riquadro per ogni giorno con eventi.
   const rapidi = QUANDO.map(([k, t]) => `<button type="button" class="pill${f.quando === k ? " sel" : ""}"
@@ -454,7 +477,8 @@ function render() {
         <button type="button" class="bott apri-profilo" data-azione="profilo"
           >${profiloAttivo() ? "Il tuo profilo" : "Profilo"}</button></div>
       <h1>${esc(titolo[0])} <em>${esc(titolo[1])}</em></h1>
-      <p class="sottotitolo">${nEventi} eventi in città e provincia, più i film in sala. Tocca un evento per i dettagli e la fonte.</p>
+      <p class="sottotitolo">${nEventi} eventi in città e provincia${
+        [...nelPeriodo].some((d) => cinemaDelGiorno(d).length) ? ", più i film in sala" : ""}. Tocca un evento per i dettagli e la fonte.</p>
       ${invito()}
     </header>`;
   $("#app").innerHTML = `
@@ -513,6 +537,7 @@ function render() {
     </section>
     <p class="vuoto" id="vuoto" hidden></p>
     ${sezioni}
+    <p class="altri-giorni" id="altri-giorni" hidden><button type="button" class="bott"></button></p>
     ${bloccoSempre}
     ${STATO.piede ?? piede(dati)}
   `;
@@ -548,6 +573,11 @@ function collega() {
   $("#cerca").addEventListener("input", (e) => {
     clearTimeout(attesa);
     attesa = setTimeout(() => { f.q = e.target.value.trim(); applicaFiltri(); }, 150);
+  });
+
+  $("#altri-giorni button")?.addEventListener("click", () => {
+    STATO.tuttiGiorni = true;
+    applicaFiltri();
   });
 
   document.querySelectorAll("#app button[data-quando]").forEach((b) => b.addEventListener("click", () => {
@@ -787,8 +817,9 @@ function applicaFiltri() {
   $("#vicino")?.classList.toggle("acceso", !!f.vicino);
   $("#vicino")?.setAttribute("aria-pressed", !!f.vicino);
   // «Salvati»: tutti i giorni, solo gli eventi con la stella.
-  const giorni = new Set(f.salvati ? STATO.dati.giorni.map((g) => g.data)
-                                   : giorniDi(f.quando, oggi, STATO.dati.giorni.map((g) => g.data)));
+  const disponibili = STATO.dati.giorni.map((g) => g.data);
+  const scelta = f.salvati ? { giorni: disponibili, ripiego: false } : giorniScelti(f, oggi, disponibili);
+  const giorni = new Set(scelta.giorni);
   const q = norm(f.q).split(" ").filter(Boolean);
   const testoOk = (t) => q.every((p) => t.includes(p));
   const stasera = f.quando === "stasera";
@@ -862,6 +893,25 @@ function applicaFiltri() {
     nFilm += nf;
   });
 
+  // In «Tutto» i giorni oltre i primi sette aspettano il bottone. Non con la ricerca o i salvati, e
+  // non se nei primi sette non resta niente. La mappa li conta comunque (usa `hidden`, non questa classe).
+  const sezioni = [...document.querySelectorAll("#app section.giorno[data-d]")];
+  const limite = piuGiorni(oggi, GIORNI_A_VISTA - 1);
+  const taglia = f.quando === "tutto" && !STATO.tuttiGiorni && !f.salvati && !q.length
+    && sezioni.some((s) => !s.hidden && s.dataset.d <= limite);
+  const oltre = sezioni.filter((s) => {
+    const via = taglia && !s.hidden && s.dataset.d > limite;
+    s.classList.toggle("oltre", via);
+    return via;
+  });
+  const altri = $("#altri-giorni");
+  if (altri) {
+    altri.hidden = !oltre.length;
+    const quanti = oltre.reduce((n, s) => n + s.querySelectorAll("ul.lista:not(.cine-lista) > li[data-i]:not([hidden])").length, 0);
+    altri.querySelector("button").textContent = `Mostra ${oltre.length === 1 ? "il giorno dopo" : `i ${oltre.length} giorni dopo`}${
+      quanti ? ` · ${quanti} ${quanti === 1 ? "evento" : "eventi"}` : ""}`;
+  }
+
   // Le cose aperte più giorni: se il periodo tocca i giorni scelti e passano i filtri che le riguardano.
   const tocca = (da, a) => [...giorni].some((g) => da <= g && g <= a);
   let nSempre = 0;
@@ -926,11 +976,13 @@ function applicaFiltri() {
 
   const vuoto = $("#vuoto");
   const totale = nEv + nFilm + nSempre;
-  vuoto.hidden = totale > 0;
-  if (!totale) {
+  vuoto.hidden = totale > 0 && !scelta.ripiego;
+  if (scelta.ripiego && totale) {
+    vuoto.textContent = `Per ${f.quando === "oggi" ? "oggi" : "il weekend"} non abbiamo ancora eventi: intanto ecco i prossimi giorni. Il sito si aggiorna ogni giorno.`;
+  } else if (!totale) {
     const nessunGiorno = [...giorni].every((g) => !STATO.dati.giorni.some((x) => x.data === g));
     vuoto.innerHTML = nessunGiorno
-      ? "Per questi giorni non abbiamo ancora eventi: le guide nuove escono il lunedì e il venerdì."
+      ? "Per questi giorni non abbiamo ancora eventi: il sito si aggiorna ogni giorno."
       : 'Nessun evento con questi filtri. <button type="button" class="link" data-azione="azzera2">Azzerali</button>.';
     vuoto.querySelector('[data-azione="azzera2"]')?.addEventListener("click", () => {
       STATO.f = filtriVuoti(STATO.quandoPagina);
@@ -1011,8 +1063,11 @@ function filaLocandine() {
   if (!locandine) return "";
   const viste = new Set();
   const voci = [];
+  // Con «Weekend» scelto la fila porta le serate del weekend, non quelle di stasera.
+  const f = STATO.f;
+  const solo = f.quando === "weekend" ? new Set(giorniScelti(f, oggi, dati.giorni.map((g) => g.data)).giorni) : null;
   for (const g of dati.giorni) {
-    if (g.data < oggi) continue;
+    if (g.data < oggi || (solo && !solo.has(g.data))) continue;
     for (const e of [...g.eventi].sort((a, b) => (a.ora ?? "99").localeCompare(b.ora ?? "99"))) {
       const src = locandine[`${g.data}|${e.nome}`];
       if (!src || viste.has(src) || !daBallare(e)) continue;
@@ -1021,6 +1076,7 @@ function filaLocandine() {
     }
   }
   if (voci.length < 6) return "";   // con meno di sei la fila non vale lo spazio
+  voci.splice(30);                   // con due settimane di eventi: le prime trenta bastano
   const quando = (d, e) => `${d === oggi ? "Oggi" : esc(nomeGiorno(d).slice(0, 3))}${e.ora ? " " + esc(e.ora) : ""}`;
   const carte = voci.map(({ e, d, src }) => {
     const b = badgePrezzo(e.prezzo);
@@ -1518,13 +1574,13 @@ function chiudiMappa(daIndietro = false) {
 
 const TOUR = [
   { titolo: "Benvenuto su Eventibergamo",
-    testo: "Tutti gli eventi di Bergamo e provincia dei prossimi giorni, più i film in sala, in una pagina sola. Ti mostriamo come usarla: trenta secondi." },
+    testo: "Tutti gli eventi di Bergamo e provincia delle prossime due settimane, più i film in sala, in una pagina sola. Ti mostriamo come usarla: trenta secondi." },
   { cerca: ["#vetrine"], facoltativo: true,
     titolo: "Dj set e discoteche",
     testo: "In cima, le serate da ballare dei prossimi giorni, con la loro locandina. Scorri di lato e tocca una locandina per aprire la pagina della serata. Con ricerca o filtri accesi la fila si nasconde." },
   { cerca: [".barra"],
     titolo: "Cerca e scegli il giorno",
-    testo: "Scrivi un nome, un locale, un comune o un film. Sotto, quando: tutto, oggi, stasera (dalle 17), domani, il weekend, o un giorno preciso. La barra ti segue mentre scorri. Anche la pagina di ogni giorno (tocca il titolo di un giorno) ha questi filtri. Cinema e archivio delle serate passate sono in fondo alla pagina." },
+    testo: "Scrivi un nome, un locale, un comune o un film. Sotto, quando: tutto, oggi, stasera (dalle 17), domani, il weekend che viene, o un giorno preciso. In «Tutto» vedi una settimana: il bottone in fondo apre i giorni dopo. La barra ti segue mentre scorri. Anche la pagina di ogni giorno (tocca il titolo di un giorno) ha questi filtri. Cinema e archivio delle serate passate sono in fondo alla pagina." },
   { cerca: ["#filtro-cat"],
     titolo: "Categorie",
     testo: "Tocca una o più categorie: concerti, sagre, teatro… Il numero dice quanti eventi ci sono con il giorno e gli altri filtri che hai scelto. «Film in sala» mostra i film del giorno. Ritocca per spegnerle." },
@@ -1685,6 +1741,7 @@ function fotografa() {
     ancora: li ? { k: li.dataset.k, top: li.getBoundingClientRect().top } : null,
     cine: [...document.querySelectorAll("#app details.cine[open]")].map((x) => x.closest("section").dataset.d),
     kwAperte: !!STATO.kwAperte,
+    tuttiGiorni: !!STATO.tuttiGiorni,
     strisce: STRISCE.map((s) => $(`#app ${s}`)?.scrollLeft ?? 0),
     mappa: STATO.mappaAperta
       ? (m ? { centro: m.getCenter().toArray(), zoom: m.getZoom(), punto: STATO.puntoSel } : {}) : null,
@@ -1709,6 +1766,7 @@ function rimettiFiltri(eb) {
   if (STATO.giorno || (/^\d{4}-/.test(f.quando) && f.quando < STATO.oggi)) f.quando = STATO.quandoPagina;
   STATO.f = f;
   STATO.kwAperte = eb.kwAperte;
+  STATO.tuttiGiorni = eb.tuttiGiorni;
   STATO.mappaAperta = !!eb.mappa;
   STATO.vistaMappa = eb.mappa;
 }
