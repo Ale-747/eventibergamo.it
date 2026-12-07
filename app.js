@@ -397,6 +397,15 @@ function chip(attr, val, testo, on, icona = "") {
     icona ? `<i>${esc(icona)}</i>` : ""}${testo}</button>`;
 }
 
+/* Le pagine di stagione (Santa Lucia, mercatini, Capodanno): una fila di link sotto il titolo,
+   finché la data di `fino` non è passata. Stesso markup di link_stagione() in statico.py. */
+function linkSpeciali(dati, oggi) {
+  const voci = (dati.speciali ?? []).filter((s) => s.fino >= oggi);
+  if (!voci.length) return "";
+  return `<nav class="tabs speciali" aria-label="Speciali">${
+    voci.map((s) => `<a class="tab" href="${esc(s.url)}">${esc(s.nome)}</a>`).join("")}</nav>`;
+}
+
 function render() {
   if (STATO.mappa) { STATO.mappa.remove(); STATO.mappa = null; }   // il suo contenitore sta per sparire
   STATO.puntoSel = null;
@@ -479,6 +488,7 @@ function render() {
       <h1>${esc(titolo[0])} <em>${esc(titolo[1])}</em></h1>
       <p class="sottotitolo">${nEventi} eventi in città e provincia${
         [...nelPeriodo].some((d) => cinemaDelGiorno(d).length) ? ", più i film in sala" : ""}. Tocca un evento per i dettagli e la fonte.</p>
+      ${linkSpeciali(dati, oggi)}
       ${invito()}
     </header>`;
   $("#app").innerHTML = `
@@ -1575,6 +1585,9 @@ function chiudiMappa(daIndietro = false) {
 const TOUR = [
   { titolo: "Benvenuto su Eventibergamo",
     testo: "Tutti gli eventi di Bergamo e provincia delle prossime due settimane, più i film in sala, in una pagina sola. Ti mostriamo come usarla: trenta secondi." },
+  { cerca: [".testata .speciali"], facoltativo: true,
+    titolo: "Santa Lucia, mercatini, Capodanno",
+    testo: "Sotto il titolo, le pagine delle feste: bancarelle e letterine di Santa Lucia, i mercatini di Natale paese per paese, cenoni e serate di Capodanno. Si aggiornano con il resto del sito." },
   { cerca: ["#vetrine"], facoltativo: true,
     titolo: "Dj set e discoteche",
     testo: "In cima, le serate da ballare dei prossimi giorni, con la loro locandina. Scorri di lato e tocca una locandina per aprire la pagina della serata. Con ricerca o filtri accesi la fila si nasconde." },
