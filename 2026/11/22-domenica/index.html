@@ -25,17 +25,30 @@
 <meta name="theme-color" content="#1F1D1B" media="(prefers-color-scheme: dark)">
 <meta name="theme-color" content="#EFE6D6" media="(prefers-color-scheme: light)">
 <link rel="preload" href="/font/archivo-latin-400-normal.woff2" as="font" type="font/woff2" crossorigin>
-<link rel="stylesheet" href="/stile.css?v=f7afceaa23">
+<link rel="stylesheet" href="/stile.css?v=bb45da4b40">
+<script>/* Aspetto: testo più grande e alto contrasto, scelti dal piede (localStorage eb_aspetto, vedi /privacy/) */
+(function(){var h=document.documentElement,K="eb_aspetto",C={g:"testo-grande",c:"contrasto"};h.classList.add("js");
+function leggi(){try{return JSON.parse(localStorage.getItem(K)||"{}")}catch(e){return {}}}
+var a=leggi();for(var k in C)if(a[k])h.classList.add(C[k]);
+function segna(){document.querySelectorAll("[data-aspetto]").forEach(function(b){b.setAttribute("aria-pressed",h.classList.contains(C[b.dataset.aspetto]))})}
+document.addEventListener("DOMContentLoaded",segna);window.ebSegnaAspetto=segna;
+document.addEventListener("click",function(e){var b=e.target.closest&&e.target.closest("[data-aspetto]");if(!b)return;
+var k=b.dataset.aspetto,on=!h.classList.contains(C[k]);h.classList.toggle(C[k],on);var a=leggi();if(on)a[k]=1;else delete a[k];
+try{if(Object.keys(a).length)localStorage.setItem(K,JSON.stringify(a));else localStorage.removeItem(K)}catch(x){}segna();});})();</script>
+<link rel="alternate" hreflang="it" href="https://eventibergamo.it/2026/11/22-domenica/">
+<link rel="alternate" hreflang="en" href="https://eventibergamo.it/en/2026/11/22-domenica/">
+<link rel="alternate" hreflang="x-default" href="https://eventibergamo.it/2026/11/22-domenica/">
 </head>
 <body>
   <main class="guscio" id="app" data-giorno="2026-11-22">
     <header>
-      <div class="marchio"><a href="/"><span class="punto"></span><b>Eventibergamo</b></a></div>
+      <div class="marchio"><a href="/"><span class="punto"></span><b>Eventibergamo</b></a><nav class="lingua" aria-label="Lingua / Language"><a class="lingua-alt sel" href="/2026/11/22-domenica/" hreflang="it" lang="it" aria-current="true">IT</a><a class="lingua-alt" href="/en/2026/11/22-domenica/" hreflang="en" lang="en">EN</a></nav></div>
       <nav class="tabs" aria-label="Giorni vicini"><a class="tab" href="/2026/11/21-sabato/">← sabato 21 novembre 2026</a><a class="tab" href="/2026/11/">novembre 2026</a><a class="tab" href="/2026/11/24-martedi/">martedì 24 novembre 2026 →</a></nav>
       <nav class="tabs speciali" aria-label="Speciali"><a class="tab" href="/mercatini-di-natale-bergamo/">Mercatini di Natale</a></nav>
       <div class="occhiello"><span>Eventi a Bergamo</span></div>
       <h1>Domenica 22<em>novembre 2026</em></h1>
       <div class="pillola">26 eventi</div>
+      
       <p class="anticipo" id="passata" hidden>Questa giornata è passata: la trovi qui perché resti consultabile. <a href="/">Vai agli eventi di adesso</a>.</p>
       <p class="anticipo" id="e-oggi" hidden>È oggi.</p>
       <p class="sommario">Concerti, dj set, sagre, mostre e feste a Bergamo città e in provincia
@@ -47,7 +60,7 @@
         <div class="ora">09:30</div>
         <div class="corpo">
           <div class="nome"><i>🛍️</i><a class="vai" href="https://www.eventi.bergamo.it/evento/%f0%9f%9b%8d%ef%b8%8f-mercatino-villaggio-di-natale-piazzale-alpini-bergamo-citta-9/" target="_blank" rel="noopener nofollow">Mercatino Villaggio di Natale</a></div>
-          <div class="dove">Piazzale Alpini, Bergamo <span class="zona">Centro</span> <span class="verso">fonte ↗</span></div>
+          <div class="dove">Piazzale Alpini, Bergamo <span class="zona" data-z="Centro">Centro</span> <span class="verso">fonte ↗</span></div>
           <div class="kw"><span>natale</span><span>casette</span></div>
         </div>
         <div class="prezzo nd">n.d.</div>
@@ -55,7 +68,7 @@
         <div class="ora">10:00</div>
         <div class="corpo">
           <div class="nome"><i>🧸</i><a class="vai" href="https://www.ecodibergamo.it/eventi/eppen/dettaglio/visite_guidate/bergamo/a-colazione-con-gaetano-musica-latte-e-fantasia_306383/" target="_blank" rel="noopener nofollow">A colazione con Gaetano</a></div>
-          <div class="dove"><a href="/locale/teatro-donizetti-bergamo/">Teatro Donizetti, Bergamo</a> <span class="zona">Centro</span> <span class="verso">fonte ↗</span></div>
+          <div class="dove"><a href="/locale/teatro-donizetti-bergamo/">Teatro Donizetti, Bergamo</a> <span class="zona" data-z="Centro">Centro</span> <span class="verso">fonte ↗</span></div>
           <div class="kw"><span>famiglie</span><span>musica</span></div>
         </div>
         <div class="prezzo pay">12€</div>
@@ -63,7 +76,7 @@
         <div class="ora">10:00</div>
         <div class="corpo">
           <div class="nome"><i>🛍️</i><a class="vai" href="https://www.eventi.bergamo.it/evento/%f0%9f%9b%8d%ef%b8%8f-mercatino-di-natale-piazza-dorga-castione-della-presolana-13/" target="_blank" rel="noopener nofollow">Mercatino di Natale a Castione della Presolana</a></div>
-          <div class="dove">Piazza Dorga, Castione della Presolana <span class="zona">Valli</span> <span class="verso">fonte ↗</span></div>
+          <div class="dove">Piazza Dorga, Castione della Presolana <span class="zona" data-z="Valli">Valli</span> <span class="verso">fonte ↗</span></div>
           <div class="kw"><span>natale</span></div>
         </div>
         <div class="prezzo nd">n.d.</div>
@@ -71,7 +84,7 @@
         <div class="ora">10:00</div>
         <div class="corpo">
           <div class="nome"><i>🛍️</i><a class="vai" href="https://www.eventi.bergamo.it/evento/%f0%9f%9b%8d%ef%b8%8f-mercatino-di-natale-centro-paese-clusone-2/" target="_blank" rel="noopener nofollow">Mercatino di Natale a Clusone</a></div>
-          <div class="dove">Centro paese, Clusone <span class="zona">Valli</span> <span class="verso">fonte ↗</span></div>
+          <div class="dove">Centro paese, Clusone <span class="zona" data-z="Valli">Valli</span> <span class="verso">fonte ↗</span></div>
           <div class="kw"><span>natale</span></div>
         </div>
         <div class="prezzo nd">n.d.</div>
@@ -79,7 +92,7 @@
         <div class="ora">10:00</div>
         <div class="corpo">
           <div class="nome"><i>🛍️</i><a class="vai" href="https://www.ecodibergamo.it/eventi/eppen/dettaglio/manifestazioni/bergamo/vintage-pitstop_307330/" target="_blank" rel="noopener nofollow">Vintage Pitstop</a></div>
-          <div class="dove"><a href="/locale/choruslife-arena-bergamo/">ChorusLife, Bergamo</a> <span class="zona">Centro</span> <span class="verso">fonte ↗</span></div>
+          <div class="dove"><a href="/locale/choruslife-arena-bergamo/">ChorusLife, Bergamo</a> <span class="zona" data-z="Centro">Centro</span> <span class="verso">fonte ↗</span></div>
           <div class="kw"><span>vintage</span></div>
         </div>
         <div class="prezzo nd">n.d.</div>
@@ -87,7 +100,7 @@
         <div class="ora">11:00</div>
         <div class="corpo">
           <div class="nome"><i>🎧</i><a class="vai" href="https://www.instagram.com/p/Df7PbzniIgz/" target="_blank" rel="noopener nofollow">Domenichissima</a></div>
-          <div class="dove">Bombonera Social Pub, Bergamo <span class="zona">Centro</span> <span class="verso">fonte ↗</span></div>
+          <div class="dove">Bombonera Social Pub, Bergamo <span class="zona" data-z="Centro">Centro</span> <span class="verso">fonte ↗</span></div>
           <div class="kw"><span>dj set</span></div>
         </div>
         <div class="prezzo nd">n.d.</div>
@@ -95,7 +108,7 @@
         <div class="ora">11:00</div>
         <div class="corpo">
           <div class="nome"><i>🍷</i><a class="vai" href="https://www.ecodibergamo.it/eventi/eppen/dettaglio/spettacoli/bergamo/the-donizetti-brunch_306388/" target="_blank" rel="noopener nofollow">The Donizetti Brunch</a></div>
-          <div class="dove"><a href="/locale/teatro-donizetti-bergamo/">Teatro Donizetti, Bergamo</a> <span class="zona">Centro</span> <span class="verso">fonte ↗</span></div>
+          <div class="dove"><a href="/locale/teatro-donizetti-bergamo/">Teatro Donizetti, Bergamo</a> <span class="zona" data-z="Centro">Centro</span> <span class="verso">fonte ↗</span></div>
           <div class="kw"><span>brunch</span><span>musica</span></div>
         </div>
         <div class="prezzo pay">28€</div>
@@ -103,7 +116,7 @@
         <div class="ora">15:00</div>
         <div class="corpo">
           <div class="nome"><i>💃</i><a class="vai" href="https://www.eventi.bergamo.it/evento/%f0%9f%95%ba-liscio-con-orchestra-flu-band-discoteca-decibel-chignolo-disola-6/" target="_blank" rel="noopener nofollow">Liscio con Orchestra Flu Band</a></div>
-          <div class="dove"><a href="/locale/decibel-club-chignolo-d-isola/">Discoteca Decibel, Chignolo d'Isola</a> <span class="zona">Isola</span> <span class="verso">fonte ↗</span></div>
+          <div class="dove"><a href="/locale/decibel-club-chignolo-d-isola/">Discoteca Decibel, Chignolo d'Isola</a> <span class="zona" data-z="Isola">Isola</span> <span class="verso">fonte ↗</span></div>
           <div class="kw"><span>liscio</span><span>orchestra dal vivo</span></div>
         </div>
         <div class="prezzo nd">n.d.</div>
@@ -111,7 +124,7 @@
         <div class="ora">15:00</div>
         <div class="corpo">
           <div class="nome"><i>💃</i><a class="vai" href="https://www.eventi.bergamo.it/evento/%f0%9f%95%ba-liscio-con-orchestra-i-marea-amadeus-urgnano-3/" target="_blank" rel="noopener nofollow">Liscio con Orchestra I Marea</a></div>
-          <div class="dove"><a href="/locale/amadeus-dancing-urgnano/">Amadeus, Urgnano</a> <span class="zona">Bassa</span> <span class="verso">fonte ↗</span></div>
+          <div class="dove"><a href="/locale/amadeus-dancing-urgnano/">Amadeus, Urgnano</a> <span class="zona" data-z="Bassa">Bassa</span> <span class="verso">fonte ↗</span></div>
           <div class="kw"><span>liscio</span><span>orchestra dal vivo</span></div>
         </div>
         <div class="prezzo nd">n.d.</div>
@@ -119,7 +132,7 @@
         <div class="ora">15:30</div>
         <div class="corpo">
           <div class="nome"><i>🎭</i><a class="vai" href="https://www.eventi.bergamo.it/evento/%f0%9f%8e%aa-alahor-in-granata-opera-teatro-sociale-bergamo-cittabiglietti-https-tidd-ly-3ozlhte/" target="_blank" rel="noopener nofollow">Alahor in Granata</a></div>
-          <div class="dove">Teatro Sociale, Bergamo <span class="zona">Centro</span> <span class="verso">fonte ↗</span></div>
+          <div class="dove">Teatro Sociale, Bergamo <span class="zona" data-z="Centro">Centro</span> <span class="verso">fonte ↗</span></div>
           <div class="kw"><span>opera</span></div>
         </div>
         <div class="prezzo pay">da 65€</div>
@@ -127,7 +140,7 @@
         <div class="ora">16:15</div>
         <div class="corpo">
           <div class="nome"><i>💃</i><a class="vai" href="https://www.eventi.bergamo.it/evento/%f0%9f%95%ba-kizomba-con-dj-michele-dieci-10-grassobbio-4/" target="_blank" rel="noopener nofollow">Kizomba con Dj Michele</a></div>
-          <div class="dove">Dieci10, Grassobbio <span class="zona">Centro</span> <span class="verso">fonte ↗</span></div>
+          <div class="dove">Dieci10, Grassobbio <span class="zona" data-z="Centro">Centro</span> <span class="verso">fonte ↗</span></div>
           <div class="kw"><span>kizomba</span></div>
         </div>
         <div class="prezzo nd">n.d.</div>
@@ -135,7 +148,7 @@
         <div class="ora">17:00</div>
         <div class="corpo">
           <div class="nome"><i>🍹</i><a class="vai" href="https://www.instagram.com/p/Df471nrjNWL/" target="_blank" rel="noopener nofollow">Karaoke</a></div>
-          <div class="dove"><a href="/locale/movida-the-club-chiuduno/">Movida The Club, Chiuduno</a> <span class="zona">Bassa</span> <span class="verso">fonte ↗</span></div>
+          <div class="dove"><a href="/locale/movida-the-club-chiuduno/">Movida The Club, Chiuduno</a> <span class="zona" data-z="Bassa">Bassa</span> <span class="verso">fonte ↗</span></div>
           <div class="kw"><span>karaoke</span></div>
         </div>
         <div class="prezzo">gratis</div>
@@ -143,7 +156,7 @@
         <div class="ora">17:00</div>
         <div class="corpo">
           <div class="nome"><i>🎭</i><a class="vai" href="https://www.eventi.bergamo.it/evento/%f0%9f%8e%aa-osvaldo-poli-spettacolo-choruslife-bergamo-citta-biglietti-https-tidd-ly-4vkroxl/" target="_blank" rel="noopener nofollow">Osvaldo Poli</a></div>
-          <div class="dove"><a href="/locale/choruslife-arena-bergamo/">ChorusLife, Bergamo</a> <span class="zona">Centro</span> <span class="verso">fonte ↗</span></div>
+          <div class="dove"><a href="/locale/choruslife-arena-bergamo/">ChorusLife, Bergamo</a> <span class="zona" data-z="Centro">Centro</span> <span class="verso">fonte ↗</span></div>
           <div class="kw"><span>spettacoli</span></div>
         </div>
         <div class="prezzo pay">da 36€</div>
@@ -151,14 +164,14 @@
         <div class="ora">17:00</div>
         <div class="corpo">
           <div class="nome"><i>🎸</i><a class="vai" href="https://www.eventi.bergamo.it/evento/%f0%9f%8e%b8-rataplam-in-concerto-palazzo-visconti-brignano-gera-dadda/" target="_blank" rel="noopener nofollow">Rataplam in concerto</a></div>
-          <div class="dove">Palazzo Visconti, Brignano Gera d'Adda <span class="zona">Bassa</span> <span class="verso">fonte ↗</span></div>
+          <div class="dove">Palazzo Visconti, Brignano Gera d'Adda <span class="zona" data-z="Bassa">Bassa</span> <span class="verso">fonte ↗</span></div>
         </div>
         <div class="prezzo nd">n.d.</div>
       </li><li data-cat="live">
         <div class="ora">18:00</div>
         <div class="corpo">
           <div class="nome"><i>🎸</i><a class="vai" href="https://www.eventi.bergamo.it/evento/%f0%9f%8e%b8-jueves-tarde-guitar-sextet-in-concerto-druso-ranica-2/" target="_blank" rel="noopener nofollow">Jueves Tarde Guitar Sextet in concerto</a></div>
-          <div class="dove"><a href="/locale/druso-ranica/">Druso, Ranica</a> <span class="zona">Valli</span> <span class="verso">fonte ↗</span></div>
+          <div class="dove"><a href="/locale/druso-ranica/">Druso, Ranica</a> <span class="zona" data-z="Valli">Valli</span> <span class="verso">fonte ↗</span></div>
           <div class="kw"><span>chitarra</span></div>
         </div>
         <div class="prezzo nd">n.d.</div>
@@ -166,7 +179,7 @@
         <div class="ora">18:00</div>
         <div class="corpo">
           <div class="nome"><i>🎧</i><a class="vai" href="https://www.eventi.bergamo.it/evento/%f0%9f%95%ba-musica-con-dj-groovino-chillino-ninfea-sorisole/" target="_blank" rel="noopener nofollow">Musica con Dj Groovino Chillino</a></div>
-          <div class="dove"><a href="/locale/ninfea-social-club-sorisole/">Ninfea, Sorisole</a> <span class="zona">Centro</span> <span class="verso">fonte ↗</span></div>
+          <div class="dove"><a href="/locale/ninfea-social-club-sorisole/">Ninfea, Sorisole</a> <span class="zona" data-z="Centro">Centro</span> <span class="verso">fonte ↗</span></div>
           <div class="kw"><span>chill</span></div>
         </div>
         <div class="prezzo nd">n.d.</div>
@@ -174,35 +187,35 @@
         <div class="ora">18:00</div>
         <div class="corpo">
           <div class="nome"><i>✨</i><a class="vai" href="https://www.instagram.com/p/Df471nrjNWL/" target="_blank" rel="noopener nofollow">Naïf</a></div>
-          <div class="dove">Bar Pavone, Calcio <span class="zona">Bassa</span> <span class="verso">fonte ↗</span></div>
+          <div class="dove">Bar Pavone, Calcio <span class="zona" data-z="Bassa">Bassa</span> <span class="verso">fonte ↗</span></div>
         </div>
         <div class="prezzo">gratis</div>
       </li><li data-cat="dj">
         <div class="ora">18:00</div>
         <div class="corpo">
           <div class="nome"><i>🎧</i><a class="vai" href="https://www.instagram.com/p/Df7PbzniIgz/" target="_blank" rel="noopener nofollow">Pitch</a></div>
-          <div class="dove"><a href="/locale/into-the-woods-torre-boldone/">Into the Woods, Torre Boldone</a> <span class="zona">Centro</span> <span class="verso">fonte ↗</span></div>
+          <div class="dove"><a href="/locale/into-the-woods-torre-boldone/">Into the Woods, Torre Boldone</a> <span class="zona" data-z="Centro">Centro</span> <span class="verso">fonte ↗</span></div>
         </div>
         <div class="prezzo pay">17€</div>
       </li><li data-cat="altro">
         <div class="ora">18:30</div>
         <div class="corpo">
           <div class="nome"><i>✨</i><a class="vai" href="https://www.instagram.com/p/Df7PbzniIgz/" target="_blank" rel="noopener nofollow">L'Apéritif by Earth</a></div>
-          <div class="dove"><a href="/locale/cafeteria-treviolo/">Cafeteria, Treviolo</a> <span class="zona">Centro</span> <span class="verso">fonte ↗</span></div>
+          <div class="dove"><a href="/locale/cafeteria-treviolo/">Cafeteria, Treviolo</a> <span class="zona" data-z="Centro">Centro</span> <span class="verso">fonte ↗</span></div>
         </div>
         <div class="prezzo pay">5€</div>
       </li><li data-cat="altro">
         <div class="ora">20:00</div>
         <div class="corpo">
           <div class="nome"><i>✨</i><a class="vai" href="https://www.instagram.com/p/DfnSmhcG_9i/" target="_blank" rel="noopener nofollow">All That Swing</a></div>
-          <div class="dove"><a href="/locale/nxt-station-bergamo/">Nxt, Bergamo</a> <span class="zona">Centro</span> <span class="verso">fonte ↗</span></div>
+          <div class="dove"><a href="/locale/nxt-station-bergamo/">Nxt, Bergamo</a> <span class="zona" data-z="Centro">Centro</span> <span class="verso">fonte ↗</span></div>
         </div>
         <div class="prezzo">gratis</div>
       </li><li data-cat="cena">
         <div class="ora">20:00</div>
         <div class="corpo">
           <div class="nome"><i>🍷</i><a class="vai" href="https://www.instagram.com/p/Df471nrjNWL/" target="_blank" rel="noopener nofollow">Cena Cantata</a></div>
-          <div class="dove"><a href="/locale/into-the-woods-torre-boldone/">Into the Woods, Torre Boldone</a> <span class="zona">Centro</span> <span class="verso">fonte ↗</span></div>
+          <div class="dove"><a href="/locale/into-the-woods-torre-boldone/">Into the Woods, Torre Boldone</a> <span class="zona" data-z="Centro">Centro</span> <span class="verso">fonte ↗</span></div>
           <div class="kw"><span>cena cantata</span></div>
         </div>
         <div class="prezzo">gratis</div>
@@ -210,7 +223,7 @@
         <div class="ora">20:45</div>
         <div class="corpo">
           <div class="nome"><i>🥾</i><a class="vai" href="https://www.bergamonews.it/evento/serie-a-allo-stadio-di-bergamo-si-gioca-atalanta-inter-2/" target="_blank" rel="noopener nofollow">Atalanta-Inter</a></div>
-          <div class="dove">Stadio di Bergamo, Bergamo <span class="zona">Centro</span> <span class="verso">fonte ↗</span></div>
+          <div class="dove">Stadio di Bergamo, Bergamo <span class="zona" data-z="Centro">Centro</span> <span class="verso">fonte ↗</span></div>
           <div class="kw"><span>calcio</span><span>serie a</span></div>
         </div>
         <div class="prezzo nd">n.d.</div>
@@ -218,21 +231,21 @@
         <div class="ora">21:00</div>
         <div class="corpo">
           <div class="nome"><i>🎸</i><a class="vai" href="https://www.eventi.bergamo.it/evento/%f0%9f%8e%b8-la-malaleche-in-concerto-ninfea-sorisole/" target="_blank" rel="noopener nofollow">La Malaleche in concerto</a></div>
-          <div class="dove"><a href="/locale/ninfea-social-club-sorisole/">Ninfea, Sorisole</a> <span class="zona">Centro</span> <span class="verso">fonte ↗</span></div>
+          <div class="dove"><a href="/locale/ninfea-social-club-sorisole/">Ninfea, Sorisole</a> <span class="zona" data-z="Centro">Centro</span> <span class="verso">fonte ↗</span></div>
         </div>
         <div class="prezzo nd">n.d.</div>
       </li><li data-cat="live">
         <div class="ora">21:00</div>
         <div class="corpo">
           <div class="nome"><i>🎸</i><a class="vai" href="https://www.eventi.bergamo.it/evento/%f0%9f%8e%b8-sprait-in-concerto-revel-treviglio/" target="_blank" rel="noopener nofollow">Sprait in concerto</a></div>
-          <div class="dove"><a href="/locale/revel-treviglio/">Revel, Treviglio</a> <span class="zona">Bassa</span> <span class="verso">fonte ↗</span></div>
+          <div class="dove"><a href="/locale/revel-treviglio/">Revel, Treviglio</a> <span class="zona" data-z="Bassa">Bassa</span> <span class="verso">fonte ↗</span></div>
         </div>
         <div class="prezzo nd">n.d.</div>
       </li><li data-cat="danza">
         <div class="ora">21:30</div>
         <div class="corpo">
           <div class="nome"><i>💃</i><a class="vai" href="https://www.eventi.bergamo.it/evento/%f0%9f%95%ba-latinoamericano-con-dj-steve-romei-e-baila-conmigo-batik-bar-orio-al-serio-5/" target="_blank" rel="noopener nofollow">LatinoAmericano con Dj Steve Romei</a></div>
-          <div class="dove"><a href="/locale/batik-orio-al-serio/">Batik Bar, Orio al Serio</a> <span class="zona">Centro</span> <span class="verso">fonte ↗</span></div>
+          <div class="dove"><a href="/locale/batik-orio-al-serio/">Batik Bar, Orio al Serio</a> <span class="zona" data-z="Centro">Centro</span> <span class="verso">fonte ↗</span></div>
           <div class="kw"><span>latinoamericano</span></div>
         </div>
         <div class="prezzo nd">n.d.</div>
@@ -240,7 +253,7 @@
         <div class="ora">—</div>
         <div class="corpo">
           <div class="nome"><i>🍹</i><a class="vai" href="https://www.instagram.com/p/Df471nrjNWL/" target="_blank" rel="noopener nofollow">Il Cervellone</a></div>
-          <div class="dove"><a href="/locale/officina-del-luppolo-dalmine/">Officina del Luppolo, Dalmine</a> <span class="zona">Bassa</span> <span class="verso">fonte ↗</span></div>
+          <div class="dove"><a href="/locale/officina-del-luppolo-dalmine/">Officina del Luppolo, Dalmine</a> <span class="zona" data-z="Bassa">Bassa</span> <span class="verso">fonte ↗</span></div>
         </div>
         <div class="prezzo">gratis</div>
       </li></ul>
@@ -250,11 +263,12 @@
     <footer class="piede">
     <div class="occhiello"><span>Scrivici</span></div>
     <div class="contatti"><a href="https://instagram.com/eventibergamo" rel="noopener">@eventibergamo</a></div>
-    <div class="trame"><a href="/oggi/">Oggi</a><a href="/weekend/">Weekend</a><a href="/santa-lucia-bergamo/">Santa Lucia</a><a href="/mercatini-di-natale-bergamo/">Mercatini di Natale</a><a href="/capodanno-bergamo/">Capodanno</a><a href="/2026/12/">Dicembre 2026</a><a href="/cinema/">Cinema</a><a href="/discoteche/">Discoteche</a><a href="/zona/centro/">Centro</a><a href="/zona/valli/">Valli</a><a href="/zona/bassa/">Bassa</a><a href="/zona/isola/">Isola</a><a href="/categoria/dj/">Dj set / party</a><a href="/categoria/live/">Concerti e live</a><a href="/categoria/incontro/">Incontri e libri</a><a href="/categoria/sagra/">Sagre e feste</a><a href="/categoria/altro/">Altro</a><a href="/categoria/teatro/">Teatro e spettacoli</a><a href="/categoria/mercatino/">Mercatini</a><a href="/categoria/cinema/">Cinema e proiezioni</a><a href="/categoria/visita/">Visite guidate</a><a href="/categoria/famiglia/">Con i bambini</a><a href="/categoria/aperitivo/">Aperitivi e serate</a><a href="/categoria/cena/">Cene e degustazioni</a><a href="/categoria/danza/">Danza</a><a href="/categoria/laboratorio/">Laboratori</a><a href="/categoria/sport/">Sport e outdoor</a><a href="/categoria/mostra/">Mostre e arte</a><a href="/categoria/torneo/">Giochi e tornei</a><a href="/archivio/">Archivio</a></div>
     <p class="minuto">
       Dove c'è scritto <strong>n.d.</strong> il prezzo non è pubblicato dalle fonti: chiedi all'ingresso.
-      Gli orari possono cambiare — verifica sempre sul canale dell'organizzatore.<br>
-      <a href="/">Home</a> · <a href="/archivio/">Archivio</a> · <a href="/privacy/">Privacy e cookie</a> · Bergamo, città e provincia.</p>
+      Gli orari possono cambiare — verifica sempre sul canale dell'organizzatore.</p>
+    <p class="minuto"><a href="/">Home</a> · <a href="/cinema/">Cinema</a> · <a href="/archivio/">Archivio</a> · <a href="/privacy/">Privacy e cookie</a></p>
+    <p class="minuto piede-link"><a href="/stasera/">Stasera</a> · <a href="/gratis/">Gratis</a> · <a href="/concerti/">Concerti</a> · <a href="/bambini/">Con i bambini</a> · <a href="/aperitivi/">Aperitivi</a> · <a href="/serate-fisse/">Serate fisse</a> · <a href="/locandine/">Locandine</a> · <a href="/artisti/">Dj e artisti</a> · <a href="/calendari/">Calendari</a> · <a href="/numeri/">Bergamo in numeri</a> · <a href="/per-i-locali/">Per i locali</a></p>
+    <p class="minuto aspetto">Aspetto: <button type="button" class="link" data-aspetto="g" aria-pressed="false">Testo più grande</button> · <button type="button" class="link" data-aspetto="c" aria-pressed="false">Alto contrasto</button></p>
   </footer>
   </main>
 <script type="application/ld+json">{"@context":"https://schema.org","@type":"ItemList","name":"Eventi a Bergamo — domenica 22 novembre 2026","itemListElement":[{"@type":"ListItem","position":1,"item":{"@type":"Event","name":"Mercatino Villaggio di Natale","startDate":"2026-11-22T09:30:00+01:00","eventStatus":"https://schema.org/EventScheduled","eventAttendanceMode":"https://schema.org/OfflineEventAttendanceMode","location":{"@type":"Place","name":"Piazzale Alpini","address":{"@type":"PostalAddress","addressRegion":"BG","addressCountry":"IT","addressLocality":"Bergamo"}},"url":"https://eventibergamo.it/2026/11/22-domenica/","keywords":"natale, casette"}},{"@type":"ListItem","position":2,"item":{"@type":"Event","name":"A colazione con Gaetano","startDate":"2026-11-22T10:00:00+01:00","eventStatus":"https://schema.org/EventScheduled","eventAttendanceMode":"https://schema.org/OfflineEventAttendanceMode","location":{"@type":"Place","name":"Teatro Donizetti","address":{"@type":"PostalAddress","addressRegion":"BG","addressCountry":"IT","addressLocality":"Bergamo"}},"url":"https://eventibergamo.it/2026/11/22-domenica/","offers":{"@type":"Offer","priceCurrency":"EUR","availability":"https://schema.org/InStock","url":"https://www.ecodibergamo.it/eventi/eppen/dettaglio/visite_guidate/bergamo/a-colazione-con-gaetano-musica-latte-e-fantasia_306383/","price":"12.0"},"keywords":"famiglie, musica"}},{"@type":"ListItem","position":3,"item":{"@type":"Event","name":"Mercatino di Natale a Castione della Presolana","startDate":"2026-11-22T10:00:00+01:00","eventStatus":"https://schema.org/EventScheduled","eventAttendanceMode":"https://schema.org/OfflineEventAttendanceMode","location":{"@type":"Place","name":"Piazza Dorga","address":{"@type":"PostalAddress","addressRegion":"BG","addressCountry":"IT","addressLocality":"Castione della Presolana"}},"url":"https://eventibergamo.it/2026/11/22-domenica/","keywords":"natale"}},{"@type":"ListItem","position":4,"item":{"@type":"Event","name":"Mercatino di Natale a Clusone","startDate":"2026-11-22T10:00:00+01:00","eventStatus":"https://schema.org/EventScheduled","eventAttendanceMode":"https://schema.org/OfflineEventAttendanceMode","location":{"@type":"Place","name":"Centro paese","address":{"@type":"PostalAddress","addressRegion":"BG","addressCountry":"IT","addressLocality":"Clusone"}},"url":"https://eventibergamo.it/2026/11/22-domenica/","keywords":"natale"}},{"@type":"ListItem","position":5,"item":{"@type":"Event","name":"Vintage Pitstop","startDate":"2026-11-22T10:00:00+01:00","eventStatus":"https://schema.org/EventScheduled","eventAttendanceMode":"https://schema.org/OfflineEventAttendanceMode","location":{"@type":"Place","name":"ChorusLife","address":{"@type":"PostalAddress","addressRegion":"BG","addressCountry":"IT","addressLocality":"Bergamo"}},"url":"https://eventibergamo.it/2026/11/22-domenica/","keywords":"vintage"}},{"@type":"ListItem","position":6,"item":{"@type":"Event","name":"Domenichissima","startDate":"2026-11-22T11:00:00+01:00","eventStatus":"https://schema.org/EventScheduled","eventAttendanceMode":"https://schema.org/OfflineEventAttendanceMode","location":{"@type":"Place","name":"Bombonera Social Pub","address":{"@type":"PostalAddress","addressRegion":"BG","addressCountry":"IT","addressLocality":"Bergamo"}},"url":"https://eventibergamo.it/2026/11/22-domenica/","keywords":"dj set"}},{"@type":"ListItem","position":7,"item":{"@type":"Event","name":"The Donizetti Brunch","startDate":"2026-11-22T11:00:00+01:00","eventStatus":"https://schema.org/EventScheduled","eventAttendanceMode":"https://schema.org/OfflineEventAttendanceMode","location":{"@type":"Place","name":"Teatro Donizetti","address":{"@type":"PostalAddress","addressRegion":"BG","addressCountry":"IT","addressLocality":"Bergamo"}},"url":"https://eventibergamo.it/2026/11/22-domenica/","offers":{"@type":"Offer","priceCurrency":"EUR","availability":"https://schema.org/InStock","url":"https://www.ecodibergamo.it/eventi/eppen/dettaglio/spettacoli/bergamo/the-donizetti-brunch_306388/","price":"28.0"},"keywords":"brunch, musica"}},{"@type":"ListItem","position":8,"item":{"@type":"Event","name":"Liscio con Orchestra Flu Band","startDate":"2026-11-22T15:00:00+01:00","eventStatus":"https://schema.org/EventScheduled","eventAttendanceMode":"https://schema.org/OfflineEventAttendanceMode","location":{"@type":"Place","name":"Discoteca Decibel","address":{"@type":"PostalAddress","addressRegion":"BG","addressCountry":"IT","addressLocality":"Chignolo d'Isola"}},"url":"https://eventibergamo.it/2026/11/22-domenica/","keywords":"liscio, orchestra dal vivo"}},{"@type":"ListItem","position":9,"item":{"@type":"Event","name":"Liscio con Orchestra I Marea","startDate":"2026-11-22T15:00:00+01:00","eventStatus":"https://schema.org/EventScheduled","eventAttendanceMode":"https://schema.org/OfflineEventAttendanceMode","location":{"@type":"Place","name":"Amadeus","address":{"@type":"PostalAddress","addressRegion":"BG","addressCountry":"IT","addressLocality":"Urgnano"}},"url":"https://eventibergamo.it/2026/11/22-domenica/","keywords":"liscio, orchestra dal vivo"}},{"@type":"ListItem","position":10,"item":{"@type":"Event","name":"Alahor in Granata","startDate":"2026-11-22T15:30:00+01:00","eventStatus":"https://schema.org/EventScheduled","eventAttendanceMode":"https://schema.org/OfflineEventAttendanceMode","location":{"@type":"Place","name":"Teatro Sociale","address":{"@type":"PostalAddress","addressRegion":"BG","addressCountry":"IT","addressLocality":"Bergamo"}},"url":"https://eventibergamo.it/2026/11/22-domenica/","offers":{"@type":"Offer","priceCurrency":"EUR","availability":"https://schema.org/InStock","url":"https://www.eventi.bergamo.it/evento/%f0%9f%8e%aa-alahor-in-granata-opera-teatro-sociale-bergamo-cittabiglietti-https-tidd-ly-3ozlhte/","priceSpecification":{"@type":"PriceSpecification","minPrice":65.0,"priceCurrency":"EUR"}},"keywords":"opera"}},{"@type":"ListItem","position":11,"item":{"@type":"Event","name":"Kizomba con Dj Michele","startDate":"2026-11-22T16:15:00+01:00","eventStatus":"https://schema.org/EventScheduled","eventAttendanceMode":"https://schema.org/OfflineEventAttendanceMode","location":{"@type":"Place","name":"Dieci10","address":{"@type":"PostalAddress","addressRegion":"BG","addressCountry":"IT","addressLocality":"Grassobbio"}},"url":"https://eventibergamo.it/2026/11/22-domenica/","keywords":"kizomba"}},{"@type":"ListItem","position":12,"item":{"@type":"Event","name":"Karaoke","startDate":"2026-11-22T17:00:00+01:00","eventStatus":"https://schema.org/EventScheduled","eventAttendanceMode":"https://schema.org/OfflineEventAttendanceMode","location":{"@type":"Place","name":"Movida The Club","address":{"@type":"PostalAddress","addressRegion":"BG","addressCountry":"IT","addressLocality":"Chiuduno"}},"url":"https://eventibergamo.it/2026/11/22-domenica/","offers":{"@type":"Offer","priceCurrency":"EUR","availability":"https://schema.org/InStock","price":"0"},"keywords":"karaoke"}},{"@type":"ListItem","position":13,"item":{"@type":"Event","name":"Osvaldo Poli","startDate":"2026-11-22T17:00:00+01:00","eventStatus":"https://schema.org/EventScheduled","eventAttendanceMode":"https://schema.org/OfflineEventAttendanceMode","location":{"@type":"Place","name":"ChorusLife","address":{"@type":"PostalAddress","addressRegion":"BG","addressCountry":"IT","addressLocality":"Bergamo"}},"url":"https://eventibergamo.it/2026/11/22-domenica/","offers":{"@type":"Offer","priceCurrency":"EUR","availability":"https://schema.org/InStock","url":"https://www.eventi.bergamo.it/evento/%f0%9f%8e%aa-osvaldo-poli-spettacolo-choruslife-bergamo-citta-biglietti-https-tidd-ly-4vkroxl/","priceSpecification":{"@type":"PriceSpecification","minPrice":36,"priceCurrency":"EUR"}},"keywords":"spettacoli"}},{"@type":"ListItem","position":14,"item":{"@type":"Event","name":"Rataplam in concerto","startDate":"2026-11-22T17:00:00+01:00","eventStatus":"https://schema.org/EventScheduled","eventAttendanceMode":"https://schema.org/OfflineEventAttendanceMode","location":{"@type":"Place","name":"Palazzo Visconti","address":{"@type":"PostalAddress","addressRegion":"BG","addressCountry":"IT","addressLocality":"Brignano Gera d'Adda"}},"url":"https://eventibergamo.it/2026/11/22-domenica/"}},{"@type":"ListItem","position":15,"item":{"@type":"Event","name":"Jueves Tarde Guitar Sextet in concerto","startDate":"2026-11-22T18:00:00+01:00","eventStatus":"https://schema.org/EventScheduled","eventAttendanceMode":"https://schema.org/OfflineEventAttendanceMode","location":{"@type":"Place","name":"Druso","address":{"@type":"PostalAddress","addressRegion":"BG","addressCountry":"IT","addressLocality":"Ranica"}},"url":"https://eventibergamo.it/2026/11/22-domenica/","keywords":"chitarra"}},{"@type":"ListItem","position":16,"item":{"@type":"Event","name":"Musica con Dj Groovino Chillino","startDate":"2026-11-22T18:00:00+01:00","eventStatus":"https://schema.org/EventScheduled","eventAttendanceMode":"https://schema.org/OfflineEventAttendanceMode","location":{"@type":"Place","name":"Ninfea","address":{"@type":"PostalAddress","addressRegion":"BG","addressCountry":"IT","addressLocality":"Sorisole"}},"url":"https://eventibergamo.it/2026/11/22-domenica/","keywords":"chill"}},{"@type":"ListItem","position":17,"item":{"@type":"Event","name":"Naïf","startDate":"2026-11-22T18:00:00+01:00","eventStatus":"https://schema.org/EventScheduled","eventAttendanceMode":"https://schema.org/OfflineEventAttendanceMode","location":{"@type":"Place","name":"Bar Pavone","address":{"@type":"PostalAddress","addressRegion":"BG","addressCountry":"IT","addressLocality":"Calcio"}},"url":"https://eventibergamo.it/2026/11/22-domenica/","offers":{"@type":"Offer","priceCurrency":"EUR","availability":"https://schema.org/InStock","price":"0"}}},{"@type":"ListItem","position":18,"item":{"@type":"Event","name":"Pitch","startDate":"2026-11-22T18:00:00+01:00","eventStatus":"https://schema.org/EventScheduled","eventAttendanceMode":"https://schema.org/OfflineEventAttendanceMode","location":{"@type":"Place","name":"Into the Woods","address":{"@type":"PostalAddress","addressRegion":"BG","addressCountry":"IT","addressLocality":"Torre Boldone"}},"url":"https://eventibergamo.it/2026/11/22-domenica/","offers":{"@type":"Offer","priceCurrency":"EUR","availability":"https://schema.org/InStock","price":"17"}}},{"@type":"ListItem","position":19,"item":{"@type":"Event","name":"L'Apéritif by Earth","startDate":"2026-11-22T18:30:00+01:00","eventStatus":"https://schema.org/EventScheduled","eventAttendanceMode":"https://schema.org/OfflineEventAttendanceMode","location":{"@type":"Place","name":"Cafeteria","address":{"@type":"PostalAddress","addressRegion":"BG","addressCountry":"IT","addressLocality":"Treviolo"}},"url":"https://eventibergamo.it/2026/11/22-domenica/","offers":{"@type":"Offer","priceCurrency":"EUR","availability":"https://schema.org/InStock","price":"5"}}},{"@type":"ListItem","position":20,"item":{"@type":"Event","name":"All That Swing","startDate":"2026-11-22T20:00:00+01:00","eventStatus":"https://schema.org/EventScheduled","eventAttendanceMode":"https://schema.org/OfflineEventAttendanceMode","location":{"@type":"Place","name":"Nxt","address":{"@type":"PostalAddress","addressRegion":"BG","addressCountry":"IT","addressLocality":"Bergamo"}},"url":"https://eventibergamo.it/2026/11/22-domenica/","offers":{"@type":"Offer","priceCurrency":"EUR","availability":"https://schema.org/InStock","url":"https://www.instagram.com/p/DfnSmhcG_9i/","price":"0"}}},{"@type":"ListItem","position":21,"item":{"@type":"Event","name":"Cena Cantata","startDate":"2026-11-22T20:00:00+01:00","eventStatus":"https://schema.org/EventScheduled","eventAttendanceMode":"https://schema.org/OfflineEventAttendanceMode","location":{"@type":"Place","name":"Into the Woods","address":{"@type":"PostalAddress","addressRegion":"BG","addressCountry":"IT","addressLocality":"Torre Boldone"}},"url":"https://eventibergamo.it/2026/11/22-domenica/","offers":{"@type":"Offer","priceCurrency":"EUR","availability":"https://schema.org/InStock","price":"0"},"keywords":"cena cantata"}},{"@type":"ListItem","position":22,"item":{"@type":"Event","name":"Atalanta-Inter","startDate":"2026-11-22T20:45:00+01:00","eventStatus":"https://schema.org/EventScheduled","eventAttendanceMode":"https://schema.org/OfflineEventAttendanceMode","location":{"@type":"Place","name":"Stadio di Bergamo","address":{"@type":"PostalAddress","addressRegion":"BG","addressCountry":"IT","addressLocality":"Bergamo"}},"url":"https://eventibergamo.it/2026/11/22-domenica/","keywords":"calcio, serie a"}},{"@type":"ListItem","position":23,"item":{"@type":"Event","name":"La Malaleche in concerto","startDate":"2026-11-22T21:00:00+01:00","eventStatus":"https://schema.org/EventScheduled","eventAttendanceMode":"https://schema.org/OfflineEventAttendanceMode","location":{"@type":"Place","name":"Ninfea","address":{"@type":"PostalAddress","addressRegion":"BG","addressCountry":"IT","addressLocality":"Sorisole"}},"url":"https://eventibergamo.it/2026/11/22-domenica/"}},{"@type":"ListItem","position":24,"item":{"@type":"Event","name":"Sprait in concerto","startDate":"2026-11-22T21:00:00+01:00","eventStatus":"https://schema.org/EventScheduled","eventAttendanceMode":"https://schema.org/OfflineEventAttendanceMode","location":{"@type":"Place","name":"Revel","address":{"@type":"PostalAddress","addressRegion":"BG","addressCountry":"IT","addressLocality":"Treviglio"}},"url":"https://eventibergamo.it/2026/11/22-domenica/"}},{"@type":"ListItem","position":25,"item":{"@type":"Event","name":"LatinoAmericano con Dj Steve Romei","startDate":"2026-11-22T21:30:00+01:00","eventStatus":"https://schema.org/EventScheduled","eventAttendanceMode":"https://schema.org/OfflineEventAttendanceMode","location":{"@type":"Place","name":"Batik Bar","address":{"@type":"PostalAddress","addressRegion":"BG","addressCountry":"IT","addressLocality":"Orio al Serio"}},"url":"https://eventibergamo.it/2026/11/22-domenica/","keywords":"latinoamericano"}},{"@type":"ListItem","position":26,"item":{"@type":"Event","name":"Il Cervellone","startDate":"2026-11-22","eventStatus":"https://schema.org/EventScheduled","eventAttendanceMode":"https://schema.org/OfflineEventAttendanceMode","location":{"@type":"Place","name":"Officina del Luppolo","address":{"@type":"PostalAddress","addressRegion":"BG","addressCountry":"IT","addressLocality":"Dalmine"}},"url":"https://eventibergamo.it/2026/11/22-domenica/","offers":{"@type":"Offer","priceCurrency":"EUR","availability":"https://schema.org/InStock","price":"0"}}}]}</script>
@@ -267,7 +281,7 @@ if(v)v.hidden=false;
 if(o===q){var h=document.querySelector(".giorno.corrente");if(h)h.classList.add("oggi");}
 })();
 </script>
-<script src="/app.js?v=a74e2bb2a4"></script>
+<script src="/app.js?v=f527339a58"></script>
 <script>(function(){var r=new URLSearchParams(location.search).get("ref");if(r&&/^[a-z0-9-]{1,30}$/i.test(r))window.goatcounter={referrer:r};})();</script><script data-goatcounter="https://eventibergamo.goatcounter.com/count" async src="/conta.js"></script>
 </body>
 </html>

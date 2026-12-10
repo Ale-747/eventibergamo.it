@@ -27,23 +27,35 @@
 <meta name="theme-color" content="#1F1D1B" media="(prefers-color-scheme: dark)">
 <meta name="theme-color" content="#EFE6D6" media="(prefers-color-scheme: light)">
 <link rel="preload" href="/font/archivo-latin-400-normal.woff2" as="font" type="font/woff2" crossorigin>
-<link rel="stylesheet" href="/stile.css?v=f7afceaa23">
+<link rel="stylesheet" href="/stile.css?v=bb45da4b40">
+<script>/* Aspetto: testo più grande e alto contrasto, scelti dal piede (localStorage eb_aspetto, vedi /privacy/) */
+(function(){var h=document.documentElement,K="eb_aspetto",C={g:"testo-grande",c:"contrasto"};h.classList.add("js");
+function leggi(){try{return JSON.parse(localStorage.getItem(K)||"{}")}catch(e){return {}}}
+var a=leggi();for(var k in C)if(a[k])h.classList.add(C[k]);
+function segna(){document.querySelectorAll("[data-aspetto]").forEach(function(b){b.setAttribute("aria-pressed",h.classList.contains(C[b.dataset.aspetto]))})}
+document.addEventListener("DOMContentLoaded",segna);window.ebSegnaAspetto=segna;
+document.addEventListener("click",function(e){var b=e.target.closest&&e.target.closest("[data-aspetto]");if(!b)return;
+var k=b.dataset.aspetto,on=!h.classList.contains(C[k]);h.classList.toggle(C[k],on);var a=leggi();if(on)a[k]=1;else delete a[k];
+try{if(Object.keys(a).length)localStorage.setItem(K,JSON.stringify(a));else localStorage.removeItem(K)}catch(x){}segna();});})();</script>
+<link rel="alternate" hreflang="it" href="https://eventibergamo.it/locale/ritrovo-brasil-ponte-san-pietro/">
+<link rel="alternate" hreflang="en" href="https://eventibergamo.it/en/locale/ritrovo-brasil-ponte-san-pietro/">
+<link rel="alternate" hreflang="x-default" href="https://eventibergamo.it/locale/ritrovo-brasil-ponte-san-pietro/">
 </head>
 <body>
   <main class="guscio" id="app">
     <header>
-      <div class="marchio"><a href="/"><span class="punto"></span><b>Eventibergamo</b></a></div>
+      <div class="marchio"><a href="/"><span class="punto"></span><b>Eventibergamo</b></a><nav class="lingua" aria-label="Lingua / Language"><a class="lingua-alt sel" href="/locale/ritrovo-brasil-ponte-san-pietro/" hreflang="it" lang="it" aria-current="true">IT</a><a class="lingua-alt" href="/en/locale/ritrovo-brasil-ponte-san-pietro/" hreflang="en" lang="en">EN</a></nav></div>
       <div class="occhiello"><span>Locale</span></div>
       <h1>Ritrovo Brasil<em>Ponte San Pietro</em></h1>
       <div class="pillola">2 in arrivo · 9 in tutto</div>
       <p class="sommario">Ritrovo Brasil, Ponte San Pietro: le prossime serate e gli eventi, con orario e prezzo dove le fonti lo dicono. Soprattutto dj set / party e danza. Sotto, quello che c'è già stato.</p>
     </header>
-    
+    <nav class="tabs" aria-label="Calendario"><a class="tab cal-abbona" href="/calendari/#locale-ritrovo-brasil-ponte-san-pietro">Ricevi queste date nel calendario del telefono →</a></nav>
     <section class="giorno" id="arrivo"><h2>In arrivo</h2><ul class="lista"><li data-cat="dj" class="primo">
         <div class="ora">23:00</div>
         <div class="corpo">
           <div class="nome"><i>🎧</i><a class="vai" href="/evento/2026-12-11-sempre-latino-al-ritrovo-brasil-di-ponte-san-pietro/">Friday Latin Party</a></div>
-          <div class="dove"><a href="/2026/12/11-venerdi/">venerdì 11 dicembre 2026</a> · <a href="/locale/ritrovo-brasil-ponte-san-pietro/">Ritrovo Brasil, Ponte San Pietro</a> <span class="zona">Isola</span> </div>
+          <div class="dove"><a href="/2026/12/11-venerdi/">venerdì 11 dicembre 2026</a> · <a href="/locale/ritrovo-brasil-ponte-san-pietro/">Ritrovo Brasil, Ponte San Pietro</a> <span class="zona" data-z="Isola">Isola</span> </div>
           <div class="kw"><span>latino</span><span>reggaeton</span></div>
         </div>
         <div class="prezzo nd">n.d.</div>
@@ -51,7 +63,7 @@
         <div class="ora">23:00</div>
         <div class="corpo">
           <div class="nome"><i>🎧</i><a class="vai" href="/evento/2026-12-12-sabado-latino/">Sabado Latino</a></div>
-          <div class="dove"><a href="/2026/12/12-sabato/">sabato 12 dicembre 2026</a> · <a href="/locale/ritrovo-brasil-ponte-san-pietro/">Ritrovo Brasil, Ponte San Pietro</a> <span class="zona">Isola</span> </div>
+          <div class="dove"><a href="/2026/12/12-sabato/">sabato 12 dicembre 2026</a> · <a href="/locale/ritrovo-brasil-ponte-san-pietro/">Ritrovo Brasil, Ponte San Pietro</a> <span class="zona" data-z="Isola">Isola</span> </div>
           <div class="kw"><span>latino</span><span>salsa</span><span>bachata</span></div>
         </div>
         <div class="prezzo">gratis</div>
@@ -60,7 +72,7 @@
         <div class="ora">23:00</div>
         <div class="corpo">
           <div class="nome"><i>🎧</i><a class="vai" href="https://www.eventi.bergamo.it/evento/%f0%9f%95%ba-latinoamericano-dj-ricky-e-max-ritrovo-brasil-ponte-san-pietro-11/" target="_blank" rel="noopener nofollow">LatinoAmericano Dj Ricky e Max</a></div>
-          <div class="dove"><a href="/2026/12/05-sabato/">sabato 5 dicembre 2026</a> · <a href="/locale/ritrovo-brasil-ponte-san-pietro/">Ritrovo Brasil, Ponte San Pietro</a> <span class="zona">Isola</span> <span class="verso">fonte ↗</span></div>
+          <div class="dove"><a href="/2026/12/05-sabato/">sabato 5 dicembre 2026</a> · <a href="/locale/ritrovo-brasil-ponte-san-pietro/">Ritrovo Brasil, Ponte San Pietro</a> <span class="zona" data-z="Isola">Isola</span> <span class="verso">fonte ↗</span></div>
           <div class="kw"><span>latino</span></div>
         </div>
         <div class="prezzo nd">n.d.</div>
@@ -68,7 +80,7 @@
         <div class="ora">23:00</div>
         <div class="corpo">
           <div class="nome"><i>🎧</i><a class="vai" href="https://www.eventi.bergamo.it/evento/%f0%9f%95%ba-latinoamericano-dj-mundial-ritrovo-brasil-ponte-san-pietro-26/" target="_blank" rel="noopener nofollow">LatinoAmericano Dj Mundial</a></div>
-          <div class="dove"><a href="/2026/12/04-venerdi/">venerdì 4 dicembre 2026</a> · <a href="/locale/ritrovo-brasil-ponte-san-pietro/">Ritrovo Brasil, Ponte San Pietro</a> <span class="zona">Isola</span> <span class="verso">fonte ↗</span></div>
+          <div class="dove"><a href="/2026/12/04-venerdi/">venerdì 4 dicembre 2026</a> · <a href="/locale/ritrovo-brasil-ponte-san-pietro/">Ritrovo Brasil, Ponte San Pietro</a> <span class="zona" data-z="Isola">Isola</span> <span class="verso">fonte ↗</span></div>
           <div class="kw"><span>latino</span></div>
         </div>
         <div class="prezzo nd">n.d.</div>
@@ -76,7 +88,7 @@
         <div class="ora">23:00</div>
         <div class="corpo">
           <div class="nome"><i>💃</i><a class="vai" href="https://www.instagram.com/p/DgKhOb7CJcl/" target="_blank" rel="noopener nofollow">Sabado Latino</a></div>
-          <div class="dove"><a href="/2026/11/28-sabato/">sabato 28 novembre 2026</a> · <a href="/locale/ritrovo-brasil-ponte-san-pietro/">Ritrovo Brasil, Ponte San Pietro</a> <span class="zona">Isola</span> <span class="verso">fonte ↗</span></div>
+          <div class="dove"><a href="/2026/11/28-sabato/">sabato 28 novembre 2026</a> · <a href="/locale/ritrovo-brasil-ponte-san-pietro/">Ritrovo Brasil, Ponte San Pietro</a> <span class="zona" data-z="Isola">Isola</span> <span class="verso">fonte ↗</span></div>
           <div class="kw"><span>latino</span></div>
         </div>
         <div class="prezzo nd">n.d.</div>
@@ -84,7 +96,7 @@
         <div class="ora">23:00</div>
         <div class="corpo">
           <div class="nome"><i>💃</i><a class="vai" href="https://www.instagram.com/p/DgKhM3biGT_/" target="_blank" rel="noopener nofollow">Friday Latin Party</a></div>
-          <div class="dove"><a href="/2026/11/27-venerdi/">venerdì 27 novembre 2026</a> · <a href="/locale/ritrovo-brasil-ponte-san-pietro/">Ritrovo Brasil, Ponte San Pietro</a> <span class="zona">Isola</span> <span class="verso">fonte ↗</span></div>
+          <div class="dove"><a href="/2026/11/27-venerdi/">venerdì 27 novembre 2026</a> · <a href="/locale/ritrovo-brasil-ponte-san-pietro/">Ritrovo Brasil, Ponte San Pietro</a> <span class="zona" data-z="Isola">Isola</span> <span class="verso">fonte ↗</span></div>
           <div class="kw"><span>latino</span></div>
         </div>
         <div class="prezzo nd">n.d.</div>
@@ -92,7 +104,7 @@
         <div class="ora">23:00</div>
         <div class="corpo">
           <div class="nome"><i>💃</i><a class="vai" href="https://www.eventi.bergamo.it/evento/%f0%9f%95%ba-latinoamericano-dj-ricky-e-max-ritrovo-brasil-ponte-san-pietro-9/" target="_blank" rel="noopener nofollow">LatinoAmericano Dj Ricky e Max</a></div>
-          <div class="dove"><a href="/2026/11/21-sabato/">sabato 21 novembre 2026</a> · <a href="/locale/ritrovo-brasil-ponte-san-pietro/">Ritrovo Brasil, Ponte San Pietro</a> <span class="zona">Isola</span> <span class="verso">fonte ↗</span></div>
+          <div class="dove"><a href="/2026/11/21-sabato/">sabato 21 novembre 2026</a> · <a href="/locale/ritrovo-brasil-ponte-san-pietro/">Ritrovo Brasil, Ponte San Pietro</a> <span class="zona" data-z="Isola">Isola</span> <span class="verso">fonte ↗</span></div>
           <div class="kw"><span>latinoamericano</span></div>
         </div>
         <div class="prezzo nd">n.d.</div>
@@ -100,7 +112,7 @@
         <div class="ora">23:00</div>
         <div class="corpo">
           <div class="nome"><i>💃</i><a class="vai" href="https://www.eventi.bergamo.it/evento/%f0%9f%95%ba-latinoamericano-dj-mundial-ritrovo-brasil-ponte-san-pietro-24/" target="_blank" rel="noopener nofollow">LatinoAmericano Dj Mundial</a></div>
-          <div class="dove"><a href="/2026/11/20-venerdi/">venerdì 20 novembre 2026</a> · <a href="/locale/ritrovo-brasil-ponte-san-pietro/">Ritrovo Brasil, Ponte San Pietro</a> <span class="zona">Isola</span> <span class="verso">fonte ↗</span></div>
+          <div class="dove"><a href="/2026/11/20-venerdi/">venerdì 20 novembre 2026</a> · <a href="/locale/ritrovo-brasil-ponte-san-pietro/">Ritrovo Brasil, Ponte San Pietro</a> <span class="zona" data-z="Isola">Isola</span> <span class="verso">fonte ↗</span></div>
           <div class="kw"><span>latinoamericano</span></div>
         </div>
         <div class="prezzo nd">n.d.</div>
@@ -108,18 +120,19 @@
         <div class="ora">23:00</div>
         <div class="corpo">
           <div class="nome"><i>🎧</i><a class="vai" href="https://www.eventi.bergamo.it/evento/%f0%9f%95%ba-latinoamericano-dj-mundial-ritrovo-brasil-ponte-san-pietro-16/" target="_blank" rel="noopener nofollow">Latino con Dj Mundial</a></div>
-          <div class="dove"><a href="/2026/09/18-venerdi/">venerdì 18 settembre 2026</a> · <a href="/locale/ritrovo-brasil-ponte-san-pietro/">Ritrovo Brasil, Ponte San Pietro</a> <span class="zona">Isola</span> <span class="verso">fonte ↗</span></div>
+          <div class="dove"><a href="/2026/09/18-venerdi/">venerdì 18 settembre 2026</a> · <a href="/locale/ritrovo-brasil-ponte-san-pietro/">Ritrovo Brasil, Ponte San Pietro</a> <span class="zona" data-z="Isola">Isola</span> <span class="verso">fonte ↗</span></div>
         </div>
         <div class="prezzo nd">n.d.</div>
       </li></ul></section>
     <footer class="piede">
     <div class="occhiello"><span>Scrivici</span></div>
     <div class="contatti"><a href="https://instagram.com/eventibergamo" rel="noopener">@eventibergamo</a></div>
-    <div class="trame"><a href="/oggi/">Oggi</a><a href="/weekend/">Weekend</a><a href="/santa-lucia-bergamo/">Santa Lucia</a><a href="/mercatini-di-natale-bergamo/">Mercatini di Natale</a><a href="/capodanno-bergamo/">Capodanno</a><a href="/2026/12/">Dicembre 2026</a><a href="/cinema/">Cinema</a><a href="/discoteche/">Discoteche</a><a href="/zona/centro/">Centro</a><a href="/zona/valli/">Valli</a><a href="/zona/bassa/">Bassa</a><a href="/zona/isola/">Isola</a><a href="/categoria/dj/">Dj set / party</a><a href="/categoria/live/">Concerti e live</a><a href="/categoria/incontro/">Incontri e libri</a><a href="/categoria/sagra/">Sagre e feste</a><a href="/categoria/altro/">Altro</a><a href="/categoria/teatro/">Teatro e spettacoli</a><a href="/categoria/mercatino/">Mercatini</a><a href="/categoria/cinema/">Cinema e proiezioni</a><a href="/categoria/visita/">Visite guidate</a><a href="/categoria/famiglia/">Con i bambini</a><a href="/categoria/aperitivo/">Aperitivi e serate</a><a href="/categoria/cena/">Cene e degustazioni</a><a href="/categoria/danza/">Danza</a><a href="/categoria/laboratorio/">Laboratori</a><a href="/categoria/sport/">Sport e outdoor</a><a href="/categoria/mostra/">Mostre e arte</a><a href="/categoria/torneo/">Giochi e tornei</a><a href="/archivio/">Archivio</a></div>
     <p class="minuto">
       Dove c'è scritto <strong>n.d.</strong> il prezzo non è pubblicato dalle fonti: chiedi all'ingresso.
-      Gli orari possono cambiare — verifica sempre sul canale dell'organizzatore.<br>
-      <a href="/">Home</a> · <a href="/archivio/">Archivio</a> · <a href="/privacy/">Privacy e cookie</a> · Bergamo, città e provincia.</p>
+      Gli orari possono cambiare — verifica sempre sul canale dell'organizzatore.</p>
+    <p class="minuto"><a href="/">Home</a> · <a href="/cinema/">Cinema</a> · <a href="/archivio/">Archivio</a> · <a href="/privacy/">Privacy e cookie</a></p>
+    <p class="minuto piede-link"><a href="/stasera/">Stasera</a> · <a href="/gratis/">Gratis</a> · <a href="/concerti/">Concerti</a> · <a href="/bambini/">Con i bambini</a> · <a href="/aperitivi/">Aperitivi</a> · <a href="/serate-fisse/">Serate fisse</a> · <a href="/locandine/">Locandine</a> · <a href="/artisti/">Dj e artisti</a> · <a href="/calendari/">Calendari</a> · <a href="/numeri/">Bergamo in numeri</a> · <a href="/per-i-locali/">Per i locali</a></p>
+    <p class="minuto aspetto">Aspetto: <button type="button" class="link" data-aspetto="g" aria-pressed="false">Testo più grande</button> · <button type="button" class="link" data-aspetto="c" aria-pressed="false">Alto contrasto</button></p>
   </footer>
   </main>
 <script type="application/ld+json">{"@context":"https://schema.org","@type":"ItemList","name":"Ritrovo Brasil Ponte San Pietro","itemListElement":[{"@type":"ListItem","position":1,"item":{"@type":"Event","name":"Friday Latin Party","startDate":"2026-12-11T23:00:00+01:00","eventStatus":"https://schema.org/EventScheduled","eventAttendanceMode":"https://schema.org/OfflineEventAttendanceMode","location":{"@type":"Place","name":"Ritrovo Brasil","address":{"@type":"PostalAddress","addressRegion":"BG","addressCountry":"IT","addressLocality":"Ponte San Pietro"}},"url":"https://eventibergamo.it/evento/2026-12-11-sempre-latino-al-ritrovo-brasil-di-ponte-san-pietro/","keywords":"latino, reggaeton"}},{"@type":"ListItem","position":2,"item":{"@type":"Event","name":"Sabado Latino","startDate":"2026-12-12T23:00:00+01:00","eventStatus":"https://schema.org/EventScheduled","eventAttendanceMode":"https://schema.org/OfflineEventAttendanceMode","location":{"@type":"Place","name":"Ritrovo Brasil","address":{"@type":"PostalAddress","addressRegion":"BG","addressCountry":"IT","addressLocality":"Ponte San Pietro"}},"url":"https://eventibergamo.it/evento/2026-12-12-sabado-latino/","offers":{"@type":"Offer","priceCurrency":"EUR","availability":"https://schema.org/InStock","url":"https://www.instagram.com/p/Dgs-q3ZFIHV/","price":"0"},"keywords":"latino, salsa, bachata"}}]}</script>

@@ -1,0 +1,110 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//eventibergamo.it//calendari//IT
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+X-WR-CALNAME:Oasi Fiorita\, Villongo · Eventibergamo
+X-WR-TIMEZONE:Europe/Rome
+REFRESH-INTERVAL;VALUE=DURATION:PT12H
+X-PUBLISHED-TTL:PT12H
+BEGIN:VEVENT
+UID:2026-11-20-karaoke@eventibergamo.it
+DTSTAMP:20261120T000000Z
+DTSTART;VALUE=DATE:20261120
+DTEND;VALUE=DATE:20261121
+SUMMARY:Karaoke
+LOCATION:Oasi Fiorita\, Villongo
+DESCRIPTION:Ingresso gratis. Orari e fonte: https://eventibergamo.it/2026/
+ 11/20-venerdi/
+URL:https://eventibergamo.it/2026/11/20-venerdi/
+END:VEVENT
+BEGIN:VEVENT
+UID:2026-11-21-oasi-fiorita@eventibergamo.it
+DTSTAMP:20261121T000000Z
+DTSTART:20261121T225900Z
+DTEND:20261122T005900Z
+SUMMARY:Oasi Fiorita
+LOCATION:Oasi Fiorita\, Villongo
+DESCRIPTION:Ingresso gratis. Orari e fonte: https://eventibergamo.it/2026/
+ 11/21-sabato/
+URL:https://eventibergamo.it/2026/11/21-sabato/
+END:VEVENT
+BEGIN:VEVENT
+UID:2026-11-27-karaoke@eventibergamo.it
+DTSTAMP:20261127T000000Z
+DTSTART;VALUE=DATE:20261127
+DTEND;VALUE=DATE:20261128
+SUMMARY:Karaoke
+LOCATION:Oasi Fiorita\, Villongo
+DESCRIPTION:Ingresso gratis. Orari e fonte: https://eventibergamo.it/2026/
+ 11/27-venerdi/
+URL:https://eventibergamo.it/2026/11/27-venerdi/
+END:VEVENT
+BEGIN:VEVENT
+UID:2026-11-28-bazzooka@eventibergamo.it
+DTSTAMP:20261128T000000Z
+DTSTART;VALUE=DATE:20261128
+DTEND;VALUE=DATE:20261129
+SUMMARY:Bazzooka
+LOCATION:Oasi Fiorita\, Villongo
+DESCRIPTION:Ingresso gratis. Orari e fonte: https://eventibergamo.it/2026/
+ 11/28-sabato/
+URL:https://eventibergamo.it/2026/11/28-sabato/
+END:VEVENT
+BEGIN:VEVENT
+UID:2026-12-04-karaoke@eventibergamo.it
+DTSTAMP:20261204T000000Z
+DTSTART;VALUE=DATE:20261204
+DTEND;VALUE=DATE:20261205
+SUMMARY:Karaoke
+LOCATION:Oasi Fiorita\, Villongo
+DESCRIPTION:Ingresso gratis. Orari e fonte: https://eventibergamo.it/2026/
+ 12/04-venerdi/
+URL:https://eventibergamo.it/2026/12/04-venerdi/
+END:VEVENT
+BEGIN:VEVENT
+UID:2026-12-05-oasi-fiorita@eventibergamo.it
+DTSTAMP:20261205T000000Z
+DTSTART;VALUE=DATE:20261205
+DTEND;VALUE=DATE:20261206
+SUMMARY:Oasi Fiorita
+LOCATION:Oasi Fiorita\, Villongo
+DESCRIPTION:Ingresso gratis. Orari e fonte: https://eventibergamo.it/2026/
+ 12/05-sabato/
+URL:https://eventibergamo.it/2026/12/05-sabato/
+END:VEVENT
+BEGIN:VEVENT
+UID:2026-12-11-karaoke@eventibergamo.it
+DTSTAMP:20261210T123300Z
+DTSTART;VALUE=DATE:20261211
+DTEND;VALUE=DATE:20261212
+SUMMARY:Karaoke
+LOCATION:Oasi Fiorita\, Villongo
+DESCRIPTION:Ingresso gratis. Orari e fonte: https://eventibergamo.it/event
+ o/2026-12-11-karaoke/
+URL:https://eventibergamo.it/evento/2026-12-11-karaoke/
+END:VEVENT
+BEGIN:VEVENT
+UID:2026-12-12-bazzooka@eventibergamo.it
+DTSTAMP:20261210T123300Z
+DTSTART;VALUE=DATE:20261212
+DTEND;VALUE=DATE:20261213
+SUMMARY:Bazzooka
+LOCATION:Oasi Fiorita\, Villongo
+DESCRIPTION:Prezzo n.d.. Orari e fonte: https://eventibergamo.it/evento/20
+ 26-12-12-bazzooka/
+URL:https://eventibergamo.it/evento/2026-12-12-bazzooka/
+END:VEVENT
+BEGIN:VEVENT
+UID:2026-12-19-bell-atmosfera-cena-cantata@eventibergamo.it
+DTSTAMP:20261207T161500Z
+DTSTART:20261219T200000Z
+DTEND:20261219T220000Z
+SUMMARY:Bell'Atmosfera - cena cantata
+LOCATION:Oasi Fiorita\, Villongo
+DESCRIPTION:Prezzo n.d.. Orari e fonte: https://eventibergamo.it/evento/20
+ 26-12-19-bell-atmosfera-cena-cantata/
+URL:https://eventibergamo.it/evento/2026-12-19-bell-atmosfera-cena-cantata
+ /
+END:VEVENT
+END:VCALENDAR

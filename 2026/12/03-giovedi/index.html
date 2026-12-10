@@ -25,17 +25,30 @@
 <meta name="theme-color" content="#1F1D1B" media="(prefers-color-scheme: dark)">
 <meta name="theme-color" content="#EFE6D6" media="(prefers-color-scheme: light)">
 <link rel="preload" href="/font/archivo-latin-400-normal.woff2" as="font" type="font/woff2" crossorigin>
-<link rel="stylesheet" href="/stile.css?v=f7afceaa23">
+<link rel="stylesheet" href="/stile.css?v=bb45da4b40">
+<script>/* Aspetto: testo più grande e alto contrasto, scelti dal piede (localStorage eb_aspetto, vedi /privacy/) */
+(function(){var h=document.documentElement,K="eb_aspetto",C={g:"testo-grande",c:"contrasto"};h.classList.add("js");
+function leggi(){try{return JSON.parse(localStorage.getItem(K)||"{}")}catch(e){return {}}}
+var a=leggi();for(var k in C)if(a[k])h.classList.add(C[k]);
+function segna(){document.querySelectorAll("[data-aspetto]").forEach(function(b){b.setAttribute("aria-pressed",h.classList.contains(C[b.dataset.aspetto]))})}
+document.addEventListener("DOMContentLoaded",segna);window.ebSegnaAspetto=segna;
+document.addEventListener("click",function(e){var b=e.target.closest&&e.target.closest("[data-aspetto]");if(!b)return;
+var k=b.dataset.aspetto,on=!h.classList.contains(C[k]);h.classList.toggle(C[k],on);var a=leggi();if(on)a[k]=1;else delete a[k];
+try{if(Object.keys(a).length)localStorage.setItem(K,JSON.stringify(a));else localStorage.removeItem(K)}catch(x){}segna();});})();</script>
+<link rel="alternate" hreflang="it" href="https://eventibergamo.it/2026/12/03-giovedi/">
+<link rel="alternate" hreflang="en" href="https://eventibergamo.it/en/2026/12/03-giovedi/">
+<link rel="alternate" hreflang="x-default" href="https://eventibergamo.it/2026/12/03-giovedi/">
 </head>
 <body>
   <main class="guscio" id="app" data-giorno="2026-12-03">
     <header>
-      <div class="marchio"><a href="/"><span class="punto"></span><b>Eventibergamo</b></a></div>
+      <div class="marchio"><a href="/"><span class="punto"></span><b>Eventibergamo</b></a><nav class="lingua" aria-label="Lingua / Language"><a class="lingua-alt sel" href="/2026/12/03-giovedi/" hreflang="it" lang="it" aria-current="true">IT</a><a class="lingua-alt" href="/en/2026/12/03-giovedi/" hreflang="en" lang="en">EN</a></nav></div>
       <nav class="tabs" aria-label="Giorni vicini"><a class="tab" href="/2026/12/02-mercoledi/">← mercoledì 2 dicembre 2026</a><a class="tab" href="/2026/12/">dicembre 2026</a><a class="tab" href="/2026/12/04-venerdi/">venerdì 4 dicembre 2026 →</a></nav>
       <nav class="tabs speciali" aria-label="Speciali"><a class="tab" href="/santa-lucia-bergamo/">Santa Lucia</a><a class="tab" href="/mercatini-di-natale-bergamo/">Mercatini di Natale</a></nav>
       <div class="occhiello"><span>Eventi a Bergamo</span></div>
       <h1>Giovedì 3<em>dicembre 2026</em></h1>
       <div class="pillola">34 eventi e 8 film al cinema</div>
+      
       <p class="anticipo" id="passata" hidden>Questa giornata è passata: la trovi qui perché resti consultabile. <a href="/">Vai agli eventi di adesso</a>.</p>
       <p class="anticipo" id="e-oggi" hidden>È oggi.</p>
       <p class="sommario">Concerti, dj set, sagre, mostre e feste a Bergamo città e in provincia
@@ -47,28 +60,28 @@
         <div class="ora">09:30</div>
         <div class="corpo">
           <div class="nome"><i>🛍️</i><a class="vai" href="https://www.eventi.bergamo.it/evento/%f0%9f%9b%8d%ef%b8%8f-mercatino-villaggio-di-natale-piazzale-alpini-bergamo-citta-20/" target="_blank" rel="noopener nofollow">Mercatino Villaggio di Natale</a></div>
-          <div class="dove"><a href="/locale/viale-papa-giovanni-xxiii-bergamo/">Viale Papa Giovanni XXIII, Bergamo</a> <span class="zona">Centro</span> <span class="verso">fonte ↗</span></div>
+          <div class="dove"><a href="/locale/viale-papa-giovanni-xxiii-bergamo/">Viale Papa Giovanni XXIII, Bergamo</a> <span class="zona" data-z="Centro">Centro</span> <span class="verso">fonte ↗</span></div>
         </div>
         <div class="prezzo nd">n.d.</div>
       </li><li data-cat="visita">
         <div class="ora">09:30</div>
         <div class="corpo">
           <div class="nome"><i>🏛️</i><a class="vai" href="https://www.eventi.bergamo.it/evento/%f0%9f%93%b7-visita-guidata-casino-san-pellegrino-terme-77/" target="_blank" rel="noopener nofollow">Visita Guidata</a></div>
-          <div class="dove">Casinò Municipale di San Pellegrino Terme, San Pellegrino Terme <span class="zona">Valli</span> <span class="verso">fonte ↗</span></div>
+          <div class="dove">Casinò Municipale di San Pellegrino Terme, San Pellegrino Terme <span class="zona" data-z="Valli">Valli</span> <span class="verso">fonte ↗</span></div>
         </div>
         <div class="prezzo pay">7€</div>
       </li><li data-cat="mercatino">
         <div class="ora">10:00</div>
         <div class="corpo">
           <div class="nome"><i>🛍️</i><a class="vai" href="https://www.eventi.bergamo.it/evento/%f0%9f%9b%8d%ef%b8%8f-mercatino-di-natale-lungolago-sarnico-26/" target="_blank" rel="noopener nofollow">Mercatino di Natale</a></div>
-          <div class="dove"><a href="/locale/lungolago-sarnico-sarnico/">Lungolago Sarnico, Sarnico</a> <span class="zona">Valli</span> <span class="verso">fonte ↗</span></div>
+          <div class="dove"><a href="/locale/lungolago-sarnico-sarnico/">Lungolago Sarnico, Sarnico</a> <span class="zona" data-z="Valli">Valli</span> <span class="verso">fonte ↗</span></div>
         </div>
         <div class="prezzo nd">n.d.</div>
       </li><li data-cat="aperitivo">
         <div class="ora">17:00</div>
         <div class="corpo">
           <div class="nome"><i>🍹</i><a class="vai" href="https://www.instagram.com/p/DgXWn3HjRLV/" target="_blank" rel="noopener nofollow">Spritz Party – Giovedì universitario</a></div>
-          <div class="dove">Cento10 e Lode, Bergamo <span class="zona">Centro</span> <span class="verso">fonte ↗</span></div>
+          <div class="dove">Cento10 e Lode, Bergamo <span class="zona" data-z="Centro">Centro</span> <span class="verso">fonte ↗</span></div>
           <div class="kw"><span>universitari</span><span>dj set</span><span>winter edition</span></div>
         </div>
         <div class="prezzo nd">n.d.</div>
@@ -76,7 +89,7 @@
         <div class="ora">17:30</div>
         <div class="corpo">
           <div class="nome"><i>📚</i><a class="vai" href="https://www.ecodibergamo.it/eventi/eppen/dettaglio/incontri/bergamo/tarocchi_306461/" target="_blank" rel="noopener nofollow">I Tarocchi a Bergamo: una storia lunga sette secoli</a></div>
-          <div class="dove">Centro Culturale delle Grazie, Bergamo <span class="zona">Centro</span> <span class="verso">fonte ↗</span></div>
+          <div class="dove">Centro Culturale delle Grazie, Bergamo <span class="zona" data-z="Centro">Centro</span> <span class="verso">fonte ↗</span></div>
           <div class="kw"><span>tarocchi</span><span>storia</span><span>dante alighieri</span></div>
         </div>
         <div class="prezzo">gratis</div>
@@ -84,7 +97,7 @@
         <div class="ora">17:30</div>
         <div class="corpo">
           <div class="nome"><i>📚</i><a class="vai" href="https://www.ecodibergamo.it/eventi/eppen/dettaglio/letteratura/bergamo/la-presenza-che-trasforma_307804/" target="_blank" rel="noopener nofollow">La presenza che trasforma</a></div>
-          <div class="dove"><a href="/locale/biblioteca-tiraboschi-bergamo/">Biblioteca Tiraboschi - Sala Mimmo Boninelli, Bergamo</a> <span class="zona">Centro</span> <span class="verso">fonte ↗</span></div>
+          <div class="dove"><a href="/locale/biblioteca-tiraboschi-bergamo/">Biblioteca Tiraboschi - Sala Mimmo Boninelli, Bergamo</a> <span class="zona" data-z="Centro">Centro</span> <span class="verso">fonte ↗</span></div>
           <div class="kw"><span>libro</span><span>educazione</span><span>intelligenza artificiale</span></div>
         </div>
         <div class="prezzo">gratis</div>
@@ -92,7 +105,7 @@
         <div class="ora">18:00</div>
         <div class="corpo">
           <div class="nome"><i>🎉</i><a class="vai" href="https://www.ecodibergamo.it/eventi/eppen/dettaglio/food/bergamo/sagra-zola-taleggio-e-bollito_307901/" target="_blank" rel="noopener nofollow">Sagra Zola, Taleggio e Bollito</a></div>
-          <div class="dove"><a href="/locale/nxt-station-bergamo/">NXT Station, Bergamo</a> <span class="zona">Centro</span> <span class="verso">fonte ↗</span></div>
+          <div class="dove"><a href="/locale/nxt-station-bergamo/">NXT Station, Bergamo</a> <span class="zona" data-z="Centro">Centro</span> <span class="verso">fonte ↗</span></div>
           <div class="kw"><span>zola</span><span>taleggio</span><span>bollito</span></div>
         </div>
         <div class="prezzo nd">n.d.</div>
@@ -100,14 +113,14 @@
         <div class="ora">18:00</div>
         <div class="corpo">
           <div class="nome"><i>🎭</i><a class="vai" href="https://www.eventi.bergamo.it/evento/%f0%9f%8e%aa-sfa-stezzano-spettacolo-sala-eden-stezzano/" target="_blank" rel="noopener nofollow">Sfa Stezzano Spettacolo</a></div>
-          <div class="dove">Sala Eden Cineteatro, Stezzano <span class="zona">Bassa</span> <span class="verso">fonte ↗</span></div>
+          <div class="dove">Sala Eden Cineteatro, Stezzano <span class="zona" data-z="Bassa">Bassa</span> <span class="verso">fonte ↗</span></div>
         </div>
         <div class="prezzo nd">n.d.</div>
       </li><li data-cat="laboratorio">
         <div class="ora">18:30</div>
         <div class="corpo">
           <div class="nome"><i>🛠️</i><a class="vai" href="https://www.ecodibergamo.it/eventi/eppen/dettaglio/corsi/torre-de-roveri/i-giovedi-in-bottega-workshop-pinch-paint_307385/" target="_blank" rel="noopener nofollow">Workshop Pinch &amp; Paint</a></div>
-          <div class="dove">Di terra di mani di fuoco - Laboratorio ceramico di Rossana Brambilla, Torre de' Roveri <span class="zona">Centro</span> <span class="verso">fonte ↗</span></div>
+          <div class="dove">Di terra di mani di fuoco - Laboratorio ceramico di Rossana Brambilla, Torre de' Roveri <span class="zona" data-z="Centro">Centro</span> <span class="verso">fonte ↗</span></div>
           <div class="kw"><span>ceramica</span><span>engobbio</span></div>
         </div>
         <div class="prezzo pay">70€</div>
@@ -115,7 +128,7 @@
         <div class="ora">19:00</div>
         <div class="corpo">
           <div class="nome"><i>🥾</i><a class="vai" href="https://www.instagram.com/p/DgKmyzuICGe/" target="_blank" rel="noopener nofollow">Social Night Run</a></div>
-          <div class="dove"><a href="/locale/ninfea-social-club-sorisole/">Ninfea Social Club, Sorisole</a> <span class="zona">Centro</span> <span class="verso">fonte ↗</span></div>
+          <div class="dove"><a href="/locale/ninfea-social-club-sorisole/">Ninfea Social Club, Sorisole</a> <span class="zona" data-z="Centro">Centro</span> <span class="verso">fonte ↗</span></div>
           <div class="kw"><span>corsa</span><span>10 km</span><span>aperitivo</span></div>
         </div>
         <div class="prezzo">gratis</div>
@@ -123,7 +136,7 @@
         <div class="ora">19:30</div>
         <div class="corpo">
           <div class="nome"><i>🍷</i><a class="vai" href="https://www.instagram.com/p/DgAt3v7CQxl/" target="_blank" rel="noopener nofollow">La Disfida del Calice</a></div>
-          <div class="dove">NemBeer, Nembro <span class="zona">Valli</span> <span class="verso">fonte ↗</span></div>
+          <div class="dove">NemBeer, Nembro <span class="zona" data-z="Valli">Valli</span> <span class="verso">fonte ↗</span></div>
           <div class="kw"><span>abbinamento birra vino</span><span>degustazione</span></div>
         </div>
         <div class="prezzo pay">45€</div>
@@ -131,7 +144,7 @@
         <div class="ora">20:30</div>
         <div class="corpo">
           <div class="nome"><i>🍷</i><a class="vai" href="https://www.instagram.com/p/DgaW8k_hOYF/" target="_blank" rel="noopener nofollow">Cena cantata e karaoke con DJ Pino</a></div>
-          <div class="dove">Al Bistrot, Curno <span class="zona">Centro</span> <span class="verso">fonte ↗</span></div>
+          <div class="dove">Al Bistrot, Curno <span class="zona" data-z="Centro">Centro</span> <span class="verso">fonte ↗</span></div>
           <div class="kw"><span>cena cantata</span><span>karaoke</span></div>
         </div>
         <div class="prezzo nd">n.d.</div>
@@ -139,7 +152,7 @@
         <div class="ora">20:30</div>
         <div class="corpo">
           <div class="nome"><i>🍷</i><a class="vai" href="https://www.instagram.com/p/Df5B-ipg1xP/" target="_blank" rel="noopener nofollow">Cena con delitto</a></div>
-          <div class="dove"><a href="/locale/like-it-cenate-sotto/">Like It Restaurant, Cenate Sotto</a> <span class="zona">Valli</span> <span class="verso">fonte ↗</span></div>
+          <div class="dove"><a href="/locale/like-it-cenate-sotto/">Like It Restaurant, Cenate Sotto</a> <span class="zona" data-z="Valli">Valli</span> <span class="verso">fonte ↗</span></div>
           <div class="kw"><span>cena con delitto</span><span>giallo</span></div>
         </div>
         <div class="prezzo pay">50€</div>
@@ -147,7 +160,7 @@
         <div class="ora">20:30</div>
         <div class="corpo">
           <div class="nome"><i>🍷</i><a class="vai" href="https://www.instagram.com/p/DgKhmXEI-Ai/" target="_blank" rel="noopener nofollow">Degustazione di panettoni</a></div>
-          <div class="dove"><a href="/locale/officina-panarari-treviglio/">Officina Panarari, Treviglio</a> <span class="zona">Bassa</span> <span class="verso">fonte ↗</span></div>
+          <div class="dove"><a href="/locale/officina-panarari-treviglio/">Officina Panarari, Treviglio</a> <span class="zona" data-z="Bassa">Bassa</span> <span class="verso">fonte ↗</span></div>
           <div class="kw"><span>panettone</span><span>degustazione</span></div>
         </div>
         <div class="prezzo pay">20€</div>
@@ -155,14 +168,14 @@
         <div class="ora">20:30</div>
         <div class="corpo">
           <div class="nome"><i>🛠️</i><a class="vai" href="https://www.ecodibergamo.it/eventi/eppen/dettaglio/corsi/cazzano-santandrea/percorso-mindfulness_307341/" target="_blank" rel="noopener nofollow">Percorso Mindfulness</a></div>
-          <div class="dove">Biblioteca di Cazzano Sant'Andrea, Cazzano Sant'Andrea <span class="zona">Valli</span> <span class="verso">fonte ↗</span></div>
+          <div class="dove">Biblioteca di Cazzano Sant'Andrea, Cazzano Sant'Andrea <span class="zona" data-z="Valli">Valli</span> <span class="verso">fonte ↗</span></div>
         </div>
         <div class="prezzo nd">n.d.</div>
       </li><li data-cat="sagra">
         <div class="ora">20:30</div>
         <div class="corpo">
           <div class="nome"><i>🎉</i><a class="vai" href="https://www.ecodibergamo.it/eventi/eppen/dettaglio/manifestazioni/nembro/presente-prossimo-esperienza-storie-officinali_307840/" target="_blank" rel="noopener nofollow">Storie officinali</a></div>
-          <div class="dove">Biblioteca Centro Cultura, Nembro <span class="zona">Valli</span> <span class="verso">fonte ↗</span></div>
+          <div class="dove">Biblioteca Centro Cultura, Nembro <span class="zona" data-z="Valli">Valli</span> <span class="verso">fonte ↗</span></div>
           <div class="kw"><span>biblioterapia</span><span>lettura</span><span>presente prossimo</span></div>
         </div>
         <div class="prezzo nd">n.d.</div>
@@ -170,7 +183,7 @@
         <div class="ora">20:30</div>
         <div class="corpo">
           <div class="nome"><i>🎸</i><a class="vai" href="https://www.eventi.bergamo.it/evento/%f0%9f%8e%b8-tributo-gem-boy-baraman-revel-treviglio/" target="_blank" rel="noopener nofollow">Tributo Gem Boy Baraman</a></div>
-          <div class="dove"><a href="/locale/revel-treviglio/">Revel, Treviglio</a> <span class="zona">Bassa</span> <span class="verso">fonte ↗</span></div>
+          <div class="dove"><a href="/locale/revel-treviglio/">Revel, Treviglio</a> <span class="zona" data-z="Bassa">Bassa</span> <span class="verso">fonte ↗</span></div>
           <div class="kw"><span>tributo</span></div>
         </div>
         <div class="prezzo nd">n.d.</div>
@@ -178,7 +191,7 @@
         <div class="ora">20:30</div>
         <div class="corpo">
           <div class="nome"><i>🎸</i><a class="vai" href="https://www.eventi.bergamo.it/evento/%f0%9f%8e%b8-tributo-gem-boy-baraman-revel-treviglio/" target="_blank" rel="noopener nofollow">Tributo Gem Boy Baraman</a></div>
-          <div class="dove"><a href="/locale/revel-treviglio/">Revel, Treviglio</a> <span class="zona">Bassa</span> <span class="verso">fonte ↗</span></div>
+          <div class="dove"><a href="/locale/revel-treviglio/">Revel, Treviglio</a> <span class="zona" data-z="Bassa">Bassa</span> <span class="verso">fonte ↗</span></div>
           <div class="kw"><span>tributo</span></div>
         </div>
         <div class="prezzo nd">n.d.</div>
@@ -186,14 +199,14 @@
         <div class="ora">20:45</div>
         <div class="corpo">
           <div class="nome"><i>📚</i><a class="vai" href="https://www.ecodibergamo.it/eventi/eppen/dettaglio/incontri/spinone-al-lago/autori-al-lago_308151/" target="_blank" rel="noopener nofollow">Autori al lago</a></div>
-          <div class="dove">Civic center, Spinone al Lago <span class="zona">Valli</span> <span class="verso">fonte ↗</span></div>
+          <div class="dove">Civic center, Spinone al Lago <span class="zona" data-z="Valli">Valli</span> <span class="verso">fonte ↗</span></div>
         </div>
         <div class="prezzo nd">n.d.</div>
       </li><li data-cat="teatro">
         <div class="ora">20:45</div>
         <div class="corpo">
           <div class="nome"><i>🎭</i><a class="vai" href="https://www.ecodibergamo.it/eventi/eppen/dettaglio/spettacoli/onore/reading-teatrale-questo-non-e-amore_307897/" target="_blank" rel="noopener nofollow">Questo non è amore</a></div>
-          <div class="dove">Sala Consiliare del Comune di Onore, Onore <span class="zona">Valli</span> <span class="verso">fonte ↗</span></div>
+          <div class="dove">Sala Consiliare del Comune di Onore, Onore <span class="zona" data-z="Valli">Valli</span> <span class="verso">fonte ↗</span></div>
           <div class="kw"><span>reading teatrale</span><span>violenza sulle donne</span></div>
         </div>
         <div class="prezzo nd">n.d.</div>
@@ -201,7 +214,7 @@
         <div class="ora">20:45</div>
         <div class="corpo">
           <div class="nome"><i>📚</i><a class="vai" href="https://www.ecodibergamo.it/eventi/eppen/dettaglio/incontri/sarnico/viaggio-tra-opere-e-storiche_305851/" target="_blank" rel="noopener nofollow">Viaggio tra opere e storiche</a></div>
-          <div class="dove"><a href="/locale/pinacoteca-gianni-bellini-sarnico/">Pinacoteca Gianni Bellini, Sarnico</a> <span class="zona">Valli</span> <span class="verso">fonte ↗</span></div>
+          <div class="dove"><a href="/locale/pinacoteca-gianni-bellini-sarnico/">Pinacoteca Gianni Bellini, Sarnico</a> <span class="zona" data-z="Valli">Valli</span> <span class="verso">fonte ↗</span></div>
           <div class="kw"><span>arte</span><span>conversazioni</span></div>
         </div>
         <div class="prezzo nd">n.d.</div>
@@ -209,7 +222,7 @@
         <div class="ora">21:00</div>
         <div class="corpo">
           <div class="nome"><i>📚</i><a class="vai" href="https://www.instagram.com/p/DgPnUdDR2jW/" target="_blank" rel="noopener nofollow">Corpi in guerra</a></div>
-          <div class="dove"><a href="/locale/ink-club-bergamo/">Ink Club, Bergamo</a> <span class="zona">Centro</span> <span class="verso">fonte ↗</span></div>
+          <div class="dove"><a href="/locale/ink-club-bergamo/">Ink Club, Bergamo</a> <span class="zona" data-z="Centro">Centro</span> <span class="verso">fonte ↗</span></div>
           <div class="kw"><span>antispecismo</span><span>raccolta fondi</span><span>live acustico</span></div>
         </div>
         <div class="prezzo">gratis</div>
@@ -217,7 +230,7 @@
         <div class="ora">21:00</div>
         <div class="corpo">
           <div class="nome"><i>🛠️</i><a class="vai" href="https://www.instagram.com/p/Df-TX4FiCyg/" target="_blank" rel="noopener nofollow">Corso di scacchi: le aperture</a></div>
-          <div class="dove"><a href="/locale/ninfea-social-club-sorisole/">Ninfea Social Club, Sorisole</a> <span class="zona">Centro</span> <span class="verso">fonte ↗</span></div>
+          <div class="dove"><a href="/locale/ninfea-social-club-sorisole/">Ninfea Social Club, Sorisole</a> <span class="zona" data-z="Centro">Centro</span> <span class="verso">fonte ↗</span></div>
           <div class="kw"><span>corso scacchi</span><span>10 lezioni</span></div>
         </div>
         <div class="prezzo">gratis</div>
@@ -225,7 +238,7 @@
         <div class="ora">21:00</div>
         <div class="corpo">
           <div class="nome"><i>🎭</i><a class="vai" href="https://www.eventi.bergamo.it/evento/%f0%9f%8e%aa-gio-fattoruso-cabaret-nxt-piazzale-alpini-bergamo-citta-3/" target="_blank" rel="noopener nofollow">Giò Fattoruso Cabaret</a></div>
-          <div class="dove"><a href="/locale/piazzale-degli-alpini-bergamo/">Piazzale degli Alpini, Bergamo</a> <span class="zona">Centro</span> <span class="verso">fonte ↗</span></div>
+          <div class="dove"><a href="/locale/piazzale-degli-alpini-bergamo/">Piazzale degli Alpini, Bergamo</a> <span class="zona" data-z="Centro">Centro</span> <span class="verso">fonte ↗</span></div>
           <div class="kw"><span>stand up comedy</span><span>open mic</span></div>
         </div>
         <div class="prezzo nd">n.d.</div>
@@ -233,7 +246,7 @@
         <div class="ora">21:00</div>
         <div class="corpo">
           <div class="nome"><i>🎬</i><a class="vai" href="https://www.ecodibergamo.it/eventi/eppen/dettaglio/cinema/clusone/rassegna-dautunno-10-appuntamento_305577/" target="_blank" rel="noopener nofollow">Il bene comune</a></div>
-          <div class="dove"><a href="/locale/cinema-garden-clusone/">Cinema Garden, Clusone</a> <span class="zona">Valli</span> <span class="verso">fonte ↗</span></div>
+          <div class="dove"><a href="/locale/cinema-garden-clusone/">Cinema Garden, Clusone</a> <span class="zona" data-z="Valli">Valli</span> <span class="verso">fonte ↗</span></div>
           <div class="kw"><span>rassegna d'autunno</span></div>
         </div>
         <div class="prezzo nd">n.d.</div>
@@ -241,21 +254,21 @@
         <div class="ora">21:00</div>
         <div class="corpo">
           <div class="nome"><i>🍹</i><a class="vai" href="https://www.eventi.bergamo.it/evento/%f0%9f%8e%a4-intrattenimento-musicale-con-antonio-castro-manue-pedrengo-35/" target="_blank" rel="noopener nofollow">Intrattenimento Musicale con Antonio Castro</a></div>
-          <div class="dove">Manuè Ristorante Pizzeria e Friggitoria, Pedrengo <span class="zona">Centro</span> <span class="verso">fonte ↗</span></div>
+          <div class="dove">Manuè Ristorante Pizzeria e Friggitoria, Pedrengo <span class="zona" data-z="Centro">Centro</span> <span class="verso">fonte ↗</span></div>
         </div>
         <div class="prezzo nd">n.d.</div>
       </li><li data-cat="aperitivo">
         <div class="ora">21:00</div>
         <div class="corpo">
           <div class="nome"><i>🍹</i><a class="vai" href="https://www.eventi.bergamo.it/evento/%f0%9f%8e%a4-karaoke-con-gianfranco-kraken-factory-alzano-lombardo-2/" target="_blank" rel="noopener nofollow">Karaoke con Gianfranco</a></div>
-          <div class="dove"><a href="/locale/kraken-factory-alzano-lombardo/">Kraken Factory, Alzano lombardo</a> <span class="zona">Valli</span> <span class="verso">fonte ↗</span></div>
+          <div class="dove"><a href="/locale/kraken-factory-alzano-lombardo/">Kraken Factory, Alzano lombardo</a> <span class="zona" data-z="Valli">Valli</span> <span class="verso">fonte ↗</span></div>
         </div>
         <div class="prezzo nd">n.d.</div>
       </li><li data-cat="live">
         <div class="ora">21:00</div>
         <div class="corpo">
           <div class="nome"><i>🎸</i><a class="vai" href="https://www.eventi.bergamo.it/evento/%f0%9f%8e%b8-rose-the-captain-in-concerto-fly-pub-bergamo-citta-3/" target="_blank" rel="noopener nofollow">Rose &amp; The Captain in concerto</a></div>
-          <div class="dove">Fly Pub, Bergamo <span class="zona">Centro</span> <span class="verso">fonte ↗</span></div>
+          <div class="dove">Fly Pub, Bergamo <span class="zona" data-z="Centro">Centro</span> <span class="verso">fonte ↗</span></div>
           <div class="kw"><span>rock</span><span>pub</span></div>
         </div>
         <div class="prezzo nd">n.d.</div>
@@ -263,7 +276,7 @@
         <div class="ora">21:00</div>
         <div class="corpo">
           <div class="nome"><i>🎸</i><a class="vai" href="https://www.bergamonews.it/evento/al-cineteatro-gavazzeni-tributo-agli-u2/" target="_blank" rel="noopener nofollow">U2 50 – The story, tributo agli U2</a></div>
-          <div class="dove">Cineteatro Gavazzeni, Seriate <span class="zona">Centro</span> <span class="verso">fonte ↗</span></div>
+          <div class="dove">Cineteatro Gavazzeni, Seriate <span class="zona" data-z="Centro">Centro</span> <span class="verso">fonte ↗</span></div>
           <div class="kw"><span>tributo</span><span>u2</span></div>
         </div>
         <div class="prezzo nd">n.d.</div>
@@ -271,14 +284,14 @@
         <div class="ora">21:00</div>
         <div class="corpo">
           <div class="nome"><i>🎬</i><a class="vai" href="https://www.ecodibergamo.it/eventi/eppen/dettaglio/cinema/grumello-del-monte/va-sentiero_308143/" target="_blank" rel="noopener nofollow">Va' sentiero</a></div>
-          <div class="dove">Cinema Aurora, Grumello del Monte <span class="zona">Bassa</span> <span class="verso">fonte ↗</span></div>
+          <div class="dove">Cinema Aurora, Grumello del Monte <span class="zona" data-z="Bassa">Bassa</span> <span class="verso">fonte ↗</span></div>
         </div>
         <div class="prezzo pay">7€</div>
       </li><li data-cat="live">
         <div class="ora">21:30</div>
         <div class="corpo">
           <div class="nome"><i>🎸</i><a class="vai" href="https://www.eventi.bergamo.it/evento/%f0%9f%8e%b8-tributo-vasco-rossi-vascombriccola-in-concerto-officina-del-luppolo-seriate/" target="_blank" rel="noopener nofollow">Tributo Vasco Rossi Vascombriccola in concerto</a></div>
-          <div class="dove">OFFICINA DEL LUPPOLO SERIATE (EX BISBOCCIA), Seriate <span class="zona">Centro</span> <span class="verso">fonte ↗</span></div>
+          <div class="dove">OFFICINA DEL LUPPOLO SERIATE (EX BISBOCCIA), Seriate <span class="zona" data-z="Centro">Centro</span> <span class="verso">fonte ↗</span></div>
           <div class="kw"><span>tributo</span><span>vasco rossi</span></div>
         </div>
         <div class="prezzo nd">n.d.</div>
@@ -286,7 +299,7 @@
         <div class="ora">—</div>
         <div class="corpo">
           <div class="nome"><i>🖼️</i><a class="vai" href="https://www.bergamonews.it/evento/al-san-bartolomeo-la-mostra-pittura-a-bergamo-dal-cinquecento-allottocento/" target="_blank" rel="noopener nofollow">Pittura a Bergamo: dal Cinquecento all'Ottocento</a></div>
-          <div class="dove">Centro Culturale San Bartolomeo, Bergamo <span class="zona">Centro</span> <span class="verso">fonte ↗</span></div>
+          <div class="dove">Centro Culturale San Bartolomeo, Bergamo <span class="zona" data-z="Centro">Centro</span> <span class="verso">fonte ↗</span></div>
           <div class="kw"><span>pittura antica</span><span>galleria ars antiqua</span></div>
         </div>
         <div class="prezzo nd">n.d.</div>
@@ -294,7 +307,7 @@
         <div class="ora">—</div>
         <div class="corpo">
           <div class="nome"><i>📚</i><a class="vai" href="https://www.instagram.com/p/DfZbN8bDBoF/" target="_blank" rel="noopener nofollow">Sicurezza in ambiente invernale</a></div>
-          <div class="dove">Orobia Climbing, Curno <span class="zona">Centro</span> <span class="verso">fonte ↗</span></div>
+          <div class="dove">Orobia Climbing, Curno <span class="zona" data-z="Centro">Centro</span> <span class="verso">fonte ↗</span></div>
           <div class="kw"><span>soccorso alpino</span><span>sicurezza</span></div>
         </div>
         <div class="prezzo nd">n.d.</div>
@@ -302,7 +315,7 @@
         <div class="ora">—</div>
         <div class="corpo">
           <div class="nome"><i>✨</i><a class="vai" href="https://www.discotechebergamo.it/evento/giovedi-luxury-batik-orio" target="_blank" rel="noopener nofollow">We Dance! Batik Orio by Juice!</a></div>
-          <div class="dove"><a href="/locale/batik-orio-al-serio/">Batik / Food.Drink.Musik, Orio al Serio</a> <span class="zona">Centro</span> <span class="verso">fonte ↗</span></div>
+          <div class="dove"><a href="/locale/batik-orio-al-serio/">Batik / Food.Drink.Musik, Orio al Serio</a> <span class="zona" data-z="Centro">Centro</span> <span class="verso">fonte ↗</span></div>
         </div>
         <div class="prezzo nd">n.d.</div>
       </li></ul>
@@ -312,11 +325,12 @@
     <footer class="piede">
     <div class="occhiello"><span>Scrivici</span></div>
     <div class="contatti"><a href="https://instagram.com/eventibergamo" rel="noopener">@eventibergamo</a></div>
-    <div class="trame"><a href="/oggi/">Oggi</a><a href="/weekend/">Weekend</a><a href="/santa-lucia-bergamo/">Santa Lucia</a><a href="/mercatini-di-natale-bergamo/">Mercatini di Natale</a><a href="/capodanno-bergamo/">Capodanno</a><a href="/2026/12/">Dicembre 2026</a><a href="/cinema/">Cinema</a><a href="/discoteche/">Discoteche</a><a href="/zona/centro/">Centro</a><a href="/zona/valli/">Valli</a><a href="/zona/bassa/">Bassa</a><a href="/zona/isola/">Isola</a><a href="/categoria/dj/">Dj set / party</a><a href="/categoria/live/">Concerti e live</a><a href="/categoria/incontro/">Incontri e libri</a><a href="/categoria/sagra/">Sagre e feste</a><a href="/categoria/altro/">Altro</a><a href="/categoria/teatro/">Teatro e spettacoli</a><a href="/categoria/mercatino/">Mercatini</a><a href="/categoria/cinema/">Cinema e proiezioni</a><a href="/categoria/visita/">Visite guidate</a><a href="/categoria/famiglia/">Con i bambini</a><a href="/categoria/aperitivo/">Aperitivi e serate</a><a href="/categoria/cena/">Cene e degustazioni</a><a href="/categoria/danza/">Danza</a><a href="/categoria/laboratorio/">Laboratori</a><a href="/categoria/sport/">Sport e outdoor</a><a href="/categoria/mostra/">Mostre e arte</a><a href="/categoria/torneo/">Giochi e tornei</a><a href="/archivio/">Archivio</a></div>
     <p class="minuto">
       Dove c'è scritto <strong>n.d.</strong> il prezzo non è pubblicato dalle fonti: chiedi all'ingresso.
-      Gli orari possono cambiare — verifica sempre sul canale dell'organizzatore.<br>
-      <a href="/">Home</a> · <a href="/archivio/">Archivio</a> · <a href="/privacy/">Privacy e cookie</a> · Bergamo, città e provincia.</p>
+      Gli orari possono cambiare — verifica sempre sul canale dell'organizzatore.</p>
+    <p class="minuto"><a href="/">Home</a> · <a href="/cinema/">Cinema</a> · <a href="/archivio/">Archivio</a> · <a href="/privacy/">Privacy e cookie</a></p>
+    <p class="minuto piede-link"><a href="/stasera/">Stasera</a> · <a href="/gratis/">Gratis</a> · <a href="/concerti/">Concerti</a> · <a href="/bambini/">Con i bambini</a> · <a href="/aperitivi/">Aperitivi</a> · <a href="/serate-fisse/">Serate fisse</a> · <a href="/locandine/">Locandine</a> · <a href="/artisti/">Dj e artisti</a> · <a href="/calendari/">Calendari</a> · <a href="/numeri/">Bergamo in numeri</a> · <a href="/per-i-locali/">Per i locali</a></p>
+    <p class="minuto aspetto">Aspetto: <button type="button" class="link" data-aspetto="g" aria-pressed="false">Testo più grande</button> · <button type="button" class="link" data-aspetto="c" aria-pressed="false">Alto contrasto</button></p>
   </footer>
   </main>
 <script type="application/ld+json">{"@context":"https://schema.org","@type":"ItemList","name":"Eventi a Bergamo — giovedì 3 dicembre 2026","itemListElement":[{"@type":"ListItem","position":1,"item":{"@type":"Event","name":"Mercatino Villaggio di Natale","startDate":"2026-12-03T09:30:00+01:00","eventStatus":"https://schema.org/EventScheduled","eventAttendanceMode":"https://schema.org/OfflineEventAttendanceMode","location":{"@type":"Place","name":"Viale Papa Giovanni XXIII","address":{"@type":"PostalAddress","addressRegion":"BG","addressCountry":"IT","addressLocality":"Bergamo"}},"url":"https://eventibergamo.it/2026/12/03-giovedi/"}},{"@type":"ListItem","position":2,"item":{"@type":"Event","name":"Visita Guidata","startDate":"2026-12-03T09:30:00+01:00","eventStatus":"https://schema.org/EventScheduled","eventAttendanceMode":"https://schema.org/OfflineEventAttendanceMode","location":{"@type":"Place","name":"Casinò Municipale di San Pellegrino Terme","address":{"@type":"PostalAddress","addressRegion":"BG","addressCountry":"IT","addressLocality":"San Pellegrino Terme"}},"url":"https://eventibergamo.it/2026/12/03-giovedi/","offers":{"@type":"Offer","priceCurrency":"EUR","availability":"https://schema.org/InStock","url":"https://www.eventi.bergamo.it/evento/%f0%9f%93%b7-visita-guidata-casino-san-pellegrino-terme-77/","price":"7"}}},{"@type":"ListItem","position":3,"item":{"@type":"Event","name":"Mercatino di Natale","startDate":"2026-12-03T10:00:00+01:00","eventStatus":"https://schema.org/EventScheduled","eventAttendanceMode":"https://schema.org/OfflineEventAttendanceMode","location":{"@type":"Place","name":"Lungolago Sarnico","address":{"@type":"PostalAddress","addressRegion":"BG","addressCountry":"IT","addressLocality":"Sarnico"}},"url":"https://eventibergamo.it/2026/12/03-giovedi/"}},{"@type":"ListItem","position":4,"item":{"@type":"Event","name":"Spritz Party – Giovedì universitario","startDate":"2026-12-03T17:00:00+01:00","eventStatus":"https://schema.org/EventScheduled","eventAttendanceMode":"https://schema.org/OfflineEventAttendanceMode","location":{"@type":"Place","name":"Cento10 e Lode","address":{"@type":"PostalAddress","addressRegion":"BG","addressCountry":"IT","addressLocality":"Bergamo"}},"url":"https://eventibergamo.it/2026/12/03-giovedi/","keywords":"universitari, dj set, winter edition"}},{"@type":"ListItem","position":5,"item":{"@type":"Event","name":"I Tarocchi a Bergamo: una storia lunga sette secoli","startDate":"2026-12-03T17:30:00+01:00","eventStatus":"https://schema.org/EventScheduled","eventAttendanceMode":"https://schema.org/OfflineEventAttendanceMode","location":{"@type":"Place","name":"Centro Culturale delle Grazie","address":{"@type":"PostalAddress","addressRegion":"BG","addressCountry":"IT","addressLocality":"Bergamo"}},"url":"https://eventibergamo.it/2026/12/03-giovedi/","offers":{"@type":"Offer","priceCurrency":"EUR","availability":"https://schema.org/InStock","url":"https://www.ecodibergamo.it/eventi/eppen/dettaglio/incontri/bergamo/tarocchi_306461/","price":"0"},"keywords":"tarocchi, storia, dante alighieri"}},{"@type":"ListItem","position":6,"item":{"@type":"Event","name":"La presenza che trasforma","startDate":"2026-12-03T17:30:00+01:00","eventStatus":"https://schema.org/EventScheduled","eventAttendanceMode":"https://schema.org/OfflineEventAttendanceMode","location":{"@type":"Place","name":"Biblioteca Tiraboschi - Sala Mimmo Boninelli","address":{"@type":"PostalAddress","addressRegion":"BG","addressCountry":"IT","addressLocality":"Bergamo"}},"url":"https://eventibergamo.it/2026/12/03-giovedi/","offers":{"@type":"Offer","priceCurrency":"EUR","availability":"https://schema.org/InStock","url":"https://www.ecodibergamo.it/eventi/eppen/dettaglio/letteratura/bergamo/la-presenza-che-trasforma_307804/","price":"0"},"keywords":"libro, educazione, intelligenza artificiale"}},{"@type":"ListItem","position":7,"item":{"@type":"Event","name":"Sagra Zola, Taleggio e Bollito","startDate":"2026-12-03T18:00:00+01:00","eventStatus":"https://schema.org/EventScheduled","eventAttendanceMode":"https://schema.org/OfflineEventAttendanceMode","location":{"@type":"Place","name":"NXT Station","address":{"@type":"PostalAddress","addressRegion":"BG","addressCountry":"IT","addressLocality":"Bergamo"}},"url":"https://eventibergamo.it/2026/12/03-giovedi/","keywords":"zola, taleggio, bollito"}},{"@type":"ListItem","position":8,"item":{"@type":"Event","name":"Sfa Stezzano Spettacolo","startDate":"2026-12-03T18:00:00+01:00","eventStatus":"https://schema.org/EventScheduled","eventAttendanceMode":"https://schema.org/OfflineEventAttendanceMode","location":{"@type":"Place","name":"Sala Eden Cineteatro","address":{"@type":"PostalAddress","addressRegion":"BG","addressCountry":"IT","addressLocality":"Stezzano"}},"url":"https://eventibergamo.it/2026/12/03-giovedi/"}},{"@type":"ListItem","position":9,"item":{"@type":"Event","name":"Workshop Pinch & Paint","startDate":"2026-12-03T18:30:00+01:00","eventStatus":"https://schema.org/EventScheduled","eventAttendanceMode":"https://schema.org/OfflineEventAttendanceMode","location":{"@type":"Place","name":"Di terra di mani di fuoco - Laboratorio ceramico di Rossana Brambilla","address":{"@type":"PostalAddress","addressRegion":"BG","addressCountry":"IT","addressLocality":"Torre de' Roveri"}},"url":"https://eventibergamo.it/2026/12/03-giovedi/","offers":{"@type":"Offer","priceCurrency":"EUR","availability":"https://schema.org/InStock","url":"https://www.ecodibergamo.it/eventi/eppen/dettaglio/corsi/torre-de-roveri/i-giovedi-in-bottega-workshop-pinch-paint_307385/","price":"70"},"keywords":"ceramica, engobbio"}},{"@type":"ListItem","position":10,"item":{"@type":"Event","name":"Social Night Run","startDate":"2026-12-03T19:00:00+01:00","eventStatus":"https://schema.org/EventScheduled","eventAttendanceMode":"https://schema.org/OfflineEventAttendanceMode","location":{"@type":"Place","name":"Ninfea Social Club","address":{"@type":"PostalAddress","addressRegion":"BG","addressCountry":"IT","addressLocality":"Sorisole"}},"url":"https://eventibergamo.it/2026/12/03-giovedi/","offers":{"@type":"Offer","priceCurrency":"EUR","availability":"https://schema.org/InStock","url":"https://www.instagram.com/p/DgKmyzuICGe/","price":"0"},"keywords":"corsa, 10 km, aperitivo"}},{"@type":"ListItem","position":11,"item":{"@type":"Event","name":"La Disfida del Calice","startDate":"2026-12-03T19:30:00+01:00","eventStatus":"https://schema.org/EventScheduled","eventAttendanceMode":"https://schema.org/OfflineEventAttendanceMode","location":{"@type":"Place","name":"NemBeer","address":{"@type":"PostalAddress","addressRegion":"BG","addressCountry":"IT","addressLocality":"Nembro"}},"url":"https://eventibergamo.it/2026/12/03-giovedi/","offers":{"@type":"Offer","priceCurrency":"EUR","availability":"https://schema.org/InStock","url":"https://www.instagram.com/p/DgAt3v7CQxl/","price":"45"},"keywords":"abbinamento birra vino, degustazione"}},{"@type":"ListItem","position":12,"item":{"@type":"Event","name":"Cena cantata e karaoke con DJ Pino","startDate":"2026-12-03T20:30:00+01:00","eventStatus":"https://schema.org/EventScheduled","eventAttendanceMode":"https://schema.org/OfflineEventAttendanceMode","location":{"@type":"Place","name":"Al Bistrot","address":{"@type":"PostalAddress","addressRegion":"BG","addressCountry":"IT","addressLocality":"Curno"}},"url":"https://eventibergamo.it/2026/12/03-giovedi/","keywords":"cena cantata, karaoke"}},{"@type":"ListItem","position":13,"item":{"@type":"Event","name":"Cena con delitto","startDate":"2026-12-03T20:30:00+01:00","eventStatus":"https://schema.org/EventScheduled","eventAttendanceMode":"https://schema.org/OfflineEventAttendanceMode","location":{"@type":"Place","name":"Like It Restaurant","address":{"@type":"PostalAddress","addressRegion":"BG","addressCountry":"IT","addressLocality":"Cenate Sotto"}},"url":"https://eventibergamo.it/2026/12/03-giovedi/","offers":{"@type":"Offer","priceCurrency":"EUR","availability":"https://schema.org/InStock","url":"https://www.instagram.com/p/Df5B-ipg1xP/","price":"50"},"keywords":"cena con delitto, giallo"}},{"@type":"ListItem","position":14,"item":{"@type":"Event","name":"Degustazione di panettoni","startDate":"2026-12-03T20:30:00+01:00","eventStatus":"https://schema.org/EventScheduled","eventAttendanceMode":"https://schema.org/OfflineEventAttendanceMode","location":{"@type":"Place","name":"Officina Panarari","address":{"@type":"PostalAddress","addressRegion":"BG","addressCountry":"IT","addressLocality":"Treviglio"}},"url":"https://eventibergamo.it/2026/12/03-giovedi/","offers":{"@type":"Offer","priceCurrency":"EUR","availability":"https://schema.org/InStock","url":"https://www.instagram.com/p/DgKhmXEI-Ai/","price":"20"},"keywords":"panettone, degustazione"}},{"@type":"ListItem","position":15,"item":{"@type":"Event","name":"Percorso Mindfulness","startDate":"2026-12-03T20:30:00+01:00","eventStatus":"https://schema.org/EventScheduled","eventAttendanceMode":"https://schema.org/OfflineEventAttendanceMode","location":{"@type":"Place","name":"Biblioteca di Cazzano Sant'Andrea","address":{"@type":"PostalAddress","addressRegion":"BG","addressCountry":"IT","addressLocality":"Cazzano Sant'Andrea"}},"url":"https://eventibergamo.it/2026/12/03-giovedi/"}},{"@type":"ListItem","position":16,"item":{"@type":"Event","name":"Storie officinali","startDate":"2026-12-03T20:30:00+01:00","eventStatus":"https://schema.org/EventScheduled","eventAttendanceMode":"https://schema.org/OfflineEventAttendanceMode","location":{"@type":"Place","name":"Biblioteca Centro Cultura","address":{"@type":"PostalAddress","addressRegion":"BG","addressCountry":"IT","addressLocality":"Nembro"}},"url":"https://eventibergamo.it/2026/12/03-giovedi/","keywords":"biblioterapia, lettura, presente prossimo"}},{"@type":"ListItem","position":17,"item":{"@type":"Event","name":"Tributo Gem Boy Baraman","startDate":"2026-12-03T20:30:00+01:00","eventStatus":"https://schema.org/EventScheduled","eventAttendanceMode":"https://schema.org/OfflineEventAttendanceMode","location":{"@type":"Place","name":"Revel","address":{"@type":"PostalAddress","addressRegion":"BG","addressCountry":"IT","addressLocality":"Treviglio"}},"url":"https://eventibergamo.it/2026/12/03-giovedi/","keywords":"tributo"}},{"@type":"ListItem","position":18,"item":{"@type":"Event","name":"Tributo Gem Boy Baraman","startDate":"2026-12-03T20:30:00+01:00","eventStatus":"https://schema.org/EventScheduled","eventAttendanceMode":"https://schema.org/OfflineEventAttendanceMode","location":{"@type":"Place","name":"Revel","address":{"@type":"PostalAddress","addressRegion":"BG","addressCountry":"IT","addressLocality":"Treviglio"}},"url":"https://eventibergamo.it/2026/12/03-giovedi/","keywords":"tributo"}},{"@type":"ListItem","position":19,"item":{"@type":"Event","name":"Autori al lago","startDate":"2026-12-03T20:45:00+01:00","eventStatus":"https://schema.org/EventScheduled","eventAttendanceMode":"https://schema.org/OfflineEventAttendanceMode","location":{"@type":"Place","name":"Civic center","address":{"@type":"PostalAddress","addressRegion":"BG","addressCountry":"IT","addressLocality":"Spinone al Lago"}},"url":"https://eventibergamo.it/2026/12/03-giovedi/"}},{"@type":"ListItem","position":20,"item":{"@type":"Event","name":"Questo non è amore","startDate":"2026-12-03T20:45:00+01:00","eventStatus":"https://schema.org/EventScheduled","eventAttendanceMode":"https://schema.org/OfflineEventAttendanceMode","location":{"@type":"Place","name":"Sala Consiliare del Comune di Onore","address":{"@type":"PostalAddress","addressRegion":"BG","addressCountry":"IT","addressLocality":"Onore"}},"url":"https://eventibergamo.it/2026/12/03-giovedi/","keywords":"reading teatrale, violenza sulle donne"}},{"@type":"ListItem","position":21,"item":{"@type":"Event","name":"Viaggio tra opere e storiche","startDate":"2026-12-03T20:45:00+01:00","eventStatus":"https://schema.org/EventScheduled","eventAttendanceMode":"https://schema.org/OfflineEventAttendanceMode","location":{"@type":"Place","name":"Pinacoteca Gianni Bellini","address":{"@type":"PostalAddress","addressRegion":"BG","addressCountry":"IT","addressLocality":"Sarnico"}},"url":"https://eventibergamo.it/2026/12/03-giovedi/","keywords":"arte, conversazioni"}},{"@type":"ListItem","position":22,"item":{"@type":"Event","name":"Corpi in guerra","startDate":"2026-12-03T21:00:00+01:00","eventStatus":"https://schema.org/EventScheduled","eventAttendanceMode":"https://schema.org/OfflineEventAttendanceMode","location":{"@type":"Place","name":"Ink Club","address":{"@type":"PostalAddress","addressRegion":"BG","addressCountry":"IT","addressLocality":"Bergamo"}},"url":"https://eventibergamo.it/2026/12/03-giovedi/","offers":{"@type":"Offer","priceCurrency":"EUR","availability":"https://schema.org/InStock","url":"https://www.instagram.com/p/DgPnUdDR2jW/","price":"0"},"keywords":"antispecismo, raccolta fondi, live acustico"}},{"@type":"ListItem","position":23,"item":{"@type":"Event","name":"Corso di scacchi: le aperture","startDate":"2026-12-03T21:00:00+01:00","eventStatus":"https://schema.org/EventScheduled","eventAttendanceMode":"https://schema.org/OfflineEventAttendanceMode","location":{"@type":"Place","name":"Ninfea Social Club","address":{"@type":"PostalAddress","addressRegion":"BG","addressCountry":"IT","addressLocality":"Sorisole"}},"url":"https://eventibergamo.it/2026/12/03-giovedi/","offers":{"@type":"Offer","priceCurrency":"EUR","availability":"https://schema.org/InStock","url":"https://www.instagram.com/p/Df-TX4FiCyg/","price":"0"},"keywords":"corso scacchi, 10 lezioni"}},{"@type":"ListItem","position":24,"item":{"@type":"Event","name":"Giò Fattoruso Cabaret","startDate":"2026-12-03T21:00:00+01:00","eventStatus":"https://schema.org/EventScheduled","eventAttendanceMode":"https://schema.org/OfflineEventAttendanceMode","location":{"@type":"Place","name":"Piazzale degli Alpini","address":{"@type":"PostalAddress","addressRegion":"BG","addressCountry":"IT","addressLocality":"Bergamo"}},"url":"https://eventibergamo.it/2026/12/03-giovedi/","keywords":"stand up comedy, open mic"}},{"@type":"ListItem","position":25,"item":{"@type":"Event","name":"Il bene comune","startDate":"2026-12-03T21:00:00+01:00","eventStatus":"https://schema.org/EventScheduled","eventAttendanceMode":"https://schema.org/OfflineEventAttendanceMode","location":{"@type":"Place","name":"Cinema Garden","address":{"@type":"PostalAddress","addressRegion":"BG","addressCountry":"IT","addressLocality":"Clusone"}},"url":"https://eventibergamo.it/2026/12/03-giovedi/","keywords":"rassegna d'autunno"}},{"@type":"ListItem","position":26,"item":{"@type":"Event","name":"Intrattenimento Musicale con Antonio Castro","startDate":"2026-12-03T21:00:00+01:00","eventStatus":"https://schema.org/EventScheduled","eventAttendanceMode":"https://schema.org/OfflineEventAttendanceMode","location":{"@type":"Place","name":"Manuè Ristorante Pizzeria e Friggitoria","address":{"@type":"PostalAddress","addressRegion":"BG","addressCountry":"IT","addressLocality":"Pedrengo"}},"url":"https://eventibergamo.it/2026/12/03-giovedi/"}},{"@type":"ListItem","position":27,"item":{"@type":"Event","name":"Karaoke con Gianfranco","startDate":"2026-12-03T21:00:00+01:00","eventStatus":"https://schema.org/EventScheduled","eventAttendanceMode":"https://schema.org/OfflineEventAttendanceMode","location":{"@type":"Place","name":"Kraken Factory","address":{"@type":"PostalAddress","addressRegion":"BG","addressCountry":"IT","addressLocality":"Alzano lombardo"}},"url":"https://eventibergamo.it/2026/12/03-giovedi/"}},{"@type":"ListItem","position":28,"item":{"@type":"Event","name":"Rose & The Captain in concerto","startDate":"2026-12-03T21:00:00+01:00","eventStatus":"https://schema.org/EventScheduled","eventAttendanceMode":"https://schema.org/OfflineEventAttendanceMode","location":{"@type":"Place","name":"Fly Pub","address":{"@type":"PostalAddress","addressRegion":"BG","addressCountry":"IT","addressLocality":"Bergamo"}},"url":"https://eventibergamo.it/2026/12/03-giovedi/","keywords":"rock, pub"}},{"@type":"ListItem","position":29,"item":{"@type":"Event","name":"U2 50 – The story, tributo agli U2","startDate":"2026-12-03T21:00:00+01:00","eventStatus":"https://schema.org/EventScheduled","eventAttendanceMode":"https://schema.org/OfflineEventAttendanceMode","location":{"@type":"Place","name":"Cineteatro Gavazzeni","address":{"@type":"PostalAddress","addressRegion":"BG","addressCountry":"IT","addressLocality":"Seriate"}},"url":"https://eventibergamo.it/2026/12/03-giovedi/","keywords":"tributo, u2"}},{"@type":"ListItem","position":30,"item":{"@type":"Event","name":"Va' sentiero","startDate":"2026-12-03T21:00:00+01:00","eventStatus":"https://schema.org/EventScheduled","eventAttendanceMode":"https://schema.org/OfflineEventAttendanceMode","location":{"@type":"Place","name":"Cinema Aurora","address":{"@type":"PostalAddress","addressRegion":"BG","addressCountry":"IT","addressLocality":"Grumello del Monte"}},"url":"https://eventibergamo.it/2026/12/03-giovedi/","offers":{"@type":"Offer","priceCurrency":"EUR","availability":"https://schema.org/InStock","url":"https://www.ecodibergamo.it/eventi/eppen/dettaglio/cinema/grumello-del-monte/va-sentiero_308143/","price":"7"}}},{"@type":"ListItem","position":31,"item":{"@type":"Event","name":"Tributo Vasco Rossi Vascombriccola in concerto","startDate":"2026-12-03T21:30:00+01:00","eventStatus":"https://schema.org/EventScheduled","eventAttendanceMode":"https://schema.org/OfflineEventAttendanceMode","location":{"@type":"Place","name":"OFFICINA DEL LUPPOLO SERIATE (EX BISBOCCIA)","address":{"@type":"PostalAddress","addressRegion":"BG","addressCountry":"IT","addressLocality":"Seriate"}},"url":"https://eventibergamo.it/2026/12/03-giovedi/","keywords":"tributo, vasco rossi"}},{"@type":"ListItem","position":32,"item":{"@type":"Event","name":"Pittura a Bergamo: dal Cinquecento all'Ottocento","startDate":"2026-12-03","eventStatus":"https://schema.org/EventScheduled","eventAttendanceMode":"https://schema.org/OfflineEventAttendanceMode","location":{"@type":"Place","name":"Centro Culturale San Bartolomeo","address":{"@type":"PostalAddress","addressRegion":"BG","addressCountry":"IT","addressLocality":"Bergamo"}},"url":"https://eventibergamo.it/2026/12/03-giovedi/","keywords":"pittura antica, galleria ars antiqua"}},{"@type":"ListItem","position":33,"item":{"@type":"Event","name":"Sicurezza in ambiente invernale","startDate":"2026-12-03","eventStatus":"https://schema.org/EventScheduled","eventAttendanceMode":"https://schema.org/OfflineEventAttendanceMode","location":{"@type":"Place","name":"Orobia Climbing","address":{"@type":"PostalAddress","addressRegion":"BG","addressCountry":"IT","addressLocality":"Curno"}},"url":"https://eventibergamo.it/2026/12/03-giovedi/","keywords":"soccorso alpino, sicurezza"}},{"@type":"ListItem","position":34,"item":{"@type":"Event","name":"We Dance! Batik Orio by Juice!","startDate":"2026-12-03","eventStatus":"https://schema.org/EventScheduled","eventAttendanceMode":"https://schema.org/OfflineEventAttendanceMode","location":{"@type":"Place","name":"Batik / Food.Drink.Musik","address":{"@type":"PostalAddress","addressRegion":"BG","addressCountry":"IT","addressLocality":"Orio al Serio"}},"url":"https://eventibergamo.it/2026/12/03-giovedi/"}}]}</script>
@@ -329,7 +343,7 @@ if(v)v.hidden=false;
 if(o===q){var h=document.querySelector(".giorno.corrente");if(h)h.classList.add("oggi");}
 })();
 </script>
-<script src="/app.js?v=a74e2bb2a4"></script>
+<script src="/app.js?v=f527339a58"></script>
 <script>(function(){var r=new URLSearchParams(location.search).get("ref");if(r&&/^[a-z0-9-]{1,30}$/i.test(r))window.goatcounter={referrer:r};})();</script><script data-goatcounter="https://eventibergamo.goatcounter.com/count" async src="/conta.js"></script>
 </body>
 </html>

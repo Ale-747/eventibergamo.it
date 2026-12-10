@@ -1,0 +1,32 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//eventibergamo.it//calendari//IT
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+X-WR-CALNAME:Pinacoteca Gianni Bellini\, Sarnico · Eventibergamo
+X-WR-TIMEZONE:Europe/Rome
+REFRESH-INTERVAL;VALUE=DURATION:PT12H
+X-PUBLISHED-TTL:PT12H
+BEGIN:VEVENT
+UID:2026-11-12-lezioni-di-storia-dell-arte@eventibergamo.it
+DTSTAMP:20261112T000000Z
+DTSTART:20261112T194500Z
+DTEND:20261112T214500Z
+SUMMARY:Lezioni di Storia dell'Arte
+LOCATION:Pinacoteca Gianni Bellini\, Sarnico
+DESCRIPTION:Ingresso gratis. Orari e fonte: https://eventibergamo.it/2026/
+ 11/12-giovedi/
+URL:https://eventibergamo.it/2026/11/12-giovedi/
+END:VEVENT
+BEGIN:VEVENT
+UID:2026-12-03-viaggio-tra-opere-e-storiche@eventibergamo.it
+DTSTAMP:20261203T000000Z
+DTSTART:20261203T194500Z
+DTEND:20261203T214500Z
+SUMMARY:Viaggio tra opere e storiche
+LOCATION:Pinacoteca Gianni Bellini\, Sarnico
+DESCRIPTION:Prezzo n.d.. Orari e fonte: https://eventibergamo.it/2026/12/0
+ 3-giovedi/
+URL:https://eventibergamo.it/2026/12/03-giovedi/
+END:VEVENT
+END:VCALENDAR

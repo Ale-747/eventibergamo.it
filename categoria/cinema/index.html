@@ -25,23 +25,35 @@
 <meta name="theme-color" content="#1F1D1B" media="(prefers-color-scheme: dark)">
 <meta name="theme-color" content="#EFE6D6" media="(prefers-color-scheme: light)">
 <link rel="preload" href="/font/archivo-latin-400-normal.woff2" as="font" type="font/woff2" crossorigin>
-<link rel="stylesheet" href="/stile.css?v=f7afceaa23">
+<link rel="stylesheet" href="/stile.css?v=bb45da4b40">
+<script>/* Aspetto: testo più grande e alto contrasto, scelti dal piede (localStorage eb_aspetto, vedi /privacy/) */
+(function(){var h=document.documentElement,K="eb_aspetto",C={g:"testo-grande",c:"contrasto"};h.classList.add("js");
+function leggi(){try{return JSON.parse(localStorage.getItem(K)||"{}")}catch(e){return {}}}
+var a=leggi();for(var k in C)if(a[k])h.classList.add(C[k]);
+function segna(){document.querySelectorAll("[data-aspetto]").forEach(function(b){b.setAttribute("aria-pressed",h.classList.contains(C[b.dataset.aspetto]))})}
+document.addEventListener("DOMContentLoaded",segna);window.ebSegnaAspetto=segna;
+document.addEventListener("click",function(e){var b=e.target.closest&&e.target.closest("[data-aspetto]");if(!b)return;
+var k=b.dataset.aspetto,on=!h.classList.contains(C[k]);h.classList.toggle(C[k],on);var a=leggi();if(on)a[k]=1;else delete a[k];
+try{if(Object.keys(a).length)localStorage.setItem(K,JSON.stringify(a));else localStorage.removeItem(K)}catch(x){}segna();});})();</script>
+<link rel="alternate" hreflang="it" href="https://eventibergamo.it/categoria/cinema/">
+<link rel="alternate" hreflang="en" href="https://eventibergamo.it/en/categoria/cinema/">
+<link rel="alternate" hreflang="x-default" href="https://eventibergamo.it/categoria/cinema/">
 </head>
 <body>
   <main class="guscio" id="app">
     <header>
-      <div class="marchio"><a href="/"><span class="punto"></span><b>Eventibergamo</b></a></div>
+      <div class="marchio"><a href="/"><span class="punto"></span><b>Eventibergamo</b></a><nav class="lingua" aria-label="Lingua / Language"><a class="lingua-alt sel" href="/categoria/cinema/" hreflang="it" lang="it" aria-current="true">IT</a><a class="lingua-alt" href="/en/categoria/cinema/" hreflang="en" lang="en">EN</a></nav></div>
       <div class="occhiello"><span>Categoria</span></div>
       <h1>Cinema e proiezioni<em>a Bergamo</em></h1>
       <div class="pillola">14 in arrivo · 146 in tutto</div>
       <p class="sommario">Cinema e proiezioni a Bergamo e provincia: tutti gli appuntamenti che abbiamo pubblicato, con orario, luogo, zona e prezzo dove le fonti lo dicono.  Per i film in sala e gli orari delle sale, vedi <a href="/cinema/">cinema a Bergamo</a>.</p>
     </header>
-    
+    <nav class="tabs" aria-label="Calendario"><a class="tab cal-abbona" href="/calendari/#categoria-cinema">Ricevi queste date nel calendario del telefono →</a></nav>
     <section class="giorno" id="arrivo"><h2>In arrivo</h2><ul class="lista"><li data-cat="cinema" class="primo">
         <div class="ora">19:00</div>
         <div class="corpo">
           <div class="nome"><i>🎬</i><a class="vai" href="/evento/2026-12-10-cena-e-proiezione-film/">Cena e proiezione film</a></div>
-          <div class="dove"><a href="/2026/12/10-giovedi/">giovedì 10 dicembre 2026</a> · CSA Pacì Paciana, Bergamo <span class="zona">Centro</span> </div>
+          <div class="dove"><a href="/2026/12/10-giovedi/">giovedì 10 dicembre 2026</a> · CSA Pacì Paciana, Bergamo <span class="zona" data-z="Centro">Centro</span> </div>
           <div class="kw"><span>cena</span></div>
         </div>
         <div class="prezzo nd">n.d.</div>
@@ -49,91 +61,91 @@
         <div class="ora">19:30</div>
         <div class="corpo">
           <div class="nome"><i>🎬</i><a class="vai" href="/evento/2026-12-10-cinema-e-architettura/">Cinema e architettura</a></div>
-          <div class="dove"><a href="/2026/12/10-giovedi/">giovedì 10 dicembre 2026</a> · <a href="/locale/gres-art-671-bergamo/">Gres art 671, Bergamo</a> <span class="zona">Centro</span> </div>
+          <div class="dove"><a href="/2026/12/10-giovedi/">giovedì 10 dicembre 2026</a> · <a href="/locale/gres-art-671-bergamo/">Gres art 671, Bergamo</a> <span class="zona" data-z="Centro">Centro</span> </div>
         </div>
         <div class="prezzo nd">n.d.</div>
       </li><li data-cat="cinema">
         <div class="ora">21:00</div>
         <div class="corpo">
           <div class="nome"><i>🎬</i><a class="vai" href="/evento/2026-12-10-sheep-in-the-box/">Sheep in the box</a></div>
-          <div class="dove"><a href="/2026/12/10-giovedi/">giovedì 10 dicembre 2026</a> · <a href="/locale/cinema-garden-clusone/">Cinema Garden, Clusone</a> <span class="zona">Valli</span> </div>
+          <div class="dove"><a href="/2026/12/10-giovedi/">giovedì 10 dicembre 2026</a> · <a href="/locale/cinema-garden-clusone/">Cinema Garden, Clusone</a> <span class="zona" data-z="Valli">Valli</span> </div>
         </div>
         <div class="prezzo pay">6€</div>
       </li><li data-cat="cinema">
         <div class="ora">20:30</div>
         <div class="corpo">
           <div class="nome"><i>🎬</i><a class="vai" href="/evento/2026-12-11-la-vita-da-grandi/">La Vita da Grandi</a></div>
-          <div class="dove"><a href="/2026/12/11-venerdi/">venerdì 11 dicembre 2026</a> · Cinema Iride, Costa Volpino <span class="zona">Valli</span> </div>
+          <div class="dove"><a href="/2026/12/11-venerdi/">venerdì 11 dicembre 2026</a> · Cinema Iride, Costa Volpino <span class="zona" data-z="Valli">Valli</span> </div>
         </div>
         <div class="prezzo nd">n.d.</div>
       </li><li data-cat="cinema">
         <div class="ora">21:00</div>
         <div class="corpo">
           <div class="nome"><i>🎬</i><a class="vai" href="/evento/2026-12-11-ciak-si-parla/">Ciak...si parla!</a></div>
-          <div class="dove"><a href="/2026/12/11-venerdi/">venerdì 11 dicembre 2026</a> · Biblioteca di Bottanuco, Bottanuco <span class="zona">Isola</span> </div>
+          <div class="dove"><a href="/2026/12/11-venerdi/">venerdì 11 dicembre 2026</a> · Biblioteca di Bottanuco, Bottanuco <span class="zona" data-z="Isola">Isola</span> </div>
         </div>
         <div class="prezzo">gratis</div>
       </li><li data-cat="cinema">
         <div class="ora">21:00</div>
         <div class="corpo">
           <div class="nome"><i>🎬</i><a class="vai" href="/evento/2026-12-12-se-domani-non-torno/">Se domani non torno</a></div>
-          <div class="dove"><a href="/2026/12/12-sabato/">sabato 12 dicembre 2026</a> · Cinema Aurora, Grumello del Monte <span class="zona">Bassa</span> </div>
+          <div class="dove"><a href="/2026/12/12-sabato/">sabato 12 dicembre 2026</a> · Cinema Aurora, Grumello del Monte <span class="zona" data-z="Bassa">Bassa</span> </div>
         </div>
         <div class="prezzo pay">7€</div>
       </li><li data-cat="cinema">
         <div class="ora">16:00</div>
         <div class="corpo">
           <div class="nome"><i>🎬</i><a class="vai" href="/evento/2026-12-13-dio-ride/">Dio ride</a></div>
-          <div class="dove"><a href="/2026/12/13-domenica/">domenica 13 dicembre 2026</a> · Auditorium San Zeno, Osio Sopra <span class="zona">Bassa</span> </div>
+          <div class="dove"><a href="/2026/12/13-domenica/">domenica 13 dicembre 2026</a> · Auditorium San Zeno, Osio Sopra <span class="zona" data-z="Bassa">Bassa</span> </div>
         </div>
         <div class="prezzo nd">n.d.</div>
       </li><li data-cat="cinema">
         <div class="ora">20:00</div>
         <div class="corpo">
           <div class="nome"><i>🎬</i><a class="vai" href="/evento/2026-12-14-dio-ride/">Dio ride</a></div>
-          <div class="dove"><a href="/2026/12/14-lunedi/">lunedì 14 dicembre 2026</a> · Treviglio Anteo spazioCinema, Treviglio <span class="zona">Bassa</span> </div>
+          <div class="dove"><a href="/2026/12/14-lunedi/">lunedì 14 dicembre 2026</a> · Treviglio Anteo spazioCinema, Treviglio <span class="zona" data-z="Bassa">Bassa</span> </div>
         </div>
         <div class="prezzo pay">3€</div>
       </li><li data-cat="cinema">
         <div class="ora">20:45</div>
         <div class="corpo">
           <div class="nome"><i>🎬</i><a class="vai" href="/evento/2026-12-16-cineclub-in-biblioteca/">Cineclub in Biblioteca</a></div>
-          <div class="dove"><a href="/2026/12/16-mercoledi/">mercoledì 16 dicembre 2026</a> · Biblioteca Centrale, Treviglio <span class="zona">Bassa</span> </div>
+          <div class="dove"><a href="/2026/12/16-mercoledi/">mercoledì 16 dicembre 2026</a> · Biblioteca Centrale, Treviglio <span class="zona" data-z="Bassa">Bassa</span> </div>
         </div>
         <div class="prezzo">gratis</div>
       </li><li data-cat="cinema">
         <div class="ora">20:45</div>
         <div class="corpo">
           <div class="nome"><i>🎬</i><a class="vai" href="/evento/2026-12-16-il-dio-dellamore/">Il dio dell’amore</a></div>
-          <div class="dove"><a href="/2026/12/16-mercoledi/">mercoledì 16 dicembre 2026</a> · <a href="/locale/cinema-teatro-loverini-gandino/">Cinema Teatro Loverini, Gandino</a> <span class="zona">Valli</span> </div>
+          <div class="dove"><a href="/2026/12/16-mercoledi/">mercoledì 16 dicembre 2026</a> · <a href="/locale/cinema-teatro-loverini-gandino/">Cinema Teatro Loverini, Gandino</a> <span class="zona" data-z="Valli">Valli</span> </div>
         </div>
         <div class="prezzo pay">32€</div>
       </li><li data-cat="cinema">
         <div class="ora">20:45</div>
         <div class="corpo">
           <div class="nome"><i>🎬</i><a class="vai" href="/evento/2026-12-16-l-angelo-azzurro/">L'angelo azzurro</a></div>
-          <div class="dove"><a href="/2026/12/16-mercoledi/">mercoledì 16 dicembre 2026</a> · <a href="/locale/biblioteca-di-seriate-seriate/">Biblioteca di Seriate, Seriate</a> <span class="zona">Centro</span> </div>
+          <div class="dove"><a href="/2026/12/16-mercoledi/">mercoledì 16 dicembre 2026</a> · <a href="/locale/biblioteca-di-seriate-seriate/">Biblioteca di Seriate, Seriate</a> <span class="zona" data-z="Centro">Centro</span> </div>
         </div>
         <div class="prezzo nd">n.d.</div>
       </li><li data-cat="cinema">
         <div class="ora">21:00</div>
         <div class="corpo">
           <div class="nome"><i>🎬</i><a class="vai" href="/evento/2026-12-17-palestina-26/">Palestina 26</a></div>
-          <div class="dove"><a href="/2026/12/17-giovedi/">giovedì 17 dicembre 2026</a> · <a href="/locale/cinema-garden-clusone/">Cinema Garden, Clusone</a> <span class="zona">Valli</span> </div>
+          <div class="dove"><a href="/2026/12/17-giovedi/">giovedì 17 dicembre 2026</a> · <a href="/locale/cinema-garden-clusone/">Cinema Garden, Clusone</a> <span class="zona" data-z="Valli">Valli</span> </div>
         </div>
         <div class="prezzo pay">6€</div>
       </li><li data-cat="cinema">
         <div class="ora">20:45</div>
         <div class="corpo">
           <div class="nome"><i>🎬</i><a class="vai" href="/evento/2026-12-19-la-notte-delle-fragole/">LA NOTTE DELLE FRAGOLE</a></div>
-          <div class="dove"><a href="/2026/12/19-sabato/">sabato 19 dicembre 2026</a> · Auditorium San Zeno, Osio Sopra <span class="zona">Bassa</span> </div>
+          <div class="dove"><a href="/2026/12/19-sabato/">sabato 19 dicembre 2026</a> · Auditorium San Zeno, Osio Sopra <span class="zona" data-z="Bassa">Bassa</span> </div>
         </div>
         <div class="prezzo nd">n.d.</div>
       </li><li data-cat="cinema">
         <div class="ora">21:00</div>
         <div class="corpo">
           <div class="nome"><i>🎬</i><a class="vai" href="/evento/2026-12-21-storie-parallele/">Storie parallele</a></div>
-          <div class="dove"><a href="/2026/12/21-lunedi/">lunedì 21 dicembre 2026</a> · Treviglio Anteo spazioCinema, Treviglio <span class="zona">Bassa</span> </div>
+          <div class="dove"><a href="/2026/12/21-lunedi/">lunedì 21 dicembre 2026</a> · Treviglio Anteo spazioCinema, Treviglio <span class="zona" data-z="Bassa">Bassa</span> </div>
         </div>
         <div class="prezzo pay">3€</div>
       </li></ul></section>
@@ -141,35 +153,35 @@
         <div class="ora">20:45</div>
         <div class="corpo">
           <div class="nome"><i>🎬</i><a class="vai" href="/evento/2026-12-09-le-citta-di-pianura/">Le città di pianura</a></div>
-          <div class="dove"><a href="/2026/12/09-mercoledi/">mercoledì 9 dicembre 2026</a> · <a href="/locale/cinema-teatro-loverini-gandino/">Cinema Teatro Loverini, Gandino</a> <span class="zona">Valli</span> </div>
+          <div class="dove"><a href="/2026/12/09-mercoledi/">mercoledì 9 dicembre 2026</a> · <a href="/locale/cinema-teatro-loverini-gandino/">Cinema Teatro Loverini, Gandino</a> <span class="zona" data-z="Valli">Valli</span> </div>
         </div>
         <div class="prezzo pay">32€</div>
       </li><li data-cat="cinema">
         <div class="ora">15:00</div>
         <div class="corpo">
           <div class="nome"><i>🎬</i><a class="vai" href="/evento/2026-12-09-metropolis-un-secolo-dopo-il-film-che-interroga-il-present/">Metropolis, un secolo dopo: il film che interroga il present</a></div>
-          <div class="dove"><a href="/2026/12/09-mercoledi/">mercoledì 9 dicembre 2026</a> · Cinema San Marco, Bergamo <span class="zona">Centro</span> </div>
+          <div class="dove"><a href="/2026/12/09-mercoledi/">mercoledì 9 dicembre 2026</a> · Cinema San Marco, Bergamo <span class="zona" data-z="Centro">Centro</span> </div>
         </div>
         <div class="prezzo">gratis</div>
       </li><li data-cat="cinema">
         <div class="ora">21:00</div>
         <div class="corpo">
           <div class="nome"><i>🎬</i><a class="vai" href="/evento/2026-12-06-se-domani-non-torno/">Se domani non torno</a></div>
-          <div class="dove"><a href="/2026/12/06-domenica/">domenica 6 dicembre 2026</a> · Cinema Aurora, Grumello del Monte <span class="zona">Bassa</span> </div>
+          <div class="dove"><a href="/2026/12/06-domenica/">domenica 6 dicembre 2026</a> · Cinema Aurora, Grumello del Monte <span class="zona" data-z="Bassa">Bassa</span> </div>
         </div>
         <div class="prezzo pay">7€</div>
       </li><li data-cat="cinema">
         <div class="ora">21:00</div>
         <div class="corpo">
           <div class="nome"><i>🎬</i><a class="vai" href="https://www.ecodibergamo.it/eventi/eppen/dettaglio/cinema/grumello-del-monte/se-domani-non-torno_308132/" target="_blank" rel="noopener nofollow">Se domani non torno</a></div>
-          <div class="dove"><a href="/2026/12/05-sabato/">sabato 5 dicembre 2026</a> · Cinema Aurora, Grumello del Monte <span class="zona">Bassa</span> <span class="verso">fonte ↗</span></div>
+          <div class="dove"><a href="/2026/12/05-sabato/">sabato 5 dicembre 2026</a> · Cinema Aurora, Grumello del Monte <span class="zona" data-z="Bassa">Bassa</span> <span class="verso">fonte ↗</span></div>
         </div>
         <div class="prezzo pay">7€</div>
       </li><li data-cat="cinema">
         <div class="ora">21:00</div>
         <div class="corpo">
           <div class="nome"><i>🎬</i><a class="vai" href="https://www.ecodibergamo.it/eventi/eppen/dettaglio/cinema/clusone/rassegna-dautunno-10-appuntamento_305577/" target="_blank" rel="noopener nofollow">Il bene comune</a></div>
-          <div class="dove"><a href="/2026/12/03-giovedi/">giovedì 3 dicembre 2026</a> · <a href="/locale/cinema-garden-clusone/">Cinema Garden, Clusone</a> <span class="zona">Valli</span> <span class="verso">fonte ↗</span></div>
+          <div class="dove"><a href="/2026/12/03-giovedi/">giovedì 3 dicembre 2026</a> · <a href="/locale/cinema-garden-clusone/">Cinema Garden, Clusone</a> <span class="zona" data-z="Valli">Valli</span> <span class="verso">fonte ↗</span></div>
           <div class="kw"><span>rassegna d'autunno</span></div>
         </div>
         <div class="prezzo nd">n.d.</div>
@@ -177,14 +189,14 @@
         <div class="ora">21:00</div>
         <div class="corpo">
           <div class="nome"><i>🎬</i><a class="vai" href="https://www.ecodibergamo.it/eventi/eppen/dettaglio/cinema/grumello-del-monte/va-sentiero_308143/" target="_blank" rel="noopener nofollow">Va' sentiero</a></div>
-          <div class="dove"><a href="/2026/12/03-giovedi/">giovedì 3 dicembre 2026</a> · Cinema Aurora, Grumello del Monte <span class="zona">Bassa</span> <span class="verso">fonte ↗</span></div>
+          <div class="dove"><a href="/2026/12/03-giovedi/">giovedì 3 dicembre 2026</a> · Cinema Aurora, Grumello del Monte <span class="zona" data-z="Bassa">Bassa</span> <span class="verso">fonte ↗</span></div>
         </div>
         <div class="prezzo pay">7€</div>
       </li><li data-cat="cinema">
         <div class="ora">21:00</div>
         <div class="corpo">
           <div class="nome"><i>🎬</i><a class="vai" href="https://lab80.it/it/programmazione/la-ballata-del-re-delle-api" target="_blank" rel="noopener nofollow">La ballata del re delle api</a></div>
-          <div class="dove"><a href="/2026/12/02-mercoledi/">mercoledì 2 dicembre 2026</a> · Sala dell'Orologio, CULT!, Bergamo <span class="zona">Centro</span> <span class="verso">fonte ↗</span></div>
+          <div class="dove"><a href="/2026/12/02-mercoledi/">mercoledì 2 dicembre 2026</a> · Sala dell'Orologio, CULT!, Bergamo <span class="zona" data-z="Centro">Centro</span> <span class="verso">fonte ↗</span></div>
           <div class="kw"><span>versione originale</span><span>prima visione</span></div>
         </div>
         <div class="prezzo pay">6,5€</div>
@@ -192,7 +204,7 @@
         <div class="ora">21:00</div>
         <div class="corpo">
           <div class="nome"><i>🎬</i><a class="vai" href="https://lab80.it/it/programmazione/la-gradiva" target="_blank" rel="noopener nofollow">La Gradiva</a></div>
-          <div class="dove"><a href="/2026/12/02-mercoledi/">mercoledì 2 dicembre 2026</a> · <a href="/locale/lo-schermo-bianco-bergamo/">Lo Schermo Bianco, Bergamo</a> <span class="zona">Centro</span> <span class="verso">fonte ↗</span></div>
+          <div class="dove"><a href="/2026/12/02-mercoledi/">mercoledì 2 dicembre 2026</a> · <a href="/locale/lo-schermo-bianco-bergamo/">Lo Schermo Bianco, Bergamo</a> <span class="zona" data-z="Centro">Centro</span> <span class="verso">fonte ↗</span></div>
           <div class="kw"><span>versione originale</span><span>prima visione</span></div>
         </div>
         <div class="prezzo pay">6,5€</div>
@@ -200,7 +212,7 @@
         <div class="ora">21:00</div>
         <div class="corpo">
           <div class="nome"><i>🎬</i><a class="vai" href="https://www.ecodibergamo.it/eventi/eppen/dettaglio/cinema/seriate/video-nasty_306938/" target="_blank" rel="noopener nofollow">Video Nasty</a></div>
-          <div class="dove"><a href="/2026/12/02-mercoledi/">mercoledì 2 dicembre 2026</a> · <a href="/locale/biblioteca-di-seriate-seriate/">Biblioteca di Seriate, Seriate</a> <span class="zona">Centro</span> <span class="verso">fonte ↗</span></div>
+          <div class="dove"><a href="/2026/12/02-mercoledi/">mercoledì 2 dicembre 2026</a> · <a href="/locale/biblioteca-di-seriate-seriate/">Biblioteca di Seriate, Seriate</a> <span class="zona" data-z="Centro">Centro</span> <span class="verso">fonte ↗</span></div>
           <div class="kw"><span>versione originale</span><span>sottotitoli</span></div>
         </div>
         <div class="prezzo nd">n.d.</div>
@@ -208,7 +220,7 @@
         <div class="ora">20:45</div>
         <div class="corpo">
           <div class="nome"><i>🎬</i><a class="vai" href="https://www.ecodibergamo.it/eventi/eppen/dettaglio/cinema/mozzo/visioni-di-classici-2026-psycho-di-gus-van-sant_307907/" target="_blank" rel="noopener nofollow">Psycho di Gus Van Sant</a></div>
-          <div class="dove"><a href="/2026/12/02-mercoledi/">mercoledì 2 dicembre 2026</a> · Auditorium A.M. Mozzoni, Mozzo <span class="zona">Centro</span> <span class="verso">fonte ↗</span></div>
+          <div class="dove"><a href="/2026/12/02-mercoledi/">mercoledì 2 dicembre 2026</a> · Auditorium A.M. Mozzoni, Mozzo <span class="zona" data-z="Centro">Centro</span> <span class="verso">fonte ↗</span></div>
           <div class="kw"><span>visioni di classici</span><span>remake</span><span>dibattito</span></div>
         </div>
         <div class="prezzo">gratis</div>
@@ -216,7 +228,7 @@
         <div class="ora">20:45</div>
         <div class="corpo">
           <div class="nome"><i>🎬</i><a class="vai" href="https://www.ecodibergamo.it/eventi/eppen/dettaglio/cinema/gandino/cose-lamore-cineforum-della-val-gandino_306082/" target="_blank" rel="noopener nofollow">Cos'è l'amore? (Cineforum Val Gandino)</a></div>
-          <div class="dove"><a href="/2026/12/02-mercoledi/">mercoledì 2 dicembre 2026</a> · Casa Loverini, Gandino <span class="zona">Valli</span> <span class="verso">fonte ↗</span></div>
+          <div class="dove"><a href="/2026/12/02-mercoledi/">mercoledì 2 dicembre 2026</a> · Casa Loverini, Gandino <span class="zona" data-z="Valli">Valli</span> <span class="verso">fonte ↗</span></div>
           <div class="kw"><span>cineforum</span></div>
         </div>
         <div class="prezzo pay">6€</div>
@@ -224,7 +236,7 @@
         <div class="ora">15:00</div>
         <div class="corpo">
           <div class="nome"><i>🎬</i><a class="vai" href="https://www.ecodibergamo.it/eventi/eppen/dettaglio/cinema/bergamo/il-male-non-esiste-lo-scontro-tra-comunita-e-logiche-di-sviluppo_307380/" target="_blank" rel="noopener nofollow">Il male non esiste, con le docenti UniBg</a></div>
-          <div class="dove"><a href="/2026/12/02-mercoledi/">mercoledì 2 dicembre 2026</a> · Cinema San Marco, Bergamo <span class="zona">Centro</span> <span class="verso">fonte ↗</span></div>
+          <div class="dove"><a href="/2026/12/02-mercoledi/">mercoledì 2 dicembre 2026</a> · Cinema San Marco, Bergamo <span class="zona" data-z="Centro">Centro</span> <span class="verso">fonte ↗</span></div>
           <div class="kw"><span>cinema docet</span><span>dibattito</span><span>hamaguchi</span></div>
         </div>
         <div class="prezzo">gratis</div>
@@ -232,7 +244,7 @@
         <div class="ora">21:00</div>
         <div class="corpo">
           <div class="nome"><i>🎬</i><a class="vai" href="https://lab80.it/it/programmazione/l-essere-amato" target="_blank" rel="noopener nofollow">L'essere amato</a></div>
-          <div class="dove"><a href="/2026/12/01-martedi/">martedì 1 dicembre 2026</a> · <a href="/locale/lo-schermo-bianco-bergamo/">Lo Schermo Bianco, Bergamo</a> <span class="zona">Centro</span> <span class="verso">fonte ↗</span></div>
+          <div class="dove"><a href="/2026/12/01-martedi/">martedì 1 dicembre 2026</a> · <a href="/locale/lo-schermo-bianco-bergamo/">Lo Schermo Bianco, Bergamo</a> <span class="zona" data-z="Centro">Centro</span> <span class="verso">fonte ↗</span></div>
           <div class="kw"><span>prima visione</span><span>rodrigo sorogoyen</span></div>
         </div>
         <div class="prezzo pay">6,5€</div>
@@ -240,7 +252,7 @@
         <div class="ora">21:00</div>
         <div class="corpo">
           <div class="nome"><i>🎬</i><a class="vai" href="https://www.ecodibergamo.it/eventi/eppen/dettaglio/cinema/albino/gioia-mia_306090/" target="_blank" rel="noopener nofollow">Cos'è l'amore</a></div>
-          <div class="dove"><a href="/2026/12/01-martedi/">martedì 1 dicembre 2026</a> · Nuovo CineTeatro Albino, Albino <span class="zona">Valli</span> <span class="verso">fonte ↗</span></div>
+          <div class="dove"><a href="/2026/12/01-martedi/">martedì 1 dicembre 2026</a> · Nuovo CineTeatro Albino, Albino <span class="zona" data-z="Valli">Valli</span> <span class="verso">fonte ↗</span></div>
           <div class="kw"><span>film di qualità</span></div>
         </div>
         <div class="prezzo pay">5€</div>
@@ -248,7 +260,7 @@
         <div class="ora">21:00</div>
         <div class="corpo">
           <div class="nome"><i>🎬</i><a class="vai" href="https://lab80.it/it/programmazione/radio-praga-le-onde-della-liberta" target="_blank" rel="noopener nofollow">Radio Praga – Le onde della libertà</a></div>
-          <div class="dove"><a href="/2026/12/01-martedi/">martedì 1 dicembre 2026</a> · Auditorium, CULT!, Bergamo <span class="zona">Centro</span> <span class="verso">fonte ↗</span></div>
+          <div class="dove"><a href="/2026/12/01-martedi/">martedì 1 dicembre 2026</a> · Auditorium, CULT!, Bergamo <span class="zona" data-z="Centro">Centro</span> <span class="verso">fonte ↗</span></div>
           <div class="kw"><span>prima visione</span><span>versione originale</span></div>
         </div>
         <div class="prezzo pay">6,5€</div>
@@ -256,7 +268,7 @@
         <div class="ora">20:15</div>
         <div class="corpo">
           <div class="nome"><i>🎬</i><a class="vai" href="https://lab80.it/it/programmazione/premio-ermanno-olmi-2026" target="_blank" rel="noopener nofollow">Premio Ermanno Olmi 2026</a></div>
-          <div class="dove"><a href="/2026/12/01-martedi/">martedì 1 dicembre 2026</a> · Sala dell'Orologio, CULT!, Bergamo <span class="zona">Centro</span> <span class="verso">fonte ↗</span></div>
+          <div class="dove"><a href="/2026/12/01-martedi/">martedì 1 dicembre 2026</a> · Sala dell'Orologio, CULT!, Bergamo <span class="zona" data-z="Centro">Centro</span> <span class="verso">fonte ↗</span></div>
           <div class="kw"><span>cortometraggi</span><span>premio</span><span>giovani registi</span></div>
         </div>
         <div class="prezzo">gratis</div>
@@ -264,7 +276,7 @@
         <div class="ora">21:00</div>
         <div class="corpo">
           <div class="nome"><i>🎬</i><a class="vai" href="https://www.ecodibergamo.it/eventi/eppen/dettaglio/cinema/clusone/sorry-baby_305576/" target="_blank" rel="noopener nofollow">Sorry, Baby</a></div>
-          <div class="dove"><a href="/2026/11/26-giovedi/">giovedì 26 novembre 2026</a> · <a href="/locale/cinema-garden-clusone/">Cinema Garden, Clusone</a> <span class="zona">Valli</span> <span class="verso">fonte ↗</span></div>
+          <div class="dove"><a href="/2026/11/26-giovedi/">giovedì 26 novembre 2026</a> · <a href="/locale/cinema-garden-clusone/">Cinema Garden, Clusone</a> <span class="zona" data-z="Valli">Valli</span> <span class="verso">fonte ↗</span></div>
           <div class="kw"><span>rassegna d'autunno</span></div>
         </div>
         <div class="prezzo pay">6€</div>
@@ -272,7 +284,7 @@
         <div class="ora">20:30</div>
         <div class="corpo">
           <div class="nome"><i>🎬</i><a class="vai" href="https://www.ecodibergamo.it/eventi/eppen/dettaglio/cinema/nembro/il-supplizio-dei-limiti-la-vita-e-larte-di-francesco-coter_307710/" target="_blank" rel="noopener nofollow">Il supplizio dei limiti</a></div>
-          <div class="dove"><a href="/2026/11/26-giovedi/">giovedì 26 novembre 2026</a> · Biblioteca Tullio Carrara, Nembro <span class="zona">Valli</span> <span class="verso">fonte ↗</span></div>
+          <div class="dove"><a href="/2026/11/26-giovedi/">giovedì 26 novembre 2026</a> · Biblioteca Tullio Carrara, Nembro <span class="zona" data-z="Valli">Valli</span> <span class="verso">fonte ↗</span></div>
           <div class="kw"><span>documentario</span><span>francesco coter</span></div>
         </div>
         <div class="prezzo">gratis</div>
@@ -280,7 +292,7 @@
         <div class="ora">21:00</div>
         <div class="corpo">
           <div class="nome"><i>🎬</i><a class="vai" href="https://www.ecodibergamo.it/eventi/eppen/dettaglio/cinema/bergamo/buon-viaggio_307189/" target="_blank" rel="noopener nofollow">Buon viaggio Marie</a></div>
-          <div class="dove"><a href="/2026/11/25-mercoledi/">mercoledì 25 novembre 2026</a> · <a href="/locale/cult-sala-dell-orologio-bergamo/">CULT! Sala dell'Orologio, Bergamo</a> <span class="zona">Centro</span> <span class="verso">fonte ↗</span></div>
+          <div class="dove"><a href="/2026/11/25-mercoledi/">mercoledì 25 novembre 2026</a> · <a href="/locale/cult-sala-dell-orologio-bergamo/">CULT! Sala dell'Orologio, Bergamo</a> <span class="zona" data-z="Centro">Centro</span> <span class="verso">fonte ↗</span></div>
           <div class="kw"><span>commedia</span><span>fine vita</span></div>
         </div>
         <div class="prezzo pay">6,5€</div>
@@ -288,7 +300,7 @@
         <div class="ora">21:00</div>
         <div class="corpo">
           <div class="nome"><i>🎬</i><a class="vai" href="https://lab80.it/it/programmazione/le-regole-del-gioco" target="_blank" rel="noopener nofollow">Le regole del gioco</a></div>
-          <div class="dove"><a href="/2026/11/25-mercoledi/">mercoledì 25 novembre 2026</a> · <a href="/locale/lo-schermo-bianco-bergamo/">Lo Schermo Bianco, Bergamo</a> <span class="zona">Centro</span> <span class="verso">fonte ↗</span></div>
+          <div class="dove"><a href="/2026/11/25-mercoledi/">mercoledì 25 novembre 2026</a> · <a href="/locale/lo-schermo-bianco-bergamo/">Lo Schermo Bianco, Bergamo</a> <span class="zona" data-z="Centro">Centro</span> <span class="verso">fonte ↗</span></div>
           <div class="kw"><span>ingresso libero</span></div>
         </div>
         <div class="prezzo">gratis</div>
@@ -296,7 +308,7 @@
         <div class="ora">21:00</div>
         <div class="corpo">
           <div class="nome"><i>🎬</i><a class="vai" href="https://www.ecodibergamo.it/eventi/eppen/dettaglio/cinema/seriate/video-nasty_306937/" target="_blank" rel="noopener nofollow">Video Nasty</a></div>
-          <div class="dove"><a href="/2026/11/25-mercoledi/">mercoledì 25 novembre 2026</a> · <a href="/locale/biblioteca-di-seriate-seriate/">Biblioteca di Seriate, Seriate</a> <span class="zona">Centro</span> <span class="verso">fonte ↗</span></div>
+          <div class="dove"><a href="/2026/11/25-mercoledi/">mercoledì 25 novembre 2026</a> · <a href="/locale/biblioteca-di-seriate-seriate/">Biblioteca di Seriate, Seriate</a> <span class="zona" data-z="Centro">Centro</span> <span class="verso">fonte ↗</span></div>
           <div class="kw"><span>versione originale</span></div>
         </div>
         <div class="prezzo nd">n.d.</div>
@@ -304,7 +316,7 @@
         <div class="ora">20:45</div>
         <div class="corpo">
           <div class="nome"><i>🎬</i><a class="vai" href="https://www.ecodibergamo.it/eventi/eppen/dettaglio/cinema/gandino/sorry-baby_306077/" target="_blank" rel="noopener nofollow">Sorry, Baby</a></div>
-          <div class="dove"><a href="/2026/11/25-mercoledi/">mercoledì 25 novembre 2026</a> · <a href="/locale/cinema-teatro-loverini-gandino/">Cinema Teatro Loverini, Gandino</a> <span class="zona">Valli</span> <span class="verso">fonte ↗</span></div>
+          <div class="dove"><a href="/2026/11/25-mercoledi/">mercoledì 25 novembre 2026</a> · <a href="/locale/cinema-teatro-loverini-gandino/">Cinema Teatro Loverini, Gandino</a> <span class="zona" data-z="Valli">Valli</span> <span class="verso">fonte ↗</span></div>
           <div class="kw"><span>cineforum</span></div>
         </div>
         <div class="prezzo pay">6€</div>
@@ -312,7 +324,7 @@
         <div class="ora">20:30</div>
         <div class="corpo">
           <div class="nome"><i>🎬</i><a class="vai" href="https://www.ecodibergamo.it/eventi/eppen/dettaglio/cinema/treviglio/25-novembre-se-domani-non-torno_307389/" target="_blank" rel="noopener nofollow">Se domani non torno</a></div>
-          <div class="dove"><a href="/2026/11/25-mercoledi/">mercoledì 25 novembre 2026</a> · <a href="/locale/anteo-spaziocinema-treviglio/">Anteo spazioCinema, Treviglio</a> <span class="zona">Bassa</span> <span class="verso">fonte ↗</span></div>
+          <div class="dove"><a href="/2026/11/25-mercoledi/">mercoledì 25 novembre 2026</a> · <a href="/locale/anteo-spaziocinema-treviglio/">Anteo spazioCinema, Treviglio</a> <span class="zona" data-z="Bassa">Bassa</span> <span class="verso">fonte ↗</span></div>
           <div class="kw"><span>25 novembre</span><span>violenza sulle donne</span></div>
         </div>
         <div class="prezzo nd">n.d.</div>
@@ -320,7 +332,7 @@
         <div class="ora">15:00</div>
         <div class="corpo">
           <div class="nome"><i>🎬</i><a class="vai" href="https://www.ecodibergamo.it/eventi/eppen/dettaglio/cinema/bergamo/il-confine-tra-consenso-e-giustizia-nel-film-sotto-accusa_307408/" target="_blank" rel="noopener nofollow">Sotto accusa, con le docenti UniBg</a></div>
-          <div class="dove"><a href="/2026/11/25-mercoledi/">mercoledì 25 novembre 2026</a> · Cinema San Marco, Bergamo <span class="zona">Centro</span> <span class="verso">fonte ↗</span></div>
+          <div class="dove"><a href="/2026/11/25-mercoledi/">mercoledì 25 novembre 2026</a> · Cinema San Marco, Bergamo <span class="zona" data-z="Centro">Centro</span> <span class="verso">fonte ↗</span></div>
           <div class="kw"><span>cinema docet</span><span>dibattito</span></div>
         </div>
         <div class="prezzo">gratis</div>
@@ -328,7 +340,7 @@
         <div class="ora">21:00</div>
         <div class="corpo">
           <div class="nome"><i>🎬</i><a class="vai" href="https://lab80.it/it/programmazione/la-ballata-del-re-delle-api" target="_blank" rel="noopener nofollow">La ballata del re delle api</a></div>
-          <div class="dove"><a href="/2026/11/24-martedi/">martedì 24 novembre 2026</a> · <a href="/locale/cult-auditorium-bergamo/">CULT! Auditorium, Bergamo</a> <span class="zona">Centro</span> <span class="verso">fonte ↗</span></div>
+          <div class="dove"><a href="/2026/11/24-martedi/">martedì 24 novembre 2026</a> · <a href="/locale/cult-auditorium-bergamo/">CULT! Auditorium, Bergamo</a> <span class="zona" data-z="Centro">Centro</span> <span class="verso">fonte ↗</span></div>
           <div class="kw"><span>versione originale</span><span>prima visione</span></div>
         </div>
         <div class="prezzo nd">n.d.</div>
@@ -336,7 +348,7 @@
         <div class="ora">21:00</div>
         <div class="corpo">
           <div class="nome"><i>🎬</i><a class="vai" href="https://www.ecodibergamo.it/eventi/eppen/dettaglio/cinema/albino/il-cileno_306089/" target="_blank" rel="noopener nofollow">Gioia mia</a></div>
-          <div class="dove"><a href="/2026/11/24-martedi/">martedì 24 novembre 2026</a> · Nuovo CineTeatro Albino, Albino <span class="zona">Valli</span> <span class="verso">fonte ↗</span></div>
+          <div class="dove"><a href="/2026/11/24-martedi/">martedì 24 novembre 2026</a> · Nuovo CineTeatro Albino, Albino <span class="zona" data-z="Valli">Valli</span> <span class="verso">fonte ↗</span></div>
           <div class="kw"><span>film di qualità</span></div>
         </div>
         <div class="prezzo pay">5€</div>
@@ -344,7 +356,7 @@
         <div class="ora">21:00</div>
         <div class="corpo">
           <div class="nome"><i>🎬</i><a class="vai" href="https://lab80.it/it/programmazione/l-essere-amato" target="_blank" rel="noopener nofollow">L'essere amato</a></div>
-          <div class="dove"><a href="/2026/11/24-martedi/">martedì 24 novembre 2026</a> · <a href="/locale/lo-schermo-bianco-bergamo/">Lo Schermo Bianco, Bergamo</a> <span class="zona">Centro</span> <span class="verso">fonte ↗</span></div>
+          <div class="dove"><a href="/2026/11/24-martedi/">martedì 24 novembre 2026</a> · <a href="/locale/lo-schermo-bianco-bergamo/">Lo Schermo Bianco, Bergamo</a> <span class="zona" data-z="Centro">Centro</span> <span class="verso">fonte ↗</span></div>
           <div class="kw"><span>prima visione</span></div>
         </div>
         <div class="prezzo nd">n.d.</div>
@@ -352,7 +364,7 @@
         <div class="ora">20:45</div>
         <div class="corpo">
           <div class="nome"><i>🎬</i><a class="vai" href="https://lab80.it/it/programmazione/la-gradiva" target="_blank" rel="noopener nofollow">La Gradiva</a></div>
-          <div class="dove"><a href="/2026/11/24-martedi/">martedì 24 novembre 2026</a> · <a href="/locale/cult-sala-dell-orologio-bergamo/">CULT! Sala dell'Orologio, Bergamo</a> <span class="zona">Centro</span> <span class="verso">fonte ↗</span></div>
+          <div class="dove"><a href="/2026/11/24-martedi/">martedì 24 novembre 2026</a> · <a href="/locale/cult-sala-dell-orologio-bergamo/">CULT! Sala dell'Orologio, Bergamo</a> <span class="zona" data-z="Centro">Centro</span> <span class="verso">fonte ↗</span></div>
           <div class="kw"><span>versione originale</span><span>prima visione</span></div>
         </div>
         <div class="prezzo nd">n.d.</div>
@@ -360,7 +372,7 @@
         <div class="ora">20:45</div>
         <div class="corpo">
           <div class="nome"><i>🎬</i><a class="vai" href="https://www.ecodibergamo.it/eventi/eppen/dettaglio/cinema/treviglio/i-mestieri-del-cinema-la-regia-con-gianni-amelio_305545/" target="_blank" rel="noopener nofollow">Gianni Amelio: la regia</a></div>
-          <div class="dove"><a href="/2026/11/19-giovedi/">giovedì 19 novembre 2026</a> · <a href="/locale/tnt-teatro-nuovo-treviglio/">TNT - Teatro Nuovo Treviglio, Treviglio</a> <span class="zona">Bassa</span> <span class="verso">fonte ↗</span></div>
+          <div class="dove"><a href="/2026/11/19-giovedi/">giovedì 19 novembre 2026</a> · <a href="/locale/tnt-teatro-nuovo-treviglio/">TNT - Teatro Nuovo Treviglio, Treviglio</a> <span class="zona" data-z="Bassa">Bassa</span> <span class="verso">fonte ↗</span></div>
           <div class="kw"><span>incontro col regista</span></div>
         </div>
         <div class="prezzo">gratis</div>
@@ -368,21 +380,21 @@
         <div class="ora">21:00</div>
         <div class="corpo">
           <div class="nome"><i>🎬</i><a class="vai" href="https://www.lab80.it/it/programmazione" target="_blank" rel="noopener nofollow">L'essere amato</a></div>
-          <div class="dove"><a href="/2026/11/18-mercoledi/">mercoledì 18 novembre 2026</a> · <a href="/locale/lo-schermo-bianco-bergamo/">Lo Schermo Bianco, Bergamo</a> <span class="zona">Centro</span> <span class="verso">fonte ↗</span></div>
+          <div class="dove"><a href="/2026/11/18-mercoledi/">mercoledì 18 novembre 2026</a> · <a href="/locale/lo-schermo-bianco-bergamo/">Lo Schermo Bianco, Bergamo</a> <span class="zona" data-z="Centro">Centro</span> <span class="verso">fonte ↗</span></div>
         </div>
         <div class="prezzo nd">n.d.</div>
       </li><li data-cat="cinema">
         <div class="ora">21:00</div>
         <div class="corpo">
           <div class="nome"><i>🎬</i><a class="vai" href="https://www.lab80.it/it/programmazione" target="_blank" rel="noopener nofollow">Il canto della foresta</a></div>
-          <div class="dove"><a href="/2026/11/18-mercoledi/">mercoledì 18 novembre 2026</a> · <a href="/locale/cult-sala-dell-orologio-bergamo/">CULT! Sala dell'Orologio, Bergamo</a> <span class="zona">Centro</span> <span class="verso">fonte ↗</span></div>
+          <div class="dove"><a href="/2026/11/18-mercoledi/">mercoledì 18 novembre 2026</a> · <a href="/locale/cult-sala-dell-orologio-bergamo/">CULT! Sala dell'Orologio, Bergamo</a> <span class="zona" data-z="Centro">Centro</span> <span class="verso">fonte ↗</span></div>
         </div>
         <div class="prezzo nd">n.d.</div>
       </li><li data-cat="cinema">
         <div class="ora">20:45</div>
         <div class="corpo">
           <div class="nome"><i>🎬</i><a class="vai" href="https://www.ecodibergamo.it/eventi/eppen/dettaglio/cinema/gandino/buon-viaggio-marie-cineforum-della-val-gandino_306080/" target="_blank" rel="noopener nofollow">Buon viaggio, Marie</a></div>
-          <div class="dove"><a href="/2026/11/18-mercoledi/">mercoledì 18 novembre 2026</a> · <a href="/locale/cinema-teatro-loverini-gandino/">Cinema Teatro Loverini, Gandino</a> <span class="zona">Valli</span> <span class="verso">fonte ↗</span></div>
+          <div class="dove"><a href="/2026/11/18-mercoledi/">mercoledì 18 novembre 2026</a> · <a href="/locale/cinema-teatro-loverini-gandino/">Cinema Teatro Loverini, Gandino</a> <span class="zona" data-z="Valli">Valli</span> <span class="verso">fonte ↗</span></div>
           <div class="kw"><span>cineforum</span></div>
         </div>
         <div class="prezzo pay">6€</div>
@@ -390,14 +402,14 @@
         <div class="ora">20:45</div>
         <div class="corpo">
           <div class="nome"><i>🎬</i><a class="vai" href="https://www.ecodibergamo.it/eventi/eppen/dettaglio/cinema/treviglio/non-moriro-di-fame_307260/" target="_blank" rel="noopener nofollow">Non morirò di fame</a></div>
-          <div class="dove"><a href="/2026/11/18-mercoledi/">mercoledì 18 novembre 2026</a> · <a href="/locale/anteo-spaziocinema-treviglio/">Anteo spazioCinema, Treviglio</a> <span class="zona">Bassa</span> <span class="verso">fonte ↗</span></div>
+          <div class="dove"><a href="/2026/11/18-mercoledi/">mercoledì 18 novembre 2026</a> · <a href="/locale/anteo-spaziocinema-treviglio/">Anteo spazioCinema, Treviglio</a> <span class="zona" data-z="Bassa">Bassa</span> <span class="verso">fonte ↗</span></div>
         </div>
         <div class="prezzo pay">3€</div>
       </li><li data-cat="cinema">
         <div class="ora">15:00</div>
         <div class="corpo">
           <div class="nome"><i>🎬</i><a class="vai" href="https://www.ecodibergamo.it/eventi/eppen/dettaglio/cinema/bergamo/il-peso-delle-scelte-la-storia-del-quaderno-di-tommaso_307405/" target="_blank" rel="noopener nofollow">Il quaderno di Tommaso</a></div>
-          <div class="dove"><a href="/2026/11/18-mercoledi/">mercoledì 18 novembre 2026</a> · Cinema San Marco, Bergamo <span class="zona">Centro</span> <span class="verso">fonte ↗</span></div>
+          <div class="dove"><a href="/2026/11/18-mercoledi/">mercoledì 18 novembre 2026</a> · Cinema San Marco, Bergamo <span class="zona" data-z="Centro">Centro</span> <span class="verso">fonte ↗</span></div>
           <div class="kw"><span>cinema docet</span><span>dibattito</span></div>
         </div>
         <div class="prezzo">gratis</div>
@@ -405,7 +417,7 @@
         <div class="ora">21:00</div>
         <div class="corpo">
           <div class="nome"><i>🎬</i><a class="vai" href="https://www.ecodibergamo.it/eventi/eppen/dettaglio/cinema/albino/le-citta-di-pianura_306088/" target="_blank" rel="noopener nofollow">Il cileno</a></div>
-          <div class="dove"><a href="/2026/11/17-martedi/">martedì 17 novembre 2026</a> · Nuovo CineTeatro Albino, Albino <span class="zona">Valli</span> <span class="verso">fonte ↗</span></div>
+          <div class="dove"><a href="/2026/11/17-martedi/">martedì 17 novembre 2026</a> · Nuovo CineTeatro Albino, Albino <span class="zona" data-z="Valli">Valli</span> <span class="verso">fonte ↗</span></div>
           <div class="kw"><span>film di qualità</span></div>
         </div>
         <div class="prezzo pay">5€</div>
@@ -413,14 +425,14 @@
         <div class="ora">21:00</div>
         <div class="corpo">
           <div class="nome"><i>🎬</i><a class="vai" href="https://www.lab80.it/it/programmazione" target="_blank" rel="noopener nofollow">L'essere amato</a></div>
-          <div class="dove"><a href="/2026/11/17-martedi/">martedì 17 novembre 2026</a> · <a href="/locale/lo-schermo-bianco-bergamo/">Lo Schermo Bianco, Bergamo</a> <span class="zona">Centro</span> <span class="verso">fonte ↗</span></div>
+          <div class="dove"><a href="/2026/11/17-martedi/">martedì 17 novembre 2026</a> · <a href="/locale/lo-schermo-bianco-bergamo/">Lo Schermo Bianco, Bergamo</a> <span class="zona" data-z="Centro">Centro</span> <span class="verso">fonte ↗</span></div>
         </div>
         <div class="prezzo nd">n.d.</div>
       </li><li data-cat="cinema">
         <div class="ora">21:00</div>
         <div class="corpo">
           <div class="nome"><i>🎬</i><a class="vai" href="https://www.lab80.it/it/programmazione" target="_blank" rel="noopener nofollow">How to Have Sex</a></div>
-          <div class="dove"><a href="/2026/11/17-martedi/">martedì 17 novembre 2026</a> · <a href="/locale/cult-sala-dell-orologio-bergamo/">CULT! Sala dell'Orologio, Bergamo</a> <span class="zona">Centro</span> <span class="verso">fonte ↗</span></div>
+          <div class="dove"><a href="/2026/11/17-martedi/">martedì 17 novembre 2026</a> · <a href="/locale/cult-sala-dell-orologio-bergamo/">CULT! Sala dell'Orologio, Bergamo</a> <span class="zona" data-z="Centro">Centro</span> <span class="verso">fonte ↗</span></div>
           <div class="kw"><span>versione originale</span></div>
         </div>
         <div class="prezzo nd">n.d.</div>
@@ -428,14 +440,14 @@
         <div class="ora">21:00</div>
         <div class="corpo">
           <div class="nome"><i>🎬</i><a class="vai" href="https://www.lab80.it/it/programmazione" target="_blank" rel="noopener nofollow">Il canto della foresta</a></div>
-          <div class="dove"><a href="/2026/11/17-martedi/">martedì 17 novembre 2026</a> · <a href="/locale/cult-auditorium-bergamo/">CULT! Auditorium, Bergamo</a> <span class="zona">Centro</span> <span class="verso">fonte ↗</span></div>
+          <div class="dove"><a href="/2026/11/17-martedi/">martedì 17 novembre 2026</a> · <a href="/locale/cult-auditorium-bergamo/">CULT! Auditorium, Bergamo</a> <span class="zona" data-z="Centro">Centro</span> <span class="verso">fonte ↗</span></div>
         </div>
         <div class="prezzo nd">n.d.</div>
       </li><li data-cat="cinema">
         <div class="ora">20:15</div>
         <div class="corpo">
           <div class="nome"><i>🎬</i><a class="vai" href="https://www.instagram.com/p/Dfh0V7sDOGO/" target="_blank" rel="noopener nofollow">Patagonian Chimeras</a></div>
-          <div class="dove"><a href="/2026/11/17-martedi/">martedì 17 novembre 2026</a> · Orobia Climbing, Curno <span class="zona">Centro</span> <span class="verso">fonte ↗</span></div>
+          <div class="dove"><a href="/2026/11/17-martedi/">martedì 17 novembre 2026</a> · Orobia Climbing, Curno <span class="zona" data-z="Centro">Centro</span> <span class="verso">fonte ↗</span></div>
           <div class="kw"><span>proiezione</span><span>alpinismo</span></div>
         </div>
         <div class="prezzo pay">10€</div>
@@ -443,7 +455,7 @@
         <div class="ora">21:00</div>
         <div class="corpo">
           <div class="nome"><i>🎬</i><a class="vai" href="https://www.lab80.it/it/programmazione" target="_blank" rel="noopener nofollow">L'impero dei sensi</a></div>
-          <div class="dove"><a href="/2026/11/16-lunedi/">lunedì 16 novembre 2026</a> · <a href="/locale/lo-schermo-bianco-bergamo/">Lo Schermo Bianco, Bergamo</a> <span class="zona">Centro</span> <span class="verso">fonte ↗</span></div>
+          <div class="dove"><a href="/2026/11/16-lunedi/">lunedì 16 novembre 2026</a> · <a href="/locale/lo-schermo-bianco-bergamo/">Lo Schermo Bianco, Bergamo</a> <span class="zona" data-z="Centro">Centro</span> <span class="verso">fonte ↗</span></div>
           <div class="kw"><span>versione originale</span></div>
         </div>
         <div class="prezzo nd">n.d.</div>
@@ -451,7 +463,7 @@
         <div class="ora">20:45</div>
         <div class="corpo">
           <div class="nome"><i>🎬</i><a class="vai" href="https://www.lab80.it/it/programmazione" target="_blank" rel="noopener nofollow">La Gradiva</a></div>
-          <div class="dove"><a href="/2026/11/16-lunedi/">lunedì 16 novembre 2026</a> · <a href="/locale/cult-auditorium-bergamo/">CULT! Auditorium, Bergamo</a> <span class="zona">Centro</span> <span class="verso">fonte ↗</span></div>
+          <div class="dove"><a href="/2026/11/16-lunedi/">lunedì 16 novembre 2026</a> · <a href="/locale/cult-auditorium-bergamo/">CULT! Auditorium, Bergamo</a> <span class="zona" data-z="Centro">Centro</span> <span class="verso">fonte ↗</span></div>
           <div class="kw"><span>versione originale</span></div>
         </div>
         <div class="prezzo nd">n.d.</div>
@@ -459,7 +471,7 @@
         <div class="ora">20:00</div>
         <div class="corpo">
           <div class="nome"><i>🎬</i><a class="vai" href="https://www.ecodibergamo.it/eventi/eppen/dettaglio/cinema/treviglio/digger_305806/" target="_blank" rel="noopener nofollow">Digger</a></div>
-          <div class="dove"><a href="/2026/11/16-lunedi/">lunedì 16 novembre 2026</a> · <a href="/locale/anteo-spaziocinema-treviglio/">Anteo spazioCinema, Treviglio</a> <span class="zona">Bassa</span> <span class="verso">fonte ↗</span></div>
+          <div class="dove"><a href="/2026/11/16-lunedi/">lunedì 16 novembre 2026</a> · <a href="/locale/anteo-spaziocinema-treviglio/">Anteo spazioCinema, Treviglio</a> <span class="zona" data-z="Bassa">Bassa</span> <span class="verso">fonte ↗</span></div>
           <div class="kw"><span>commedia nera</span></div>
         </div>
         <div class="prezzo pay">3€</div>
@@ -467,7 +479,7 @@
         <div class="ora">21:00</div>
         <div class="corpo">
           <div class="nome"><i>🎬</i><a class="vai" href="https://www.lab80.it/it/programmazione" target="_blank" rel="noopener nofollow">Il canto della foresta</a></div>
-          <div class="dove"><a href="/2026/11/12-giovedi/">giovedì 12 novembre 2026</a> · <a href="/locale/cult-auditorium-bergamo/">CULT! Auditorium, Bergamo</a> <span class="zona">Centro</span> <span class="verso">fonte ↗</span></div>
+          <div class="dove"><a href="/2026/11/12-giovedi/">giovedì 12 novembre 2026</a> · <a href="/locale/cult-auditorium-bergamo/">CULT! Auditorium, Bergamo</a> <span class="zona" data-z="Centro">Centro</span> <span class="verso">fonte ↗</span></div>
           <div class="kw"><span>vincent munier</span><span>incontro in sala</span></div>
         </div>
         <div class="prezzo nd">n.d.</div>
@@ -475,7 +487,7 @@
         <div class="ora">21:00</div>
         <div class="corpo">
           <div class="nome"><i>🎬</i><a class="vai" href="https://www.ecodibergamo.it/eventi/eppen/dettaglio/cinema/clusone/rassegna-dautunno-7-appuntamento_305574/" target="_blank" rel="noopener nofollow">Santiago, un cammino per ricominciare</a></div>
-          <div class="dove"><a href="/2026/11/12-giovedi/">giovedì 12 novembre 2026</a> · <a href="/locale/cinema-garden-clusone/">Cinema Garden, Clusone</a> <span class="zona">Valli</span> <span class="verso">fonte ↗</span></div>
+          <div class="dove"><a href="/2026/11/12-giovedi/">giovedì 12 novembre 2026</a> · <a href="/locale/cinema-garden-clusone/">Cinema Garden, Clusone</a> <span class="zona" data-z="Valli">Valli</span> <span class="verso">fonte ↗</span></div>
           <div class="kw"><span>rassegna d'autunno</span></div>
         </div>
         <div class="prezzo pay">6€</div>
@@ -483,7 +495,7 @@
         <div class="ora">21:00</div>
         <div class="corpo">
           <div class="nome"><i>🎬</i><a class="vai" href="https://www.ecodibergamo.it/eventi/eppen/dettaglio/cinema/seriate/video-nasty-rassegna-di-proiezioni-in-lingua-originale_306935/" target="_blank" rel="noopener nofollow">Video Nasty</a></div>
-          <div class="dove"><a href="/2026/11/11-mercoledi/">mercoledì 11 novembre 2026</a> · <a href="/locale/biblioteca-di-seriate-seriate/">Biblioteca di Seriate, Seriate</a> <span class="zona">Centro</span> <span class="verso">fonte ↗</span></div>
+          <div class="dove"><a href="/2026/11/11-mercoledi/">mercoledì 11 novembre 2026</a> · <a href="/locale/biblioteca-di-seriate-seriate/">Biblioteca di Seriate, Seriate</a> <span class="zona" data-z="Centro">Centro</span> <span class="verso">fonte ↗</span></div>
           <div class="kw"><span>lingua originale</span><span>sottotitoli</span></div>
         </div>
         <div class="prezzo nd">n.d.</div>
@@ -491,7 +503,7 @@
         <div class="ora">17:00</div>
         <div class="corpo">
           <div class="nome"><i>🎬</i><a class="vai" href="https://www.lab80.it/it/programmazione" target="_blank" rel="noopener nofollow">Fatherland</a></div>
-          <div class="dove"><a href="/2026/11/11-mercoledi/">mercoledì 11 novembre 2026</a> · <a href="/locale/cult-sala-dell-orologio-bergamo/">CULT! Sala dell'Orologio, Bergamo</a> <span class="zona">Centro</span> <span class="verso">fonte ↗</span></div>
+          <div class="dove"><a href="/2026/11/11-mercoledi/">mercoledì 11 novembre 2026</a> · <a href="/locale/cult-sala-dell-orologio-bergamo/">CULT! Sala dell'Orologio, Bergamo</a> <span class="zona" data-z="Centro">Centro</span> <span class="verso">fonte ↗</span></div>
           <div class="kw"><span>pomeriggio al cinema</span></div>
         </div>
         <div class="prezzo nd">n.d.</div>
@@ -499,7 +511,7 @@
         <div class="ora">10:00</div>
         <div class="corpo">
           <div class="nome"><i>🎬</i><a class="vai" href="https://www.ecodibergamo.it/eventi/eppen/dettaglio/cinema/bergamo/made_307169/" target="_blank" rel="noopener nofollow">MADE Film Festival</a></div>
-          <div class="dove"><a href="/2026/11/11-mercoledi/">mercoledì 11 novembre 2026</a> · <a href="/locale/daste-bergamo/">Daste, Bergamo</a> <span class="zona">Centro</span> <span class="verso">fonte ↗</span></div>
+          <div class="dove"><a href="/2026/11/11-mercoledi/">mercoledì 11 novembre 2026</a> · <a href="/locale/daste-bergamo/">Daste, Bergamo</a> <span class="zona" data-z="Centro">Centro</span> <span class="verso">fonte ↗</span></div>
           <div class="kw"><span>cinema e lavoro</span><span>festival</span></div>
         </div>
         <div class="prezzo nd">n.d.</div>
@@ -507,7 +519,7 @@
         <div class="ora">21:00</div>
         <div class="corpo">
           <div class="nome"><i>🎬</i><a class="vai" href="https://www.ecodibergamo.it/eventi/eppen/dettaglio/cinema/albino/il-figlio-del-deserto_306087/" target="_blank" rel="noopener nofollow">Le città di pianura</a></div>
-          <div class="dove"><a href="/2026/11/10-martedi/">martedì 10 novembre 2026</a> · Nuovo CineTeatro Albino, Albino <span class="zona">Valli</span> <span class="verso">fonte ↗</span></div>
+          <div class="dove"><a href="/2026/11/10-martedi/">martedì 10 novembre 2026</a> · Nuovo CineTeatro Albino, Albino <span class="zona" data-z="Valli">Valli</span> <span class="verso">fonte ↗</span></div>
           <div class="kw"><span>film di qualità</span></div>
         </div>
         <div class="prezzo pay">5€</div>
@@ -515,7 +527,7 @@
         <div class="ora">21:00</div>
         <div class="corpo">
           <div class="nome"><i>🎬</i><a class="vai" href="https://www.lab80.it/it/programmazione" target="_blank" rel="noopener nofollow">Nel silenzio delle stanze</a></div>
-          <div class="dove"><a href="/2026/11/10-martedi/">martedì 10 novembre 2026</a> · <a href="/locale/lo-schermo-bianco-bergamo/">Lo Schermo Bianco, Bergamo</a> <span class="zona">Centro</span> <span class="verso">fonte ↗</span></div>
+          <div class="dove"><a href="/2026/11/10-martedi/">martedì 10 novembre 2026</a> · <a href="/locale/lo-schermo-bianco-bergamo/">Lo Schermo Bianco, Bergamo</a> <span class="zona" data-z="Centro">Centro</span> <span class="verso">fonte ↗</span></div>
           <div class="kw"><span>prima visione</span></div>
         </div>
         <div class="prezzo nd">n.d.</div>
@@ -523,7 +535,7 @@
         <div class="ora">21:00</div>
         <div class="corpo">
           <div class="nome"><i>🎬</i><a class="vai" href="https://www.lab80.it/it/programmazione" target="_blank" rel="noopener nofollow">La guerra dei prezzi</a></div>
-          <div class="dove"><a href="/2026/11/10-martedi/">martedì 10 novembre 2026</a> · <a href="/locale/cult-auditorium-bergamo/">CULT! Auditorium, Bergamo</a> <span class="zona">Centro</span> <span class="verso">fonte ↗</span></div>
+          <div class="dove"><a href="/2026/11/10-martedi/">martedì 10 novembre 2026</a> · <a href="/locale/cult-auditorium-bergamo/">CULT! Auditorium, Bergamo</a> <span class="zona" data-z="Centro">Centro</span> <span class="verso">fonte ↗</span></div>
           <div class="kw"><span>prima visione</span></div>
         </div>
         <div class="prezzo nd">n.d.</div>
@@ -531,7 +543,7 @@
         <div class="ora">21:00</div>
         <div class="corpo">
           <div class="nome"><i>🎬</i><a class="vai" href="https://www.lab80.it/it/programmazione" target="_blank" rel="noopener nofollow">Minnie and Moskowitz</a></div>
-          <div class="dove"><a href="/2026/11/09-lunedi/">lunedì 9 novembre 2026</a> · <a href="/locale/lo-schermo-bianco-bergamo/">Lo Schermo Bianco, Bergamo</a> <span class="zona">Centro</span> <span class="verso">fonte ↗</span></div>
+          <div class="dove"><a href="/2026/11/09-lunedi/">lunedì 9 novembre 2026</a> · <a href="/locale/lo-schermo-bianco-bergamo/">Lo Schermo Bianco, Bergamo</a> <span class="zona" data-z="Centro">Centro</span> <span class="verso">fonte ↗</span></div>
           <div class="kw"><span>cassavetes</span><span>versione originale</span></div>
         </div>
         <div class="prezzo nd">n.d.</div>
@@ -539,7 +551,7 @@
         <div class="ora">20:00</div>
         <div class="corpo">
           <div class="nome"><i>🎬</i><a class="vai" href="https://www.ecodibergamo.it/eventi/eppen/dettaglio/cinema/treviglio/lestranea_305807/" target="_blank" rel="noopener nofollow">L'Estranea</a></div>
-          <div class="dove"><a href="/2026/11/09-lunedi/">lunedì 9 novembre 2026</a> · <a href="/locale/anteo-spaziocinema-treviglio/">Anteo spazioCinema, Treviglio</a> <span class="zona">Bassa</span> <span class="verso">fonte ↗</span></div>
+          <div class="dove"><a href="/2026/11/09-lunedi/">lunedì 9 novembre 2026</a> · <a href="/locale/anteo-spaziocinema-treviglio/">Anteo spazioCinema, Treviglio</a> <span class="zona" data-z="Bassa">Bassa</span> <span class="verso">fonte ↗</span></div>
           <div class="kw"><span>thriller psicologico</span><span>venezia</span></div>
         </div>
         <div class="prezzo pay">3€</div>
@@ -547,7 +559,7 @@
         <div class="ora">18:00</div>
         <div class="corpo">
           <div class="nome"><i>🎬</i><a class="vai" href="https://www.ecodibergamo.it/eventi/eppen/dettaglio/cinema/orio-al-serio/se-domani-non-torno-incontro-con-il-cast-e-laregista-a-uci-orio_307114/" target="_blank" rel="noopener nofollow">Se domani non torno: con cast e regista</a></div>
-          <div class="dove"><a href="/2026/11/08-domenica/">domenica 8 novembre 2026</a> · UCI Cinemas, Orio al Serio <span class="zona">Centro</span> <span class="verso">fonte ↗</span></div>
+          <div class="dove"><a href="/2026/11/08-domenica/">domenica 8 novembre 2026</a> · UCI Cinemas, Orio al Serio <span class="zona" data-z="Centro">Centro</span> <span class="verso">fonte ↗</span></div>
           <div class="kw"><span>incontro</span><span>regista</span></div>
         </div>
         <div class="prezzo nd">n.d.</div>
@@ -555,7 +567,7 @@
         <div class="ora">21:00</div>
         <div class="corpo">
           <div class="nome"><i>🎬</i><a class="vai" href="https://www.lab80.it/it/programmazione" target="_blank" rel="noopener nofollow">Nel silenzio delle stanze</a></div>
-          <div class="dove"><a href="/2026/11/07-sabato/">sabato 7 novembre 2026</a> · <a href="/locale/lo-schermo-bianco-bergamo/">Lo Schermo Bianco, Bergamo</a> <span class="zona">Centro</span> <span class="verso">fonte ↗</span></div>
+          <div class="dove"><a href="/2026/11/07-sabato/">sabato 7 novembre 2026</a> · <a href="/locale/lo-schermo-bianco-bergamo/">Lo Schermo Bianco, Bergamo</a> <span class="zona" data-z="Centro">Centro</span> <span class="verso">fonte ↗</span></div>
           <div class="kw"><span>prima visione</span></div>
         </div>
         <div class="prezzo nd">n.d.</div>
@@ -563,7 +575,7 @@
         <div class="ora">21:00</div>
         <div class="corpo">
           <div class="nome"><i>🎬</i><a class="vai" href="https://www.lab80.it/it/programmazione" target="_blank" rel="noopener nofollow">Hope</a></div>
-          <div class="dove"><a href="/2026/11/06-venerdi/">venerdì 6 novembre 2026</a> · Sala dell'Orologio, CULT!, Bergamo <span class="zona">Centro</span> <span class="verso">fonte ↗</span></div>
+          <div class="dove"><a href="/2026/11/06-venerdi/">venerdì 6 novembre 2026</a> · Sala dell'Orologio, CULT!, Bergamo <span class="zona" data-z="Centro">Centro</span> <span class="verso">fonte ↗</span></div>
           <div class="kw"><span>prima visione</span><span>vos</span></div>
         </div>
         <div class="prezzo nd">n.d.</div>
@@ -571,7 +583,7 @@
         <div class="ora">21:00</div>
         <div class="corpo">
           <div class="nome"><i>🎬</i><a class="vai" href="https://www.ecodibergamo.it/eventi/eppen/dettaglio/cinema/nembro/film-se-domani-non-torno_307274/" target="_blank" rel="noopener nofollow">Se domani non torno</a></div>
-          <div class="dove"><a href="/2026/11/06-venerdi/">venerdì 6 novembre 2026</a> · Cineteatro San Filippo Neri, Nembro <span class="zona">Valli</span> <span class="verso">fonte ↗</span></div>
+          <div class="dove"><a href="/2026/11/06-venerdi/">venerdì 6 novembre 2026</a> · Cineteatro San Filippo Neri, Nembro <span class="zona" data-z="Valli">Valli</span> <span class="verso">fonte ↗</span></div>
           <div class="kw"><span>giulia cecchettin</span></div>
         </div>
         <div class="prezzo pay">8€</div>
@@ -579,7 +591,7 @@
         <div class="ora">21:00</div>
         <div class="corpo">
           <div class="nome"><i>🎬</i><a class="vai" href="https://www.ecodibergamo.it/eventi/eppen/dettaglio/cinema/clusone/rassegna-dautunno-6-appuntamento_305573/" target="_blank" rel="noopener nofollow">Tony – Diario di un giovane cuoco</a></div>
-          <div class="dove"><a href="/2026/11/05-giovedi/">giovedì 5 novembre 2026</a> · <a href="/locale/cinema-garden-clusone/">Cinema Garden, Clusone</a> <span class="zona">Valli</span> <span class="verso">fonte ↗</span></div>
+          <div class="dove"><a href="/2026/11/05-giovedi/">giovedì 5 novembre 2026</a> · <a href="/locale/cinema-garden-clusone/">Cinema Garden, Clusone</a> <span class="zona" data-z="Valli">Valli</span> <span class="verso">fonte ↗</span></div>
           <div class="kw"><span>rassegna d'autunno</span></div>
         </div>
         <div class="prezzo pay">6€</div>
@@ -587,7 +599,7 @@
         <div class="ora">20:30</div>
         <div class="corpo">
           <div class="nome"><i>🎬</i><a class="vai" href="https://www.ecodibergamo.it/eventi/eppen/dettaglio/cinema/bergamo/the-chosen_307128/" target="_blank" rel="noopener nofollow">The Chosen: anteprima sesta stagione</a></div>
-          <div class="dove"><a href="/2026/11/05-giovedi/">giovedì 5 novembre 2026</a> · Sala di via Corridoni 97, Bergamo <span class="zona">Centro</span> <span class="verso">fonte ↗</span></div>
+          <div class="dove"><a href="/2026/11/05-giovedi/">giovedì 5 novembre 2026</a> · Sala di via Corridoni 97, Bergamo <span class="zona" data-z="Centro">Centro</span> <span class="verso">fonte ↗</span></div>
           <div class="kw"><span>serie tv</span><span>ingresso libero</span></div>
         </div>
         <div class="prezzo">gratis</div>
@@ -595,7 +607,7 @@
         <div class="ora">20:00</div>
         <div class="corpo">
           <div class="nome"><i>🎬</i><a class="vai" href="https://www.ecodibergamo.it/eventi/eppen/dettaglio/cinema/treviglio/masterclass-la-nouvelle-vague-con-andrea-chimento_305532/" target="_blank" rel="noopener nofollow">La Nouvelle Vague</a></div>
-          <div class="dove"><a href="/2026/11/05-giovedi/">giovedì 5 novembre 2026</a> · <a href="/locale/anteo-spaziocinema-treviglio/">Anteo spazioCinema, Treviglio</a> <span class="zona">Bassa</span> <span class="verso">fonte ↗</span></div>
+          <div class="dove"><a href="/2026/11/05-giovedi/">giovedì 5 novembre 2026</a> · <a href="/locale/anteo-spaziocinema-treviglio/">Anteo spazioCinema, Treviglio</a> <span class="zona" data-z="Bassa">Bassa</span> <span class="verso">fonte ↗</span></div>
           <div class="kw"><span>masterclass</span><span>andrea chimento</span></div>
         </div>
         <div class="prezzo pay">9€</div>
@@ -603,7 +615,7 @@
         <div class="ora">21:00</div>
         <div class="corpo">
           <div class="nome"><i>🎬</i><a class="vai" href="https://lab80.it/it/programmazione/fatherland" target="_blank" rel="noopener nofollow">Fatherland</a></div>
-          <div class="dove"><a href="/2026/11/04-mercoledi/">mercoledì 4 novembre 2026</a> · <a href="/locale/cult-auditorium-bergamo/">CULT! Auditorium, Bergamo</a> <span class="zona">Centro</span> <span class="verso">fonte ↗</span></div>
+          <div class="dove"><a href="/2026/11/04-mercoledi/">mercoledì 4 novembre 2026</a> · <a href="/locale/cult-auditorium-bergamo/">CULT! Auditorium, Bergamo</a> <span class="zona" data-z="Centro">Centro</span> <span class="verso">fonte ↗</span></div>
           <div class="kw"><span>versione originale</span></div>
         </div>
         <div class="prezzo pay">6,5€</div>
@@ -611,7 +623,7 @@
         <div class="ora">21:00</div>
         <div class="corpo">
           <div class="nome"><i>🎬</i><a class="vai" href="https://www.ecodibergamo.it/eventi/eppen/dettaglio/cinema/seriate/cronaca-degli-anni-di-brace_306047/" target="_blank" rel="noopener nofollow">Cronaca degli anni di brace</a></div>
-          <div class="dove"><a href="/2026/11/04-mercoledi/">mercoledì 4 novembre 2026</a> · <a href="/locale/biblioteca-di-seriate-seriate/">Biblioteca di Seriate, Seriate</a> <span class="zona">Centro</span> <span class="verso">fonte ↗</span></div>
+          <div class="dove"><a href="/2026/11/04-mercoledi/">mercoledì 4 novembre 2026</a> · <a href="/locale/biblioteca-di-seriate-seriate/">Biblioteca di Seriate, Seriate</a> <span class="zona" data-z="Centro">Centro</span> <span class="verso">fonte ↗</span></div>
           <div class="kw"><span>versione originale</span><span>su prenotazione</span></div>
         </div>
         <div class="prezzo nd">n.d.</div>
@@ -619,7 +631,7 @@
         <div class="ora">20:45</div>
         <div class="corpo">
           <div class="nome"><i>🎬</i><a class="vai" href="https://lab80.it/it/programmazione/minari" target="_blank" rel="noopener nofollow">Minari</a></div>
-          <div class="dove"><a href="/2026/11/04-mercoledi/">mercoledì 4 novembre 2026</a> · <a href="/locale/lo-schermo-bianco-bergamo/">Lo Schermo Bianco, Bergamo</a> <span class="zona">Centro</span> <span class="verso">fonte ↗</span></div>
+          <div class="dove"><a href="/2026/11/04-mercoledi/">mercoledì 4 novembre 2026</a> · <a href="/locale/lo-schermo-bianco-bergamo/">Lo Schermo Bianco, Bergamo</a> <span class="zona" data-z="Centro">Centro</span> <span class="verso">fonte ↗</span></div>
           <div class="kw"><span>lost in translation</span><span>su prenotazione</span></div>
         </div>
         <div class="prezzo">gratis</div>
@@ -627,7 +639,7 @@
         <div class="ora">20:45</div>
         <div class="corpo">
           <div class="nome"><i>🎬</i><a class="vai" href="https://lab80.it/it/programmazione/il-pianeta-selvaggio" target="_blank" rel="noopener nofollow">Il pianeta selvaggio</a></div>
-          <div class="dove"><a href="/2026/11/04-mercoledi/">mercoledì 4 novembre 2026</a> · <a href="/locale/cult-sala-dell-orologio-bergamo/">CULT! Sala dell'Orologio, Bergamo</a> <span class="zona">Centro</span> <span class="verso">fonte ↗</span></div>
+          <div class="dove"><a href="/2026/11/04-mercoledi/">mercoledì 4 novembre 2026</a> · <a href="/locale/cult-sala-dell-orologio-bergamo/">CULT! Sala dell'Orologio, Bergamo</a> <span class="zona" data-z="Centro">Centro</span> <span class="verso">fonte ↗</span></div>
           <div class="kw"><span>cult movie</span><span>versione originale</span><span>animazione</span></div>
         </div>
         <div class="prezzo pay">6,5€</div>
@@ -635,7 +647,7 @@
         <div class="ora">20:45</div>
         <div class="corpo">
           <div class="nome"><i>🎬</i><a class="vai" href="https://www.ecodibergamo.it/eventi/eppen/dettaglio/cinema/gandino/lady-nazca-cineforum-della-val-gandino_306072/" target="_blank" rel="noopener nofollow">Lady Nazca</a></div>
-          <div class="dove"><a href="/2026/11/04-mercoledi/">mercoledì 4 novembre 2026</a> · <a href="/locale/cinema-teatro-loverini-gandino/">Cinema Teatro Loverini, Gandino</a> <span class="zona">Valli</span> <span class="verso">fonte ↗</span></div>
+          <div class="dove"><a href="/2026/11/04-mercoledi/">mercoledì 4 novembre 2026</a> · <a href="/locale/cinema-teatro-loverini-gandino/">Cinema Teatro Loverini, Gandino</a> <span class="zona" data-z="Valli">Valli</span> <span class="verso">fonte ↗</span></div>
           <div class="kw"><span>cineforum</span></div>
         </div>
         <div class="prezzo pay">6€</div>
@@ -643,7 +655,7 @@
         <div class="ora">21:00</div>
         <div class="corpo">
           <div class="nome"><i>🎬</i><a class="vai" href="https://lab80.it/it/programmazione/fatherland" target="_blank" rel="noopener nofollow">Fatherland</a></div>
-          <div class="dove"><a href="/2026/11/03-martedi/">martedì 3 novembre 2026</a> · <a href="/locale/cult-auditorium-bergamo/">CULT! Auditorium, Bergamo</a> <span class="zona">Centro</span> <span class="verso">fonte ↗</span></div>
+          <div class="dove"><a href="/2026/11/03-martedi/">martedì 3 novembre 2026</a> · <a href="/locale/cult-auditorium-bergamo/">CULT! Auditorium, Bergamo</a> <span class="zona" data-z="Centro">Centro</span> <span class="verso">fonte ↗</span></div>
           <div class="kw"><span>prima visione</span></div>
         </div>
         <div class="prezzo pay">6,5€</div>
@@ -651,7 +663,7 @@
         <div class="ora">21:00</div>
         <div class="corpo">
           <div class="nome"><i>🎬</i><a class="vai" href="https://www.ecodibergamo.it/eventi/eppen/dettaglio/cinema/albino/il-figlio-del-deserto_306085/" target="_blank" rel="noopener nofollow">A cena con il dittatore</a></div>
-          <div class="dove"><a href="/2026/11/03-martedi/">martedì 3 novembre 2026</a> · Nuovo CineTeatro Albino, Albino <span class="zona">Valli</span> <span class="verso">fonte ↗</span></div>
+          <div class="dove"><a href="/2026/11/03-martedi/">martedì 3 novembre 2026</a> · Nuovo CineTeatro Albino, Albino <span class="zona" data-z="Valli">Valli</span> <span class="verso">fonte ↗</span></div>
           <div class="kw"><span>film di qualità</span></div>
         </div>
         <div class="prezzo pay">5€</div>
@@ -659,7 +671,7 @@
         <div class="ora">21:00</div>
         <div class="corpo">
           <div class="nome"><i>🎬</i><a class="vai" href="https://lab80.it/it/programmazione/it-ends" target="_blank" rel="noopener nofollow">It Ends</a></div>
-          <div class="dove"><a href="/2026/11/03-martedi/">martedì 3 novembre 2026</a> · <a href="/locale/lo-schermo-bianco-bergamo/">Lo Schermo Bianco, Bergamo</a> <span class="zona">Centro</span> <span class="verso">fonte ↗</span></div>
+          <div class="dove"><a href="/2026/11/03-martedi/">martedì 3 novembre 2026</a> · <a href="/locale/lo-schermo-bianco-bergamo/">Lo Schermo Bianco, Bergamo</a> <span class="zona" data-z="Centro">Centro</span> <span class="verso">fonte ↗</span></div>
           <div class="kw"><span>prima visione</span><span>versione originale</span></div>
         </div>
         <div class="prezzo pay">6,5€</div>
@@ -667,7 +679,7 @@
         <div class="ora">21:00</div>
         <div class="corpo">
           <div class="nome"><i>🎬</i><a class="vai" href="https://lab80.it/it/programmazione/la-casa-delle-donne" target="_blank" rel="noopener nofollow">La casa delle donne</a></div>
-          <div class="dove"><a href="/2026/11/03-martedi/">martedì 3 novembre 2026</a> · <a href="/locale/cult-sala-dell-orologio-bergamo/">CULT! Sala dell'Orologio, Bergamo</a> <span class="zona">Centro</span> <span class="verso">fonte ↗</span></div>
+          <div class="dove"><a href="/2026/11/03-martedi/">martedì 3 novembre 2026</a> · <a href="/locale/cult-sala-dell-orologio-bergamo/">CULT! Sala dell'Orologio, Bergamo</a> <span class="zona" data-z="Centro">Centro</span> <span class="verso">fonte ↗</span></div>
           <div class="kw"><span>prima visione</span></div>
         </div>
         <div class="prezzo pay">6,5€</div>
@@ -675,7 +687,7 @@
         <div class="ora">21:00</div>
         <div class="corpo">
           <div class="nome"><i>🎬</i><a class="vai" href="https://www.ecodibergamo.it/eventi/eppen/dettaglio/cinema/clusone/carlo-acutis-il-giovane-santo_307003/" target="_blank" rel="noopener nofollow">Carlo Acutis. Il giovane Santo</a></div>
-          <div class="dove"><a href="/2026/11/03-martedi/">martedì 3 novembre 2026</a> · <a href="/locale/cinema-garden-clusone/">Cinema Garden, Clusone</a> <span class="zona">Valli</span> <span class="verso">fonte ↗</span></div>
+          <div class="dove"><a href="/2026/11/03-martedi/">martedì 3 novembre 2026</a> · <a href="/locale/cinema-garden-clusone/">Cinema Garden, Clusone</a> <span class="zona" data-z="Valli">Valli</span> <span class="verso">fonte ↗</span></div>
           <div class="kw"><span>documentario</span></div>
         </div>
         <div class="prezzo pay">10€</div>
@@ -683,7 +695,7 @@
         <div class="ora">21:00</div>
         <div class="corpo">
           <div class="nome"><i>🎬</i><a class="vai" href="https://lab80.it/it/programmazione/strange-journey-the-story-of-rocky-horror" target="_blank" rel="noopener nofollow">Strange Journey: The Story of Rocky Horror</a></div>
-          <div class="dove"><a href="/2026/11/02-lunedi/">lunedì 2 novembre 2026</a> · <a href="/locale/lo-schermo-bianco-bergamo/">Lo Schermo Bianco, Bergamo</a> <span class="zona">Centro</span> <span class="verso">fonte ↗</span></div>
+          <div class="dove"><a href="/2026/11/02-lunedi/">lunedì 2 novembre 2026</a> · <a href="/locale/lo-schermo-bianco-bergamo/">Lo Schermo Bianco, Bergamo</a> <span class="zona" data-z="Centro">Centro</span> <span class="verso">fonte ↗</span></div>
           <div class="kw"><span>documentario</span><span>versione originale</span></div>
         </div>
         <div class="prezzo pay">6,5€</div>
@@ -691,7 +703,7 @@
         <div class="ora">21:00</div>
         <div class="corpo">
           <div class="nome"><i>🎬</i><a class="vai" href="https://lab80.it/it/programmazione/la-casa-delle-donne" target="_blank" rel="noopener nofollow">La casa delle donne</a></div>
-          <div class="dove"><a href="/2026/11/02-lunedi/">lunedì 2 novembre 2026</a> · <a href="/locale/cult-sala-dell-orologio-bergamo/">CULT! Sala dell'Orologio, Bergamo</a> <span class="zona">Centro</span> <span class="verso">fonte ↗</span></div>
+          <div class="dove"><a href="/2026/11/02-lunedi/">lunedì 2 novembre 2026</a> · <a href="/locale/cult-sala-dell-orologio-bergamo/">CULT! Sala dell'Orologio, Bergamo</a> <span class="zona" data-z="Centro">Centro</span> <span class="verso">fonte ↗</span></div>
           <div class="kw"><span>prima visione</span><span>versione originale</span></div>
         </div>
         <div class="prezzo pay">6,5€</div>
@@ -699,7 +711,7 @@
         <div class="ora">20:00</div>
         <div class="corpo">
           <div class="nome"><i>🎬</i><a class="vai" href="https://www.ecodibergamo.it/eventi/eppen/dettaglio/cinema/treviglio/tony-diario-di-un-giovane-cuoco_305808/" target="_blank" rel="noopener nofollow">Tony – Diario di un giovane cuoco</a></div>
-          <div class="dove"><a href="/2026/11/02-lunedi/">lunedì 2 novembre 2026</a> · <a href="/locale/anteo-spaziocinema-treviglio/">Anteo spazioCinema, Treviglio</a> <span class="zona">Bassa</span> <span class="verso">fonte ↗</span></div>
+          <div class="dove"><a href="/2026/11/02-lunedi/">lunedì 2 novembre 2026</a> · <a href="/locale/anteo-spaziocinema-treviglio/">Anteo spazioCinema, Treviglio</a> <span class="zona" data-z="Bassa">Bassa</span> <span class="verso">fonte ↗</span></div>
           <div class="kw"><span>anthony bourdain</span></div>
         </div>
         <div class="prezzo pay">3€</div>
@@ -707,14 +719,14 @@
         <div class="ora">18:30</div>
         <div class="corpo">
           <div class="nome"><i>🎬</i><a class="vai" href="https://www.lab80.it/it/programmazione" target="_blank" rel="noopener nofollow">Transmissions in Silver</a></div>
-          <div class="dove"><a href="/2026/11/01-domenica/">domenica 1 novembre 2026</a> · Sala dell'Orologio, CULT!, Bergamo <span class="zona">Centro</span> <span class="verso">fonte ↗</span></div>
+          <div class="dove"><a href="/2026/11/01-domenica/">domenica 1 novembre 2026</a> · Sala dell'Orologio, CULT!, Bergamo <span class="zona" data-z="Centro">Centro</span> <span class="verso">fonte ↗</span></div>
         </div>
         <div class="prezzo nd">n.d.</div>
       </li><li data-cat="cinema">
         <div class="ora">21:00</div>
         <div class="corpo">
           <div class="nome"><i>🎬</i><a class="vai" href="https://www.lab80.it/it/programmazione" target="_blank" rel="noopener nofollow">Hope</a></div>
-          <div class="dove"><a href="/2026/10/31-sabato/">sabato 31 ottobre 2026</a> · Sala dell'Orologio, CULT!, Bergamo <span class="zona">Centro</span> <span class="verso">fonte ↗</span></div>
+          <div class="dove"><a href="/2026/10/31-sabato/">sabato 31 ottobre 2026</a> · Sala dell'Orologio, CULT!, Bergamo <span class="zona" data-z="Centro">Centro</span> <span class="verso">fonte ↗</span></div>
           <div class="kw"><span>anteprima</span></div>
         </div>
         <div class="prezzo nd">n.d.</div>
@@ -722,7 +734,7 @@
         <div class="ora">20:10</div>
         <div class="corpo">
           <div class="nome"><i>🎬</i><a class="vai" href="https://ucicinemas.it/cinema/uci-cinemas-orio-bergamo" target="_blank" rel="noopener nofollow">Ice Cream Man, horror al cinema</a></div>
-          <div class="dove"><a href="/2026/10/31-sabato/">sabato 31 ottobre 2026</a> · UCI Cinemas Orio, Orio al Serio <span class="zona">Centro</span> <span class="verso">fonte ↗</span></div>
+          <div class="dove"><a href="/2026/10/31-sabato/">sabato 31 ottobre 2026</a> · UCI Cinemas Orio, Orio al Serio <span class="zona" data-z="Centro">Centro</span> <span class="verso">fonte ↗</span></div>
           <div class="kw"><span>18+</span></div>
         </div>
         <div class="prezzo nd">n.d.</div>
@@ -730,14 +742,14 @@
         <div class="ora">21:00</div>
         <div class="corpo">
           <div class="nome"><i>🎬</i><a class="vai" href="https://www.lab80.it/it/programmazione" target="_blank" rel="noopener nofollow">La notte di Tempoluce</a></div>
-          <div class="dove"><a href="/2026/10/30-venerdi/">venerdì 30 ottobre 2026</a> · <a href="/locale/auditorium-cult-bergamo/">Auditorium CULT!, Bergamo</a> <span class="zona">Centro</span> <span class="verso">fonte ↗</span></div>
+          <div class="dove"><a href="/2026/10/30-venerdi/">venerdì 30 ottobre 2026</a> · <a href="/locale/auditorium-cult-bergamo/">Auditorium CULT!, Bergamo</a> <span class="zona" data-z="Centro">Centro</span> <span class="verso">fonte ↗</span></div>
         </div>
         <div class="prezzo nd">n.d.</div>
       </li><li data-cat="cinema">
         <div class="ora">21:00</div>
         <div class="corpo">
           <div class="nome"><i>🎬</i><a class="vai" href="https://www.ecodibergamo.it/eventi/eppen/dettaglio/cinema/clusone/no-other-choice-non-ce-altra-scelta_305572/" target="_blank" rel="noopener nofollow">No Other Choice</a></div>
-          <div class="dove"><a href="/2026/10/29-giovedi/">giovedì 29 ottobre 2026</a> · <a href="/locale/cinema-garden-clusone/">Cinema Garden, Clusone</a> <span class="zona">Valli</span> <span class="verso">fonte ↗</span></div>
+          <div class="dove"><a href="/2026/10/29-giovedi/">giovedì 29 ottobre 2026</a> · <a href="/locale/cinema-garden-clusone/">Cinema Garden, Clusone</a> <span class="zona" data-z="Valli">Valli</span> <span class="verso">fonte ↗</span></div>
           <div class="kw"><span>rassegna d'autunno</span></div>
         </div>
         <div class="prezzo pay">6€</div>
@@ -745,7 +757,7 @@
         <div class="ora">20:00</div>
         <div class="corpo">
           <div class="nome"><i>🎬</i><a class="vai" href="https://www.ecodibergamo.it/eventi/eppen/dettaglio/cinema/treviglio/masterclass-il-neorealismo-con-andrea-chimento_305533/" target="_blank" rel="noopener nofollow">Il Neorealismo, masterclass</a></div>
-          <div class="dove"><a href="/2026/10/29-giovedi/">giovedì 29 ottobre 2026</a> · <a href="/locale/anteo-spaziocinema-treviglio/">Anteo spazioCinema, Treviglio</a> <span class="zona">Bassa</span> <span class="verso">fonte ↗</span></div>
+          <div class="dove"><a href="/2026/10/29-giovedi/">giovedì 29 ottobre 2026</a> · <a href="/locale/anteo-spaziocinema-treviglio/">Anteo spazioCinema, Treviglio</a> <span class="zona" data-z="Bassa">Bassa</span> <span class="verso">fonte ↗</span></div>
           <div class="kw"><span>masterclass</span></div>
         </div>
         <div class="prezzo pay">da 7€</div>
@@ -753,7 +765,7 @@
         <div class="ora">21:00</div>
         <div class="corpo">
           <div class="nome"><i>🎬</i><a class="vai" href="https://lab80.it/it/programmazione/essi-vivono" target="_blank" rel="noopener nofollow">Essi vivono, restaurato</a></div>
-          <div class="dove"><a href="/2026/10/28-mercoledi/">mercoledì 28 ottobre 2026</a> · <a href="/locale/lo-schermo-bianco-bergamo/">Lo Schermo Bianco, Bergamo</a> <span class="zona">Centro</span> <span class="verso">fonte ↗</span></div>
+          <div class="dove"><a href="/2026/10/28-mercoledi/">mercoledì 28 ottobre 2026</a> · <a href="/locale/lo-schermo-bianco-bergamo/">Lo Schermo Bianco, Bergamo</a> <span class="zona" data-z="Centro">Centro</span> <span class="verso">fonte ↗</span></div>
           <div class="kw"><span>restaurato</span><span>versione originale</span></div>
         </div>
         <div class="prezzo pay">6,5€</div>
@@ -761,7 +773,7 @@
         <div class="ora">21:00</div>
         <div class="corpo">
           <div class="nome"><i>🎬</i><a class="vai" href="https://www.ecodibergamo.it/eventi/eppen/dettaglio/cinema/seriate/cronaca-degli-anni-di-brace_306046/" target="_blank" rel="noopener nofollow">Cronaca degli anni di brace</a></div>
-          <div class="dove"><a href="/2026/10/28-mercoledi/">mercoledì 28 ottobre 2026</a> · <a href="/locale/biblioteca-di-seriate-seriate/">Biblioteca di Seriate, Seriate</a> <span class="zona">Centro</span> <span class="verso">fonte ↗</span></div>
+          <div class="dove"><a href="/2026/10/28-mercoledi/">mercoledì 28 ottobre 2026</a> · <a href="/locale/biblioteca-di-seriate-seriate/">Biblioteca di Seriate, Seriate</a> <span class="zona" data-z="Centro">Centro</span> <span class="verso">fonte ↗</span></div>
           <div class="kw"><span>versione originale</span></div>
         </div>
         <div class="prezzo nd">n.d.</div>
@@ -769,11 +781,12 @@
     <footer class="piede">
     <div class="occhiello"><span>Scrivici</span></div>
     <div class="contatti"><a href="https://instagram.com/eventibergamo" rel="noopener">@eventibergamo</a></div>
-    <div class="trame"><a href="/oggi/">Oggi</a><a href="/weekend/">Weekend</a><a href="/santa-lucia-bergamo/">Santa Lucia</a><a href="/mercatini-di-natale-bergamo/">Mercatini di Natale</a><a href="/capodanno-bergamo/">Capodanno</a><a href="/2026/12/">Dicembre 2026</a><a href="/cinema/">Cinema</a><a href="/discoteche/">Discoteche</a><a href="/zona/centro/">Centro</a><a href="/zona/valli/">Valli</a><a href="/zona/bassa/">Bassa</a><a href="/zona/isola/">Isola</a><a href="/categoria/dj/">Dj set / party</a><a href="/categoria/live/">Concerti e live</a><a href="/categoria/incontro/">Incontri e libri</a><a href="/categoria/sagra/">Sagre e feste</a><a href="/categoria/altro/">Altro</a><a href="/categoria/teatro/">Teatro e spettacoli</a><a href="/categoria/mercatino/">Mercatini</a><a href="/categoria/cinema/">Cinema e proiezioni</a><a href="/categoria/visita/">Visite guidate</a><a href="/categoria/famiglia/">Con i bambini</a><a href="/categoria/aperitivo/">Aperitivi e serate</a><a href="/categoria/cena/">Cene e degustazioni</a><a href="/categoria/danza/">Danza</a><a href="/categoria/laboratorio/">Laboratori</a><a href="/categoria/sport/">Sport e outdoor</a><a href="/categoria/mostra/">Mostre e arte</a><a href="/categoria/torneo/">Giochi e tornei</a><a href="/archivio/">Archivio</a></div>
     <p class="minuto">
       Dove c'è scritto <strong>n.d.</strong> il prezzo non è pubblicato dalle fonti: chiedi all'ingresso.
-      Gli orari possono cambiare — verifica sempre sul canale dell'organizzatore.<br>
-      <a href="/">Home</a> · <a href="/archivio/">Archivio</a> · <a href="/privacy/">Privacy e cookie</a> · Bergamo, città e provincia.</p>
+      Gli orari possono cambiare — verifica sempre sul canale dell'organizzatore.</p>
+    <p class="minuto"><a href="/">Home</a> · <a href="/cinema/">Cinema</a> · <a href="/archivio/">Archivio</a> · <a href="/privacy/">Privacy e cookie</a></p>
+    <p class="minuto piede-link"><a href="/stasera/">Stasera</a> · <a href="/gratis/">Gratis</a> · <a href="/concerti/">Concerti</a> · <a href="/bambini/">Con i bambini</a> · <a href="/aperitivi/">Aperitivi</a> · <a href="/serate-fisse/">Serate fisse</a> · <a href="/locandine/">Locandine</a> · <a href="/artisti/">Dj e artisti</a> · <a href="/calendari/">Calendari</a> · <a href="/numeri/">Bergamo in numeri</a> · <a href="/per-i-locali/">Per i locali</a></p>
+    <p class="minuto aspetto">Aspetto: <button type="button" class="link" data-aspetto="g" aria-pressed="false">Testo più grande</button> · <button type="button" class="link" data-aspetto="c" aria-pressed="false">Alto contrasto</button></p>
   </footer>
   </main>
 <script type="application/ld+json">{"@context":"https://schema.org","@type":"ItemList","name":"Cinema e proiezioni a Bergamo","itemListElement":[{"@type":"ListItem","position":1,"item":{"@type":"Event","name":"Cena e proiezione film","startDate":"2026-12-10T19:00:00+01:00","eventStatus":"https://schema.org/EventScheduled","eventAttendanceMode":"https://schema.org/OfflineEventAttendanceMode","location":{"@type":"Place","name":"CSA Pacì Paciana","address":{"@type":"PostalAddress","addressRegion":"BG","addressCountry":"IT","addressLocality":"Bergamo"}},"url":"https://eventibergamo.it/evento/2026-12-10-cena-e-proiezione-film/","keywords":"cena"}},{"@type":"ListItem","position":2,"item":{"@type":"Event","name":"Cinema e architettura","startDate":"2026-12-10T19:30:00+01:00","eventStatus":"https://schema.org/EventScheduled","eventAttendanceMode":"https://schema.org/OfflineEventAttendanceMode","location":{"@type":"Place","name":"Gres art 671","address":{"@type":"PostalAddress","addressRegion":"BG","addressCountry":"IT","addressLocality":"Bergamo"}},"url":"https://eventibergamo.it/evento/2026-12-10-cinema-e-architettura/"}},{"@type":"ListItem","position":3,"item":{"@type":"Event","name":"Sheep in the box","startDate":"2026-12-10T21:00:00+01:00","eventStatus":"https://schema.org/EventScheduled","eventAttendanceMode":"https://schema.org/OfflineEventAttendanceMode","location":{"@type":"Place","name":"Cinema Garden","address":{"@type":"PostalAddress","addressRegion":"BG","addressCountry":"IT","addressLocality":"Clusone"}},"url":"https://eventibergamo.it/evento/2026-12-10-sheep-in-the-box/","offers":{"@type":"Offer","priceCurrency":"EUR","availability":"https://schema.org/InStock","url":"https://www.ecodibergamo.it/eventi/eppen/dettaglio/cinema/clusone/sheep-in-the-box_305578/","price":"6"}}},{"@type":"ListItem","position":4,"item":{"@type":"Event","name":"La Vita da Grandi","startDate":"2026-12-11T20:30:00+01:00","eventStatus":"https://schema.org/EventScheduled","eventAttendanceMode":"https://schema.org/OfflineEventAttendanceMode","location":{"@type":"Place","name":"Cinema Iride","address":{"@type":"PostalAddress","addressRegion":"BG","addressCountry":"IT","addressLocality":"Costa Volpino"}},"url":"https://eventibergamo.it/evento/2026-12-11-la-vita-da-grandi/"}},{"@type":"ListItem","position":5,"item":{"@type":"Event","name":"Ciak...si parla!","startDate":"2026-12-11T21:00:00+01:00","eventStatus":"https://schema.org/EventScheduled","eventAttendanceMode":"https://schema.org/OfflineEventAttendanceMode","location":{"@type":"Place","name":"Biblioteca di Bottanuco","address":{"@type":"PostalAddress","addressRegion":"BG","addressCountry":"IT","addressLocality":"Bottanuco"}},"url":"https://eventibergamo.it/evento/2026-12-11-ciak-si-parla/","offers":{"@type":"Offer","priceCurrency":"EUR","availability":"https://schema.org/InStock","url":"https://www.ecodibergamo.it/eventi/eppen/dettaglio/cinema/bottanuco/ciak-si-parla_308250/","price":"0"}}},{"@type":"ListItem","position":6,"item":{"@type":"Event","name":"Se domani non torno","startDate":"2026-12-12T21:00:00+01:00","eventStatus":"https://schema.org/EventScheduled","eventAttendanceMode":"https://schema.org/OfflineEventAttendanceMode","location":{"@type":"Place","name":"Cinema Aurora","address":{"@type":"PostalAddress","addressRegion":"BG","addressCountry":"IT","addressLocality":"Grumello del Monte"}},"url":"https://eventibergamo.it/evento/2026-12-12-se-domani-non-torno/","offers":{"@type":"Offer","priceCurrency":"EUR","availability":"https://schema.org/InStock","url":"https://www.ecodibergamo.it/eventi/eppen/dettaglio/cinema/grumello-del-monte/se-domani-non-torno_308141/","price":"7"}}},{"@type":"ListItem","position":7,"item":{"@type":"Event","name":"Dio ride","startDate":"2026-12-13T16:00:00+01:00","eventStatus":"https://schema.org/EventScheduled","eventAttendanceMode":"https://schema.org/OfflineEventAttendanceMode","location":{"@type":"Place","name":"Auditorium San Zeno","address":{"@type":"PostalAddress","addressRegion":"BG","addressCountry":"IT","addressLocality":"Osio Sopra"}},"url":"https://eventibergamo.it/evento/2026-12-13-dio-ride/"}},{"@type":"ListItem","position":8,"item":{"@type":"Event","name":"Dio ride","startDate":"2026-12-14T20:00:00+01:00","eventStatus":"https://schema.org/EventScheduled","eventAttendanceMode":"https://schema.org/OfflineEventAttendanceMode","location":{"@type":"Place","name":"Treviglio Anteo spazioCinema","address":{"@type":"PostalAddress","addressRegion":"BG","addressCountry":"IT","addressLocality":"Treviglio"}},"url":"https://eventibergamo.it/evento/2026-12-14-dio-ride/","offers":{"@type":"Offer","priceCurrency":"EUR","availability":"https://schema.org/InStock","url":"https://www.ecodibergamo.it/eventi/eppen/dettaglio/cinema/treviglio/dio-ride_305803/","price":"3"}}},{"@type":"ListItem","position":9,"item":{"@type":"Event","name":"Cineclub in Biblioteca","startDate":"2026-12-16T20:45:00+01:00","eventStatus":"https://schema.org/EventScheduled","eventAttendanceMode":"https://schema.org/OfflineEventAttendanceMode","location":{"@type":"Place","name":"Biblioteca Centrale","address":{"@type":"PostalAddress","addressRegion":"BG","addressCountry":"IT","addressLocality":"Treviglio"}},"url":"https://eventibergamo.it/evento/2026-12-16-cineclub-in-biblioteca/","offers":{"@type":"Offer","priceCurrency":"EUR","availability":"https://schema.org/InStock","url":"https://www.ecodibergamo.it/eventi/eppen/dettaglio/cinema/treviglio/cineclub-in-biblioteca_306108/","price":"0"}}},{"@type":"ListItem","position":10,"item":{"@type":"Event","name":"Il dio dell’amore","startDate":"2026-12-16T20:45:00+01:00","eventStatus":"https://schema.org/EventScheduled","eventAttendanceMode":"https://schema.org/OfflineEventAttendanceMode","location":{"@type":"Place","name":"Cinema Teatro Loverini","address":{"@type":"PostalAddress","addressRegion":"BG","addressCountry":"IT","addressLocality":"Gandino"}},"url":"https://eventibergamo.it/evento/2026-12-16-il-dio-dellamore/","offers":{"@type":"Offer","priceCurrency":"EUR","availability":"https://schema.org/InStock","url":"https://www.ecodibergamo.it/eventi/eppen/dettaglio/cinema/gandino/il-dio-dellamore-cineforum-della-val-gandino_306092/","price":"32"}}},{"@type":"ListItem","position":11,"item":{"@type":"Event","name":"L'angelo azzurro","startDate":"2026-12-16T20:45:00+01:00","eventStatus":"https://schema.org/EventScheduled","eventAttendanceMode":"https://schema.org/OfflineEventAttendanceMode","location":{"@type":"Place","name":"Biblioteca di Seriate","address":{"@type":"PostalAddress","addressRegion":"BG","addressCountry":"IT","addressLocality":"Seriate"}},"url":"https://eventibergamo.it/evento/2026-12-16-l-angelo-azzurro/"}},{"@type":"ListItem","position":12,"item":{"@type":"Event","name":"Palestina 26","startDate":"2026-12-17T21:00:00+01:00","eventStatus":"https://schema.org/EventScheduled","eventAttendanceMode":"https://schema.org/OfflineEventAttendanceMode","location":{"@type":"Place","name":"Cinema Garden","address":{"@type":"PostalAddress","addressRegion":"BG","addressCountry":"IT","addressLocality":"Clusone"}},"url":"https://eventibergamo.it/evento/2026-12-17-palestina-26/","offers":{"@type":"Offer","priceCurrency":"EUR","availability":"https://schema.org/InStock","url":"https://www.ecodibergamo.it/eventi/eppen/dettaglio/cinema/clusone/rassegna-dautunno-12-appuntamento_305579/","price":"6"}}},{"@type":"ListItem","position":13,"item":{"@type":"Event","name":"LA NOTTE DELLE FRAGOLE","startDate":"2026-12-19T20:45:00+01:00","eventStatus":"https://schema.org/EventScheduled","eventAttendanceMode":"https://schema.org/OfflineEventAttendanceMode","location":{"@type":"Place","name":"Auditorium San Zeno","address":{"@type":"PostalAddress","addressRegion":"BG","addressCountry":"IT","addressLocality":"Osio Sopra"}},"url":"https://eventibergamo.it/evento/2026-12-19-la-notte-delle-fragole/"}},{"@type":"ListItem","position":14,"item":{"@type":"Event","name":"Storie parallele","startDate":"2026-12-21T21:00:00+01:00","eventStatus":"https://schema.org/EventScheduled","eventAttendanceMode":"https://schema.org/OfflineEventAttendanceMode","location":{"@type":"Place","name":"Treviglio Anteo spazioCinema","address":{"@type":"PostalAddress","addressRegion":"BG","addressCountry":"IT","addressLocality":"Treviglio"}},"url":"https://eventibergamo.it/evento/2026-12-21-storie-parallele/","offers":{"@type":"Offer","priceCurrency":"EUR","availability":"https://schema.org/InStock","url":"https://www.ecodibergamo.it/eventi/eppen/dettaglio/cinema/treviglio/storie-parallele_305802/","price":"3"}}}]}</script>

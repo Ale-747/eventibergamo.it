@@ -25,23 +25,35 @@
 <meta name="theme-color" content="#1F1D1B" media="(prefers-color-scheme: dark)">
 <meta name="theme-color" content="#EFE6D6" media="(prefers-color-scheme: light)">
 <link rel="preload" href="/font/archivo-latin-400-normal.woff2" as="font" type="font/woff2" crossorigin>
-<link rel="stylesheet" href="/stile.css?v=f7afceaa23">
+<link rel="stylesheet" href="/stile.css?v=bb45da4b40">
+<script>/* Aspetto: testo più grande e alto contrasto, scelti dal piede (localStorage eb_aspetto, vedi /privacy/) */
+(function(){var h=document.documentElement,K="eb_aspetto",C={g:"testo-grande",c:"contrasto"};h.classList.add("js");
+function leggi(){try{return JSON.parse(localStorage.getItem(K)||"{}")}catch(e){return {}}}
+var a=leggi();for(var k in C)if(a[k])h.classList.add(C[k]);
+function segna(){document.querySelectorAll("[data-aspetto]").forEach(function(b){b.setAttribute("aria-pressed",h.classList.contains(C[b.dataset.aspetto]))})}
+document.addEventListener("DOMContentLoaded",segna);window.ebSegnaAspetto=segna;
+document.addEventListener("click",function(e){var b=e.target.closest&&e.target.closest("[data-aspetto]");if(!b)return;
+var k=b.dataset.aspetto,on=!h.classList.contains(C[k]);h.classList.toggle(C[k],on);var a=leggi();if(on)a[k]=1;else delete a[k];
+try{if(Object.keys(a).length)localStorage.setItem(K,JSON.stringify(a));else localStorage.removeItem(K)}catch(x){}segna();});})();</script>
+<link rel="alternate" hreflang="it" href="https://eventibergamo.it/categoria/teatro/">
+<link rel="alternate" hreflang="en" href="https://eventibergamo.it/en/categoria/teatro/">
+<link rel="alternate" hreflang="x-default" href="https://eventibergamo.it/categoria/teatro/">
 </head>
 <body>
   <main class="guscio" id="app">
     <header>
-      <div class="marchio"><a href="/"><span class="punto"></span><b>Eventibergamo</b></a></div>
+      <div class="marchio"><a href="/"><span class="punto"></span><b>Eventibergamo</b></a><nav class="lingua" aria-label="Lingua / Language"><a class="lingua-alt sel" href="/categoria/teatro/" hreflang="it" lang="it" aria-current="true">IT</a><a class="lingua-alt" href="/en/categoria/teatro/" hreflang="en" lang="en">EN</a></nav></div>
       <div class="occhiello"><span>Categoria</span></div>
       <h1>Teatro e spettacoli<em>a Bergamo</em></h1>
       <div class="pillola">63 in arrivo · 207 in tutto</div>
       <p class="sommario">Teatro e spettacoli a Bergamo e provincia: tutti gli appuntamenti che abbiamo pubblicato, con orario, luogo, zona e prezzo dove le fonti lo dicono.</p>
     </header>
-    
+    <nav class="tabs" aria-label="Calendario"><a class="tab cal-abbona" href="/calendari/#categoria-teatro">Ricevi queste date nel calendario del telefono →</a></nav>
     <section class="giorno" id="arrivo"><h2>In arrivo</h2><ul class="lista"><li data-cat="teatro" class="primo">
         <div class="ora">21:00</div>
         <div class="corpo">
           <div class="nome"><i>🎭</i><a class="vai" href="/evento/2026-12-10-brufenocene/">Brufenocene</a></div>
-          <div class="dove"><a href="/2026/12/10-giovedi/">giovedì 10 dicembre 2026</a> · <a href="/locale/nxt-station-bergamo/">NXT Station, Bergamo</a> <span class="zona">Centro</span> </div>
+          <div class="dove"><a href="/2026/12/10-giovedi/">giovedì 10 dicembre 2026</a> · <a href="/locale/nxt-station-bergamo/">NXT Station, Bergamo</a> <span class="zona" data-z="Centro">Centro</span> </div>
           <div class="kw"><span>stand up comedy</span></div>
         </div>
         <div class="prezzo pay">50€</div>
@@ -49,21 +61,21 @@
         <div class="ora">21:00</div>
         <div class="corpo">
           <div class="nome"><i>🎭</i><a class="vai" href="/evento/2026-12-10-fallito/">Fallito</a></div>
-          <div class="dove"><a href="/2026/12/10-giovedi/">giovedì 10 dicembre 2026</a> · <a href="/locale/circolo-arci-maite-bergamo/">Circolo Arci Maite, Bergamo</a> <span class="zona">Centro</span> </div>
+          <div class="dove"><a href="/2026/12/10-giovedi/">giovedì 10 dicembre 2026</a> · <a href="/locale/circolo-arci-maite-bergamo/">Circolo Arci Maite, Bergamo</a> <span class="zona" data-z="Centro">Centro</span> </div>
         </div>
         <div class="prezzo pay">10€</div>
       </li><li data-cat="teatro">
         <div class="ora">18:30</div>
         <div class="corpo">
           <div class="nome"><i>🎭</i><a class="vai" href="/evento/2026-12-11-in-volo-con-santa-lucia-spettacolo/">In volo con Santa Lucia Spettacolo</a></div>
-          <div class="dove"><a href="/2026/12/11-venerdi/">venerdì 11 dicembre 2026</a> · Piazza Vittorio Veneto, Brembate di Sopra <span class="zona">Isola</span> </div>
+          <div class="dove"><a href="/2026/12/11-venerdi/">venerdì 11 dicembre 2026</a> · Piazza Vittorio Veneto, Brembate di Sopra <span class="zona" data-z="Isola">Isola</span> </div>
         </div>
         <div class="prezzo nd">n.d.</div>
       </li><li data-cat="teatro">
         <div class="ora">20:00</div>
         <div class="corpo">
           <div class="nome"><i>🎭</i><a class="vai" href="/evento/2026-12-11-country-dance/">The Hazzard Country Dance</a></div>
-          <div class="dove"><a href="/2026/12/11-venerdi/">venerdì 11 dicembre 2026</a> · <a href="/locale/nxt-station-bergamo/">NXT Station, Bergamo</a> <span class="zona">Centro</span> </div>
+          <div class="dove"><a href="/2026/12/11-venerdi/">venerdì 11 dicembre 2026</a> · <a href="/locale/nxt-station-bergamo/">NXT Station, Bergamo</a> <span class="zona" data-z="Centro">Centro</span> </div>
           <div class="kw"><span>country</span><span>balli di gruppo</span></div>
         </div>
         <div class="prezzo">gratis</div>
@@ -71,7 +83,7 @@
         <div class="ora">21:00</div>
         <div class="corpo">
           <div class="nome"><i>🎭</i><a class="vai" href="/evento/2026-12-11-masters-of-magic/">Masters of Magic</a></div>
-          <div class="dove"><a href="/2026/12/11-venerdi/">venerdì 11 dicembre 2026</a> · <a href="/locale/choruslife-arena-bergamo/">ChorusLife, Bergamo</a> <span class="zona">Centro</span> </div>
+          <div class="dove"><a href="/2026/12/11-venerdi/">venerdì 11 dicembre 2026</a> · <a href="/locale/choruslife-arena-bergamo/">ChorusLife, Bergamo</a> <span class="zona" data-z="Centro">Centro</span> </div>
           <div class="kw"><span>magia</span></div>
         </div>
         <div class="prezzo pay">da 40€</div>
@@ -79,77 +91,77 @@
         <div class="ora">10:30</div>
         <div class="corpo">
           <div class="nome"><i>🎭</i><a class="vai" href="/evento/2026-12-12-dance-well/">Dance well</a></div>
-          <div class="dove"><a href="/2026/12/12-sabato/">sabato 12 dicembre 2026</a> · <a href="/locale/gres-art-671-bergamo/">Gres art 671, Bergamo</a> <span class="zona">Centro</span> </div>
+          <div class="dove"><a href="/2026/12/12-sabato/">sabato 12 dicembre 2026</a> · <a href="/locale/gres-art-671-bergamo/">Gres art 671, Bergamo</a> <span class="zona" data-z="Centro">Centro</span> </div>
         </div>
         <div class="prezzo nd">n.d.</div>
       </li><li data-cat="teatro">
         <div class="ora">14:00</div>
         <div class="corpo">
           <div class="nome"><i>🎭</i><a class="vai" href="/evento/2026-12-12-la-casa-bergamasca-di-babbo-natale/">La Casa Bergamasca di Babbo Natale</a></div>
-          <div class="dove"><a href="/2026/12/12-sabato/">sabato 12 dicembre 2026</a> · <a href="/locale/piazza-dellorologio-clusone/">Piazza dell’Orologio, Clusone</a> <span class="zona">Valli</span> </div>
+          <div class="dove"><a href="/2026/12/12-sabato/">sabato 12 dicembre 2026</a> · <a href="/locale/piazza-dellorologio-clusone/">Piazza dell’Orologio, Clusone</a> <span class="zona" data-z="Valli">Valli</span> </div>
         </div>
         <div class="prezzo nd">n.d.</div>
       </li><li data-cat="teatro">
         <div class="ora">14:00</div>
         <div class="corpo">
           <div class="nome"><i>🎭</i><a class="vai" href="/evento/2026-12-12-casa-babbo-natale/">Casa Babbo Natale</a></div>
-          <div class="dove"><a href="/2026/12/12-sabato/">sabato 12 dicembre 2026</a> · Visita guidata, Berbenno <span class="zona">Valli</span> </div>
+          <div class="dove"><a href="/2026/12/12-sabato/">sabato 12 dicembre 2026</a> · Visita guidata, Berbenno <span class="zona" data-z="Valli">Valli</span> </div>
         </div>
         <div class="prezzo nd">n.d.</div>
       </li><li data-cat="teatro">
         <div class="ora">16:00</div>
         <div class="corpo">
           <div class="nome"><i>🎭</i><a class="vai" href="/evento/2026-12-12-babbo-natale-va-in-vacanza/">Babbo Natale va in vacanza</a></div>
-          <div class="dove"><a href="/2026/12/12-sabato/">sabato 12 dicembre 2026</a> · Biblioteca, Foresto Sparso <span class="zona">Valli</span> </div>
+          <div class="dove"><a href="/2026/12/12-sabato/">sabato 12 dicembre 2026</a> · Biblioteca, Foresto Sparso <span class="zona" data-z="Valli">Valli</span> </div>
         </div>
         <div class="prezzo nd">n.d.</div>
       </li><li data-cat="teatro">
         <div class="ora">16:00</div>
         <div class="corpo">
           <div class="nome"><i>🎭</i><a class="vai" href="/evento/2026-12-12-ti-fidi-di-me-musical-in-danza/">Ti Fidi di Me? - Musical in Danza</a></div>
-          <div class="dove"><a href="/2026/12/12-sabato/">sabato 12 dicembre 2026</a> · Teatro Serassi, Villa d'Almè <span class="zona">Centro</span> </div>
+          <div class="dove"><a href="/2026/12/12-sabato/">sabato 12 dicembre 2026</a> · Teatro Serassi, Villa d'Almè <span class="zona" data-z="Centro">Centro</span> </div>
         </div>
         <div class="prezzo nd">n.d.</div>
       </li><li data-cat="teatro">
         <div class="ora">16:30</div>
         <div class="corpo">
           <div class="nome"><i>🎭</i><a class="vai" href="/evento/2026-12-12-la-lanterna-di-santa-lucia-spettacolo/">La Lanterna di Santa Lucia Spettacolo</a></div>
-          <div class="dove"><a href="/2026/12/12-sabato/">sabato 12 dicembre 2026</a> · Auditorium Mario e Benvenuto Cuminetti, Albino <span class="zona">Valli</span> </div>
+          <div class="dove"><a href="/2026/12/12-sabato/">sabato 12 dicembre 2026</a> · Auditorium Mario e Benvenuto Cuminetti, Albino <span class="zona" data-z="Valli">Valli</span> </div>
         </div>
         <div class="prezzo pay">5€</div>
       </li><li data-cat="teatro">
         <div class="ora">16:30</div>
         <div class="corpo">
           <div class="nome"><i>🎭</i><a class="vai" href="/evento/2026-12-12-la-notte-piu-lunga-dellanno-spettacolo/">La Notte più lunga dell’Anno Spettacolo</a></div>
-          <div class="dove"><a href="/2026/12/12-sabato/">sabato 12 dicembre 2026</a> · Cineteatro Gavazzeni, Seriate <span class="zona">Centro</span> </div>
+          <div class="dove"><a href="/2026/12/12-sabato/">sabato 12 dicembre 2026</a> · Cineteatro Gavazzeni, Seriate <span class="zona" data-z="Centro">Centro</span> </div>
         </div>
         <div class="prezzo nd">n.d.</div>
       </li><li data-cat="teatro">
         <div class="ora">16:30</div>
         <div class="corpo">
           <div class="nome"><i>🎭</i><a class="vai" href="/evento/2026-12-12-storie-con-i-fiocchi/">Storie con i fiocchi</a></div>
-          <div class="dove"><a href="/2026/12/12-sabato/">sabato 12 dicembre 2026</a> · <a href="/locale/gres-art-671-bergamo/">Gres art 671, Bergamo</a> <span class="zona">Centro</span> </div>
+          <div class="dove"><a href="/2026/12/12-sabato/">sabato 12 dicembre 2026</a> · <a href="/locale/gres-art-671-bergamo/">Gres art 671, Bergamo</a> <span class="zona" data-z="Centro">Centro</span> </div>
         </div>
         <div class="prezzo pay">8€</div>
       </li><li data-cat="teatro">
         <div class="ora">16:30</div>
         <div class="corpo">
           <div class="nome"><i>🎭</i><a class="vai" href="/evento/2026-12-12-aspettando-santa-lucia-ponte-san-pietro/">Aspettando Santa Lucia</a></div>
-          <div class="dove"><a href="/2026/12/12-sabato/">sabato 12 dicembre 2026</a> · Centro polifunzionale UFO, Ponte San Pietro <span class="zona">Isola</span> </div>
+          <div class="dove"><a href="/2026/12/12-sabato/">sabato 12 dicembre 2026</a> · Centro polifunzionale UFO, Ponte San Pietro <span class="zona" data-z="Isola">Isola</span> </div>
         </div>
         <div class="prezzo">gratis</div>
       </li><li data-cat="teatro">
         <div class="ora">17:00</div>
         <div class="corpo">
           <div class="nome"><i>🎭</i><a class="vai" href="/evento/2026-12-12-ricami-di-concertate-pezzette/">Ricami di concertate pezzette</a></div>
-          <div class="dove"><a href="/2026/12/12-sabato/">sabato 12 dicembre 2026</a> · Circolino di Città Alta, Bergamo <span class="zona">Centro</span> </div>
+          <div class="dove"><a href="/2026/12/12-sabato/">sabato 12 dicembre 2026</a> · Circolino di Città Alta, Bergamo <span class="zona" data-z="Centro">Centro</span> </div>
         </div>
         <div class="prezzo">gratis</div>
       </li><li data-cat="teatro">
         <div class="ora">20:30</div>
         <div class="corpo">
           <div class="nome"><i>🎭</i><a class="vai" href="/evento/2026-12-12-rosencratz-e-guildenstern-sono-morti/">Rosencratz e Guildenstern sono morti</a></div>
-          <div class="dove"><a href="/2026/12/12-sabato/">sabato 12 dicembre 2026</a> · <a href="/locale/teatro-donizetti-bergamo/">Teatro Donizetti, Bergamo</a> <span class="zona">Centro</span> </div>
+          <div class="dove"><a href="/2026/12/12-sabato/">sabato 12 dicembre 2026</a> · <a href="/locale/teatro-donizetti-bergamo/">Teatro Donizetti, Bergamo</a> <span class="zona" data-z="Centro">Centro</span> </div>
           <div class="kw"><span>prosa</span></div>
         </div>
         <div class="prezzo pay">45€</div>
@@ -157,147 +169,147 @@
         <div class="ora">21:00</div>
         <div class="corpo">
           <div class="nome"><i>🎭</i><a class="vai" href="/evento/2026-12-12-i-barzelete-dol-morot/">I Barzelete dol Morot</a></div>
-          <div class="dove"><a href="/2026/12/12-sabato/">sabato 12 dicembre 2026</a> · RISTORANTE PIZZERIA RUSTICA, Piazzatorre <span class="zona">Valli</span> </div>
+          <div class="dove"><a href="/2026/12/12-sabato/">sabato 12 dicembre 2026</a> · RISTORANTE PIZZERIA RUSTICA, Piazzatorre <span class="zona" data-z="Valli">Valli</span> </div>
         </div>
         <div class="prezzo nd">n.d.</div>
       </li><li data-cat="teatro">
         <div class="ora">21:00</div>
         <div class="corpo">
           <div class="nome"><i>🎭</i><a class="vai" href="/evento/2026-12-12-match-di-improvvisazione-teatrale/">Match di improvvisazione teatrale</a></div>
-          <div class="dove"><a href="/2026/12/12-sabato/">sabato 12 dicembre 2026</a> · Cineteatro Agorà, Mozzo <span class="zona">Centro</span> </div>
+          <div class="dove"><a href="/2026/12/12-sabato/">sabato 12 dicembre 2026</a> · Cineteatro Agorà, Mozzo <span class="zona" data-z="Centro">Centro</span> </div>
         </div>
         <div class="prezzo pay">50€</div>
       </li><li data-cat="teatro">
         <div class="ora">—</div>
         <div class="corpo">
           <div class="nome"><i>🎭</i><a class="vai" href="/evento/2026-12-12-gran-gala-dei-bambini/">Gran Galà dei Bambini</a></div>
-          <div class="dove"><a href="/2026/12/12-sabato/">sabato 12 dicembre 2026</a> · Bergamo <span class="zona">Centro</span> </div>
+          <div class="dove"><a href="/2026/12/12-sabato/">sabato 12 dicembre 2026</a> · Bergamo <span class="zona" data-z="Centro">Centro</span> </div>
         </div>
         <div class="prezzo nd">n.d.</div>
       </li><li data-cat="teatro">
         <div class="ora">—</div>
         <div class="corpo">
           <div class="nome"><i>🎭</i><a class="vai" href="/evento/2026-12-12-tradimenti/">Tradimenti</a></div>
-          <div class="dove"><a href="/2026/12/12-sabato/">sabato 12 dicembre 2026</a> · Treviglio <span class="zona">Bassa</span> </div>
+          <div class="dove"><a href="/2026/12/12-sabato/">sabato 12 dicembre 2026</a> · Treviglio <span class="zona" data-z="Bassa">Bassa</span> </div>
         </div>
         <div class="prezzo nd">n.d.</div>
       </li><li data-cat="teatro">
         <div class="ora">—</div>
         <div class="corpo">
           <div class="nome"><i>🎭</i><a class="vai" href="/evento/2026-12-12-tradimenti-treviglio/">Tradimenti</a></div>
-          <div class="dove"><a href="/2026/12/12-sabato/">sabato 12 dicembre 2026</a> · Treviglio <span class="zona">Bassa</span> </div>
+          <div class="dove"><a href="/2026/12/12-sabato/">sabato 12 dicembre 2026</a> · Treviglio <span class="zona" data-z="Bassa">Bassa</span> </div>
         </div>
         <div class="prezzo nd">n.d.</div>
       </li><li data-cat="teatro">
         <div class="ora">—</div>
         <div class="corpo">
           <div class="nome"><i>🎭</i><a class="vai" href="/evento/2026-12-12-tradimenti-treviglio-2/">Tradimenti</a></div>
-          <div class="dove"><a href="/2026/12/12-sabato/">sabato 12 dicembre 2026</a> · Treviglio <span class="zona">Bassa</span> </div>
+          <div class="dove"><a href="/2026/12/12-sabato/">sabato 12 dicembre 2026</a> · Treviglio <span class="zona" data-z="Bassa">Bassa</span> </div>
         </div>
         <div class="prezzo nd">n.d.</div>
       </li><li data-cat="teatro">
         <div class="ora">—</div>
         <div class="corpo">
           <div class="nome"><i>🎭</i><a class="vai" href="/evento/2026-12-12-tradimenti-treviglio-3/">Tradimenti</a></div>
-          <div class="dove"><a href="/2026/12/12-sabato/">sabato 12 dicembre 2026</a> · Treviglio <span class="zona">Bassa</span> </div>
+          <div class="dove"><a href="/2026/12/12-sabato/">sabato 12 dicembre 2026</a> · Treviglio <span class="zona" data-z="Bassa">Bassa</span> </div>
         </div>
         <div class="prezzo nd">n.d.</div>
       </li><li data-cat="teatro">
         <div class="ora">10:00</div>
         <div class="corpo">
           <div class="nome"><i>🎭</i><a class="vai" href="/evento/2026-12-13-la-casa-bergamasca-di-babbo-natale/">La Casa Bergamasca di Babbo Natale</a></div>
-          <div class="dove"><a href="/2026/12/13-domenica/">domenica 13 dicembre 2026</a> · <a href="/locale/piazza-dellorologio-clusone/">Piazza dell’Orologio, Clusone</a> <span class="zona">Valli</span> </div>
+          <div class="dove"><a href="/2026/12/13-domenica/">domenica 13 dicembre 2026</a> · <a href="/locale/piazza-dellorologio-clusone/">Piazza dell’Orologio, Clusone</a> <span class="zona" data-z="Valli">Valli</span> </div>
         </div>
         <div class="prezzo nd">n.d.</div>
       </li><li data-cat="teatro">
         <div class="ora">14:00</div>
         <div class="corpo">
           <div class="nome"><i>🎭</i><a class="vai" href="/evento/2026-12-13-casa-babbo-natale/">Casa Babbo Natale</a></div>
-          <div class="dove"><a href="/2026/12/13-domenica/">domenica 13 dicembre 2026</a> · Visita guidata, Berbenno <span class="zona">Valli</span> </div>
+          <div class="dove"><a href="/2026/12/13-domenica/">domenica 13 dicembre 2026</a> · Visita guidata, Berbenno <span class="zona" data-z="Valli">Valli</span> </div>
         </div>
         <div class="prezzo nd">n.d.</div>
       </li><li data-cat="teatro">
         <div class="ora">14:30</div>
         <div class="corpo">
           <div class="nome"><i>🎭</i><a class="vai" href="/evento/2026-12-13-il-miste/">Il Miste</a></div>
-          <div class="dove"><a href="/2026/12/13-domenica/">domenica 13 dicembre 2026</a> · <a href="/locale/parco-astronomico-la-torre-del-sole-brembate-di-sopra/">Parco Astronomico La Torre del Sole, Brembate di Sopra</a> <span class="zona">Isola</span> </div>
+          <div class="dove"><a href="/2026/12/13-domenica/">domenica 13 dicembre 2026</a> · <a href="/locale/parco-astronomico-la-torre-del-sole-brembate-di-sopra/">Parco Astronomico La Torre del Sole, Brembate di Sopra</a> <span class="zona" data-z="Isola">Isola</span> </div>
         </div>
         <div class="prezzo pay">15€</div>
       </li><li data-cat="teatro">
         <div class="ora">16:00</div>
         <div class="corpo">
           <div class="nome"><i>🎭</i><a class="vai" href="/evento/2026-12-13-a-christmas-carol/">A Christmas Carol</a></div>
-          <div class="dove"><a href="/2026/12/13-domenica/">domenica 13 dicembre 2026</a> · Cineteatro Amico, Albino <span class="zona">Valli</span> </div>
+          <div class="dove"><a href="/2026/12/13-domenica/">domenica 13 dicembre 2026</a> · Cineteatro Amico, Albino <span class="zona" data-z="Valli">Valli</span> </div>
         </div>
         <div class="prezzo pay">10€</div>
       </li><li data-cat="teatro">
         <div class="ora">16:30</div>
         <div class="corpo">
           <div class="nome"><i>🎭</i><a class="vai" href="/evento/2026-12-13-il-baule-di-natale/">Il baule di Natale</a></div>
-          <div class="dove"><a href="/2026/12/13-domenica/">domenica 13 dicembre 2026</a> · <a href="/locale/teatro-degli-storti-alzano-lombardo/">Teatro degli Storti, Alzano Lombardo</a> <span class="zona">Valli</span> </div>
+          <div class="dove"><a href="/2026/12/13-domenica/">domenica 13 dicembre 2026</a> · <a href="/locale/teatro-degli-storti-alzano-lombardo/">Teatro degli Storti, Alzano Lombardo</a> <span class="zona" data-z="Valli">Valli</span> </div>
         </div>
         <div class="prezzo pay">7€</div>
       </li><li data-cat="teatro">
         <div class="ora">16:30</div>
         <div class="corpo">
           <div class="nome"><i>🎭</i><a class="vai" href="/evento/2026-12-13-il-canto-di-natale/">Il canto di Natale</a></div>
-          <div class="dove"><a href="/2026/12/13-domenica/">domenica 13 dicembre 2026</a> · Teatro Auditorium, Barzana <span class="zona">Isola</span> </div>
+          <div class="dove"><a href="/2026/12/13-domenica/">domenica 13 dicembre 2026</a> · Teatro Auditorium, Barzana <span class="zona" data-z="Isola">Isola</span> </div>
         </div>
         <div class="prezzo nd">n.d.</div>
       </li><li data-cat="teatro">
         <div class="ora">16:30</div>
         <div class="corpo">
           <div class="nome"><i>🎭</i><a class="vai" href="/evento/2026-12-13-la-lanterna-di-santa-lucia/">La lanterna di Santa Lucia</a></div>
-          <div class="dove"><a href="/2026/12/13-domenica/">domenica 13 dicembre 2026</a> · Teatro Prova, Bergamo <span class="zona">Centro</span> </div>
+          <div class="dove"><a href="/2026/12/13-domenica/">domenica 13 dicembre 2026</a> · Teatro Prova, Bergamo <span class="zona" data-z="Centro">Centro</span> </div>
         </div>
         <div class="prezzo pay">7€</div>
       </li><li data-cat="teatro">
         <div class="ora">16:30</div>
         <div class="corpo">
           <div class="nome"><i>🎭</i><a class="vai" href="/evento/2026-12-13-una-domenica-da-fiaba/">Una Domenica da fiaba</a></div>
-          <div class="dove"><a href="/2026/12/13-domenica/">domenica 13 dicembre 2026</a> · Spazio Caverna, Bergamo <span class="zona">Centro</span> </div>
+          <div class="dove"><a href="/2026/12/13-domenica/">domenica 13 dicembre 2026</a> · Spazio Caverna, Bergamo <span class="zona" data-z="Centro">Centro</span> </div>
         </div>
         <div class="prezzo pay">2€</div>
       </li><li data-cat="teatro">
         <div class="ora">17:00</div>
         <div class="corpo">
           <div class="nome"><i>🎭</i><a class="vai" href="/evento/2026-12-13-le-medichesse-sempre-cercando-di-essere-la-dove-il-mondo-si/">Le Medichesse, sempre cercando di essere là dove il mondo si</a></div>
-          <div class="dove"><a href="/2026/12/13-domenica/">domenica 13 dicembre 2026</a> · Sala Greppi, Bergamo <span class="zona">Centro</span> </div>
+          <div class="dove"><a href="/2026/12/13-domenica/">domenica 13 dicembre 2026</a> · Sala Greppi, Bergamo <span class="zona" data-z="Centro">Centro</span> </div>
         </div>
         <div class="prezzo pay">15€</div>
       </li><li data-cat="teatro">
         <div class="ora">17:00</div>
         <div class="corpo">
           <div class="nome"><i>🎭</i><a class="vai" href="/evento/2026-12-13-ricami-di-concertate-pezzette/">Ricami di concertate pezzette</a></div>
-          <div class="dove"><a href="/2026/12/13-domenica/">domenica 13 dicembre 2026</a> · Circolino di Città Alta, Bergamo <span class="zona">Centro</span> </div>
+          <div class="dove"><a href="/2026/12/13-domenica/">domenica 13 dicembre 2026</a> · Circolino di Città Alta, Bergamo <span class="zona" data-z="Centro">Centro</span> </div>
         </div>
         <div class="prezzo">gratis</div>
       </li><li data-cat="teatro">
         <div class="ora">—</div>
         <div class="corpo">
           <div class="nome"><i>🎭</i><a class="vai" href="/evento/2026-12-13-abio-compie-trentanni-pomeriggio-speciale-al-papa-giovanni/">Abio compie trent’anni: pomeriggio speciale al Papa Giovanni</a></div>
-          <div class="dove"><a href="/2026/12/13-domenica/">domenica 13 dicembre 2026</a> · Bergamo <span class="zona">Centro</span> </div>
+          <div class="dove"><a href="/2026/12/13-domenica/">domenica 13 dicembre 2026</a> · Bergamo <span class="zona" data-z="Centro">Centro</span> </div>
         </div>
         <div class="prezzo nd">n.d.</div>
       </li><li data-cat="teatro">
         <div class="ora">20:30</div>
         <div class="corpo">
           <div class="nome"><i>🎭</i><a class="vai" href="/evento/2026-12-16-rosencratz-e-guildenstern-sono-morti/">Rosencratz e Guildenstern sono morti</a></div>
-          <div class="dove"><a href="/2026/12/16-mercoledi/">mercoledì 16 dicembre 2026</a> · <a href="/locale/teatro-donizetti-bergamo/">Teatro Donizetti, Bergamo</a> <span class="zona">Centro</span> </div>
+          <div class="dove"><a href="/2026/12/16-mercoledi/">mercoledì 16 dicembre 2026</a> · <a href="/locale/teatro-donizetti-bergamo/">Teatro Donizetti, Bergamo</a> <span class="zona" data-z="Centro">Centro</span> </div>
         </div>
         <div class="prezzo pay">45€</div>
       </li><li data-cat="teatro">
         <div class="ora">20:45</div>
         <div class="corpo">
           <div class="nome"><i>🎭</i><a class="vai" href="/evento/2026-12-16-cineforum-della-val-gandino/">Cineforum della Val Gandino</a></div>
-          <div class="dove"><a href="/2026/12/16-mercoledi/">mercoledì 16 dicembre 2026</a> · Via San Giovanni Bosco, 10, Gandino, Gandino <span class="zona">Valli</span> </div>
+          <div class="dove"><a href="/2026/12/16-mercoledi/">mercoledì 16 dicembre 2026</a> · Via San Giovanni Bosco, 10, Gandino, Gandino <span class="zona" data-z="Valli">Valli</span> </div>
         </div>
         <div class="prezzo nd">n.d.</div>
       </li><li data-cat="teatro">
         <div class="ora">21:00</div>
         <div class="corpo">
           <div class="nome"><i>🎭</i><a class="vai" href="/evento/2026-12-16-simonetta-musitano/">Simonetta Musitano</a></div>
-          <div class="dove"><a href="/2026/12/16-mercoledi/">mercoledì 16 dicembre 2026</a> · <a href="/locale/daste-bergamo/">Daste, Bergamo</a> <span class="zona">Centro</span> </div>
+          <div class="dove"><a href="/2026/12/16-mercoledi/">mercoledì 16 dicembre 2026</a> · <a href="/locale/daste-bergamo/">Daste, Bergamo</a> <span class="zona" data-z="Centro">Centro</span> </div>
           <div class="kw"><span>stand up comedy</span></div>
         </div>
         <div class="prezzo nd">n.d.</div>
@@ -305,7 +317,7 @@
         <div class="ora">20:30</div>
         <div class="corpo">
           <div class="nome"><i>🎭</i><a class="vai" href="/evento/2026-12-17-rosencratz-e-guildenstern-sono-morti/">Rosencratz e Guildenstern sono morti</a></div>
-          <div class="dove"><a href="/2026/12/17-giovedi/">giovedì 17 dicembre 2026</a> · <a href="/locale/teatro-donizetti-bergamo/">Teatro Donizetti, Bergamo</a> <span class="zona">Centro</span> </div>
+          <div class="dove"><a href="/2026/12/17-giovedi/">giovedì 17 dicembre 2026</a> · <a href="/locale/teatro-donizetti-bergamo/">Teatro Donizetti, Bergamo</a> <span class="zona" data-z="Centro">Centro</span> </div>
           <div class="kw"><span>teatro</span><span>incontro compagnia</span></div>
         </div>
         <div class="prezzo pay">45€</div>
@@ -313,133 +325,133 @@
         <div class="ora">20:30</div>
         <div class="corpo">
           <div class="nome"><i>🎭</i><a class="vai" href="/evento/2026-12-17-stanchi-di-guerra-spettacolo/">Stanchi di Guerra Spettacolo</a></div>
-          <div class="dove"><a href="/2026/12/17-giovedi/">giovedì 17 dicembre 2026</a> · Comune di Azzano San Paolo, Azzano San Paolo <span class="zona">Centro</span> </div>
+          <div class="dove"><a href="/2026/12/17-giovedi/">giovedì 17 dicembre 2026</a> · Comune di Azzano San Paolo, Azzano San Paolo <span class="zona" data-z="Centro">Centro</span> </div>
         </div>
         <div class="prezzo nd">n.d.</div>
       </li><li data-cat="teatro">
         <div class="ora">21:00</div>
         <div class="corpo">
           <div class="nome"><i>🎭</i><a class="vai" href="/evento/2026-12-17-secret-show/">Secret show</a></div>
-          <div class="dove"><a href="/2026/12/17-giovedi/">giovedì 17 dicembre 2026</a> · <a href="/locale/circolo-arci-maite-bergamo/">Circolo Arci Maite, Bergamo</a> <span class="zona">Centro</span> </div>
+          <div class="dove"><a href="/2026/12/17-giovedi/">giovedì 17 dicembre 2026</a> · <a href="/locale/circolo-arci-maite-bergamo/">Circolo Arci Maite, Bergamo</a> <span class="zona" data-z="Centro">Centro</span> </div>
         </div>
         <div class="prezzo pay">10€</div>
       </li><li data-cat="teatro">
         <div class="ora">21:30</div>
         <div class="corpo">
           <div class="nome"><i>🎭</i><a class="vai" href="/evento/2026-12-17-quiz-game-bingo/">Quiz Game Bingo</a></div>
-          <div class="dove"><a href="/2026/12/17-giovedi/">giovedì 17 dicembre 2026</a> · OFFICINA DEL LUPPOLO SERIATE (EX BISBOCCIA), Seriate <span class="zona">Centro</span> </div>
+          <div class="dove"><a href="/2026/12/17-giovedi/">giovedì 17 dicembre 2026</a> · OFFICINA DEL LUPPOLO SERIATE (EX BISBOCCIA), Seriate <span class="zona" data-z="Centro">Centro</span> </div>
         </div>
         <div class="prezzo nd">n.d.</div>
       </li><li data-cat="teatro">
         <div class="ora">20:30</div>
         <div class="corpo">
           <div class="nome"><i>🎭</i><a class="vai" href="/evento/2026-12-18-rosencratz-e-guildenstern-sono-morti/">Rosencratz e Guildenstern sono morti</a></div>
-          <div class="dove"><a href="/2026/12/18-venerdi/">venerdì 18 dicembre 2026</a> · <a href="/locale/teatro-donizetti-bergamo/">Teatro Donizetti, Bergamo</a> <span class="zona">Centro</span> </div>
+          <div class="dove"><a href="/2026/12/18-venerdi/">venerdì 18 dicembre 2026</a> · <a href="/locale/teatro-donizetti-bergamo/">Teatro Donizetti, Bergamo</a> <span class="zona" data-z="Centro">Centro</span> </div>
         </div>
         <div class="prezzo pay">45€</div>
       </li><li data-cat="teatro">
         <div class="ora">14:00</div>
         <div class="corpo">
           <div class="nome"><i>🎭</i><a class="vai" href="/evento/2026-12-19-la-casa-bergamasca-di-babbo-natale/">La Casa Bergamasca di Babbo Natale</a></div>
-          <div class="dove"><a href="/2026/12/19-sabato/">sabato 19 dicembre 2026</a> · <a href="/locale/piazza-dellorologio-clusone/">Piazza dell’Orologio, Clusone</a> <span class="zona">Valli</span> </div>
+          <div class="dove"><a href="/2026/12/19-sabato/">sabato 19 dicembre 2026</a> · <a href="/locale/piazza-dellorologio-clusone/">Piazza dell’Orologio, Clusone</a> <span class="zona" data-z="Valli">Valli</span> </div>
         </div>
         <div class="prezzo nd">n.d.</div>
       </li><li data-cat="teatro">
         <div class="ora">14:00</div>
         <div class="corpo">
           <div class="nome"><i>🎭</i><a class="vai" href="/evento/2026-12-19-casa-babbo-natale/">Casa Babbo Natale</a></div>
-          <div class="dove"><a href="/2026/12/19-sabato/">sabato 19 dicembre 2026</a> · Visita guidata, Berbenno <span class="zona">Valli</span> </div>
+          <div class="dove"><a href="/2026/12/19-sabato/">sabato 19 dicembre 2026</a> · Visita guidata, Berbenno <span class="zona" data-z="Valli">Valli</span> </div>
         </div>
         <div class="prezzo nd">n.d.</div>
       </li><li data-cat="teatro">
         <div class="ora">16:30</div>
         <div class="corpo">
           <div class="nome"><i>🎭</i><a class="vai" href="/evento/2026-12-19-natale-a-casa-zuccalunga/">Natale a Casa Zuccalunga</a></div>
-          <div class="dove"><a href="/2026/12/19-sabato/">sabato 19 dicembre 2026</a> · <a href="/locale/gres-art-671-bergamo/">Gres art 671, Bergamo</a> <span class="zona">Centro</span> </div>
+          <div class="dove"><a href="/2026/12/19-sabato/">sabato 19 dicembre 2026</a> · <a href="/locale/gres-art-671-bergamo/">Gres art 671, Bergamo</a> <span class="zona" data-z="Centro">Centro</span> </div>
         </div>
         <div class="prezzo pay">8€</div>
       </li><li data-cat="teatro">
         <div class="ora">17:00</div>
         <div class="corpo">
           <div class="nome"><i>🎭</i><a class="vai" href="/evento/2026-12-19-laqua/">LàQua</a></div>
-          <div class="dove"><a href="/2026/12/19-sabato/">sabato 19 dicembre 2026</a> · Teatro Renzo Vescovi, Bergamo <span class="zona">Centro</span> </div>
+          <div class="dove"><a href="/2026/12/19-sabato/">sabato 19 dicembre 2026</a> · Teatro Renzo Vescovi, Bergamo <span class="zona" data-z="Centro">Centro</span> </div>
         </div>
         <div class="prezzo">gratis</div>
       </li><li data-cat="teatro">
         <div class="ora">20:30</div>
         <div class="corpo">
           <div class="nome"><i>🎭</i><a class="vai" href="/evento/2026-12-19-rosencratz-e-guildenstern-sono-morti/">Rosencratz e Guildenstern sono morti</a></div>
-          <div class="dove"><a href="/2026/12/19-sabato/">sabato 19 dicembre 2026</a> · <a href="/locale/teatro-donizetti-bergamo/">Teatro Donizetti, Bergamo</a> <span class="zona">Centro</span> </div>
+          <div class="dove"><a href="/2026/12/19-sabato/">sabato 19 dicembre 2026</a> · <a href="/locale/teatro-donizetti-bergamo/">Teatro Donizetti, Bergamo</a> <span class="zona" data-z="Centro">Centro</span> </div>
         </div>
         <div class="prezzo pay">45€</div>
       </li><li data-cat="teatro">
         <div class="ora">20:30</div>
         <div class="corpo">
           <div class="nome"><i>🎭</i><a class="vai" href="/evento/2026-12-19-quando-viene-dicembre-la-storia-di-anastasia/">Quando viene dicembre - la storia di Anastasia</a></div>
-          <div class="dove"><a href="/2026/12/19-sabato/">sabato 19 dicembre 2026</a> · Cineteatro Amico, Albino <span class="zona">Valli</span> </div>
+          <div class="dove"><a href="/2026/12/19-sabato/">sabato 19 dicembre 2026</a> · Cineteatro Amico, Albino <span class="zona" data-z="Valli">Valli</span> </div>
         </div>
         <div class="prezzo pay">10€</div>
       </li><li data-cat="teatro">
         <div class="ora">21:00</div>
         <div class="corpo">
           <div class="nome"><i>🎭</i><a class="vai" href="/evento/2026-12-19-dialettale-ades-ma-sa-ferme/">Dialettale Ades ma sa ferme</a></div>
-          <div class="dove"><a href="/2026/12/19-sabato/">sabato 19 dicembre 2026</a> · Via Don Giulio Carminati, Boltiere <span class="zona">Bassa</span> </div>
+          <div class="dove"><a href="/2026/12/19-sabato/">sabato 19 dicembre 2026</a> · Via Don Giulio Carminati, Boltiere <span class="zona" data-z="Bassa">Bassa</span> </div>
         </div>
         <div class="prezzo nd">n.d.</div>
       </li><li data-cat="teatro">
         <div class="ora">21:00</div>
         <div class="corpo">
           <div class="nome"><i>🎭</i><a class="vai" href="/evento/2026-12-19-la-tregua-di-natale-spettacolo/">La tregua di Natale Spettacolo</a></div>
-          <div class="dove"><a href="/2026/12/19-sabato/">sabato 19 dicembre 2026</a> · Cinema teatro San Giovanni Bosco, Morengo <span class="zona">Bassa</span> </div>
+          <div class="dove"><a href="/2026/12/19-sabato/">sabato 19 dicembre 2026</a> · Cinema teatro San Giovanni Bosco, Morengo <span class="zona" data-z="Bassa">Bassa</span> </div>
         </div>
         <div class="prezzo nd">n.d.</div>
       </li><li data-cat="teatro">
         <div class="ora">—</div>
         <div class="corpo">
           <div class="nome"><i>🎭</i><a class="vai" href="/evento/2026-12-19-il-disordine-della-fenice/">Il Disordine della Fenice</a></div>
-          <div class="dove"><a href="/2026/12/19-sabato/">sabato 19 dicembre 2026</a> · Bergamo <span class="zona">Centro</span> </div>
+          <div class="dove"><a href="/2026/12/19-sabato/">sabato 19 dicembre 2026</a> · Bergamo <span class="zona" data-z="Centro">Centro</span> </div>
         </div>
         <div class="prezzo nd">n.d.</div>
       </li><li data-cat="teatro">
         <div class="ora">—</div>
         <div class="corpo">
           <div class="nome"><i>🎭</i><a class="vai" href="/evento/2026-12-19-albino-sillumina-di-magia/">Albino s’illumina di magia</a></div>
-          <div class="dove"><a href="/2026/12/19-sabato/">sabato 19 dicembre 2026</a> · Albino, BG, Italia, Albino <span class="zona">Valli</span> </div>
+          <div class="dove"><a href="/2026/12/19-sabato/">sabato 19 dicembre 2026</a> · Albino, BG, Italia, Albino <span class="zona" data-z="Valli">Valli</span> </div>
         </div>
         <div class="prezzo nd">n.d.</div>
       </li><li data-cat="teatro">
         <div class="ora">09:00</div>
         <div class="corpo">
           <div class="nome"><i>🎭</i><a class="vai" href="/evento/2026-12-20-una-valle-di-artisti-sculture-di-neve/">Una valle di artisti – sculture di neve</a></div>
-          <div class="dove"><a href="/2026/12/20-domenica/">domenica 20 dicembre 2026</a> · Località Santa Elisabetta , Schilpario, Schilpario <span class="zona">Valli</span> </div>
+          <div class="dove"><a href="/2026/12/20-domenica/">domenica 20 dicembre 2026</a> · Località Santa Elisabetta , Schilpario, Schilpario <span class="zona" data-z="Valli">Valli</span> </div>
         </div>
         <div class="prezzo nd">n.d.</div>
       </li><li data-cat="teatro">
         <div class="ora">10:00</div>
         <div class="corpo">
           <div class="nome"><i>🎭</i><a class="vai" href="/evento/2026-12-20-la-casa-bergamasca-di-babbo-natale/">La Casa Bergamasca di Babbo Natale</a></div>
-          <div class="dove"><a href="/2026/12/20-domenica/">domenica 20 dicembre 2026</a> · <a href="/locale/piazza-dellorologio-clusone/">Piazza dell’Orologio, Clusone</a> <span class="zona">Valli</span> </div>
+          <div class="dove"><a href="/2026/12/20-domenica/">domenica 20 dicembre 2026</a> · <a href="/locale/piazza-dellorologio-clusone/">Piazza dell’Orologio, Clusone</a> <span class="zona" data-z="Valli">Valli</span> </div>
         </div>
         <div class="prezzo nd">n.d.</div>
       </li><li data-cat="teatro">
         <div class="ora">11:00</div>
         <div class="corpo">
           <div class="nome"><i>🎭</i><a class="vai" href="/evento/2026-12-20-arabesque-esibizione-danza-spettacolo/">Arabesque Esibizione Danza Spettacolo</a></div>
-          <div class="dove"><a href="/2026/12/20-domenica/">domenica 20 dicembre 2026</a> · Comune Di Peia, Peia <span class="zona">Valli</span> </div>
+          <div class="dove"><a href="/2026/12/20-domenica/">domenica 20 dicembre 2026</a> · Comune Di Peia, Peia <span class="zona" data-z="Valli">Valli</span> </div>
         </div>
         <div class="prezzo nd">n.d.</div>
       </li><li data-cat="teatro">
         <div class="ora">14:00</div>
         <div class="corpo">
           <div class="nome"><i>🎭</i><a class="vai" href="/evento/2026-12-20-casa-babbo-natale/">Casa Babbo Natale</a></div>
-          <div class="dove"><a href="/2026/12/20-domenica/">domenica 20 dicembre 2026</a> · Visita guidata, Berbenno <span class="zona">Valli</span> </div>
+          <div class="dove"><a href="/2026/12/20-domenica/">domenica 20 dicembre 2026</a> · Visita guidata, Berbenno <span class="zona" data-z="Valli">Valli</span> </div>
         </div>
         <div class="prezzo nd">n.d.</div>
       </li><li data-cat="teatro">
         <div class="ora">15:30</div>
         <div class="corpo">
           <div class="nome"><i>🎭</i><a class="vai" href="/evento/2026-12-20-rosencratz-e-guildenstern-sono-morti/">Rosencratz e Guildenstern sono morti</a></div>
-          <div class="dove"><a href="/2026/12/20-domenica/">domenica 20 dicembre 2026</a> · <a href="/locale/teatro-donizetti-bergamo/">Teatro Donizetti, Bergamo</a> <span class="zona">Centro</span> </div>
+          <div class="dove"><a href="/2026/12/20-domenica/">domenica 20 dicembre 2026</a> · <a href="/locale/teatro-donizetti-bergamo/">Teatro Donizetti, Bergamo</a> <span class="zona" data-z="Centro">Centro</span> </div>
           <div class="kw"><span>prosa</span></div>
         </div>
         <div class="prezzo pay">45€</div>
@@ -447,42 +459,42 @@
         <div class="ora">16:30</div>
         <div class="corpo">
           <div class="nome"><i>🎭</i><a class="vai" href="/evento/2026-12-20-canto-di-natale/">Canto di Natale</a></div>
-          <div class="dove"><a href="/2026/12/20-domenica/">domenica 20 dicembre 2026</a> · <a href="/locale/teatro-degli-storti-alzano-lombardo/">Teatro degli Storti, Alzano Lombardo</a> <span class="zona">Valli</span> </div>
+          <div class="dove"><a href="/2026/12/20-domenica/">domenica 20 dicembre 2026</a> · <a href="/locale/teatro-degli-storti-alzano-lombardo/">Teatro degli Storti, Alzano Lombardo</a> <span class="zona" data-z="Valli">Valli</span> </div>
         </div>
         <div class="prezzo pay">7€</div>
       </li><li data-cat="teatro">
         <div class="ora">17:00</div>
         <div class="corpo">
           <div class="nome"><i>🎭</i><a class="vai" href="/evento/2026-12-20-laqua/">LàQua</a></div>
-          <div class="dove"><a href="/2026/12/20-domenica/">domenica 20 dicembre 2026</a> · Teatro Renzo Vescovi, Bergamo <span class="zona">Centro</span> </div>
+          <div class="dove"><a href="/2026/12/20-domenica/">domenica 20 dicembre 2026</a> · Teatro Renzo Vescovi, Bergamo <span class="zona" data-z="Centro">Centro</span> </div>
         </div>
         <div class="prezzo">gratis</div>
       </li><li data-cat="teatro">
         <div class="ora">—</div>
         <div class="corpo">
           <div class="nome"><i>🎭</i><a class="vai" href="/evento/2026-12-20-a-suisio-in-scena-a-christmas-carol/">A Suisio in scena “A Christmas carol”</a></div>
-          <div class="dove"><a href="/2026/12/20-domenica/">domenica 20 dicembre 2026</a> · Suisio <span class="zona">Isola</span> </div>
+          <div class="dove"><a href="/2026/12/20-domenica/">domenica 20 dicembre 2026</a> · Suisio <span class="zona" data-z="Isola">Isola</span> </div>
         </div>
         <div class="prezzo nd">n.d.</div>
       </li><li data-cat="teatro">
         <div class="ora">—</div>
         <div class="corpo">
           <div class="nome"><i>🎭</i><a class="vai" href="/evento/2026-12-20-lori-un-elogio-lo-spettacolo-infinito/">Lori. Un elogio – Lo spettacolo infinito</a></div>
-          <div class="dove"><a href="/2026/12/20-domenica/">domenica 20 dicembre 2026</a> · Verdello <span class="zona">Bassa</span> </div>
+          <div class="dove"><a href="/2026/12/20-domenica/">domenica 20 dicembre 2026</a> · Verdello <span class="zona" data-z="Bassa">Bassa</span> </div>
         </div>
         <div class="prezzo nd">n.d.</div>
       </li><li data-cat="teatro">
         <div class="ora">—</div>
         <div class="corpo">
           <div class="nome"><i>🎭</i><a class="vai" href="/evento/2026-12-20-quando-viene-dicembre-la-storia-di-anastasia/">Quando viene dicembre, la storia di Anastasia</a></div>
-          <div class="dove"><a href="/2026/12/20-domenica/">domenica 20 dicembre 2026</a> · Piazza del Santuario 6, Albino, Albino <span class="zona">Valli</span> </div>
+          <div class="dove"><a href="/2026/12/20-domenica/">domenica 20 dicembre 2026</a> · Piazza del Santuario 6, Albino, Albino <span class="zona" data-z="Valli">Valli</span> </div>
         </div>
         <div class="prezzo nd">n.d.</div>
       </li><li data-cat="teatro">
         <div class="ora">22:00</div>
         <div class="corpo">
           <div class="nome"><i>🎭</i><a class="vai" href="/evento/2026-12-22-quiz-game-bingo/">Quiz Game Bingo</a></div>
-          <div class="dove"><a href="/2026/12/22-martedi/">martedì 22 dicembre 2026</a> · <a href="/locale/keller-factory-curno/">Keller Factory, Curno</a> <span class="zona">Centro</span> </div>
+          <div class="dove"><a href="/2026/12/22-martedi/">martedì 22 dicembre 2026</a> · <a href="/locale/keller-factory-curno/">Keller Factory, Curno</a> <span class="zona" data-z="Centro">Centro</span> </div>
         </div>
         <div class="prezzo nd">n.d.</div>
       </li></ul></section>
@@ -490,182 +502,182 @@
         <div class="ora">14:30</div>
         <div class="corpo">
           <div class="nome"><i>🎭</i><a class="vai" href="/evento/2026-12-09-papavero-spettacolo/">Papavero Spettacolo</a></div>
-          <div class="dove"><a href="/2026/12/09-mercoledi/">mercoledì 9 dicembre 2026</a> · Palafeste, Grumello del Monte <span class="zona">Bassa</span> </div>
+          <div class="dove"><a href="/2026/12/09-mercoledi/">mercoledì 9 dicembre 2026</a> · Palafeste, Grumello del Monte <span class="zona" data-z="Bassa">Bassa</span> </div>
         </div>
         <div class="prezzo nd">n.d.</div>
       </li><li data-cat="teatro">
         <div class="ora">16:30</div>
         <div class="corpo">
           <div class="nome"><i>🎭</i><a class="vai" href="/evento/2026-12-08-la-disfida-di-natale/">La disfida di Natale</a></div>
-          <div class="dove"><a href="/2026/12/08-martedi/">martedì 8 dicembre 2026</a> · Auditorium comunale di Lallio, Lallio <span class="zona">Centro</span> </div>
+          <div class="dove"><a href="/2026/12/08-martedi/">martedì 8 dicembre 2026</a> · Auditorium comunale di Lallio, Lallio <span class="zona" data-z="Centro">Centro</span> </div>
         </div>
         <div class="prezzo nd">n.d.</div>
       </li><li data-cat="teatro">
         <div class="ora">16:30</div>
         <div class="corpo">
           <div class="nome"><i>🎭</i><a class="vai" href="/evento/2026-12-08-santa-lucia-e-il-brigadiere-spezzaferro-spettacolo/">Santa Lucia e il Brigadiere Spezzaferro Spettacolo</a></div>
-          <div class="dove"><a href="/2026/12/08-martedi/">martedì 8 dicembre 2026</a> · Sala polofunzionale “Lydia Gelmi Cattaneo”, Presezzo <span class="zona">Isola</span> </div>
+          <div class="dove"><a href="/2026/12/08-martedi/">martedì 8 dicembre 2026</a> · Sala polofunzionale “Lydia Gelmi Cattaneo”, Presezzo <span class="zona" data-z="Isola">Isola</span> </div>
         </div>
         <div class="prezzo pay">5€</div>
       </li><li data-cat="teatro">
         <div class="ora">16:30</div>
         <div class="corpo">
           <div class="nome"><i>🎭</i><a class="vai" href="/evento/2026-12-08-un-dono-per-lucia/">Un dono per Lucia</a></div>
-          <div class="dove"><a href="/2026/12/08-martedi/">martedì 8 dicembre 2026</a> · <a href="/locale/teatro-degli-storti-alzano-lombardo/">Teatro degli Storti, Alzano Lombardo</a> <span class="zona">Valli</span> </div>
+          <div class="dove"><a href="/2026/12/08-martedi/">martedì 8 dicembre 2026</a> · <a href="/locale/teatro-degli-storti-alzano-lombardo/">Teatro degli Storti, Alzano Lombardo</a> <span class="zona" data-z="Valli">Valli</span> </div>
         </div>
         <div class="prezzo pay">7€</div>
       </li><li data-cat="teatro">
         <div class="ora">15:30</div>
         <div class="corpo">
           <div class="nome"><i>🎭</i><a class="vai" href="/evento/2026-12-08-carillon-vivente-e-come-angeli-del-cielo/">Carillon Vivente e Come Angeli del Cielo</a></div>
-          <div class="dove"><a href="/2026/12/08-martedi/">martedì 8 dicembre 2026</a> · Centro Storico e Piazze di Sarnico, Sarnico <span class="zona">Valli</span> </div>
+          <div class="dove"><a href="/2026/12/08-martedi/">martedì 8 dicembre 2026</a> · Centro Storico e Piazze di Sarnico, Sarnico <span class="zona" data-z="Valli">Valli</span> </div>
         </div>
         <div class="prezzo nd">n.d.</div>
       </li><li data-cat="teatro">
         <div class="ora">15:30</div>
         <div class="corpo">
           <div class="nome"><i>🎭</i><a class="vai" href="/evento/2026-12-08-la-corrida-spettacolo/">La Corrida Spettacolo</a></div>
-          <div class="dove"><a href="/2026/12/08-martedi/">martedì 8 dicembre 2026</a> · ORATORIO DI GANDOSSO, Gandosso <span class="zona">Valli</span> </div>
+          <div class="dove"><a href="/2026/12/08-martedi/">martedì 8 dicembre 2026</a> · ORATORIO DI GANDOSSO, Gandosso <span class="zona" data-z="Valli">Valli</span> </div>
         </div>
         <div class="prezzo nd">n.d.</div>
       </li><li data-cat="teatro">
         <div class="ora">15:00</div>
         <div class="corpo">
           <div class="nome"><i>🎭</i><a class="vai" href="/evento/2026-12-08-flash-mob-degli-elfi-in-attesa-di-santa-lucia/">Flash mob degli elfi, in attesa di Santa Lucia</a></div>
-          <div class="dove"><a href="/2026/12/08-martedi/">martedì 8 dicembre 2026</a> · <a href="/locale/choruslife-arena-bergamo/">ChorusLife, Bergamo</a> <span class="zona">Centro</span> </div>
+          <div class="dove"><a href="/2026/12/08-martedi/">martedì 8 dicembre 2026</a> · <a href="/locale/choruslife-arena-bergamo/">ChorusLife, Bergamo</a> <span class="zona" data-z="Centro">Centro</span> </div>
         </div>
         <div class="prezzo nd">n.d.</div>
       </li><li data-cat="teatro">
         <div class="ora">14:00</div>
         <div class="corpo">
           <div class="nome"><i>🎭</i><a class="vai" href="/evento/2026-12-08-i-barzelete-dol-morot/">I Barzelete dol Morot</a></div>
-          <div class="dove"><a href="/2026/12/08-martedi/">martedì 8 dicembre 2026</a> · Molino Dei Frati, Trescore Balneario <span class="zona">Valli</span> </div>
+          <div class="dove"><a href="/2026/12/08-martedi/">martedì 8 dicembre 2026</a> · Molino Dei Frati, Trescore Balneario <span class="zona" data-z="Valli">Valli</span> </div>
         </div>
         <div class="prezzo nd">n.d.</div>
       </li><li data-cat="teatro">
         <div class="ora">11:00</div>
         <div class="corpo">
           <div class="nome"><i>🎭</i><a class="vai" href="/evento/2026-12-08-il-mio-letto-e-una-nave/">Il mio letto è una nave</a></div>
-          <div class="dove"><a href="/2026/12/08-martedi/">martedì 8 dicembre 2026</a> · Monastero del Carmine, Bergamo <span class="zona">Centro</span> </div>
+          <div class="dove"><a href="/2026/12/08-martedi/">martedì 8 dicembre 2026</a> · Monastero del Carmine, Bergamo <span class="zona" data-z="Centro">Centro</span> </div>
         </div>
         <div class="prezzo nd">n.d.</div>
       </li><li data-cat="teatro">
         <div class="ora">10:00</div>
         <div class="corpo">
           <div class="nome"><i>🎭</i><a class="vai" href="/evento/2026-12-08-la-casa-bergamasca-di-babbo-natale/">La Casa Bergamasca di Babbo Natale</a></div>
-          <div class="dove"><a href="/2026/12/08-martedi/">martedì 8 dicembre 2026</a> · <a href="/locale/piazza-dellorologio-clusone/">Piazza dell’Orologio, Clusone</a> <span class="zona">Valli</span> </div>
+          <div class="dove"><a href="/2026/12/08-martedi/">martedì 8 dicembre 2026</a> · <a href="/locale/piazza-dellorologio-clusone/">Piazza dell’Orologio, Clusone</a> <span class="zona" data-z="Valli">Valli</span> </div>
         </div>
         <div class="prezzo nd">n.d.</div>
       </li><li data-cat="teatro">
         <div class="ora">21:30</div>
         <div class="corpo">
           <div class="nome"><i>🎭</i><a class="vai" href="/evento/2026-12-07-quiz-game-carlo/">Quiz Game Carlo</a></div>
-          <div class="dove"><a href="/2026/12/07-lunedi/">lunedì 7 dicembre 2026</a> · <a href="/locale/officina-del-luppolo-dalmine/">OFFICINA DEL LUPPOLO Dalmine, Dalmine</a> <span class="zona">Bassa</span> </div>
+          <div class="dove"><a href="/2026/12/07-lunedi/">lunedì 7 dicembre 2026</a> · <a href="/locale/officina-del-luppolo-dalmine/">OFFICINA DEL LUPPOLO Dalmine, Dalmine</a> <span class="zona" data-z="Bassa">Bassa</span> </div>
         </div>
         <div class="prezzo nd">n.d.</div>
       </li><li data-cat="teatro">
         <div class="ora">20:30</div>
         <div class="corpo">
           <div class="nome"><i>🎭</i><a class="vai" href="/evento/2026-12-07-il-mio-letto-e-una-nave-spettacolo/">Il mio letto è una nave Spettacolo</a></div>
-          <div class="dove"><a href="/2026/12/07-lunedi/">lunedì 7 dicembre 2026</a> · Monastero del Carmine – Teatro tascabile di Bergamo, Bergamo <span class="zona">Centro</span> </div>
+          <div class="dove"><a href="/2026/12/07-lunedi/">lunedì 7 dicembre 2026</a> · Monastero del Carmine – Teatro tascabile di Bergamo, Bergamo <span class="zona" data-z="Centro">Centro</span> </div>
         </div>
         <div class="prezzo nd">n.d.</div>
       </li><li data-cat="teatro">
         <div class="ora">19:30</div>
         <div class="corpo">
           <div class="nome"><i>🎭</i><a class="vai" href="/evento/2026-12-07-fuochi-dartificio-spettacolo-pirotecnico/">Fuochi d’Artificio Spettacolo Pirotecnico</a></div>
-          <div class="dove"><a href="/2026/12/07-lunedi/">lunedì 7 dicembre 2026</a> · Brembate di Sopra, Brembate di Sopra <span class="zona">Isola</span> </div>
+          <div class="dove"><a href="/2026/12/07-lunedi/">lunedì 7 dicembre 2026</a> · Brembate di Sopra, Brembate di Sopra <span class="zona" data-z="Isola">Isola</span> </div>
         </div>
         <div class="prezzo nd">n.d.</div>
       </li><li data-cat="teatro">
         <div class="ora">10:00</div>
         <div class="corpo">
           <div class="nome"><i>🎭</i><a class="vai" href="/evento/2026-12-07-la-casa-bergamasca-di-babbo-natale/">La Casa Bergamasca di Babbo Natale</a></div>
-          <div class="dove"><a href="/2026/12/07-lunedi/">lunedì 7 dicembre 2026</a> · <a href="/locale/piazza-dellorologio-clusone/">Piazza dell’Orologio, Clusone</a> <span class="zona">Valli</span> </div>
+          <div class="dove"><a href="/2026/12/07-lunedi/">lunedì 7 dicembre 2026</a> · <a href="/locale/piazza-dellorologio-clusone/">Piazza dell’Orologio, Clusone</a> <span class="zona" data-z="Valli">Valli</span> </div>
         </div>
         <div class="prezzo nd">n.d.</div>
       </li><li data-cat="teatro">
         <div class="ora">—</div>
         <div class="corpo">
           <div class="nome"><i>🎭</i><a class="vai" href="/evento/2026-12-06-anya-la-luce-dei-ricordi/">Anya – La luce dei ricordi</a></div>
-          <div class="dove"><a href="/2026/12/06-domenica/">domenica 6 dicembre 2026</a> · Cividate al Piano <span class="zona">Bassa</span> </div>
+          <div class="dove"><a href="/2026/12/06-domenica/">domenica 6 dicembre 2026</a> · Cividate al Piano <span class="zona" data-z="Bassa">Bassa</span> </div>
         </div>
         <div class="prezzo nd">n.d.</div>
       </li><li data-cat="teatro">
         <div class="ora">—</div>
         <div class="corpo">
           <div class="nome"><i>🎭</i><a class="vai" href="/evento/2026-12-06-quelle-ragazze-ribelli-storie-di-coraggio/">Quelle ragazze ribelli – Storie di coraggio</a></div>
-          <div class="dove"><a href="/2026/12/06-domenica/">domenica 6 dicembre 2026</a> · Bergamo <span class="zona">Centro</span> </div>
+          <div class="dove"><a href="/2026/12/06-domenica/">domenica 6 dicembre 2026</a> · Bergamo <span class="zona" data-z="Centro">Centro</span> </div>
         </div>
         <div class="prezzo nd">n.d.</div>
       </li><li data-cat="teatro">
         <div class="ora">21:00</div>
         <div class="corpo">
           <div class="nome"><i>🎭</i><a class="vai" href="/evento/2026-12-06-la-stanza-dei-miracoli/">La stanza dei miracoli</a></div>
-          <div class="dove"><a href="/2026/12/06-domenica/">domenica 6 dicembre 2026</a> · Santuario della Madonna delle Grazie, Ardesio <span class="zona">Valli</span> </div>
+          <div class="dove"><a href="/2026/12/06-domenica/">domenica 6 dicembre 2026</a> · Santuario della Madonna delle Grazie, Ardesio <span class="zona" data-z="Valli">Valli</span> </div>
         </div>
         <div class="prezzo">gratis</div>
       </li><li data-cat="teatro">
         <div class="ora">16:45</div>
         <div class="corpo">
           <div class="nome"><i>🎭</i><a class="vai" href="/evento/2026-12-06-pinocchio-il-musical/">Pinocchio - Il Musical</a></div>
-          <div class="dove"><a href="/2026/12/06-domenica/">domenica 6 dicembre 2026</a> · Via Castello, Mornico Al Serio <span class="zona">Bassa</span> </div>
+          <div class="dove"><a href="/2026/12/06-domenica/">domenica 6 dicembre 2026</a> · Via Castello, Mornico Al Serio <span class="zona" data-z="Bassa">Bassa</span> </div>
         </div>
         <div class="prezzo nd">n.d.</div>
       </li><li data-cat="teatro">
         <div class="ora">16:30</div>
         <div class="corpo">
           <div class="nome"><i>🎭</i><a class="vai" href="/evento/2026-12-06-natale-in-compagnia-di-una-scia/">Natale in compagnia di una scia</a></div>
-          <div class="dove"><a href="/2026/12/06-domenica/">domenica 6 dicembre 2026</a> · Teatro della Fondazione Rubini, Romano di Lombardia <span class="zona">Bassa</span> </div>
+          <div class="dove"><a href="/2026/12/06-domenica/">domenica 6 dicembre 2026</a> · Teatro della Fondazione Rubini, Romano di Lombardia <span class="zona" data-z="Bassa">Bassa</span> </div>
         </div>
         <div class="prezzo pay">10€</div>
       </li><li data-cat="teatro">
         <div class="ora">16:30</div>
         <div class="corpo">
           <div class="nome"><i>🎭</i><a class="vai" href="/evento/2026-12-06-stella-cometa-per-un-natale-di-pace/">Stella cometa per un Natale di Pace</a></div>
-          <div class="dove"><a href="/2026/12/06-domenica/">domenica 6 dicembre 2026</a> · Sala Civica, Levate <span class="zona">Bassa</span> </div>
+          <div class="dove"><a href="/2026/12/06-domenica/">domenica 6 dicembre 2026</a> · Sala Civica, Levate <span class="zona" data-z="Bassa">Bassa</span> </div>
         </div>
         <div class="prezzo nd">n.d.</div>
       </li><li data-cat="teatro">
         <div class="ora">16:00</div>
         <div class="corpo">
           <div class="nome"><i>🎭</i><a class="vai" href="/evento/2026-12-06-a-christmas-carol-spettacolo/">A Christmas Carol Spettacolo</a></div>
-          <div class="dove"><a href="/2026/12/06-domenica/">domenica 6 dicembre 2026</a> · Oratorio Almenno San Bartolomeo, Almenno San Bartolomeo <span class="zona">Valli</span> </div>
+          <div class="dove"><a href="/2026/12/06-domenica/">domenica 6 dicembre 2026</a> · Oratorio Almenno San Bartolomeo, Almenno San Bartolomeo <span class="zona" data-z="Valli">Valli</span> </div>
         </div>
         <div class="prezzo nd">n.d.</div>
       </li><li data-cat="teatro">
         <div class="ora">16:00</div>
         <div class="corpo">
           <div class="nome"><i>🎭</i><a class="vai" href="/evento/2026-12-06-la-panchina/">La Panchina</a></div>
-          <div class="dove"><a href="/2026/12/06-domenica/">domenica 6 dicembre 2026</a> · <a href="/locale/tnt-teatro-nuovo-treviglio/">TNT - Teatro Nuovo Treviglio, Treviglio</a> <span class="zona">Bassa</span> </div>
+          <div class="dove"><a href="/2026/12/06-domenica/">domenica 6 dicembre 2026</a> · <a href="/locale/tnt-teatro-nuovo-treviglio/">TNT - Teatro Nuovo Treviglio, Treviglio</a> <span class="zona" data-z="Bassa">Bassa</span> </div>
         </div>
         <div class="prezzo">gratis</div>
       </li><li data-cat="teatro">
         <div class="ora">16:00</div>
         <div class="corpo">
           <div class="nome"><i>🎭</i><a class="vai" href="/evento/2026-12-06-la-bella-mai-adormentata/">La bella mai adormentata</a></div>
-          <div class="dove"><a href="/2026/12/06-domenica/">domenica 6 dicembre 2026</a> · TAE Teatro, Treviglio <span class="zona">Bassa</span> </div>
+          <div class="dove"><a href="/2026/12/06-domenica/">domenica 6 dicembre 2026</a> · TAE Teatro, Treviglio <span class="zona" data-z="Bassa">Bassa</span> </div>
         </div>
         <div class="prezzo pay">8€</div>
       </li><li data-cat="teatro">
         <div class="ora">16:00</div>
         <div class="corpo">
           <div class="nome"><i>🎭</i><a class="vai" href="/evento/2026-12-06-burattini-di-bonacina/">Burattini di Bonacina</a></div>
-          <div class="dove"><a href="/2026/12/06-domenica/">domenica 6 dicembre 2026</a> · Municipio di Brusaporto, Brusaporto <span class="zona">Centro</span> </div>
+          <div class="dove"><a href="/2026/12/06-domenica/">domenica 6 dicembre 2026</a> · Municipio di Brusaporto, Brusaporto <span class="zona" data-z="Centro">Centro</span> </div>
         </div>
         <div class="prezzo nd">n.d.</div>
       </li><li data-cat="teatro">
         <div class="ora">16:00</div>
         <div class="corpo">
           <div class="nome"><i>🎭</i><a class="vai" href="/evento/2026-12-06-artisti-di-strada-spettacolo/">Artisti di Strada Spettacolo</a></div>
-          <div class="dove"><a href="/2026/12/06-domenica/">domenica 6 dicembre 2026</a> · Piazza Marconi, Boltiere <span class="zona">Bassa</span> </div>
+          <div class="dove"><a href="/2026/12/06-domenica/">domenica 6 dicembre 2026</a> · Piazza Marconi, Boltiere <span class="zona" data-z="Bassa">Bassa</span> </div>
         </div>
         <div class="prezzo nd">n.d.</div>
       </li><li data-cat="teatro">
         <div class="ora">15:30</div>
         <div class="corpo">
           <div class="nome"><i>🎭</i><a class="vai" href="/evento/2026-12-06-la-danza-delle-libellule-spettacolo/">La Danza delle Libellule Spettacolo</a></div>
-          <div class="dove"><a href="/2026/12/06-domenica/">domenica 6 dicembre 2026</a> · Teatro Gaetano Donizetti, Bergamo <span class="zona">Centro</span> </div>
+          <div class="dove"><a href="/2026/12/06-domenica/">domenica 6 dicembre 2026</a> · Teatro Gaetano Donizetti, Bergamo <span class="zona" data-z="Centro">Centro</span> </div>
           <div class="kw"><span>operetta</span></div>
         </div>
         <div class="prezzo nd">n.d.</div>
@@ -673,63 +685,63 @@
         <div class="ora">15:30</div>
         <div class="corpo">
           <div class="nome"><i>🎭</i><a class="vai" href="/evento/2026-12-06-la-lanterna-di-santa-lucia/">La lanterna di Santa Lucia</a></div>
-          <div class="dove"><a href="/2026/12/06-domenica/">domenica 6 dicembre 2026</a> · Teatro Prova, Bergamo <span class="zona">Centro</span> </div>
+          <div class="dove"><a href="/2026/12/06-domenica/">domenica 6 dicembre 2026</a> · Teatro Prova, Bergamo <span class="zona" data-z="Centro">Centro</span> </div>
         </div>
         <div class="prezzo pay">7€</div>
       </li><li data-cat="teatro">
         <div class="ora">14:30</div>
         <div class="corpo">
           <div class="nome"><i>🎭</i><a class="vai" href="/evento/2026-12-06-favole-e-animali-del-cielo-al-planetario/">Favole e Animali del Cielo al Planetario</a></div>
-          <div class="dove"><a href="/2026/12/06-domenica/">domenica 6 dicembre 2026</a> · <a href="/locale/parco-astronomico-la-torre-del-sole-brembate-di-sopra/">Parco Astronomico La Torre del Sole, Brembate di Sopra</a> <span class="zona">Isola</span> </div>
+          <div class="dove"><a href="/2026/12/06-domenica/">domenica 6 dicembre 2026</a> · <a href="/locale/parco-astronomico-la-torre-del-sole-brembate-di-sopra/">Parco Astronomico La Torre del Sole, Brembate di Sopra</a> <span class="zona" data-z="Isola">Isola</span> </div>
         </div>
         <div class="prezzo pay">15€</div>
       </li><li data-cat="teatro">
         <div class="ora">10:30</div>
         <div class="corpo">
           <div class="nome"><i>🎭</i><a class="vai" href="/evento/2026-12-06-omaggio-giacomo-rubini-spettacolo/">Omaggio Giacomo Rubini Spettacolo</a></div>
-          <div class="dove"><a href="/2026/12/06-domenica/">domenica 6 dicembre 2026</a> · Teatro Fondazione Rubini, Romano di Lombardia <span class="zona">Bassa</span> </div>
+          <div class="dove"><a href="/2026/12/06-domenica/">domenica 6 dicembre 2026</a> · Teatro Fondazione Rubini, Romano di Lombardia <span class="zona" data-z="Bassa">Bassa</span> </div>
         </div>
         <div class="prezzo nd">n.d.</div>
       </li><li data-cat="teatro">
         <div class="ora">—</div>
         <div class="corpo">
           <div class="nome"><i>🎭</i><a class="vai" href="https://www.bergamonews.it/evento/a-desenzano-al-serio-tante-iniziative-in-vista-del-natale/" target="_blank" rel="noopener nofollow">A Desenzano al Serio tante iniziative in vista del Natale</a></div>
-          <div class="dove"><a href="/2026/12/05-sabato/">sabato 5 dicembre 2026</a> · Albino <span class="zona">Valli</span> <span class="verso">fonte ↗</span></div>
+          <div class="dove"><a href="/2026/12/05-sabato/">sabato 5 dicembre 2026</a> · Albino <span class="zona" data-z="Valli">Valli</span> <span class="verso">fonte ↗</span></div>
         </div>
         <div class="prezzo nd">n.d.</div>
       </li><li data-cat="teatro">
         <div class="ora">—</div>
         <div class="corpo">
           <div class="nome"><i>🎭</i><a class="vai" href="https://www.bergamonews.it/evento/commedia-dialettale-a-gorlago/" target="_blank" rel="noopener nofollow">Commedia dialettale a Gorlago</a></div>
-          <div class="dove"><a href="/2026/12/05-sabato/">sabato 5 dicembre 2026</a> · Gorlago <span class="zona">Bassa</span> <span class="verso">fonte ↗</span></div>
+          <div class="dove"><a href="/2026/12/05-sabato/">sabato 5 dicembre 2026</a> · Gorlago <span class="zona" data-z="Bassa">Bassa</span> <span class="verso">fonte ↗</span></div>
         </div>
         <div class="prezzo nd">n.d.</div>
       </li><li data-cat="teatro">
         <div class="ora">21:00</div>
         <div class="corpo">
           <div class="nome"><i>🎭</i><a class="vai" href="https://www.eventi.bergamo.it/evento/%f0%9f%8e%aa-a-christmas-carol-spettacolo-cineteatro-almenno-san-bartolomeo/" target="_blank" rel="noopener nofollow">A Christmas Carol Spettacolo</a></div>
-          <div class="dove"><a href="/2026/12/05-sabato/">sabato 5 dicembre 2026</a> · Oratorio Almenno San Bartolomeo, Almenno San Bartolomeo <span class="zona">Valli</span> <span class="verso">fonte ↗</span></div>
+          <div class="dove"><a href="/2026/12/05-sabato/">sabato 5 dicembre 2026</a> · Oratorio Almenno San Bartolomeo, Almenno San Bartolomeo <span class="zona" data-z="Valli">Valli</span> <span class="verso">fonte ↗</span></div>
         </div>
         <div class="prezzo nd">n.d.</div>
       </li><li data-cat="teatro">
         <div class="ora">21:00</div>
         <div class="corpo">
           <div class="nome"><i>🎭</i><a class="vai" href="https://www.bergamonews.it/evento/a-dalmine-in-scena-fantozzi-solo-contro-tutti/" target="_blank" rel="noopener nofollow">Fantozzi – Solo contro tutti</a></div>
-          <div class="dove"><a href="/2026/12/05-sabato/">sabato 5 dicembre 2026</a> · Teatro civico, Dalmine <span class="zona">Bassa</span> <span class="verso">fonte ↗</span></div>
+          <div class="dove"><a href="/2026/12/05-sabato/">sabato 5 dicembre 2026</a> · Teatro civico, Dalmine <span class="zona" data-z="Bassa">Bassa</span> <span class="verso">fonte ↗</span></div>
         </div>
         <div class="prezzo nd">n.d.</div>
       </li><li data-cat="teatro">
         <div class="ora">21:00</div>
         <div class="corpo">
           <div class="nome"><i>🎭</i><a class="vai" href="https://www.eventi.bergamo.it/evento/%f0%9f%8e%aa-grosso-pasticcio-giallo-spettacolo-circolo-fratellanza-casnigo/" target="_blank" rel="noopener nofollow">Grosso pasticcio giallo Spettacolo</a></div>
-          <div class="dove"><a href="/2026/12/05-sabato/">sabato 5 dicembre 2026</a> · Società di Mutuo Soccorso Circolo Fratellanza, Casnigo <span class="zona">Valli</span> <span class="verso">fonte ↗</span></div>
+          <div class="dove"><a href="/2026/12/05-sabato/">sabato 5 dicembre 2026</a> · Società di Mutuo Soccorso Circolo Fratellanza, Casnigo <span class="zona" data-z="Valli">Valli</span> <span class="verso">fonte ↗</span></div>
         </div>
         <div class="prezzo pay">10€</div>
       </li><li data-cat="teatro">
         <div class="ora">21:00</div>
         <div class="corpo">
           <div class="nome"><i>🎭</i><a class="vai" href="https://www.ecodibergamo.it/eventi/eppen/dettaglio/spettacoli/bergamo/marco-goldin-monet-una-vita-a-colori_305636/" target="_blank" rel="noopener nofollow">Marco Goldin – Monet una vita a colori</a></div>
-          <div class="dove"><a href="/2026/12/05-sabato/">sabato 5 dicembre 2026</a> · <a href="/locale/choruslife-arena-bergamo/">ChorusLife Arena, Bergamo</a> <span class="zona">Centro</span> <span class="verso">fonte ↗</span></div>
+          <div class="dove"><a href="/2026/12/05-sabato/">sabato 5 dicembre 2026</a> · <a href="/locale/choruslife-arena-bergamo/">ChorusLife Arena, Bergamo</a> <span class="zona" data-z="Centro">Centro</span> <span class="verso">fonte ↗</span></div>
           <div class="kw"><span>arte</span></div>
         </div>
         <div class="prezzo pay">da 23€</div>
@@ -737,98 +749,98 @@
         <div class="ora">20:45</div>
         <div class="corpo">
           <div class="nome"><i>🎭</i><a class="vai" href="https://www.eventi.bergamo.it/evento/%f0%9f%8e%aa-dialettale-tri-neucc-in-vacansa-teatro-rosciate-scanzorosciate/" target="_blank" rel="noopener nofollow">Dialettale Trì neùcc in vacansa</a></div>
-          <div class="dove"><a href="/2026/12/05-sabato/">sabato 5 dicembre 2026</a> · Teatro di Rosciate, Scanzorosciate <span class="zona">Centro</span> <span class="verso">fonte ↗</span></div>
+          <div class="dove"><a href="/2026/12/05-sabato/">sabato 5 dicembre 2026</a> · Teatro di Rosciate, Scanzorosciate <span class="zona" data-z="Centro">Centro</span> <span class="verso">fonte ↗</span></div>
         </div>
         <div class="prezzo pay">8€</div>
       </li><li data-cat="teatro">
         <div class="ora">20:45</div>
         <div class="corpo">
           <div class="nome"><i>🎭</i><a class="vai" href="https://www.ecodibergamo.it/eventi/eppen/dettaglio/spettacoli/foresto-sparso/in-nome-della-madre_305205/" target="_blank" rel="noopener nofollow">In nome della madre</a></div>
-          <div class="dove"><a href="/2026/12/05-sabato/">sabato 5 dicembre 2026</a> · Oratorio di Foresto Sparso, Foresto Sparso <span class="zona">Valli</span> <span class="verso">fonte ↗</span></div>
+          <div class="dove"><a href="/2026/12/05-sabato/">sabato 5 dicembre 2026</a> · Oratorio di Foresto Sparso, Foresto Sparso <span class="zona" data-z="Valli">Valli</span> <span class="verso">fonte ↗</span></div>
         </div>
         <div class="prezzo">gratis</div>
       </li><li data-cat="teatro">
         <div class="ora">20:45</div>
         <div class="corpo">
           <div class="nome"><i>🎭</i><a class="vai" href="https://www.eventi.bergamo.it/evento/%f0%9f%8e%aa-pinocchio-spettacolo-auditorium-santandrea-mornico-al-serio-app-bergamo-it-mornico/" target="_blank" rel="noopener nofollow">Pinocchio - Il Musical</a></div>
-          <div class="dove"><a href="/2026/12/05-sabato/">sabato 5 dicembre 2026</a> · Via Castello, Mornico Al Serio <span class="zona">Bassa</span> <span class="verso">fonte ↗</span></div>
+          <div class="dove"><a href="/2026/12/05-sabato/">sabato 5 dicembre 2026</a> · Via Castello, Mornico Al Serio <span class="zona" data-z="Bassa">Bassa</span> <span class="verso">fonte ↗</span></div>
         </div>
         <div class="prezzo nd">n.d.</div>
       </li><li data-cat="teatro">
         <div class="ora">20:30</div>
         <div class="corpo">
           <div class="nome"><i>🎭</i><a class="vai" href="https://www.eventi.bergamo.it/evento/%f0%9f%8e%aa-la-favola-del-grinch-spettacolo-teatro-donizetti-bergamo-citta/" target="_blank" rel="noopener nofollow">La favola del Grinch Spettacolo</a></div>
-          <div class="dove"><a href="/2026/12/05-sabato/">sabato 5 dicembre 2026</a> · Teatro Gaetano Donizetti, Bergamo <span class="zona">Centro</span> <span class="verso">fonte ↗</span></div>
+          <div class="dove"><a href="/2026/12/05-sabato/">sabato 5 dicembre 2026</a> · Teatro Gaetano Donizetti, Bergamo <span class="zona" data-z="Centro">Centro</span> <span class="verso">fonte ↗</span></div>
         </div>
         <div class="prezzo">gratis</div>
       </li><li data-cat="teatro">
         <div class="ora">20:30</div>
         <div class="corpo">
           <div class="nome"><i>🎭</i><a class="vai" href="https://www.ecodibergamo.it/eventi/eppen/dettaglio/spettacoli/castione-della-presolana/un-viaggio-nel-mondo-musicale-disney_308127/" target="_blank" rel="noopener nofollow">Un viaggio nel mondo musicale Disney</a></div>
-          <div class="dove"><a href="/2026/12/05-sabato/">sabato 5 dicembre 2026</a> · Cinema agli Abeti, Castione della Presolana <span class="zona">Valli</span> <span class="verso">fonte ↗</span></div>
+          <div class="dove"><a href="/2026/12/05-sabato/">sabato 5 dicembre 2026</a> · Cinema agli Abeti, Castione della Presolana <span class="zona" data-z="Valli">Valli</span> <span class="verso">fonte ↗</span></div>
         </div>
         <div class="prezzo">gratis</div>
       </li><li data-cat="teatro">
         <div class="ora">20:30</div>
         <div class="corpo">
           <div class="nome"><i>🎭</i><a class="vai" href="https://www.ecodibergamo.it/eventi/eppen/dettaglio/spettacoli/bergamo/il-mio-letto-e-una-nave_308261/" target="_blank" rel="noopener nofollow">Il mio letto è una nave</a></div>
-          <div class="dove"><a href="/2026/12/05-sabato/">sabato 5 dicembre 2026</a> · Monastero del Carmine, Bergamo <span class="zona">Centro</span> <span class="verso">fonte ↗</span></div>
+          <div class="dove"><a href="/2026/12/05-sabato/">sabato 5 dicembre 2026</a> · Monastero del Carmine, Bergamo <span class="zona" data-z="Centro">Centro</span> <span class="verso">fonte ↗</span></div>
         </div>
         <div class="prezzo nd">n.d.</div>
       </li><li data-cat="teatro">
         <div class="ora">16:30</div>
         <div class="corpo">
           <div class="nome"><i>🎭</i><a class="vai" href="https://www.ecodibergamo.it/eventi/eppen/dettaglio/spettacoli/bergamo/e-vissero-felici-e-contenti_307210/" target="_blank" rel="noopener nofollow">...e vissero felici e contenti</a></div>
-          <div class="dove"><a href="/2026/12/05-sabato/">sabato 5 dicembre 2026</a> · <a href="/locale/gres-art-671-bergamo/">Gres Art 671, Bergamo</a> <span class="zona">Centro</span> <span class="verso">fonte ↗</span></div>
+          <div class="dove"><a href="/2026/12/05-sabato/">sabato 5 dicembre 2026</a> · <a href="/locale/gres-art-671-bergamo/">Gres Art 671, Bergamo</a> <span class="zona" data-z="Centro">Centro</span> <span class="verso">fonte ↗</span></div>
         </div>
         <div class="prezzo pay">8€</div>
       </li><li data-cat="teatro">
         <div class="ora">16:00</div>
         <div class="corpo">
           <div class="nome"><i>🎭</i><a class="vai" href="https://www.ecodibergamo.it/eventi/eppen/dettaglio/spettacoli/clusone/clusone-si-racconta-incontri-tra-arte-e-storia-v_307888/" target="_blank" rel="noopener nofollow">Clusone si racconta. Incontri tra arte e storia</a></div>
-          <div class="dove"><a href="/2026/12/05-sabato/">sabato 5 dicembre 2026</a> · Basilica di Santa Maria Assunta, Clusone <span class="zona">Valli</span> <span class="verso">fonte ↗</span></div>
+          <div class="dove"><a href="/2026/12/05-sabato/">sabato 5 dicembre 2026</a> · Basilica di Santa Maria Assunta, Clusone <span class="zona" data-z="Valli">Valli</span> <span class="verso">fonte ↗</span></div>
         </div>
         <div class="prezzo nd">n.d.</div>
       </li><li data-cat="teatro">
         <div class="ora">14:00</div>
         <div class="corpo">
           <div class="nome"><i>🎭</i><a class="vai" href="https://www.eventi.bergamo.it/evento/%f0%9f%8e%aa-la-casa-bergamasca-di-babbo-natale-palazzo-gorra-clusone-biglietti-app-bergamo-it-clusone-7/" target="_blank" rel="noopener nofollow">La Casa Bergamasca di Babbo Natale</a></div>
-          <div class="dove"><a href="/2026/12/05-sabato/">sabato 5 dicembre 2026</a> · <a href="/locale/piazza-dellorologio-clusone/">Piazza dell’Orologio, Clusone</a> <span class="zona">Valli</span> <span class="verso">fonte ↗</span></div>
+          <div class="dove"><a href="/2026/12/05-sabato/">sabato 5 dicembre 2026</a> · <a href="/locale/piazza-dellorologio-clusone/">Piazza dell’Orologio, Clusone</a> <span class="zona" data-z="Valli">Valli</span> <span class="verso">fonte ↗</span></div>
         </div>
         <div class="prezzo nd">n.d.</div>
       </li><li data-cat="teatro">
         <div class="ora">21:00</div>
         <div class="corpo">
           <div class="nome"><i>🎭</i><a class="vai" href="https://www.eventi.bergamo.it/evento/%f0%9f%8e%aa-dialettale-la-farsa-per-il-testamento-centro-civico-boltiere/" target="_blank" rel="noopener nofollow">Dialettale La Farsa per il testamento</a></div>
-          <div class="dove"><a href="/2026/12/04-venerdi/">venerdì 4 dicembre 2026</a> · Via Don Giulio Carminati, Boltiere <span class="zona">Bassa</span> <span class="verso">fonte ↗</span></div>
+          <div class="dove"><a href="/2026/12/04-venerdi/">venerdì 4 dicembre 2026</a> · Via Don Giulio Carminati, Boltiere <span class="zona" data-z="Bassa">Bassa</span> <span class="verso">fonte ↗</span></div>
         </div>
         <div class="prezzo nd">n.d.</div>
       </li><li data-cat="teatro">
         <div class="ora">21:00</div>
         <div class="corpo">
           <div class="nome"><i>🎭</i><a class="vai" href="https://www.ecodibergamo.it/eventi/eppen/dettaglio/spettacoli/bergamo/lultimo-rigore-di-faruk_307816/" target="_blank" rel="noopener nofollow">L'ultimo rigore di Faruk</a></div>
-          <div class="dove"><a href="/2026/12/04-venerdi/">venerdì 4 dicembre 2026</a> · <a href="/locale/auditorium-cult-bergamo/">Auditorium CULT!, Bergamo</a> <span class="zona">Centro</span> <span class="verso">fonte ↗</span></div>
+          <div class="dove"><a href="/2026/12/04-venerdi/">venerdì 4 dicembre 2026</a> · <a href="/locale/auditorium-cult-bergamo/">Auditorium CULT!, Bergamo</a> <span class="zona" data-z="Centro">Centro</span> <span class="verso">fonte ↗</span></div>
         </div>
         <div class="prezzo">gratis</div>
       </li><li data-cat="teatro">
         <div class="ora">20:45</div>
         <div class="corpo">
           <div class="nome"><i>🎭</i><a class="vai" href="https://www.ecodibergamo.it/eventi/eppen/dettaglio/teatro/grumello-del-monte/1-1-fa-sempre-3_308144/" target="_blank" rel="noopener nofollow">1 + 1 fa sempre 3</a></div>
-          <div class="dove"><a href="/2026/12/04-venerdi/">venerdì 4 dicembre 2026</a> · Cinema Aurora, Grumello del Monte <span class="zona">Bassa</span> <span class="verso">fonte ↗</span></div>
+          <div class="dove"><a href="/2026/12/04-venerdi/">venerdì 4 dicembre 2026</a> · Cinema Aurora, Grumello del Monte <span class="zona" data-z="Bassa">Bassa</span> <span class="verso">fonte ↗</span></div>
         </div>
         <div class="prezzo pay">7€</div>
       </li><li data-cat="teatro">
         <div class="ora">20:30</div>
         <div class="corpo">
           <div class="nome"><i>🎭</i><a class="vai" href="https://www.ecodibergamo.it/eventi/eppen/dettaglio/spettacoli/albino/passi-la-storia-di-abdon-pamich_308128/" target="_blank" rel="noopener nofollow">Passi, la storia di Abdon Pamich</a></div>
-          <div class="dove"><a href="/2026/12/04-venerdi/">venerdì 4 dicembre 2026</a> · Auditorium Cuminetti di Albino, Albino <span class="zona">Valli</span> <span class="verso">fonte ↗</span></div>
+          <div class="dove"><a href="/2026/12/04-venerdi/">venerdì 4 dicembre 2026</a> · Auditorium Cuminetti di Albino, Albino <span class="zona" data-z="Valli">Valli</span> <span class="verso">fonte ↗</span></div>
         </div>
         <div class="prezzo">gratis</div>
       </li><li data-cat="teatro">
         <div class="ora">20:30</div>
         <div class="corpo">
           <div class="nome"><i>🎭</i><a class="vai" href="https://www.ecodibergamo.it/eventi/eppen/dettaglio/spettacoli/bergamo/terapia-di-coppia_308145/" target="_blank" rel="noopener nofollow">Terapia di coppia</a></div>
-          <div class="dove"><a href="/2026/12/04-venerdi/">venerdì 4 dicembre 2026</a> · <a href="/locale/teatro-donizetti-bergamo/">Teatro Donizetti, Bergamo</a> <span class="zona">Centro</span> <span class="verso">fonte ↗</span></div>
+          <div class="dove"><a href="/2026/12/04-venerdi/">venerdì 4 dicembre 2026</a> · <a href="/locale/teatro-donizetti-bergamo/">Teatro Donizetti, Bergamo</a> <span class="zona" data-z="Centro">Centro</span> <span class="verso">fonte ↗</span></div>
           <div class="kw"><span>commedia</span><span>comico</span></div>
         </div>
         <div class="prezzo pay">da 30€</div>
@@ -836,7 +848,7 @@
         <div class="ora">21:00</div>
         <div class="corpo">
           <div class="nome"><i>🎭</i><a class="vai" href="https://www.eventi.bergamo.it/evento/%f0%9f%8e%aa-gio-fattoruso-cabaret-nxt-piazzale-alpini-bergamo-citta-3/" target="_blank" rel="noopener nofollow">Giò Fattoruso Cabaret</a></div>
-          <div class="dove"><a href="/2026/12/03-giovedi/">giovedì 3 dicembre 2026</a> · <a href="/locale/piazzale-degli-alpini-bergamo/">Piazzale degli Alpini, Bergamo</a> <span class="zona">Centro</span> <span class="verso">fonte ↗</span></div>
+          <div class="dove"><a href="/2026/12/03-giovedi/">giovedì 3 dicembre 2026</a> · <a href="/locale/piazzale-degli-alpini-bergamo/">Piazzale degli Alpini, Bergamo</a> <span class="zona" data-z="Centro">Centro</span> <span class="verso">fonte ↗</span></div>
           <div class="kw"><span>stand up comedy</span><span>open mic</span></div>
         </div>
         <div class="prezzo nd">n.d.</div>
@@ -844,7 +856,7 @@
         <div class="ora">20:45</div>
         <div class="corpo">
           <div class="nome"><i>🎭</i><a class="vai" href="https://www.ecodibergamo.it/eventi/eppen/dettaglio/spettacoli/onore/reading-teatrale-questo-non-e-amore_307897/" target="_blank" rel="noopener nofollow">Questo non è amore</a></div>
-          <div class="dove"><a href="/2026/12/03-giovedi/">giovedì 3 dicembre 2026</a> · Sala Consiliare del Comune di Onore, Onore <span class="zona">Valli</span> <span class="verso">fonte ↗</span></div>
+          <div class="dove"><a href="/2026/12/03-giovedi/">giovedì 3 dicembre 2026</a> · Sala Consiliare del Comune di Onore, Onore <span class="zona" data-z="Valli">Valli</span> <span class="verso">fonte ↗</span></div>
           <div class="kw"><span>reading teatrale</span><span>violenza sulle donne</span></div>
         </div>
         <div class="prezzo nd">n.d.</div>
@@ -852,14 +864,14 @@
         <div class="ora">18:00</div>
         <div class="corpo">
           <div class="nome"><i>🎭</i><a class="vai" href="https://www.eventi.bergamo.it/evento/%f0%9f%8e%aa-sfa-stezzano-spettacolo-sala-eden-stezzano/" target="_blank" rel="noopener nofollow">Sfa Stezzano Spettacolo</a></div>
-          <div class="dove"><a href="/2026/12/03-giovedi/">giovedì 3 dicembre 2026</a> · Sala Eden Cineteatro, Stezzano <span class="zona">Bassa</span> <span class="verso">fonte ↗</span></div>
+          <div class="dove"><a href="/2026/12/03-giovedi/">giovedì 3 dicembre 2026</a> · Sala Eden Cineteatro, Stezzano <span class="zona" data-z="Bassa">Bassa</span> <span class="verso">fonte ↗</span></div>
         </div>
         <div class="prezzo nd">n.d.</div>
       </li><li data-cat="teatro">
         <div class="ora">21:00</div>
         <div class="corpo">
           <div class="nome"><i>🎭</i><a class="vai" href="https://www.ecodibergamo.it/eventi/eppen/dettaglio/spettacoli/bergamo/benvenuto-nellai-di-alessandro-cattelan_305635/" target="_blank" rel="noopener nofollow">Benvenuto nell'AI! di Alessandro Cattelan</a></div>
-          <div class="dove"><a href="/2026/12/01-martedi/">martedì 1 dicembre 2026</a> · <a href="/locale/choruslife-arena-bergamo/">ChorusLife Arena, Bergamo</a> <span class="zona">Centro</span> <span class="verso">fonte ↗</span></div>
+          <div class="dove"><a href="/2026/12/01-martedi/">martedì 1 dicembre 2026</a> · <a href="/locale/choruslife-arena-bergamo/">ChorusLife Arena, Bergamo</a> <span class="zona" data-z="Centro">Centro</span> <span class="verso">fonte ↗</span></div>
           <div class="kw"><span>one man show</span><span>intelligenza artificiale</span><span>comicità</span></div>
         </div>
         <div class="prezzo nd">n.d.</div>
@@ -867,14 +879,14 @@
         <div class="ora">17:00</div>
         <div class="corpo">
           <div class="nome"><i>🎭</i><a class="vai" href="https://www.instagram.com/p/DgKhOb7CJcl/" target="_blank" rel="noopener nofollow">Ti Amo Da Morire</a></div>
-          <div class="dove"><a href="/2026/11/29-domenica/">domenica 29 novembre 2026</a> · Biblioteca Comunale, Pontida <span class="zona">Isola</span> <span class="verso">fonte ↗</span></div>
+          <div class="dove"><a href="/2026/11/29-domenica/">domenica 29 novembre 2026</a> · Biblioteca Comunale, Pontida <span class="zona" data-z="Isola">Isola</span> <span class="verso">fonte ↗</span></div>
         </div>
         <div class="prezzo">gratis</div>
       </li><li data-cat="teatro">
         <div class="ora">16:30</div>
         <div class="corpo">
           <div class="nome"><i>🎭</i><a class="vai" href="https://www.ecodibergamo.it/eventi/eppen/dettaglio/teatro/alzano-lombardo/e-vietato-piangere-domenica-29-novembre-2026_304908/" target="_blank" rel="noopener nofollow">È vietato piangere</a></div>
-          <div class="dove"><a href="/2026/11/29-domenica/">domenica 29 novembre 2026</a> · <a href="/locale/teatro-degli-storti-alzano-lombardo/">Teatro degli Storti, Alzano Lombardo</a> <span class="zona">Valli</span> <span class="verso">fonte ↗</span></div>
+          <div class="dove"><a href="/2026/11/29-domenica/">domenica 29 novembre 2026</a> · <a href="/locale/teatro-degli-storti-alzano-lombardo/">Teatro degli Storti, Alzano Lombardo</a> <span class="zona" data-z="Valli">Valli</span> <span class="verso">fonte ↗</span></div>
           <div class="kw"><span>commedia</span></div>
         </div>
         <div class="prezzo pay">7€</div>
@@ -882,7 +894,7 @@
         <div class="ora">15:30</div>
         <div class="corpo">
           <div class="nome"><i>🎭</i><a class="vai" href="https://www.instagram.com/p/DfPnKwOEdAG/" target="_blank" rel="noopener nofollow">L'esule di Roma</a></div>
-          <div class="dove"><a href="/2026/11/29-domenica/">domenica 29 novembre 2026</a> · <a href="/locale/teatro-donizetti-bergamo/">Teatro Donizetti, Bergamo</a> <span class="zona">Centro</span> <span class="verso">fonte ↗</span></div>
+          <div class="dove"><a href="/2026/11/29-domenica/">domenica 29 novembre 2026</a> · <a href="/locale/teatro-donizetti-bergamo/">Teatro Donizetti, Bergamo</a> <span class="zona" data-z="Centro">Centro</span> <span class="verso">fonte ↗</span></div>
           <div class="kw"><span>opera lirica</span><span>donizetti opera</span></div>
         </div>
         <div class="prezzo pay">da 38€</div>
@@ -890,7 +902,7 @@
         <div class="ora">21:00</div>
         <div class="corpo">
           <div class="nome"><i>🎭</i><a class="vai" href="https://www.ecodibergamo.it/eventi/eppen/dettaglio/spettacoli/villa-dalme/sister-act_306303/" target="_blank" rel="noopener nofollow">Sister Act</a></div>
-          <div class="dove"><a href="/2026/11/28-sabato/">sabato 28 novembre 2026</a> · Teatro Serassi, Villa d'Almè <span class="zona">Centro</span> <span class="verso">fonte ↗</span></div>
+          <div class="dove"><a href="/2026/11/28-sabato/">sabato 28 novembre 2026</a> · Teatro Serassi, Villa d'Almè <span class="zona" data-z="Centro">Centro</span> <span class="verso">fonte ↗</span></div>
           <div class="kw"><span>commedia musicale</span><span>aido</span></div>
         </div>
         <div class="prezzo pay">10€</div>
@@ -898,7 +910,7 @@
         <div class="ora">20:00</div>
         <div class="corpo">
           <div class="nome"><i>🎭</i><a class="vai" href="https://www.instagram.com/p/DfPnKwOEdAG/" target="_blank" rel="noopener nofollow">Le convenienze ed inconvenienze teatrali</a></div>
-          <div class="dove"><a href="/2026/11/28-sabato/">sabato 28 novembre 2026</a> · <a href="/locale/teatro-donizetti-bergamo/">Teatro Donizetti, Bergamo</a> <span class="zona">Centro</span> <span class="verso">fonte ↗</span></div>
+          <div class="dove"><a href="/2026/11/28-sabato/">sabato 28 novembre 2026</a> · <a href="/locale/teatro-donizetti-bergamo/">Teatro Donizetti, Bergamo</a> <span class="zona" data-z="Centro">Centro</span> <span class="verso">fonte ↗</span></div>
           <div class="kw"><span>opera lirica</span><span>donizetti opera</span></div>
         </div>
         <div class="prezzo pay">da 38€</div>
@@ -906,7 +918,7 @@
         <div class="ora">21:00</div>
         <div class="corpo">
           <div class="nome"><i>🎭</i><a class="vai" href="https://www.eventi.bergamo.it/evento/%f0%9f%8e%aa-il-bollito-una-commedia-tenera-spettacolo-teatro-filodrammatici-treviglio/" target="_blank" rel="noopener nofollow">Il Bollito, commedia tenera</a></div>
-          <div class="dove"><a href="/2026/11/27-venerdi/">venerdì 27 novembre 2026</a> · <a href="/locale/teatro-filodrammatici-treviglio/">Teatro Filodrammatici, Treviglio</a> <span class="zona">Bassa</span> <span class="verso">fonte ↗</span></div>
+          <div class="dove"><a href="/2026/11/27-venerdi/">venerdì 27 novembre 2026</a> · <a href="/locale/teatro-filodrammatici-treviglio/">Teatro Filodrammatici, Treviglio</a> <span class="zona" data-z="Bassa">Bassa</span> <span class="verso">fonte ↗</span></div>
           <div class="kw"><span>commedia</span></div>
         </div>
         <div class="prezzo nd">n.d.</div>
@@ -914,7 +926,7 @@
         <div class="ora">20:00</div>
         <div class="corpo">
           <div class="nome"><i>🎭</i><a class="vai" href="https://www.instagram.com/p/DfPnKwOEdAG/" target="_blank" rel="noopener nofollow">Alahor in Granata</a></div>
-          <div class="dove"><a href="/2026/11/27-venerdi/">venerdì 27 novembre 2026</a> · Teatro Sociale, Bergamo <span class="zona">Centro</span> <span class="verso">fonte ↗</span></div>
+          <div class="dove"><a href="/2026/11/27-venerdi/">venerdì 27 novembre 2026</a> · Teatro Sociale, Bergamo <span class="zona" data-z="Centro">Centro</span> <span class="verso">fonte ↗</span></div>
           <div class="kw"><span>opera lirica</span><span>donizetti opera</span></div>
         </div>
         <div class="prezzo pay">da 65€</div>
@@ -922,7 +934,7 @@
         <div class="ora">21:30</div>
         <div class="corpo">
           <div class="nome"><i>🎭</i><a class="vai" href="https://www.instagram.com/p/DfzkDFcxPyY/" target="_blank" rel="noopener nofollow">Bubusettete</a></div>
-          <div class="dove"><a href="/2026/11/26-giovedi/">giovedì 26 novembre 2026</a> · <a href="/locale/ink-club-bergamo/">Ink Club, Bergamo</a> <span class="zona">Centro</span> <span class="verso">fonte ↗</span></div>
+          <div class="dove"><a href="/2026/11/26-giovedi/">giovedì 26 novembre 2026</a> · <a href="/locale/ink-club-bergamo/">Ink Club, Bergamo</a> <span class="zona" data-z="Centro">Centro</span> <span class="verso">fonte ↗</span></div>
           <div class="kw"><span>mimo</span><span>clownerie</span><span>spettacolo</span></div>
         </div>
         <div class="prezzo">gratis</div>
@@ -930,7 +942,7 @@
         <div class="ora">20:45</div>
         <div class="corpo">
           <div class="nome"><i>🎭</i><a class="vai" href="https://www.eventi.bergamo.it/evento/%f0%9f%8e%aa-parole-che-restano-spettacolo-oratorio-torre-de-roveri/" target="_blank" rel="noopener nofollow">Parole che restano</a></div>
-          <div class="dove"><a href="/2026/11/25-mercoledi/">mercoledì 25 novembre 2026</a> · Oratorio di Torre de' Roveri, Torre de Roveri <span class="zona">Centro</span> <span class="verso">fonte ↗</span></div>
+          <div class="dove"><a href="/2026/11/25-mercoledi/">mercoledì 25 novembre 2026</a> · Oratorio di Torre de' Roveri, Torre de Roveri <span class="zona" data-z="Centro">Centro</span> <span class="verso">fonte ↗</span></div>
           <div class="kw"><span>spettacolo</span></div>
         </div>
         <div class="prezzo nd">n.d.</div>
@@ -938,7 +950,7 @@
         <div class="ora">20:30</div>
         <div class="corpo">
           <div class="nome"><i>🎭</i><a class="vai" href="https://www.eventi.bergamo.it/evento/%f0%9f%8e%aa-riflessioni-e-testimonianze-spettacolo-oratorio-piario/" target="_blank" rel="noopener nofollow">Riflessioni e testimonianze</a></div>
-          <div class="dove"><a href="/2026/11/25-mercoledi/">mercoledì 25 novembre 2026</a> · Oratorio di Piario, Piario <span class="zona">Valli</span> <span class="verso">fonte ↗</span></div>
+          <div class="dove"><a href="/2026/11/25-mercoledi/">mercoledì 25 novembre 2026</a> · Oratorio di Piario, Piario <span class="zona" data-z="Valli">Valli</span> <span class="verso">fonte ↗</span></div>
           <div class="kw"><span>25 novembre</span><span>violenza sulle donne</span></div>
         </div>
         <div class="prezzo nd">n.d.</div>
@@ -946,7 +958,7 @@
         <div class="ora">19:30</div>
         <div class="corpo">
           <div class="nome"><i>🎭</i><a class="vai" href="https://www.teatrodonizetti.it/evento/le-convenienze-e-inconvenienze-aziendali/2026-11-25/" target="_blank" rel="noopener nofollow">Le convenienze e inconvenienze aziendali</a></div>
-          <div class="dove"><a href="/2026/11/25-mercoledi/">mercoledì 25 novembre 2026</a> · <a href="/locale/teatro-donizetti-bergamo/">Teatro Donizetti, Bergamo</a> <span class="zona">Centro</span> <span class="verso">fonte ↗</span></div>
+          <div class="dove"><a href="/2026/11/25-mercoledi/">mercoledì 25 novembre 2026</a> · <a href="/locale/teatro-donizetti-bergamo/">Teatro Donizetti, Bergamo</a> <span class="zona" data-z="Centro">Centro</span> <span class="verso">fonte ↗</span></div>
           <div class="kw"><span>opera</span><span>spettacolo partecipato</span></div>
         </div>
         <div class="prezzo">gratis</div>
@@ -954,7 +966,7 @@
         <div class="ora">17:00</div>
         <div class="corpo">
           <div class="nome"><i>🎭</i><a class="vai" href="https://www.eventi.bergamo.it/evento/%f0%9f%8e%aa-osvaldo-poli-spettacolo-choruslife-bergamo-citta-biglietti-https-tidd-ly-4vkroxl/" target="_blank" rel="noopener nofollow">Osvaldo Poli</a></div>
-          <div class="dove"><a href="/2026/11/22-domenica/">domenica 22 novembre 2026</a> · <a href="/locale/choruslife-arena-bergamo/">ChorusLife, Bergamo</a> <span class="zona">Centro</span> <span class="verso">fonte ↗</span></div>
+          <div class="dove"><a href="/2026/11/22-domenica/">domenica 22 novembre 2026</a> · <a href="/locale/choruslife-arena-bergamo/">ChorusLife, Bergamo</a> <span class="zona" data-z="Centro">Centro</span> <span class="verso">fonte ↗</span></div>
           <div class="kw"><span>spettacoli</span></div>
         </div>
         <div class="prezzo pay">da 36€</div>
@@ -962,7 +974,7 @@
         <div class="ora">15:30</div>
         <div class="corpo">
           <div class="nome"><i>🎭</i><a class="vai" href="https://www.eventi.bergamo.it/evento/%f0%9f%8e%aa-alahor-in-granata-opera-teatro-sociale-bergamo-cittabiglietti-https-tidd-ly-3ozlhte/" target="_blank" rel="noopener nofollow">Alahor in Granata</a></div>
-          <div class="dove"><a href="/2026/11/22-domenica/">domenica 22 novembre 2026</a> · Teatro Sociale, Bergamo <span class="zona">Centro</span> <span class="verso">fonte ↗</span></div>
+          <div class="dove"><a href="/2026/11/22-domenica/">domenica 22 novembre 2026</a> · Teatro Sociale, Bergamo <span class="zona" data-z="Centro">Centro</span> <span class="verso">fonte ↗</span></div>
           <div class="kw"><span>opera</span></div>
         </div>
         <div class="prezzo pay">da 65€</div>
@@ -970,7 +982,7 @@
         <div class="ora">20:00</div>
         <div class="corpo">
           <div class="nome"><i>🎭</i><a class="vai" href="https://www.eventi.bergamo.it/evento/%f0%9f%8e%aa-lesule-di-roma-melodramma-teatro-donizetti-bergamo-citta-biglietti-https-tidd-ly-48dd91o/" target="_blank" rel="noopener nofollow">L’Esule di Roma</a></div>
-          <div class="dove"><a href="/2026/11/21-sabato/">sabato 21 novembre 2026</a> · <a href="/locale/teatro-donizetti-bergamo/">Teatro Donizetti, Bergamo</a> <span class="zona">Centro</span> <span class="verso">fonte ↗</span></div>
+          <div class="dove"><a href="/2026/11/21-sabato/">sabato 21 novembre 2026</a> · <a href="/locale/teatro-donizetti-bergamo/">Teatro Donizetti, Bergamo</a> <span class="zona" data-z="Centro">Centro</span> <span class="verso">fonte ↗</span></div>
           <div class="kw"><span>opera</span><span>donizetti opera festival</span></div>
         </div>
         <div class="prezzo pay">20€</div>
@@ -978,7 +990,7 @@
         <div class="ora">21:00</div>
         <div class="corpo">
           <div class="nome"><i>🎭</i><a class="vai" href="https://www.eventi.bergamo.it/evento/%f0%9f%8e%aa-fratello-sole-sorella-luna-spettacolo-choruslife-bergamo-citta-biglietti-3220-e/" target="_blank" rel="noopener nofollow">Fratello Sole Sorella Luna</a></div>
-          <div class="dove"><a href="/2026/11/20-venerdi/">venerdì 20 novembre 2026</a> · <a href="/locale/choruslife-arena-bergamo/">ChorusLife, Bergamo</a> <span class="zona">Centro</span> <span class="verso">fonte ↗</span></div>
+          <div class="dove"><a href="/2026/11/20-venerdi/">venerdì 20 novembre 2026</a> · <a href="/locale/choruslife-arena-bergamo/">ChorusLife, Bergamo</a> <span class="zona" data-z="Centro">Centro</span> <span class="verso">fonte ↗</span></div>
           <div class="kw"><span>musica</span></div>
         </div>
         <div class="prezzo pay">32,2€</div>
@@ -986,7 +998,7 @@
         <div class="ora">21:00</div>
         <div class="corpo">
           <div class="nome"><i>🎭</i><a class="vai" href="https://www.ecodibergamo.it/eventi/eppen/dettaglio/spettacoli/treviglio/ahi-maria-un-teatro-canzone-per-rino-gaetano_304920/" target="_blank" rel="noopener nofollow">Ahi Maria! Teatro canzone per Rino Gaetano</a></div>
-          <div class="dove"><a href="/2026/11/20-venerdi/">venerdì 20 novembre 2026</a> · <a href="/locale/tnt-teatro-nuovo-treviglio/">TNT - Teatro Nuovo Treviglio, Treviglio</a> <span class="zona">Bassa</span> <span class="verso">fonte ↗</span></div>
+          <div class="dove"><a href="/2026/11/20-venerdi/">venerdì 20 novembre 2026</a> · <a href="/locale/tnt-teatro-nuovo-treviglio/">TNT - Teatro Nuovo Treviglio, Treviglio</a> <span class="zona" data-z="Bassa">Bassa</span> <span class="verso">fonte ↗</span></div>
           <div class="kw"><span>teatro canzone</span><span>rino gaetano</span></div>
         </div>
         <div class="prezzo nd">n.d.</div>
@@ -994,7 +1006,7 @@
         <div class="ora">20:00</div>
         <div class="corpo">
           <div class="nome"><i>🎭</i><a class="vai" href="https://www.ecodibergamo.it/eventi/eppen/dettaglio/musica/bergamo/le-convenienze-ed-inconvenienze-teatrali_305901/" target="_blank" rel="noopener nofollow">Le convenienze ed inconvenienze teatrali</a></div>
-          <div class="dove"><a href="/2026/11/20-venerdi/">venerdì 20 novembre 2026</a> · <a href="/locale/teatro-donizetti-bergamo/">Teatro Donizetti, Bergamo</a> <span class="zona">Centro</span> <span class="verso">fonte ↗</span></div>
+          <div class="dove"><a href="/2026/11/20-venerdi/">venerdì 20 novembre 2026</a> · <a href="/locale/teatro-donizetti-bergamo/">Teatro Donizetti, Bergamo</a> <span class="zona" data-z="Centro">Centro</span> <span class="verso">fonte ↗</span></div>
           <div class="kw"><span>opera buffa</span><span>donizetti</span></div>
         </div>
         <div class="prezzo pay">da 38€</div>
@@ -1002,7 +1014,7 @@
         <div class="ora">21:00</div>
         <div class="corpo">
           <div class="nome"><i>🎭</i><a class="vai" href="https://www.ecodibergamo.it/eventi/eppen/dettaglio/spettacoli/bergamo/federico-buffa-number-23-vita-e-splendori-di-micheal-jordan_301733/" target="_blank" rel="noopener nofollow">Federico Buffa: Number 23</a></div>
-          <div class="dove"><a href="/2026/11/19-giovedi/">giovedì 19 novembre 2026</a> · <a href="/locale/choruslife-arena-bergamo/">ChorusLife Arena, Bergamo</a> <span class="zona">Centro</span> <span class="verso">fonte ↗</span></div>
+          <div class="dove"><a href="/2026/11/19-giovedi/">giovedì 19 novembre 2026</a> · <a href="/locale/choruslife-arena-bergamo/">ChorusLife Arena, Bergamo</a> <span class="zona" data-z="Centro">Centro</span> <span class="verso">fonte ↗</span></div>
           <div class="kw"><span>michael jordan</span><span>chicago bulls</span></div>
         </div>
         <div class="prezzo pay">da 28€</div>
@@ -1010,7 +1022,7 @@
         <div class="ora">21:00</div>
         <div class="corpo">
           <div class="nome"><i>🎭</i><a class="vai" href="https://www.instagram.com/p/Dfm3qqrDG1t/" target="_blank" rel="noopener nofollow">Stand up comedy con Giò Fattoruso</a></div>
-          <div class="dove"><a href="/2026/11/18-mercoledi/">mercoledì 18 novembre 2026</a> · <a href="/locale/daste-bergamo/">Daste, Bergamo</a> <span class="zona">Centro</span> <span class="verso">fonte ↗</span></div>
+          <div class="dove"><a href="/2026/11/18-mercoledi/">mercoledì 18 novembre 2026</a> · <a href="/locale/daste-bergamo/">Daste, Bergamo</a> <span class="zona" data-z="Centro">Centro</span> <span class="verso">fonte ↗</span></div>
           <div class="kw"><span>stand-up</span><span>comicità</span></div>
         </div>
         <div class="prezzo">gratis</div>
@@ -1018,7 +1030,7 @@
         <div class="ora">21:00</div>
         <div class="corpo">
           <div class="nome"><i>🎭</i><a class="vai" href="https://www.instagram.com/p/Dfj7E-5o5fJ/" target="_blank" rel="noopener nofollow">Ninfea Comedy Club</a></div>
-          <div class="dove"><a href="/2026/11/17-martedi/">martedì 17 novembre 2026</a> · <a href="/locale/ninfea-social-club-sorisole/">Ninfea Social Club, Sorisole</a> <span class="zona">Centro</span> <span class="verso">fonte ↗</span></div>
+          <div class="dove"><a href="/2026/11/17-martedi/">martedì 17 novembre 2026</a> · <a href="/locale/ninfea-social-club-sorisole/">Ninfea Social Club, Sorisole</a> <span class="zona" data-z="Centro">Centro</span> <span class="verso">fonte ↗</span></div>
           <div class="kw"><span>stand-up</span><span>comicità</span></div>
         </div>
         <div class="prezzo nd">n.d.</div>
@@ -1026,7 +1038,7 @@
         <div class="ora">21:00</div>
         <div class="corpo">
           <div class="nome"><i>🎭</i><a class="vai" href="https://www.eventi.bergamo.it/evento/%f0%9f%8e%aa-dad-or-alive-spettacolo-sala-eden-stezzano/" target="_blank" rel="noopener nofollow">Dad or Alive (Up to You Festival)</a></div>
-          <div class="dove"><a href="/2026/11/15-domenica/">domenica 15 novembre 2026</a> · Sala Eden, Stezzano <span class="zona">Bassa</span> <span class="verso">fonte ↗</span></div>
+          <div class="dove"><a href="/2026/11/15-domenica/">domenica 15 novembre 2026</a> · Sala Eden, Stezzano <span class="zona" data-z="Bassa">Bassa</span> <span class="verso">fonte ↗</span></div>
           <div class="kw"><span>rassegna</span></div>
         </div>
         <div class="prezzo pay">10€</div>
@@ -1034,7 +1046,7 @@
         <div class="ora">15:30</div>
         <div class="corpo">
           <div class="nome"><i>🎭</i><a class="vai" href="https://www.ecodibergamo.it/eventi/eppen/dettaglio/musica/bergamo/le-convenienze-ed-inconvenienze-teatrali_305900/" target="_blank" rel="noopener nofollow">Donizetti: Le convenienze teatrali</a></div>
-          <div class="dove"><a href="/2026/11/15-domenica/">domenica 15 novembre 2026</a> · <a href="/locale/teatro-donizetti-bergamo/">Teatro Donizetti, Bergamo</a> <span class="zona">Centro</span> <span class="verso">fonte ↗</span></div>
+          <div class="dove"><a href="/2026/11/15-domenica/">domenica 15 novembre 2026</a> · <a href="/locale/teatro-donizetti-bergamo/">Teatro Donizetti, Bergamo</a> <span class="zona" data-z="Centro">Centro</span> <span class="verso">fonte ↗</span></div>
           <div class="kw"><span>opera</span><span>dramma giocoso</span></div>
         </div>
         <div class="prezzo pay">da 38€</div>
@@ -1042,7 +1054,7 @@
         <div class="ora">21:00</div>
         <div class="corpo">
           <div class="nome"><i>🎭</i><a class="vai" href="https://www.ecodibergamo.it/eventi/eppen/dettaglio/spettacoli/bergamo/up-to-you-festival_307530/" target="_blank" rel="noopener nofollow">Cercando Carla (Up to You Festival)</a></div>
-          <div class="dove"><a href="/2026/11/14-sabato/">sabato 14 novembre 2026</a> · Biblioteca comunale, Brusaporto <span class="zona">Centro</span> <span class="verso">fonte ↗</span></div>
+          <div class="dove"><a href="/2026/11/14-sabato/">sabato 14 novembre 2026</a> · Biblioteca comunale, Brusaporto <span class="zona" data-z="Centro">Centro</span> <span class="verso">fonte ↗</span></div>
           <div class="kw"><span>rassegna</span></div>
         </div>
         <div class="prezzo pay">10€</div>
@@ -1050,7 +1062,7 @@
         <div class="ora">21:00</div>
         <div class="corpo">
           <div class="nome"><i>🎭</i><a class="vai" href="https://www.eventi.bergamo.it/evento/%f0%9f%8e%aa-dialettale-tutti-frutti-teatro-filodrammatici-treviglio/" target="_blank" rel="noopener nofollow">Dialettale: Tutti frutti</a></div>
-          <div class="dove"><a href="/2026/11/14-sabato/">sabato 14 novembre 2026</a> · <a href="/locale/teatro-filodrammatici-treviglio/">Teatro Filodrammatici, Treviglio</a> <span class="zona">Bassa</span> <span class="verso">fonte ↗</span></div>
+          <div class="dove"><a href="/2026/11/14-sabato/">sabato 14 novembre 2026</a> · <a href="/locale/teatro-filodrammatici-treviglio/">Teatro Filodrammatici, Treviglio</a> <span class="zona" data-z="Bassa">Bassa</span> <span class="verso">fonte ↗</span></div>
           <div class="kw"><span>dialetto</span><span>commedia</span></div>
         </div>
         <div class="prezzo pay">10€</div>
@@ -1058,7 +1070,7 @@
         <div class="ora">20:30</div>
         <div class="corpo">
           <div class="nome"><i>🎭</i><a class="vai" href="https://www.ecodibergamo.it/eventi/eppen/dettaglio/spettacoli/bergamo/lynx-lynx-scented-panther_306982/" target="_blank" rel="noopener nofollow">Lynx Lynx / Scented Panther</a></div>
-          <div class="dove"><a href="/2026/11/14-sabato/">sabato 14 novembre 2026</a> · Performatorio, Bergamo <span class="zona">Centro</span> <span class="verso">fonte ↗</span></div>
+          <div class="dove"><a href="/2026/11/14-sabato/">sabato 14 novembre 2026</a> · Performatorio, Bergamo <span class="zona" data-z="Centro">Centro</span> <span class="verso">fonte ↗</span></div>
           <div class="kw"><span>performance</span></div>
         </div>
         <div class="prezzo pay">da 10€</div>
@@ -1066,7 +1078,7 @@
         <div class="ora">20:00</div>
         <div class="corpo">
           <div class="nome"><i>🎭</i><a class="vai" href="https://www.ecodibergamo.it/eventi/eppen/dettaglio/musica/bergamo/alahor-in-granata_305877/" target="_blank" rel="noopener nofollow">Donizetti Opera: Alahor in Granata</a></div>
-          <div class="dove"><a href="/2026/11/14-sabato/">sabato 14 novembre 2026</a> · Teatro Sociale, Bergamo <span class="zona">Centro</span> <span class="verso">fonte ↗</span></div>
+          <div class="dove"><a href="/2026/11/14-sabato/">sabato 14 novembre 2026</a> · Teatro Sociale, Bergamo <span class="zona" data-z="Centro">Centro</span> <span class="verso">fonte ↗</span></div>
           <div class="kw"><span>opera</span><span>melodramma</span></div>
         </div>
         <div class="prezzo pay">da 65€</div>
@@ -1074,7 +1086,7 @@
         <div class="ora">21:00</div>
         <div class="corpo">
           <div class="nome"><i>🎭</i><a class="vai" href="https://www.ecodibergamo.it/eventi/eppen/dettaglio/spettacoli/bergamo/up-to-you-festival_307530/" target="_blank" rel="noopener nofollow">Lettere dall'Aldilà (Up to You Festival)</a></div>
-          <div class="dove"><a href="/2026/11/13-venerdi/">venerdì 13 novembre 2026</a> · Teatro di Rosciate, Scanzorosciate <span class="zona">Centro</span> <span class="verso">fonte ↗</span></div>
+          <div class="dove"><a href="/2026/11/13-venerdi/">venerdì 13 novembre 2026</a> · Teatro di Rosciate, Scanzorosciate <span class="zona" data-z="Centro">Centro</span> <span class="verso">fonte ↗</span></div>
           <div class="kw"><span>slam poetry</span></div>
         </div>
         <div class="prezzo pay">10€</div>
@@ -1082,11 +1094,12 @@
     <footer class="piede">
     <div class="occhiello"><span>Scrivici</span></div>
     <div class="contatti"><a href="https://instagram.com/eventibergamo" rel="noopener">@eventibergamo</a></div>
-    <div class="trame"><a href="/oggi/">Oggi</a><a href="/weekend/">Weekend</a><a href="/santa-lucia-bergamo/">Santa Lucia</a><a href="/mercatini-di-natale-bergamo/">Mercatini di Natale</a><a href="/capodanno-bergamo/">Capodanno</a><a href="/2026/12/">Dicembre 2026</a><a href="/cinema/">Cinema</a><a href="/discoteche/">Discoteche</a><a href="/zona/centro/">Centro</a><a href="/zona/valli/">Valli</a><a href="/zona/bassa/">Bassa</a><a href="/zona/isola/">Isola</a><a href="/categoria/dj/">Dj set / party</a><a href="/categoria/live/">Concerti e live</a><a href="/categoria/incontro/">Incontri e libri</a><a href="/categoria/sagra/">Sagre e feste</a><a href="/categoria/altro/">Altro</a><a href="/categoria/teatro/">Teatro e spettacoli</a><a href="/categoria/mercatino/">Mercatini</a><a href="/categoria/cinema/">Cinema e proiezioni</a><a href="/categoria/visita/">Visite guidate</a><a href="/categoria/famiglia/">Con i bambini</a><a href="/categoria/aperitivo/">Aperitivi e serate</a><a href="/categoria/cena/">Cene e degustazioni</a><a href="/categoria/danza/">Danza</a><a href="/categoria/laboratorio/">Laboratori</a><a href="/categoria/sport/">Sport e outdoor</a><a href="/categoria/mostra/">Mostre e arte</a><a href="/categoria/torneo/">Giochi e tornei</a><a href="/archivio/">Archivio</a></div>
     <p class="minuto">
       Dove c'è scritto <strong>n.d.</strong> il prezzo non è pubblicato dalle fonti: chiedi all'ingresso.
-      Gli orari possono cambiare — verifica sempre sul canale dell'organizzatore.<br>
-      <a href="/">Home</a> · <a href="/archivio/">Archivio</a> · <a href="/privacy/">Privacy e cookie</a> · Bergamo, città e provincia.</p>
+      Gli orari possono cambiare — verifica sempre sul canale dell'organizzatore.</p>
+    <p class="minuto"><a href="/">Home</a> · <a href="/cinema/">Cinema</a> · <a href="/archivio/">Archivio</a> · <a href="/privacy/">Privacy e cookie</a></p>
+    <p class="minuto piede-link"><a href="/stasera/">Stasera</a> · <a href="/gratis/">Gratis</a> · <a href="/concerti/">Concerti</a> · <a href="/bambini/">Con i bambini</a> · <a href="/aperitivi/">Aperitivi</a> · <a href="/serate-fisse/">Serate fisse</a> · <a href="/locandine/">Locandine</a> · <a href="/artisti/">Dj e artisti</a> · <a href="/calendari/">Calendari</a> · <a href="/numeri/">Bergamo in numeri</a> · <a href="/per-i-locali/">Per i locali</a></p>
+    <p class="minuto aspetto">Aspetto: <button type="button" class="link" data-aspetto="g" aria-pressed="false">Testo più grande</button> · <button type="button" class="link" data-aspetto="c" aria-pressed="false">Alto contrasto</button></p>
   </footer>
   </main>
 <script type="application/ld+json">{"@context":"https://schema.org","@type":"ItemList","name":"Teatro e spettacoli a Bergamo","itemListElement":[{"@type":"ListItem","position":1,"item":{"@type":"Event","name":"Brufenocene","startDate":"2026-12-10T21:00:00+01:00","eventStatus":"https://schema.org/EventScheduled","eventAttendanceMode":"https://schema.org/OfflineEventAttendanceMode","location":{"@type":"Place","name":"NXT Station","address":{"@type":"PostalAddress","addressRegion":"BG","addressCountry":"IT","addressLocality":"Bergamo"}},"url":"https://eventibergamo.it/evento/2026-12-10-brufenocene/","offers":{"@type":"Offer","priceCurrency":"EUR","availability":"https://schema.org/InStock","url":"https://www.ecodibergamo.it/eventi/eppen/dettaglio/spettacoli/bergamo/fill-pill_305124/","price":"50"},"keywords":"stand up comedy"}},{"@type":"ListItem","position":2,"item":{"@type":"Event","name":"Fallito","startDate":"2026-12-10T21:00:00+01:00","eventStatus":"https://schema.org/EventScheduled","eventAttendanceMode":"https://schema.org/OfflineEventAttendanceMode","location":{"@type":"Place","name":"Circolo Arci Maite","address":{"@type":"PostalAddress","addressRegion":"BG","addressCountry":"IT","addressLocality":"Bergamo"}},"url":"https://eventibergamo.it/evento/2026-12-10-fallito/","offers":{"@type":"Offer","priceCurrency":"EUR","availability":"https://schema.org/InStock","url":"https://www.ecodibergamo.it/eventi/eppen/dettaglio/spettacoli/bergamo/fallito_308351/","price":"10"}}},{"@type":"ListItem","position":3,"item":{"@type":"Event","name":"In volo con Santa Lucia Spettacolo","startDate":"2026-12-11T18:30:00+01:00","eventStatus":"https://schema.org/EventScheduled","eventAttendanceMode":"https://schema.org/OfflineEventAttendanceMode","location":{"@type":"Place","name":"Piazza Vittorio Veneto","address":{"@type":"PostalAddress","addressRegion":"BG","addressCountry":"IT","addressLocality":"Brembate di Sopra"}},"url":"https://eventibergamo.it/evento/2026-12-11-in-volo-con-santa-lucia-spettacolo/"}},{"@type":"ListItem","position":4,"item":{"@type":"Event","name":"The Hazzard Country Dance","startDate":"2026-12-11T20:00:00+01:00","eventStatus":"https://schema.org/EventScheduled","eventAttendanceMode":"https://schema.org/OfflineEventAttendanceMode","location":{"@type":"Place","name":"NXT Station","address":{"@type":"PostalAddress","addressRegion":"BG","addressCountry":"IT","addressLocality":"Bergamo"}},"url":"https://eventibergamo.it/evento/2026-12-11-country-dance/","offers":{"@type":"Offer","priceCurrency":"EUR","availability":"https://schema.org/InStock","url":"https://www.ecodibergamo.it/eventi/eppen/dettaglio/spettacoli/bergamo/the-hazzard-country-dance_308404/","price":"0"},"keywords":"country, balli di gruppo"}},{"@type":"ListItem","position":5,"item":{"@type":"Event","name":"Masters of Magic","startDate":"2026-12-11T21:00:00+01:00","eventStatus":"https://schema.org/EventScheduled","eventAttendanceMode":"https://schema.org/OfflineEventAttendanceMode","location":{"@type":"Place","name":"ChorusLife","address":{"@type":"PostalAddress","addressRegion":"BG","addressCountry":"IT","addressLocality":"Bergamo"}},"url":"https://eventibergamo.it/evento/2026-12-11-masters-of-magic/","offers":{"@type":"Offer","priceCurrency":"EUR","availability":"https://schema.org/InStock","url":"https://www.ecodibergamo.it/eventi/eppen/dettaglio/spettacoli/bergamo/masters-of-magic_305637/","priceSpecification":{"@type":"PriceSpecification","minPrice":40,"priceCurrency":"EUR"}},"keywords":"magia"}},{"@type":"ListItem","position":6,"item":{"@type":"Event","name":"Dance well","startDate":"2026-12-12T10:30:00+01:00","eventStatus":"https://schema.org/EventScheduled","eventAttendanceMode":"https://schema.org/OfflineEventAttendanceMode","location":{"@type":"Place","name":"Gres art 671","address":{"@type":"PostalAddress","addressRegion":"BG","addressCountry":"IT","addressLocality":"Bergamo"}},"url":"https://eventibergamo.it/evento/2026-12-12-dance-well/"}},{"@type":"ListItem","position":7,"item":{"@type":"Event","name":"La Casa Bergamasca di Babbo Natale","startDate":"2026-12-12T14:00:00+01:00","eventStatus":"https://schema.org/EventScheduled","eventAttendanceMode":"https://schema.org/OfflineEventAttendanceMode","location":{"@type":"Place","name":"Piazza dell’Orologio","address":{"@type":"PostalAddress","addressRegion":"BG","addressCountry":"IT","addressLocality":"Clusone"}},"url":"https://eventibergamo.it/evento/2026-12-12-la-casa-bergamasca-di-babbo-natale/"}},{"@type":"ListItem","position":8,"item":{"@type":"Event","name":"Casa Babbo Natale","startDate":"2026-12-12T14:00:00+01:00","eventStatus":"https://schema.org/EventScheduled","eventAttendanceMode":"https://schema.org/OfflineEventAttendanceMode","location":{"@type":"Place","name":"Visita guidata","address":{"@type":"PostalAddress","addressRegion":"BG","addressCountry":"IT","addressLocality":"Berbenno"}},"url":"https://eventibergamo.it/evento/2026-12-12-casa-babbo-natale/"}},{"@type":"ListItem","position":9,"item":{"@type":"Event","name":"Babbo Natale va in vacanza","startDate":"2026-12-12T16:00:00+01:00","eventStatus":"https://schema.org/EventScheduled","eventAttendanceMode":"https://schema.org/OfflineEventAttendanceMode","location":{"@type":"Place","name":"Biblioteca","address":{"@type":"PostalAddress","addressRegion":"BG","addressCountry":"IT","addressLocality":"Foresto Sparso"}},"url":"https://eventibergamo.it/evento/2026-12-12-babbo-natale-va-in-vacanza/"}},{"@type":"ListItem","position":10,"item":{"@type":"Event","name":"Ti Fidi di Me? - Musical in Danza","startDate":"2026-12-12T16:00:00+01:00","eventStatus":"https://schema.org/EventScheduled","eventAttendanceMode":"https://schema.org/OfflineEventAttendanceMode","location":{"@type":"Place","name":"Teatro Serassi","address":{"@type":"PostalAddress","addressRegion":"BG","addressCountry":"IT","addressLocality":"Villa d'Almè"}},"url":"https://eventibergamo.it/evento/2026-12-12-ti-fidi-di-me-musical-in-danza/"}},{"@type":"ListItem","position":11,"item":{"@type":"Event","name":"La Lanterna di Santa Lucia Spettacolo","startDate":"2026-12-12T16:30:00+01:00","eventStatus":"https://schema.org/EventScheduled","eventAttendanceMode":"https://schema.org/OfflineEventAttendanceMode","location":{"@type":"Place","name":"Auditorium Mario e Benvenuto Cuminetti","address":{"@type":"PostalAddress","addressRegion":"BG","addressCountry":"IT","addressLocality":"Albino"}},"url":"https://eventibergamo.it/evento/2026-12-12-la-lanterna-di-santa-lucia-spettacolo/","offers":{"@type":"Offer","priceCurrency":"EUR","availability":"https://schema.org/InStock","url":"https://www.eventi.bergamo.it/evento/%f0%9f%8e%aa-la-lanterna-di-santa-lucia-spettacolo-auditorium-cuminetti-albino/","price":"5"}}},{"@type":"ListItem","position":12,"item":{"@type":"Event","name":"La Notte più lunga dell’Anno Spettacolo","startDate":"2026-12-12T16:30:00+01:00","eventStatus":"https://schema.org/EventScheduled","eventAttendanceMode":"https://schema.org/OfflineEventAttendanceMode","location":{"@type":"Place","name":"Cineteatro Gavazzeni","address":{"@type":"PostalAddress","addressRegion":"BG","addressCountry":"IT","addressLocality":"Seriate"}},"url":"https://eventibergamo.it/evento/2026-12-12-la-notte-piu-lunga-dellanno-spettacolo/"}},{"@type":"ListItem","position":13,"item":{"@type":"Event","name":"Storie con i fiocchi","startDate":"2026-12-12T16:30:00+01:00","eventStatus":"https://schema.org/EventScheduled","eventAttendanceMode":"https://schema.org/OfflineEventAttendanceMode","location":{"@type":"Place","name":"Gres art 671","address":{"@type":"PostalAddress","addressRegion":"BG","addressCountry":"IT","addressLocality":"Bergamo"}},"url":"https://eventibergamo.it/evento/2026-12-12-storie-con-i-fiocchi/","offers":{"@type":"Offer","priceCurrency":"EUR","availability":"https://schema.org/InStock","url":"https://www.ecodibergamo.it/eventi/eppen/dettaglio/spettacoli/bergamo/storie-con-i-fiocchi-alla-finestra-con-il-naso-allinsu-aspettando-la-neve-e_307211/","price":"8"}}},{"@type":"ListItem","position":14,"item":{"@type":"Event","name":"Aspettando Santa Lucia","startDate":"2026-12-12T16:30:00+01:00","eventStatus":"https://schema.org/EventScheduled","eventAttendanceMode":"https://schema.org/OfflineEventAttendanceMode","location":{"@type":"Place","name":"Centro polifunzionale UFO","address":{"@type":"PostalAddress","addressRegion":"BG","addressCountry":"IT","addressLocality":"Ponte San Pietro"}},"url":"https://eventibergamo.it/evento/2026-12-12-aspettando-santa-lucia-ponte-san-pietro/","offers":{"@type":"Offer","priceCurrency":"EUR","availability":"https://schema.org/InStock","url":"https://www.ecodibergamo.it/eventi/eppen/dettaglio/spettacoli/ponte-san-pietro/aspettando-santa-lucia_306284/","price":"0"}}},{"@type":"ListItem","position":15,"item":{"@type":"Event","name":"Ricami di concertate pezzette","startDate":"2026-12-12T17:00:00+01:00","eventStatus":"https://schema.org/EventScheduled","eventAttendanceMode":"https://schema.org/OfflineEventAttendanceMode","location":{"@type":"Place","name":"Circolino di Città Alta","address":{"@type":"PostalAddress","addressRegion":"BG","addressCountry":"IT","addressLocality":"Bergamo"}},"url":"https://eventibergamo.it/evento/2026-12-12-ricami-di-concertate-pezzette/","offers":{"@type":"Offer","priceCurrency":"EUR","availability":"https://schema.org/InStock","url":"https://www.ecodibergamo.it/eventi/eppen/dettaglio/spettacoli/bergamo/ricami-di-concertate-pezzette-spettacolo-itinerante_308417/","price":"0"}}},{"@type":"ListItem","position":16,"item":{"@type":"Event","name":"Rosencratz e Guildenstern sono morti","startDate":"2026-12-12T20:30:00+01:00","eventStatus":"https://schema.org/EventScheduled","eventAttendanceMode":"https://schema.org/OfflineEventAttendanceMode","location":{"@type":"Place","name":"Teatro Donizetti","address":{"@type":"PostalAddress","addressRegion":"BG","addressCountry":"IT","addressLocality":"Bergamo"}},"url":"https://eventibergamo.it/evento/2026-12-12-rosencratz-e-guildenstern-sono-morti/","offers":{"@type":"Offer","priceCurrency":"EUR","availability":"https://schema.org/InStock","url":"https://www.ecodibergamo.it/eventi/eppen/dettaglio/teatro/bergamo/la-stagione-di-prosa_306437/","price":"45"},"keywords":"prosa"}},{"@type":"ListItem","position":17,"item":{"@type":"Event","name":"I Barzelete dol Morot","startDate":"2026-12-12T21:00:00+01:00","eventStatus":"https://schema.org/EventScheduled","eventAttendanceMode":"https://schema.org/OfflineEventAttendanceMode","location":{"@type":"Place","name":"RISTORANTE PIZZERIA RUSTICA","address":{"@type":"PostalAddress","addressRegion":"BG","addressCountry":"IT","addressLocality":"Piazzatorre"}},"url":"https://eventibergamo.it/evento/2026-12-12-i-barzelete-dol-morot/"}},{"@type":"ListItem","position":18,"item":{"@type":"Event","name":"Match di improvvisazione teatrale","startDate":"2026-12-12T21:00:00+01:00","eventStatus":"https://schema.org/EventScheduled","eventAttendanceMode":"https://schema.org/OfflineEventAttendanceMode","location":{"@type":"Place","name":"Cineteatro Agorà","address":{"@type":"PostalAddress","addressRegion":"BG","addressCountry":"IT","addressLocality":"Mozzo"}},"url":"https://eventibergamo.it/evento/2026-12-12-match-di-improvvisazione-teatrale/","offers":{"@type":"Offer","priceCurrency":"EUR","availability":"https://schema.org/InStock","url":"https://www.ecodibergamo.it/eventi/eppen/dettaglio/spettacoli/mozzo/match-di-improvvisazione-teatrale_307534/","price":"50"}}},{"@type":"ListItem","position":19,"item":{"@type":"Event","name":"Gran Galà dei Bambini","startDate":"2026-12-12","eventStatus":"https://schema.org/EventScheduled","eventAttendanceMode":"https://schema.org/OfflineEventAttendanceMode","location":{"@type":"Place","name":"Bergamo","address":{"@type":"PostalAddress","addressRegion":"BG","addressCountry":"IT","addressLocality":"Bergamo"}},"url":"https://eventibergamo.it/evento/2026-12-12-gran-gala-dei-bambini/"}},{"@type":"ListItem","position":20,"item":{"@type":"Event","name":"Tradimenti","startDate":"2026-12-12","eventStatus":"https://schema.org/EventScheduled","eventAttendanceMode":"https://schema.org/OfflineEventAttendanceMode","location":{"@type":"Place","name":"Treviglio","address":{"@type":"PostalAddress","addressRegion":"BG","addressCountry":"IT","addressLocality":"Treviglio"}},"url":"https://eventibergamo.it/evento/2026-12-12-tradimenti/"}},{"@type":"ListItem","position":21,"item":{"@type":"Event","name":"Tradimenti","startDate":"2026-12-12","eventStatus":"https://schema.org/EventScheduled","eventAttendanceMode":"https://schema.org/OfflineEventAttendanceMode","location":{"@type":"Place","name":"Treviglio","address":{"@type":"PostalAddress","addressRegion":"BG","addressCountry":"IT","addressLocality":"Treviglio"}},"url":"https://eventibergamo.it/evento/2026-12-12-tradimenti-treviglio/"}},{"@type":"ListItem","position":22,"item":{"@type":"Event","name":"Tradimenti","startDate":"2026-12-12","eventStatus":"https://schema.org/EventScheduled","eventAttendanceMode":"https://schema.org/OfflineEventAttendanceMode","location":{"@type":"Place","name":"Treviglio","address":{"@type":"PostalAddress","addressRegion":"BG","addressCountry":"IT","addressLocality":"Treviglio"}},"url":"https://eventibergamo.it/evento/2026-12-12-tradimenti-treviglio-2/"}},{"@type":"ListItem","position":23,"item":{"@type":"Event","name":"Tradimenti","startDate":"2026-12-12","eventStatus":"https://schema.org/EventScheduled","eventAttendanceMode":"https://schema.org/OfflineEventAttendanceMode","location":{"@type":"Place","name":"Treviglio","address":{"@type":"PostalAddress","addressRegion":"BG","addressCountry":"IT","addressLocality":"Treviglio"}},"url":"https://eventibergamo.it/evento/2026-12-12-tradimenti-treviglio-3/"}},{"@type":"ListItem","position":24,"item":{"@type":"Event","name":"La Casa Bergamasca di Babbo Natale","startDate":"2026-12-13T10:00:00+01:00","eventStatus":"https://schema.org/EventScheduled","eventAttendanceMode":"https://schema.org/OfflineEventAttendanceMode","location":{"@type":"Place","name":"Piazza dell’Orologio","address":{"@type":"PostalAddress","addressRegion":"BG","addressCountry":"IT","addressLocality":"Clusone"}},"url":"https://eventibergamo.it/evento/2026-12-13-la-casa-bergamasca-di-babbo-natale/"}},{"@type":"ListItem","position":25,"item":{"@type":"Event","name":"Casa Babbo Natale","startDate":"2026-12-13T14:00:00+01:00","eventStatus":"https://schema.org/EventScheduled","eventAttendanceMode":"https://schema.org/OfflineEventAttendanceMode","location":{"@type":"Place","name":"Visita guidata","address":{"@type":"PostalAddress","addressRegion":"BG","addressCountry":"IT","addressLocality":"Berbenno"}},"url":"https://eventibergamo.it/evento/2026-12-13-casa-babbo-natale/"}},{"@type":"ListItem","position":26,"item":{"@type":"Event","name":"Il Miste","startDate":"2026-12-13T14:30:00+01:00","eventStatus":"https://schema.org/EventScheduled","eventAttendanceMode":"https://schema.org/OfflineEventAttendanceMode","location":{"@type":"Place","name":"Parco Astronomico La Torre del Sole","address":{"@type":"PostalAddress","addressRegion":"BG","addressCountry":"IT","addressLocality":"Brembate di Sopra"}},"url":"https://eventibergamo.it/evento/2026-12-13-il-miste/","offers":{"@type":"Offer","priceCurrency":"EUR","availability":"https://schema.org/InStock","url":"https://www.ecodibergamo.it/eventi/eppen/dettaglio/spettacoli/brembate-di-sopra/il-miste_307556/","price":"15"}}},{"@type":"ListItem","position":27,"item":{"@type":"Event","name":"A Christmas Carol","startDate":"2026-12-13T16:00:00+01:00","eventStatus":"https://schema.org/EventScheduled","eventAttendanceMode":"https://schema.org/OfflineEventAttendanceMode","location":{"@type":"Place","name":"Cineteatro Amico","address":{"@type":"PostalAddress","addressRegion":"BG","addressCountry":"IT","addressLocality":"Albino"}},"url":"https://eventibergamo.it/evento/2026-12-13-a-christmas-carol/","offers":{"@type":"Offer","priceCurrency":"EUR","availability":"https://schema.org/InStock","url":"https://www.ecodibergamo.it/eventi/eppen/dettaglio/spettacoli/albino/a-christmas-carol_308333/","price":"10"}}},{"@type":"ListItem","position":28,"item":{"@type":"Event","name":"Il baule di Natale","startDate":"2026-12-13T16:30:00+01:00","eventStatus":"https://schema.org/EventScheduled","eventAttendanceMode":"https://schema.org/OfflineEventAttendanceMode","location":{"@type":"Place","name":"Teatro degli Storti","address":{"@type":"PostalAddress","addressRegion":"BG","addressCountry":"IT","addressLocality":"Alzano Lombardo"}},"url":"https://eventibergamo.it/evento/2026-12-13-il-baule-di-natale/","offers":{"@type":"Offer","priceCurrency":"EUR","availability":"https://schema.org/InStock","url":"https://www.ecodibergamo.it/eventi/eppen/dettaglio/spettacoli/alzano-lombardo/il-baule-di-natale_304940/","price":"7"}}},{"@type":"ListItem","position":29,"item":{"@type":"Event","name":"Il canto di Natale","startDate":"2026-12-13T16:30:00+01:00","eventStatus":"https://schema.org/EventScheduled","eventAttendanceMode":"https://schema.org/OfflineEventAttendanceMode","location":{"@type":"Place","name":"Teatro Auditorium","address":{"@type":"PostalAddress","addressRegion":"BG","addressCountry":"IT","addressLocality":"Barzana"}},"url":"https://eventibergamo.it/evento/2026-12-13-il-canto-di-natale/"}},{"@type":"ListItem","position":30,"item":{"@type":"Event","name":"La lanterna di Santa Lucia","startDate":"2026-12-13T16:30:00+01:00","eventStatus":"https://schema.org/EventScheduled","eventAttendanceMode":"https://schema.org/OfflineEventAttendanceMode","location":{"@type":"Place","name":"Teatro Prova","address":{"@type":"PostalAddress","addressRegion":"BG","addressCountry":"IT","addressLocality":"Bergamo"}},"url":"https://eventibergamo.it/evento/2026-12-13-la-lanterna-di-santa-lucia/","offers":{"@type":"Offer","priceCurrency":"EUR","availability":"https://schema.org/InStock","url":"https://www.ecodibergamo.it/eventi/eppen/dettaglio/spettacoli/bergamo/la-lanterna-di-santa-lucia_306301/","price":"7"}}},{"@type":"ListItem","position":31,"item":{"@type":"Event","name":"Una Domenica da fiaba","startDate":"2026-12-13T16:30:00+01:00","eventStatus":"https://schema.org/EventScheduled","eventAttendanceMode":"https://schema.org/OfflineEventAttendanceMode","location":{"@type":"Place","name":"Spazio Caverna","address":{"@type":"PostalAddress","addressRegion":"BG","addressCountry":"IT","addressLocality":"Bergamo"}},"url":"https://eventibergamo.it/evento/2026-12-13-una-domenica-da-fiaba/","offers":{"@type":"Offer","priceCurrency":"EUR","availability":"https://schema.org/InStock","url":"https://www.ecodibergamo.it/eventi/eppen/dettaglio/teatro/bergamo/una-domenica-da-fiaba_304519/","price":"2"}}},{"@type":"ListItem","position":32,"item":{"@type":"Event","name":"Le Medichesse, sempre cercando di essere là dove il mondo si","startDate":"2026-12-13T17:00:00+01:00","eventStatus":"https://schema.org/EventScheduled","eventAttendanceMode":"https://schema.org/OfflineEventAttendanceMode","location":{"@type":"Place","name":"Sala Greppi","address":{"@type":"PostalAddress","addressRegion":"BG","addressCountry":"IT","addressLocality":"Bergamo"}},"url":"https://eventibergamo.it/evento/2026-12-13-le-medichesse-sempre-cercando-di-essere-la-dove-il-mondo-si/","offers":{"@type":"Offer","priceCurrency":"EUR","availability":"https://schema.org/InStock","url":"https://www.ecodibergamo.it/eventi/eppen/dettaglio/spettacoli/bergamo/le-medichesse-sempre-cercando-di-essere-la-dove-il-mondo-si-muove_308350/","price":"15"}}},{"@type":"ListItem","position":33,"item":{"@type":"Event","name":"Ricami di concertate pezzette","startDate":"2026-12-13T17:00:00+01:00","eventStatus":"https://schema.org/EventScheduled","eventAttendanceMode":"https://schema.org/OfflineEventAttendanceMode","location":{"@type":"Place","name":"Circolino di Città Alta","address":{"@type":"PostalAddress","addressRegion":"BG","addressCountry":"IT","addressLocality":"Bergamo"}},"url":"https://eventibergamo.it/evento/2026-12-13-ricami-di-concertate-pezzette/","offers":{"@type":"Offer","priceCurrency":"EUR","availability":"https://schema.org/InStock","url":"https://www.ecodibergamo.it/eventi/eppen/dettaglio/spettacoli/bergamo/ricami-di-concertate-pezzette_308420/","price":"0"}}},{"@type":"ListItem","position":34,"item":{"@type":"Event","name":"Abio compie trent’anni: pomeriggio speciale al Papa Giovanni","startDate":"2026-12-13","eventStatus":"https://schema.org/EventScheduled","eventAttendanceMode":"https://schema.org/OfflineEventAttendanceMode","location":{"@type":"Place","name":"Bergamo","address":{"@type":"PostalAddress","addressRegion":"BG","addressCountry":"IT","addressLocality":"Bergamo"}},"url":"https://eventibergamo.it/evento/2026-12-13-abio-compie-trentanni-pomeriggio-speciale-al-papa-giovanni/"}},{"@type":"ListItem","position":35,"item":{"@type":"Event","name":"Rosencratz e Guildenstern sono morti","startDate":"2026-12-16T20:30:00+01:00","eventStatus":"https://schema.org/EventScheduled","eventAttendanceMode":"https://schema.org/OfflineEventAttendanceMode","location":{"@type":"Place","name":"Teatro Donizetti","address":{"@type":"PostalAddress","addressRegion":"BG","addressCountry":"IT","addressLocality":"Bergamo"}},"url":"https://eventibergamo.it/evento/2026-12-16-rosencratz-e-guildenstern-sono-morti/","offers":{"@type":"Offer","priceCurrency":"EUR","availability":"https://schema.org/InStock","url":"https://www.ecodibergamo.it/eventi/eppen/dettaglio/teatro/bergamo/rosencratz-e-guildenstern-sono-morti_306444/","price":"45"}}},{"@type":"ListItem","position":36,"item":{"@type":"Event","name":"Cineforum della Val Gandino","startDate":"2026-12-16T20:45:00+01:00","eventStatus":"https://schema.org/EventScheduled","eventAttendanceMode":"https://schema.org/OfflineEventAttendanceMode","location":{"@type":"Place","name":"Via San Giovanni Bosco, 10, Gandino","address":{"@type":"PostalAddress","addressRegion":"BG","addressCountry":"IT","addressLocality":"Gandino"}},"url":"https://eventibergamo.it/evento/2026-12-16-cineforum-della-val-gandino/"}},{"@type":"ListItem","position":37,"item":{"@type":"Event","name":"Simonetta Musitano","startDate":"2026-12-16T21:00:00+01:00","eventStatus":"https://schema.org/EventScheduled","eventAttendanceMode":"https://schema.org/OfflineEventAttendanceMode","location":{"@type":"Place","name":"Daste","address":{"@type":"PostalAddress","addressRegion":"BG","addressCountry":"IT","addressLocality":"Bergamo"}},"url":"https://eventibergamo.it/evento/2026-12-16-simonetta-musitano/","keywords":"stand up comedy"}},{"@type":"ListItem","position":38,"item":{"@type":"Event","name":"Rosencratz e Guildenstern sono morti","startDate":"2026-12-17T20:30:00+01:00","eventStatus":"https://schema.org/EventScheduled","eventAttendanceMode":"https://schema.org/OfflineEventAttendanceMode","location":{"@type":"Place","name":"Teatro Donizetti","address":{"@type":"PostalAddress","addressRegion":"BG","addressCountry":"IT","addressLocality":"Bergamo"}},"url":"https://eventibergamo.it/evento/2026-12-17-rosencratz-e-guildenstern-sono-morti/","offers":{"@type":"Offer","priceCurrency":"EUR","availability":"https://schema.org/InStock","url":"https://www.ecodibergamo.it/eventi/eppen/dettaglio/teatro/bergamo/rosencratz-e-guildenstern-sono-morti_306445/","price":"45"},"keywords":"teatro, incontro compagnia"}},{"@type":"ListItem","position":39,"item":{"@type":"Event","name":"Stanchi di Guerra Spettacolo","startDate":"2026-12-17T20:30:00+01:00","eventStatus":"https://schema.org/EventScheduled","eventAttendanceMode":"https://schema.org/OfflineEventAttendanceMode","location":{"@type":"Place","name":"Comune di Azzano San Paolo","address":{"@type":"PostalAddress","addressRegion":"BG","addressCountry":"IT","addressLocality":"Azzano San Paolo"}},"url":"https://eventibergamo.it/evento/2026-12-17-stanchi-di-guerra-spettacolo/"}},{"@type":"ListItem","position":40,"item":{"@type":"Event","name":"Secret show","startDate":"2026-12-17T21:00:00+01:00","eventStatus":"https://schema.org/EventScheduled","eventAttendanceMode":"https://schema.org/OfflineEventAttendanceMode","location":{"@type":"Place","name":"Circolo Arci Maite","address":{"@type":"PostalAddress","addressRegion":"BG","addressCountry":"IT","addressLocality":"Bergamo"}},"url":"https://eventibergamo.it/evento/2026-12-17-secret-show/","offers":{"@type":"Offer","priceCurrency":"EUR","availability":"https://schema.org/InStock","url":"https://www.ecodibergamo.it/eventi/eppen/dettaglio/spettacoli/bergamo/secret-show_308354/","price":"10"}}},{"@type":"ListItem","position":41,"item":{"@type":"Event","name":"Quiz Game Bingo","startDate":"2026-12-17T21:30:00+01:00","eventStatus":"https://schema.org/EventScheduled","eventAttendanceMode":"https://schema.org/OfflineEventAttendanceMode","location":{"@type":"Place","name":"OFFICINA DEL LUPPOLO SERIATE (EX BISBOCCIA)","address":{"@type":"PostalAddress","addressRegion":"BG","addressCountry":"IT","addressLocality":"Seriate"}},"url":"https://eventibergamo.it/evento/2026-12-17-quiz-game-bingo/"}},{"@type":"ListItem","position":42,"item":{"@type":"Event","name":"Rosencratz e Guildenstern sono morti","startDate":"2026-12-18T20:30:00+01:00","eventStatus":"https://schema.org/EventScheduled","eventAttendanceMode":"https://schema.org/OfflineEventAttendanceMode","location":{"@type":"Place","name":"Teatro Donizetti","address":{"@type":"PostalAddress","addressRegion":"BG","addressCountry":"IT","addressLocality":"Bergamo"}},"url":"https://eventibergamo.it/evento/2026-12-18-rosencratz-e-guildenstern-sono-morti/","offers":{"@type":"Offer","priceCurrency":"EUR","availability":"https://schema.org/InStock","url":"https://www.ecodibergamo.it/eventi/eppen/dettaglio/teatro/bergamo/rosencratz-e-guildenstern-sono-morti_306446/","price":"45"}}},{"@type":"ListItem","position":43,"item":{"@type":"Event","name":"La Casa Bergamasca di Babbo Natale","startDate":"2026-12-19T14:00:00+01:00","eventStatus":"https://schema.org/EventScheduled","eventAttendanceMode":"https://schema.org/OfflineEventAttendanceMode","location":{"@type":"Place","name":"Piazza dell’Orologio","address":{"@type":"PostalAddress","addressRegion":"BG","addressCountry":"IT","addressLocality":"Clusone"}},"url":"https://eventibergamo.it/evento/2026-12-19-la-casa-bergamasca-di-babbo-natale/"}},{"@type":"ListItem","position":44,"item":{"@type":"Event","name":"Casa Babbo Natale","startDate":"2026-12-19T14:00:00+01:00","eventStatus":"https://schema.org/EventScheduled","eventAttendanceMode":"https://schema.org/OfflineEventAttendanceMode","location":{"@type":"Place","name":"Visita guidata","address":{"@type":"PostalAddress","addressRegion":"BG","addressCountry":"IT","addressLocality":"Berbenno"}},"url":"https://eventibergamo.it/evento/2026-12-19-casa-babbo-natale/"}},{"@type":"ListItem","position":45,"item":{"@type":"Event","name":"Natale a Casa Zuccalunga","startDate":"2026-12-19T16:30:00+01:00","eventStatus":"https://schema.org/EventScheduled","eventAttendanceMode":"https://schema.org/OfflineEventAttendanceMode","location":{"@type":"Place","name":"Gres art 671","address":{"@type":"PostalAddress","addressRegion":"BG","addressCountry":"IT","addressLocality":"Bergamo"}},"url":"https://eventibergamo.it/evento/2026-12-19-natale-a-casa-zuccalunga/","offers":{"@type":"Offer","priceCurrency":"EUR","availability":"https://schema.org/InStock","url":"https://www.ecodibergamo.it/eventi/eppen/dettaglio/spettacoli/bergamo/natale-a-casa-zuccalunga_307212/","price":"8"}}},{"@type":"ListItem","position":46,"item":{"@type":"Event","name":"LàQua","startDate":"2026-12-19T17:00:00+01:00","eventStatus":"https://schema.org/EventScheduled","eventAttendanceMode":"https://schema.org/OfflineEventAttendanceMode","location":{"@type":"Place","name":"Teatro Renzo Vescovi","address":{"@type":"PostalAddress","addressRegion":"BG","addressCountry":"IT","addressLocality":"Bergamo"}},"url":"https://eventibergamo.it/evento/2026-12-19-laqua/","offers":{"@type":"Offer","priceCurrency":"EUR","availability":"https://schema.org/InStock","url":"https://www.ecodibergamo.it/eventi/eppen/dettaglio/spettacoli/bergamo/laqua_308421/","price":"0"}}},{"@type":"ListItem","position":47,"item":{"@type":"Event","name":"Rosencratz e Guildenstern sono morti","startDate":"2026-12-19T20:30:00+01:00","eventStatus":"https://schema.org/EventScheduled","eventAttendanceMode":"https://schema.org/OfflineEventAttendanceMode","location":{"@type":"Place","name":"Teatro Donizetti","address":{"@type":"PostalAddress","addressRegion":"BG","addressCountry":"IT","addressLocality":"Bergamo"}},"url":"https://eventibergamo.it/evento/2026-12-19-rosencratz-e-guildenstern-sono-morti/","offers":{"@type":"Offer","priceCurrency":"EUR","availability":"https://schema.org/InStock","url":"https://www.ecodibergamo.it/eventi/eppen/dettaglio/teatro/bergamo/rosencratz-e-guildenstern-sono-morti_306447/","price":"45"}}},{"@type":"ListItem","position":48,"item":{"@type":"Event","name":"Quando viene dicembre - la storia di Anastasia","startDate":"2026-12-19T20:30:00+01:00","eventStatus":"https://schema.org/EventScheduled","eventAttendanceMode":"https://schema.org/OfflineEventAttendanceMode","location":{"@type":"Place","name":"Cineteatro Amico","address":{"@type":"PostalAddress","addressRegion":"BG","addressCountry":"IT","addressLocality":"Albino"}},"url":"https://eventibergamo.it/evento/2026-12-19-quando-viene-dicembre-la-storia-di-anastasia/","offers":{"@type":"Offer","priceCurrency":"EUR","availability":"https://schema.org/InStock","url":"https://www.ecodibergamo.it/eventi/eppen/dettaglio/spettacoli/albino/quando-viene-dicembre-la-storia-di-anastasia_308337/","price":"10"}}},{"@type":"ListItem","position":49,"item":{"@type":"Event","name":"Dialettale Ades ma sa ferme","startDate":"2026-12-19T21:00:00+01:00","eventStatus":"https://schema.org/EventScheduled","eventAttendanceMode":"https://schema.org/OfflineEventAttendanceMode","location":{"@type":"Place","name":"Via Don Giulio Carminati","address":{"@type":"PostalAddress","addressRegion":"BG","addressCountry":"IT","addressLocality":"Boltiere"}},"url":"https://eventibergamo.it/evento/2026-12-19-dialettale-ades-ma-sa-ferme/"}},{"@type":"ListItem","position":50,"item":{"@type":"Event","name":"La tregua di Natale Spettacolo","startDate":"2026-12-19T21:00:00+01:00","eventStatus":"https://schema.org/EventScheduled","eventAttendanceMode":"https://schema.org/OfflineEventAttendanceMode","location":{"@type":"Place","name":"Cinema teatro San Giovanni Bosco","address":{"@type":"PostalAddress","addressRegion":"BG","addressCountry":"IT","addressLocality":"Morengo"}},"url":"https://eventibergamo.it/evento/2026-12-19-la-tregua-di-natale-spettacolo/"}},{"@type":"ListItem","position":51,"item":{"@type":"Event","name":"Il Disordine della Fenice","startDate":"2026-12-19","eventStatus":"https://schema.org/EventScheduled","eventAttendanceMode":"https://schema.org/OfflineEventAttendanceMode","location":{"@type":"Place","name":"Bergamo","address":{"@type":"PostalAddress","addressRegion":"BG","addressCountry":"IT","addressLocality":"Bergamo"}},"url":"https://eventibergamo.it/evento/2026-12-19-il-disordine-della-fenice/"}},{"@type":"ListItem","position":52,"item":{"@type":"Event","name":"Albino s’illumina di magia","startDate":"2026-12-19","eventStatus":"https://schema.org/EventScheduled","eventAttendanceMode":"https://schema.org/OfflineEventAttendanceMode","location":{"@type":"Place","name":"Albino, BG, Italia","address":{"@type":"PostalAddress","addressRegion":"BG","addressCountry":"IT","addressLocality":"Albino"}},"url":"https://eventibergamo.it/evento/2026-12-19-albino-sillumina-di-magia/"}},{"@type":"ListItem","position":53,"item":{"@type":"Event","name":"Una valle di artisti – sculture di neve","startDate":"2026-12-20T09:00:00+01:00","eventStatus":"https://schema.org/EventScheduled","eventAttendanceMode":"https://schema.org/OfflineEventAttendanceMode","location":{"@type":"Place","name":"Località Santa Elisabetta , Schilpario","address":{"@type":"PostalAddress","addressRegion":"BG","addressCountry":"IT","addressLocality":"Schilpario"}},"url":"https://eventibergamo.it/evento/2026-12-20-una-valle-di-artisti-sculture-di-neve/"}},{"@type":"ListItem","position":54,"item":{"@type":"Event","name":"La Casa Bergamasca di Babbo Natale","startDate":"2026-12-20T10:00:00+01:00","eventStatus":"https://schema.org/EventScheduled","eventAttendanceMode":"https://schema.org/OfflineEventAttendanceMode","location":{"@type":"Place","name":"Piazza dell’Orologio","address":{"@type":"PostalAddress","addressRegion":"BG","addressCountry":"IT","addressLocality":"Clusone"}},"url":"https://eventibergamo.it/evento/2026-12-20-la-casa-bergamasca-di-babbo-natale/"}},{"@type":"ListItem","position":55,"item":{"@type":"Event","name":"Arabesque Esibizione Danza Spettacolo","startDate":"2026-12-20T11:00:00+01:00","eventStatus":"https://schema.org/EventScheduled","eventAttendanceMode":"https://schema.org/OfflineEventAttendanceMode","location":{"@type":"Place","name":"Comune Di Peia","address":{"@type":"PostalAddress","addressRegion":"BG","addressCountry":"IT","addressLocality":"Peia"}},"url":"https://eventibergamo.it/evento/2026-12-20-arabesque-esibizione-danza-spettacolo/"}},{"@type":"ListItem","position":56,"item":{"@type":"Event","name":"Casa Babbo Natale","startDate":"2026-12-20T14:00:00+01:00","eventStatus":"https://schema.org/EventScheduled","eventAttendanceMode":"https://schema.org/OfflineEventAttendanceMode","location":{"@type":"Place","name":"Visita guidata","address":{"@type":"PostalAddress","addressRegion":"BG","addressCountry":"IT","addressLocality":"Berbenno"}},"url":"https://eventibergamo.it/evento/2026-12-20-casa-babbo-natale/"}},{"@type":"ListItem","position":57,"item":{"@type":"Event","name":"Rosencratz e Guildenstern sono morti","startDate":"2026-12-20T15:30:00+01:00","eventStatus":"https://schema.org/EventScheduled","eventAttendanceMode":"https://schema.org/OfflineEventAttendanceMode","location":{"@type":"Place","name":"Teatro Donizetti","address":{"@type":"PostalAddress","addressRegion":"BG","addressCountry":"IT","addressLocality":"Bergamo"}},"url":"https://eventibergamo.it/evento/2026-12-20-rosencratz-e-guildenstern-sono-morti/","offers":{"@type":"Offer","priceCurrency":"EUR","availability":"https://schema.org/InStock","url":"https://www.ecodibergamo.it/eventi/eppen/dettaglio/teatro/bergamo/rosencratz-e-guildenstern-sono-morti_306448/","price":"45"},"keywords":"prosa"}},{"@type":"ListItem","position":58,"item":{"@type":"Event","name":"Canto di Natale","startDate":"2026-12-20T16:30:00+01:00","eventStatus":"https://schema.org/EventScheduled","eventAttendanceMode":"https://schema.org/OfflineEventAttendanceMode","location":{"@type":"Place","name":"Teatro degli Storti","address":{"@type":"PostalAddress","addressRegion":"BG","addressCountry":"IT","addressLocality":"Alzano Lombardo"}},"url":"https://eventibergamo.it/evento/2026-12-20-canto-di-natale/","offers":{"@type":"Offer","priceCurrency":"EUR","availability":"https://schema.org/InStock","url":"https://www.ecodibergamo.it/eventi/eppen/dettaglio/spettacoli/alzano-lombardo/canto-di-natale-domenica-20-dicembre-2026_304941/","price":"7"}}},{"@type":"ListItem","position":59,"item":{"@type":"Event","name":"LàQua","startDate":"2026-12-20T17:00:00+01:00","eventStatus":"https://schema.org/EventScheduled","eventAttendanceMode":"https://schema.org/OfflineEventAttendanceMode","location":{"@type":"Place","name":"Teatro Renzo Vescovi","address":{"@type":"PostalAddress","addressRegion":"BG","addressCountry":"IT","addressLocality":"Bergamo"}},"url":"https://eventibergamo.it/evento/2026-12-20-laqua/","offers":{"@type":"Offer","priceCurrency":"EUR","availability":"https://schema.org/InStock","url":"https://www.ecodibergamo.it/eventi/eppen/dettaglio/spettacoli/bergamo/laqua_308422/","price":"0"}}},{"@type":"ListItem","position":60,"item":{"@type":"Event","name":"A Suisio in scena “A Christmas carol”","startDate":"2026-12-20","eventStatus":"https://schema.org/EventScheduled","eventAttendanceMode":"https://schema.org/OfflineEventAttendanceMode","location":{"@type":"Place","name":"Suisio","address":{"@type":"PostalAddress","addressRegion":"BG","addressCountry":"IT","addressLocality":"Suisio"}},"url":"https://eventibergamo.it/evento/2026-12-20-a-suisio-in-scena-a-christmas-carol/"}},{"@type":"ListItem","position":61,"item":{"@type":"Event","name":"Lori. Un elogio – Lo spettacolo infinito","startDate":"2026-12-20","eventStatus":"https://schema.org/EventScheduled","eventAttendanceMode":"https://schema.org/OfflineEventAttendanceMode","location":{"@type":"Place","name":"Verdello","address":{"@type":"PostalAddress","addressRegion":"BG","addressCountry":"IT","addressLocality":"Verdello"}},"url":"https://eventibergamo.it/evento/2026-12-20-lori-un-elogio-lo-spettacolo-infinito/"}},{"@type":"ListItem","position":62,"item":{"@type":"Event","name":"Quando viene dicembre, la storia di Anastasia","startDate":"2026-12-20","eventStatus":"https://schema.org/EventScheduled","eventAttendanceMode":"https://schema.org/OfflineEventAttendanceMode","location":{"@type":"Place","name":"Piazza del Santuario 6, Albino","address":{"@type":"PostalAddress","addressRegion":"BG","addressCountry":"IT","addressLocality":"Albino"}},"url":"https://eventibergamo.it/evento/2026-12-20-quando-viene-dicembre-la-storia-di-anastasia/"}},{"@type":"ListItem","position":63,"item":{"@type":"Event","name":"Quiz Game Bingo","startDate":"2026-12-22T22:00:00+01:00","eventStatus":"https://schema.org/EventScheduled","eventAttendanceMode":"https://schema.org/OfflineEventAttendanceMode","location":{"@type":"Place","name":"Keller Factory","address":{"@type":"PostalAddress","addressRegion":"BG","addressCountry":"IT","addressLocality":"Curno"}},"url":"https://eventibergamo.it/evento/2026-12-22-quiz-game-bingo/"}}]}</script>

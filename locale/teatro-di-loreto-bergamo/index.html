@@ -27,37 +27,49 @@
 <meta name="theme-color" content="#1F1D1B" media="(prefers-color-scheme: dark)">
 <meta name="theme-color" content="#EFE6D6" media="(prefers-color-scheme: light)">
 <link rel="preload" href="/font/archivo-latin-400-normal.woff2" as="font" type="font/woff2" crossorigin>
-<link rel="stylesheet" href="/stile.css?v=f7afceaa23">
+<link rel="stylesheet" href="/stile.css?v=bb45da4b40">
+<script>/* Aspetto: testo più grande e alto contrasto, scelti dal piede (localStorage eb_aspetto, vedi /privacy/) */
+(function(){var h=document.documentElement,K="eb_aspetto",C={g:"testo-grande",c:"contrasto"};h.classList.add("js");
+function leggi(){try{return JSON.parse(localStorage.getItem(K)||"{}")}catch(e){return {}}}
+var a=leggi();for(var k in C)if(a[k])h.classList.add(C[k]);
+function segna(){document.querySelectorAll("[data-aspetto]").forEach(function(b){b.setAttribute("aria-pressed",h.classList.contains(C[b.dataset.aspetto]))})}
+document.addEventListener("DOMContentLoaded",segna);window.ebSegnaAspetto=segna;
+document.addEventListener("click",function(e){var b=e.target.closest&&e.target.closest("[data-aspetto]");if(!b)return;
+var k=b.dataset.aspetto,on=!h.classList.contains(C[k]);h.classList.toggle(C[k],on);var a=leggi();if(on)a[k]=1;else delete a[k];
+try{if(Object.keys(a).length)localStorage.setItem(K,JSON.stringify(a));else localStorage.removeItem(K)}catch(x){}segna();});})();</script>
+<link rel="alternate" hreflang="it" href="https://eventibergamo.it/locale/teatro-di-loreto-bergamo/">
+<link rel="alternate" hreflang="en" href="https://eventibergamo.it/en/locale/teatro-di-loreto-bergamo/">
+<link rel="alternate" hreflang="x-default" href="https://eventibergamo.it/locale/teatro-di-loreto-bergamo/">
 </head>
 <body>
   <main class="guscio" id="app">
     <header>
-      <div class="marchio"><a href="/"><span class="punto"></span><b>Eventibergamo</b></a></div>
+      <div class="marchio"><a href="/"><span class="punto"></span><b>Eventibergamo</b></a><nav class="lingua" aria-label="Lingua / Language"><a class="lingua-alt sel" href="/locale/teatro-di-loreto-bergamo/" hreflang="it" lang="it" aria-current="true">IT</a><a class="lingua-alt" href="/en/locale/teatro-di-loreto-bergamo/" hreflang="en" lang="en">EN</a></nav></div>
       <div class="occhiello"><span>Locale</span></div>
       <h1>Teatro di Loreto<em>Bergamo</em></h1>
       <div class="pillola">3 in arrivo · 12 in tutto</div>
       <p class="sommario">Teatro di Loreto, Bergamo: le prossime serate e gli eventi, con orario e prezzo dove le fonti lo dicono. Soprattutto con i bambini e concerti e live. Sotto, quello che c'è già stato.</p>
     </header>
-    
+    <nav class="tabs" aria-label="Calendario"><a class="tab cal-abbona" href="/calendari/#locale-teatro-di-loreto-bergamo">Ricevi queste date nel calendario del telefono →</a></nav>
     <section class="giorno" id="arrivo"><h2>In arrivo</h2><ul class="lista"><li data-cat="live" class="primo">
         <div class="ora">16:30</div>
         <div class="corpo">
           <div class="nome"><i>🎸</i><a class="vai" href="/evento/2026-12-13-un-dono-per-lucia-spettacolo/">Un Dono per Lucia Spettacolo</a></div>
-          <div class="dove"><a href="/2026/12/13-domenica/">domenica 13 dicembre 2026</a> · <a href="/locale/teatro-di-loreto-bergamo/">Teatro di Loreto, Bergamo</a> <span class="zona">Centro</span> </div>
+          <div class="dove"><a href="/2026/12/13-domenica/">domenica 13 dicembre 2026</a> · <a href="/locale/teatro-di-loreto-bergamo/">Teatro di Loreto, Bergamo</a> <span class="zona" data-z="Centro">Centro</span> </div>
         </div>
         <div class="prezzo pay">7€</div>
       </li><li data-cat="live">
         <div class="ora">21:00</div>
         <div class="corpo">
           <div class="nome"><i>🎸</i><a class="vai" href="/evento/2026-12-19-fashion-victims-spettacolo/">Fashion Victims Spettacolo</a></div>
-          <div class="dove"><a href="/2026/12/19-sabato/">sabato 19 dicembre 2026</a> · <a href="/locale/teatro-di-loreto-bergamo/">Teatro di Loreto, Bergamo</a> <span class="zona">Centro</span> </div>
+          <div class="dove"><a href="/2026/12/19-sabato/">sabato 19 dicembre 2026</a> · <a href="/locale/teatro-di-loreto-bergamo/">Teatro di Loreto, Bergamo</a> <span class="zona" data-z="Centro">Centro</span> </div>
         </div>
         <div class="prezzo nd">n.d.</div>
       </li><li data-cat="live">
         <div class="ora">16:30</div>
         <div class="corpo">
           <div class="nome"><i>🎸</i><a class="vai" href="/evento/2026-12-20-i-segreti-di-babbo-natale-spettacolo/">I Segreti di Babbo Natale Spettacolo</a></div>
-          <div class="dove"><a href="/2026/12/20-domenica/">domenica 20 dicembre 2026</a> · <a href="/locale/teatro-di-loreto-bergamo/">Teatro di Loreto, Bergamo</a> <span class="zona">Centro</span> </div>
+          <div class="dove"><a href="/2026/12/20-domenica/">domenica 20 dicembre 2026</a> · <a href="/locale/teatro-di-loreto-bergamo/">Teatro di Loreto, Bergamo</a> <span class="zona" data-z="Centro">Centro</span> </div>
         </div>
         <div class="prezzo pay">7€</div>
       </li></ul></section>
@@ -65,21 +77,21 @@
         <div class="ora">16:30</div>
         <div class="corpo">
           <div class="nome"><i>🎸</i><a class="vai" href="/evento/2026-12-06-il-bosco-delle-storie-di-natale-spettacolo/">Il Bosco delle Storie di Natale Spettacolo</a></div>
-          <div class="dove"><a href="/2026/12/06-domenica/">domenica 6 dicembre 2026</a> · <a href="/locale/teatro-di-loreto-bergamo/">Teatro di Loreto, Bergamo</a> <span class="zona">Centro</span> </div>
+          <div class="dove"><a href="/2026/12/06-domenica/">domenica 6 dicembre 2026</a> · <a href="/locale/teatro-di-loreto-bergamo/">Teatro di Loreto, Bergamo</a> <span class="zona" data-z="Centro">Centro</span> </div>
         </div>
         <div class="prezzo pay">7€</div>
       </li><li data-cat="famiglia">
         <div class="ora">10:30</div>
         <div class="corpo">
           <div class="nome"><i>🧸</i><a class="vai" href="https://www.ecodibergamo.it/eventi/eppen/dettaglio/bambini/bergamo/circoluna_305938/" target="_blank" rel="noopener nofollow">Circoluna</a></div>
-          <div class="dove"><a href="/2026/12/05-sabato/">sabato 5 dicembre 2026</a> · <a href="/locale/teatro-di-loreto-bergamo/">Teatro di Loreto, Bergamo</a> <span class="zona">Centro</span> <span class="verso">fonte ↗</span></div>
+          <div class="dove"><a href="/2026/12/05-sabato/">sabato 5 dicembre 2026</a> · <a href="/locale/teatro-di-loreto-bergamo/">Teatro di Loreto, Bergamo</a> <span class="zona" data-z="Centro">Centro</span> <span class="verso">fonte ↗</span></div>
         </div>
         <div class="prezzo pay">5€</div>
       </li><li data-cat="famiglia">
         <div class="ora">16:30</div>
         <div class="corpo">
           <div class="nome"><i>🧸</i><a class="vai" href="https://www.eventi.bergamo.it/evento/%f0%9f%8e%aa-il-brutto-anatroccolo-spettacolo-teatro-di-loreto-bergamo-citta/" target="_blank" rel="noopener nofollow">Il Brutto Anatroccolo</a></div>
-          <div class="dove"><a href="/2026/11/29-domenica/">domenica 29 novembre 2026</a> · <a href="/locale/teatro-di-loreto-bergamo/">Teatro di Loreto, Bergamo</a> <span class="zona">Centro</span> <span class="verso">fonte ↗</span></div>
+          <div class="dove"><a href="/2026/11/29-domenica/">domenica 29 novembre 2026</a> · <a href="/locale/teatro-di-loreto-bergamo/">Teatro di Loreto, Bergamo</a> <span class="zona" data-z="Centro">Centro</span> <span class="verso">fonte ↗</span></div>
           <div class="kw"><span>teatro ragazzi</span></div>
         </div>
         <div class="prezzo pay">7€</div>
@@ -87,7 +99,7 @@
         <div class="ora">16:30</div>
         <div class="corpo">
           <div class="nome"><i>🧸</i><a class="vai" href="https://www.eventi.bergamo.it/evento/%f0%9f%8e%aa-punto-e-punta-spettacolo-teatro-di-loreto-bergamo-citta/" target="_blank" rel="noopener nofollow">Punto e Punta</a></div>
-          <div class="dove"><a href="/2026/11/28-sabato/">sabato 28 novembre 2026</a> · <a href="/locale/teatro-di-loreto-bergamo/">Teatro di Loreto, Bergamo</a> <span class="zona">Centro</span> <span class="verso">fonte ↗</span></div>
+          <div class="dove"><a href="/2026/11/28-sabato/">sabato 28 novembre 2026</a> · <a href="/locale/teatro-di-loreto-bergamo/">Teatro di Loreto, Bergamo</a> <span class="zona" data-z="Centro">Centro</span> <span class="verso">fonte ↗</span></div>
           <div class="kw"><span>teatro ragazzi</span></div>
         </div>
         <div class="prezzo pay">7€</div>
@@ -95,7 +107,7 @@
         <div class="ora">18:00</div>
         <div class="corpo">
           <div class="nome"><i>🎭</i><a class="vai" href="https://www.eventi.bergamo.it/evento/%f0%9f%8e%aa-una-vera-strega-spettacolo-teatro-di-loreto-bergamo-citta/" target="_blank" rel="noopener nofollow">Una vera strega</a></div>
-          <div class="dove"><a href="/2026/10/31-sabato/">sabato 31 ottobre 2026</a> · <a href="/locale/teatro-di-loreto-bergamo/">Teatro di Loreto, Bergamo</a> <span class="zona">Centro</span> <span class="verso">fonte ↗</span></div>
+          <div class="dove"><a href="/2026/10/31-sabato/">sabato 31 ottobre 2026</a> · <a href="/locale/teatro-di-loreto-bergamo/">Teatro di Loreto, Bergamo</a> <span class="zona" data-z="Centro">Centro</span> <span class="verso">fonte ↗</span></div>
           <div class="kw"><span>per bambini</span></div>
         </div>
         <div class="prezzo pay">7€</div>
@@ -103,7 +115,7 @@
         <div class="ora">16:30</div>
         <div class="corpo">
           <div class="nome"><i>🧸</i><a class="vai" href="https://www.ecodibergamo.it/eventi/eppen/dettaglio/spettacoli/bergamo/a-pesca-di-emozioni_304958/" target="_blank" rel="noopener nofollow">A pesca di emozioni</a></div>
-          <div class="dove"><a href="/2026/10/18-domenica/">domenica 18 ottobre 2026</a> · <a href="/locale/teatro-di-loreto-bergamo/">Teatro di Loreto, Bergamo</a> <span class="zona">Centro</span> <span class="verso">fonte ↗</span></div>
+          <div class="dove"><a href="/2026/10/18-domenica/">domenica 18 ottobre 2026</a> · <a href="/locale/teatro-di-loreto-bergamo/">Teatro di Loreto, Bergamo</a> <span class="zona" data-z="Centro">Centro</span> <span class="verso">fonte ↗</span></div>
           <div class="kw"><span>da 3 anni</span></div>
         </div>
         <div class="prezzo nd">n.d.</div>
@@ -111,32 +123,33 @@
         <div class="ora">16:30</div>
         <div class="corpo">
           <div class="nome"><i>🧸</i><a class="vai" href="https://www.ecodibergamo.it/eventi/eppen/data/2026/10/11" target="_blank" rel="noopener nofollow">La Bua</a></div>
-          <div class="dove"><a href="/2026/10/11-domenica/">domenica 11 ottobre 2026</a> · <a href="/locale/teatro-di-loreto-bergamo/">Teatro di Loreto, Bergamo</a> <span class="zona">Centro</span> <span class="verso">fonte ↗</span></div>
+          <div class="dove"><a href="/2026/10/11-domenica/">domenica 11 ottobre 2026</a> · <a href="/locale/teatro-di-loreto-bergamo/">Teatro di Loreto, Bergamo</a> <span class="zona" data-z="Centro">Centro</span> <span class="verso">fonte ↗</span></div>
         </div>
         <div class="prezzo nd">n.d.</div>
       </li><li data-cat="famiglia">
         <div class="ora">10:30</div>
         <div class="corpo">
           <div class="nome"><i>🧸</i><a class="vai" href="https://www.ecodibergamo.it/eventi/eppen/data/2026/10/10" target="_blank" rel="noopener nofollow">Giardino a dondolo</a></div>
-          <div class="dove"><a href="/2026/10/10-sabato/">sabato 10 ottobre 2026</a> · <a href="/locale/teatro-di-loreto-bergamo/">Teatro di Loreto, Bergamo</a> <span class="zona">Centro</span> <span class="verso">fonte ↗</span></div>
+          <div class="dove"><a href="/2026/10/10-sabato/">sabato 10 ottobre 2026</a> · <a href="/locale/teatro-di-loreto-bergamo/">Teatro di Loreto, Bergamo</a> <span class="zona" data-z="Centro">Centro</span> <span class="verso">fonte ↗</span></div>
         </div>
         <div class="prezzo nd">n.d.</div>
       </li><li data-cat="incontro">
         <div class="ora">20:45</div>
         <div class="corpo">
           <div class="nome"><i>📚</i><a class="vai" href="https://moltefedi.it/edizione-2026/" target="_blank" rel="noopener nofollow">C'era una volta l'Est — Boban Pesov</a></div>
-          <div class="dove"><a href="/2026/09/22-martedi/">martedì 22 settembre 2026</a> · <a href="/locale/teatro-di-loreto-bergamo/">Teatro di Loreto, Bergamo</a> <span class="zona">Centro</span> <span class="verso">fonte ↗</span></div>
+          <div class="dove"><a href="/2026/09/22-martedi/">martedì 22 settembre 2026</a> · <a href="/locale/teatro-di-loreto-bergamo/">Teatro di Loreto, Bergamo</a> <span class="zona" data-z="Centro">Centro</span> <span class="verso">fonte ↗</span></div>
         </div>
         <div class="prezzo nd">n.d.</div>
       </li></ul></section>
     <footer class="piede">
     <div class="occhiello"><span>Scrivici</span></div>
     <div class="contatti"><a href="https://instagram.com/eventibergamo" rel="noopener">@eventibergamo</a></div>
-    <div class="trame"><a href="/oggi/">Oggi</a><a href="/weekend/">Weekend</a><a href="/santa-lucia-bergamo/">Santa Lucia</a><a href="/mercatini-di-natale-bergamo/">Mercatini di Natale</a><a href="/capodanno-bergamo/">Capodanno</a><a href="/2026/12/">Dicembre 2026</a><a href="/cinema/">Cinema</a><a href="/discoteche/">Discoteche</a><a href="/zona/centro/">Centro</a><a href="/zona/valli/">Valli</a><a href="/zona/bassa/">Bassa</a><a href="/zona/isola/">Isola</a><a href="/categoria/dj/">Dj set / party</a><a href="/categoria/live/">Concerti e live</a><a href="/categoria/incontro/">Incontri e libri</a><a href="/categoria/sagra/">Sagre e feste</a><a href="/categoria/altro/">Altro</a><a href="/categoria/teatro/">Teatro e spettacoli</a><a href="/categoria/mercatino/">Mercatini</a><a href="/categoria/cinema/">Cinema e proiezioni</a><a href="/categoria/visita/">Visite guidate</a><a href="/categoria/famiglia/">Con i bambini</a><a href="/categoria/aperitivo/">Aperitivi e serate</a><a href="/categoria/cena/">Cene e degustazioni</a><a href="/categoria/danza/">Danza</a><a href="/categoria/laboratorio/">Laboratori</a><a href="/categoria/sport/">Sport e outdoor</a><a href="/categoria/mostra/">Mostre e arte</a><a href="/categoria/torneo/">Giochi e tornei</a><a href="/archivio/">Archivio</a></div>
     <p class="minuto">
       Dove c'è scritto <strong>n.d.</strong> il prezzo non è pubblicato dalle fonti: chiedi all'ingresso.
-      Gli orari possono cambiare — verifica sempre sul canale dell'organizzatore.<br>
-      <a href="/">Home</a> · <a href="/archivio/">Archivio</a> · <a href="/privacy/">Privacy e cookie</a> · Bergamo, città e provincia.</p>
+      Gli orari possono cambiare — verifica sempre sul canale dell'organizzatore.</p>
+    <p class="minuto"><a href="/">Home</a> · <a href="/cinema/">Cinema</a> · <a href="/archivio/">Archivio</a> · <a href="/privacy/">Privacy e cookie</a></p>
+    <p class="minuto piede-link"><a href="/stasera/">Stasera</a> · <a href="/gratis/">Gratis</a> · <a href="/concerti/">Concerti</a> · <a href="/bambini/">Con i bambini</a> · <a href="/aperitivi/">Aperitivi</a> · <a href="/serate-fisse/">Serate fisse</a> · <a href="/locandine/">Locandine</a> · <a href="/artisti/">Dj e artisti</a> · <a href="/calendari/">Calendari</a> · <a href="/numeri/">Bergamo in numeri</a> · <a href="/per-i-locali/">Per i locali</a></p>
+    <p class="minuto aspetto">Aspetto: <button type="button" class="link" data-aspetto="g" aria-pressed="false">Testo più grande</button> · <button type="button" class="link" data-aspetto="c" aria-pressed="false">Alto contrasto</button></p>
   </footer>
   </main>
 <script type="application/ld+json">{"@context":"https://schema.org","@type":"ItemList","name":"Teatro di Loreto Bergamo","itemListElement":[{"@type":"ListItem","position":1,"item":{"@type":"Event","name":"Un Dono per Lucia Spettacolo","startDate":"2026-12-13T16:30:00+01:00","eventStatus":"https://schema.org/EventScheduled","eventAttendanceMode":"https://schema.org/OfflineEventAttendanceMode","location":{"@type":"Place","name":"Teatro di Loreto","address":{"@type":"PostalAddress","addressRegion":"BG","addressCountry":"IT","addressLocality":"Bergamo"}},"url":"https://eventibergamo.it/evento/2026-12-13-un-dono-per-lucia-spettacolo/","offers":{"@type":"Offer","priceCurrency":"EUR","availability":"https://schema.org/InStock","url":"https://www.eventi.bergamo.it/evento/%f0%9f%8e%aa-un-dono-per-lucia-spettacolo-teatro-di-loreto-bergamo-citta/","price":"7"}}},{"@type":"ListItem","position":2,"item":{"@type":"Event","name":"Fashion Victims Spettacolo","startDate":"2026-12-19T21:00:00+01:00","eventStatus":"https://schema.org/EventScheduled","eventAttendanceMode":"https://schema.org/OfflineEventAttendanceMode","location":{"@type":"Place","name":"Teatro di Loreto","address":{"@type":"PostalAddress","addressRegion":"BG","addressCountry":"IT","addressLocality":"Bergamo"}},"url":"https://eventibergamo.it/evento/2026-12-19-fashion-victims-spettacolo/"}},{"@type":"ListItem","position":3,"item":{"@type":"Event","name":"I Segreti di Babbo Natale Spettacolo","startDate":"2026-12-20T16:30:00+01:00","eventStatus":"https://schema.org/EventScheduled","eventAttendanceMode":"https://schema.org/OfflineEventAttendanceMode","location":{"@type":"Place","name":"Teatro di Loreto","address":{"@type":"PostalAddress","addressRegion":"BG","addressCountry":"IT","addressLocality":"Bergamo"}},"url":"https://eventibergamo.it/evento/2026-12-20-i-segreti-di-babbo-natale-spettacolo/","offers":{"@type":"Offer","priceCurrency":"EUR","availability":"https://schema.org/InStock","url":"https://www.eventi.bergamo.it/evento/%f0%9f%8e%aa-i-segreti-di-babbo-natale-spettacolo-teatro-di-loreto-bergamo-citta/","price":"7"}}}]}</script>

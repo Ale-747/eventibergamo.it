@@ -27,12 +27,24 @@
 <meta name="theme-color" content="#1F1D1B" media="(prefers-color-scheme: dark)">
 <meta name="theme-color" content="#EFE6D6" media="(prefers-color-scheme: light)">
 <link rel="preload" href="/font/archivo-latin-400-normal.woff2" as="font" type="font/woff2" crossorigin>
-<link rel="stylesheet" href="/stile.css?v=f7afceaa23">
+<link rel="stylesheet" href="/stile.css?v=bb45da4b40">
+<script>/* Aspetto: testo più grande e alto contrasto, scelti dal piede (localStorage eb_aspetto, vedi /privacy/) */
+(function(){var h=document.documentElement,K="eb_aspetto",C={g:"testo-grande",c:"contrasto"};h.classList.add("js");
+function leggi(){try{return JSON.parse(localStorage.getItem(K)||"{}")}catch(e){return {}}}
+var a=leggi();for(var k in C)if(a[k])h.classList.add(C[k]);
+function segna(){document.querySelectorAll("[data-aspetto]").forEach(function(b){b.setAttribute("aria-pressed",h.classList.contains(C[b.dataset.aspetto]))})}
+document.addEventListener("DOMContentLoaded",segna);window.ebSegnaAspetto=segna;
+document.addEventListener("click",function(e){var b=e.target.closest&&e.target.closest("[data-aspetto]");if(!b)return;
+var k=b.dataset.aspetto,on=!h.classList.contains(C[k]);h.classList.toggle(C[k],on);var a=leggi();if(on)a[k]=1;else delete a[k];
+try{if(Object.keys(a).length)localStorage.setItem(K,JSON.stringify(a));else localStorage.removeItem(K)}catch(x){}segna();});})();</script>
+<link rel="alternate" hreflang="it" href="https://eventibergamo.it/evento/2026-12-16-viaggio-in-russia-attraverso-musiche-di-ciaikovski-e-prokofi/">
+<link rel="alternate" hreflang="en" href="https://eventibergamo.it/en/evento/2026-12-16-viaggio-in-russia-attraverso-musiche-di-ciaikovski-e-prokofi/">
+<link rel="alternate" hreflang="x-default" href="https://eventibergamo.it/evento/2026-12-16-viaggio-in-russia-attraverso-musiche-di-ciaikovski-e-prokofi/">
 </head>
 <body>
   <main class="guscio" id="app">
     <header>
-      <div class="marchio"><a href="/"><span class="punto"></span><b>Eventibergamo</b></a></div>
+      <div class="marchio"><a href="/"><span class="punto"></span><b>Eventibergamo</b></a><nav class="lingua" aria-label="Lingua / Language"><a class="lingua-alt sel" href="/evento/2026-12-16-viaggio-in-russia-attraverso-musiche-di-ciaikovski-e-prokofi/" hreflang="it" lang="it" aria-current="true">IT</a><a class="lingua-alt" href="/en/evento/2026-12-16-viaggio-in-russia-attraverso-musiche-di-ciaikovski-e-prokofi/" hreflang="en" lang="en">EN</a></nav></div>
       <nav class="tabs" aria-label="Sezioni"><a class="tab" href="/2026/12/16-mercoledi/">← Mercoledì 16</a><a class="tab" href="/">Tutti gli eventi</a></nav>
     </header>
     <article class="scheda">
@@ -42,16 +54,19 @@
       <p class="anticipo" id="e-oggi" hidden>È oggi.</p>
       <dl class="fatti">
         <div><dt>Quando</dt><dd>Mercoledì 16 dicembre 2026<br>15:00</dd></div>
-        <div><dt>Dove</dt><dd>Auditorium Parrocchiale San Giovanni XXIII, Nembro <span class="zona">Valli</span></dd></div>
+        <div><dt>Dove</dt><dd>Auditorium Parrocchiale San Giovanni XXIII, Nembro <span class="zona" data-z="Valli">Valli</span></dd></div>
         <div><dt>Prezzo</dt><dd>Prezzo n.d.</dd></div>
       </dl>
       <div class="azioni"><a class="bott pieno fonte" href="https://www.comune.nembro.bg.it/it/eventi/presentazione-del-corso-e-il-ruolo-dell-amministratore-di-sostegno-724575-724577-724578-724579-724580-724581-724586-724587-724588-724589-724590-724591" target="_blank" rel="noopener nofollow">Vai alla fonte ↗</a>
         <button type="button" class="bott" data-azione="condividi" hidden>Condividi</button>
         <button type="button" class="bott" data-azione="calendario" hidden>Calendario</button>
+        <a class="bott portami" href="https://www.google.com/maps/dir/?api=1&amp;destination=45.72958%2C9.75798" data-dest="45.72958,9.75798" target="_blank" rel="noopener nofollow">Portami lì ↗</a>
       </div>
       
+      <p class="segnala"><a href="mailto:beninialessandro8@gmail.com?subject=Errore%20su%3A%20Viaggio%20in%20Russia%20attraverso%20musiche%20di%20Ciaikovski%20e%20Prokofi%20%282026-12-16%29&amp;body=Pagina%3A%20https%3A//eventibergamo.it/evento/2026-12-16-viaggio-in-russia-attraverso-musiche-di-ciaikovski-e-prokofi/%0A%0ACosa%20non%20va%20%28orario%2C%20luogo%2C%20prezzo%2C%20annullato%E2%80%A6%29%3A%0A">Qualcosa non torna? Segnala un errore</a></p>
     </article>
     
+    <section class="giorno serata"><h2>Componi la serata</h2><p class="spec-nota">Lo stesso giorno, entro 10 km in linea d'aria.</p><h3>Dopo: musica e serate</h3><ul class="lista"><li><div class="ora">21:00</div><div class="corpo"><div class="nome"><i>🎭</i><a class="vai" href="/evento/2026-12-16-simonetta-musitano/">Simonetta Musitano</a></div><div class="dove"><span class="km">a 6,1 km</span> Daste, Bergamo</div></div><div class="prezzo nd">n.d.</div></li><li><div class="ora">20:00</div><div class="corpo"><div class="nome"><i>💃</i><a class="vai" href="/evento/2026-12-16-serata-tango/">Serata tango</a></div><div class="dove"><span class="km">a 7,8 km</span> NXT Bergamo, Bergamo</div></div><div class="prezzo">gratis</div></li><li><div class="ora">20:30</div><div class="corpo"><div class="nome"><i>🎭</i><a class="vai" href="/evento/2026-12-16-rosencratz-e-guildenstern-sono-morti/">Rosencratz e Guildenstern sono morti</a></div><div class="dove"><span class="km">a 7,8 km</span> Teatro Donizetti, Bergamo</div></div><div class="prezzo pay">45€</div></li></ul></section>
     <section class="giorno"><h2>Anche mercoledì 16 dicembre</h2><ul class="lista"><li><div class="ora">16:30</div>
         <div class="corpo"><div class="nome"><i>✨</i><a class="vai" href="/evento/2026-12-16-storie-dinverno-letture-di-natale-in-biblioteca/">Storie d’Inverno – Letture di Natale in Biblioteca</a></div>
         <div class="dove">Biblioteca Comunale, Sarnico</div></div>
@@ -75,6 +90,7 @@
     <p class="minuto">Dove c'è scritto <strong>n.d.</strong> il prezzo non è pubblicato dalle fonti: chiedi all'ingresso.
       Gli orari possono cambiare — verifica sempre sul canale dell'organizzatore.<br>
       <a href="/">Tutti gli eventi</a> · <a href="/oggi/">Oggi</a> · <a href="/weekend/">Weekend</a> · <a href="/cinema/">Cinema</a> · <a href="/archivio/">Archivio</a> · <a href="/privacy/">Privacy e cookie</a></p>
+    <p class="minuto aspetto">Aspetto: <button type="button" class="link" data-aspetto="g" aria-pressed="false">Testo più grande</button> · <button type="button" class="link" data-aspetto="c" aria-pressed="false">Alto contrasto</button></p>
   </footer>
   </main>
 <script type="application/ld+json">{"@type":"Event","name":"Viaggio in Russia attraverso musiche di Ciaikovski e Prokofi","startDate":"2026-12-16T15:00:00+01:00","eventStatus":"https://schema.org/EventScheduled","eventAttendanceMode":"https://schema.org/OfflineEventAttendanceMode","location":{"@type":"Place","name":"Auditorium Parrocchiale San Giovanni XXIII","address":{"@type":"PostalAddress","addressRegion":"BG","addressCountry":"IT","addressLocality":"Nembro"}},"url":"https://eventibergamo.it/evento/2026-12-16-viaggio-in-russia-attraverso-musiche-di-ciaikovski-e-prokofi/","@context":"https://schema.org","description":"Altro: Viaggio in Russia attraverso musiche di Ciaikovski e Prokofi. Mercoledì 16 dicembre alle 15:00 · Auditorium Parrocchiale San Giovanni XXIII, Nembro · Prezzo n.d..","image":["https://eventibergamo.it/media/og/evento/2026-12-16-viaggio-in-russia-attraverso-musiche-di-ciaikovski-e-prokofi.png?v=6e91c05f06"]}</script>
@@ -88,7 +104,7 @@ if(v)v.hidden=false;
 if(o===q){var h=document.querySelector(".giorno.corrente");if(h)h.classList.add("oggi");}
 })();
 </script>
-<script src="/evento.js?v=bc11105ccc"></script>
+<script src="/evento.js?v=d1943e3950"></script>
 <script>(function(){var r=new URLSearchParams(location.search).get("ref");if(r&&/^[a-z0-9-]{1,30}$/i.test(r))window.goatcounter={referrer:r};})();</script><script data-goatcounter="https://eventibergamo.goatcounter.com/count" async src="/conta.js"></script>
 </body>
 </html>

@@ -1,0 +1,94 @@
+<!doctype html>
+<html lang="it">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Widget eventi per locali: le tue serate sul tuo sito | Eventibergamo</title>
+<meta name="description" content="Un blocchetto gratuito da incollare sul sito del tuo locale: mostra le prossime serate, aggiornate ogni giorno, senza cookie.">
+<link rel="canonical" href="https://eventibergamo.it/per-i-locali/">
+
+<meta property="og:type" content="website">
+<meta property="og:site_name" content="Eventibergamo">
+<meta property="og:locale" content="it_IT">
+<meta property="og:title" content="Widget eventi per locali: le tue serate sul tuo sito | Eventibergamo">
+<meta property="og:description" content="Un blocchetto gratuito da incollare sul sito del tuo locale: mostra le prossime serate, aggiornate ogni giorno, senza cookie.">
+<meta property="og:url" content="https://eventibergamo.it/per-i-locali/">
+
+<meta name="twitter:card" content="summary">
+<meta name="geo.region" content="IT-BG">
+<meta name="geo.placename" content="Bergamo">
+<link rel="icon" href="/favicon.ico" sizes="32x32">
+<link rel="icon" href="/favicon.svg" type="image/svg+xml">
+<link rel="apple-touch-icon" href="/apple-touch-icon.png">
+<link rel="manifest" href="/site.webmanifest">
+<meta name="color-scheme" content="dark light">
+<meta name="theme-color" content="#1F1D1B" media="(prefers-color-scheme: dark)">
+<meta name="theme-color" content="#EFE6D6" media="(prefers-color-scheme: light)">
+<link rel="preload" href="/font/archivo-latin-400-normal.woff2" as="font" type="font/woff2" crossorigin>
+<link rel="stylesheet" href="/stile.css?v=bb45da4b40">
+<script>/* Aspetto: testo più grande e alto contrasto, scelti dal piede (localStorage eb_aspetto, vedi /privacy/) */
+(function(){var h=document.documentElement,K="eb_aspetto",C={g:"testo-grande",c:"contrasto"};h.classList.add("js");
+function leggi(){try{return JSON.parse(localStorage.getItem(K)||"{}")}catch(e){return {}}}
+var a=leggi();for(var k in C)if(a[k])h.classList.add(C[k]);
+function segna(){document.querySelectorAll("[data-aspetto]").forEach(function(b){b.setAttribute("aria-pressed",h.classList.contains(C[b.dataset.aspetto]))})}
+document.addEventListener("DOMContentLoaded",segna);window.ebSegnaAspetto=segna;
+document.addEventListener("click",function(e){var b=e.target.closest&&e.target.closest("[data-aspetto]");if(!b)return;
+var k=b.dataset.aspetto,on=!h.classList.contains(C[k]);h.classList.toggle(C[k],on);var a=leggi();if(on)a[k]=1;else delete a[k];
+try{if(Object.keys(a).length)localStorage.setItem(K,JSON.stringify(a));else localStorage.removeItem(K)}catch(x){}segna();});})();</script>
+<link rel="alternate" hreflang="it" href="https://eventibergamo.it/per-i-locali/">
+<link rel="alternate" hreflang="en" href="https://eventibergamo.it/en/per-i-locali/">
+<link rel="alternate" hreflang="x-default" href="https://eventibergamo.it/per-i-locali/">
+</head>
+<body>
+  <main class="guscio testo-lungo" id="app">
+    <header>
+      <div class="marchio"><a href="/"><span class="punto"></span><b>Eventibergamo</b></a><nav class="lingua" aria-label="Lingua / Language"><a class="lingua-alt sel" href="/per-i-locali/" hreflang="it" lang="it" aria-current="true">IT</a><a class="lingua-alt" href="/en/per-i-locali/" hreflang="en" lang="en">EN</a></nav></div>
+      <div class="occhiello"><span>Per locali e organizzatori</span></div>
+      <h1>I tuoi eventi<em>sul tuo sito</em></h1>
+      <p class="sommario">Hai un locale con una pagina su Eventibergamo? Incolla questo blocchetto nel tuo sito e
+        mostrerà da solo le tue prossime serate, aggiornate ogni giorno. Gratis, senza account, senza cookie e senza
+        pubblicità: dentro non c'è nessun contatore.</p>
+    </header>
+    <section class="widget-fai">
+      <label for="w-locale"><b>Il tuo locale</b></label>
+      <select id="w-locale"><option value="accademia-carrara-bergamo">Accademia Carrara, Bergamo</option><option value="agriturismo-sadira-calusco-d-adda">Agriturismo Sadira, Calusco d'Adda</option><option value="amadeus-dancing-urgnano">Amadeus Dancing, Urgnano</option><option value="anteo-spaziocinema-treviglio">Anteo spazioCinema, Treviglio</option><option value="arya-lounge-romano-di-lombardia">Arya Lounge, Romano di Lombardia</option><option value="auditorium-cult-bergamo">Auditorium CULT!, Bergamo</option><option value="bar-evergreen-zandobbio">Bar Evergreen, Zandobbio</option><option value="bar-san-marco-sarnico">Bar San Marco, Sarnico</option><option value="batik-orio-al-serio">Batik, Orio al Serio</option><option value="be-up-albino">Be Up, Albino</option><option value="biblioteca-bambini-e-ragazzi-treviglio">Biblioteca bambini e ragazzi, Treviglio</option><option value="biblioteca-di-seriate-seriate">Biblioteca di Seriate, Seriate</option><option value="biblioteca-tiraboschi-bergamo">Biblioteca Tiraboschi, Bergamo</option><option value="bobadilla-dalmine">Bobadilla, Dalmine</option><option value="bolgia-osio-sopra">Bolgia, Osio Sopra</option><option value="cafeteria-treviolo">Cafeteria, Treviolo</option><option value="capogiro-joy-club-curno">CaPoGiRo Joy Club, Curno</option><option value="cascina-del-sole-carobbio-degli-angeli">Cascina del Sole, Carobbio degli Angeli</option><option value="charleston-treviglio">Charleston, Treviglio</option><option value="choruslife-arena-bergamo">ChorusLife Arena, Bergamo</option><option value="cinema-garden-clusone">Cinema Garden, Clusone</option><option value="cinema-teatro-loverini-gandino">Cinema Teatro Loverini, Gandino</option><option value="circolo-al-bafo-seriate">Circolo Al Bafo, Seriate</option><option value="circolo-arci-maite-bergamo">Circolo Arci Maite, Bergamo</option><option value="crazy-padel-treviolo">Crazy Padel, Treviolo</option><option value="cult-auditorium-bergamo">CULT! Auditorium, Bergamo</option><option value="cult-sala-dell-orologio-bergamo">CULT! Sala dell'Orologio, Bergamo</option><option value="daste-bergamo">Daste, Bergamo</option><option value="decibel-club-chignolo-d-isola">Decibel Club, Chignolo d'Isola</option><option value="dieci10-bergamo">Dieci10, Bergamo</option><option value="divina-grassobbio">Divina, Grassobbio</option><option value="dream-cafe-seriate">Dream Cafe, Seriate</option><option value="druso-ranica">Druso, Ranica</option><option value="eleven-11-bonate-sotto">Eleven 11, Bonate Sotto</option><option value="garota-de-ipanema-curno">Garota de Ipanema, Curno</option><option value="gres-art-671-bergamo">Gres art 671, Bergamo</option><option value="hype-club-cortenuova">Hype Club, Cortenuova</option><option value="il-pirata-lurano">Il Pirata, Lurano</option><option value="in-croissanteria-lab-carobbio-degli-angeli">In Croissanteria Lab, Carobbio degli Angeli</option><option value="ink-club-bergamo">Ink Club, Bergamo</option><option value="into-the-woods-torre-boldone">Into the Woods, Torre Boldone</option><option value="jam-live-studio-nembro">Jam Live Studio, Nembro</option><option value="karma-lounge-treviolo">Karma Lounge, Treviolo</option><option value="keller-factory-curno">Keller Factory, Curno</option><option value="kraken-factory-alzano-lombardo">Kraken Factory, Alzano Lombardo</option><option value="le-pupe-bistro-ambivere">Le Pupe Bistrò, Ambivere</option><option value="like-it-cenate-sotto">Like It, Cenate Sotto</option><option value="lo-schermo-bianco-bergamo">Lo Schermo Bianco, Bergamo</option><option value="lungolago-sarnico-sarnico">Lungolago Sarnico, Sarnico</option><option value="majorelle-lounge-bergamo">Majorelle Lounge, Bergamo</option><option value="mint-lounge-chiuduno">Mint Lounge, Chiuduno</option><option value="movida-the-club-chiuduno">Movida The Club, Chiuduno</option><option value="museo-diocesano-adriano-bernareggi-bergamo">Museo Diocesano Adriano Bernareggi, Bergamo</option><option value="nikita-grumello-del-monte">Nikita, Grumello del Monte</option><option value="ninfea-social-club-sorisole">Ninfea Social Club, Sorisole</option><option value="nxt-station-bergamo">NXT Station, Bergamo</option><option value="oasi-fiorita-villongo">Oasi Fiorita, Villongo</option><option value="officina-del-luppolo-dalmine">Officina del Luppolo, Dalmine</option><option value="officina-panarari-treviglio">Officina Panarari, Treviglio</option><option value="palascienza-bergamo">PalaScienza, Bergamo</option><option value="palazzo-moroni-bergamo">Palazzo Moroni, Bergamo</option><option value="parco-astronomico-la-torre-del-sole-brembate-di-sopra">Parco Astronomico La Torre del Sole, Brembate di Sopra</option><option value="piazza-dellorologio-clusone">Piazza dell’Orologio, Clusone</option><option value="piazzale-degli-alpini-bergamo">Piazzale degli Alpini, Bergamo</option><option value="pinacoteca-gianni-bellini-sarnico">Pinacoteca Gianni Bellini, Sarnico</option><option value="queen-club-seriate">Queen Club, Seriate</option><option value="revel-treviglio">Revel, Treviglio</option><option value="ritrovo-brasil-ponte-san-pietro">Ritrovo Brasil, Ponte San Pietro</option><option value="sabbie-mobili-chignolo-d-isola">Sabbie Mobili, Chignolo d'Isola</option><option value="setai-club-orio-al-serio">Setai Club, Orio al Serio</option><option value="teatro-degli-storti-alzano-lombardo">Teatro degli Storti, Alzano Lombardo</option><option value="teatro-di-loreto-bergamo">Teatro di Loreto, Bergamo</option><option value="teatro-donizetti-bergamo">Teatro Donizetti, Bergamo</option><option value="teatro-filodrammatici-treviglio">Teatro Filodrammatici, Treviglio</option><option value="thanka-seriate">Thanka, Seriate</option><option value="tnt-teatro-nuovo-treviglio">TNT Teatro Nuovo, Treviglio</option><option value="torcio-s-villa-di-serio">Torcio's, Villa di Serio</option><option value="totem-brewing-scanzorosciate">Totem Brewing, Scanzorosciate</option><option value="via-don-luigi-sturzo-cenate-sotto">Via Don Luigi Sturzo, Cenate Sotto</option><option value="viale-papa-giovanni-xxiii-bergamo">Viale Papa Giovanni XXIII, Bergamo</option><option value="vibe-club-treviolo">Vibe Club, Treviolo</option><option value="zero-club-bergamo">Zero Club, Bergamo</option></select>
+      <label for="w-tema"><b>Colori</b></label>
+      <select id="w-tema"><option value="">Come il dispositivo di chi guarda</option><option value="chiaro">Sempre chiaro</option><option value="scuro">Sempre scuro</option></select>
+      <label for="w-codice"><b>Il codice da incollare</b></label>
+      <textarea id="w-codice" rows="4" readonly></textarea>
+      <p><button type="button" class="bott pieno" id="w-copia">Copia il codice</button></p>
+      <h2>Anteprima</h2>
+      <iframe id="w-anteprima" title="Anteprima del widget" width="100%" height="420" style="border:0;max-width:480px;background:var(--carta);border-radius:14px"></iframe>
+    </section>
+    <section>
+      <h2>Il tuo locale non c'è?</h2>
+      <p>Una pagina ce l'hanno i locali con almeno 8 eventi pubblicati. Se le tue serate mancano o hanno un
+        errore, scrivici: le aggiungiamo dalle tue fonti (sito, Instagram).</p>
+      <h2>Privacy</h2>
+      <p>Il blocchetto è una pagina di eventibergamo.it dentro il tuo sito: non scrive cookie e non conta le visite.
+        Come ogni pagina, la serve GitHub Pages, che vede l'indirizzo IP di chi la carica (vedi la nostra
+        <a href="/privacy/">informativa</a>). Se il tuo sito chiede il consenso per i contenuti di terzi, trattalo
+        come un contenuto incorporato.</p>
+    </section>
+    <footer class="piede">
+    <div class="occhiello"><span>Scrivici</span></div>
+    <div class="contatti"><a href="https://instagram.com/eventibergamo" rel="noopener">@eventibergamo</a></div>
+    <p class="minuto">
+      Dove c'è scritto <strong>n.d.</strong> il prezzo non è pubblicato dalle fonti: chiedi all'ingresso.
+      Gli orari possono cambiare — verifica sempre sul canale dell'organizzatore.</p>
+    <p class="minuto"><a href="/">Home</a> · <a href="/cinema/">Cinema</a> · <a href="/archivio/">Archivio</a> · <a href="/privacy/">Privacy e cookie</a></p>
+    <p class="minuto piede-link"><a href="/stasera/">Stasera</a> · <a href="/gratis/">Gratis</a> · <a href="/concerti/">Concerti</a> · <a href="/bambini/">Con i bambini</a> · <a href="/aperitivi/">Aperitivi</a> · <a href="/serate-fisse/">Serate fisse</a> · <a href="/locandine/">Locandine</a> · <a href="/artisti/">Dj e artisti</a> · <a href="/calendari/">Calendari</a> · <a href="/numeri/">Bergamo in numeri</a> · <a href="/per-i-locali/">Per i locali</a></p>
+    <p class="minuto aspetto">Aspetto: <button type="button" class="link" data-aspetto="g" aria-pressed="false">Testo più grande</button> · <button type="button" class="link" data-aspetto="c" aria-pressed="false">Alto contrasto</button></p>
+  </footer>
+  </main>
+
+<script>(function(){var sel=document.getElementById("w-locale"),tema=document.getElementById("w-tema"),
+cod=document.getElementById("w-codice"),anteprima=document.getElementById("w-anteprima");
+function aggiorna(){var src="https://eventibergamo.it/widget/"+sel.value+"/"+(tema.value?"?tema="+tema.value:"");
+cod.value='<iframe src="'+src+'" title="Prossimi eventi" width="100%" height="420" style="border:0;max-width:480px" loading="lazy"></iframe>';
+anteprima.src="/widget/"+sel.value+"/"+(tema.value?"?tema="+tema.value:"");}
+sel.addEventListener("change",aggiorna);tema.addEventListener("change",aggiorna);aggiorna();
+document.getElementById("w-copia").addEventListener("click",function(){cod.select();navigator.clipboard&&navigator.clipboard.writeText(cod.value);this.textContent="Copiato";});})();</script>
+<script>(function(){var r=new URLSearchParams(location.search).get("ref");if(r&&/^[a-z0-9-]{1,30}$/i.test(r))window.goatcounter={referrer:r};})();</script><script data-goatcounter="https://eventibergamo.goatcounter.com/count" async src="/conta.js"></script>
+</body>
+</html>

@@ -4,14 +4,14 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <title>Privacy e cookie | Eventibergamo</title>
-<meta name="description" content="Cosa fa Eventibergamo con i tuoi dati: un contatore di visite senza cookie, nessun tracciamento, due cookie tecnici facoltativi.">
+<meta name="description" content="Cosa fa Eventibergamo con i tuoi dati: un contatore di visite senza cookie, nessun tracciamento, due cookie tecnici facoltativi, preferenze che restano sul tuo dispositivo.">
 <link rel="canonical" href="https://eventibergamo.it/privacy/">
 
 <meta property="og:type" content="website">
 <meta property="og:site_name" content="Eventibergamo">
 <meta property="og:locale" content="it_IT">
 <meta property="og:title" content="Privacy e cookie | Eventibergamo">
-<meta property="og:description" content="Cosa fa Eventibergamo con i tuoi dati: un contatore di visite senza cookie, nessun tracciamento, due cookie tecnici facoltativi.">
+<meta property="og:description" content="Cosa fa Eventibergamo con i tuoi dati: un contatore di visite senza cookie, nessun tracciamento, due cookie tecnici facoltativi, preferenze che restano sul tuo dispositivo.">
 <meta property="og:url" content="https://eventibergamo.it/privacy/">
 
 <meta name="twitter:card" content="summary">
@@ -25,12 +25,24 @@
 <meta name="theme-color" content="#1F1D1B" media="(prefers-color-scheme: dark)">
 <meta name="theme-color" content="#EFE6D6" media="(prefers-color-scheme: light)">
 <link rel="preload" href="/font/archivo-latin-400-normal.woff2" as="font" type="font/woff2" crossorigin>
-<link rel="stylesheet" href="/stile.css?v=f7afceaa23">
+<link rel="stylesheet" href="/stile.css?v=bb45da4b40">
+<script>/* Aspetto: testo più grande e alto contrasto, scelti dal piede (localStorage eb_aspetto, vedi /privacy/) */
+(function(){var h=document.documentElement,K="eb_aspetto",C={g:"testo-grande",c:"contrasto"};h.classList.add("js");
+function leggi(){try{return JSON.parse(localStorage.getItem(K)||"{}")}catch(e){return {}}}
+var a=leggi();for(var k in C)if(a[k])h.classList.add(C[k]);
+function segna(){document.querySelectorAll("[data-aspetto]").forEach(function(b){b.setAttribute("aria-pressed",h.classList.contains(C[b.dataset.aspetto]))})}
+document.addEventListener("DOMContentLoaded",segna);window.ebSegnaAspetto=segna;
+document.addEventListener("click",function(e){var b=e.target.closest&&e.target.closest("[data-aspetto]");if(!b)return;
+var k=b.dataset.aspetto,on=!h.classList.contains(C[k]);h.classList.toggle(C[k],on);var a=leggi();if(on)a[k]=1;else delete a[k];
+try{if(Object.keys(a).length)localStorage.setItem(K,JSON.stringify(a));else localStorage.removeItem(K)}catch(x){}segna();});})();</script>
+<link rel="alternate" hreflang="it" href="https://eventibergamo.it/privacy/">
+<link rel="alternate" hreflang="en" href="https://eventibergamo.it/en/privacy/">
+<link rel="alternate" hreflang="x-default" href="https://eventibergamo.it/privacy/">
 </head>
 <body>
   <main class="guscio testo-lungo">
     <header>
-      <div class="marchio"><a href="/"><span class="punto"></span><b>Eventibergamo</b></a></div>
+      <div class="marchio"><a href="/"><span class="punto"></span><b>Eventibergamo</b></a><nav class="lingua" aria-label="Lingua / Language"><a class="lingua-alt sel" href="/privacy/" hreflang="it" lang="it" aria-current="true">IT</a><a class="lingua-alt" href="/en/privacy/" hreflang="en" lang="en">EN</a></nav></div>
       <div class="occhiello"><span>Privacy e cookie</span></div>
       <h1>I tuoi dati<em>restano tuoi</em></h1>
       <p class="sommario">In breve: niente account, niente pubblicità, niente tracciamento. Un contatore
@@ -106,8 +118,16 @@
         (<strong>eb_salvati</strong>: data e nome di ogni evento; comune e ora se due si chiamano uguale) resta nella memoria del browser
         (localStorage), sul tuo dispositivo. Non ci arriva: non lo vediamo e non lo raccogliamo. Gli
         eventi passati si tolgono da soli; si svuota togliendo le stelle o con il pulsante qui sotto.</p>
+      <p>Altre due cose restano nella memoria del browser solo se le scegli tu:</p>
+      <ul class="elenco-privacy">
+        <li><strong>eb_visita</strong> (e, finché la scheda è aperta, <strong>eb_ultima</strong> in sessionStorage): l'ora della tua ultima
+          visita, se tocchi «✦ Novità». Serve a segnare con «nuovo» gli eventi aggiunti dopo. È solo una data e un'ora, senza
+          niente che ti identifichi, e resta sul tuo dispositivo; «Spegni le novità» in fondo alla home la cancella.</li>
+        <li><strong>eb_aspetto</strong>: «Testo più grande» e «Alto contrasto», se li accendi dal piede della pagina.</li>
+      </ul>
       <p>«Calendario» crea il file dell'evento nel tuo browser e «Condividi» usa la condivisione del tuo
-        telefono: in nessuno dei due casi passa qualcosa da noi. Chi apre un link condiviso arriva con
+        telefono: in nessuno dei due casi passa qualcosa da noi. Lo stesso per «Crea l'immagine» dei salvati e per
+        «Scorri»: l'immagine la disegna il tuo browser e finisce dove decidi tu. Chi apre un link condiviso arriva con
         <code>?ref=condividi</code>, che il contatore delle visite conta come provenienza, senza sapere chi
         l'ha mandato.</p>
       <p>«Vicino a me» chiede la tua posizione al browser, e solo quando lo tocchi (il telefono ti
@@ -115,6 +135,21 @@
         salviamo, non ci arriva e sparisce quando chiudi la pagina.</p>
       <p>Puoi cancellarli dalle impostazioni del browser, dal pannello del profilo o da qui:</p>
       <p><button type="button" class="bott pieno" id="cancella-cookie" hidden>Cancella preferenze e copia del sito</button></p>
+    </section>
+
+    <section>
+      <h2>Calendari, widget, meteo, mappe</h2>
+      <p>I <strong>calendari da abbonare</strong> (<a href="/calendari/">/calendari/</a>) sono file pubblici, uguali per tutti:
+        se ne aggiungi uno, è l'app del tuo calendario (o il server di Google, se usi Google Calendar) a riscaricarlo ogni
+        tanto da qui. Non sappiamo chi li usa.</p>
+      <p>Il <strong>widget per i locali</strong> (<a href="/per-i-locali/">/per-i-locali/</a>) è una pagina di questo sito che un
+        locale può mostrare dentro il suo: non scrive cookie e non ha il contatore delle visite.</p>
+      <p>Le <strong>previsioni del tempo</strong> le scarica il computer che aggiorna il sito, da Open-Meteo, per Bergamo città:
+        il tuo browser non contatta nessun servizio meteo.</p>
+      <p><strong>«Portami lì»</strong>, nella pagina di un evento, apre il percorso in Google Maps (su iPhone in Apple Mappe).
+        È un link normale: finché non lo tocchi non parte niente; da quel momento valgono le regole di Google o di Apple,
+        che ricevono la destinazione. <strong>«Segnala un errore»</strong> apre la tua app di posta con un messaggio già
+        scritto: lo mandi tu, se vuoi, e lo usiamo solo per correggere l'evento.</p>
     </section>
 
     <section>
@@ -149,16 +184,17 @@
         trattamento (artt. 15–21 GDPR), scrivendo a <a href="mailto:beninialessandro8@gmail.com">beninialessandro8@gmail.com</a>. Se pensi che i tuoi dati siano trattati in modo
         scorretto puoi presentare reclamo al
         <a href="https://www.garanteprivacy.it" rel="noopener">Garante per la protezione dei dati personali</a>.</p>
-      <p class="minuto">Ultimo aggiornamento di questa pagina: lunedì 7 dicembre 2026.</p>
+      <p class="minuto">Ultimo aggiornamento di questa pagina: giovedì 10 dicembre 2026.</p>
     </section>
     <footer class="piede">
     <div class="occhiello"><span>Scrivici</span></div>
     <div class="contatti"><a href="https://instagram.com/eventibergamo" rel="noopener">@eventibergamo</a></div>
-    <div class="trame"><a href="/oggi/">Oggi</a><a href="/weekend/">Weekend</a><a href="/santa-lucia-bergamo/">Santa Lucia</a><a href="/mercatini-di-natale-bergamo/">Mercatini di Natale</a><a href="/capodanno-bergamo/">Capodanno</a><a href="/2026/12/">Dicembre 2026</a><a href="/cinema/">Cinema</a><a href="/discoteche/">Discoteche</a><a href="/zona/centro/">Centro</a><a href="/zona/valli/">Valli</a><a href="/zona/bassa/">Bassa</a><a href="/zona/isola/">Isola</a><a href="/categoria/dj/">Dj set / party</a><a href="/categoria/live/">Concerti e live</a><a href="/categoria/incontro/">Incontri e libri</a><a href="/categoria/sagra/">Sagre e feste</a><a href="/categoria/altro/">Altro</a><a href="/categoria/teatro/">Teatro e spettacoli</a><a href="/categoria/mercatino/">Mercatini</a><a href="/categoria/cinema/">Cinema e proiezioni</a><a href="/categoria/visita/">Visite guidate</a><a href="/categoria/famiglia/">Con i bambini</a><a href="/categoria/aperitivo/">Aperitivi e serate</a><a href="/categoria/cena/">Cene e degustazioni</a><a href="/categoria/danza/">Danza</a><a href="/categoria/laboratorio/">Laboratori</a><a href="/categoria/sport/">Sport e outdoor</a><a href="/categoria/mostra/">Mostre e arte</a><a href="/categoria/torneo/">Giochi e tornei</a><a href="/archivio/">Archivio</a></div>
     <p class="minuto">
       Dove c'è scritto <strong>n.d.</strong> il prezzo non è pubblicato dalle fonti: chiedi all'ingresso.
-      Gli orari possono cambiare — verifica sempre sul canale dell'organizzatore.<br>
-      <a href="/">Home</a> · <a href="/archivio/">Archivio</a> · <a href="/privacy/">Privacy e cookie</a> · Bergamo, città e provincia.</p>
+      Gli orari possono cambiare — verifica sempre sul canale dell'organizzatore.</p>
+    <p class="minuto"><a href="/">Home</a> · <a href="/cinema/">Cinema</a> · <a href="/archivio/">Archivio</a> · <a href="/privacy/">Privacy e cookie</a></p>
+    <p class="minuto piede-link"><a href="/stasera/">Stasera</a> · <a href="/gratis/">Gratis</a> · <a href="/concerti/">Concerti</a> · <a href="/bambini/">Con i bambini</a> · <a href="/aperitivi/">Aperitivi</a> · <a href="/serate-fisse/">Serate fisse</a> · <a href="/locandine/">Locandine</a> · <a href="/artisti/">Dj e artisti</a> · <a href="/calendari/">Calendari</a> · <a href="/numeri/">Bergamo in numeri</a> · <a href="/per-i-locali/">Per i locali</a></p>
+    <p class="minuto aspetto">Aspetto: <button type="button" class="link" data-aspetto="g" aria-pressed="false">Testo più grande</button> · <button type="button" class="link" data-aspetto="c" aria-pressed="false">Alto contrasto</button></p>
   </footer>
   </main>
 
@@ -168,7 +204,8 @@ var b=document.getElementById("cancella-cookie");if(!b)return;
 b.hidden=false;
 b.addEventListener("click",function(){
   ["eb_profilo","eb_tour"].forEach(function(n){document.cookie=n+"=; Max-Age=0; Path=/; SameSite=Lax";});
-  try{localStorage.removeItem("eb_salvati");}catch(e){}
+  try{["eb_salvati","eb_visita","eb_aspetto"].forEach(function(k){localStorage.removeItem(k);});sessionStorage.removeItem("eb_ultima");}catch(e){}
+  document.documentElement.classList.remove("testo-grande","contrasto");
   if(window.caches)caches.keys().then(function(k){k.forEach(function(n){caches.delete(n);});});
   if(navigator.serviceWorker)navigator.serviceWorker.getRegistrations().then(function(r){r.forEach(function(x){x.unregister();});});
   b.textContent="Fatto: preferenze e copia cancellate";b.disabled=true;

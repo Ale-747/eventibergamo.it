@@ -25,17 +25,30 @@
 <meta name="theme-color" content="#1F1D1B" media="(prefers-color-scheme: dark)">
 <meta name="theme-color" content="#EFE6D6" media="(prefers-color-scheme: light)">
 <link rel="preload" href="/font/archivo-latin-400-normal.woff2" as="font" type="font/woff2" crossorigin>
-<link rel="stylesheet" href="/stile.css?v=f7afceaa23">
+<link rel="stylesheet" href="/stile.css?v=bb45da4b40">
+<script>/* Aspetto: testo più grande e alto contrasto, scelti dal piede (localStorage eb_aspetto, vedi /privacy/) */
+(function(){var h=document.documentElement,K="eb_aspetto",C={g:"testo-grande",c:"contrasto"};h.classList.add("js");
+function leggi(){try{return JSON.parse(localStorage.getItem(K)||"{}")}catch(e){return {}}}
+var a=leggi();for(var k in C)if(a[k])h.classList.add(C[k]);
+function segna(){document.querySelectorAll("[data-aspetto]").forEach(function(b){b.setAttribute("aria-pressed",h.classList.contains(C[b.dataset.aspetto]))})}
+document.addEventListener("DOMContentLoaded",segna);window.ebSegnaAspetto=segna;
+document.addEventListener("click",function(e){var b=e.target.closest&&e.target.closest("[data-aspetto]");if(!b)return;
+var k=b.dataset.aspetto,on=!h.classList.contains(C[k]);h.classList.toggle(C[k],on);var a=leggi();if(on)a[k]=1;else delete a[k];
+try{if(Object.keys(a).length)localStorage.setItem(K,JSON.stringify(a));else localStorage.removeItem(K)}catch(x){}segna();});})();</script>
+<link rel="alternate" hreflang="it" href="https://eventibergamo.it/2026/11/05-giovedi/">
+<link rel="alternate" hreflang="en" href="https://eventibergamo.it/en/2026/11/05-giovedi/">
+<link rel="alternate" hreflang="x-default" href="https://eventibergamo.it/2026/11/05-giovedi/">
 </head>
 <body>
   <main class="guscio" id="app" data-giorno="2026-11-05">
     <header>
-      <div class="marchio"><a href="/"><span class="punto"></span><b>Eventibergamo</b></a></div>
+      <div class="marchio"><a href="/"><span class="punto"></span><b>Eventibergamo</b></a><nav class="lingua" aria-label="Lingua / Language"><a class="lingua-alt sel" href="/2026/11/05-giovedi/" hreflang="it" lang="it" aria-current="true">IT</a><a class="lingua-alt" href="/en/2026/11/05-giovedi/" hreflang="en" lang="en">EN</a></nav></div>
       <nav class="tabs" aria-label="Giorni vicini"><a class="tab" href="/2026/11/04-mercoledi/">← mercoledì 4 novembre 2026</a><a class="tab" href="/2026/11/">novembre 2026</a><a class="tab" href="/2026/11/06-venerdi/">venerdì 6 novembre 2026 →</a></nav>
       
       <div class="occhiello"><span>Eventi a Bergamo</span></div>
       <h1>Giovedì 5<em>novembre 2026</em></h1>
       <div class="pillola">18 eventi e 11 film al cinema</div>
+      
       <p class="anticipo" id="passata" hidden>Questa giornata è passata: la trovi qui perché resti consultabile. <a href="/">Vai agli eventi di adesso</a>.</p>
       <p class="anticipo" id="e-oggi" hidden>È oggi.</p>
       <p class="sommario">Concerti, dj set, sagre, mostre e feste a Bergamo città e in provincia
@@ -47,7 +60,7 @@
         <div class="ora">09:30</div>
         <div class="corpo">
           <div class="nome"><i>🏛️</i><a class="vai" href="https://www.eventi.bergamo.it/evento/%f0%9f%93%b7-visita-guidata-casino-san-pellegrino-terme-69/" target="_blank" rel="noopener nofollow">Visita guidata al Casinò</a></div>
-          <div class="dove">Casinò Municipale, San Pellegrino Terme <span class="zona">Valli</span> <span class="verso">fonte ↗</span></div>
+          <div class="dove">Casinò Municipale, San Pellegrino Terme <span class="zona" data-z="Valli">Valli</span> <span class="verso">fonte ↗</span></div>
           <div class="kw"><span>liberty</span></div>
         </div>
         <div class="prezzo pay">7€</div>
@@ -55,7 +68,7 @@
         <div class="ora">17:30</div>
         <div class="corpo">
           <div class="nome"><i>📚</i><a class="vai" href="https://www.ecodibergamo.it/eventi/eppen/dettaglio/letteratura/bergamo/il-grande-inganno-il-gioco-dazzardo-spiegato-bene-di-marco-reho_306749/" target="_blank" rel="noopener nofollow">Il grande inganno, con Marco Reho</a></div>
-          <div class="dove"><a href="/locale/biblioteca-tiraboschi-bergamo/">Biblioteca Tiraboschi, Bergamo</a> <span class="zona">Centro</span> <span class="verso">fonte ↗</span></div>
+          <div class="dove"><a href="/locale/biblioteca-tiraboschi-bergamo/">Biblioteca Tiraboschi, Bergamo</a> <span class="zona" data-z="Centro">Centro</span> <span class="verso">fonte ↗</span></div>
           <div class="kw"><span>azzardo</span><span>libri</span></div>
         </div>
         <div class="prezzo">gratis</div>
@@ -63,7 +76,7 @@
         <div class="ora">17:30</div>
         <div class="corpo">
           <div class="nome"><i>📚</i><a class="vai" href="https://www.ecodibergamo.it/eventi/eppen/dettaglio/incontri/bergamo/io-leggo-dante-perche_306442/" target="_blank" rel="noopener nofollow">Io leggo Dante perché…</a></div>
-          <div class="dove">Centro Culturale delle Grazie, Bergamo <span class="zona">Centro</span> <span class="verso">fonte ↗</span></div>
+          <div class="dove">Centro Culturale delle Grazie, Bergamo <span class="zona" data-z="Centro">Centro</span> <span class="verso">fonte ↗</span></div>
           <div class="kw"><span>commedia</span></div>
         </div>
         <div class="prezzo">gratis</div>
@@ -71,7 +84,7 @@
         <div class="ora">18:00</div>
         <div class="corpo">
           <div class="nome"><i>📚</i><a class="vai" href="https://www.ecodibergamo.it/eventi/eppen/dettaglio/letteratura/orio-al-serio/fulvio-marino-presenta-il-suo-ultimo-libro-nel-forno-di-casa_307113/" target="_blank" rel="noopener nofollow">Fulvio Marino: Nel forno di casa</a></div>
-          <div class="dove">Oriocenter, Orio al Serio <span class="zona">Centro</span> <span class="verso">fonte ↗</span></div>
+          <div class="dove">Oriocenter, Orio al Serio <span class="zona" data-z="Centro">Centro</span> <span class="verso">fonte ↗</span></div>
           <div class="kw"><span>panificazione</span><span>firmacopie</span></div>
         </div>
         <div class="prezzo nd">n.d.</div>
@@ -79,7 +92,7 @@
         <div class="ora">18:00</div>
         <div class="corpo">
           <div class="nome"><i>🎲</i><a class="vai" href="https://www.ecodibergamo.it/eventi/eppen/dettaglio/incontri/treviglio/spazio-scacchi-al-museo-explorazione_306901/" target="_blank" rel="noopener nofollow">Spazio scacchi</a></div>
-          <div class="dove">Museo Explorazione, Treviglio <span class="zona">Bassa</span> <span class="verso">fonte ↗</span></div>
+          <div class="dove">Museo Explorazione, Treviglio <span class="zona" data-z="Bassa">Bassa</span> <span class="verso">fonte ↗</span></div>
           <div class="kw"><span>scacchi</span></div>
         </div>
         <div class="prezzo">gratis</div>
@@ -87,7 +100,7 @@
         <div class="ora">18:30</div>
         <div class="corpo">
           <div class="nome"><i>📚</i><a class="vai" href="https://moltefedi.it/evento/death-spritz/" target="_blank" rel="noopener nofollow">Death Spritz</a></div>
-          <div class="dove">Circolino di Città Alta, Bergamo <span class="zona">Centro</span> <span class="verso">fonte ↗</span></div>
+          <div class="dove">Circolino di Città Alta, Bergamo <span class="zona" data-z="Centro">Centro</span> <span class="verso">fonte ↗</span></div>
           <div class="kw"><span>fine vita</span><span>su prenotazione</span></div>
         </div>
         <div class="prezzo pay">15€</div>
@@ -95,7 +108,7 @@
         <div class="ora">19:00</div>
         <div class="corpo">
           <div class="nome"><i>🥾</i><a class="vai" href="https://www.instagram.com/p/De9MbuFoUZk/" target="_blank" rel="noopener nofollow">Social Run</a></div>
-          <div class="dove"><a href="/locale/ninfea-social-club-sorisole/">Ninfea Social Club, Sorisole</a> <span class="zona">Centro</span> <span class="verso">fonte ↗</span></div>
+          <div class="dove"><a href="/locale/ninfea-social-club-sorisole/">Ninfea Social Club, Sorisole</a> <span class="zona" data-z="Centro">Centro</span> <span class="verso">fonte ↗</span></div>
           <div class="kw"><span>corsa</span><span>5 o 10 km</span><span>con apericena</span></div>
         </div>
         <div class="prezzo pay">12€</div>
@@ -103,7 +116,7 @@
         <div class="ora">19:30</div>
         <div class="corpo">
           <div class="nome"><i>🎉</i><a class="vai" href="https://www.eventi.bergamo.it/evento/%f0%9f%a5%b3-sagra-canederli-stinco-piazzale-alpini-bergamo-citta-5/" target="_blank" rel="noopener nofollow">Sagra Canederli &amp; Stinco</a></div>
-          <div class="dove"><a href="/locale/nxt-station-bergamo/">NXT Station, Bergamo</a> <span class="zona">Centro</span> <span class="verso">fonte ↗</span></div>
+          <div class="dove"><a href="/locale/nxt-station-bergamo/">NXT Station, Bergamo</a> <span class="zona" data-z="Centro">Centro</span> <span class="verso">fonte ↗</span></div>
           <div class="kw"><span>piazzale alpini</span></div>
         </div>
         <div class="prezzo nd">n.d.</div>
@@ -111,7 +124,7 @@
         <div class="ora">20:00</div>
         <div class="corpo">
           <div class="nome"><i>🎬</i><a class="vai" href="https://www.ecodibergamo.it/eventi/eppen/dettaglio/cinema/treviglio/masterclass-la-nouvelle-vague-con-andrea-chimento_305532/" target="_blank" rel="noopener nofollow">La Nouvelle Vague</a></div>
-          <div class="dove"><a href="/locale/anteo-spaziocinema-treviglio/">Anteo spazioCinema, Treviglio</a> <span class="zona">Bassa</span> <span class="verso">fonte ↗</span></div>
+          <div class="dove"><a href="/locale/anteo-spaziocinema-treviglio/">Anteo spazioCinema, Treviglio</a> <span class="zona" data-z="Bassa">Bassa</span> <span class="verso">fonte ↗</span></div>
           <div class="kw"><span>masterclass</span><span>andrea chimento</span></div>
         </div>
         <div class="prezzo pay">9€</div>
@@ -119,7 +132,7 @@
         <div class="ora">20:30</div>
         <div class="corpo">
           <div class="nome"><i>🎸</i><a class="vai" href="https://www.ecodibergamo.it/eventi/eppen/dettaglio/musica/gandino/e-ho-ancora-la-forza-di-scegliere-parole_306997/" target="_blank" rel="noopener nofollow">E ho ancora la forza di scegliere parole</a></div>
-          <div class="dove">Biblioteca comunale, Gandino <span class="zona">Valli</span> <span class="verso">fonte ↗</span></div>
+          <div class="dove">Biblioteca comunale, Gandino <span class="zona" data-z="Valli">Valli</span> <span class="verso">fonte ↗</span></div>
           <div class="kw"><span>guccini</span></div>
         </div>
         <div class="prezzo">gratis</div>
@@ -127,7 +140,7 @@
         <div class="ora">20:30</div>
         <div class="corpo">
           <div class="nome"><i>🎬</i><a class="vai" href="https://www.ecodibergamo.it/eventi/eppen/dettaglio/cinema/bergamo/the-chosen_307128/" target="_blank" rel="noopener nofollow">The Chosen: anteprima sesta stagione</a></div>
-          <div class="dove">Sala di via Corridoni 97, Bergamo <span class="zona">Centro</span> <span class="verso">fonte ↗</span></div>
+          <div class="dove">Sala di via Corridoni 97, Bergamo <span class="zona" data-z="Centro">Centro</span> <span class="verso">fonte ↗</span></div>
           <div class="kw"><span>serie tv</span><span>ingresso libero</span></div>
         </div>
         <div class="prezzo">gratis</div>
@@ -135,7 +148,7 @@
         <div class="ora">20:45</div>
         <div class="corpo">
           <div class="nome"><i>📚</i><a class="vai" href="https://www.ecodibergamo.it/eventi/eppen/dettaglio/incontri/sarnico/lezioni-di-storia-dellarte-con-il-prof-fusari_301857/" target="_blank" rel="noopener nofollow">Lezioni di storia dell'arte con Fusari</a></div>
-          <div class="dove"><a href="/locale/pinacoteca-gianni-bellini-sarnico/">Pinacoteca Gianni Bellini, Sarnico</a> <span class="zona">Valli</span> <span class="verso">fonte ↗</span></div>
+          <div class="dove"><a href="/locale/pinacoteca-gianni-bellini-sarnico/">Pinacoteca Gianni Bellini, Sarnico</a> <span class="zona" data-z="Valli">Valli</span> <span class="verso">fonte ↗</span></div>
           <div class="kw"><span>arte</span></div>
         </div>
         <div class="prezzo">gratis</div>
@@ -143,7 +156,7 @@
         <div class="ora">20:45</div>
         <div class="corpo">
           <div class="nome"><i>📚</i><a class="vai" href="https://moltefedi.it/evento/nostra-solitudine/" target="_blank" rel="noopener nofollow">Nostra solitudine, con Daria Bignardi</a></div>
-          <div class="dove">Aula Magna UNIBG Sant'Agostino, Bergamo <span class="zona">Centro</span> <span class="verso">fonte ↗</span></div>
+          <div class="dove">Aula Magna UNIBG Sant'Agostino, Bergamo <span class="zona" data-z="Centro">Centro</span> <span class="verso">fonte ↗</span></div>
           <div class="kw"><span>libri</span><span>su prenotazione</span></div>
         </div>
         <div class="prezzo">gratis</div>
@@ -151,7 +164,7 @@
         <div class="ora">21:00</div>
         <div class="corpo">
           <div class="nome"><i>🎭</i><a class="vai" href="https://www.ecodibergamo.it/eventi/eppen/dettaglio/spettacoli/bergamo/lho-letto-su-google_306794/" target="_blank" rel="noopener nofollow">L'ho letto su google</a></div>
-          <div class="dove"><a href="/locale/circolo-arci-maite-bergamo/">Circolo Arci Maite, Bergamo</a> <span class="zona">Centro</span> <span class="verso">fonte ↗</span></div>
+          <div class="dove"><a href="/locale/circolo-arci-maite-bergamo/">Circolo Arci Maite, Bergamo</a> <span class="zona" data-z="Centro">Centro</span> <span class="verso">fonte ↗</span></div>
           <div class="kw"><span>stand-up</span><span>federica d'aloi</span><span>su prenotazione</span></div>
         </div>
         <div class="prezzo pay">10€</div>
@@ -159,7 +172,7 @@
         <div class="ora">21:00</div>
         <div class="corpo">
           <div class="nome"><i>🎭</i><a class="vai" href="https://www.ecodibergamo.it/eventi/eppen/dettaglio/letteratura/seriate/martin-eden-seriate_304830/" target="_blank" rel="noopener nofollow">Martin Eden, con Giuseppe Cederna</a></div>
-          <div class="dove">Cineteatro Gavazzeni, Seriate <span class="zona">Centro</span> <span class="verso">fonte ↗</span></div>
+          <div class="dove">Cineteatro Gavazzeni, Seriate <span class="zona" data-z="Centro">Centro</span> <span class="verso">fonte ↗</span></div>
           <div class="kw"><span>teatrolettura</span><span>fiato ai libri</span></div>
         </div>
         <div class="prezzo nd">n.d.</div>
@@ -167,7 +180,7 @@
         <div class="ora">21:00</div>
         <div class="corpo">
           <div class="nome"><i>🎬</i><a class="vai" href="https://www.ecodibergamo.it/eventi/eppen/dettaglio/cinema/clusone/rassegna-dautunno-6-appuntamento_305573/" target="_blank" rel="noopener nofollow">Tony – Diario di un giovane cuoco</a></div>
-          <div class="dove"><a href="/locale/cinema-garden-clusone/">Cinema Garden, Clusone</a> <span class="zona">Valli</span> <span class="verso">fonte ↗</span></div>
+          <div class="dove"><a href="/locale/cinema-garden-clusone/">Cinema Garden, Clusone</a> <span class="zona" data-z="Valli">Valli</span> <span class="verso">fonte ↗</span></div>
           <div class="kw"><span>rassegna d'autunno</span></div>
         </div>
         <div class="prezzo pay">6€</div>
@@ -175,7 +188,7 @@
         <div class="ora">21:00</div>
         <div class="corpo">
           <div class="nome"><i>🎲</i><a class="vai" href="https://www.instagram.com/p/De6Ooy1AFsM/" target="_blank" rel="noopener nofollow">Torneo di scacchi</a></div>
-          <div class="dove"><a href="/locale/ninfea-social-club-sorisole/">Ninfea Social Club, Sorisole</a> <span class="zona">Centro</span> <span class="verso">fonte ↗</span></div>
+          <div class="dove"><a href="/locale/ninfea-social-club-sorisole/">Ninfea Social Club, Sorisole</a> <span class="zona" data-z="Centro">Centro</span> <span class="verso">fonte ↗</span></div>
           <div class="kw"><span>open blitz</span><span>su iscrizione</span></div>
         </div>
         <div class="prezzo nd">n.d.</div>
@@ -183,7 +196,7 @@
         <div class="ora">—</div>
         <div class="corpo">
           <div class="nome"><i>🍷</i><a class="vai" href="https://www.bergamonews.it/evento/al-relais-san-vigilio-serata-di-degustazione-di-champagne/" target="_blank" rel="noopener nofollow">Degustazione di Champagne</a></div>
-          <div class="dove">Relais San Vigilio, Bergamo <span class="zona">Centro</span> <span class="verso">fonte ↗</span></div>
+          <div class="dove">Relais San Vigilio, Bergamo <span class="zona" data-z="Centro">Centro</span> <span class="verso">fonte ↗</span></div>
           <div class="kw"><span>quattro champagne</span><span>su prenotazione</span></div>
         </div>
         <div class="prezzo pay">90€</div>
@@ -194,11 +207,12 @@
     <footer class="piede">
     <div class="occhiello"><span>Scrivici</span></div>
     <div class="contatti"><a href="https://instagram.com/eventibergamo" rel="noopener">@eventibergamo</a></div>
-    <div class="trame"><a href="/oggi/">Oggi</a><a href="/weekend/">Weekend</a><a href="/santa-lucia-bergamo/">Santa Lucia</a><a href="/mercatini-di-natale-bergamo/">Mercatini di Natale</a><a href="/capodanno-bergamo/">Capodanno</a><a href="/2026/12/">Dicembre 2026</a><a href="/cinema/">Cinema</a><a href="/discoteche/">Discoteche</a><a href="/zona/centro/">Centro</a><a href="/zona/valli/">Valli</a><a href="/zona/bassa/">Bassa</a><a href="/zona/isola/">Isola</a><a href="/categoria/dj/">Dj set / party</a><a href="/categoria/live/">Concerti e live</a><a href="/categoria/incontro/">Incontri e libri</a><a href="/categoria/sagra/">Sagre e feste</a><a href="/categoria/altro/">Altro</a><a href="/categoria/teatro/">Teatro e spettacoli</a><a href="/categoria/mercatino/">Mercatini</a><a href="/categoria/cinema/">Cinema e proiezioni</a><a href="/categoria/visita/">Visite guidate</a><a href="/categoria/famiglia/">Con i bambini</a><a href="/categoria/aperitivo/">Aperitivi e serate</a><a href="/categoria/cena/">Cene e degustazioni</a><a href="/categoria/danza/">Danza</a><a href="/categoria/laboratorio/">Laboratori</a><a href="/categoria/sport/">Sport e outdoor</a><a href="/categoria/mostra/">Mostre e arte</a><a href="/categoria/torneo/">Giochi e tornei</a><a href="/archivio/">Archivio</a></div>
     <p class="minuto">
       Dove c'è scritto <strong>n.d.</strong> il prezzo non è pubblicato dalle fonti: chiedi all'ingresso.
-      Gli orari possono cambiare — verifica sempre sul canale dell'organizzatore.<br>
-      <a href="/">Home</a> · <a href="/archivio/">Archivio</a> · <a href="/privacy/">Privacy e cookie</a> · Bergamo, città e provincia.</p>
+      Gli orari possono cambiare — verifica sempre sul canale dell'organizzatore.</p>
+    <p class="minuto"><a href="/">Home</a> · <a href="/cinema/">Cinema</a> · <a href="/archivio/">Archivio</a> · <a href="/privacy/">Privacy e cookie</a></p>
+    <p class="minuto piede-link"><a href="/stasera/">Stasera</a> · <a href="/gratis/">Gratis</a> · <a href="/concerti/">Concerti</a> · <a href="/bambini/">Con i bambini</a> · <a href="/aperitivi/">Aperitivi</a> · <a href="/serate-fisse/">Serate fisse</a> · <a href="/locandine/">Locandine</a> · <a href="/artisti/">Dj e artisti</a> · <a href="/calendari/">Calendari</a> · <a href="/numeri/">Bergamo in numeri</a> · <a href="/per-i-locali/">Per i locali</a></p>
+    <p class="minuto aspetto">Aspetto: <button type="button" class="link" data-aspetto="g" aria-pressed="false">Testo più grande</button> · <button type="button" class="link" data-aspetto="c" aria-pressed="false">Alto contrasto</button></p>
   </footer>
   </main>
 <script type="application/ld+json">{"@context":"https://schema.org","@type":"ItemList","name":"Eventi a Bergamo — giovedì 5 novembre 2026","itemListElement":[{"@type":"ListItem","position":1,"item":{"@type":"Event","name":"Visita guidata al Casinò","startDate":"2026-11-05T09:30:00+01:00","eventStatus":"https://schema.org/EventScheduled","eventAttendanceMode":"https://schema.org/OfflineEventAttendanceMode","location":{"@type":"Place","name":"Casinò Municipale","address":{"@type":"PostalAddress","addressRegion":"BG","addressCountry":"IT","addressLocality":"San Pellegrino Terme"}},"url":"https://eventibergamo.it/2026/11/05-giovedi/","offers":{"@type":"Offer","priceCurrency":"EUR","availability":"https://schema.org/InStock","url":"https://www.eventi.bergamo.it/evento/%f0%9f%93%b7-visita-guidata-casino-san-pellegrino-terme-69/","price":"7"},"keywords":"liberty"}},{"@type":"ListItem","position":2,"item":{"@type":"Event","name":"Il grande inganno, con Marco Reho","startDate":"2026-11-05T17:30:00+01:00","eventStatus":"https://schema.org/EventScheduled","eventAttendanceMode":"https://schema.org/OfflineEventAttendanceMode","location":{"@type":"Place","name":"Biblioteca Tiraboschi","address":{"@type":"PostalAddress","addressRegion":"BG","addressCountry":"IT","addressLocality":"Bergamo"}},"url":"https://eventibergamo.it/2026/11/05-giovedi/","offers":{"@type":"Offer","priceCurrency":"EUR","availability":"https://schema.org/InStock","url":"https://www.ecodibergamo.it/eventi/eppen/dettaglio/letteratura/bergamo/il-grande-inganno-il-gioco-dazzardo-spiegato-bene-di-marco-reho_306749/","price":"0"},"keywords":"azzardo, libri"}},{"@type":"ListItem","position":3,"item":{"@type":"Event","name":"Io leggo Dante perché…","startDate":"2026-11-05T17:30:00+01:00","eventStatus":"https://schema.org/EventScheduled","eventAttendanceMode":"https://schema.org/OfflineEventAttendanceMode","location":{"@type":"Place","name":"Centro Culturale delle Grazie","address":{"@type":"PostalAddress","addressRegion":"BG","addressCountry":"IT","addressLocality":"Bergamo"}},"url":"https://eventibergamo.it/2026/11/05-giovedi/","offers":{"@type":"Offer","priceCurrency":"EUR","availability":"https://schema.org/InStock","url":"https://www.ecodibergamo.it/eventi/eppen/dettaglio/incontri/bergamo/io-leggo-dante-perche_306442/","price":"0"},"keywords":"commedia"}},{"@type":"ListItem","position":4,"item":{"@type":"Event","name":"Fulvio Marino: Nel forno di casa","startDate":"2026-11-05T18:00:00+01:00","eventStatus":"https://schema.org/EventScheduled","eventAttendanceMode":"https://schema.org/OfflineEventAttendanceMode","location":{"@type":"Place","name":"Oriocenter","address":{"@type":"PostalAddress","addressRegion":"BG","addressCountry":"IT","addressLocality":"Orio al Serio"}},"url":"https://eventibergamo.it/2026/11/05-giovedi/","keywords":"panificazione, firmacopie"}},{"@type":"ListItem","position":5,"item":{"@type":"Event","name":"Spazio scacchi","startDate":"2026-11-05T18:00:00+01:00","eventStatus":"https://schema.org/EventScheduled","eventAttendanceMode":"https://schema.org/OfflineEventAttendanceMode","location":{"@type":"Place","name":"Museo Explorazione","address":{"@type":"PostalAddress","addressRegion":"BG","addressCountry":"IT","addressLocality":"Treviglio"}},"url":"https://eventibergamo.it/2026/11/05-giovedi/","offers":{"@type":"Offer","priceCurrency":"EUR","availability":"https://schema.org/InStock","url":"https://www.ecodibergamo.it/eventi/eppen/dettaglio/incontri/treviglio/spazio-scacchi-al-museo-explorazione_306901/","price":"0"},"keywords":"scacchi"}},{"@type":"ListItem","position":6,"item":{"@type":"Event","name":"Death Spritz","startDate":"2026-11-05T18:30:00+01:00","eventStatus":"https://schema.org/EventScheduled","eventAttendanceMode":"https://schema.org/OfflineEventAttendanceMode","location":{"@type":"Place","name":"Circolino di Città Alta","address":{"@type":"PostalAddress","addressRegion":"BG","addressCountry":"IT","addressLocality":"Bergamo"}},"url":"https://eventibergamo.it/2026/11/05-giovedi/","offers":{"@type":"Offer","priceCurrency":"EUR","availability":"https://schema.org/InStock","url":"https://moltefedi.it/evento/death-spritz/","price":"15"},"keywords":"fine vita, su prenotazione"}},{"@type":"ListItem","position":7,"item":{"@type":"Event","name":"Social Run","startDate":"2026-11-05T19:00:00+01:00","eventStatus":"https://schema.org/EventScheduled","eventAttendanceMode":"https://schema.org/OfflineEventAttendanceMode","location":{"@type":"Place","name":"Ninfea Social Club","address":{"@type":"PostalAddress","addressRegion":"BG","addressCountry":"IT","addressLocality":"Sorisole"}},"url":"https://eventibergamo.it/2026/11/05-giovedi/","offers":{"@type":"Offer","priceCurrency":"EUR","availability":"https://schema.org/InStock","url":"https://www.instagram.com/p/De9MbuFoUZk/","price":"12"},"keywords":"corsa, 5 o 10 km, con apericena"}},{"@type":"ListItem","position":8,"item":{"@type":"Event","name":"Sagra Canederli & Stinco","startDate":"2026-11-05T19:30:00+01:00","eventStatus":"https://schema.org/EventScheduled","eventAttendanceMode":"https://schema.org/OfflineEventAttendanceMode","location":{"@type":"Place","name":"NXT Station","address":{"@type":"PostalAddress","addressRegion":"BG","addressCountry":"IT","addressLocality":"Bergamo"}},"url":"https://eventibergamo.it/2026/11/05-giovedi/","keywords":"piazzale alpini"}},{"@type":"ListItem","position":9,"item":{"@type":"Event","name":"La Nouvelle Vague","startDate":"2026-11-05T20:00:00+01:00","eventStatus":"https://schema.org/EventScheduled","eventAttendanceMode":"https://schema.org/OfflineEventAttendanceMode","location":{"@type":"Place","name":"Anteo spazioCinema","address":{"@type":"PostalAddress","addressRegion":"BG","addressCountry":"IT","addressLocality":"Treviglio"}},"url":"https://eventibergamo.it/2026/11/05-giovedi/","offers":{"@type":"Offer","priceCurrency":"EUR","availability":"https://schema.org/InStock","url":"https://www.ecodibergamo.it/eventi/eppen/dettaglio/cinema/treviglio/masterclass-la-nouvelle-vague-con-andrea-chimento_305532/","price":"9"},"keywords":"masterclass, andrea chimento"}},{"@type":"ListItem","position":10,"item":{"@type":"Event","name":"E ho ancora la forza di scegliere parole","startDate":"2026-11-05T20:30:00+01:00","eventStatus":"https://schema.org/EventScheduled","eventAttendanceMode":"https://schema.org/OfflineEventAttendanceMode","location":{"@type":"Place","name":"Biblioteca comunale","address":{"@type":"PostalAddress","addressRegion":"BG","addressCountry":"IT","addressLocality":"Gandino"}},"url":"https://eventibergamo.it/2026/11/05-giovedi/","offers":{"@type":"Offer","priceCurrency":"EUR","availability":"https://schema.org/InStock","url":"https://www.ecodibergamo.it/eventi/eppen/dettaglio/musica/gandino/e-ho-ancora-la-forza-di-scegliere-parole_306997/","price":"0"},"keywords":"guccini"}},{"@type":"ListItem","position":11,"item":{"@type":"Event","name":"The Chosen: anteprima sesta stagione","startDate":"2026-11-05T20:30:00+01:00","eventStatus":"https://schema.org/EventScheduled","eventAttendanceMode":"https://schema.org/OfflineEventAttendanceMode","location":{"@type":"Place","name":"Sala di via Corridoni 97","address":{"@type":"PostalAddress","addressRegion":"BG","addressCountry":"IT","addressLocality":"Bergamo"}},"url":"https://eventibergamo.it/2026/11/05-giovedi/","offers":{"@type":"Offer","priceCurrency":"EUR","availability":"https://schema.org/InStock","url":"https://www.ecodibergamo.it/eventi/eppen/dettaglio/cinema/bergamo/the-chosen_307128/","price":"0"},"keywords":"serie tv, ingresso libero"}},{"@type":"ListItem","position":12,"item":{"@type":"Event","name":"Lezioni di storia dell'arte con Fusari","startDate":"2026-11-05T20:45:00+01:00","eventStatus":"https://schema.org/EventScheduled","eventAttendanceMode":"https://schema.org/OfflineEventAttendanceMode","location":{"@type":"Place","name":"Pinacoteca Gianni Bellini","address":{"@type":"PostalAddress","addressRegion":"BG","addressCountry":"IT","addressLocality":"Sarnico"}},"url":"https://eventibergamo.it/2026/11/05-giovedi/","offers":{"@type":"Offer","priceCurrency":"EUR","availability":"https://schema.org/InStock","url":"https://www.ecodibergamo.it/eventi/eppen/dettaglio/incontri/sarnico/lezioni-di-storia-dellarte-con-il-prof-fusari_301857/","price":"0"},"keywords":"arte"}},{"@type":"ListItem","position":13,"item":{"@type":"Event","name":"Nostra solitudine, con Daria Bignardi","startDate":"2026-11-05T20:45:00+01:00","eventStatus":"https://schema.org/EventScheduled","eventAttendanceMode":"https://schema.org/OfflineEventAttendanceMode","location":{"@type":"Place","name":"Aula Magna UNIBG Sant'Agostino","address":{"@type":"PostalAddress","addressRegion":"BG","addressCountry":"IT","addressLocality":"Bergamo"}},"url":"https://eventibergamo.it/2026/11/05-giovedi/","offers":{"@type":"Offer","priceCurrency":"EUR","availability":"https://schema.org/InStock","url":"https://moltefedi.it/evento/nostra-solitudine/","price":"0"},"keywords":"libri, su prenotazione"}},{"@type":"ListItem","position":14,"item":{"@type":"Event","name":"L'ho letto su google","startDate":"2026-11-05T21:00:00+01:00","eventStatus":"https://schema.org/EventScheduled","eventAttendanceMode":"https://schema.org/OfflineEventAttendanceMode","location":{"@type":"Place","name":"Circolo Arci Maite","address":{"@type":"PostalAddress","addressRegion":"BG","addressCountry":"IT","addressLocality":"Bergamo"}},"url":"https://eventibergamo.it/2026/11/05-giovedi/","offers":{"@type":"Offer","priceCurrency":"EUR","availability":"https://schema.org/InStock","url":"https://www.ecodibergamo.it/eventi/eppen/dettaglio/spettacoli/bergamo/lho-letto-su-google_306794/","price":"10"},"keywords":"stand-up, federica d'aloi, su prenotazione"}},{"@type":"ListItem","position":15,"item":{"@type":"Event","name":"Martin Eden, con Giuseppe Cederna","startDate":"2026-11-05T21:00:00+01:00","eventStatus":"https://schema.org/EventScheduled","eventAttendanceMode":"https://schema.org/OfflineEventAttendanceMode","location":{"@type":"Place","name":"Cineteatro Gavazzeni","address":{"@type":"PostalAddress","addressRegion":"BG","addressCountry":"IT","addressLocality":"Seriate"}},"url":"https://eventibergamo.it/2026/11/05-giovedi/","keywords":"teatrolettura, fiato ai libri"}},{"@type":"ListItem","position":16,"item":{"@type":"Event","name":"Tony – Diario di un giovane cuoco","startDate":"2026-11-05T21:00:00+01:00","eventStatus":"https://schema.org/EventScheduled","eventAttendanceMode":"https://schema.org/OfflineEventAttendanceMode","location":{"@type":"Place","name":"Cinema Garden","address":{"@type":"PostalAddress","addressRegion":"BG","addressCountry":"IT","addressLocality":"Clusone"}},"url":"https://eventibergamo.it/2026/11/05-giovedi/","offers":{"@type":"Offer","priceCurrency":"EUR","availability":"https://schema.org/InStock","url":"https://www.ecodibergamo.it/eventi/eppen/dettaglio/cinema/clusone/rassegna-dautunno-6-appuntamento_305573/","price":"6"},"keywords":"rassegna d'autunno"}},{"@type":"ListItem","position":17,"item":{"@type":"Event","name":"Torneo di scacchi","startDate":"2026-11-05T21:00:00+01:00","eventStatus":"https://schema.org/EventScheduled","eventAttendanceMode":"https://schema.org/OfflineEventAttendanceMode","location":{"@type":"Place","name":"Ninfea Social Club","address":{"@type":"PostalAddress","addressRegion":"BG","addressCountry":"IT","addressLocality":"Sorisole"}},"url":"https://eventibergamo.it/2026/11/05-giovedi/","keywords":"open blitz, su iscrizione"}},{"@type":"ListItem","position":18,"item":{"@type":"Event","name":"Degustazione di Champagne","startDate":"2026-11-05","eventStatus":"https://schema.org/EventScheduled","eventAttendanceMode":"https://schema.org/OfflineEventAttendanceMode","location":{"@type":"Place","name":"Relais San Vigilio","address":{"@type":"PostalAddress","addressRegion":"BG","addressCountry":"IT","addressLocality":"Bergamo"}},"url":"https://eventibergamo.it/2026/11/05-giovedi/","offers":{"@type":"Offer","priceCurrency":"EUR","availability":"https://schema.org/InStock","url":"https://www.bergamonews.it/evento/al-relais-san-vigilio-serata-di-degustazione-di-champagne/","price":"90"},"keywords":"quattro champagne, su prenotazione"}}]}</script>
@@ -211,7 +225,7 @@ if(v)v.hidden=false;
 if(o===q){var h=document.querySelector(".giorno.corrente");if(h)h.classList.add("oggi");}
 })();
 </script>
-<script src="/app.js?v=a74e2bb2a4"></script>
+<script src="/app.js?v=f527339a58"></script>
 <script>(function(){var r=new URLSearchParams(location.search).get("ref");if(r&&/^[a-z0-9-]{1,30}$/i.test(r))window.goatcounter={referrer:r};})();</script><script data-goatcounter="https://eventibergamo.goatcounter.com/count" async src="/conta.js"></script>
 </body>
 </html>

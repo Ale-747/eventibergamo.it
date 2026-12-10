@@ -25,17 +25,30 @@
 <meta name="theme-color" content="#1F1D1B" media="(prefers-color-scheme: dark)">
 <meta name="theme-color" content="#EFE6D6" media="(prefers-color-scheme: light)">
 <link rel="preload" href="/font/archivo-latin-400-normal.woff2" as="font" type="font/woff2" crossorigin>
-<link rel="stylesheet" href="/stile.css?v=f7afceaa23">
+<link rel="stylesheet" href="/stile.css?v=bb45da4b40">
+<script>/* Aspetto: testo più grande e alto contrasto, scelti dal piede (localStorage eb_aspetto, vedi /privacy/) */
+(function(){var h=document.documentElement,K="eb_aspetto",C={g:"testo-grande",c:"contrasto"};h.classList.add("js");
+function leggi(){try{return JSON.parse(localStorage.getItem(K)||"{}")}catch(e){return {}}}
+var a=leggi();for(var k in C)if(a[k])h.classList.add(C[k]);
+function segna(){document.querySelectorAll("[data-aspetto]").forEach(function(b){b.setAttribute("aria-pressed",h.classList.contains(C[b.dataset.aspetto]))})}
+document.addEventListener("DOMContentLoaded",segna);window.ebSegnaAspetto=segna;
+document.addEventListener("click",function(e){var b=e.target.closest&&e.target.closest("[data-aspetto]");if(!b)return;
+var k=b.dataset.aspetto,on=!h.classList.contains(C[k]);h.classList.toggle(C[k],on);var a=leggi();if(on)a[k]=1;else delete a[k];
+try{if(Object.keys(a).length)localStorage.setItem(K,JSON.stringify(a));else localStorage.removeItem(K)}catch(x){}segna();});})();</script>
+<link rel="alternate" hreflang="it" href="https://eventibergamo.it/2026/11/25-mercoledi/">
+<link rel="alternate" hreflang="en" href="https://eventibergamo.it/en/2026/11/25-mercoledi/">
+<link rel="alternate" hreflang="x-default" href="https://eventibergamo.it/2026/11/25-mercoledi/">
 </head>
 <body>
   <main class="guscio" id="app" data-giorno="2026-11-25">
     <header>
-      <div class="marchio"><a href="/"><span class="punto"></span><b>Eventibergamo</b></a></div>
+      <div class="marchio"><a href="/"><span class="punto"></span><b>Eventibergamo</b></a><nav class="lingua" aria-label="Lingua / Language"><a class="lingua-alt sel" href="/2026/11/25-mercoledi/" hreflang="it" lang="it" aria-current="true">IT</a><a class="lingua-alt" href="/en/2026/11/25-mercoledi/" hreflang="en" lang="en">EN</a></nav></div>
       <nav class="tabs" aria-label="Giorni vicini"><a class="tab" href="/2026/11/24-martedi/">← martedì 24 novembre 2026</a><a class="tab" href="/2026/11/">novembre 2026</a><a class="tab" href="/2026/11/26-giovedi/">giovedì 26 novembre 2026 →</a></nav>
       <nav class="tabs speciali" aria-label="Speciali"><a class="tab" href="/mercatini-di-natale-bergamo/">Mercatini di Natale</a></nav>
       <div class="occhiello"><span>Eventi a Bergamo</span></div>
       <h1>Mercoledì 25<em>novembre 2026</em></h1>
       <div class="pillola">23 eventi</div>
+      
       <p class="anticipo" id="passata" hidden>Questa giornata è passata: la trovi qui perché resti consultabile. <a href="/">Vai agli eventi di adesso</a>.</p>
       <p class="anticipo" id="e-oggi" hidden>È oggi.</p>
       <p class="sommario">Concerti, dj set, sagre, mostre e feste a Bergamo città e in provincia
@@ -47,7 +60,7 @@
         <div class="ora">15:00</div>
         <div class="corpo">
           <div class="nome"><i>📚</i><a class="vai" href="https://www.ecodibergamo.it/eventi/eppen/dettaglio/incontri/bergamo/custodire-memorie-al-museo_305009/" target="_blank" rel="noopener nofollow">Custodire Memorie al Museo</a></div>
-          <div class="dove"><a href="/locale/accademia-carrara-bergamo/">Accademia Carrara, Bergamo</a> <span class="zona">Centro</span> <span class="verso">fonte ↗</span></div>
+          <div class="dove"><a href="/locale/accademia-carrara-bergamo/">Accademia Carrara, Bergamo</a> <span class="zona" data-z="Centro">Centro</span> <span class="verso">fonte ↗</span></div>
           <div class="kw"><span>caregiver</span><span>alzheimer</span></div>
         </div>
         <div class="prezzo">gratis</div>
@@ -55,7 +68,7 @@
         <div class="ora">15:00</div>
         <div class="corpo">
           <div class="nome"><i>🎬</i><a class="vai" href="https://www.ecodibergamo.it/eventi/eppen/dettaglio/cinema/bergamo/il-confine-tra-consenso-e-giustizia-nel-film-sotto-accusa_307408/" target="_blank" rel="noopener nofollow">Sotto accusa, con le docenti UniBg</a></div>
-          <div class="dove">Cinema San Marco, Bergamo <span class="zona">Centro</span> <span class="verso">fonte ↗</span></div>
+          <div class="dove">Cinema San Marco, Bergamo <span class="zona" data-z="Centro">Centro</span> <span class="verso">fonte ↗</span></div>
           <div class="kw"><span>cinema docet</span><span>dibattito</span></div>
         </div>
         <div class="prezzo">gratis</div>
@@ -63,7 +76,7 @@
         <div class="ora">18:30</div>
         <div class="corpo">
           <div class="nome"><i>📚</i><a class="vai" href="https://www.ecodibergamo.it/eventi/eppen/dettaglio/arte/bergamo/massimo-recalcati_306190/" target="_blank" rel="noopener nofollow">Massimo Recalcati: Il seme santo</a></div>
-          <div class="dove"><a href="/locale/gres-art-671-bergamo/">Gres art 671, Bergamo</a> <span class="zona">Centro</span> <span class="verso">fonte ↗</span></div>
+          <div class="dove"><a href="/locale/gres-art-671-bergamo/">Gres art 671, Bergamo</a> <span class="zona" data-z="Centro">Centro</span> <span class="verso">fonte ↗</span></div>
           <div class="kw"><span>psicoanalisi</span><span>anselm kiefer</span><span>libro</span></div>
         </div>
         <div class="prezzo nd">n.d.</div>
@@ -71,7 +84,7 @@
         <div class="ora">18:30</div>
         <div class="corpo">
           <div class="nome"><i>🛠️</i><a class="vai" href="https://www.ecodibergamo.it/eventi/eppen/dettaglio/corsi/bergamo/orizzonte_305999/" target="_blank" rel="noopener nofollow">Orizzonte botanico</a></div>
-          <div class="dove">Hanami Atelier, Bergamo <span class="zona">Centro</span> <span class="verso">fonte ↗</span></div>
+          <div class="dove">Hanami Atelier, Bergamo <span class="zona" data-z="Centro">Centro</span> <span class="verso">fonte ↗</span></div>
           <div class="kw"><span>composizione floreale</span></div>
         </div>
         <div class="prezzo pay">85€</div>
@@ -79,7 +92,7 @@
         <div class="ora">19:30</div>
         <div class="corpo">
           <div class="nome"><i>🛠️</i><a class="vai" href="https://www.instagram.com/p/Df4YaY9M8pC/" target="_blank" rel="noopener nofollow">Lab di incensi con aperitivo</a></div>
-          <div class="dove"><a href="/locale/daste-bergamo/">Daste, Bergamo</a> <span class="zona">Centro</span> <span class="verso">fonte ↗</span></div>
+          <div class="dove"><a href="/locale/daste-bergamo/">Daste, Bergamo</a> <span class="zona" data-z="Centro">Centro</span> <span class="verso">fonte ↗</span></div>
           <div class="kw"><span>incensi</span><span>aperitivo</span><span>per adulti</span></div>
         </div>
         <div class="prezzo pay">40€</div>
@@ -87,7 +100,7 @@
         <div class="ora">19:30</div>
         <div class="corpo">
           <div class="nome"><i>🎭</i><a class="vai" href="https://www.teatrodonizetti.it/evento/le-convenienze-e-inconvenienze-aziendali/2026-11-25/" target="_blank" rel="noopener nofollow">Le convenienze e inconvenienze aziendali</a></div>
-          <div class="dove"><a href="/locale/teatro-donizetti-bergamo/">Teatro Donizetti, Bergamo</a> <span class="zona">Centro</span> <span class="verso">fonte ↗</span></div>
+          <div class="dove"><a href="/locale/teatro-donizetti-bergamo/">Teatro Donizetti, Bergamo</a> <span class="zona" data-z="Centro">Centro</span> <span class="verso">fonte ↗</span></div>
           <div class="kw"><span>opera</span><span>spettacolo partecipato</span></div>
         </div>
         <div class="prezzo">gratis</div>
@@ -95,7 +108,7 @@
         <div class="ora">20:00</div>
         <div class="corpo">
           <div class="nome"><i>💃</i><a class="vai" href="https://www.eventi.bergamo.it/evento/%f0%9f%95%ba-tango-argentino-el-ultimo-tren-nxt-piazzale-alpini-bergamo-citta-16/" target="_blank" rel="noopener nofollow">Tango argentino El Último Tren</a></div>
-          <div class="dove"><a href="/locale/nxt-station-bergamo/">NXT Piazzale Alpini, Bergamo</a> <span class="zona">Centro</span> <span class="verso">fonte ↗</span></div>
+          <div class="dove"><a href="/locale/nxt-station-bergamo/">NXT Piazzale Alpini, Bergamo</a> <span class="zona" data-z="Centro">Centro</span> <span class="verso">fonte ↗</span></div>
           <div class="kw"><span>tango</span><span>milonga</span></div>
         </div>
         <div class="prezzo nd">n.d.</div>
@@ -103,7 +116,7 @@
         <div class="ora">20:30</div>
         <div class="corpo">
           <div class="nome"><i>📚</i><a class="vai" href="https://www.ecodibergamo.it/eventi/eppen/dettaglio/incontri/capriate-san-gervasio/le-cure-palliative-servono-poco-si-applicano-soltanto-ai-malati-di-tumore_305854/" target="_blank" rel="noopener nofollow">Le cure palliative servono poco?</a></div>
-          <div class="dove">Auditorium Silvio Benigno Crespi, Capriate San Gervasio <span class="zona">Isola</span> <span class="verso">fonte ↗</span></div>
+          <div class="dove">Auditorium Silvio Benigno Crespi, Capriate San Gervasio <span class="zona" data-z="Isola">Isola</span> <span class="verso">fonte ↗</span></div>
           <div class="kw"><span>sanità</span></div>
         </div>
         <div class="prezzo">gratis</div>
@@ -111,7 +124,7 @@
         <div class="ora">20:30</div>
         <div class="corpo">
           <div class="nome"><i>🎭</i><a class="vai" href="https://www.eventi.bergamo.it/evento/%f0%9f%8e%aa-riflessioni-e-testimonianze-spettacolo-oratorio-piario/" target="_blank" rel="noopener nofollow">Riflessioni e testimonianze</a></div>
-          <div class="dove">Oratorio di Piario, Piario <span class="zona">Valli</span> <span class="verso">fonte ↗</span></div>
+          <div class="dove">Oratorio di Piario, Piario <span class="zona" data-z="Valli">Valli</span> <span class="verso">fonte ↗</span></div>
           <div class="kw"><span>25 novembre</span><span>violenza sulle donne</span></div>
         </div>
         <div class="prezzo nd">n.d.</div>
@@ -119,7 +132,7 @@
         <div class="ora">20:30</div>
         <div class="corpo">
           <div class="nome"><i>🎬</i><a class="vai" href="https://www.ecodibergamo.it/eventi/eppen/dettaglio/cinema/treviglio/25-novembre-se-domani-non-torno_307389/" target="_blank" rel="noopener nofollow">Se domani non torno</a></div>
-          <div class="dove"><a href="/locale/anteo-spaziocinema-treviglio/">Anteo spazioCinema, Treviglio</a> <span class="zona">Bassa</span> <span class="verso">fonte ↗</span></div>
+          <div class="dove"><a href="/locale/anteo-spaziocinema-treviglio/">Anteo spazioCinema, Treviglio</a> <span class="zona" data-z="Bassa">Bassa</span> <span class="verso">fonte ↗</span></div>
           <div class="kw"><span>25 novembre</span><span>violenza sulle donne</span></div>
         </div>
         <div class="prezzo nd">n.d.</div>
@@ -127,7 +140,7 @@
         <div class="ora">20:45</div>
         <div class="corpo">
           <div class="nome"><i>📚</i><a class="vai" href="https://www.eventi.bergamo.it/evento/%f0%9f%a4%93-incontro-la-morte-uno-sguardo-sulloltre-auditorium-mozzoni-mozzo/" target="_blank" rel="noopener nofollow">La Morte, uno sguardo sull'oltre</a></div>
-          <div class="dove">Auditorium Mozzoni, Mozzo <span class="zona">Centro</span> <span class="verso">fonte ↗</span></div>
+          <div class="dove">Auditorium Mozzoni, Mozzo <span class="zona" data-z="Centro">Centro</span> <span class="verso">fonte ↗</span></div>
           <div class="kw"><span>incontro culturale</span></div>
         </div>
         <div class="prezzo nd">n.d.</div>
@@ -135,7 +148,7 @@
         <div class="ora">20:45</div>
         <div class="corpo">
           <div class="nome"><i>🎭</i><a class="vai" href="https://www.eventi.bergamo.it/evento/%f0%9f%8e%aa-parole-che-restano-spettacolo-oratorio-torre-de-roveri/" target="_blank" rel="noopener nofollow">Parole che restano</a></div>
-          <div class="dove">Oratorio di Torre de' Roveri, Torre de Roveri <span class="zona">Centro</span> <span class="verso">fonte ↗</span></div>
+          <div class="dove">Oratorio di Torre de' Roveri, Torre de Roveri <span class="zona" data-z="Centro">Centro</span> <span class="verso">fonte ↗</span></div>
           <div class="kw"><span>spettacolo</span></div>
         </div>
         <div class="prezzo nd">n.d.</div>
@@ -143,7 +156,7 @@
         <div class="ora">20:45</div>
         <div class="corpo">
           <div class="nome"><i>🎬</i><a class="vai" href="https://www.ecodibergamo.it/eventi/eppen/dettaglio/cinema/gandino/sorry-baby_306077/" target="_blank" rel="noopener nofollow">Sorry, Baby</a></div>
-          <div class="dove"><a href="/locale/cinema-teatro-loverini-gandino/">Cinema Teatro Loverini, Gandino</a> <span class="zona">Valli</span> <span class="verso">fonte ↗</span></div>
+          <div class="dove"><a href="/locale/cinema-teatro-loverini-gandino/">Cinema Teatro Loverini, Gandino</a> <span class="zona" data-z="Valli">Valli</span> <span class="verso">fonte ↗</span></div>
           <div class="kw"><span>cineforum</span></div>
         </div>
         <div class="prezzo pay">6€</div>
@@ -151,7 +164,7 @@
         <div class="ora">21:00</div>
         <div class="corpo">
           <div class="nome"><i>🎬</i><a class="vai" href="https://www.ecodibergamo.it/eventi/eppen/dettaglio/cinema/bergamo/buon-viaggio_307189/" target="_blank" rel="noopener nofollow">Buon viaggio Marie</a></div>
-          <div class="dove"><a href="/locale/cult-sala-dell-orologio-bergamo/">CULT! Sala dell'Orologio, Bergamo</a> <span class="zona">Centro</span> <span class="verso">fonte ↗</span></div>
+          <div class="dove"><a href="/locale/cult-sala-dell-orologio-bergamo/">CULT! Sala dell'Orologio, Bergamo</a> <span class="zona" data-z="Centro">Centro</span> <span class="verso">fonte ↗</span></div>
           <div class="kw"><span>commedia</span><span>fine vita</span></div>
         </div>
         <div class="prezzo pay">6,5€</div>
@@ -159,7 +172,7 @@
         <div class="ora">21:00</div>
         <div class="corpo">
           <div class="nome"><i>🎸</i><a class="vai" href="https://www.eventi.bergamo.it/evento/%f0%9f%8e%b8-gigi-dalessio-in-concerto-choruslife-bergamo-citta-biglietti-https-tidd-ly-4uxutcg/" target="_blank" rel="noopener nofollow">Gigi D'Alessio in concerto</a></div>
-          <div class="dove"><a href="/locale/choruslife-arena-bergamo/">ChorusLife Arena, Bergamo</a> <span class="zona">Centro</span> <span class="verso">fonte ↗</span></div>
+          <div class="dove"><a href="/locale/choruslife-arena-bergamo/">ChorusLife Arena, Bergamo</a> <span class="zona" data-z="Centro">Centro</span> <span class="verso">fonte ↗</span></div>
           <div class="kw"><span>pop</span><span>cantautore</span><span>gigi palasport</span></div>
         </div>
         <div class="prezzo pay">da 39€</div>
@@ -167,7 +180,7 @@
         <div class="ora">21:00</div>
         <div class="corpo">
           <div class="nome"><i>🎬</i><a class="vai" href="https://lab80.it/it/programmazione/le-regole-del-gioco" target="_blank" rel="noopener nofollow">Le regole del gioco</a></div>
-          <div class="dove"><a href="/locale/lo-schermo-bianco-bergamo/">Lo Schermo Bianco, Bergamo</a> <span class="zona">Centro</span> <span class="verso">fonte ↗</span></div>
+          <div class="dove"><a href="/locale/lo-schermo-bianco-bergamo/">Lo Schermo Bianco, Bergamo</a> <span class="zona" data-z="Centro">Centro</span> <span class="verso">fonte ↗</span></div>
           <div class="kw"><span>ingresso libero</span></div>
         </div>
         <div class="prezzo">gratis</div>
@@ -175,7 +188,7 @@
         <div class="ora">21:00</div>
         <div class="corpo">
           <div class="nome"><i>🎸</i><a class="vai" href="https://www.eventi.bergamo.it/evento/%f0%9f%8e%b8-nicholas-lecchi-trio-in-concerto-marienplatz-bergamo-citta/" target="_blank" rel="noopener nofollow">Nicholas Lecchi Trio in concerto</a></div>
-          <div class="dove">Marien Platz, Bergamo <span class="zona">Centro</span> <span class="verso">fonte ↗</span></div>
+          <div class="dove">Marien Platz, Bergamo <span class="zona" data-z="Centro">Centro</span> <span class="verso">fonte ↗</span></div>
           <div class="kw"><span>trio</span></div>
         </div>
         <div class="prezzo nd">n.d.</div>
@@ -183,7 +196,7 @@
         <div class="ora">21:00</div>
         <div class="corpo">
           <div class="nome"><i>🎸</i><a class="vai" href="https://www.eventi.bergamo.it/evento/%f0%9f%8e%b8-tributo-pink-floyd-shine-on-project-seminario-vescovile-bergamo-citta/" target="_blank" rel="noopener nofollow">Tributo Pink Floyd: Shine on Project</a></div>
-          <div class="dove">Seminario Vescovile, Bergamo <span class="zona">Centro</span> <span class="verso">fonte ↗</span></div>
+          <div class="dove">Seminario Vescovile, Bergamo <span class="zona" data-z="Centro">Centro</span> <span class="verso">fonte ↗</span></div>
           <div class="kw"><span>tributo</span><span>pink floyd</span></div>
         </div>
         <div class="prezzo nd">n.d.</div>
@@ -191,7 +204,7 @@
         <div class="ora">21:00</div>
         <div class="corpo">
           <div class="nome"><i>🎬</i><a class="vai" href="https://www.ecodibergamo.it/eventi/eppen/dettaglio/cinema/seriate/video-nasty_306937/" target="_blank" rel="noopener nofollow">Video Nasty</a></div>
-          <div class="dove"><a href="/locale/biblioteca-di-seriate-seriate/">Biblioteca di Seriate, Seriate</a> <span class="zona">Centro</span> <span class="verso">fonte ↗</span></div>
+          <div class="dove"><a href="/locale/biblioteca-di-seriate-seriate/">Biblioteca di Seriate, Seriate</a> <span class="zona" data-z="Centro">Centro</span> <span class="verso">fonte ↗</span></div>
           <div class="kw"><span>versione originale</span></div>
         </div>
         <div class="prezzo nd">n.d.</div>
@@ -199,7 +212,7 @@
         <div class="ora">—</div>
         <div class="corpo">
           <div class="nome"><i>🎧</i><a class="vai" href="https://www.discotechebergamo.it/evento/mercoledi-discoteca-setai-garden" target="_blank" rel="noopener nofollow">Face2Face Party</a></div>
-          <div class="dove"><a href="/locale/setai-club-orio-al-serio/">Setai Club, Orio al Serio</a> <span class="zona">Centro</span> <span class="verso">fonte ↗</span></div>
+          <div class="dove"><a href="/locale/setai-club-orio-al-serio/">Setai Club, Orio al Serio</a> <span class="zona" data-z="Centro">Centro</span> <span class="verso">fonte ↗</span></div>
           <div class="kw"><span>mercoledì sera</span></div>
         </div>
         <div class="prezzo nd">n.d.</div>
@@ -207,7 +220,7 @@
         <div class="ora">—</div>
         <div class="corpo">
           <div class="nome"><i>🎧</i><a class="vai" href="https://www.instagram.com/p/Df-L-wXtuZD/" target="_blank" rel="noopener nofollow">Queen Latin Night</a></div>
-          <div class="dove"><a href="/locale/queen-club-seriate/">Queen Club, Seriate</a> <span class="zona">Centro</span> <span class="verso">fonte ↗</span></div>
+          <div class="dove"><a href="/locale/queen-club-seriate/">Queen Club, Seriate</a> <span class="zona" data-z="Centro">Centro</span> <span class="verso">fonte ↗</span></div>
           <div class="kw"><span>latino</span><span>bachata</span></div>
         </div>
         <div class="prezzo">gratis</div>
@@ -215,7 +228,7 @@
         <div class="ora">—</div>
         <div class="corpo">
           <div class="nome"><i>🎧</i><a class="vai" href="https://www.discotechebergamo.it/evento/mercoledi-sera-zero-club-bergamo" target="_blank" rel="noopener nofollow">Single Party</a></div>
-          <div class="dove"><a href="/locale/zero-club-bergamo/">Zero Club, Bergamo</a> <span class="zona">Centro</span> <span class="verso">fonte ↗</span></div>
+          <div class="dove"><a href="/locale/zero-club-bergamo/">Zero Club, Bergamo</a> <span class="zona" data-z="Centro">Centro</span> <span class="verso">fonte ↗</span></div>
           <div class="kw"><span>single party</span></div>
         </div>
         <div class="prezzo nd">n.d.</div>
@@ -223,7 +236,7 @@
         <div class="ora">—</div>
         <div class="corpo">
           <div class="nome"><i>🎧</i><a class="vai" href="https://www.discotechebergamo.it/evento/tiky-klub-mercoledi-sera" target="_blank" rel="noopener nofollow">Tiky Klub del mercoledì</a></div>
-          <div class="dove">Tiky Klub, Seriate <span class="zona">Centro</span> <span class="verso">fonte ↗</span></div>
+          <div class="dove">Tiky Klub, Seriate <span class="zona" data-z="Centro">Centro</span> <span class="verso">fonte ↗</span></div>
           <div class="kw"><span>18+</span></div>
         </div>
         <div class="prezzo nd">n.d.</div>
@@ -234,11 +247,12 @@
     <footer class="piede">
     <div class="occhiello"><span>Scrivici</span></div>
     <div class="contatti"><a href="https://instagram.com/eventibergamo" rel="noopener">@eventibergamo</a></div>
-    <div class="trame"><a href="/oggi/">Oggi</a><a href="/weekend/">Weekend</a><a href="/santa-lucia-bergamo/">Santa Lucia</a><a href="/mercatini-di-natale-bergamo/">Mercatini di Natale</a><a href="/capodanno-bergamo/">Capodanno</a><a href="/2026/12/">Dicembre 2026</a><a href="/cinema/">Cinema</a><a href="/discoteche/">Discoteche</a><a href="/zona/centro/">Centro</a><a href="/zona/valli/">Valli</a><a href="/zona/bassa/">Bassa</a><a href="/zona/isola/">Isola</a><a href="/categoria/dj/">Dj set / party</a><a href="/categoria/live/">Concerti e live</a><a href="/categoria/incontro/">Incontri e libri</a><a href="/categoria/sagra/">Sagre e feste</a><a href="/categoria/altro/">Altro</a><a href="/categoria/teatro/">Teatro e spettacoli</a><a href="/categoria/mercatino/">Mercatini</a><a href="/categoria/cinema/">Cinema e proiezioni</a><a href="/categoria/visita/">Visite guidate</a><a href="/categoria/famiglia/">Con i bambini</a><a href="/categoria/aperitivo/">Aperitivi e serate</a><a href="/categoria/cena/">Cene e degustazioni</a><a href="/categoria/danza/">Danza</a><a href="/categoria/laboratorio/">Laboratori</a><a href="/categoria/sport/">Sport e outdoor</a><a href="/categoria/mostra/">Mostre e arte</a><a href="/categoria/torneo/">Giochi e tornei</a><a href="/archivio/">Archivio</a></div>
     <p class="minuto">
       Dove c'è scritto <strong>n.d.</strong> il prezzo non è pubblicato dalle fonti: chiedi all'ingresso.
-      Gli orari possono cambiare — verifica sempre sul canale dell'organizzatore.<br>
-      <a href="/">Home</a> · <a href="/archivio/">Archivio</a> · <a href="/privacy/">Privacy e cookie</a> · Bergamo, città e provincia.</p>
+      Gli orari possono cambiare — verifica sempre sul canale dell'organizzatore.</p>
+    <p class="minuto"><a href="/">Home</a> · <a href="/cinema/">Cinema</a> · <a href="/archivio/">Archivio</a> · <a href="/privacy/">Privacy e cookie</a></p>
+    <p class="minuto piede-link"><a href="/stasera/">Stasera</a> · <a href="/gratis/">Gratis</a> · <a href="/concerti/">Concerti</a> · <a href="/bambini/">Con i bambini</a> · <a href="/aperitivi/">Aperitivi</a> · <a href="/serate-fisse/">Serate fisse</a> · <a href="/locandine/">Locandine</a> · <a href="/artisti/">Dj e artisti</a> · <a href="/calendari/">Calendari</a> · <a href="/numeri/">Bergamo in numeri</a> · <a href="/per-i-locali/">Per i locali</a></p>
+    <p class="minuto aspetto">Aspetto: <button type="button" class="link" data-aspetto="g" aria-pressed="false">Testo più grande</button> · <button type="button" class="link" data-aspetto="c" aria-pressed="false">Alto contrasto</button></p>
   </footer>
   </main>
 <script type="application/ld+json">{"@context":"https://schema.org","@type":"ItemList","name":"Eventi a Bergamo — mercoledì 25 novembre 2026","itemListElement":[{"@type":"ListItem","position":1,"item":{"@type":"Event","name":"Custodire Memorie al Museo","startDate":"2026-11-25T15:00:00+01:00","eventStatus":"https://schema.org/EventScheduled","eventAttendanceMode":"https://schema.org/OfflineEventAttendanceMode","location":{"@type":"Place","name":"Accademia Carrara","address":{"@type":"PostalAddress","addressRegion":"BG","addressCountry":"IT","addressLocality":"Bergamo"}},"url":"https://eventibergamo.it/2026/11/25-mercoledi/","offers":{"@type":"Offer","priceCurrency":"EUR","availability":"https://schema.org/InStock","url":"https://www.ecodibergamo.it/eventi/eppen/dettaglio/incontri/bergamo/custodire-memorie-al-museo_305009/","price":"0"},"keywords":"caregiver, alzheimer"}},{"@type":"ListItem","position":2,"item":{"@type":"Event","name":"Sotto accusa, con le docenti UniBg","startDate":"2026-11-25T15:00:00+01:00","eventStatus":"https://schema.org/EventScheduled","eventAttendanceMode":"https://schema.org/OfflineEventAttendanceMode","location":{"@type":"Place","name":"Cinema San Marco","address":{"@type":"PostalAddress","addressRegion":"BG","addressCountry":"IT","addressLocality":"Bergamo"}},"url":"https://eventibergamo.it/2026/11/25-mercoledi/","offers":{"@type":"Offer","priceCurrency":"EUR","availability":"https://schema.org/InStock","url":"https://www.ecodibergamo.it/eventi/eppen/dettaglio/cinema/bergamo/il-confine-tra-consenso-e-giustizia-nel-film-sotto-accusa_307408/","price":"0"},"keywords":"cinema docet, dibattito"}},{"@type":"ListItem","position":3,"item":{"@type":"Event","name":"Massimo Recalcati: Il seme santo","startDate":"2026-11-25T18:30:00+01:00","eventStatus":"https://schema.org/EventScheduled","eventAttendanceMode":"https://schema.org/OfflineEventAttendanceMode","location":{"@type":"Place","name":"Gres art 671","address":{"@type":"PostalAddress","addressRegion":"BG","addressCountry":"IT","addressLocality":"Bergamo"}},"url":"https://eventibergamo.it/2026/11/25-mercoledi/","keywords":"psicoanalisi, anselm kiefer, libro"}},{"@type":"ListItem","position":4,"item":{"@type":"Event","name":"Orizzonte botanico","startDate":"2026-11-25T18:30:00+01:00","eventStatus":"https://schema.org/EventScheduled","eventAttendanceMode":"https://schema.org/OfflineEventAttendanceMode","location":{"@type":"Place","name":"Hanami Atelier","address":{"@type":"PostalAddress","addressRegion":"BG","addressCountry":"IT","addressLocality":"Bergamo"}},"url":"https://eventibergamo.it/2026/11/25-mercoledi/","offers":{"@type":"Offer","priceCurrency":"EUR","availability":"https://schema.org/InStock","url":"https://www.ecodibergamo.it/eventi/eppen/dettaglio/corsi/bergamo/orizzonte_305999/","price":"85"},"keywords":"composizione floreale"}},{"@type":"ListItem","position":5,"item":{"@type":"Event","name":"Lab di incensi con aperitivo","startDate":"2026-11-25T19:30:00+01:00","eventStatus":"https://schema.org/EventScheduled","eventAttendanceMode":"https://schema.org/OfflineEventAttendanceMode","location":{"@type":"Place","name":"Daste","address":{"@type":"PostalAddress","addressRegion":"BG","addressCountry":"IT","addressLocality":"Bergamo"}},"url":"https://eventibergamo.it/2026/11/25-mercoledi/","offers":{"@type":"Offer","priceCurrency":"EUR","availability":"https://schema.org/InStock","url":"https://www.instagram.com/p/Df4YaY9M8pC/","price":"40"},"keywords":"incensi, aperitivo, per adulti"}},{"@type":"ListItem","position":6,"item":{"@type":"Event","name":"Le convenienze e inconvenienze aziendali","startDate":"2026-11-25T19:30:00+01:00","eventStatus":"https://schema.org/EventScheduled","eventAttendanceMode":"https://schema.org/OfflineEventAttendanceMode","location":{"@type":"Place","name":"Teatro Donizetti","address":{"@type":"PostalAddress","addressRegion":"BG","addressCountry":"IT","addressLocality":"Bergamo"}},"url":"https://eventibergamo.it/2026/11/25-mercoledi/","offers":{"@type":"Offer","priceCurrency":"EUR","availability":"https://schema.org/InStock","url":"https://www.teatrodonizetti.it/evento/le-convenienze-e-inconvenienze-aziendali/2026-11-25/","price":"0"},"keywords":"opera, spettacolo partecipato"}},{"@type":"ListItem","position":7,"item":{"@type":"Event","name":"Tango argentino El Último Tren","startDate":"2026-11-25T20:00:00+01:00","eventStatus":"https://schema.org/EventScheduled","eventAttendanceMode":"https://schema.org/OfflineEventAttendanceMode","location":{"@type":"Place","name":"NXT Piazzale Alpini","address":{"@type":"PostalAddress","addressRegion":"BG","addressCountry":"IT","addressLocality":"Bergamo"}},"url":"https://eventibergamo.it/2026/11/25-mercoledi/","keywords":"tango, milonga"}},{"@type":"ListItem","position":8,"item":{"@type":"Event","name":"Le cure palliative servono poco?","startDate":"2026-11-25T20:30:00+01:00","eventStatus":"https://schema.org/EventScheduled","eventAttendanceMode":"https://schema.org/OfflineEventAttendanceMode","location":{"@type":"Place","name":"Auditorium Silvio Benigno Crespi","address":{"@type":"PostalAddress","addressRegion":"BG","addressCountry":"IT","addressLocality":"Capriate San Gervasio"}},"url":"https://eventibergamo.it/2026/11/25-mercoledi/","offers":{"@type":"Offer","priceCurrency":"EUR","availability":"https://schema.org/InStock","url":"https://www.ecodibergamo.it/eventi/eppen/dettaglio/incontri/capriate-san-gervasio/le-cure-palliative-servono-poco-si-applicano-soltanto-ai-malati-di-tumore_305854/","price":"0"},"keywords":"sanità"}},{"@type":"ListItem","position":9,"item":{"@type":"Event","name":"Riflessioni e testimonianze","startDate":"2026-11-25T20:30:00+01:00","eventStatus":"https://schema.org/EventScheduled","eventAttendanceMode":"https://schema.org/OfflineEventAttendanceMode","location":{"@type":"Place","name":"Oratorio di Piario","address":{"@type":"PostalAddress","addressRegion":"BG","addressCountry":"IT","addressLocality":"Piario"}},"url":"https://eventibergamo.it/2026/11/25-mercoledi/","keywords":"25 novembre, violenza sulle donne"}},{"@type":"ListItem","position":10,"item":{"@type":"Event","name":"Se domani non torno","startDate":"2026-11-25T20:30:00+01:00","eventStatus":"https://schema.org/EventScheduled","eventAttendanceMode":"https://schema.org/OfflineEventAttendanceMode","location":{"@type":"Place","name":"Anteo spazioCinema","address":{"@type":"PostalAddress","addressRegion":"BG","addressCountry":"IT","addressLocality":"Treviglio"}},"url":"https://eventibergamo.it/2026/11/25-mercoledi/","keywords":"25 novembre, violenza sulle donne"}},{"@type":"ListItem","position":11,"item":{"@type":"Event","name":"La Morte, uno sguardo sull'oltre","startDate":"2026-11-25T20:45:00+01:00","eventStatus":"https://schema.org/EventScheduled","eventAttendanceMode":"https://schema.org/OfflineEventAttendanceMode","location":{"@type":"Place","name":"Auditorium Mozzoni","address":{"@type":"PostalAddress","addressRegion":"BG","addressCountry":"IT","addressLocality":"Mozzo"}},"url":"https://eventibergamo.it/2026/11/25-mercoledi/","keywords":"incontro culturale"}},{"@type":"ListItem","position":12,"item":{"@type":"Event","name":"Parole che restano","startDate":"2026-11-25T20:45:00+01:00","eventStatus":"https://schema.org/EventScheduled","eventAttendanceMode":"https://schema.org/OfflineEventAttendanceMode","location":{"@type":"Place","name":"Oratorio di Torre de' Roveri","address":{"@type":"PostalAddress","addressRegion":"BG","addressCountry":"IT","addressLocality":"Torre de Roveri"}},"url":"https://eventibergamo.it/2026/11/25-mercoledi/","keywords":"spettacolo"}},{"@type":"ListItem","position":13,"item":{"@type":"Event","name":"Sorry, Baby","startDate":"2026-11-25T20:45:00+01:00","eventStatus":"https://schema.org/EventScheduled","eventAttendanceMode":"https://schema.org/OfflineEventAttendanceMode","location":{"@type":"Place","name":"Cinema Teatro Loverini","address":{"@type":"PostalAddress","addressRegion":"BG","addressCountry":"IT","addressLocality":"Gandino"}},"url":"https://eventibergamo.it/2026/11/25-mercoledi/","offers":{"@type":"Offer","priceCurrency":"EUR","availability":"https://schema.org/InStock","url":"https://www.ecodibergamo.it/eventi/eppen/dettaglio/cinema/gandino/sorry-baby_306077/","price":"6"},"keywords":"cineforum"}},{"@type":"ListItem","position":14,"item":{"@type":"Event","name":"Buon viaggio Marie","startDate":"2026-11-25T21:00:00+01:00","eventStatus":"https://schema.org/EventScheduled","eventAttendanceMode":"https://schema.org/OfflineEventAttendanceMode","location":{"@type":"Place","name":"CULT! Sala dell'Orologio","address":{"@type":"PostalAddress","addressRegion":"BG","addressCountry":"IT","addressLocality":"Bergamo"}},"url":"https://eventibergamo.it/2026/11/25-mercoledi/","offers":{"@type":"Offer","priceCurrency":"EUR","availability":"https://schema.org/InStock","url":"https://www.ecodibergamo.it/eventi/eppen/dettaglio/cinema/bergamo/buon-viaggio_307189/","price":"6.5"},"keywords":"commedia, fine vita"}},{"@type":"ListItem","position":15,"item":{"@type":"Event","name":"Gigi D'Alessio in concerto","startDate":"2026-11-25T21:00:00+01:00","eventStatus":"https://schema.org/EventScheduled","eventAttendanceMode":"https://schema.org/OfflineEventAttendanceMode","location":{"@type":"Place","name":"ChorusLife Arena","address":{"@type":"PostalAddress","addressRegion":"BG","addressCountry":"IT","addressLocality":"Bergamo"}},"url":"https://eventibergamo.it/2026/11/25-mercoledi/","offers":{"@type":"Offer","priceCurrency":"EUR","availability":"https://schema.org/InStock","url":"https://www.eventi.bergamo.it/evento/%f0%9f%8e%b8-gigi-dalessio-in-concerto-choruslife-bergamo-citta-biglietti-https-tidd-ly-4uxutcg/","priceSpecification":{"@type":"PriceSpecification","minPrice":39,"priceCurrency":"EUR"}},"keywords":"pop, cantautore, gigi palasport"}},{"@type":"ListItem","position":16,"item":{"@type":"Event","name":"Le regole del gioco","startDate":"2026-11-25T21:00:00+01:00","eventStatus":"https://schema.org/EventScheduled","eventAttendanceMode":"https://schema.org/OfflineEventAttendanceMode","location":{"@type":"Place","name":"Lo Schermo Bianco","address":{"@type":"PostalAddress","addressRegion":"BG","addressCountry":"IT","addressLocality":"Bergamo"}},"url":"https://eventibergamo.it/2026/11/25-mercoledi/","offers":{"@type":"Offer","priceCurrency":"EUR","availability":"https://schema.org/InStock","url":"https://lab80.it/it/programmazione/le-regole-del-gioco","price":"0"},"keywords":"ingresso libero"}},{"@type":"ListItem","position":17,"item":{"@type":"Event","name":"Nicholas Lecchi Trio in concerto","startDate":"2026-11-25T21:00:00+01:00","eventStatus":"https://schema.org/EventScheduled","eventAttendanceMode":"https://schema.org/OfflineEventAttendanceMode","location":{"@type":"Place","name":"Marien Platz","address":{"@type":"PostalAddress","addressRegion":"BG","addressCountry":"IT","addressLocality":"Bergamo"}},"url":"https://eventibergamo.it/2026/11/25-mercoledi/","keywords":"trio"}},{"@type":"ListItem","position":18,"item":{"@type":"Event","name":"Tributo Pink Floyd: Shine on Project","startDate":"2026-11-25T21:00:00+01:00","eventStatus":"https://schema.org/EventScheduled","eventAttendanceMode":"https://schema.org/OfflineEventAttendanceMode","location":{"@type":"Place","name":"Seminario Vescovile","address":{"@type":"PostalAddress","addressRegion":"BG","addressCountry":"IT","addressLocality":"Bergamo"}},"url":"https://eventibergamo.it/2026/11/25-mercoledi/","keywords":"tributo, pink floyd"}},{"@type":"ListItem","position":19,"item":{"@type":"Event","name":"Video Nasty","startDate":"2026-11-25T21:00:00+01:00","eventStatus":"https://schema.org/EventScheduled","eventAttendanceMode":"https://schema.org/OfflineEventAttendanceMode","location":{"@type":"Place","name":"Biblioteca di Seriate","address":{"@type":"PostalAddress","addressRegion":"BG","addressCountry":"IT","addressLocality":"Seriate"}},"url":"https://eventibergamo.it/2026/11/25-mercoledi/","keywords":"versione originale"}},{"@type":"ListItem","position":20,"item":{"@type":"Event","name":"Face2Face Party","startDate":"2026-11-25","eventStatus":"https://schema.org/EventScheduled","eventAttendanceMode":"https://schema.org/OfflineEventAttendanceMode","location":{"@type":"Place","name":"Setai Club","address":{"@type":"PostalAddress","addressRegion":"BG","addressCountry":"IT","addressLocality":"Orio al Serio"}},"url":"https://eventibergamo.it/2026/11/25-mercoledi/","keywords":"mercoledì sera"}},{"@type":"ListItem","position":21,"item":{"@type":"Event","name":"Queen Latin Night","startDate":"2026-11-25","eventStatus":"https://schema.org/EventScheduled","eventAttendanceMode":"https://schema.org/OfflineEventAttendanceMode","location":{"@type":"Place","name":"Queen Club","address":{"@type":"PostalAddress","addressRegion":"BG","addressCountry":"IT","addressLocality":"Seriate"}},"url":"https://eventibergamo.it/2026/11/25-mercoledi/","offers":{"@type":"Offer","priceCurrency":"EUR","availability":"https://schema.org/InStock","url":"https://www.instagram.com/p/Df-L-wXtuZD/","price":"0"},"keywords":"latino, bachata"}},{"@type":"ListItem","position":22,"item":{"@type":"Event","name":"Single Party","startDate":"2026-11-25","eventStatus":"https://schema.org/EventScheduled","eventAttendanceMode":"https://schema.org/OfflineEventAttendanceMode","location":{"@type":"Place","name":"Zero Club","address":{"@type":"PostalAddress","addressRegion":"BG","addressCountry":"IT","addressLocality":"Bergamo"}},"url":"https://eventibergamo.it/2026/11/25-mercoledi/","keywords":"single party"}},{"@type":"ListItem","position":23,"item":{"@type":"Event","name":"Tiky Klub del mercoledì","startDate":"2026-11-25","eventStatus":"https://schema.org/EventScheduled","eventAttendanceMode":"https://schema.org/OfflineEventAttendanceMode","location":{"@type":"Place","name":"Tiky Klub","address":{"@type":"PostalAddress","addressRegion":"BG","addressCountry":"IT","addressLocality":"Seriate"}},"url":"https://eventibergamo.it/2026/11/25-mercoledi/","keywords":"18+"}}]}</script>
@@ -251,7 +265,7 @@ if(v)v.hidden=false;
 if(o===q){var h=document.querySelector(".giorno.corrente");if(h)h.classList.add("oggi");}
 })();
 </script>
-<script src="/app.js?v=a74e2bb2a4"></script>
+<script src="/app.js?v=f527339a58"></script>
 <script>(function(){var r=new URLSearchParams(location.search).get("ref");if(r&&/^[a-z0-9-]{1,30}$/i.test(r))window.goatcounter={referrer:r};})();</script><script data-goatcounter="https://eventibergamo.goatcounter.com/count" async src="/conta.js"></script>
 </body>
 </html>

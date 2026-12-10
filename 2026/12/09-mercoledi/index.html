@@ -25,17 +25,30 @@
 <meta name="theme-color" content="#1F1D1B" media="(prefers-color-scheme: dark)">
 <meta name="theme-color" content="#EFE6D6" media="(prefers-color-scheme: light)">
 <link rel="preload" href="/font/archivo-latin-400-normal.woff2" as="font" type="font/woff2" crossorigin>
-<link rel="stylesheet" href="/stile.css?v=f7afceaa23">
+<link rel="stylesheet" href="/stile.css?v=bb45da4b40">
+<script>/* Aspetto: testo più grande e alto contrasto, scelti dal piede (localStorage eb_aspetto, vedi /privacy/) */
+(function(){var h=document.documentElement,K="eb_aspetto",C={g:"testo-grande",c:"contrasto"};h.classList.add("js");
+function leggi(){try{return JSON.parse(localStorage.getItem(K)||"{}")}catch(e){return {}}}
+var a=leggi();for(var k in C)if(a[k])h.classList.add(C[k]);
+function segna(){document.querySelectorAll("[data-aspetto]").forEach(function(b){b.setAttribute("aria-pressed",h.classList.contains(C[b.dataset.aspetto]))})}
+document.addEventListener("DOMContentLoaded",segna);window.ebSegnaAspetto=segna;
+document.addEventListener("click",function(e){var b=e.target.closest&&e.target.closest("[data-aspetto]");if(!b)return;
+var k=b.dataset.aspetto,on=!h.classList.contains(C[k]);h.classList.toggle(C[k],on);var a=leggi();if(on)a[k]=1;else delete a[k];
+try{if(Object.keys(a).length)localStorage.setItem(K,JSON.stringify(a));else localStorage.removeItem(K)}catch(x){}segna();});})();</script>
+<link rel="alternate" hreflang="it" href="https://eventibergamo.it/2026/12/09-mercoledi/">
+<link rel="alternate" hreflang="en" href="https://eventibergamo.it/en/2026/12/09-mercoledi/">
+<link rel="alternate" hreflang="x-default" href="https://eventibergamo.it/2026/12/09-mercoledi/">
 </head>
 <body>
   <main class="guscio" id="app" data-giorno="2026-12-09">
     <header>
-      <div class="marchio"><a href="/"><span class="punto"></span><b>Eventibergamo</b></a></div>
+      <div class="marchio"><a href="/"><span class="punto"></span><b>Eventibergamo</b></a><nav class="lingua" aria-label="Lingua / Language"><a class="lingua-alt sel" href="/2026/12/09-mercoledi/" hreflang="it" lang="it" aria-current="true">IT</a><a class="lingua-alt" href="/en/2026/12/09-mercoledi/" hreflang="en" lang="en">EN</a></nav></div>
       <nav class="tabs" aria-label="Giorni vicini"><a class="tab" href="/2026/12/08-martedi/">← martedì 8 dicembre 2026</a><a class="tab" href="/2026/12/">dicembre 2026</a><a class="tab" href="/2026/12/10-giovedi/">giovedì 10 dicembre 2026 →</a></nav>
       <nav class="tabs speciali" aria-label="Speciali"><a class="tab" href="/santa-lucia-bergamo/">Santa Lucia</a><a class="tab" href="/mercatini-di-natale-bergamo/">Mercatini di Natale</a></nav>
       <div class="occhiello"><span>Eventi a Bergamo</span></div>
       <h1>Mercoledì 9<em>dicembre 2026</em></h1>
       <div class="pillola">33 eventi e 10 film al cinema</div>
+      
       <p class="anticipo" id="passata" hidden>Questa giornata è passata: la trovi qui perché resti consultabile. <a href="/">Vai agli eventi di adesso</a>.</p>
       <p class="anticipo" id="e-oggi" hidden>È oggi.</p>
       <p class="sommario">Concerti, dj set, sagre, mostre e feste a Bergamo città e in provincia
@@ -47,112 +60,112 @@
         <div class="ora">09:30</div>
         <div class="corpo">
           <div class="nome"><i>🛍️</i><a class="vai" href="/evento/2026-12-09-mercatino-villaggio-di-natale/">Mercatino Villaggio di Natale</a></div>
-          <div class="dove"><a href="/locale/viale-papa-giovanni-xxiii-bergamo/">Viale Papa Giovanni XXIII, Bergamo</a> <span class="zona">Centro</span> </div>
+          <div class="dove"><a href="/locale/viale-papa-giovanni-xxiii-bergamo/">Viale Papa Giovanni XXIII, Bergamo</a> <span class="zona" data-z="Centro">Centro</span> </div>
         </div>
         <div class="prezzo nd">n.d.</div>
       </li><li data-cat="altro">
         <div class="ora">09:30</div>
         <div class="corpo">
           <div class="nome"><i>✨</i><a class="vai" href="/evento/2026-12-09-spazio-gioco-cresciamo-giocando/">Spazio Gioco - Cresciamo Giocando</a></div>
-          <div class="dove">Fondazione Paolo Boselli, San Giovanni Bianco <span class="zona">Valli</span> </div>
+          <div class="dove">Fondazione Paolo Boselli, San Giovanni Bianco <span class="zona" data-z="Valli">Valli</span> </div>
         </div>
         <div class="prezzo nd">n.d.</div>
       </li><li data-cat="sagra">
         <div class="ora">14:30</div>
         <div class="corpo">
           <div class="nome"><i>🎉</i><a class="vai" href="/evento/2026-12-09-christmas-yoga/">Christmas yoga</a></div>
-          <div class="dove">Officina delle Arti, Onore <span class="zona">Valli</span> </div>
+          <div class="dove">Officina delle Arti, Onore <span class="zona" data-z="Valli">Valli</span> </div>
         </div>
         <div class="prezzo nd">n.d.</div>
       </li><li data-cat="teatro">
         <div class="ora">14:30</div>
         <div class="corpo">
           <div class="nome"><i>🎭</i><a class="vai" href="/evento/2026-12-09-papavero-spettacolo/">Papavero Spettacolo</a></div>
-          <div class="dove">Palafeste, Grumello del Monte <span class="zona">Bassa</span> </div>
+          <div class="dove">Palafeste, Grumello del Monte <span class="zona" data-z="Bassa">Bassa</span> </div>
         </div>
         <div class="prezzo nd">n.d.</div>
       </li><li data-cat="incontro">
         <div class="ora">15:00</div>
         <div class="corpo">
           <div class="nome"><i>📚</i><a class="vai" href="/evento/2026-12-09-boccaccio-il-decameron/">Boccaccio, il Decameron</a></div>
-          <div class="dove">Centro Salesiano don Bosco, sala Mons. Rainoni, Treviglio <span class="zona">Bassa</span> </div>
+          <div class="dove">Centro Salesiano don Bosco, sala Mons. Rainoni, Treviglio <span class="zona" data-z="Bassa">Bassa</span> </div>
         </div>
         <div class="prezzo nd">n.d.</div>
       </li><li data-cat="incontro">
         <div class="ora">15:00</div>
         <div class="corpo">
           <div class="nome"><i>📚</i><a class="vai" href="/evento/2026-12-09-dannunzio-il-poeta-armato/">D’Annunzio: il poeta armato</a></div>
-          <div class="dove">Biblioteca di Albino, Albino <span class="zona">Valli</span> </div>
+          <div class="dove">Biblioteca di Albino, Albino <span class="zona" data-z="Valli">Valli</span> </div>
         </div>
         <div class="prezzo">gratis</div>
       </li><li data-cat="sagra">
         <div class="ora">15:00</div>
         <div class="corpo">
           <div class="nome"><i>🎉</i><a class="vai" href="/evento/2026-12-09-festa-di-natale/">Festa di Natale</a></div>
-          <div class="dove">Oratorio, Lovere <span class="zona">Valli</span> </div>
+          <div class="dove">Oratorio, Lovere <span class="zona" data-z="Valli">Valli</span> </div>
         </div>
         <div class="prezzo nd">n.d.</div>
       </li><li data-cat="cinema">
         <div class="ora">15:00</div>
         <div class="corpo">
           <div class="nome"><i>🎬</i><a class="vai" href="/evento/2026-12-09-metropolis-un-secolo-dopo-il-film-che-interroga-il-present/">Metropolis, un secolo dopo: il film che interroga il present</a></div>
-          <div class="dove">Cinema San Marco, Bergamo <span class="zona">Centro</span> </div>
+          <div class="dove">Cinema San Marco, Bergamo <span class="zona" data-z="Centro">Centro</span> </div>
         </div>
         <div class="prezzo">gratis</div>
       </li><li data-cat="visita">
         <div class="ora">15:00</div>
         <div class="corpo">
           <div class="nome"><i>🏛️</i><a class="vai" href="/evento/2026-12-09-visita-guidata/">Visita guidata</a></div>
-          <div class="dove">MAST Museo Archeologico Storico Treviglio, Treviglio <span class="zona">Bassa</span> </div>
+          <div class="dove">MAST Museo Archeologico Storico Treviglio, Treviglio <span class="zona" data-z="Bassa">Bassa</span> </div>
         </div>
         <div class="prezzo nd">n.d.</div>
       </li><li data-cat="famiglia">
         <div class="ora">16:00</div>
         <div class="corpo">
           <div class="nome"><i>🧸</i><a class="vai" href="/evento/2026-12-09-lufficio-postale-di-babbo-natale-arriva-in-biblioteca/">L’ufficio postale di Babbo Natale arriva in biblioteca</a></div>
-          <div class="dove">Biblioteca di San Paolo d'Argon, San Paolo d'Argon <span class="zona">Bassa</span> </div>
+          <div class="dove">Biblioteca di San Paolo d'Argon, San Paolo d'Argon <span class="zona" data-z="Bassa">Bassa</span> </div>
         </div>
         <div class="prezzo nd">n.d.</div>
       </li><li data-cat="incontro">
         <div class="ora">16:30</div>
         <div class="corpo">
           <div class="nome"><i>📚</i><a class="vai" href="/evento/2026-12-09-storie-d-inverno-letture-di-natale-in-biblioteca/">Storie d'Inverno - Letture di Natale in Biblioteca</a></div>
-          <div class="dove">Biblioteca Comunale, Sarnico <span class="zona">Valli</span> </div>
+          <div class="dove">Biblioteca Comunale, Sarnico <span class="zona" data-z="Valli">Valli</span> </div>
         </div>
         <div class="prezzo nd">n.d.</div>
       </li><li data-cat="famiglia">
         <div class="ora">16:45</div>
         <div class="corpo">
           <div class="nome"><i>🧸</i><a class="vai" href="/evento/2026-12-09-santa-lucia-ha-il-suo-asinello-le-biblioteche-hanno-un-nuov/">Santa Lucia ha il suo asinello, le biblioteche hanno un nuov</a></div>
-          <div class="dove">Biblioteca Galizzi, Bergamo <span class="zona">Centro</span> </div>
+          <div class="dove">Biblioteca Galizzi, Bergamo <span class="zona" data-z="Centro">Centro</span> </div>
         </div>
         <div class="prezzo nd">n.d.</div>
       </li><li data-cat="visita">
         <div class="ora">17:00</div>
         <div class="corpo">
           <div class="nome"><i>🏛️</i><a class="vai" href="/evento/2026-12-09-apertura-straordinaria-del-mast-museo-archeologico-storico/">Apertura straordinaria del MAST – Museo Archeologico Storico</a></div>
-          <div class="dove">Museo Archeologico e Storico Treviglio - MAST, Treviglio <span class="zona">Bassa</span> </div>
+          <div class="dove">Museo Archeologico e Storico Treviglio - MAST, Treviglio <span class="zona" data-z="Bassa">Bassa</span> </div>
         </div>
         <div class="prezzo nd">n.d.</div>
       </li><li data-cat="visita">
         <div class="ora">17:30</div>
         <div class="corpo">
           <div class="nome"><i>🏛️</i><a class="vai" href="/evento/2026-12-09-capolavori-le-scuole-allievi-di-torino-e-dalmine/">Capolavori. Le scuole allievi di Torino e Dalmine</a></div>
-          <div class="dove">Fondazione Dalmine, Dalmine <span class="zona">Bassa</span> </div>
+          <div class="dove">Fondazione Dalmine, Dalmine <span class="zona" data-z="Bassa">Bassa</span> </div>
         </div>
         <div class="prezzo">gratis</div>
       </li><li data-cat="laboratorio">
         <div class="ora">18:30</div>
         <div class="corpo">
           <div class="nome"><i>🛠️</i><a class="vai" href="/evento/2026-12-09-pratica-yoga/">Pratica yoga</a></div>
-          <div class="dove"><a href="/locale/gres-art-671-bergamo/">Gres art 671, Bergamo</a> <span class="zona">Centro</span> </div>
+          <div class="dove"><a href="/locale/gres-art-671-bergamo/">Gres art 671, Bergamo</a> <span class="zona" data-z="Centro">Centro</span> </div>
         </div>
         <div class="prezzo pay">15€</div>
       </li><li data-cat="sport">
         <div class="ora">18:30</div>
         <div class="corpo">
           <div class="nome"><i>🥾</i><a class="vai" href="/evento/2026-12-09-yoga-popolare/">Yoga popolare</a></div>
-          <div class="dove">C.S.A. Pacì Paciana, Bergamo <span class="zona">Centro</span> </div>
+          <div class="dove">C.S.A. Pacì Paciana, Bergamo <span class="zona" data-z="Centro">Centro</span> </div>
           <div class="kw"><span>yoga</span></div>
         </div>
         <div class="prezzo nd">n.d.</div>
@@ -160,21 +173,21 @@
         <div class="ora">19:00</div>
         <div class="corpo">
           <div class="nome"><i>🍷</i><a class="vai" href="/evento/2026-12-09-aperitivo-e-serata-con-i-tarocchi/">Aperitivo e serata con i Tarocchi</a></div>
-          <div class="dove">Enoteca numero 14, Pedrengo <span class="zona">Centro</span> </div>
+          <div class="dove">Enoteca numero 14, Pedrengo <span class="zona" data-z="Centro">Centro</span> </div>
         </div>
         <div class="prezzo nd">n.d.</div>
       </li><li data-cat="laboratorio">
         <div class="ora">19:00</div>
         <div class="corpo">
           <div class="nome"><i>🛠️</i><a class="vai" href="/evento/2026-12-09-corso-canva-social-edition/">Corso Canva Social Edition</a></div>
-          <div class="dove">Spazio GIO22, Gandino <span class="zona">Valli</span> </div>
+          <div class="dove">Spazio GIO22, Gandino <span class="zona" data-z="Valli">Valli</span> </div>
         </div>
         <div class="prezzo">gratis</div>
       </li><li data-cat="laboratorio">
         <div class="ora">19:30</div>
         <div class="corpo">
           <div class="nome"><i>🛠️</i><a class="vai" href="/evento/2026-12-09-emozioni-in-fiore-centrotavola-natalizio/">Emozioni in fiore: centrotavola natalizio</a></div>
-          <div class="dove"><a href="/locale/ninfea-social-club-sorisole/">Ninfea Social Club, Sorisole</a> <span class="zona">Centro</span> </div>
+          <div class="dove"><a href="/locale/ninfea-social-club-sorisole/">Ninfea Social Club, Sorisole</a> <span class="zona" data-z="Centro">Centro</span> </div>
           <div class="kw"><span>natale</span><span>aperitivo</span></div>
         </div>
         <div class="prezzo pay">45€</div>
@@ -182,7 +195,7 @@
         <div class="ora">19:30</div>
         <div class="corpo">
           <div class="nome"><i>🛠️</i><a class="vai" href="/evento/2026-12-09-gioielli-in-resina/">Gioielli in resina</a></div>
-          <div class="dove"><a href="/locale/daste-bergamo/">DASTE, Bergamo</a> <span class="zona">Centro</span> </div>
+          <div class="dove"><a href="/locale/daste-bergamo/">DASTE, Bergamo</a> <span class="zona" data-z="Centro">Centro</span> </div>
           <div class="kw"><span>resina</span><span>aperitivo</span><span>gioielli</span></div>
         </div>
         <div class="prezzo nd">n.d.</div>
@@ -190,7 +203,7 @@
         <div class="ora">20:00<small>→ 23:00</small></div>
         <div class="corpo">
           <div class="nome"><i>🎧</i><a class="vai" href="/evento/2026-12-09-dj-iskra/">DJ Iskra</a></div>
-          <div class="dove"><a href="/locale/circolo-al-bafo-seriate/">Circolo Al Bafo, Seriate</a> <span class="zona">Centro</span> </div>
+          <div class="dove"><a href="/locale/circolo-al-bafo-seriate/">Circolo Al Bafo, Seriate</a> <span class="zona" data-z="Centro">Centro</span> </div>
           <div class="kw"><span>metal</span><span>prog</span><span>rock</span><span>dark</span></div>
         </div>
         <div class="prezzo nd">n.d.</div>
@@ -198,7 +211,7 @@
         <div class="ora">20:00</div>
         <div class="corpo">
           <div class="nome"><i>💃</i><a class="vai" href="/evento/2026-12-09-tango/">Tango</a></div>
-          <div class="dove">NXT Bergamo, Piazzale degli Alpini, Bergamo <span class="zona">Centro</span> </div>
+          <div class="dove">NXT Bergamo, Piazzale degli Alpini, Bergamo <span class="zona" data-z="Centro">Centro</span> </div>
           <div class="kw"><span>tango</span></div>
         </div>
         <div class="prezzo">gratis</div>
@@ -206,28 +219,28 @@
         <div class="ora">20:30</div>
         <div class="corpo">
           <div class="nome"><i>✨</i><a class="vai" href="/evento/2026-12-09-i-mercoledi-in-allegria/">I Mercoledì in Allegria</a></div>
-          <div class="dove">Sala Polifunzionale di Piazza Brembana, Piazza Brembana <span class="zona">Valli</span> </div>
+          <div class="dove">Sala Polifunzionale di Piazza Brembana, Piazza Brembana <span class="zona" data-z="Valli">Valli</span> </div>
         </div>
         <div class="prezzo nd">n.d.</div>
       </li><li data-cat="incontro">
         <div class="ora">20:30</div>
         <div class="corpo">
           <div class="nome"><i>📚</i><a class="vai" href="/evento/2026-12-09-siamo-sicuri-di-avere-le-idee-chiare/">Siamo sicuri di avere le idee chiare?</a></div>
-          <div class="dove">Sala consigliare, Capriate San Gervasio <span class="zona">Isola</span> </div>
+          <div class="dove">Sala consigliare, Capriate San Gervasio <span class="zona" data-z="Isola">Isola</span> </div>
         </div>
         <div class="prezzo">gratis</div>
       </li><li data-cat="cinema">
         <div class="ora">20:45</div>
         <div class="corpo">
           <div class="nome"><i>🎬</i><a class="vai" href="/evento/2026-12-09-le-citta-di-pianura/">Le città di pianura</a></div>
-          <div class="dove"><a href="/locale/cinema-teatro-loverini-gandino/">Cinema Teatro Loverini, Gandino</a> <span class="zona">Valli</span> </div>
+          <div class="dove"><a href="/locale/cinema-teatro-loverini-gandino/">Cinema Teatro Loverini, Gandino</a> <span class="zona" data-z="Valli">Valli</span> </div>
         </div>
         <div class="prezzo pay">32€</div>
       </li><li data-cat="torneo">
         <div class="ora">21:00</div>
         <div class="corpo">
           <div class="nome"><i>🎲</i><a class="vai" href="/evento/2026-12-09-calcetto-boaro/">Calcetto Boaro</a></div>
-          <div class="dove"><a href="/locale/ninfea-social-club-sorisole/">Ninfea Social Club, Sorisole</a> <span class="zona">Centro</span> </div>
+          <div class="dove"><a href="/locale/ninfea-social-club-sorisole/">Ninfea Social Club, Sorisole</a> <span class="zona" data-z="Centro">Centro</span> </div>
           <div class="kw"><span>calcio balilla</span></div>
         </div>
         <div class="prezzo">gratis</div>
@@ -235,42 +248,42 @@
         <div class="ora">21:00</div>
         <div class="corpo">
           <div class="nome"><i>✨</i><a class="vai" href="/evento/2026-12-09-per-silenzio-e-vento/">Per Silenzio e Vento</a></div>
-          <div class="dove">Cinema di Branzi, Branzi <span class="zona">Valli</span> </div>
+          <div class="dove">Cinema di Branzi, Branzi <span class="zona" data-z="Valli">Valli</span> </div>
         </div>
         <div class="prezzo nd">n.d.</div>
       </li><li data-cat="dj">
         <div class="ora">—</div>
         <div class="corpo">
           <div class="nome"><i>🎧</i><a class="vai" href="/evento/2026-12-09-buena-vibra-mercoledi-latino-garota-de-ipanema/">Buena Vibra, mercoledì latino @ Garota de Ipanema</a></div>
-          <div class="dove"><a href="/locale/garota-de-ipanema-curno/">Garota de Ipanema, Curno</a> <span class="zona">Centro</span> </div>
+          <div class="dove"><a href="/locale/garota-de-ipanema-curno/">Garota de Ipanema, Curno</a> <span class="zona" data-z="Centro">Centro</span> </div>
         </div>
         <div class="prezzo nd">n.d.</div>
       </li><li data-cat="altro">
         <div class="ora">—</div>
         <div class="corpo">
           <div class="nome"><i>✨</i><a class="vai" href="/evento/2026-12-09-flag-this-party-tutti-i-mercoledi-in-cafeteria/">FLAG This Party, tutti i mercoledì in Cafeteria!</a></div>
-          <div class="dove">Cafeteria Treviolo, Treviolo <span class="zona">Centro</span> </div>
+          <div class="dove">Cafeteria Treviolo, Treviolo <span class="zona" data-z="Centro">Centro</span> </div>
         </div>
         <div class="prezzo nd">n.d.</div>
       </li><li data-cat="dj">
         <div class="ora">—</div>
         <div class="corpo">
           <div class="nome"><i>🎧</i><a class="vai" href="/evento/2026-12-09-face2face-party-discoteca-setai/">Face2Face Party @ discoteca Setai</a></div>
-          <div class="dove"><a href="/locale/setai-club-orio-al-serio/">Setai Club, Orio al Serio</a> <span class="zona">Centro</span> </div>
+          <div class="dove"><a href="/locale/setai-club-orio-al-serio/">Setai Club, Orio al Serio</a> <span class="zona" data-z="Centro">Centro</span> </div>
         </div>
         <div class="prezzo nd">n.d.</div>
       </li><li data-cat="dj">
         <div class="ora">—</div>
         <div class="corpo">
           <div class="nome"><i>🎧</i><a class="vai" href="/evento/2026-12-09-please/">Please</a></div>
-          <div class="dove"><a href="/locale/zero-club-bergamo/">Zero Club, Bergamo</a> <span class="zona">Centro</span> </div>
+          <div class="dove"><a href="/locale/zero-club-bergamo/">Zero Club, Bergamo</a> <span class="zona" data-z="Centro">Centro</span> </div>
         </div>
         <div class="prezzo">gratis</div>
       </li><li data-cat="dj">
         <div class="ora">—</div>
         <div class="corpo">
           <div class="nome"><i>🎧</i><a class="vai" href="/evento/2026-12-09-queen-latin-night/">Queen Latin Night</a></div>
-          <div class="dove"><a href="/locale/queen-club-seriate/">Queen Club, Seriate</a> <span class="zona">Centro</span> </div>
+          <div class="dove"><a href="/locale/queen-club-seriate/">Queen Club, Seriate</a> <span class="zona" data-z="Centro">Centro</span> </div>
           <div class="kw"><span>latino</span><span>salsa</span><span>bachata</span></div>
         </div>
         <div class="prezzo">gratis</div>
@@ -278,7 +291,7 @@
         <div class="ora">—</div>
         <div class="corpo">
           <div class="nome"><i>🍷</i><a class="vai" href="/evento/2026-12-09-the-dinner-club/">The Dinner Club</a></div>
-          <div class="dove"><a href="/locale/cafeteria-treviolo/">Cafeteria, Treviolo</a> <span class="zona">Centro</span> </div>
+          <div class="dove"><a href="/locale/cafeteria-treviolo/">Cafeteria, Treviolo</a> <span class="zona" data-z="Centro">Centro</span> </div>
           <div class="kw"><span>menù fisso</span></div>
         </div>
         <div class="prezzo pay">20€</div>
@@ -289,11 +302,12 @@
     <footer class="piede">
     <div class="occhiello"><span>Scrivici</span></div>
     <div class="contatti"><a href="https://instagram.com/eventibergamo" rel="noopener">@eventibergamo</a></div>
-    <div class="trame"><a href="/oggi/">Oggi</a><a href="/weekend/">Weekend</a><a href="/santa-lucia-bergamo/">Santa Lucia</a><a href="/mercatini-di-natale-bergamo/">Mercatini di Natale</a><a href="/capodanno-bergamo/">Capodanno</a><a href="/2026/12/">Dicembre 2026</a><a href="/cinema/">Cinema</a><a href="/discoteche/">Discoteche</a><a href="/zona/centro/">Centro</a><a href="/zona/valli/">Valli</a><a href="/zona/bassa/">Bassa</a><a href="/zona/isola/">Isola</a><a href="/categoria/dj/">Dj set / party</a><a href="/categoria/live/">Concerti e live</a><a href="/categoria/incontro/">Incontri e libri</a><a href="/categoria/sagra/">Sagre e feste</a><a href="/categoria/altro/">Altro</a><a href="/categoria/teatro/">Teatro e spettacoli</a><a href="/categoria/mercatino/">Mercatini</a><a href="/categoria/cinema/">Cinema e proiezioni</a><a href="/categoria/visita/">Visite guidate</a><a href="/categoria/famiglia/">Con i bambini</a><a href="/categoria/aperitivo/">Aperitivi e serate</a><a href="/categoria/cena/">Cene e degustazioni</a><a href="/categoria/danza/">Danza</a><a href="/categoria/laboratorio/">Laboratori</a><a href="/categoria/sport/">Sport e outdoor</a><a href="/categoria/mostra/">Mostre e arte</a><a href="/categoria/torneo/">Giochi e tornei</a><a href="/archivio/">Archivio</a></div>
     <p class="minuto">
       Dove c'è scritto <strong>n.d.</strong> il prezzo non è pubblicato dalle fonti: chiedi all'ingresso.
-      Gli orari possono cambiare — verifica sempre sul canale dell'organizzatore.<br>
-      <a href="/">Home</a> · <a href="/archivio/">Archivio</a> · <a href="/privacy/">Privacy e cookie</a> · Bergamo, città e provincia.</p>
+      Gli orari possono cambiare — verifica sempre sul canale dell'organizzatore.</p>
+    <p class="minuto"><a href="/">Home</a> · <a href="/cinema/">Cinema</a> · <a href="/archivio/">Archivio</a> · <a href="/privacy/">Privacy e cookie</a></p>
+    <p class="minuto piede-link"><a href="/stasera/">Stasera</a> · <a href="/gratis/">Gratis</a> · <a href="/concerti/">Concerti</a> · <a href="/bambini/">Con i bambini</a> · <a href="/aperitivi/">Aperitivi</a> · <a href="/serate-fisse/">Serate fisse</a> · <a href="/locandine/">Locandine</a> · <a href="/artisti/">Dj e artisti</a> · <a href="/calendari/">Calendari</a> · <a href="/numeri/">Bergamo in numeri</a> · <a href="/per-i-locali/">Per i locali</a></p>
+    <p class="minuto aspetto">Aspetto: <button type="button" class="link" data-aspetto="g" aria-pressed="false">Testo più grande</button> · <button type="button" class="link" data-aspetto="c" aria-pressed="false">Alto contrasto</button></p>
   </footer>
   </main>
 <script type="application/ld+json">{"@context":"https://schema.org","@type":"ItemList","name":"Eventi a Bergamo — mercoledì 9 dicembre 2026","itemListElement":[{"@type":"ListItem","position":1,"item":{"@type":"Event","name":"Mercatino Villaggio di Natale","startDate":"2026-12-09T09:30:00+01:00","eventStatus":"https://schema.org/EventScheduled","eventAttendanceMode":"https://schema.org/OfflineEventAttendanceMode","location":{"@type":"Place","name":"Viale Papa Giovanni XXIII","address":{"@type":"PostalAddress","addressRegion":"BG","addressCountry":"IT","addressLocality":"Bergamo"}},"url":"https://eventibergamo.it/evento/2026-12-09-mercatino-villaggio-di-natale/"}},{"@type":"ListItem","position":2,"item":{"@type":"Event","name":"Spazio Gioco - Cresciamo Giocando","startDate":"2026-12-09T09:30:00+01:00","eventStatus":"https://schema.org/EventScheduled","eventAttendanceMode":"https://schema.org/OfflineEventAttendanceMode","location":{"@type":"Place","name":"Fondazione Paolo Boselli","address":{"@type":"PostalAddress","addressRegion":"BG","addressCountry":"IT","addressLocality":"San Giovanni Bianco"}},"url":"https://eventibergamo.it/evento/2026-12-09-spazio-gioco-cresciamo-giocando/"}},{"@type":"ListItem","position":3,"item":{"@type":"Event","name":"Christmas yoga","startDate":"2026-12-09T14:30:00+01:00","eventStatus":"https://schema.org/EventScheduled","eventAttendanceMode":"https://schema.org/OfflineEventAttendanceMode","location":{"@type":"Place","name":"Officina delle Arti","address":{"@type":"PostalAddress","addressRegion":"BG","addressCountry":"IT","addressLocality":"Onore"}},"url":"https://eventibergamo.it/evento/2026-12-09-christmas-yoga/"}},{"@type":"ListItem","position":4,"item":{"@type":"Event","name":"Papavero Spettacolo","startDate":"2026-12-09T14:30:00+01:00","eventStatus":"https://schema.org/EventScheduled","eventAttendanceMode":"https://schema.org/OfflineEventAttendanceMode","location":{"@type":"Place","name":"Palafeste","address":{"@type":"PostalAddress","addressRegion":"BG","addressCountry":"IT","addressLocality":"Grumello del Monte"}},"url":"https://eventibergamo.it/evento/2026-12-09-papavero-spettacolo/"}},{"@type":"ListItem","position":5,"item":{"@type":"Event","name":"Boccaccio, il Decameron","startDate":"2026-12-09T15:00:00+01:00","eventStatus":"https://schema.org/EventScheduled","eventAttendanceMode":"https://schema.org/OfflineEventAttendanceMode","location":{"@type":"Place","name":"Centro Salesiano don Bosco, sala Mons. Rainoni","address":{"@type":"PostalAddress","addressRegion":"BG","addressCountry":"IT","addressLocality":"Treviglio"}},"url":"https://eventibergamo.it/evento/2026-12-09-boccaccio-il-decameron/"}},{"@type":"ListItem","position":6,"item":{"@type":"Event","name":"D’Annunzio: il poeta armato","startDate":"2026-12-09T15:00:00+01:00","eventStatus":"https://schema.org/EventScheduled","eventAttendanceMode":"https://schema.org/OfflineEventAttendanceMode","location":{"@type":"Place","name":"Biblioteca di Albino","address":{"@type":"PostalAddress","addressRegion":"BG","addressCountry":"IT","addressLocality":"Albino"}},"url":"https://eventibergamo.it/evento/2026-12-09-dannunzio-il-poeta-armato/","offers":{"@type":"Offer","priceCurrency":"EUR","availability":"https://schema.org/InStock","url":"https://www.ecodibergamo.it/eventi/eppen/dettaglio/letteratura/albino/lanno-del-fascismo-1922-cronache-della-marcia-su-roma_306094/","price":"0"}}},{"@type":"ListItem","position":7,"item":{"@type":"Event","name":"Festa di Natale","startDate":"2026-12-09T15:00:00+01:00","eventStatus":"https://schema.org/EventScheduled","eventAttendanceMode":"https://schema.org/OfflineEventAttendanceMode","location":{"@type":"Place","name":"Oratorio","address":{"@type":"PostalAddress","addressRegion":"BG","addressCountry":"IT","addressLocality":"Lovere"}},"url":"https://eventibergamo.it/evento/2026-12-09-festa-di-natale/"}},{"@type":"ListItem","position":8,"item":{"@type":"Event","name":"Metropolis, un secolo dopo: il film che interroga il present","startDate":"2026-12-09T15:00:00+01:00","eventStatus":"https://schema.org/EventScheduled","eventAttendanceMode":"https://schema.org/OfflineEventAttendanceMode","location":{"@type":"Place","name":"Cinema San Marco","address":{"@type":"PostalAddress","addressRegion":"BG","addressCountry":"IT","addressLocality":"Bergamo"}},"url":"https://eventibergamo.it/evento/2026-12-09-metropolis-un-secolo-dopo-il-film-che-interroga-il-present/","offers":{"@type":"Offer","priceCurrency":"EUR","availability":"https://schema.org/InStock","url":"https://www.ecodibergamo.it/eventi/eppen/dettaglio/cinema/bergamo/il-male-non-esiste-lo-scontro-tra-comunita-e-logiche-di-sviluppo_307834/","price":"0"}}},{"@type":"ListItem","position":9,"item":{"@type":"Event","name":"Visita guidata","startDate":"2026-12-09T15:00:00+01:00","eventStatus":"https://schema.org/EventScheduled","eventAttendanceMode":"https://schema.org/OfflineEventAttendanceMode","location":{"@type":"Place","name":"MAST Museo Archeologico Storico Treviglio","address":{"@type":"PostalAddress","addressRegion":"BG","addressCountry":"IT","addressLocality":"Treviglio"}},"url":"https://eventibergamo.it/evento/2026-12-09-visita-guidata/"}},{"@type":"ListItem","position":10,"item":{"@type":"Event","name":"L’ufficio postale di Babbo Natale arriva in biblioteca","startDate":"2026-12-09T16:00:00+01:00","eventStatus":"https://schema.org/EventScheduled","eventAttendanceMode":"https://schema.org/OfflineEventAttendanceMode","location":{"@type":"Place","name":"Biblioteca di San Paolo d'Argon","address":{"@type":"PostalAddress","addressRegion":"BG","addressCountry":"IT","addressLocality":"San Paolo d'Argon"}},"url":"https://eventibergamo.it/evento/2026-12-09-lufficio-postale-di-babbo-natale-arriva-in-biblioteca/"}},{"@type":"ListItem","position":11,"item":{"@type":"Event","name":"Storie d'Inverno - Letture di Natale in Biblioteca","startDate":"2026-12-09T16:30:00+01:00","eventStatus":"https://schema.org/EventScheduled","eventAttendanceMode":"https://schema.org/OfflineEventAttendanceMode","location":{"@type":"Place","name":"Biblioteca Comunale","address":{"@type":"PostalAddress","addressRegion":"BG","addressCountry":"IT","addressLocality":"Sarnico"}},"url":"https://eventibergamo.it/evento/2026-12-09-storie-d-inverno-letture-di-natale-in-biblioteca/"}},{"@type":"ListItem","position":12,"item":{"@type":"Event","name":"Santa Lucia ha il suo asinello, le biblioteche hanno un nuov","startDate":"2026-12-09T16:45:00+01:00","eventStatus":"https://schema.org/EventScheduled","eventAttendanceMode":"https://schema.org/OfflineEventAttendanceMode","location":{"@type":"Place","name":"Biblioteca Galizzi","address":{"@type":"PostalAddress","addressRegion":"BG","addressCountry":"IT","addressLocality":"Bergamo"}},"url":"https://eventibergamo.it/evento/2026-12-09-santa-lucia-ha-il-suo-asinello-le-biblioteche-hanno-un-nuov/"}},{"@type":"ListItem","position":13,"item":{"@type":"Event","name":"Apertura straordinaria del MAST – Museo Archeologico Storico","startDate":"2026-12-09T17:00:00+01:00","eventStatus":"https://schema.org/EventScheduled","eventAttendanceMode":"https://schema.org/OfflineEventAttendanceMode","location":{"@type":"Place","name":"Museo Archeologico e Storico Treviglio - MAST","address":{"@type":"PostalAddress","addressRegion":"BG","addressCountry":"IT","addressLocality":"Treviglio"}},"url":"https://eventibergamo.it/evento/2026-12-09-apertura-straordinaria-del-mast-museo-archeologico-storico/"}},{"@type":"ListItem","position":14,"item":{"@type":"Event","name":"Capolavori. Le scuole allievi di Torino e Dalmine","startDate":"2026-12-09T17:30:00+01:00","eventStatus":"https://schema.org/EventScheduled","eventAttendanceMode":"https://schema.org/OfflineEventAttendanceMode","location":{"@type":"Place","name":"Fondazione Dalmine","address":{"@type":"PostalAddress","addressRegion":"BG","addressCountry":"IT","addressLocality":"Dalmine"}},"url":"https://eventibergamo.it/evento/2026-12-09-capolavori-le-scuole-allievi-di-torino-e-dalmine/","offers":{"@type":"Offer","priceCurrency":"EUR","availability":"https://schema.org/InStock","url":"https://www.ecodibergamo.it/eventi/eppen/dettaglio/visite_guidate/dalmine/capolavori-le-scuole-allievi-di-torino-e-dalmine_308007/","price":"0"}}},{"@type":"ListItem","position":15,"item":{"@type":"Event","name":"Pratica yoga","startDate":"2026-12-09T18:30:00+01:00","eventStatus":"https://schema.org/EventScheduled","eventAttendanceMode":"https://schema.org/OfflineEventAttendanceMode","location":{"@type":"Place","name":"Gres art 671","address":{"@type":"PostalAddress","addressRegion":"BG","addressCountry":"IT","addressLocality":"Bergamo"}},"url":"https://eventibergamo.it/evento/2026-12-09-pratica-yoga/","offers":{"@type":"Offer","priceCurrency":"EUR","availability":"https://schema.org/InStock","url":"https://www.ecodibergamo.it/eventi/eppen/dettaglio/corsi/bergamo/pratica-yoga_306159/","price":"15"}}},{"@type":"ListItem","position":16,"item":{"@type":"Event","name":"Yoga popolare","startDate":"2026-12-09T18:30:00+01:00","eventStatus":"https://schema.org/EventScheduled","eventAttendanceMode":"https://schema.org/OfflineEventAttendanceMode","location":{"@type":"Place","name":"C.S.A. Pacì Paciana","address":{"@type":"PostalAddress","addressRegion":"BG","addressCountry":"IT","addressLocality":"Bergamo"}},"url":"https://eventibergamo.it/evento/2026-12-09-yoga-popolare/","keywords":"yoga"}},{"@type":"ListItem","position":17,"item":{"@type":"Event","name":"Aperitivo e serata con i Tarocchi","startDate":"2026-12-09T19:00:00+01:00","eventStatus":"https://schema.org/EventScheduled","eventAttendanceMode":"https://schema.org/OfflineEventAttendanceMode","location":{"@type":"Place","name":"Enoteca numero 14","address":{"@type":"PostalAddress","addressRegion":"BG","addressCountry":"IT","addressLocality":"Pedrengo"}},"url":"https://eventibergamo.it/evento/2026-12-09-aperitivo-e-serata-con-i-tarocchi/"}},{"@type":"ListItem","position":18,"item":{"@type":"Event","name":"Corso Canva Social Edition","startDate":"2026-12-09T19:00:00+01:00","eventStatus":"https://schema.org/EventScheduled","eventAttendanceMode":"https://schema.org/OfflineEventAttendanceMode","location":{"@type":"Place","name":"Spazio GIO22","address":{"@type":"PostalAddress","addressRegion":"BG","addressCountry":"IT","addressLocality":"Gandino"}},"url":"https://eventibergamo.it/evento/2026-12-09-corso-canva-social-edition/","offers":{"@type":"Offer","priceCurrency":"EUR","availability":"https://schema.org/InStock","url":"https://www.ecodibergamo.it/eventi/eppen/dettaglio/corsi/gandino/corso-canva-social-edition_307985/","price":"0"}}},{"@type":"ListItem","position":19,"item":{"@type":"Event","name":"Emozioni in fiore: centrotavola natalizio","startDate":"2026-12-09T19:30:00+01:00","eventStatus":"https://schema.org/EventScheduled","eventAttendanceMode":"https://schema.org/OfflineEventAttendanceMode","location":{"@type":"Place","name":"Ninfea Social Club","address":{"@type":"PostalAddress","addressRegion":"BG","addressCountry":"IT","addressLocality":"Sorisole"}},"url":"https://eventibergamo.it/evento/2026-12-09-emozioni-in-fiore-centrotavola-natalizio/","offers":{"@type":"Offer","priceCurrency":"EUR","availability":"https://schema.org/InStock","url":"https://www.instagram.com/p/Dgeu84oorcp/","price":"45"},"keywords":"natale, aperitivo"}},{"@type":"ListItem","position":20,"item":{"@type":"Event","name":"Gioielli in resina","startDate":"2026-12-09T19:30:00+01:00","eventStatus":"https://schema.org/EventScheduled","eventAttendanceMode":"https://schema.org/OfflineEventAttendanceMode","location":{"@type":"Place","name":"DASTE","address":{"@type":"PostalAddress","addressRegion":"BG","addressCountry":"IT","addressLocality":"Bergamo"}},"url":"https://eventibergamo.it/evento/2026-12-09-gioielli-in-resina/","keywords":"resina, aperitivo, gioielli"}},{"@type":"ListItem","position":21,"item":{"@type":"Event","name":"DJ Iskra","startDate":"2026-12-09T20:00:00+01:00","eventStatus":"https://schema.org/EventScheduled","eventAttendanceMode":"https://schema.org/OfflineEventAttendanceMode","location":{"@type":"Place","name":"Circolo Al Bafo","address":{"@type":"PostalAddress","addressRegion":"BG","addressCountry":"IT","addressLocality":"Seriate"}},"url":"https://eventibergamo.it/evento/2026-12-09-dj-iskra/","endDate":"2026-12-09T23:00:00+01:00","keywords":"metal, prog, rock, dark"}},{"@type":"ListItem","position":22,"item":{"@type":"Event","name":"Tango","startDate":"2026-12-09T20:00:00+01:00","eventStatus":"https://schema.org/EventScheduled","eventAttendanceMode":"https://schema.org/OfflineEventAttendanceMode","location":{"@type":"Place","name":"NXT Bergamo, Piazzale degli Alpini","address":{"@type":"PostalAddress","addressRegion":"BG","addressCountry":"IT","addressLocality":"Bergamo"}},"url":"https://eventibergamo.it/evento/2026-12-09-tango/","offers":{"@type":"Offer","priceCurrency":"EUR","availability":"https://schema.org/InStock","url":"https://www.instagram.com/p/DgH_NBhC3ax/","price":"0"},"keywords":"tango"}},{"@type":"ListItem","position":23,"item":{"@type":"Event","name":"I Mercoledì in Allegria","startDate":"2026-12-09T20:30:00+01:00","eventStatus":"https://schema.org/EventScheduled","eventAttendanceMode":"https://schema.org/OfflineEventAttendanceMode","location":{"@type":"Place","name":"Sala Polifunzionale di Piazza Brembana","address":{"@type":"PostalAddress","addressRegion":"BG","addressCountry":"IT","addressLocality":"Piazza Brembana"}},"url":"https://eventibergamo.it/evento/2026-12-09-i-mercoledi-in-allegria/"}},{"@type":"ListItem","position":24,"item":{"@type":"Event","name":"Siamo sicuri di avere le idee chiare?","startDate":"2026-12-09T20:30:00+01:00","eventStatus":"https://schema.org/EventScheduled","eventAttendanceMode":"https://schema.org/OfflineEventAttendanceMode","location":{"@type":"Place","name":"Sala consigliare","address":{"@type":"PostalAddress","addressRegion":"BG","addressCountry":"IT","addressLocality":"Capriate San Gervasio"}},"url":"https://eventibergamo.it/evento/2026-12-09-siamo-sicuri-di-avere-le-idee-chiare/","offers":{"@type":"Offer","priceCurrency":"EUR","availability":"https://schema.org/InStock","url":"https://www.ecodibergamo.it/eventi/eppen/dettaglio/incontri/capriate-san-gervasio/lo-sapevate-che-le-disposizioni-anticipate-di-trattamento-dat-permettono-di-co_305850/","price":"0"}}},{"@type":"ListItem","position":25,"item":{"@type":"Event","name":"Le città di pianura","startDate":"2026-12-09T20:45:00+01:00","eventStatus":"https://schema.org/EventScheduled","eventAttendanceMode":"https://schema.org/OfflineEventAttendanceMode","location":{"@type":"Place","name":"Cinema Teatro Loverini","address":{"@type":"PostalAddress","addressRegion":"BG","addressCountry":"IT","addressLocality":"Gandino"}},"url":"https://eventibergamo.it/evento/2026-12-09-le-citta-di-pianura/","offers":{"@type":"Offer","priceCurrency":"EUR","availability":"https://schema.org/InStock","url":"https://www.ecodibergamo.it/eventi/eppen/dettaglio/cinema/gandino/le-citta-di-pianura-cineforum-della-val-gandino_306086/","price":"32"}}},{"@type":"ListItem","position":26,"item":{"@type":"Event","name":"Calcetto Boaro","startDate":"2026-12-09T21:00:00+01:00","eventStatus":"https://schema.org/EventScheduled","eventAttendanceMode":"https://schema.org/OfflineEventAttendanceMode","location":{"@type":"Place","name":"Ninfea Social Club","address":{"@type":"PostalAddress","addressRegion":"BG","addressCountry":"IT","addressLocality":"Sorisole"}},"url":"https://eventibergamo.it/evento/2026-12-09-calcetto-boaro/","offers":{"@type":"Offer","priceCurrency":"EUR","availability":"https://schema.org/InStock","url":"https://www.instagram.com/p/DgqLefnjRgY/","price":"0"},"keywords":"calcio balilla"}},{"@type":"ListItem","position":27,"item":{"@type":"Event","name":"Per Silenzio e Vento","startDate":"2026-12-09T21:00:00+01:00","eventStatus":"https://schema.org/EventScheduled","eventAttendanceMode":"https://schema.org/OfflineEventAttendanceMode","location":{"@type":"Place","name":"Cinema di Branzi","address":{"@type":"PostalAddress","addressRegion":"BG","addressCountry":"IT","addressLocality":"Branzi"}},"url":"https://eventibergamo.it/evento/2026-12-09-per-silenzio-e-vento/"}},{"@type":"ListItem","position":28,"item":{"@type":"Event","name":"Buena Vibra, mercoledì latino @ Garota de Ipanema","startDate":"2026-12-09","eventStatus":"https://schema.org/EventScheduled","eventAttendanceMode":"https://schema.org/OfflineEventAttendanceMode","location":{"@type":"Place","name":"Garota de Ipanema","address":{"@type":"PostalAddress","addressRegion":"BG","addressCountry":"IT","addressLocality":"Curno"}},"url":"https://eventibergamo.it/evento/2026-12-09-buena-vibra-mercoledi-latino-garota-de-ipanema/"}},{"@type":"ListItem","position":29,"item":{"@type":"Event","name":"FLAG This Party, tutti i mercoledì in Cafeteria!","startDate":"2026-12-09","eventStatus":"https://schema.org/EventScheduled","eventAttendanceMode":"https://schema.org/OfflineEventAttendanceMode","location":{"@type":"Place","name":"Cafeteria Treviolo","address":{"@type":"PostalAddress","addressRegion":"BG","addressCountry":"IT","addressLocality":"Treviolo"}},"url":"https://eventibergamo.it/evento/2026-12-09-flag-this-party-tutti-i-mercoledi-in-cafeteria/"}},{"@type":"ListItem","position":30,"item":{"@type":"Event","name":"Face2Face Party @ discoteca Setai","startDate":"2026-12-09","eventStatus":"https://schema.org/EventScheduled","eventAttendanceMode":"https://schema.org/OfflineEventAttendanceMode","location":{"@type":"Place","name":"Setai Club","address":{"@type":"PostalAddress","addressRegion":"BG","addressCountry":"IT","addressLocality":"Orio al Serio"}},"url":"https://eventibergamo.it/evento/2026-12-09-face2face-party-discoteca-setai/"}},{"@type":"ListItem","position":31,"item":{"@type":"Event","name":"Please","startDate":"2026-12-09","eventStatus":"https://schema.org/EventScheduled","eventAttendanceMode":"https://schema.org/OfflineEventAttendanceMode","location":{"@type":"Place","name":"Zero Club","address":{"@type":"PostalAddress","addressRegion":"BG","addressCountry":"IT","addressLocality":"Bergamo"}},"url":"https://eventibergamo.it/evento/2026-12-09-please/","offers":{"@type":"Offer","priceCurrency":"EUR","availability":"https://schema.org/InStock","url":"https://www.instagram.com/p/DgiQ0P5ofcU/","price":"0"}}},{"@type":"ListItem","position":32,"item":{"@type":"Event","name":"Queen Latin Night","startDate":"2026-12-09","eventStatus":"https://schema.org/EventScheduled","eventAttendanceMode":"https://schema.org/OfflineEventAttendanceMode","location":{"@type":"Place","name":"Queen Club","address":{"@type":"PostalAddress","addressRegion":"BG","addressCountry":"IT","addressLocality":"Seriate"}},"url":"https://eventibergamo.it/evento/2026-12-09-queen-latin-night/","offers":{"@type":"Offer","priceCurrency":"EUR","availability":"https://schema.org/InStock","url":"https://www.instagram.com/p/Dgk3QEFR95a/","price":"0"},"keywords":"latino, salsa, bachata"}},{"@type":"ListItem","position":33,"item":{"@type":"Event","name":"The Dinner Club","startDate":"2026-12-09","eventStatus":"https://schema.org/EventScheduled","eventAttendanceMode":"https://schema.org/OfflineEventAttendanceMode","location":{"@type":"Place","name":"Cafeteria","address":{"@type":"PostalAddress","addressRegion":"BG","addressCountry":"IT","addressLocality":"Treviolo"}},"url":"https://eventibergamo.it/evento/2026-12-09-the-dinner-club/","offers":{"@type":"Offer","priceCurrency":"EUR","availability":"https://schema.org/InStock","url":"https://www.instagram.com/p/DgkIMcICHml/","price":"20"},"keywords":"menù fisso"}}]}</script>
@@ -306,7 +320,7 @@ if(v)v.hidden=false;
 if(o===q){var h=document.querySelector(".giorno.corrente");if(h)h.classList.add("oggi");}
 })();
 </script>
-<script src="/app.js?v=a74e2bb2a4"></script>
+<script src="/app.js?v=f527339a58"></script>
 <script>(function(){var r=new URLSearchParams(location.search).get("ref");if(r&&/^[a-z0-9-]{1,30}$/i.test(r))window.goatcounter={referrer:r};})();</script><script data-goatcounter="https://eventibergamo.goatcounter.com/count" async src="/conta.js"></script>
 </body>
 </html>

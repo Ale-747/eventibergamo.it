@@ -25,17 +25,30 @@
 <meta name="theme-color" content="#1F1D1B" media="(prefers-color-scheme: dark)">
 <meta name="theme-color" content="#EFE6D6" media="(prefers-color-scheme: light)">
 <link rel="preload" href="/font/archivo-latin-400-normal.woff2" as="font" type="font/woff2" crossorigin>
-<link rel="stylesheet" href="/stile.css?v=f7afceaa23">
+<link rel="stylesheet" href="/stile.css?v=bb45da4b40">
+<script>/* Aspetto: testo più grande e alto contrasto, scelti dal piede (localStorage eb_aspetto, vedi /privacy/) */
+(function(){var h=document.documentElement,K="eb_aspetto",C={g:"testo-grande",c:"contrasto"};h.classList.add("js");
+function leggi(){try{return JSON.parse(localStorage.getItem(K)||"{}")}catch(e){return {}}}
+var a=leggi();for(var k in C)if(a[k])h.classList.add(C[k]);
+function segna(){document.querySelectorAll("[data-aspetto]").forEach(function(b){b.setAttribute("aria-pressed",h.classList.contains(C[b.dataset.aspetto]))})}
+document.addEventListener("DOMContentLoaded",segna);window.ebSegnaAspetto=segna;
+document.addEventListener("click",function(e){var b=e.target.closest&&e.target.closest("[data-aspetto]");if(!b)return;
+var k=b.dataset.aspetto,on=!h.classList.contains(C[k]);h.classList.toggle(C[k],on);var a=leggi();if(on)a[k]=1;else delete a[k];
+try{if(Object.keys(a).length)localStorage.setItem(K,JSON.stringify(a));else localStorage.removeItem(K)}catch(x){}segna();});})();</script>
+<link rel="alternate" hreflang="it" href="https://eventibergamo.it/2026/11/24-martedi/">
+<link rel="alternate" hreflang="en" href="https://eventibergamo.it/en/2026/11/24-martedi/">
+<link rel="alternate" hreflang="x-default" href="https://eventibergamo.it/2026/11/24-martedi/">
 </head>
 <body>
   <main class="guscio" id="app" data-giorno="2026-11-24">
     <header>
-      <div class="marchio"><a href="/"><span class="punto"></span><b>Eventibergamo</b></a></div>
+      <div class="marchio"><a href="/"><span class="punto"></span><b>Eventibergamo</b></a><nav class="lingua" aria-label="Lingua / Language"><a class="lingua-alt sel" href="/2026/11/24-martedi/" hreflang="it" lang="it" aria-current="true">IT</a><a class="lingua-alt" href="/en/2026/11/24-martedi/" hreflang="en" lang="en">EN</a></nav></div>
       <nav class="tabs" aria-label="Giorni vicini"><a class="tab" href="/2026/11/22-domenica/">← domenica 22 novembre 2026</a><a class="tab" href="/2026/11/">novembre 2026</a><a class="tab" href="/2026/11/25-mercoledi/">mercoledì 25 novembre 2026 →</a></nav>
       <nav class="tabs speciali" aria-label="Speciali"><a class="tab" href="/mercatini-di-natale-bergamo/">Mercatini di Natale</a></nav>
       <div class="occhiello"><span>Eventi a Bergamo</span></div>
       <h1>Martedì 24<em>novembre 2026</em></h1>
       <div class="pillola">14 eventi</div>
+      
       <p class="anticipo" id="passata" hidden>Questa giornata è passata: la trovi qui perché resti consultabile. <a href="/">Vai agli eventi di adesso</a>.</p>
       <p class="anticipo" id="e-oggi" hidden>È oggi.</p>
       <p class="sommario">Concerti, dj set, sagre, mostre e feste a Bergamo città e in provincia
@@ -47,7 +60,7 @@
         <div class="ora">17:00</div>
         <div class="corpo">
           <div class="nome"><i>🍹</i><a class="vai" href="https://www.instagram.com/p/Df4mJ3tIAP1/" target="_blank" rel="noopener nofollow">Aperitivo e tarocchi</a></div>
-          <div class="dove"><a href="/locale/officina-panarari-treviglio/">Officina Panarari, Treviglio</a> <span class="zona">Bassa</span> <span class="verso">fonte ↗</span></div>
+          <div class="dove"><a href="/locale/officina-panarari-treviglio/">Officina Panarari, Treviglio</a> <span class="zona" data-z="Bassa">Bassa</span> <span class="verso">fonte ↗</span></div>
           <div class="kw"><span>tarocchi</span><span>finger food</span></div>
         </div>
         <div class="prezzo pay">25€</div>
@@ -55,7 +68,7 @@
         <div class="ora">18:30</div>
         <div class="corpo">
           <div class="nome"><i>📚</i><a class="vai" href="https://www.bergamonews.it/evento/fulvio-marino-presenta-il-libro-nel-forno-di-casa-a-mapello/" target="_blank" rel="noopener nofollow">Fulvio Marino: Nel forno di casa</a></div>
-          <div class="dove">Mondadori Bookstore, Il Continente, Mapello <span class="zona">Isola</span> <span class="verso">fonte ↗</span></div>
+          <div class="dove">Mondadori Bookstore, Il Continente, Mapello <span class="zona" data-z="Isola">Isola</span> <span class="verso">fonte ↗</span></div>
           <div class="kw"><span>pane</span><span>libro</span><span>ricette</span></div>
         </div>
         <div class="prezzo nd">n.d.</div>
@@ -63,7 +76,7 @@
         <div class="ora">19:00</div>
         <div class="corpo">
           <div class="nome"><i>🍹</i><a class="vai" href="https://www.instagram.com/p/Dfz3sqENqcC/" target="_blank" rel="noopener nofollow">Bryndiamo in lingua</a></div>
-          <div class="dove">Unplug, Bergamo <span class="zona">Centro</span> <span class="verso">fonte ↗</span></div>
+          <div class="dove">Unplug, Bergamo <span class="zona" data-z="Centro">Centro</span> <span class="verso">fonte ↗</span></div>
           <div class="kw"><span>inglese</span><span>conversazione</span><span>madrelingua</span></div>
         </div>
         <div class="prezzo pay">30€</div>
@@ -71,7 +84,7 @@
         <div class="ora">19:00</div>
         <div class="corpo">
           <div class="nome"><i>🍷</i><a class="vai" href="https://www.ecodibergamo.it/eventi/eppen/dettaglio/food/treviglio/la-valpolicella-di-la-dama_307398/" target="_blank" rel="noopener nofollow">La Valpolicella di La Dama</a></div>
-          <div class="dove">Enoteca La Bidule, Treviglio <span class="zona">Bassa</span> <span class="verso">fonte ↗</span></div>
+          <div class="dove">Enoteca La Bidule, Treviglio <span class="zona" data-z="Bassa">Bassa</span> <span class="verso">fonte ↗</span></div>
           <div class="kw"><span>degustazione</span><span>5 vini</span><span>valpolicella</span></div>
         </div>
         <div class="prezzo pay">27€</div>
@@ -79,7 +92,7 @@
         <div class="ora">20:00</div>
         <div class="corpo">
           <div class="nome"><i>📚</i><a class="vai" href="https://www.ecodibergamo.it/eventi/eppen/dettaglio/incontri/bergamo/conferenza-noesis-marcello-ghilardi-letica-nel-pensiero-di-nishida_307729/" target="_blank" rel="noopener nofollow">L'etica nel pensiero di Nishida</a></div>
-          <div class="dove">Auditorium Liceo Mascheroni, Bergamo <span class="zona">Centro</span> <span class="verso">fonte ↗</span></div>
+          <div class="dove">Auditorium Liceo Mascheroni, Bergamo <span class="zona" data-z="Centro">Centro</span> <span class="verso">fonte ↗</span></div>
           <div class="kw"><span>filosofia</span><span>conferenza</span></div>
         </div>
         <div class="prezzo pay">10€</div>
@@ -87,7 +100,7 @@
         <div class="ora">20:45</div>
         <div class="corpo">
           <div class="nome"><i>📚</i><a class="vai" href="https://www.ecodibergamo.it/eventi/eppen/dettaglio/incontri/mozzo/camminare-il-mondo_307706/" target="_blank" rel="noopener nofollow">Camminare il mondo</a></div>
-          <div class="dove">Sala Civica Mimmo Boninelli, Mozzo <span class="zona">Centro</span> <span class="verso">fonte ↗</span></div>
+          <div class="dove">Sala Civica Mimmo Boninelli, Mozzo <span class="zona" data-z="Centro">Centro</span> <span class="verso">fonte ↗</span></div>
           <div class="kw"><span>giusi quarenghi</span><span>incontro con l'autrice</span></div>
         </div>
         <div class="prezzo">gratis</div>
@@ -95,7 +108,7 @@
         <div class="ora">20:45</div>
         <div class="corpo">
           <div class="nome"><i>🎬</i><a class="vai" href="https://lab80.it/it/programmazione/la-gradiva" target="_blank" rel="noopener nofollow">La Gradiva</a></div>
-          <div class="dove"><a href="/locale/cult-sala-dell-orologio-bergamo/">CULT! Sala dell'Orologio, Bergamo</a> <span class="zona">Centro</span> <span class="verso">fonte ↗</span></div>
+          <div class="dove"><a href="/locale/cult-sala-dell-orologio-bergamo/">CULT! Sala dell'Orologio, Bergamo</a> <span class="zona" data-z="Centro">Centro</span> <span class="verso">fonte ↗</span></div>
           <div class="kw"><span>versione originale</span><span>prima visione</span></div>
         </div>
         <div class="prezzo nd">n.d.</div>
@@ -103,7 +116,7 @@
         <div class="ora">20:45</div>
         <div class="corpo">
           <div class="nome"><i>📚</i><a class="vai" href="https://www.ecodibergamo.it/eventi/eppen/dettaglio/cinema/treviglio/25-novembre-le-marocchinate-del-44_307391/" target="_blank" rel="noopener nofollow">Le marocchinate del '44</a></div>
-          <div class="dove"><a href="/locale/tnt-teatro-nuovo-treviglio/">TNT - Teatro Nuovo Treviglio, Treviglio</a> <span class="zona">Bassa</span> <span class="verso">fonte ↗</span></div>
+          <div class="dove"><a href="/locale/tnt-teatro-nuovo-treviglio/">TNT - Teatro Nuovo Treviglio, Treviglio</a> <span class="zona" data-z="Bassa">Bassa</span> <span class="verso">fonte ↗</span></div>
           <div class="kw"><span>25 novembre</span><span>violenza sulle donne</span></div>
         </div>
         <div class="prezzo nd">n.d.</div>
@@ -111,7 +124,7 @@
         <div class="ora">21:00</div>
         <div class="corpo">
           <div class="nome"><i>🎬</i><a class="vai" href="https://www.ecodibergamo.it/eventi/eppen/dettaglio/cinema/albino/il-cileno_306089/" target="_blank" rel="noopener nofollow">Gioia mia</a></div>
-          <div class="dove">Nuovo CineTeatro Albino, Albino <span class="zona">Valli</span> <span class="verso">fonte ↗</span></div>
+          <div class="dove">Nuovo CineTeatro Albino, Albino <span class="zona" data-z="Valli">Valli</span> <span class="verso">fonte ↗</span></div>
           <div class="kw"><span>film di qualità</span></div>
         </div>
         <div class="prezzo pay">5€</div>
@@ -119,7 +132,7 @@
         <div class="ora">21:00</div>
         <div class="corpo">
           <div class="nome"><i>🎬</i><a class="vai" href="https://lab80.it/it/programmazione/l-essere-amato" target="_blank" rel="noopener nofollow">L'essere amato</a></div>
-          <div class="dove"><a href="/locale/lo-schermo-bianco-bergamo/">Lo Schermo Bianco, Bergamo</a> <span class="zona">Centro</span> <span class="verso">fonte ↗</span></div>
+          <div class="dove"><a href="/locale/lo-schermo-bianco-bergamo/">Lo Schermo Bianco, Bergamo</a> <span class="zona" data-z="Centro">Centro</span> <span class="verso">fonte ↗</span></div>
           <div class="kw"><span>prima visione</span></div>
         </div>
         <div class="prezzo nd">n.d.</div>
@@ -127,7 +140,7 @@
         <div class="ora">21:00</div>
         <div class="corpo">
           <div class="nome"><i>🎬</i><a class="vai" href="https://lab80.it/it/programmazione/la-ballata-del-re-delle-api" target="_blank" rel="noopener nofollow">La ballata del re delle api</a></div>
-          <div class="dove"><a href="/locale/cult-auditorium-bergamo/">CULT! Auditorium, Bergamo</a> <span class="zona">Centro</span> <span class="verso">fonte ↗</span></div>
+          <div class="dove"><a href="/locale/cult-auditorium-bergamo/">CULT! Auditorium, Bergamo</a> <span class="zona" data-z="Centro">Centro</span> <span class="verso">fonte ↗</span></div>
           <div class="kw"><span>versione originale</span><span>prima visione</span></div>
         </div>
         <div class="prezzo nd">n.d.</div>
@@ -135,7 +148,7 @@
         <div class="ora">21:00</div>
         <div class="corpo">
           <div class="nome"><i>✨</i><a class="vai" href="https://www.instagram.com/p/Df4IjSeAXPv/" target="_blank" rel="noopener nofollow">Tela Libera live</a></div>
-          <div class="dove"><a href="/locale/ink-club-bergamo/">Ink Club, Bergamo</a> <span class="zona">Centro</span> <span class="verso">fonte ↗</span></div>
+          <div class="dove"><a href="/locale/ink-club-bergamo/">Ink Club, Bergamo</a> <span class="zona" data-z="Centro">Centro</span> <span class="verso">fonte ↗</span></div>
           <div class="kw"><span>jam session</span><span>creatività</span></div>
         </div>
         <div class="prezzo">gratis</div>
@@ -143,7 +156,7 @@
         <div class="ora">21:30</div>
         <div class="corpo">
           <div class="nome"><i>🎸</i><a class="vai" href="https://www.eventi.bergamo.it/evento/%f0%9f%8e%b8-tributo-vasco-rossi-vascombriccola-beergarden-barzana/" target="_blank" rel="noopener nofollow">Tributo Vasco Rossi Vascombriccola</a></div>
-          <div class="dove">Beer Garden, Barzana <span class="zona">Isola</span> <span class="verso">fonte ↗</span></div>
+          <div class="dove">Beer Garden, Barzana <span class="zona" data-z="Isola">Isola</span> <span class="verso">fonte ↗</span></div>
           <div class="kw"><span>tributo</span><span>vasco rossi</span></div>
         </div>
         <div class="prezzo nd">n.d.</div>
@@ -151,7 +164,7 @@
         <div class="ora">—</div>
         <div class="corpo">
           <div class="nome"><i>🎧</i><a class="vai" href="https://www.discotechebergamo.it/evento/martedi-sera-discoteca-openspace-curno" target="_blank" rel="noopener nofollow">Martedì latino americano</a></div>
-          <div class="dove">OpenSpace Discoteque, Curno <span class="zona">Centro</span> <span class="verso">fonte ↗</span></div>
+          <div class="dove">OpenSpace Discoteque, Curno <span class="zona" data-z="Centro">Centro</span> <span class="verso">fonte ↗</span></div>
           <div class="kw"><span>latino</span></div>
         </div>
         <div class="prezzo nd">n.d.</div>
@@ -162,11 +175,12 @@
     <footer class="piede">
     <div class="occhiello"><span>Scrivici</span></div>
     <div class="contatti"><a href="https://instagram.com/eventibergamo" rel="noopener">@eventibergamo</a></div>
-    <div class="trame"><a href="/oggi/">Oggi</a><a href="/weekend/">Weekend</a><a href="/santa-lucia-bergamo/">Santa Lucia</a><a href="/mercatini-di-natale-bergamo/">Mercatini di Natale</a><a href="/capodanno-bergamo/">Capodanno</a><a href="/2026/12/">Dicembre 2026</a><a href="/cinema/">Cinema</a><a href="/discoteche/">Discoteche</a><a href="/zona/centro/">Centro</a><a href="/zona/valli/">Valli</a><a href="/zona/bassa/">Bassa</a><a href="/zona/isola/">Isola</a><a href="/categoria/dj/">Dj set / party</a><a href="/categoria/live/">Concerti e live</a><a href="/categoria/incontro/">Incontri e libri</a><a href="/categoria/sagra/">Sagre e feste</a><a href="/categoria/altro/">Altro</a><a href="/categoria/teatro/">Teatro e spettacoli</a><a href="/categoria/mercatino/">Mercatini</a><a href="/categoria/cinema/">Cinema e proiezioni</a><a href="/categoria/visita/">Visite guidate</a><a href="/categoria/famiglia/">Con i bambini</a><a href="/categoria/aperitivo/">Aperitivi e serate</a><a href="/categoria/cena/">Cene e degustazioni</a><a href="/categoria/danza/">Danza</a><a href="/categoria/laboratorio/">Laboratori</a><a href="/categoria/sport/">Sport e outdoor</a><a href="/categoria/mostra/">Mostre e arte</a><a href="/categoria/torneo/">Giochi e tornei</a><a href="/archivio/">Archivio</a></div>
     <p class="minuto">
       Dove c'è scritto <strong>n.d.</strong> il prezzo non è pubblicato dalle fonti: chiedi all'ingresso.
-      Gli orari possono cambiare — verifica sempre sul canale dell'organizzatore.<br>
-      <a href="/">Home</a> · <a href="/archivio/">Archivio</a> · <a href="/privacy/">Privacy e cookie</a> · Bergamo, città e provincia.</p>
+      Gli orari possono cambiare — verifica sempre sul canale dell'organizzatore.</p>
+    <p class="minuto"><a href="/">Home</a> · <a href="/cinema/">Cinema</a> · <a href="/archivio/">Archivio</a> · <a href="/privacy/">Privacy e cookie</a></p>
+    <p class="minuto piede-link"><a href="/stasera/">Stasera</a> · <a href="/gratis/">Gratis</a> · <a href="/concerti/">Concerti</a> · <a href="/bambini/">Con i bambini</a> · <a href="/aperitivi/">Aperitivi</a> · <a href="/serate-fisse/">Serate fisse</a> · <a href="/locandine/">Locandine</a> · <a href="/artisti/">Dj e artisti</a> · <a href="/calendari/">Calendari</a> · <a href="/numeri/">Bergamo in numeri</a> · <a href="/per-i-locali/">Per i locali</a></p>
+    <p class="minuto aspetto">Aspetto: <button type="button" class="link" data-aspetto="g" aria-pressed="false">Testo più grande</button> · <button type="button" class="link" data-aspetto="c" aria-pressed="false">Alto contrasto</button></p>
   </footer>
   </main>
 <script type="application/ld+json">{"@context":"https://schema.org","@type":"ItemList","name":"Eventi a Bergamo — martedì 24 novembre 2026","itemListElement":[{"@type":"ListItem","position":1,"item":{"@type":"Event","name":"Aperitivo e tarocchi","startDate":"2026-11-24T17:00:00+01:00","eventStatus":"https://schema.org/EventScheduled","eventAttendanceMode":"https://schema.org/OfflineEventAttendanceMode","location":{"@type":"Place","name":"Officina Panarari","address":{"@type":"PostalAddress","addressRegion":"BG","addressCountry":"IT","addressLocality":"Treviglio"}},"url":"https://eventibergamo.it/2026/11/24-martedi/","offers":{"@type":"Offer","priceCurrency":"EUR","availability":"https://schema.org/InStock","url":"https://www.instagram.com/p/Df4mJ3tIAP1/","price":"25"},"keywords":"tarocchi, finger food"}},{"@type":"ListItem","position":2,"item":{"@type":"Event","name":"Fulvio Marino: Nel forno di casa","startDate":"2026-11-24T18:30:00+01:00","eventStatus":"https://schema.org/EventScheduled","eventAttendanceMode":"https://schema.org/OfflineEventAttendanceMode","location":{"@type":"Place","name":"Mondadori Bookstore, Il Continente","address":{"@type":"PostalAddress","addressRegion":"BG","addressCountry":"IT","addressLocality":"Mapello"}},"url":"https://eventibergamo.it/2026/11/24-martedi/","keywords":"pane, libro, ricette"}},{"@type":"ListItem","position":3,"item":{"@type":"Event","name":"Bryndiamo in lingua","startDate":"2026-11-24T19:00:00+01:00","eventStatus":"https://schema.org/EventScheduled","eventAttendanceMode":"https://schema.org/OfflineEventAttendanceMode","location":{"@type":"Place","name":"Unplug","address":{"@type":"PostalAddress","addressRegion":"BG","addressCountry":"IT","addressLocality":"Bergamo"}},"url":"https://eventibergamo.it/2026/11/24-martedi/","offers":{"@type":"Offer","priceCurrency":"EUR","availability":"https://schema.org/InStock","url":"https://www.instagram.com/p/Dfz3sqENqcC/","price":"30"},"keywords":"inglese, conversazione, madrelingua"}},{"@type":"ListItem","position":4,"item":{"@type":"Event","name":"La Valpolicella di La Dama","startDate":"2026-11-24T19:00:00+01:00","eventStatus":"https://schema.org/EventScheduled","eventAttendanceMode":"https://schema.org/OfflineEventAttendanceMode","location":{"@type":"Place","name":"Enoteca La Bidule","address":{"@type":"PostalAddress","addressRegion":"BG","addressCountry":"IT","addressLocality":"Treviglio"}},"url":"https://eventibergamo.it/2026/11/24-martedi/","offers":{"@type":"Offer","priceCurrency":"EUR","availability":"https://schema.org/InStock","url":"https://www.ecodibergamo.it/eventi/eppen/dettaglio/food/treviglio/la-valpolicella-di-la-dama_307398/","price":"27"},"keywords":"degustazione, 5 vini, valpolicella"}},{"@type":"ListItem","position":5,"item":{"@type":"Event","name":"L'etica nel pensiero di Nishida","startDate":"2026-11-24T20:00:00+01:00","eventStatus":"https://schema.org/EventScheduled","eventAttendanceMode":"https://schema.org/OfflineEventAttendanceMode","location":{"@type":"Place","name":"Auditorium Liceo Mascheroni","address":{"@type":"PostalAddress","addressRegion":"BG","addressCountry":"IT","addressLocality":"Bergamo"}},"url":"https://eventibergamo.it/2026/11/24-martedi/","offers":{"@type":"Offer","priceCurrency":"EUR","availability":"https://schema.org/InStock","url":"https://www.ecodibergamo.it/eventi/eppen/dettaglio/incontri/bergamo/conferenza-noesis-marcello-ghilardi-letica-nel-pensiero-di-nishida_307729/","price":"10"},"keywords":"filosofia, conferenza"}},{"@type":"ListItem","position":6,"item":{"@type":"Event","name":"Camminare il mondo","startDate":"2026-11-24T20:45:00+01:00","eventStatus":"https://schema.org/EventScheduled","eventAttendanceMode":"https://schema.org/OfflineEventAttendanceMode","location":{"@type":"Place","name":"Sala Civica Mimmo Boninelli","address":{"@type":"PostalAddress","addressRegion":"BG","addressCountry":"IT","addressLocality":"Mozzo"}},"url":"https://eventibergamo.it/2026/11/24-martedi/","offers":{"@type":"Offer","priceCurrency":"EUR","availability":"https://schema.org/InStock","url":"https://www.ecodibergamo.it/eventi/eppen/dettaglio/incontri/mozzo/camminare-il-mondo_307706/","price":"0"},"keywords":"giusi quarenghi, incontro con l'autrice"}},{"@type":"ListItem","position":7,"item":{"@type":"Event","name":"La Gradiva","startDate":"2026-11-24T20:45:00+01:00","eventStatus":"https://schema.org/EventScheduled","eventAttendanceMode":"https://schema.org/OfflineEventAttendanceMode","location":{"@type":"Place","name":"CULT! Sala dell'Orologio","address":{"@type":"PostalAddress","addressRegion":"BG","addressCountry":"IT","addressLocality":"Bergamo"}},"url":"https://eventibergamo.it/2026/11/24-martedi/","keywords":"versione originale, prima visione"}},{"@type":"ListItem","position":8,"item":{"@type":"Event","name":"Le marocchinate del '44","startDate":"2026-11-24T20:45:00+01:00","eventStatus":"https://schema.org/EventScheduled","eventAttendanceMode":"https://schema.org/OfflineEventAttendanceMode","location":{"@type":"Place","name":"TNT - Teatro Nuovo Treviglio","address":{"@type":"PostalAddress","addressRegion":"BG","addressCountry":"IT","addressLocality":"Treviglio"}},"url":"https://eventibergamo.it/2026/11/24-martedi/","keywords":"25 novembre, violenza sulle donne"}},{"@type":"ListItem","position":9,"item":{"@type":"Event","name":"Gioia mia","startDate":"2026-11-24T21:00:00+01:00","eventStatus":"https://schema.org/EventScheduled","eventAttendanceMode":"https://schema.org/OfflineEventAttendanceMode","location":{"@type":"Place","name":"Nuovo CineTeatro Albino","address":{"@type":"PostalAddress","addressRegion":"BG","addressCountry":"IT","addressLocality":"Albino"}},"url":"https://eventibergamo.it/2026/11/24-martedi/","offers":{"@type":"Offer","priceCurrency":"EUR","availability":"https://schema.org/InStock","url":"https://www.ecodibergamo.it/eventi/eppen/dettaglio/cinema/albino/il-cileno_306089/","price":"5"},"keywords":"film di qualità"}},{"@type":"ListItem","position":10,"item":{"@type":"Event","name":"L'essere amato","startDate":"2026-11-24T21:00:00+01:00","eventStatus":"https://schema.org/EventScheduled","eventAttendanceMode":"https://schema.org/OfflineEventAttendanceMode","location":{"@type":"Place","name":"Lo Schermo Bianco","address":{"@type":"PostalAddress","addressRegion":"BG","addressCountry":"IT","addressLocality":"Bergamo"}},"url":"https://eventibergamo.it/2026/11/24-martedi/","keywords":"prima visione"}},{"@type":"ListItem","position":11,"item":{"@type":"Event","name":"La ballata del re delle api","startDate":"2026-11-24T21:00:00+01:00","eventStatus":"https://schema.org/EventScheduled","eventAttendanceMode":"https://schema.org/OfflineEventAttendanceMode","location":{"@type":"Place","name":"CULT! Auditorium","address":{"@type":"PostalAddress","addressRegion":"BG","addressCountry":"IT","addressLocality":"Bergamo"}},"url":"https://eventibergamo.it/2026/11/24-martedi/","keywords":"versione originale, prima visione"}},{"@type":"ListItem","position":12,"item":{"@type":"Event","name":"Tela Libera live","startDate":"2026-11-24T21:00:00+01:00","eventStatus":"https://schema.org/EventScheduled","eventAttendanceMode":"https://schema.org/OfflineEventAttendanceMode","location":{"@type":"Place","name":"Ink Club","address":{"@type":"PostalAddress","addressRegion":"BG","addressCountry":"IT","addressLocality":"Bergamo"}},"url":"https://eventibergamo.it/2026/11/24-martedi/","offers":{"@type":"Offer","priceCurrency":"EUR","availability":"https://schema.org/InStock","url":"https://www.instagram.com/p/Df4IjSeAXPv/","price":"0"},"keywords":"jam session, creatività"}},{"@type":"ListItem","position":13,"item":{"@type":"Event","name":"Tributo Vasco Rossi Vascombriccola","startDate":"2026-11-24T21:30:00+01:00","eventStatus":"https://schema.org/EventScheduled","eventAttendanceMode":"https://schema.org/OfflineEventAttendanceMode","location":{"@type":"Place","name":"Beer Garden","address":{"@type":"PostalAddress","addressRegion":"BG","addressCountry":"IT","addressLocality":"Barzana"}},"url":"https://eventibergamo.it/2026/11/24-martedi/","keywords":"tributo, vasco rossi"}},{"@type":"ListItem","position":14,"item":{"@type":"Event","name":"Martedì latino americano","startDate":"2026-11-24","eventStatus":"https://schema.org/EventScheduled","eventAttendanceMode":"https://schema.org/OfflineEventAttendanceMode","location":{"@type":"Place","name":"OpenSpace Discoteque","address":{"@type":"PostalAddress","addressRegion":"BG","addressCountry":"IT","addressLocality":"Curno"}},"url":"https://eventibergamo.it/2026/11/24-martedi/","keywords":"latino"}}]}</script>
@@ -179,7 +193,7 @@ if(v)v.hidden=false;
 if(o===q){var h=document.querySelector(".giorno.corrente");if(h)h.classList.add("oggi");}
 })();
 </script>
-<script src="/app.js?v=a74e2bb2a4"></script>
+<script src="/app.js?v=f527339a58"></script>
 <script>(function(){var r=new URLSearchParams(location.search).get("ref");if(r&&/^[a-z0-9-]{1,30}$/i.test(r))window.goatcounter={referrer:r};})();</script><script data-goatcounter="https://eventibergamo.goatcounter.com/count" async src="/conta.js"></script>
 </body>
 </html>

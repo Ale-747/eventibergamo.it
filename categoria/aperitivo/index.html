@@ -25,23 +25,35 @@
 <meta name="theme-color" content="#1F1D1B" media="(prefers-color-scheme: dark)">
 <meta name="theme-color" content="#EFE6D6" media="(prefers-color-scheme: light)">
 <link rel="preload" href="/font/archivo-latin-400-normal.woff2" as="font" type="font/woff2" crossorigin>
-<link rel="stylesheet" href="/stile.css?v=f7afceaa23">
+<link rel="stylesheet" href="/stile.css?v=bb45da4b40">
+<script>/* Aspetto: testo più grande e alto contrasto, scelti dal piede (localStorage eb_aspetto, vedi /privacy/) */
+(function(){var h=document.documentElement,K="eb_aspetto",C={g:"testo-grande",c:"contrasto"};h.classList.add("js");
+function leggi(){try{return JSON.parse(localStorage.getItem(K)||"{}")}catch(e){return {}}}
+var a=leggi();for(var k in C)if(a[k])h.classList.add(C[k]);
+function segna(){document.querySelectorAll("[data-aspetto]").forEach(function(b){b.setAttribute("aria-pressed",h.classList.contains(C[b.dataset.aspetto]))})}
+document.addEventListener("DOMContentLoaded",segna);window.ebSegnaAspetto=segna;
+document.addEventListener("click",function(e){var b=e.target.closest&&e.target.closest("[data-aspetto]");if(!b)return;
+var k=b.dataset.aspetto,on=!h.classList.contains(C[k]);h.classList.toggle(C[k],on);var a=leggi();if(on)a[k]=1;else delete a[k];
+try{if(Object.keys(a).length)localStorage.setItem(K,JSON.stringify(a));else localStorage.removeItem(K)}catch(x){}segna();});})();</script>
+<link rel="alternate" hreflang="it" href="https://eventibergamo.it/categoria/aperitivo/">
+<link rel="alternate" hreflang="en" href="https://eventibergamo.it/en/categoria/aperitivo/">
+<link rel="alternate" hreflang="x-default" href="https://eventibergamo.it/categoria/aperitivo/">
 </head>
 <body>
   <main class="guscio" id="app">
     <header>
-      <div class="marchio"><a href="/"><span class="punto"></span><b>Eventibergamo</b></a></div>
+      <div class="marchio"><a href="/"><span class="punto"></span><b>Eventibergamo</b></a><nav class="lingua" aria-label="Lingua / Language"><a class="lingua-alt sel" href="/categoria/aperitivo/" hreflang="it" lang="it" aria-current="true">IT</a><a class="lingua-alt" href="/en/categoria/aperitivo/" hreflang="en" lang="en">EN</a></nav></div>
       <div class="occhiello"><span>Categoria</span></div>
       <h1>Aperitivi e serate<em>a Bergamo</em></h1>
       <div class="pillola">41 in arrivo · 125 in tutto</div>
       <p class="sommario">Aperitivi e serate a Bergamo e provincia: tutti gli appuntamenti che abbiamo pubblicato, con orario, luogo, zona e prezzo dove le fonti lo dicono.</p>
     </header>
-    
+    <nav class="tabs" aria-label="Calendario"><a class="tab cal-abbona" href="/calendari/#categoria-aperitivo">Ricevi queste date nel calendario del telefono →</a></nav>
     <section class="giorno" id="arrivo"><h2>In arrivo</h2><ul class="lista"><li data-cat="aperitivo" class="primo">
         <div class="ora">17:00<small>→ 22:15</small></div>
         <div class="corpo">
           <div class="nome"><i>🍹</i><a class="vai" href="/evento/2026-12-10-spritz-party-karaoke-edition/">Spritz Party – Karaoke Edition</a></div>
-          <div class="dove"><a href="/2026/12/10-giovedi/">giovedì 10 dicembre 2026</a> · Bar 30&amp;Lode, Bergamo <span class="zona">Centro</span> </div>
+          <div class="dove"><a href="/2026/12/10-giovedi/">giovedì 10 dicembre 2026</a> · Bar 30&amp;Lode, Bergamo <span class="zona" data-z="Centro">Centro</span> </div>
           <div class="kw"><span>universitari</span><span>karaoke</span><span>dj set</span></div>
         </div>
         <div class="prezzo">gratis</div>
@@ -49,7 +61,7 @@
         <div class="ora">18:00</div>
         <div class="corpo">
           <div class="nome"><i>🍹</i><a class="vai" href="/evento/2026-12-10-serata-karaoke/">Serata Karaoke</a></div>
-          <div class="dove"><a href="/2026/12/10-giovedi/">giovedì 10 dicembre 2026</a> · <a href="/locale/movida-the-club-chiuduno/">Movida The Club, Chiuduno</a> <span class="zona">Bassa</span> </div>
+          <div class="dove"><a href="/2026/12/10-giovedi/">giovedì 10 dicembre 2026</a> · <a href="/locale/movida-the-club-chiuduno/">Movida The Club, Chiuduno</a> <span class="zona" data-z="Bassa">Bassa</span> </div>
           <div class="kw"><span>karaoke</span></div>
         </div>
         <div class="prezzo nd">n.d.</div>
@@ -57,14 +69,14 @@
         <div class="ora">21:00</div>
         <div class="corpo">
           <div class="nome"><i>🍹</i><a class="vai" href="/evento/2026-12-10-animazione-e-karaoke-con-paolo-winner/">Animazione e Karaoke con Paolo Winner</a></div>
-          <div class="dove"><a href="/2026/12/10-giovedi/">giovedì 10 dicembre 2026</a> · Aguadecoco, Brignano Gera d'Adda <span class="zona">Bassa</span> </div>
+          <div class="dove"><a href="/2026/12/10-giovedi/">giovedì 10 dicembre 2026</a> · Aguadecoco, Brignano Gera d'Adda <span class="zona" data-z="Bassa">Bassa</span> </div>
         </div>
         <div class="prezzo nd">n.d.</div>
       </li><li data-cat="aperitivo">
         <div class="ora">18:00</div>
         <div class="corpo">
           <div class="nome"><i>🍹</i><a class="vai" href="/evento/2026-12-11-nunzio-rosanna-karaoke/">Nunzio &amp; Rosanna Karaoke</a></div>
-          <div class="dove"><a href="/2026/12/11-venerdi/">venerdì 11 dicembre 2026</a> · <a href="/locale/eleven-11-bonate-sotto/">Eleven 11, Bonate Sotto</a> <span class="zona">Isola</span> </div>
+          <div class="dove"><a href="/2026/12/11-venerdi/">venerdì 11 dicembre 2026</a> · <a href="/locale/eleven-11-bonate-sotto/">Eleven 11, Bonate Sotto</a> <span class="zona" data-z="Isola">Isola</span> </div>
           <div class="kw"><span>karaoke</span></div>
         </div>
         <div class="prezzo">gratis</div>
@@ -72,7 +84,7 @@
         <div class="ora">20:00</div>
         <div class="corpo">
           <div class="nome"><i>🍹</i><a class="vai" href="/evento/2026-12-11-cus-bg-party/">Cus Bg Party</a></div>
-          <div class="dove"><a href="/2026/12/11-venerdi/">venerdì 11 dicembre 2026</a> · Dalmine <span class="zona">Bassa</span> </div>
+          <div class="dove"><a href="/2026/12/11-venerdi/">venerdì 11 dicembre 2026</a> · Dalmine <span class="zona" data-z="Bassa">Bassa</span> </div>
           <div class="kw"><span>buffet</span><span>dj set</span></div>
         </div>
         <div class="prezzo">gratis</div>
@@ -80,7 +92,7 @@
         <div class="ora">20:00</div>
         <div class="corpo">
           <div class="nome"><i>🍹</i><a class="vai" href="/evento/2026-12-11-drag-queen/">Drag Queen</a></div>
-          <div class="dove"><a href="/2026/12/11-venerdi/">venerdì 11 dicembre 2026</a> · <a href="/locale/bar-evergreen-zandobbio/">Bar Evergreen, Zandobbio</a> <span class="zona">Valli</span> </div>
+          <div class="dove"><a href="/2026/12/11-venerdi/">venerdì 11 dicembre 2026</a> · <a href="/locale/bar-evergreen-zandobbio/">Bar Evergreen, Zandobbio</a> <span class="zona" data-z="Valli">Valli</span> </div>
           <div class="kw"><span>karaoke</span></div>
         </div>
         <div class="prezzo">gratis</div>
@@ -88,28 +100,28 @@
         <div class="ora">21:00</div>
         <div class="corpo">
           <div class="nome"><i>🍹</i><a class="vai" href="/evento/2026-12-11-karaoke-con-davide/">Karaoke con Davide</a></div>
-          <div class="dove"><a href="/2026/12/11-venerdi/">venerdì 11 dicembre 2026</a> · Via Giovanni Carnovali, Bergamo <span class="zona">Centro</span> </div>
+          <div class="dove"><a href="/2026/12/11-venerdi/">venerdì 11 dicembre 2026</a> · Via Giovanni Carnovali, Bergamo <span class="zona" data-z="Centro">Centro</span> </div>
         </div>
         <div class="prezzo nd">n.d.</div>
       </li><li data-cat="aperitivo">
         <div class="ora">21:00</div>
         <div class="corpo">
           <div class="nome"><i>🍹</i><a class="vai" href="/evento/2026-12-11-karaoke-con-stefania-e-luca/">Karaoke con Stefania e Luca</a></div>
-          <div class="dove"><a href="/2026/12/11-venerdi/">venerdì 11 dicembre 2026</a> · <a href="/locale/il-pirata-lurano/">Il Pirata, Lurano</a> <span class="zona">Bassa</span> </div>
+          <div class="dove"><a href="/2026/12/11-venerdi/">venerdì 11 dicembre 2026</a> · <a href="/locale/il-pirata-lurano/">Il Pirata, Lurano</a> <span class="zona" data-z="Bassa">Bassa</span> </div>
         </div>
         <div class="prezzo nd">n.d.</div>
       </li><li data-cat="aperitivo">
         <div class="ora">21:30</div>
         <div class="corpo">
           <div class="nome"><i>🍹</i><a class="vai" href="/evento/2026-12-11-karaoke-con-francy/">Karaoke con Francy</a></div>
-          <div class="dove"><a href="/2026/12/11-venerdi/">venerdì 11 dicembre 2026</a> · <a href="/locale/bar-evergreen-zandobbio/">Bar Evergreen, Zandobbio</a> <span class="zona">Valli</span> </div>
+          <div class="dove"><a href="/2026/12/11-venerdi/">venerdì 11 dicembre 2026</a> · <a href="/locale/bar-evergreen-zandobbio/">Bar Evergreen, Zandobbio</a> <span class="zona" data-z="Valli">Valli</span> </div>
         </div>
         <div class="prezzo nd">n.d.</div>
       </li><li data-cat="aperitivo">
         <div class="ora">—</div>
         <div class="corpo">
           <div class="nome"><i>🍹</i><a class="vai" href="/evento/2026-12-11-apericena-e-mamma-mia/">Apericena e Mamma Mia</a></div>
-          <div class="dove"><a href="/2026/12/11-venerdi/">venerdì 11 dicembre 2026</a> · <a href="/locale/officina-panarari-treviglio/">Officina Panarari, Treviglio</a> <span class="zona">Bassa</span> </div>
+          <div class="dove"><a href="/2026/12/11-venerdi/">venerdì 11 dicembre 2026</a> · <a href="/locale/officina-panarari-treviglio/">Officina Panarari, Treviglio</a> <span class="zona" data-z="Bassa">Bassa</span> </div>
           <div class="kw"><span>apericena</span></div>
         </div>
         <div class="prezzo nd">n.d.</div>
@@ -117,7 +129,7 @@
         <div class="ora">—</div>
         <div class="corpo">
           <div class="nome"><i>🍹</i><a class="vai" href="/evento/2026-12-11-karaoke/">Karaoke</a></div>
-          <div class="dove"><a href="/2026/12/11-venerdi/">venerdì 11 dicembre 2026</a> · <a href="/locale/oasi-fiorita-villongo/">Oasi Fiorita, Villongo</a> <span class="zona">Valli</span> </div>
+          <div class="dove"><a href="/2026/12/11-venerdi/">venerdì 11 dicembre 2026</a> · <a href="/locale/oasi-fiorita-villongo/">Oasi Fiorita, Villongo</a> <span class="zona" data-z="Valli">Valli</span> </div>
           <div class="kw"><span>karaoke</span></div>
         </div>
         <div class="prezzo">gratis</div>
@@ -125,7 +137,7 @@
         <div class="ora">19:00</div>
         <div class="corpo">
           <div class="nome"><i>🍹</i><a class="vai" href="/evento/2026-12-12-noche-mexicana/">Noche Mexicana</a></div>
-          <div class="dove"><a href="/2026/12/12-sabato/">sabato 12 dicembre 2026</a> · Déjà Vu, Bergamo <span class="zona">Centro</span> </div>
+          <div class="dove"><a href="/2026/12/12-sabato/">sabato 12 dicembre 2026</a> · Déjà Vu, Bergamo <span class="zona" data-z="Centro">Centro</span> </div>
           <div class="kw"><span>serata messicana</span><span>cocktail</span></div>
         </div>
         <div class="prezzo nd">n.d.</div>
@@ -133,28 +145,28 @@
         <div class="ora">21:00</div>
         <div class="corpo">
           <div class="nome"><i>🍹</i><a class="vai" href="/evento/2026-12-12-karaoke-con-alfonso/">Karaoke con Alfonso</a></div>
-          <div class="dove"><a href="/2026/12/12-sabato/">sabato 12 dicembre 2026</a> · Via Giovanni Carnovali, Bergamo <span class="zona">Centro</span> </div>
+          <div class="dove"><a href="/2026/12/12-sabato/">sabato 12 dicembre 2026</a> · Via Giovanni Carnovali, Bergamo <span class="zona" data-z="Centro">Centro</span> </div>
         </div>
         <div class="prezzo nd">n.d.</div>
       </li><li data-cat="aperitivo">
         <div class="ora">21:00</div>
         <div class="corpo">
           <div class="nome"><i>🍹</i><a class="vai" href="/evento/2026-12-12-karaoke-con-silvia/">Karaoke con Silvia</a></div>
-          <div class="dove"><a href="/2026/12/12-sabato/">sabato 12 dicembre 2026</a> · <a href="/locale/il-pirata-lurano/">Il Pirata, Lurano</a> <span class="zona">Bassa</span> </div>
+          <div class="dove"><a href="/2026/12/12-sabato/">sabato 12 dicembre 2026</a> · <a href="/locale/il-pirata-lurano/">Il Pirata, Lurano</a> <span class="zona" data-z="Bassa">Bassa</span> </div>
         </div>
         <div class="prezzo nd">n.d.</div>
       </li><li data-cat="aperitivo">
         <div class="ora">21:30</div>
         <div class="corpo">
           <div class="nome"><i>🍹</i><a class="vai" href="/evento/2026-12-12-karaoke-con-francy/">Karaoke con Francy</a></div>
-          <div class="dove"><a href="/2026/12/12-sabato/">sabato 12 dicembre 2026</a> · Via Francesca, Verdello <span class="zona">Bassa</span> </div>
+          <div class="dove"><a href="/2026/12/12-sabato/">sabato 12 dicembre 2026</a> · Via Francesca, Verdello <span class="zona" data-z="Bassa">Bassa</span> </div>
         </div>
         <div class="prezzo nd">n.d.</div>
       </li><li data-cat="aperitivo">
         <div class="ora">18:00</div>
         <div class="corpo">
           <div class="nome"><i>🍹</i><a class="vai" href="/evento/2026-12-13-karaoke-night/">Karaoke Night</a></div>
-          <div class="dove"><a href="/2026/12/13-domenica/">domenica 13 dicembre 2026</a> · <a href="/locale/eleven-11-bonate-sotto/">Eleven 11, Bonate Sotto</a> <span class="zona">Isola</span> </div>
+          <div class="dove"><a href="/2026/12/13-domenica/">domenica 13 dicembre 2026</a> · <a href="/locale/eleven-11-bonate-sotto/">Eleven 11, Bonate Sotto</a> <span class="zona" data-z="Isola">Isola</span> </div>
           <div class="kw"><span>karaoke</span></div>
         </div>
         <div class="prezzo">gratis</div>
@@ -162,7 +174,7 @@
         <div class="ora">19:00</div>
         <div class="corpo">
           <div class="nome"><i>🍹</i><a class="vai" href="/evento/2026-12-13-aperitivo-martini-della-domenica/">Aperitivo Martini della domenica</a></div>
-          <div class="dove"><a href="/2026/12/13-domenica/">domenica 13 dicembre 2026</a> · <a href="/locale/bobadilla-dalmine/">Bobadilla, Dalmine</a> <span class="zona">Bassa</span> </div>
+          <div class="dove"><a href="/2026/12/13-domenica/">domenica 13 dicembre 2026</a> · <a href="/locale/bobadilla-dalmine/">Bobadilla, Dalmine</a> <span class="zona" data-z="Bassa">Bassa</span> </div>
           <div class="kw"><span>buffet</span></div>
         </div>
         <div class="prezzo pay">da 17€</div>
@@ -170,7 +182,7 @@
         <div class="ora">21:00</div>
         <div class="corpo">
           <div class="nome"><i>🍹</i><a class="vai" href="/evento/2026-12-13-karaoke-con-francy/">Karaoke con Francy</a></div>
-          <div class="dove"><a href="/2026/12/13-domenica/">domenica 13 dicembre 2026</a> · MOVIDA BAR MUSIC, Chiuduno <span class="zona">Bassa</span> </div>
+          <div class="dove"><a href="/2026/12/13-domenica/">domenica 13 dicembre 2026</a> · MOVIDA BAR MUSIC, Chiuduno <span class="zona" data-z="Bassa">Bassa</span> </div>
           <div class="kw"><span>karaoke</span></div>
         </div>
         <div class="prezzo">gratis</div>
@@ -178,14 +190,14 @@
         <div class="ora">21:00</div>
         <div class="corpo">
           <div class="nome"><i>🍹</i><a class="vai" href="/evento/2026-12-13-karaoke-con-steven/">Karaoke con Steven</a></div>
-          <div class="dove"><a href="/2026/12/13-domenica/">domenica 13 dicembre 2026</a> · <a href="/locale/il-pirata-lurano/">Il Pirata, Lurano</a> <span class="zona">Bassa</span> </div>
+          <div class="dove"><a href="/2026/12/13-domenica/">domenica 13 dicembre 2026</a> · <a href="/locale/il-pirata-lurano/">Il Pirata, Lurano</a> <span class="zona" data-z="Bassa">Bassa</span> </div>
         </div>
         <div class="prezzo nd">n.d.</div>
       </li><li data-cat="aperitivo">
         <div class="ora">19:00</div>
         <div class="corpo">
           <div class="nome"><i>🍹</i><a class="vai" href="/evento/2026-12-14-karaoke-nights/">Karaoke Nights</a></div>
-          <div class="dove"><a href="/2026/12/14-lunedi/">lunedì 14 dicembre 2026</a> · <a href="/locale/officina-panarari-treviglio/">Officina Panarari, Treviglio</a> <span class="zona">Bassa</span> </div>
+          <div class="dove"><a href="/2026/12/14-lunedi/">lunedì 14 dicembre 2026</a> · <a href="/locale/officina-panarari-treviglio/">Officina Panarari, Treviglio</a> <span class="zona" data-z="Bassa">Bassa</span> </div>
           <div class="kw"><span>karaoke</span><span>cene aziendali</span></div>
         </div>
         <div class="prezzo nd">n.d.</div>
@@ -193,7 +205,7 @@
         <div class="ora">19:00</div>
         <div class="corpo">
           <div class="nome"><i>🍹</i><a class="vai" href="/evento/2026-12-15-karaoke-nights/">Karaoke Nights</a></div>
-          <div class="dove"><a href="/2026/12/15-martedi/">martedì 15 dicembre 2026</a> · <a href="/locale/officina-panarari-treviglio/">Officina Panarari, Treviglio</a> <span class="zona">Bassa</span> </div>
+          <div class="dove"><a href="/2026/12/15-martedi/">martedì 15 dicembre 2026</a> · <a href="/locale/officina-panarari-treviglio/">Officina Panarari, Treviglio</a> <span class="zona" data-z="Bassa">Bassa</span> </div>
           <div class="kw"><span>karaoke</span><span>cene aziendali</span></div>
         </div>
         <div class="prezzo nd">n.d.</div>
@@ -201,7 +213,7 @@
         <div class="ora">19:00</div>
         <div class="corpo">
           <div class="nome"><i>🍹</i><a class="vai" href="/evento/2026-12-16-karaoke-nights/">Karaoke Nights</a></div>
-          <div class="dove"><a href="/2026/12/16-mercoledi/">mercoledì 16 dicembre 2026</a> · <a href="/locale/officina-panarari-treviglio/">Officina Panarari, Treviglio</a> <span class="zona">Bassa</span> </div>
+          <div class="dove"><a href="/2026/12/16-mercoledi/">mercoledì 16 dicembre 2026</a> · <a href="/locale/officina-panarari-treviglio/">Officina Panarari, Treviglio</a> <span class="zona" data-z="Bassa">Bassa</span> </div>
           <div class="kw"><span>karaoke</span><span>cene aziendali</span></div>
         </div>
         <div class="prezzo nd">n.d.</div>
@@ -209,7 +221,7 @@
         <div class="ora">19:00</div>
         <div class="corpo">
           <div class="nome"><i>🍹</i><a class="vai" href="/evento/2026-12-17-karaoke-nights/">Karaoke Nights</a></div>
-          <div class="dove"><a href="/2026/12/17-giovedi/">giovedì 17 dicembre 2026</a> · <a href="/locale/officina-panarari-treviglio/">Officina Panarari, Treviglio</a> <span class="zona">Bassa</span> </div>
+          <div class="dove"><a href="/2026/12/17-giovedi/">giovedì 17 dicembre 2026</a> · <a href="/locale/officina-panarari-treviglio/">Officina Panarari, Treviglio</a> <span class="zona" data-z="Bassa">Bassa</span> </div>
           <div class="kw"><span>karaoke</span><span>cene aziendali</span></div>
         </div>
         <div class="prezzo nd">n.d.</div>
@@ -217,49 +229,49 @@
         <div class="ora">21:30</div>
         <div class="corpo">
           <div class="nome"><i>🍹</i><a class="vai" href="/evento/2026-12-17-animazione-e-karaoke-con-alex-pinna/">Animazione e Karaoke con Alex Pinna</a></div>
-          <div class="dove"><a href="/2026/12/17-giovedi/">giovedì 17 dicembre 2026</a> · <a href="/locale/cascina-del-sole-carobbio-degli-angeli/">Cascina Del Sole, Carobbio degli Angeli</a> <span class="zona">Bassa</span> </div>
+          <div class="dove"><a href="/2026/12/17-giovedi/">giovedì 17 dicembre 2026</a> · <a href="/locale/cascina-del-sole-carobbio-degli-angeli/">Cascina Del Sole, Carobbio degli Angeli</a> <span class="zona" data-z="Bassa">Bassa</span> </div>
         </div>
         <div class="prezzo nd">n.d.</div>
       </li><li data-cat="aperitivo">
         <div class="ora">21:00</div>
         <div class="corpo">
           <div class="nome"><i>🍹</i><a class="vai" href="/evento/2026-12-18-cena-cantata-con-umberto-e-rudy-smaila/">Cena cantata con Umberto e Rudy Smaila</a></div>
-          <div class="dove"><a href="/2026/12/18-venerdi/">venerdì 18 dicembre 2026</a> · Brò, Bergamo <span class="zona">Centro</span> </div>
+          <div class="dove"><a href="/2026/12/18-venerdi/">venerdì 18 dicembre 2026</a> · Brò, Bergamo <span class="zona" data-z="Centro">Centro</span> </div>
         </div>
         <div class="prezzo nd">n.d.</div>
       </li><li data-cat="aperitivo">
         <div class="ora">21:00</div>
         <div class="corpo">
           <div class="nome"><i>🍹</i><a class="vai" href="/evento/2026-12-18-karaoke-con-seba/">Karaoke con Seba</a></div>
-          <div class="dove"><a href="/2026/12/18-venerdi/">venerdì 18 dicembre 2026</a> · Via Giovanni Carnovali, Bergamo <span class="zona">Centro</span> </div>
+          <div class="dove"><a href="/2026/12/18-venerdi/">venerdì 18 dicembre 2026</a> · Via Giovanni Carnovali, Bergamo <span class="zona" data-z="Centro">Centro</span> </div>
         </div>
         <div class="prezzo nd">n.d.</div>
       </li><li data-cat="aperitivo">
         <div class="ora">21:00</div>
         <div class="corpo">
           <div class="nome"><i>🍹</i><a class="vai" href="/evento/2026-12-18-karaoke-con-silvia/">Karaoke con Silvia</a></div>
-          <div class="dove"><a href="/2026/12/18-venerdi/">venerdì 18 dicembre 2026</a> · <a href="/locale/il-pirata-lurano/">Il Pirata, Lurano</a> <span class="zona">Bassa</span> </div>
+          <div class="dove"><a href="/2026/12/18-venerdi/">venerdì 18 dicembre 2026</a> · <a href="/locale/il-pirata-lurano/">Il Pirata, Lurano</a> <span class="zona" data-z="Bassa">Bassa</span> </div>
         </div>
         <div class="prezzo nd">n.d.</div>
       </li><li data-cat="aperitivo">
         <div class="ora">21:30</div>
         <div class="corpo">
           <div class="nome"><i>🍹</i><a class="vai" href="/evento/2026-12-18-karaoke-con-francesco/">Karaoke con Francesco</a></div>
-          <div class="dove"><a href="/2026/12/18-venerdi/">venerdì 18 dicembre 2026</a> · Via Ranica, Premolo <span class="zona">Valli</span> </div>
+          <div class="dove"><a href="/2026/12/18-venerdi/">venerdì 18 dicembre 2026</a> · Via Ranica, Premolo <span class="zona" data-z="Valli">Valli</span> </div>
         </div>
         <div class="prezzo nd">n.d.</div>
       </li><li data-cat="aperitivo">
         <div class="ora">21:30</div>
         <div class="corpo">
           <div class="nome"><i>🍹</i><a class="vai" href="/evento/2026-12-18-karaoke-con-francy/">Karaoke con Francy</a></div>
-          <div class="dove"><a href="/2026/12/18-venerdi/">venerdì 18 dicembre 2026</a> · Via Francesca, Verdello <span class="zona">Bassa</span> </div>
+          <div class="dove"><a href="/2026/12/18-venerdi/">venerdì 18 dicembre 2026</a> · Via Francesca, Verdello <span class="zona" data-z="Bassa">Bassa</span> </div>
         </div>
         <div class="prezzo nd">n.d.</div>
       </li><li data-cat="aperitivo">
         <div class="ora">20:30</div>
         <div class="corpo">
           <div class="nome"><i>🍹</i><a class="vai" href="/evento/2026-12-19-cena-cantata-con-bellatmosfera/">Cena Cantata con Bell’Atmosfera</a></div>
-          <div class="dove"><a href="/2026/12/19-sabato/">sabato 19 dicembre 2026</a> · <a href="/locale/via-don-luigi-sturzo-cenate-sotto/">Via Don Luigi Sturzo, Cenate Sotto</a> <span class="zona">Valli</span> </div>
+          <div class="dove"><a href="/2026/12/19-sabato/">sabato 19 dicembre 2026</a> · <a href="/locale/via-don-luigi-sturzo-cenate-sotto/">Via Don Luigi Sturzo, Cenate Sotto</a> <span class="zona" data-z="Valli">Valli</span> </div>
           <div class="kw"><span>cena cantata</span><span>anni '80</span><span>anni '90</span></div>
         </div>
         <div class="prezzo nd">n.d.</div>
@@ -267,28 +279,28 @@
         <div class="ora">21:00</div>
         <div class="corpo">
           <div class="nome"><i>🍹</i><a class="vai" href="/evento/2026-12-19-karaoke-con-luisa-e-mauro/">Karaoke con Luisa e Mauro</a></div>
-          <div class="dove"><a href="/2026/12/19-sabato/">sabato 19 dicembre 2026</a> · <a href="/locale/il-pirata-lurano/">Il Pirata, Lurano</a> <span class="zona">Bassa</span> </div>
+          <div class="dove"><a href="/2026/12/19-sabato/">sabato 19 dicembre 2026</a> · <a href="/locale/il-pirata-lurano/">Il Pirata, Lurano</a> <span class="zona" data-z="Bassa">Bassa</span> </div>
         </div>
         <div class="prezzo nd">n.d.</div>
       </li><li data-cat="aperitivo">
         <div class="ora">21:00</div>
         <div class="corpo">
           <div class="nome"><i>🍹</i><a class="vai" href="/evento/2026-12-19-karaoke-con-massimo-aletti/">Karaoke con Massimo Aletti</a></div>
-          <div class="dove"><a href="/2026/12/19-sabato/">sabato 19 dicembre 2026</a> · Via Giovanni Carnovali, Bergamo <span class="zona">Centro</span> </div>
+          <div class="dove"><a href="/2026/12/19-sabato/">sabato 19 dicembre 2026</a> · Via Giovanni Carnovali, Bergamo <span class="zona" data-z="Centro">Centro</span> </div>
         </div>
         <div class="prezzo nd">n.d.</div>
       </li><li data-cat="aperitivo">
         <div class="ora">21:30</div>
         <div class="corpo">
           <div class="nome"><i>🍹</i><a class="vai" href="/evento/2026-12-19-cena-cantata-con-angy/">Cena cantata con Angy</a></div>
-          <div class="dove"><a href="/2026/12/19-sabato/">sabato 19 dicembre 2026</a> · <a href="/locale/officina-del-luppolo-dalmine/">OFFICINA DEL LUPPOLO Dalmine, Dalmine</a> <span class="zona">Bassa</span> </div>
+          <div class="dove"><a href="/2026/12/19-sabato/">sabato 19 dicembre 2026</a> · <a href="/locale/officina-del-luppolo-dalmine/">OFFICINA DEL LUPPOLO Dalmine, Dalmine</a> <span class="zona" data-z="Bassa">Bassa</span> </div>
         </div>
         <div class="prezzo nd">n.d.</div>
       </li><li data-cat="aperitivo">
         <div class="ora">21:30</div>
         <div class="corpo">
           <div class="nome"><i>🍹</i><a class="vai" href="/evento/2026-12-19-carne-alla-brace-con-karaoke-by-francy-dj/">Karaoke con Francy</a></div>
-          <div class="dove"><a href="/2026/12/19-sabato/">sabato 19 dicembre 2026</a> · <a href="/locale/bar-evergreen-zandobbio/">Bar Evergreen, Zandobbio</a> <span class="zona">Valli</span> </div>
+          <div class="dove"><a href="/2026/12/19-sabato/">sabato 19 dicembre 2026</a> · <a href="/locale/bar-evergreen-zandobbio/">Bar Evergreen, Zandobbio</a> <span class="zona" data-z="Valli">Valli</span> </div>
           <div class="kw"><span>carne alla brace</span><span>karaoke</span></div>
         </div>
         <div class="prezzo nd">n.d.</div>
@@ -296,21 +308,21 @@
         <div class="ora">21:00</div>
         <div class="corpo">
           <div class="nome"><i>🍹</i><a class="vai" href="/evento/2026-12-20-karaoke-con-francy/">Karaoke con Francy</a></div>
-          <div class="dove"><a href="/2026/12/20-domenica/">domenica 20 dicembre 2026</a> · MOVIDA BAR MUSIC, Chiuduno <span class="zona">Bassa</span> </div>
+          <div class="dove"><a href="/2026/12/20-domenica/">domenica 20 dicembre 2026</a> · MOVIDA BAR MUSIC, Chiuduno <span class="zona" data-z="Bassa">Bassa</span> </div>
         </div>
         <div class="prezzo nd">n.d.</div>
       </li><li data-cat="aperitivo">
         <div class="ora">21:00</div>
         <div class="corpo">
           <div class="nome"><i>🍹</i><a class="vai" href="/evento/2026-12-20-karaoke-con-marilu/">Karaoke con Marilù</a></div>
-          <div class="dove"><a href="/2026/12/20-domenica/">domenica 20 dicembre 2026</a> · <a href="/locale/il-pirata-lurano/">Il Pirata, Lurano</a> <span class="zona">Bassa</span> </div>
+          <div class="dove"><a href="/2026/12/20-domenica/">domenica 20 dicembre 2026</a> · <a href="/locale/il-pirata-lurano/">Il Pirata, Lurano</a> <span class="zona" data-z="Bassa">Bassa</span> </div>
         </div>
         <div class="prezzo nd">n.d.</div>
       </li><li data-cat="aperitivo">
         <div class="ora">—</div>
         <div class="corpo">
           <div class="nome"><i>🍹</i><a class="vai" href="/evento/2026-12-20-sunday-funday-xmas/">Sunday Funday XMAS</a></div>
-          <div class="dove"><a href="/2026/12/20-domenica/">domenica 20 dicembre 2026</a> · Locanda Viola, Pagazzano <span class="zona">Bassa</span> </div>
+          <div class="dove"><a href="/2026/12/20-domenica/">domenica 20 dicembre 2026</a> · Locanda Viola, Pagazzano <span class="zona" data-z="Bassa">Bassa</span> </div>
           <div class="kw"><span>aperitivo</span><span>natale</span></div>
         </div>
         <div class="prezzo nd">n.d.</div>
@@ -318,7 +330,7 @@
         <div class="ora">19:00</div>
         <div class="corpo">
           <div class="nome"><i>🍹</i><a class="vai" href="/evento/2026-12-22-karaoke-nights/">Karaoke Nights</a></div>
-          <div class="dove"><a href="/2026/12/22-martedi/">martedì 22 dicembre 2026</a> · <a href="/locale/officina-panarari-treviglio/">Officina Panarari, Treviglio</a> <span class="zona">Bassa</span> </div>
+          <div class="dove"><a href="/2026/12/22-martedi/">martedì 22 dicembre 2026</a> · <a href="/locale/officina-panarari-treviglio/">Officina Panarari, Treviglio</a> <span class="zona" data-z="Bassa">Bassa</span> </div>
           <div class="kw"><span>karaoke</span><span>cene aziendali</span></div>
         </div>
         <div class="prezzo nd">n.d.</div>
@@ -326,21 +338,21 @@
         <div class="ora">21:30</div>
         <div class="corpo">
           <div class="nome"><i>🍹</i><a class="vai" href="/evento/2026-12-22-animazione-e-karaoke-con-alex-pinna/">Animazione e Karaoke con Alex Pinna</a></div>
-          <div class="dove"><a href="/2026/12/22-martedi/">martedì 22 dicembre 2026</a> · <a href="/locale/cascina-del-sole-carobbio-degli-angeli/">Cascina Del Sole, Carobbio degli Angeli</a> <span class="zona">Bassa</span> </div>
+          <div class="dove"><a href="/2026/12/22-martedi/">martedì 22 dicembre 2026</a> · <a href="/locale/cascina-del-sole-carobbio-degli-angeli/">Cascina Del Sole, Carobbio degli Angeli</a> <span class="zona" data-z="Bassa">Bassa</span> </div>
         </div>
         <div class="prezzo nd">n.d.</div>
       </li><li data-cat="aperitivo">
         <div class="ora">21:30</div>
         <div class="corpo">
           <div class="nome"><i>🍹</i><a class="vai" href="/evento/2026-12-23-animazione-e-karaoke-con-alex-pinna/">Animazione e Karaoke con Alex Pinna</a></div>
-          <div class="dove"><a href="/2026/12/23-mercoledi/">mercoledì 23 dicembre 2026</a> · <a href="/locale/cascina-del-sole-carobbio-degli-angeli/">Cascina Del Sole, Carobbio degli Angeli</a> <span class="zona">Bassa</span> </div>
+          <div class="dove"><a href="/2026/12/23-mercoledi/">mercoledì 23 dicembre 2026</a> · <a href="/locale/cascina-del-sole-carobbio-degli-angeli/">Cascina Del Sole, Carobbio degli Angeli</a> <span class="zona" data-z="Bassa">Bassa</span> </div>
         </div>
         <div class="prezzo nd">n.d.</div>
       </li><li data-cat="aperitivo">
         <div class="ora">21:30</div>
         <div class="corpo">
           <div class="nome"><i>🍹</i><a class="vai" href="/evento/2026-12-23-cena-cantata-con-angy/">Cena cantata con Angy</a></div>
-          <div class="dove"><a href="/2026/12/23-mercoledi/">mercoledì 23 dicembre 2026</a> · <a href="/locale/officina-del-luppolo-dalmine/">OFFICINA DEL LUPPOLO Dalmine, Dalmine</a> <span class="zona">Bassa</span> </div>
+          <div class="dove"><a href="/2026/12/23-mercoledi/">mercoledì 23 dicembre 2026</a> · <a href="/locale/officina-del-luppolo-dalmine/">OFFICINA DEL LUPPOLO Dalmine, Dalmine</a> <span class="zona" data-z="Bassa">Bassa</span> </div>
         </div>
         <div class="prezzo nd">n.d.</div>
       </li></ul></section>
@@ -348,14 +360,14 @@
         <div class="ora">21:00</div>
         <div class="corpo">
           <div class="nome"><i>🍹</i><a class="vai" href="/evento/2026-12-08-karaoke-con-roby-e-dan/">Karaoke con Roby e Dan</a></div>
-          <div class="dove"><a href="/2026/12/08-martedi/">martedì 8 dicembre 2026</a> · <a href="/locale/il-pirata-lurano/">Il Pirata, Lurano</a> <span class="zona">Bassa</span> </div>
+          <div class="dove"><a href="/2026/12/08-martedi/">martedì 8 dicembre 2026</a> · <a href="/locale/il-pirata-lurano/">Il Pirata, Lurano</a> <span class="zona" data-z="Bassa">Bassa</span> </div>
         </div>
         <div class="prezzo nd">n.d.</div>
       </li><li data-cat="aperitivo">
         <div class="ora">—</div>
         <div class="corpo">
           <div class="nome"><i>🍹</i><a class="vai" href="/evento/2026-12-07-karaoke-di-natale-con-francy/">Karaoke di Natale con Francy</a></div>
-          <div class="dove"><a href="/2026/12/07-lunedi/">lunedì 7 dicembre 2026</a> · Badaboom, Verdellino <span class="zona">Bassa</span> </div>
+          <div class="dove"><a href="/2026/12/07-lunedi/">lunedì 7 dicembre 2026</a> · Badaboom, Verdellino <span class="zona" data-z="Bassa">Bassa</span> </div>
           <div class="kw"><span>karaoke</span><span>natale</span></div>
         </div>
         <div class="prezzo nd">n.d.</div>
@@ -363,7 +375,7 @@
         <div class="ora">22:00</div>
         <div class="corpo">
           <div class="nome"><i>🍹</i><a class="vai" href="/evento/2026-12-07-karaoke-night/">Karaoke Night</a></div>
-          <div class="dove"><a href="/2026/12/07-lunedi/">lunedì 7 dicembre 2026</a> · Perlage Coffee &amp; Lounge Bar, Bonate Sopra <span class="zona">Isola</span> </div>
+          <div class="dove"><a href="/2026/12/07-lunedi/">lunedì 7 dicembre 2026</a> · Perlage Coffee &amp; Lounge Bar, Bonate Sopra <span class="zona" data-z="Isola">Isola</span> </div>
           <div class="kw"><span>karaoke</span></div>
         </div>
         <div class="prezzo">gratis</div>
@@ -371,49 +383,49 @@
         <div class="ora">21:30</div>
         <div class="corpo">
           <div class="nome"><i>🍹</i><a class="vai" href="/evento/2026-12-07-karaoke-con-massimo-cerveni/">Karaoke con Massimo Cerveni</a></div>
-          <div class="dove"><a href="/2026/12/07-lunedi/">lunedì 7 dicembre 2026</a> · Half Crown Pub, Antegnate <span class="zona">Bassa</span> </div>
+          <div class="dove"><a href="/2026/12/07-lunedi/">lunedì 7 dicembre 2026</a> · Half Crown Pub, Antegnate <span class="zona" data-z="Bassa">Bassa</span> </div>
         </div>
         <div class="prezzo nd">n.d.</div>
       </li><li data-cat="aperitivo">
         <div class="ora">21:30</div>
         <div class="corpo">
           <div class="nome"><i>🍹</i><a class="vai" href="/evento/2026-12-07-karaoke-con-francy/">Karaoke con Francy</a></div>
-          <div class="dove"><a href="/2026/12/07-lunedi/">lunedì 7 dicembre 2026</a> · Via Francesca, Verdello <span class="zona">Bassa</span> </div>
+          <div class="dove"><a href="/2026/12/07-lunedi/">lunedì 7 dicembre 2026</a> · Via Francesca, Verdello <span class="zona" data-z="Bassa">Bassa</span> </div>
         </div>
         <div class="prezzo nd">n.d.</div>
       </li><li data-cat="aperitivo">
         <div class="ora">21:00</div>
         <div class="corpo">
           <div class="nome"><i>🍹</i><a class="vai" href="/evento/2026-12-07-karaoke-con-steven/">Karaoke con Steven</a></div>
-          <div class="dove"><a href="/2026/12/07-lunedi/">lunedì 7 dicembre 2026</a> · <a href="/locale/il-pirata-lurano/">Il Pirata, Lurano</a> <span class="zona">Bassa</span> </div>
+          <div class="dove"><a href="/2026/12/07-lunedi/">lunedì 7 dicembre 2026</a> · <a href="/locale/il-pirata-lurano/">Il Pirata, Lurano</a> <span class="zona" data-z="Bassa">Bassa</span> </div>
         </div>
         <div class="prezzo nd">n.d.</div>
       </li><li data-cat="aperitivo">
         <div class="ora">21:00</div>
         <div class="corpo">
           <div class="nome"><i>🍹</i><a class="vai" href="/evento/2026-12-07-karaoke-con-tiziano-matiz/">Karaoke con Tiziano Matiz</a></div>
-          <div class="dove"><a href="/2026/12/07-lunedi/">lunedì 7 dicembre 2026</a> · Campeggio Don Bosco Onore, Poerza <span class="zona">Valli</span> </div>
+          <div class="dove"><a href="/2026/12/07-lunedi/">lunedì 7 dicembre 2026</a> · Campeggio Don Bosco Onore, Poerza <span class="zona" data-z="Valli">Valli</span> </div>
         </div>
         <div class="prezzo nd">n.d.</div>
       </li><li data-cat="aperitivo">
         <div class="ora">21:00</div>
         <div class="corpo">
           <div class="nome"><i>🍹</i><a class="vai" href="/evento/2026-12-07-karaoke-con-seleniko/">Karaoke con SeleNiko</a></div>
-          <div class="dove"><a href="/2026/12/07-lunedi/">lunedì 7 dicembre 2026</a> · Bar Al Campanile, Casazza <span class="zona">Valli</span> </div>
+          <div class="dove"><a href="/2026/12/07-lunedi/">lunedì 7 dicembre 2026</a> · Bar Al Campanile, Casazza <span class="zona" data-z="Valli">Valli</span> </div>
         </div>
         <div class="prezzo nd">n.d.</div>
       </li><li data-cat="aperitivo">
         <div class="ora">21:00</div>
         <div class="corpo">
           <div class="nome"><i>🍹</i><a class="vai" href="/evento/2026-12-07-intrattenimento-musicale-con-paolo-winner/">Intrattenimento Musicale con Paolo Winner</a></div>
-          <div class="dove"><a href="/2026/12/07-lunedi/">lunedì 7 dicembre 2026</a> · Cocca Hotel Royal Thai SPA, Sarnico <span class="zona">Valli</span> </div>
+          <div class="dove"><a href="/2026/12/07-lunedi/">lunedì 7 dicembre 2026</a> · Cocca Hotel Royal Thai SPA, Sarnico <span class="zona" data-z="Valli">Valli</span> </div>
         </div>
         <div class="prezzo nd">n.d.</div>
       </li><li data-cat="aperitivo">
         <div class="ora">18:00</div>
         <div class="corpo">
           <div class="nome"><i>🍹</i><a class="vai" href="/evento/2026-12-07-karaoke-party/">Karaoke Party</a></div>
-          <div class="dove"><a href="/2026/12/07-lunedi/">lunedì 7 dicembre 2026</a> · <a href="/locale/eleven-11-bonate-sotto/">Eleven 11, Bonate Sotto</a> <span class="zona">Isola</span> </div>
+          <div class="dove"><a href="/2026/12/07-lunedi/">lunedì 7 dicembre 2026</a> · <a href="/locale/eleven-11-bonate-sotto/">Eleven 11, Bonate Sotto</a> <span class="zona" data-z="Isola">Isola</span> </div>
           <div class="kw"><span>karaoke</span></div>
         </div>
         <div class="prezzo">gratis</div>
@@ -421,14 +433,14 @@
         <div class="ora">—</div>
         <div class="corpo">
           <div class="nome"><i>🍹</i><a class="vai" href="/evento/2026-12-06-apericena-domenicale/">Apericena Domenicale</a></div>
-          <div class="dove"><a href="/2026/12/06-domenica/">domenica 6 dicembre 2026</a> · <a href="/locale/be-up-albino/">Be Up, Albino</a> <span class="zona">Valli</span> </div>
+          <div class="dove"><a href="/2026/12/06-domenica/">domenica 6 dicembre 2026</a> · <a href="/locale/be-up-albino/">Be Up, Albino</a> <span class="zona" data-z="Valli">Valli</span> </div>
         </div>
         <div class="prezzo">gratis</div>
       </li><li data-cat="aperitivo">
         <div class="ora">21:00</div>
         <div class="corpo">
           <div class="nome"><i>🍹</i><a class="vai" href="/evento/2026-12-06-karaoke-con-francy/">Karaoke con Francy</a></div>
-          <div class="dove"><a href="/2026/12/06-domenica/">domenica 6 dicembre 2026</a> · MOVIDA BAR MUSIC, Chiuduno <span class="zona">Bassa</span> </div>
+          <div class="dove"><a href="/2026/12/06-domenica/">domenica 6 dicembre 2026</a> · MOVIDA BAR MUSIC, Chiuduno <span class="zona" data-z="Bassa">Bassa</span> </div>
           <div class="kw"><span>karaoke</span></div>
         </div>
         <div class="prezzo nd">n.d.</div>
@@ -436,28 +448,28 @@
         <div class="ora">21:00</div>
         <div class="corpo">
           <div class="nome"><i>🍹</i><a class="vai" href="/evento/2026-12-06-karaoke-con-marco-buffoni/">Karaoke con Marco Buffoni</a></div>
-          <div class="dove"><a href="/2026/12/06-domenica/">domenica 6 dicembre 2026</a> · <a href="/locale/eleven-11-bonate-sotto/">Eleven 11, Bonate Sotto</a> <span class="zona">Isola</span> </div>
+          <div class="dove"><a href="/2026/12/06-domenica/">domenica 6 dicembre 2026</a> · <a href="/locale/eleven-11-bonate-sotto/">Eleven 11, Bonate Sotto</a> <span class="zona" data-z="Isola">Isola</span> </div>
         </div>
         <div class="prezzo nd">n.d.</div>
       </li><li data-cat="aperitivo">
         <div class="ora">21:00</div>
         <div class="corpo">
           <div class="nome"><i>🍹</i><a class="vai" href="/evento/2026-12-06-karaoke-con-massimo-aletti/">Karaoke con Massimo Aletti</a></div>
-          <div class="dove"><a href="/2026/12/06-domenica/">domenica 6 dicembre 2026</a> · <a href="/locale/kraken-factory-alzano-lombardo/">Kraken Factory, Alzano lombardo</a> <span class="zona">Valli</span> </div>
+          <div class="dove"><a href="/2026/12/06-domenica/">domenica 6 dicembre 2026</a> · <a href="/locale/kraken-factory-alzano-lombardo/">Kraken Factory, Alzano lombardo</a> <span class="zona" data-z="Valli">Valli</span> </div>
         </div>
         <div class="prezzo nd">n.d.</div>
       </li><li data-cat="aperitivo">
         <div class="ora">21:00</div>
         <div class="corpo">
           <div class="nome"><i>🍹</i><a class="vai" href="/evento/2026-12-06-karaoke-con-marilu/">Karaoke con Marilù</a></div>
-          <div class="dove"><a href="/2026/12/06-domenica/">domenica 6 dicembre 2026</a> · <a href="/locale/il-pirata-lurano/">Il Pirata, Lurano</a> <span class="zona">Bassa</span> </div>
+          <div class="dove"><a href="/2026/12/06-domenica/">domenica 6 dicembre 2026</a> · <a href="/locale/il-pirata-lurano/">Il Pirata, Lurano</a> <span class="zona" data-z="Bassa">Bassa</span> </div>
         </div>
         <div class="prezzo nd">n.d.</div>
       </li><li data-cat="aperitivo">
         <div class="ora">17:30</div>
         <div class="corpo">
           <div class="nome"><i>🍹</i><a class="vai" href="/evento/2026-12-06-aperitivo-martini-con-hugo-spritz/">Aperitivo Martini con Hugo Spritz</a></div>
-          <div class="dove"><a href="/2026/12/06-domenica/">domenica 6 dicembre 2026</a> · Zen Lounge Bar, Romano di Lombardia <span class="zona">Bassa</span> </div>
+          <div class="dove"><a href="/2026/12/06-domenica/">domenica 6 dicembre 2026</a> · Zen Lounge Bar, Romano di Lombardia <span class="zona" data-z="Bassa">Bassa</span> </div>
           <div class="kw"><span>spritz</span></div>
         </div>
         <div class="prezzo nd">n.d.</div>
@@ -465,7 +477,7 @@
         <div class="ora">—</div>
         <div class="corpo">
           <div class="nome"><i>🍹</i><a class="vai" href="https://www.instagram.com/p/Dge4AFdiPTJ/" target="_blank" rel="noopener nofollow">Canta Tu</a></div>
-          <div class="dove"><a href="/2026/12/05-sabato/">sabato 5 dicembre 2026</a> · <a href="/locale/be-up-albino/">Be Up, Albino</a> <span class="zona">Valli</span> <span class="verso">fonte ↗</span></div>
+          <div class="dove"><a href="/2026/12/05-sabato/">sabato 5 dicembre 2026</a> · <a href="/locale/be-up-albino/">Be Up, Albino</a> <span class="zona" data-z="Valli">Valli</span> <span class="verso">fonte ↗</span></div>
           <div class="kw"><span>karaoke</span></div>
         </div>
         <div class="prezzo">gratis</div>
@@ -473,7 +485,7 @@
         <div class="ora">—</div>
         <div class="corpo">
           <div class="nome"><i>🍹</i><a class="vai" href="https://www.instagram.com/p/Dge4AFdiPTJ/" target="_blank" rel="noopener nofollow">Karaoke e animazione</a></div>
-          <div class="dove"><a href="/2026/12/05-sabato/">sabato 5 dicembre 2026</a> · Badaboom, Verdellino <span class="zona">Bassa</span> <span class="verso">fonte ↗</span></div>
+          <div class="dove"><a href="/2026/12/05-sabato/">sabato 5 dicembre 2026</a> · Badaboom, Verdellino <span class="zona" data-z="Bassa">Bassa</span> <span class="verso">fonte ↗</span></div>
           <div class="kw"><span>karaoke</span></div>
         </div>
         <div class="prezzo">gratis</div>
@@ -481,14 +493,14 @@
         <div class="ora">22:00</div>
         <div class="corpo">
           <div class="nome"><i>🍹</i><a class="vai" href="https://www.eventi.bergamo.it/evento/%f0%9f%8e%a4-karaoke-con-martina-limbo-brembate-sopra-16/" target="_blank" rel="noopener nofollow">Karaoke con Martina</a></div>
-          <div class="dove"><a href="/2026/12/05-sabato/">sabato 5 dicembre 2026</a> · Limbo Lounge Bar, Brembate di Sopra <span class="zona">Isola</span> <span class="verso">fonte ↗</span></div>
+          <div class="dove"><a href="/2026/12/05-sabato/">sabato 5 dicembre 2026</a> · Limbo Lounge Bar, Brembate di Sopra <span class="zona" data-z="Isola">Isola</span> <span class="verso">fonte ↗</span></div>
         </div>
         <div class="prezzo nd">n.d.</div>
       </li><li data-cat="aperitivo">
         <div class="ora">21:30</div>
         <div class="corpo">
           <div class="nome"><i>🍹</i><a class="vai" href="https://www.eventi.bergamo.it/evento/%f0%9f%8e%a4-cena-cantata-con-angy-officina-del-luppolo-dalmine/" target="_blank" rel="noopener nofollow">Cena cantata con Angy</a></div>
-          <div class="dove"><a href="/2026/12/05-sabato/">sabato 5 dicembre 2026</a> · <a href="/locale/officina-del-luppolo-dalmine/">OFFICINA DEL LUPPOLO Dalmine, Dalmine</a> <span class="zona">Bassa</span> <span class="verso">fonte ↗</span></div>
+          <div class="dove"><a href="/2026/12/05-sabato/">sabato 5 dicembre 2026</a> · <a href="/locale/officina-del-luppolo-dalmine/">OFFICINA DEL LUPPOLO Dalmine, Dalmine</a> <span class="zona" data-z="Bassa">Bassa</span> <span class="verso">fonte ↗</span></div>
           <div class="kw"><span>karaoke</span></div>
         </div>
         <div class="prezzo nd">n.d.</div>
@@ -496,49 +508,49 @@
         <div class="ora">21:30</div>
         <div class="corpo">
           <div class="nome"><i>🍹</i><a class="vai" href="https://www.eventi.bergamo.it/evento/%f0%9f%8e%a4-karaoke-con-massimo-cerveni-half-crown-risto-antegnate-10/" target="_blank" rel="noopener nofollow">Karaoke con Massimo Cerveni</a></div>
-          <div class="dove"><a href="/2026/12/05-sabato/">sabato 5 dicembre 2026</a> · Half Crown Pub, Antegnate <span class="zona">Bassa</span> <span class="verso">fonte ↗</span></div>
+          <div class="dove"><a href="/2026/12/05-sabato/">sabato 5 dicembre 2026</a> · Half Crown Pub, Antegnate <span class="zona" data-z="Bassa">Bassa</span> <span class="verso">fonte ↗</span></div>
         </div>
         <div class="prezzo nd">n.d.</div>
       </li><li data-cat="aperitivo">
         <div class="ora">21:30</div>
         <div class="corpo">
           <div class="nome"><i>🍹</i><a class="vai" href="https://www.eventi.bergamo.it/evento/%f0%9f%8e%a4-karaoke-con-fausto-locatelli-bar-ponte-gorle-39/" target="_blank" rel="noopener nofollow">Karaoke con Fausto Locatelli</a></div>
-          <div class="dove"><a href="/2026/12/05-sabato/">sabato 5 dicembre 2026</a> · Bar Ponte, Gorle <span class="zona">Centro</span> <span class="verso">fonte ↗</span></div>
+          <div class="dove"><a href="/2026/12/05-sabato/">sabato 5 dicembre 2026</a> · Bar Ponte, Gorle <span class="zona" data-z="Centro">Centro</span> <span class="verso">fonte ↗</span></div>
         </div>
         <div class="prezzo nd">n.d.</div>
       </li><li data-cat="aperitivo">
         <div class="ora">21:00</div>
         <div class="corpo">
           <div class="nome"><i>🍹</i><a class="vai" href="https://www.eventi.bergamo.it/evento/%f0%9f%8e%a4-karaoke-con-davide-bar-mister-p-bergamo-citta-app-bergamo-it-misterpbergamo-3/" target="_blank" rel="noopener nofollow">Karaoke con Davide</a></div>
-          <div class="dove"><a href="/2026/12/05-sabato/">sabato 5 dicembre 2026</a> · Via Giovanni Carnovali, Bergamo <span class="zona">Centro</span> <span class="verso">fonte ↗</span></div>
+          <div class="dove"><a href="/2026/12/05-sabato/">sabato 5 dicembre 2026</a> · Via Giovanni Carnovali, Bergamo <span class="zona" data-z="Centro">Centro</span> <span class="verso">fonte ↗</span></div>
         </div>
         <div class="prezzo nd">n.d.</div>
       </li><li data-cat="aperitivo">
         <div class="ora">21:00</div>
         <div class="corpo">
           <div class="nome"><i>🍹</i><a class="vai" href="https://www.eventi.bergamo.it/evento/%f0%9f%8e%a4-karaoke-con-roby-e-dan-tyme-cafe-casirate-dadda-20/" target="_blank" rel="noopener nofollow">Karaoke con Roby e Dan</a></div>
-          <div class="dove"><a href="/2026/12/05-sabato/">sabato 5 dicembre 2026</a> · Tyme Cafè di Villa Giulia, Casirate d'Adda <span class="zona">Bassa</span> <span class="verso">fonte ↗</span></div>
+          <div class="dove"><a href="/2026/12/05-sabato/">sabato 5 dicembre 2026</a> · Tyme Cafè di Villa Giulia, Casirate d'Adda <span class="zona" data-z="Bassa">Bassa</span> <span class="verso">fonte ↗</span></div>
         </div>
         <div class="prezzo nd">n.d.</div>
       </li><li data-cat="aperitivo">
         <div class="ora">21:00</div>
         <div class="corpo">
           <div class="nome"><i>🍹</i><a class="vai" href="https://www.eventi.bergamo.it/evento/%f0%9f%8e%a4-karaoke-con-luisa-e-mauro-il-pirata-lurano-57/" target="_blank" rel="noopener nofollow">Karaoke con Luisa e Mauro</a></div>
-          <div class="dove"><a href="/2026/12/05-sabato/">sabato 5 dicembre 2026</a> · <a href="/locale/il-pirata-lurano/">Il Pirata, Lurano</a> <span class="zona">Bassa</span> <span class="verso">fonte ↗</span></div>
+          <div class="dove"><a href="/2026/12/05-sabato/">sabato 5 dicembre 2026</a> · <a href="/locale/il-pirata-lurano/">Il Pirata, Lurano</a> <span class="zona" data-z="Bassa">Bassa</span> <span class="verso">fonte ↗</span></div>
         </div>
         <div class="prezzo nd">n.d.</div>
       </li><li data-cat="aperitivo">
         <div class="ora">20:30</div>
         <div class="corpo">
           <div class="nome"><i>🍹</i><a class="vai" href="https://www.eventi.bergamo.it/evento/%f0%9f%8e%a4-cena-cantata-con-tod-e-bova-like-it-cenate-sotto/" target="_blank" rel="noopener nofollow">Cena Cantata con Tod e Bova</a></div>
-          <div class="dove"><a href="/2026/12/05-sabato/">sabato 5 dicembre 2026</a> · <a href="/locale/via-don-luigi-sturzo-cenate-sotto/">Via Don Luigi Sturzo, Cenate Sotto</a> <span class="zona">Valli</span> <span class="verso">fonte ↗</span></div>
+          <div class="dove"><a href="/2026/12/05-sabato/">sabato 5 dicembre 2026</a> · <a href="/locale/via-don-luigi-sturzo-cenate-sotto/">Via Don Luigi Sturzo, Cenate Sotto</a> <span class="zona" data-z="Valli">Valli</span> <span class="verso">fonte ↗</span></div>
         </div>
         <div class="prezzo nd">n.d.</div>
       </li><li data-cat="aperitivo">
         <div class="ora">—</div>
         <div class="corpo">
           <div class="nome"><i>🍹</i><a class="vai" href="https://www.instagram.com/p/Dge34IECDZE/" target="_blank" rel="noopener nofollow">Karaoke</a></div>
-          <div class="dove"><a href="/2026/12/04-venerdi/">venerdì 4 dicembre 2026</a> · <a href="/locale/oasi-fiorita-villongo/">Oasi Fiorita, Villongo</a> <span class="zona">Valli</span> <span class="verso">fonte ↗</span></div>
+          <div class="dove"><a href="/2026/12/04-venerdi/">venerdì 4 dicembre 2026</a> · <a href="/locale/oasi-fiorita-villongo/">Oasi Fiorita, Villongo</a> <span class="zona" data-z="Valli">Valli</span> <span class="verso">fonte ↗</span></div>
           <div class="kw"><span>karaoke</span></div>
         </div>
         <div class="prezzo">gratis</div>
@@ -546,42 +558,42 @@
         <div class="ora">22:00</div>
         <div class="corpo">
           <div class="nome"><i>🍹</i><a class="vai" href="https://www.eventi.bergamo.it/evento/%f0%9f%8e%a4-karaoke-con-angy-limbo-brembate-sopra-21/" target="_blank" rel="noopener nofollow">Karaoke con Angy</a></div>
-          <div class="dove"><a href="/2026/12/04-venerdi/">venerdì 4 dicembre 2026</a> · Limbo Lounge Bar, Brembate di Sopra <span class="zona">Isola</span> <span class="verso">fonte ↗</span></div>
+          <div class="dove"><a href="/2026/12/04-venerdi/">venerdì 4 dicembre 2026</a> · Limbo Lounge Bar, Brembate di Sopra <span class="zona" data-z="Isola">Isola</span> <span class="verso">fonte ↗</span></div>
         </div>
         <div class="prezzo nd">n.d.</div>
       </li><li data-cat="aperitivo">
         <div class="ora">22:00</div>
         <div class="corpo">
           <div class="nome"><i>🍹</i><a class="vai" href="https://www.eventi.bergamo.it/evento/%f0%9f%8e%a4-karaoke-con-laura-fagioli-half-crown-risto-antegnate-7/" target="_blank" rel="noopener nofollow">Karaoke con Laura Fagioli</a></div>
-          <div class="dove"><a href="/2026/12/04-venerdi/">venerdì 4 dicembre 2026</a> · Half Crown Pub, Antegnate <span class="zona">Bassa</span> <span class="verso">fonte ↗</span></div>
+          <div class="dove"><a href="/2026/12/04-venerdi/">venerdì 4 dicembre 2026</a> · Half Crown Pub, Antegnate <span class="zona" data-z="Bassa">Bassa</span> <span class="verso">fonte ↗</span></div>
         </div>
         <div class="prezzo nd">n.d.</div>
       </li><li data-cat="aperitivo">
         <div class="ora">21:30</div>
         <div class="corpo">
           <div class="nome"><i>🍹</i><a class="vai" href="https://www.eventi.bergamo.it/evento/%f0%9f%8e%a4-karaoke-con-francesco-naturart-cafe-premolo-10/" target="_blank" rel="noopener nofollow">Karaoke con Francesco</a></div>
-          <div class="dove"><a href="/2026/12/04-venerdi/">venerdì 4 dicembre 2026</a> · Via Ranica, Premolo <span class="zona">Valli</span> <span class="verso">fonte ↗</span></div>
+          <div class="dove"><a href="/2026/12/04-venerdi/">venerdì 4 dicembre 2026</a> · Via Ranica, Premolo <span class="zona" data-z="Valli">Valli</span> <span class="verso">fonte ↗</span></div>
         </div>
         <div class="prezzo nd">n.d.</div>
       </li><li data-cat="aperitivo">
         <div class="ora">21:00</div>
         <div class="corpo">
           <div class="nome"><i>🍹</i><a class="vai" href="https://www.eventi.bergamo.it/evento/%f0%9f%8e%a4-karaoke-con-francesco-marinosci-bar-mister-p-bergamo-citta-2/" target="_blank" rel="noopener nofollow">Karaoke con Francy</a></div>
-          <div class="dove"><a href="/2026/12/04-venerdi/">venerdì 4 dicembre 2026</a> · Via Giovanni Carnovali, Bergamo <span class="zona">Centro</span> <span class="verso">fonte ↗</span></div>
+          <div class="dove"><a href="/2026/12/04-venerdi/">venerdì 4 dicembre 2026</a> · Via Giovanni Carnovali, Bergamo <span class="zona" data-z="Centro">Centro</span> <span class="verso">fonte ↗</span></div>
         </div>
         <div class="prezzo nd">n.d.</div>
       </li><li data-cat="aperitivo">
         <div class="ora">21:00</div>
         <div class="corpo">
           <div class="nome"><i>🍹</i><a class="vai" href="https://www.eventi.bergamo.it/evento/%f0%9f%8e%a4-karaoke-con-luisa-e-mauro-coppella-casazza/" target="_blank" rel="noopener nofollow">Karaoke con Luisa e Mauro</a></div>
-          <div class="dove"><a href="/2026/12/04-venerdi/">venerdì 4 dicembre 2026</a> · Via Nazionale, Casazza <span class="zona">Valli</span> <span class="verso">fonte ↗</span></div>
+          <div class="dove"><a href="/2026/12/04-venerdi/">venerdì 4 dicembre 2026</a> · Via Nazionale, Casazza <span class="zona" data-z="Valli">Valli</span> <span class="verso">fonte ↗</span></div>
         </div>
         <div class="prezzo nd">n.d.</div>
       </li><li data-cat="aperitivo">
         <div class="ora">21:00</div>
         <div class="corpo">
           <div class="nome"><i>🍹</i><a class="vai" href="https://www.instagram.com/p/Dge34IECDZE/" target="_blank" rel="noopener nofollow">Karaoke Night</a></div>
-          <div class="dove"><a href="/2026/12/04-venerdi/">venerdì 4 dicembre 2026</a> · <a href="/locale/officina-panarari-treviglio/">Officina Panarari, Treviglio</a> <span class="zona">Bassa</span> <span class="verso">fonte ↗</span></div>
+          <div class="dove"><a href="/2026/12/04-venerdi/">venerdì 4 dicembre 2026</a> · <a href="/locale/officina-panarari-treviglio/">Officina Panarari, Treviglio</a> <span class="zona" data-z="Bassa">Bassa</span> <span class="verso">fonte ↗</span></div>
           <div class="kw"><span>karaoke</span></div>
         </div>
         <div class="prezzo">gratis</div>
@@ -589,28 +601,28 @@
         <div class="ora">21:00</div>
         <div class="corpo">
           <div class="nome"><i>🍹</i><a class="vai" href="https://www.eventi.bergamo.it/evento/%f0%9f%8e%a4-karaoke-con-silvia-il-pirata-lurano-52/" target="_blank" rel="noopener nofollow">Karaoke con Silvia</a></div>
-          <div class="dove"><a href="/2026/12/04-venerdi/">venerdì 4 dicembre 2026</a> · <a href="/locale/il-pirata-lurano/">Il Pirata, Lurano</a> <span class="zona">Bassa</span> <span class="verso">fonte ↗</span></div>
+          <div class="dove"><a href="/2026/12/04-venerdi/">venerdì 4 dicembre 2026</a> · <a href="/locale/il-pirata-lurano/">Il Pirata, Lurano</a> <span class="zona" data-z="Bassa">Bassa</span> <span class="verso">fonte ↗</span></div>
         </div>
         <div class="prezzo nd">n.d.</div>
       </li><li data-cat="aperitivo">
         <div class="ora">21:00</div>
         <div class="corpo">
           <div class="nome"><i>🍹</i><a class="vai" href="https://www.eventi.bergamo.it/evento/%f0%9f%8e%a4-intrattenimento-musicale-con-antonio-castro-manue-pedrengo-35/" target="_blank" rel="noopener nofollow">Intrattenimento Musicale con Antonio Castro</a></div>
-          <div class="dove"><a href="/2026/12/03-giovedi/">giovedì 3 dicembre 2026</a> · Manuè Ristorante Pizzeria e Friggitoria, Pedrengo <span class="zona">Centro</span> <span class="verso">fonte ↗</span></div>
+          <div class="dove"><a href="/2026/12/03-giovedi/">giovedì 3 dicembre 2026</a> · Manuè Ristorante Pizzeria e Friggitoria, Pedrengo <span class="zona" data-z="Centro">Centro</span> <span class="verso">fonte ↗</span></div>
         </div>
         <div class="prezzo nd">n.d.</div>
       </li><li data-cat="aperitivo">
         <div class="ora">21:00</div>
         <div class="corpo">
           <div class="nome"><i>🍹</i><a class="vai" href="https://www.eventi.bergamo.it/evento/%f0%9f%8e%a4-karaoke-con-gianfranco-kraken-factory-alzano-lombardo-2/" target="_blank" rel="noopener nofollow">Karaoke con Gianfranco</a></div>
-          <div class="dove"><a href="/2026/12/03-giovedi/">giovedì 3 dicembre 2026</a> · <a href="/locale/kraken-factory-alzano-lombardo/">Kraken Factory, Alzano lombardo</a> <span class="zona">Valli</span> <span class="verso">fonte ↗</span></div>
+          <div class="dove"><a href="/2026/12/03-giovedi/">giovedì 3 dicembre 2026</a> · <a href="/locale/kraken-factory-alzano-lombardo/">Kraken Factory, Alzano lombardo</a> <span class="zona" data-z="Valli">Valli</span> <span class="verso">fonte ↗</span></div>
         </div>
         <div class="prezzo nd">n.d.</div>
       </li><li data-cat="aperitivo">
         <div class="ora">17:00</div>
         <div class="corpo">
           <div class="nome"><i>🍹</i><a class="vai" href="https://www.instagram.com/p/DgXWn3HjRLV/" target="_blank" rel="noopener nofollow">Spritz Party – Giovedì universitario</a></div>
-          <div class="dove"><a href="/2026/12/03-giovedi/">giovedì 3 dicembre 2026</a> · Cento10 e Lode, Bergamo <span class="zona">Centro</span> <span class="verso">fonte ↗</span></div>
+          <div class="dove"><a href="/2026/12/03-giovedi/">giovedì 3 dicembre 2026</a> · Cento10 e Lode, Bergamo <span class="zona" data-z="Centro">Centro</span> <span class="verso">fonte ↗</span></div>
           <div class="kw"><span>universitari</span><span>dj set</span><span>winter edition</span></div>
         </div>
         <div class="prezzo nd">n.d.</div>
@@ -618,7 +630,7 @@
         <div class="ora">—</div>
         <div class="corpo">
           <div class="nome"><i>🍹</i><a class="vai" href="https://www.instagram.com/p/DgLUqUDR0w4/" target="_blank" rel="noopener nofollow">Karaoke con Paolo Winner</a></div>
-          <div class="dove"><a href="/2026/11/29-domenica/">domenica 29 novembre 2026</a> · Ranch Cascina del Sole, Carobbio degli Angeli <span class="zona">Bassa</span> <span class="verso">fonte ↗</span></div>
+          <div class="dove"><a href="/2026/11/29-domenica/">domenica 29 novembre 2026</a> · Ranch Cascina del Sole, Carobbio degli Angeli <span class="zona" data-z="Bassa">Bassa</span> <span class="verso">fonte ↗</span></div>
           <div class="kw"><span>karaoke</span></div>
         </div>
         <div class="prezzo nd">n.d.</div>
@@ -626,7 +638,7 @@
         <div class="ora">23:00</div>
         <div class="corpo">
           <div class="nome"><i>🍹</i><a class="vai" href="https://www.instagram.com/p/DgKhOb7CJcl/" target="_blank" rel="noopener nofollow">Aperitivo Martini</a></div>
-          <div class="dove"><a href="/2026/11/29-domenica/">domenica 29 novembre 2026</a> · <a href="/locale/bobadilla-dalmine/">Bobadilla, Dalmine</a> <span class="zona">Bassa</span> <span class="verso">fonte ↗</span></div>
+          <div class="dove"><a href="/2026/11/29-domenica/">domenica 29 novembre 2026</a> · <a href="/locale/bobadilla-dalmine/">Bobadilla, Dalmine</a> <span class="zona" data-z="Bassa">Bassa</span> <span class="verso">fonte ↗</span></div>
           <div class="kw"><span>buffet</span></div>
         </div>
         <div class="prezzo nd">n.d.</div>
@@ -634,7 +646,7 @@
         <div class="ora">21:30</div>
         <div class="corpo">
           <div class="nome"><i>🍹</i><a class="vai" href="https://www.instagram.com/p/DgHye0HoGwb/" target="_blank" rel="noopener nofollow">Apericena Latino</a></div>
-          <div class="dove"><a href="/2026/11/29-domenica/">domenica 29 novembre 2026</a> · <a href="/locale/batik-orio-al-serio/">Batik Food &amp; Drink, Orio al Serio</a> <span class="zona">Centro</span> <span class="verso">fonte ↗</span></div>
+          <div class="dove"><a href="/2026/11/29-domenica/">domenica 29 novembre 2026</a> · <a href="/locale/batik-orio-al-serio/">Batik Food &amp; Drink, Orio al Serio</a> <span class="zona" data-z="Centro">Centro</span> <span class="verso">fonte ↗</span></div>
           <div class="kw"><span>latino</span><span>apericena</span></div>
         </div>
         <div class="prezzo pay">18€</div>
@@ -642,7 +654,7 @@
         <div class="ora">21:00</div>
         <div class="corpo">
           <div class="nome"><i>🍹</i><a class="vai" href="https://www.instagram.com/p/DgKhOb7CJcl/" target="_blank" rel="noopener nofollow">Karaoke</a></div>
-          <div class="dove"><a href="/2026/11/29-domenica/">domenica 29 novembre 2026</a> · <a href="/locale/eleven-11-bonate-sotto/">Eleven 11, Bonate Sotto</a> <span class="zona">Isola</span> <span class="verso">fonte ↗</span></div>
+          <div class="dove"><a href="/2026/11/29-domenica/">domenica 29 novembre 2026</a> · <a href="/locale/eleven-11-bonate-sotto/">Eleven 11, Bonate Sotto</a> <span class="zona" data-z="Isola">Isola</span> <span class="verso">fonte ↗</span></div>
           <div class="kw"><span>karaoke</span></div>
         </div>
         <div class="prezzo">gratis</div>
@@ -650,14 +662,14 @@
         <div class="ora">20:30</div>
         <div class="corpo">
           <div class="nome"><i>🍹</i><a class="vai" href="https://www.instagram.com/p/DgKhOb7CJcl/" target="_blank" rel="noopener nofollow">The swing home</a></div>
-          <div class="dove"><a href="/2026/11/29-domenica/">domenica 29 novembre 2026</a> · <a href="/locale/zero-club-bergamo/">Zero Club, Bergamo</a> <span class="zona">Centro</span> <span class="verso">fonte ↗</span></div>
+          <div class="dove"><a href="/2026/11/29-domenica/">domenica 29 novembre 2026</a> · <a href="/locale/zero-club-bergamo/">Zero Club, Bergamo</a> <span class="zona" data-z="Centro">Centro</span> <span class="verso">fonte ↗</span></div>
         </div>
         <div class="prezzo">gratis</div>
       </li><li data-cat="aperitivo">
         <div class="ora">18:30</div>
         <div class="corpo">
           <div class="nome"><i>🍹</i><a class="vai" href="https://www.instagram.com/p/DgF9XM0n3TH/" target="_blank" rel="noopener nofollow">Vino naturale e Krapfen</a></div>
-          <div class="dove"><a href="/2026/11/29-domenica/">domenica 29 novembre 2026</a> · <a href="/locale/ninfea-social-club-sorisole/">Ninfea Social Club, Sorisole</a> <span class="zona">Centro</span> <span class="verso">fonte ↗</span></div>
+          <div class="dove"><a href="/2026/11/29-domenica/">domenica 29 novembre 2026</a> · <a href="/locale/ninfea-social-club-sorisole/">Ninfea Social Club, Sorisole</a> <span class="zona" data-z="Centro">Centro</span> <span class="verso">fonte ↗</span></div>
           <div class="kw"><span>vino naturale</span><span>krapfen</span></div>
         </div>
         <div class="prezzo nd">n.d.</div>
@@ -665,14 +677,14 @@
         <div class="ora">18:30</div>
         <div class="corpo">
           <div class="nome"><i>🍹</i><a class="vai" href="https://www.instagram.com/p/DgKhOb7CJcl/" target="_blank" rel="noopener nofollow">l'Aperitif by Earth</a></div>
-          <div class="dove"><a href="/2026/11/29-domenica/">domenica 29 novembre 2026</a> · <a href="/locale/cafeteria-treviolo/">Cafeteria, Treviolo</a> <span class="zona">Centro</span> <span class="verso">fonte ↗</span></div>
+          <div class="dove"><a href="/2026/11/29-domenica/">domenica 29 novembre 2026</a> · <a href="/locale/cafeteria-treviolo/">Cafeteria, Treviolo</a> <span class="zona" data-z="Centro">Centro</span> <span class="verso">fonte ↗</span></div>
         </div>
         <div class="prezzo">gratis</div>
       </li><li data-cat="aperitivo">
         <div class="ora">21:30</div>
         <div class="corpo">
           <div class="nome"><i>🍹</i><a class="vai" href="https://www.instagram.com/p/DgKhOb7CJcl/" target="_blank" rel="noopener nofollow">Karaoke night</a></div>
-          <div class="dove"><a href="/2026/11/28-sabato/">sabato 28 novembre 2026</a> · <a href="/locale/eleven-11-bonate-sotto/">Eleven 11, Bonate Sotto</a> <span class="zona">Isola</span> <span class="verso">fonte ↗</span></div>
+          <div class="dove"><a href="/2026/11/28-sabato/">sabato 28 novembre 2026</a> · <a href="/locale/eleven-11-bonate-sotto/">Eleven 11, Bonate Sotto</a> <span class="zona" data-z="Isola">Isola</span> <span class="verso">fonte ↗</span></div>
           <div class="kw"><span>karaoke</span></div>
         </div>
         <div class="prezzo">gratis</div>
@@ -680,7 +692,7 @@
         <div class="ora">21:00</div>
         <div class="corpo">
           <div class="nome"><i>🍹</i><a class="vai" href="https://www.instagram.com/p/DgFpY0jAtyB/" target="_blank" rel="noopener nofollow">Unusual Cocktail Bar</a></div>
-          <div class="dove"><a href="/2026/11/28-sabato/">sabato 28 novembre 2026</a> · <a href="/locale/mint-lounge-chiuduno/">Mint Lounge, Chiuduno</a> <span class="zona">Bassa</span> <span class="verso">fonte ↗</span></div>
+          <div class="dove"><a href="/2026/11/28-sabato/">sabato 28 novembre 2026</a> · <a href="/locale/mint-lounge-chiuduno/">Mint Lounge, Chiuduno</a> <span class="zona" data-z="Bassa">Bassa</span> <span class="verso">fonte ↗</span></div>
           <div class="kw"><span>cocktail</span><span>drink list</span></div>
         </div>
         <div class="prezzo">gratis</div>
@@ -688,7 +700,7 @@
         <div class="ora">18:00</div>
         <div class="corpo">
           <div class="nome"><i>🍹</i><a class="vai" href="https://www.instagram.com/p/DgJ9X-2tagK/" target="_blank" rel="noopener nofollow">Karaoke con Karaoby</a></div>
-          <div class="dove"><a href="/2026/11/28-sabato/">sabato 28 novembre 2026</a> · <a href="/locale/le-pupe-bistro-ambivere/">Le Pupe Bistrò, via Marconi 44, Ambivere</a> <span class="zona">Isola</span> <span class="verso">fonte ↗</span></div>
+          <div class="dove"><a href="/2026/11/28-sabato/">sabato 28 novembre 2026</a> · <a href="/locale/le-pupe-bistro-ambivere/">Le Pupe Bistrò, via Marconi 44, Ambivere</a> <span class="zona" data-z="Isola">Isola</span> <span class="verso">fonte ↗</span></div>
           <div class="kw"><span>karaoke</span><span>pizza</span></div>
         </div>
         <div class="prezzo pay">20€</div>
@@ -696,7 +708,7 @@
         <div class="ora">—</div>
         <div class="corpo">
           <div class="nome"><i>🍹</i><a class="vai" href="https://www.instagram.com/p/DgKhM3biGT_/" target="_blank" rel="noopener nofollow">Karaoke</a></div>
-          <div class="dove"><a href="/2026/11/27-venerdi/">venerdì 27 novembre 2026</a> · <a href="/locale/oasi-fiorita-villongo/">Oasi Fiorita, Villongo</a> <span class="zona">Valli</span> <span class="verso">fonte ↗</span></div>
+          <div class="dove"><a href="/2026/11/27-venerdi/">venerdì 27 novembre 2026</a> · <a href="/locale/oasi-fiorita-villongo/">Oasi Fiorita, Villongo</a> <span class="zona" data-z="Valli">Valli</span> <span class="verso">fonte ↗</span></div>
           <div class="kw"><span>karaoke</span></div>
         </div>
         <div class="prezzo">gratis</div>
@@ -704,7 +716,7 @@
         <div class="ora">21:00</div>
         <div class="corpo">
           <div class="nome"><i>🍹</i><a class="vai" href="https://www.instagram.com/p/DgKhM3biGT_/" target="_blank" rel="noopener nofollow">Karaoke night</a></div>
-          <div class="dove"><a href="/2026/11/27-venerdi/">venerdì 27 novembre 2026</a> · <a href="/locale/eleven-11-bonate-sotto/">Eleven 11, Bonate Sotto</a> <span class="zona">Isola</span> <span class="verso">fonte ↗</span></div>
+          <div class="dove"><a href="/2026/11/27-venerdi/">venerdì 27 novembre 2026</a> · <a href="/locale/eleven-11-bonate-sotto/">Eleven 11, Bonate Sotto</a> <span class="zona" data-z="Isola">Isola</span> <span class="verso">fonte ↗</span></div>
           <div class="kw"><span>karaoke</span></div>
         </div>
         <div class="prezzo">gratis</div>
@@ -712,7 +724,7 @@
         <div class="ora">21:00</div>
         <div class="corpo">
           <div class="nome"><i>🍹</i><a class="vai" href="https://www.instagram.com/p/DgFpY0jAtyB/" target="_blank" rel="noopener nofollow">Unusual Cocktail Bar</a></div>
-          <div class="dove"><a href="/2026/11/27-venerdi/">venerdì 27 novembre 2026</a> · <a href="/locale/mint-lounge-chiuduno/">Mint Lounge, Chiuduno</a> <span class="zona">Bassa</span> <span class="verso">fonte ↗</span></div>
+          <div class="dove"><a href="/2026/11/27-venerdi/">venerdì 27 novembre 2026</a> · <a href="/locale/mint-lounge-chiuduno/">Mint Lounge, Chiuduno</a> <span class="zona" data-z="Bassa">Bassa</span> <span class="verso">fonte ↗</span></div>
           <div class="kw"><span>cocktail</span><span>drink list</span></div>
         </div>
         <div class="prezzo">gratis</div>
@@ -720,7 +732,7 @@
         <div class="ora">20:00</div>
         <div class="corpo">
           <div class="nome"><i>🍹</i><a class="vai" href="https://www.instagram.com/p/Dfj8crtux-T/" target="_blank" rel="noopener nofollow">L'Aperitivo Musicale</a></div>
-          <div class="dove"><a href="/2026/11/27-venerdi/">venerdì 27 novembre 2026</a> · Cantina Magri Sereno, Scanzorosciate <span class="zona">Centro</span> <span class="verso">fonte ↗</span></div>
+          <div class="dove"><a href="/2026/11/27-venerdi/">venerdì 27 novembre 2026</a> · Cantina Magri Sereno, Scanzorosciate <span class="zona" data-z="Centro">Centro</span> <span class="verso">fonte ↗</span></div>
           <div class="kw"><span>anni 80</span><span>music teller</span><span>vini</span></div>
         </div>
         <div class="prezzo pay">35€</div>
@@ -728,7 +740,7 @@
         <div class="ora">20:00</div>
         <div class="corpo">
           <div class="nome"><i>🍹</i><a class="vai" href="https://www.instagram.com/p/DgIEAWWRSc_/" target="_blank" rel="noopener nofollow">Universitime</a></div>
-          <div class="dove"><a href="/2026/11/27-venerdi/">venerdì 27 novembre 2026</a> · <a href="/locale/charleston-treviglio/">Charleston, Treviglio</a> <span class="zona">Bassa</span> <span class="verso">fonte ↗</span></div>
+          <div class="dove"><a href="/2026/11/27-venerdi/">venerdì 27 novembre 2026</a> · <a href="/locale/charleston-treviglio/">Charleston, Treviglio</a> <span class="zona" data-z="Bassa">Bassa</span> <span class="verso">fonte ↗</span></div>
           <div class="kw"><span>universitari</span><span>cena</span></div>
         </div>
         <div class="prezzo nd">n.d.</div>
@@ -736,7 +748,7 @@
         <div class="ora">19:00</div>
         <div class="corpo">
           <div class="nome"><i>🍹</i><a class="vai" href="https://www.instagram.com/p/Dfz3sqENqcC/" target="_blank" rel="noopener nofollow">Bryndiamo in lingua</a></div>
-          <div class="dove"><a href="/2026/11/24-martedi/">martedì 24 novembre 2026</a> · Unplug, Bergamo <span class="zona">Centro</span> <span class="verso">fonte ↗</span></div>
+          <div class="dove"><a href="/2026/11/24-martedi/">martedì 24 novembre 2026</a> · Unplug, Bergamo <span class="zona" data-z="Centro">Centro</span> <span class="verso">fonte ↗</span></div>
           <div class="kw"><span>inglese</span><span>conversazione</span><span>madrelingua</span></div>
         </div>
         <div class="prezzo pay">30€</div>
@@ -744,7 +756,7 @@
         <div class="ora">17:00</div>
         <div class="corpo">
           <div class="nome"><i>🍹</i><a class="vai" href="https://www.instagram.com/p/Df4mJ3tIAP1/" target="_blank" rel="noopener nofollow">Aperitivo e tarocchi</a></div>
-          <div class="dove"><a href="/2026/11/24-martedi/">martedì 24 novembre 2026</a> · <a href="/locale/officina-panarari-treviglio/">Officina Panarari, Treviglio</a> <span class="zona">Bassa</span> <span class="verso">fonte ↗</span></div>
+          <div class="dove"><a href="/2026/11/24-martedi/">martedì 24 novembre 2026</a> · <a href="/locale/officina-panarari-treviglio/">Officina Panarari, Treviglio</a> <span class="zona" data-z="Bassa">Bassa</span> <span class="verso">fonte ↗</span></div>
           <div class="kw"><span>tarocchi</span><span>finger food</span></div>
         </div>
         <div class="prezzo pay">25€</div>
@@ -752,14 +764,14 @@
         <div class="ora">—</div>
         <div class="corpo">
           <div class="nome"><i>🍹</i><a class="vai" href="https://www.instagram.com/p/Df471nrjNWL/" target="_blank" rel="noopener nofollow">Il Cervellone</a></div>
-          <div class="dove"><a href="/2026/11/22-domenica/">domenica 22 novembre 2026</a> · <a href="/locale/officina-del-luppolo-dalmine/">Officina del Luppolo, Dalmine</a> <span class="zona">Bassa</span> <span class="verso">fonte ↗</span></div>
+          <div class="dove"><a href="/2026/11/22-domenica/">domenica 22 novembre 2026</a> · <a href="/locale/officina-del-luppolo-dalmine/">Officina del Luppolo, Dalmine</a> <span class="zona" data-z="Bassa">Bassa</span> <span class="verso">fonte ↗</span></div>
         </div>
         <div class="prezzo">gratis</div>
       </li><li data-cat="aperitivo">
         <div class="ora">17:00</div>
         <div class="corpo">
           <div class="nome"><i>🍹</i><a class="vai" href="https://www.instagram.com/p/Df471nrjNWL/" target="_blank" rel="noopener nofollow">Karaoke</a></div>
-          <div class="dove"><a href="/2026/11/22-domenica/">domenica 22 novembre 2026</a> · <a href="/locale/movida-the-club-chiuduno/">Movida The Club, Chiuduno</a> <span class="zona">Bassa</span> <span class="verso">fonte ↗</span></div>
+          <div class="dove"><a href="/2026/11/22-domenica/">domenica 22 novembre 2026</a> · <a href="/locale/movida-the-club-chiuduno/">Movida The Club, Chiuduno</a> <span class="zona" data-z="Bassa">Bassa</span> <span class="verso">fonte ↗</span></div>
           <div class="kw"><span>karaoke</span></div>
         </div>
         <div class="prezzo">gratis</div>
@@ -767,7 +779,7 @@
         <div class="ora">21:00</div>
         <div class="corpo">
           <div class="nome"><i>🍹</i><a class="vai" href="https://www.instagram.com/p/Df471nrjNWL/" target="_blank" rel="noopener nofollow">Il Karaoke</a></div>
-          <div class="dove"><a href="/2026/11/21-sabato/">sabato 21 novembre 2026</a> · <a href="/locale/nxt-station-bergamo/">Nxt, Bergamo</a> <span class="zona">Centro</span> <span class="verso">fonte ↗</span></div>
+          <div class="dove"><a href="/2026/11/21-sabato/">sabato 21 novembre 2026</a> · <a href="/locale/nxt-station-bergamo/">Nxt, Bergamo</a> <span class="zona" data-z="Centro">Centro</span> <span class="verso">fonte ↗</span></div>
           <div class="kw"><span>karaoke</span></div>
         </div>
         <div class="prezzo">gratis</div>
@@ -775,7 +787,7 @@
         <div class="ora">21:00</div>
         <div class="corpo">
           <div class="nome"><i>🍹</i><a class="vai" href="https://www.instagram.com/p/Df168jxIdNL/" target="_blank" rel="noopener nofollow">Karaoke Night</a></div>
-          <div class="dove"><a href="/2026/11/21-sabato/">sabato 21 novembre 2026</a> · Zen Lounge Bar, Romano di Lombardia <span class="zona">Bassa</span> <span class="verso">fonte ↗</span></div>
+          <div class="dove"><a href="/2026/11/21-sabato/">sabato 21 novembre 2026</a> · Zen Lounge Bar, Romano di Lombardia <span class="zona" data-z="Bassa">Bassa</span> <span class="verso">fonte ↗</span></div>
           <div class="kw"><span>karaoke</span></div>
         </div>
         <div class="prezzo">gratis</div>
@@ -783,7 +795,7 @@
         <div class="ora">20:00</div>
         <div class="corpo">
           <div class="nome"><i>🍹</i><a class="vai" href="https://www.instagram.com/p/Df471nrjNWL/" target="_blank" rel="noopener nofollow">Karaoke e Animazione</a></div>
-          <div class="dove"><a href="/2026/11/21-sabato/">sabato 21 novembre 2026</a> · <a href="/locale/bar-evergreen-zandobbio/">Bar Evergreen, Zandobbio</a> <span class="zona">Valli</span> <span class="verso">fonte ↗</span></div>
+          <div class="dove"><a href="/2026/11/21-sabato/">sabato 21 novembre 2026</a> · <a href="/locale/bar-evergreen-zandobbio/">Bar Evergreen, Zandobbio</a> <span class="zona" data-z="Valli">Valli</span> <span class="verso">fonte ↗</span></div>
           <div class="kw"><span>karaoke</span></div>
         </div>
         <div class="prezzo">gratis</div>
@@ -791,7 +803,7 @@
         <div class="ora">18:00</div>
         <div class="corpo">
           <div class="nome"><i>🍹</i><a class="vai" href="https://www.instagram.com/p/Df7PbzniIgz/" target="_blank" rel="noopener nofollow">Aperitivo con dj set</a></div>
-          <div class="dove"><a href="/2026/11/21-sabato/">sabato 21 novembre 2026</a> · Santagata, Bergamo <span class="zona">Centro</span> <span class="verso">fonte ↗</span></div>
+          <div class="dove"><a href="/2026/11/21-sabato/">sabato 21 novembre 2026</a> · Santagata, Bergamo <span class="zona" data-z="Centro">Centro</span> <span class="verso">fonte ↗</span></div>
           <div class="kw"><span>dj set</span></div>
         </div>
         <div class="prezzo">gratis</div>
@@ -799,7 +811,7 @@
         <div class="ora">—</div>
         <div class="corpo">
           <div class="nome"><i>🍹</i><a class="vai" href="https://www.instagram.com/p/Df470IfDF5d/" target="_blank" rel="noopener nofollow">Karaoke</a></div>
-          <div class="dove"><a href="/2026/11/20-venerdi/">venerdì 20 novembre 2026</a> · <a href="/locale/oasi-fiorita-villongo/">Oasi Fiorita, Villongo</a> <span class="zona">Valli</span> <span class="verso">fonte ↗</span></div>
+          <div class="dove"><a href="/2026/11/20-venerdi/">venerdì 20 novembre 2026</a> · <a href="/locale/oasi-fiorita-villongo/">Oasi Fiorita, Villongo</a> <span class="zona" data-z="Valli">Valli</span> <span class="verso">fonte ↗</span></div>
           <div class="kw"><span>karaoke</span></div>
         </div>
         <div class="prezzo">gratis</div>
@@ -807,7 +819,7 @@
         <div class="ora">22:00</div>
         <div class="corpo">
           <div class="nome"><i>🍹</i><a class="vai" href="https://www.instagram.com/p/Df470IfDF5d/" target="_blank" rel="noopener nofollow">Karaoke Party</a></div>
-          <div class="dove"><a href="/2026/11/20-venerdi/">venerdì 20 novembre 2026</a> · Bar Perlage, Bonate Sopra <span class="zona">Isola</span> <span class="verso">fonte ↗</span></div>
+          <div class="dove"><a href="/2026/11/20-venerdi/">venerdì 20 novembre 2026</a> · Bar Perlage, Bonate Sopra <span class="zona" data-z="Isola">Isola</span> <span class="verso">fonte ↗</span></div>
           <div class="kw"><span>karaoke</span></div>
         </div>
         <div class="prezzo">gratis</div>
@@ -815,7 +827,7 @@
         <div class="ora">21:30</div>
         <div class="corpo">
           <div class="nome"><i>🍹</i><a class="vai" href="https://www.instagram.com/p/Df470IfDF5d/" target="_blank" rel="noopener nofollow">Serata Karaoke</a></div>
-          <div class="dove"><a href="/2026/11/20-venerdi/">venerdì 20 novembre 2026</a> · <a href="/locale/eleven-11-bonate-sotto/">Eleven 11, Bonate Sotto</a> <span class="zona">Isola</span> <span class="verso">fonte ↗</span></div>
+          <div class="dove"><a href="/2026/11/20-venerdi/">venerdì 20 novembre 2026</a> · <a href="/locale/eleven-11-bonate-sotto/">Eleven 11, Bonate Sotto</a> <span class="zona" data-z="Isola">Isola</span> <span class="verso">fonte ↗</span></div>
           <div class="kw"><span>karaoke</span></div>
         </div>
         <div class="prezzo">gratis</div>
@@ -823,14 +835,14 @@
         <div class="ora">18:00</div>
         <div class="corpo">
           <div class="nome"><i>🍹</i><a class="vai" href="https://www.instagram.com/p/Df6nepLtoie/" target="_blank" rel="noopener nofollow">Medicina Crow</a></div>
-          <div class="dove"><a href="/2026/11/20-venerdi/">venerdì 20 novembre 2026</a> · Le Pupe Bistro, Ambivere <span class="zona">Isola</span> <span class="verso">fonte ↗</span></div>
+          <div class="dove"><a href="/2026/11/20-venerdi/">venerdì 20 novembre 2026</a> · Le Pupe Bistro, Ambivere <span class="zona" data-z="Isola">Isola</span> <span class="verso">fonte ↗</span></div>
         </div>
         <div class="prezzo nd">n.d.</div>
       </li><li data-cat="aperitivo">
         <div class="ora">19:30</div>
         <div class="corpo">
           <div class="nome"><i>🍹</i><a class="vai" href="https://www.instagram.com/p/DfkD27LIot7/" target="_blank" rel="noopener nofollow">Apericena latino con DJ Steve Romei</a></div>
-          <div class="dove"><a href="/2026/11/15-domenica/">domenica 15 novembre 2026</a> · <a href="/locale/batik-orio-al-serio/">Batik, Orio al Serio</a> <span class="zona">Centro</span> <span class="verso">fonte ↗</span></div>
+          <div class="dove"><a href="/2026/11/15-domenica/">domenica 15 novembre 2026</a> · <a href="/locale/batik-orio-al-serio/">Batik, Orio al Serio</a> <span class="zona" data-z="Centro">Centro</span> <span class="verso">fonte ↗</span></div>
           <div class="kw"><span>latino</span><span>apericena</span></div>
         </div>
         <div class="prezzo pay">18€</div>
@@ -838,7 +850,7 @@
         <div class="ora">17:00</div>
         <div class="corpo">
           <div class="nome"><i>🍹</i><a class="vai" href="https://www.ecodibergamo.it/eventi/eppen/dettaglio/manifestazioni/almenno-san-bartolomeo/west-bergamo-wine-friends_306370/" target="_blank" rel="noopener nofollow">West Bergamo Wine &amp; Friends</a></div>
-          <div class="dove"><a href="/2026/11/15-domenica/">domenica 15 novembre 2026</a> · Museo del Falegname, Almenno San Bartolomeo <span class="zona">Valli</span> <span class="verso">fonte ↗</span></div>
+          <div class="dove"><a href="/2026/11/15-domenica/">domenica 15 novembre 2026</a> · Museo del Falegname, Almenno San Bartolomeo <span class="zona" data-z="Valli">Valli</span> <span class="verso">fonte ↗</span></div>
           <div class="kw"><span>vino</span><span>degustazione</span></div>
         </div>
         <div class="prezzo pay">da 5€</div>
@@ -846,7 +858,7 @@
         <div class="ora">—</div>
         <div class="corpo">
           <div class="nome"><i>🍹</i><a class="vai" href="https://www.instagram.com/p/Dfhyd9OI1DN/" target="_blank" rel="noopener nofollow">Naïf Party: another unusual aperitivo</a></div>
-          <div class="dove"><a href="/2026/11/13-venerdi/">venerdì 13 novembre 2026</a> · <a href="/locale/officina-panarari-treviglio/">Officina Panarari, Treviglio</a> <span class="zona">Bassa</span> <span class="verso">fonte ↗</span></div>
+          <div class="dove"><a href="/2026/11/13-venerdi/">venerdì 13 novembre 2026</a> · <a href="/locale/officina-panarari-treviglio/">Officina Panarari, Treviglio</a> <span class="zona" data-z="Bassa">Bassa</span> <span class="verso">fonte ↗</span></div>
           <div class="kw"><span>party</span></div>
         </div>
         <div class="prezzo nd">n.d.</div>
@@ -854,7 +866,7 @@
         <div class="ora">11:00</div>
         <div class="corpo">
           <div class="nome"><i>🍹</i><a class="vai" href="https://www.instagram.com/reel/DfE-PtlsZXs/" target="_blank" rel="noopener nofollow">Daste Brunch Club</a></div>
-          <div class="dove"><a href="/2026/11/08-domenica/">domenica 8 novembre 2026</a> · <a href="/locale/daste-bergamo/">Daste, Bergamo</a> <span class="zona">Centro</span> <span class="verso">fonte ↗</span></div>
+          <div class="dove"><a href="/2026/11/08-domenica/">domenica 8 novembre 2026</a> · <a href="/locale/daste-bergamo/">Daste, Bergamo</a> <span class="zona" data-z="Centro">Centro</span> <span class="verso">fonte ↗</span></div>
           <div class="kw"><span>brunch</span></div>
         </div>
         <div class="prezzo nd">n.d.</div>
@@ -862,7 +874,7 @@
         <div class="ora">—</div>
         <div class="corpo">
           <div class="nome"><i>🍹</i><a class="vai" href="https://www.instagram.com/p/DfCZzoHNEMs/" target="_blank" rel="noopener nofollow">Kararoby: karaoke e aperitivo</a></div>
-          <div class="dove"><a href="/2026/11/01-domenica/">domenica 1 novembre 2026</a> · <a href="/locale/le-pupe-bistro-ambivere/">Le Pupe Bistrò, Ambivere</a> <span class="zona">Isola</span> <span class="verso">fonte ↗</span></div>
+          <div class="dove"><a href="/2026/11/01-domenica/">domenica 1 novembre 2026</a> · <a href="/locale/le-pupe-bistro-ambivere/">Le Pupe Bistrò, Ambivere</a> <span class="zona" data-z="Isola">Isola</span> <span class="verso">fonte ↗</span></div>
           <div class="kw"><span>karaoke</span></div>
         </div>
         <div class="prezzo pay">da 10€</div>
@@ -870,7 +882,7 @@
         <div class="ora">—</div>
         <div class="corpo">
           <div class="nome"><i>🍹</i><a class="vai" href="https://www.instagram.com/p/DfCo1VJjShI/" target="_blank" rel="noopener nofollow">Karaoke di Halloween</a></div>
-          <div class="dove"><a href="/2026/11/01-domenica/">domenica 1 novembre 2026</a> · <a href="/locale/cascina-del-sole-carobbio-degli-angeli/">Cascina del Sole, Carobbio degli Angeli</a> <span class="zona">Bassa</span> <span class="verso">fonte ↗</span></div>
+          <div class="dove"><a href="/2026/11/01-domenica/">domenica 1 novembre 2026</a> · <a href="/locale/cascina-del-sole-carobbio-degli-angeli/">Cascina del Sole, Carobbio degli Angeli</a> <span class="zona" data-z="Bassa">Bassa</span> <span class="verso">fonte ↗</span></div>
           <div class="kw"><span>karaoke</span><span>ballo</span></div>
         </div>
         <div class="prezzo nd">n.d.</div>
@@ -878,7 +890,7 @@
         <div class="ora">19:00</div>
         <div class="corpo">
           <div class="nome"><i>🍹</i><a class="vai" href="https://www.instagram.com/p/Dew0VQ9DSXz/" target="_blank" rel="noopener nofollow">Il delitto dell'Oasi: Cluedo</a></div>
-          <div class="dove"><a href="/2026/11/01-domenica/">domenica 1 novembre 2026</a> · L'Oasi di Terno, Terno d'Isola <span class="zona">Isola</span> <span class="verso">fonte ↗</span></div>
+          <div class="dove"><a href="/2026/11/01-domenica/">domenica 1 novembre 2026</a> · L'Oasi di Terno, Terno d'Isola <span class="zona" data-z="Isola">Isola</span> <span class="verso">fonte ↗</span></div>
           <div class="kw"><span>gioco a squadre</span></div>
         </div>
         <div class="prezzo pay">25€</div>
@@ -886,14 +898,14 @@
         <div class="ora">—</div>
         <div class="corpo">
           <div class="nome"><i>🍹</i><a class="vai" href="https://www.instagram.com/p/De9wpq_jV4z/" target="_blank" rel="noopener nofollow">Halloween al Tassino</a></div>
-          <div class="dove"><a href="/2026/10/31-sabato/">sabato 31 ottobre 2026</a> · Tassino Cafè, Bergamo <span class="zona">Centro</span> <span class="verso">fonte ↗</span></div>
+          <div class="dove"><a href="/2026/10/31-sabato/">sabato 31 ottobre 2026</a> · Tassino Cafè, Bergamo <span class="zona" data-z="Centro">Centro</span> <span class="verso">fonte ↗</span></div>
         </div>
         <div class="prezzo nd">n.d.</div>
       </li><li data-cat="aperitivo">
         <div class="ora">—</div>
         <div class="corpo">
           <div class="nome"><i>🍹</i><a class="vai" href="https://www.instagram.com/p/DfAY1wBORJZ/" target="_blank" rel="noopener nofollow">Boiler Room: data zero</a></div>
-          <div class="dove"><a href="/2026/10/31-sabato/">sabato 31 ottobre 2026</a> · Bar Baracù, Bottanuco <span class="zona">Isola</span> <span class="verso">fonte ↗</span></div>
+          <div class="dove"><a href="/2026/10/31-sabato/">sabato 31 ottobre 2026</a> · Bar Baracù, Bottanuco <span class="zona" data-z="Isola">Isola</span> <span class="verso">fonte ↗</span></div>
           <div class="kw"><span>beer pong</span></div>
         </div>
         <div class="prezzo nd">n.d.</div>
@@ -901,7 +913,7 @@
         <div class="ora">—</div>
         <div class="corpo">
           <div class="nome"><i>🍹</i><a class="vai" href="https://www.instagram.com/p/De9eEspo6WH/" target="_blank" rel="noopener nofollow">Halloween al Batik</a></div>
-          <div class="dove"><a href="/2026/10/31-sabato/">sabato 31 ottobre 2026</a> · <a href="/locale/batik-orio-al-serio/">Batik Food &amp; Drink, Orio al Serio</a> <span class="zona">Centro</span> <span class="verso">fonte ↗</span></div>
+          <div class="dove"><a href="/2026/10/31-sabato/">sabato 31 ottobre 2026</a> · <a href="/locale/batik-orio-al-serio/">Batik Food &amp; Drink, Orio al Serio</a> <span class="zona" data-z="Centro">Centro</span> <span class="verso">fonte ↗</span></div>
           <div class="kw"><span>dj set</span></div>
         </div>
         <div class="prezzo nd">n.d.</div>
@@ -909,7 +921,7 @@
         <div class="ora">—</div>
         <div class="corpo">
           <div class="nome"><i>🍹</i><a class="vai" href="https://www.instagram.com/p/DeeolwDogoq/" target="_blank" rel="noopener nofollow">Halloween Night al Totem</a></div>
-          <div class="dove"><a href="/2026/10/31-sabato/">sabato 31 ottobre 2026</a> · <a href="/locale/totem-brewing-scanzorosciate/">Totem Brewing, Scanzorosciate</a> <span class="zona">Centro</span> <span class="verso">fonte ↗</span></div>
+          <div class="dove"><a href="/2026/10/31-sabato/">sabato 31 ottobre 2026</a> · <a href="/locale/totem-brewing-scanzorosciate/">Totem Brewing, Scanzorosciate</a> <span class="zona" data-z="Centro">Centro</span> <span class="verso">fonte ↗</span></div>
           <div class="kw"><span>birra artigianale</span></div>
         </div>
         <div class="prezzo nd">n.d.</div>
@@ -917,7 +929,7 @@
         <div class="ora">21:00</div>
         <div class="corpo">
           <div class="nome"><i>🍹</i><a class="vai" href="https://noname-eventi-bergamo.netlify.app/" target="_blank" rel="noopener nofollow">Halloween Night alla Tenuta Canova</a></div>
-          <div class="dove"><a href="/2026/10/31-sabato/">sabato 31 ottobre 2026</a> · Tenuta Canova, Cologno al Serio <span class="zona">Bassa</span> <span class="verso">fonte ↗</span></div>
+          <div class="dove"><a href="/2026/10/31-sabato/">sabato 31 ottobre 2026</a> · Tenuta Canova, Cologno al Serio <span class="zona" data-z="Bassa">Bassa</span> <span class="verso">fonte ↗</span></div>
           <div class="kw"><span>apericena</span></div>
         </div>
         <div class="prezzo pay">da 20€</div>
@@ -925,7 +937,7 @@
         <div class="ora">—</div>
         <div class="corpo">
           <div class="nome"><i>🍹</i><a class="vai" href="https://www.instagram.com/p/DeuWfhhNx_T/" target="_blank" rel="noopener nofollow">Apericena in maschera</a></div>
-          <div class="dove"><a href="/2026/10/30-venerdi/">venerdì 30 ottobre 2026</a> · <a href="/locale/le-pupe-bistro-ambivere/">Le Pupe Bistrò, Ambivere</a> <span class="zona">Isola</span> <span class="verso">fonte ↗</span></div>
+          <div class="dove"><a href="/2026/10/30-venerdi/">venerdì 30 ottobre 2026</a> · <a href="/locale/le-pupe-bistro-ambivere/">Le Pupe Bistrò, Ambivere</a> <span class="zona" data-z="Isola">Isola</span> <span class="verso">fonte ↗</span></div>
           <div class="kw"><span>all you can spritz</span></div>
         </div>
         <div class="prezzo pay">da 10€</div>
@@ -933,7 +945,7 @@
         <div class="ora">21:00</div>
         <div class="corpo">
           <div class="nome"><i>🍹</i><a class="vai" href="https://www.instagram.com/p/De1j7sjiCjI/" target="_blank" rel="noopener nofollow">Karaoke night</a></div>
-          <div class="dove"><a href="/2026/10/30-venerdi/">venerdì 30 ottobre 2026</a> · <a href="/locale/officina-panarari-treviglio/">Officina Panarari, Treviglio</a> <span class="zona">Bassa</span> <span class="verso">fonte ↗</span></div>
+          <div class="dove"><a href="/2026/10/30-venerdi/">venerdì 30 ottobre 2026</a> · <a href="/locale/officina-panarari-treviglio/">Officina Panarari, Treviglio</a> <span class="zona" data-z="Bassa">Bassa</span> <span class="verso">fonte ↗</span></div>
           <div class="kw"><span>karaoke</span></div>
         </div>
         <div class="prezzo nd">n.d.</div>
@@ -941,7 +953,7 @@
         <div class="ora">19:30</div>
         <div class="corpo">
           <div class="nome"><i>🍹</i><a class="vai" href="https://www.ecodibergamo.it/eventi/eppen/dettaglio/spettacoli/bergamo/karaoke_306674/" target="_blank" rel="noopener nofollow">Karaoke con cena cantata</a></div>
-          <div class="dove"><a href="/2026/10/24-sabato/">sabato 24 ottobre 2026</a> · <a href="/locale/nxt-station-bergamo/">NXT Station, Bergamo</a> <span class="zona">Centro</span> <span class="verso">fonte ↗</span></div>
+          <div class="dove"><a href="/2026/10/24-sabato/">sabato 24 ottobre 2026</a> · <a href="/locale/nxt-station-bergamo/">NXT Station, Bergamo</a> <span class="zona" data-z="Centro">Centro</span> <span class="verso">fonte ↗</span></div>
           <div class="kw"><span>karaoke</span><span>cena cantata</span></div>
         </div>
         <div class="prezzo">gratis</div>
@@ -949,18 +961,19 @@
         <div class="ora">19:00</div>
         <div class="corpo">
           <div class="nome"><i>🍹</i><a class="vai" href="https://www.instagram.com/reel/DeynjsmooXl/" target="_blank" rel="noopener nofollow">Luca Chigioni dj set</a></div>
-          <div class="dove"><a href="/2026/10/23-venerdi/">venerdì 23 ottobre 2026</a> · Barry's, Bergamo <span class="zona">Centro</span> <span class="verso">fonte ↗</span></div>
+          <div class="dove"><a href="/2026/10/23-venerdi/">venerdì 23 ottobre 2026</a> · Barry's, Bergamo <span class="zona" data-z="Centro">Centro</span> <span class="verso">fonte ↗</span></div>
         </div>
         <div class="prezzo nd">n.d.</div>
       </li></ul></section>
     <footer class="piede">
     <div class="occhiello"><span>Scrivici</span></div>
     <div class="contatti"><a href="https://instagram.com/eventibergamo" rel="noopener">@eventibergamo</a></div>
-    <div class="trame"><a href="/oggi/">Oggi</a><a href="/weekend/">Weekend</a><a href="/santa-lucia-bergamo/">Santa Lucia</a><a href="/mercatini-di-natale-bergamo/">Mercatini di Natale</a><a href="/capodanno-bergamo/">Capodanno</a><a href="/2026/12/">Dicembre 2026</a><a href="/cinema/">Cinema</a><a href="/discoteche/">Discoteche</a><a href="/zona/centro/">Centro</a><a href="/zona/valli/">Valli</a><a href="/zona/bassa/">Bassa</a><a href="/zona/isola/">Isola</a><a href="/categoria/dj/">Dj set / party</a><a href="/categoria/live/">Concerti e live</a><a href="/categoria/incontro/">Incontri e libri</a><a href="/categoria/sagra/">Sagre e feste</a><a href="/categoria/altro/">Altro</a><a href="/categoria/teatro/">Teatro e spettacoli</a><a href="/categoria/mercatino/">Mercatini</a><a href="/categoria/cinema/">Cinema e proiezioni</a><a href="/categoria/visita/">Visite guidate</a><a href="/categoria/famiglia/">Con i bambini</a><a href="/categoria/aperitivo/">Aperitivi e serate</a><a href="/categoria/cena/">Cene e degustazioni</a><a href="/categoria/danza/">Danza</a><a href="/categoria/laboratorio/">Laboratori</a><a href="/categoria/sport/">Sport e outdoor</a><a href="/categoria/mostra/">Mostre e arte</a><a href="/categoria/torneo/">Giochi e tornei</a><a href="/archivio/">Archivio</a></div>
     <p class="minuto">
       Dove c'è scritto <strong>n.d.</strong> il prezzo non è pubblicato dalle fonti: chiedi all'ingresso.
-      Gli orari possono cambiare — verifica sempre sul canale dell'organizzatore.<br>
-      <a href="/">Home</a> · <a href="/archivio/">Archivio</a> · <a href="/privacy/">Privacy e cookie</a> · Bergamo, città e provincia.</p>
+      Gli orari possono cambiare — verifica sempre sul canale dell'organizzatore.</p>
+    <p class="minuto"><a href="/">Home</a> · <a href="/cinema/">Cinema</a> · <a href="/archivio/">Archivio</a> · <a href="/privacy/">Privacy e cookie</a></p>
+    <p class="minuto piede-link"><a href="/stasera/">Stasera</a> · <a href="/gratis/">Gratis</a> · <a href="/concerti/">Concerti</a> · <a href="/bambini/">Con i bambini</a> · <a href="/aperitivi/">Aperitivi</a> · <a href="/serate-fisse/">Serate fisse</a> · <a href="/locandine/">Locandine</a> · <a href="/artisti/">Dj e artisti</a> · <a href="/calendari/">Calendari</a> · <a href="/numeri/">Bergamo in numeri</a> · <a href="/per-i-locali/">Per i locali</a></p>
+    <p class="minuto aspetto">Aspetto: <button type="button" class="link" data-aspetto="g" aria-pressed="false">Testo più grande</button> · <button type="button" class="link" data-aspetto="c" aria-pressed="false">Alto contrasto</button></p>
   </footer>
   </main>
 <script type="application/ld+json">{"@context":"https://schema.org","@type":"ItemList","name":"Aperitivi e serate a Bergamo","itemListElement":[{"@type":"ListItem","position":1,"item":{"@type":"Event","name":"Spritz Party – Karaoke Edition","startDate":"2026-12-10T17:00:00+01:00","eventStatus":"https://schema.org/EventScheduled","eventAttendanceMode":"https://schema.org/OfflineEventAttendanceMode","location":{"@type":"Place","name":"Bar 30&Lode","address":{"@type":"PostalAddress","addressRegion":"BG","addressCountry":"IT","addressLocality":"Bergamo"}},"url":"https://eventibergamo.it/evento/2026-12-10-spritz-party-karaoke-edition/","endDate":"2026-12-10T22:15:00+01:00","offers":{"@type":"Offer","priceCurrency":"EUR","availability":"https://schema.org/InStock","url":"https://www.instagram.com/p/DgpSPNujbs3/","price":"0"},"keywords":"universitari, karaoke, dj set"}},{"@type":"ListItem","position":2,"item":{"@type":"Event","name":"Serata Karaoke","startDate":"2026-12-10T18:00:00+01:00","eventStatus":"https://schema.org/EventScheduled","eventAttendanceMode":"https://schema.org/OfflineEventAttendanceMode","location":{"@type":"Place","name":"Movida The Club","address":{"@type":"PostalAddress","addressRegion":"BG","addressCountry":"IT","addressLocality":"Chiuduno"}},"url":"https://eventibergamo.it/evento/2026-12-10-serata-karaoke/","keywords":"karaoke"}},{"@type":"ListItem","position":3,"item":{"@type":"Event","name":"Animazione e Karaoke con Paolo Winner","startDate":"2026-12-10T21:00:00+01:00","eventStatus":"https://schema.org/EventScheduled","eventAttendanceMode":"https://schema.org/OfflineEventAttendanceMode","location":{"@type":"Place","name":"Aguadecoco","address":{"@type":"PostalAddress","addressRegion":"BG","addressCountry":"IT","addressLocality":"Brignano Gera d'Adda"}},"url":"https://eventibergamo.it/evento/2026-12-10-animazione-e-karaoke-con-paolo-winner/"}},{"@type":"ListItem","position":4,"item":{"@type":"Event","name":"Nunzio & Rosanna Karaoke","startDate":"2026-12-11T18:00:00+01:00","eventStatus":"https://schema.org/EventScheduled","eventAttendanceMode":"https://schema.org/OfflineEventAttendanceMode","location":{"@type":"Place","name":"Eleven 11","address":{"@type":"PostalAddress","addressRegion":"BG","addressCountry":"IT","addressLocality":"Bonate Sotto"}},"url":"https://eventibergamo.it/evento/2026-12-11-nunzio-rosanna-karaoke/","offers":{"@type":"Offer","priceCurrency":"EUR","availability":"https://schema.org/InStock","price":"0"},"keywords":"karaoke"}},{"@type":"ListItem","position":5,"item":{"@type":"Event","name":"Cus Bg Party","startDate":"2026-12-11T20:00:00+01:00","eventStatus":"https://schema.org/EventScheduled","eventAttendanceMode":"https://schema.org/OfflineEventAttendanceMode","location":{"@type":"Place","name":"Dalmine","address":{"@type":"PostalAddress","addressRegion":"BG","addressCountry":"IT","addressLocality":"Dalmine"}},"url":"https://eventibergamo.it/evento/2026-12-11-cus-bg-party/","offers":{"@type":"Offer","priceCurrency":"EUR","availability":"https://schema.org/InStock","price":"0"},"keywords":"buffet, dj set"}},{"@type":"ListItem","position":6,"item":{"@type":"Event","name":"Drag Queen","startDate":"2026-12-11T20:00:00+01:00","eventStatus":"https://schema.org/EventScheduled","eventAttendanceMode":"https://schema.org/OfflineEventAttendanceMode","location":{"@type":"Place","name":"Bar Evergreen","address":{"@type":"PostalAddress","addressRegion":"BG","addressCountry":"IT","addressLocality":"Zandobbio"}},"url":"https://eventibergamo.it/evento/2026-12-11-drag-queen/","offers":{"@type":"Offer","priceCurrency":"EUR","availability":"https://schema.org/InStock","price":"0"},"keywords":"karaoke"}},{"@type":"ListItem","position":7,"item":{"@type":"Event","name":"Karaoke con Davide","startDate":"2026-12-11T21:00:00+01:00","eventStatus":"https://schema.org/EventScheduled","eventAttendanceMode":"https://schema.org/OfflineEventAttendanceMode","location":{"@type":"Place","name":"Via Giovanni Carnovali","address":{"@type":"PostalAddress","addressRegion":"BG","addressCountry":"IT","addressLocality":"Bergamo"}},"url":"https://eventibergamo.it/evento/2026-12-11-karaoke-con-davide/"}},{"@type":"ListItem","position":8,"item":{"@type":"Event","name":"Karaoke con Stefania e Luca","startDate":"2026-12-11T21:00:00+01:00","eventStatus":"https://schema.org/EventScheduled","eventAttendanceMode":"https://schema.org/OfflineEventAttendanceMode","location":{"@type":"Place","name":"Il Pirata","address":{"@type":"PostalAddress","addressRegion":"BG","addressCountry":"IT","addressLocality":"Lurano"}},"url":"https://eventibergamo.it/evento/2026-12-11-karaoke-con-stefania-e-luca/"}},{"@type":"ListItem","position":9,"item":{"@type":"Event","name":"Karaoke con Francy","startDate":"2026-12-11T21:30:00+01:00","eventStatus":"https://schema.org/EventScheduled","eventAttendanceMode":"https://schema.org/OfflineEventAttendanceMode","location":{"@type":"Place","name":"Bar Evergreen","address":{"@type":"PostalAddress","addressRegion":"BG","addressCountry":"IT","addressLocality":"Zandobbio"}},"url":"https://eventibergamo.it/evento/2026-12-11-karaoke-con-francy/"}},{"@type":"ListItem","position":10,"item":{"@type":"Event","name":"Apericena e Mamma Mia","startDate":"2026-12-11","eventStatus":"https://schema.org/EventScheduled","eventAttendanceMode":"https://schema.org/OfflineEventAttendanceMode","location":{"@type":"Place","name":"Officina Panarari","address":{"@type":"PostalAddress","addressRegion":"BG","addressCountry":"IT","addressLocality":"Treviglio"}},"url":"https://eventibergamo.it/evento/2026-12-11-apericena-e-mamma-mia/","keywords":"apericena"}},{"@type":"ListItem","position":11,"item":{"@type":"Event","name":"Karaoke","startDate":"2026-12-11","eventStatus":"https://schema.org/EventScheduled","eventAttendanceMode":"https://schema.org/OfflineEventAttendanceMode","location":{"@type":"Place","name":"Oasi Fiorita","address":{"@type":"PostalAddress","addressRegion":"BG","addressCountry":"IT","addressLocality":"Villongo"}},"url":"https://eventibergamo.it/evento/2026-12-11-karaoke/","offers":{"@type":"Offer","priceCurrency":"EUR","availability":"https://schema.org/InStock","price":"0"},"keywords":"karaoke"}},{"@type":"ListItem","position":12,"item":{"@type":"Event","name":"Noche Mexicana","startDate":"2026-12-12T19:00:00+01:00","eventStatus":"https://schema.org/EventScheduled","eventAttendanceMode":"https://schema.org/OfflineEventAttendanceMode","location":{"@type":"Place","name":"Déjà Vu","address":{"@type":"PostalAddress","addressRegion":"BG","addressCountry":"IT","addressLocality":"Bergamo"}},"url":"https://eventibergamo.it/evento/2026-12-12-noche-mexicana/","keywords":"serata messicana, cocktail"}},{"@type":"ListItem","position":13,"item":{"@type":"Event","name":"Karaoke con Alfonso","startDate":"2026-12-12T21:00:00+01:00","eventStatus":"https://schema.org/EventScheduled","eventAttendanceMode":"https://schema.org/OfflineEventAttendanceMode","location":{"@type":"Place","name":"Via Giovanni Carnovali","address":{"@type":"PostalAddress","addressRegion":"BG","addressCountry":"IT","addressLocality":"Bergamo"}},"url":"https://eventibergamo.it/evento/2026-12-12-karaoke-con-alfonso/"}},{"@type":"ListItem","position":14,"item":{"@type":"Event","name":"Karaoke con Silvia","startDate":"2026-12-12T21:00:00+01:00","eventStatus":"https://schema.org/EventScheduled","eventAttendanceMode":"https://schema.org/OfflineEventAttendanceMode","location":{"@type":"Place","name":"Il Pirata","address":{"@type":"PostalAddress","addressRegion":"BG","addressCountry":"IT","addressLocality":"Lurano"}},"url":"https://eventibergamo.it/evento/2026-12-12-karaoke-con-silvia/"}},{"@type":"ListItem","position":15,"item":{"@type":"Event","name":"Karaoke con Francy","startDate":"2026-12-12T21:30:00+01:00","eventStatus":"https://schema.org/EventScheduled","eventAttendanceMode":"https://schema.org/OfflineEventAttendanceMode","location":{"@type":"Place","name":"Via Francesca","address":{"@type":"PostalAddress","addressRegion":"BG","addressCountry":"IT","addressLocality":"Verdello"}},"url":"https://eventibergamo.it/evento/2026-12-12-karaoke-con-francy/"}},{"@type":"ListItem","position":16,"item":{"@type":"Event","name":"Karaoke Night","startDate":"2026-12-13T18:00:00+01:00","eventStatus":"https://schema.org/EventScheduled","eventAttendanceMode":"https://schema.org/OfflineEventAttendanceMode","location":{"@type":"Place","name":"Eleven 11","address":{"@type":"PostalAddress","addressRegion":"BG","addressCountry":"IT","addressLocality":"Bonate Sotto"}},"url":"https://eventibergamo.it/evento/2026-12-13-karaoke-night/","offers":{"@type":"Offer","priceCurrency":"EUR","availability":"https://schema.org/InStock","price":"0"},"keywords":"karaoke"}},{"@type":"ListItem","position":17,"item":{"@type":"Event","name":"Aperitivo Martini della domenica","startDate":"2026-12-13T19:00:00+01:00","eventStatus":"https://schema.org/EventScheduled","eventAttendanceMode":"https://schema.org/OfflineEventAttendanceMode","location":{"@type":"Place","name":"Bobadilla","address":{"@type":"PostalAddress","addressRegion":"BG","addressCountry":"IT","addressLocality":"Dalmine"}},"url":"https://eventibergamo.it/evento/2026-12-13-aperitivo-martini-della-domenica/","offers":{"@type":"Offer","priceCurrency":"EUR","availability":"https://schema.org/InStock","url":"https://www.instagram.com/p/Dgp45rslAa5/","priceSpecification":{"@type":"PriceSpecification","minPrice":17,"priceCurrency":"EUR"}},"keywords":"buffet"}},{"@type":"ListItem","position":18,"item":{"@type":"Event","name":"Karaoke con Francy","startDate":"2026-12-13T21:00:00+01:00","eventStatus":"https://schema.org/EventScheduled","eventAttendanceMode":"https://schema.org/OfflineEventAttendanceMode","location":{"@type":"Place","name":"MOVIDA BAR MUSIC","address":{"@type":"PostalAddress","addressRegion":"BG","addressCountry":"IT","addressLocality":"Chiuduno"}},"url":"https://eventibergamo.it/evento/2026-12-13-karaoke-con-francy/","offers":{"@type":"Offer","priceCurrency":"EUR","availability":"https://schema.org/InStock","url":"https://www.eventi.bergamo.it/evento/%f0%9f%8e%a4-karaoke-con-francy-bar-movida-chiuduno-11/","price":"0"},"keywords":"karaoke"}},{"@type":"ListItem","position":19,"item":{"@type":"Event","name":"Karaoke con Steven","startDate":"2026-12-13T21:00:00+01:00","eventStatus":"https://schema.org/EventScheduled","eventAttendanceMode":"https://schema.org/OfflineEventAttendanceMode","location":{"@type":"Place","name":"Il Pirata","address":{"@type":"PostalAddress","addressRegion":"BG","addressCountry":"IT","addressLocality":"Lurano"}},"url":"https://eventibergamo.it/evento/2026-12-13-karaoke-con-steven/"}},{"@type":"ListItem","position":20,"item":{"@type":"Event","name":"Karaoke Nights","startDate":"2026-12-14T19:00:00+01:00","eventStatus":"https://schema.org/EventScheduled","eventAttendanceMode":"https://schema.org/OfflineEventAttendanceMode","location":{"@type":"Place","name":"Officina Panarari","address":{"@type":"PostalAddress","addressRegion":"BG","addressCountry":"IT","addressLocality":"Treviglio"}},"url":"https://eventibergamo.it/evento/2026-12-14-karaoke-nights/","keywords":"karaoke, cene aziendali"}},{"@type":"ListItem","position":21,"item":{"@type":"Event","name":"Karaoke Nights","startDate":"2026-12-15T19:00:00+01:00","eventStatus":"https://schema.org/EventScheduled","eventAttendanceMode":"https://schema.org/OfflineEventAttendanceMode","location":{"@type":"Place","name":"Officina Panarari","address":{"@type":"PostalAddress","addressRegion":"BG","addressCountry":"IT","addressLocality":"Treviglio"}},"url":"https://eventibergamo.it/evento/2026-12-15-karaoke-nights/","keywords":"karaoke, cene aziendali"}},{"@type":"ListItem","position":22,"item":{"@type":"Event","name":"Karaoke Nights","startDate":"2026-12-16T19:00:00+01:00","eventStatus":"https://schema.org/EventScheduled","eventAttendanceMode":"https://schema.org/OfflineEventAttendanceMode","location":{"@type":"Place","name":"Officina Panarari","address":{"@type":"PostalAddress","addressRegion":"BG","addressCountry":"IT","addressLocality":"Treviglio"}},"url":"https://eventibergamo.it/evento/2026-12-16-karaoke-nights/","keywords":"karaoke, cene aziendali"}},{"@type":"ListItem","position":23,"item":{"@type":"Event","name":"Karaoke Nights","startDate":"2026-12-17T19:00:00+01:00","eventStatus":"https://schema.org/EventScheduled","eventAttendanceMode":"https://schema.org/OfflineEventAttendanceMode","location":{"@type":"Place","name":"Officina Panarari","address":{"@type":"PostalAddress","addressRegion":"BG","addressCountry":"IT","addressLocality":"Treviglio"}},"url":"https://eventibergamo.it/evento/2026-12-17-karaoke-nights/","keywords":"karaoke, cene aziendali"}},{"@type":"ListItem","position":24,"item":{"@type":"Event","name":"Animazione e Karaoke con Alex Pinna","startDate":"2026-12-17T21:30:00+01:00","eventStatus":"https://schema.org/EventScheduled","eventAttendanceMode":"https://schema.org/OfflineEventAttendanceMode","location":{"@type":"Place","name":"Cascina Del Sole","address":{"@type":"PostalAddress","addressRegion":"BG","addressCountry":"IT","addressLocality":"Carobbio degli Angeli"}},"url":"https://eventibergamo.it/evento/2026-12-17-animazione-e-karaoke-con-alex-pinna/"}},{"@type":"ListItem","position":25,"item":{"@type":"Event","name":"Cena cantata con Umberto e Rudy Smaila","startDate":"2026-12-18T21:00:00+01:00","eventStatus":"https://schema.org/EventScheduled","eventAttendanceMode":"https://schema.org/OfflineEventAttendanceMode","location":{"@type":"Place","name":"Brò","address":{"@type":"PostalAddress","addressRegion":"BG","addressCountry":"IT","addressLocality":"Bergamo"}},"url":"https://eventibergamo.it/evento/2026-12-18-cena-cantata-con-umberto-e-rudy-smaila/"}},{"@type":"ListItem","position":26,"item":{"@type":"Event","name":"Karaoke con Seba","startDate":"2026-12-18T21:00:00+01:00","eventStatus":"https://schema.org/EventScheduled","eventAttendanceMode":"https://schema.org/OfflineEventAttendanceMode","location":{"@type":"Place","name":"Via Giovanni Carnovali","address":{"@type":"PostalAddress","addressRegion":"BG","addressCountry":"IT","addressLocality":"Bergamo"}},"url":"https://eventibergamo.it/evento/2026-12-18-karaoke-con-seba/"}},{"@type":"ListItem","position":27,"item":{"@type":"Event","name":"Karaoke con Silvia","startDate":"2026-12-18T21:00:00+01:00","eventStatus":"https://schema.org/EventScheduled","eventAttendanceMode":"https://schema.org/OfflineEventAttendanceMode","location":{"@type":"Place","name":"Il Pirata","address":{"@type":"PostalAddress","addressRegion":"BG","addressCountry":"IT","addressLocality":"Lurano"}},"url":"https://eventibergamo.it/evento/2026-12-18-karaoke-con-silvia/"}},{"@type":"ListItem","position":28,"item":{"@type":"Event","name":"Karaoke con Francesco","startDate":"2026-12-18T21:30:00+01:00","eventStatus":"https://schema.org/EventScheduled","eventAttendanceMode":"https://schema.org/OfflineEventAttendanceMode","location":{"@type":"Place","name":"Via Ranica","address":{"@type":"PostalAddress","addressRegion":"BG","addressCountry":"IT","addressLocality":"Premolo"}},"url":"https://eventibergamo.it/evento/2026-12-18-karaoke-con-francesco/"}},{"@type":"ListItem","position":29,"item":{"@type":"Event","name":"Karaoke con Francy","startDate":"2026-12-18T21:30:00+01:00","eventStatus":"https://schema.org/EventScheduled","eventAttendanceMode":"https://schema.org/OfflineEventAttendanceMode","location":{"@type":"Place","name":"Via Francesca","address":{"@type":"PostalAddress","addressRegion":"BG","addressCountry":"IT","addressLocality":"Verdello"}},"url":"https://eventibergamo.it/evento/2026-12-18-karaoke-con-francy/"}},{"@type":"ListItem","position":30,"item":{"@type":"Event","name":"Cena Cantata con Bell’Atmosfera","startDate":"2026-12-19T20:30:00+01:00","eventStatus":"https://schema.org/EventScheduled","eventAttendanceMode":"https://schema.org/OfflineEventAttendanceMode","location":{"@type":"Place","name":"Via Don Luigi Sturzo","address":{"@type":"PostalAddress","addressRegion":"BG","addressCountry":"IT","addressLocality":"Cenate Sotto"}},"url":"https://eventibergamo.it/evento/2026-12-19-cena-cantata-con-bellatmosfera/","keywords":"cena cantata, anni '80, anni '90"}},{"@type":"ListItem","position":31,"item":{"@type":"Event","name":"Karaoke con Luisa e Mauro","startDate":"2026-12-19T21:00:00+01:00","eventStatus":"https://schema.org/EventScheduled","eventAttendanceMode":"https://schema.org/OfflineEventAttendanceMode","location":{"@type":"Place","name":"Il Pirata","address":{"@type":"PostalAddress","addressRegion":"BG","addressCountry":"IT","addressLocality":"Lurano"}},"url":"https://eventibergamo.it/evento/2026-12-19-karaoke-con-luisa-e-mauro/"}},{"@type":"ListItem","position":32,"item":{"@type":"Event","name":"Karaoke con Massimo Aletti","startDate":"2026-12-19T21:00:00+01:00","eventStatus":"https://schema.org/EventScheduled","eventAttendanceMode":"https://schema.org/OfflineEventAttendanceMode","location":{"@type":"Place","name":"Via Giovanni Carnovali","address":{"@type":"PostalAddress","addressRegion":"BG","addressCountry":"IT","addressLocality":"Bergamo"}},"url":"https://eventibergamo.it/evento/2026-12-19-karaoke-con-massimo-aletti/"}},{"@type":"ListItem","position":33,"item":{"@type":"Event","name":"Cena cantata con Angy","startDate":"2026-12-19T21:30:00+01:00","eventStatus":"https://schema.org/EventScheduled","eventAttendanceMode":"https://schema.org/OfflineEventAttendanceMode","location":{"@type":"Place","name":"OFFICINA DEL LUPPOLO Dalmine","address":{"@type":"PostalAddress","addressRegion":"BG","addressCountry":"IT","addressLocality":"Dalmine"}},"url":"https://eventibergamo.it/evento/2026-12-19-cena-cantata-con-angy/"}},{"@type":"ListItem","position":34,"item":{"@type":"Event","name":"Karaoke con Francy","startDate":"2026-12-19T21:30:00+01:00","eventStatus":"https://schema.org/EventScheduled","eventAttendanceMode":"https://schema.org/OfflineEventAttendanceMode","location":{"@type":"Place","name":"Bar Evergreen","address":{"@type":"PostalAddress","addressRegion":"BG","addressCountry":"IT","addressLocality":"Zandobbio"}},"url":"https://eventibergamo.it/evento/2026-12-19-carne-alla-brace-con-karaoke-by-francy-dj/","keywords":"carne alla brace, karaoke"}},{"@type":"ListItem","position":35,"item":{"@type":"Event","name":"Karaoke con Francy","startDate":"2026-12-20T21:00:00+01:00","eventStatus":"https://schema.org/EventScheduled","eventAttendanceMode":"https://schema.org/OfflineEventAttendanceMode","location":{"@type":"Place","name":"MOVIDA BAR MUSIC","address":{"@type":"PostalAddress","addressRegion":"BG","addressCountry":"IT","addressLocality":"Chiuduno"}},"url":"https://eventibergamo.it/evento/2026-12-20-karaoke-con-francy/"}},{"@type":"ListItem","position":36,"item":{"@type":"Event","name":"Karaoke con Marilù","startDate":"2026-12-20T21:00:00+01:00","eventStatus":"https://schema.org/EventScheduled","eventAttendanceMode":"https://schema.org/OfflineEventAttendanceMode","location":{"@type":"Place","name":"Il Pirata","address":{"@type":"PostalAddress","addressRegion":"BG","addressCountry":"IT","addressLocality":"Lurano"}},"url":"https://eventibergamo.it/evento/2026-12-20-karaoke-con-marilu/"}},{"@type":"ListItem","position":37,"item":{"@type":"Event","name":"Sunday Funday XMAS","startDate":"2026-12-20","eventStatus":"https://schema.org/EventScheduled","eventAttendanceMode":"https://schema.org/OfflineEventAttendanceMode","location":{"@type":"Place","name":"Locanda Viola","address":{"@type":"PostalAddress","addressRegion":"BG","addressCountry":"IT","addressLocality":"Pagazzano"}},"url":"https://eventibergamo.it/evento/2026-12-20-sunday-funday-xmas/","keywords":"aperitivo, natale"}},{"@type":"ListItem","position":38,"item":{"@type":"Event","name":"Karaoke Nights","startDate":"2026-12-22T19:00:00+01:00","eventStatus":"https://schema.org/EventScheduled","eventAttendanceMode":"https://schema.org/OfflineEventAttendanceMode","location":{"@type":"Place","name":"Officina Panarari","address":{"@type":"PostalAddress","addressRegion":"BG","addressCountry":"IT","addressLocality":"Treviglio"}},"url":"https://eventibergamo.it/evento/2026-12-22-karaoke-nights/","keywords":"karaoke, cene aziendali"}},{"@type":"ListItem","position":39,"item":{"@type":"Event","name":"Animazione e Karaoke con Alex Pinna","startDate":"2026-12-22T21:30:00+01:00","eventStatus":"https://schema.org/EventScheduled","eventAttendanceMode":"https://schema.org/OfflineEventAttendanceMode","location":{"@type":"Place","name":"Cascina Del Sole","address":{"@type":"PostalAddress","addressRegion":"BG","addressCountry":"IT","addressLocality":"Carobbio degli Angeli"}},"url":"https://eventibergamo.it/evento/2026-12-22-animazione-e-karaoke-con-alex-pinna/"}},{"@type":"ListItem","position":40,"item":{"@type":"Event","name":"Animazione e Karaoke con Alex Pinna","startDate":"2026-12-23T21:30:00+01:00","eventStatus":"https://schema.org/EventScheduled","eventAttendanceMode":"https://schema.org/OfflineEventAttendanceMode","location":{"@type":"Place","name":"Cascina Del Sole","address":{"@type":"PostalAddress","addressRegion":"BG","addressCountry":"IT","addressLocality":"Carobbio degli Angeli"}},"url":"https://eventibergamo.it/evento/2026-12-23-animazione-e-karaoke-con-alex-pinna/"}},{"@type":"ListItem","position":41,"item":{"@type":"Event","name":"Cena cantata con Angy","startDate":"2026-12-23T21:30:00+01:00","eventStatus":"https://schema.org/EventScheduled","eventAttendanceMode":"https://schema.org/OfflineEventAttendanceMode","location":{"@type":"Place","name":"OFFICINA DEL LUPPOLO Dalmine","address":{"@type":"PostalAddress","addressRegion":"BG","addressCountry":"IT","addressLocality":"Dalmine"}},"url":"https://eventibergamo.it/evento/2026-12-23-cena-cantata-con-angy/"}}]}</script>

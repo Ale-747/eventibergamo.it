@@ -27,12 +27,24 @@
 <meta name="theme-color" content="#1F1D1B" media="(prefers-color-scheme: dark)">
 <meta name="theme-color" content="#EFE6D6" media="(prefers-color-scheme: light)">
 <link rel="preload" href="/font/archivo-latin-400-normal.woff2" as="font" type="font/woff2" crossorigin>
-<link rel="stylesheet" href="/stile.css?v=f7afceaa23">
+<link rel="stylesheet" href="/stile.css?v=bb45da4b40">
+<script>/* Aspetto: testo più grande e alto contrasto, scelti dal piede (localStorage eb_aspetto, vedi /privacy/) */
+(function(){var h=document.documentElement,K="eb_aspetto",C={g:"testo-grande",c:"contrasto"};h.classList.add("js");
+function leggi(){try{return JSON.parse(localStorage.getItem(K)||"{}")}catch(e){return {}}}
+var a=leggi();for(var k in C)if(a[k])h.classList.add(C[k]);
+function segna(){document.querySelectorAll("[data-aspetto]").forEach(function(b){b.setAttribute("aria-pressed",h.classList.contains(C[b.dataset.aspetto]))})}
+document.addEventListener("DOMContentLoaded",segna);window.ebSegnaAspetto=segna;
+document.addEventListener("click",function(e){var b=e.target.closest&&e.target.closest("[data-aspetto]");if(!b)return;
+var k=b.dataset.aspetto,on=!h.classList.contains(C[k]);h.classList.toggle(C[k],on);var a=leggi();if(on)a[k]=1;else delete a[k];
+try{if(Object.keys(a).length)localStorage.setItem(K,JSON.stringify(a));else localStorage.removeItem(K)}catch(x){}segna();});})();</script>
+<link rel="alternate" hreflang="it" href="https://eventibergamo.it/evento/2026-12-12-ti-fidi-di-me-musical-in-danza/">
+<link rel="alternate" hreflang="en" href="https://eventibergamo.it/en/evento/2026-12-12-ti-fidi-di-me-musical-in-danza/">
+<link rel="alternate" hreflang="x-default" href="https://eventibergamo.it/evento/2026-12-12-ti-fidi-di-me-musical-in-danza/">
 </head>
 <body>
   <main class="guscio" id="app">
     <header>
-      <div class="marchio"><a href="/"><span class="punto"></span><b>Eventibergamo</b></a></div>
+      <div class="marchio"><a href="/"><span class="punto"></span><b>Eventibergamo</b></a><nav class="lingua" aria-label="Lingua / Language"><a class="lingua-alt sel" href="/evento/2026-12-12-ti-fidi-di-me-musical-in-danza/" hreflang="it" lang="it" aria-current="true">IT</a><a class="lingua-alt" href="/en/evento/2026-12-12-ti-fidi-di-me-musical-in-danza/" hreflang="en" lang="en">EN</a></nav></div>
       <nav class="tabs" aria-label="Sezioni"><a class="tab" href="/2026/12/12-sabato/">← Sabato 12</a><a class="tab" href="/">Tutti gli eventi</a></nav>
     </header>
     <article class="scheda">
@@ -42,16 +54,19 @@
       <p class="anticipo" id="e-oggi" hidden>È oggi.</p>
       <dl class="fatti">
         <div><dt>Quando</dt><dd>Sabato 12 dicembre 2026<br>16:00</dd></div>
-        <div><dt>Dove</dt><dd>Teatro Serassi, Villa d'Almè <span class="zona">Centro</span></dd></div>
+        <div><dt>Dove</dt><dd>Teatro Serassi, Villa d'Almè <span class="zona" data-z="Centro">Centro</span></dd></div>
         <div><dt>Prezzo</dt><dd>Prezzo n.d.</dd></div>
       </dl>
       <div class="azioni"><a class="bott pieno fonte" href="https://www.instagram.com/p/DgnNonkiHP5/" target="_blank" rel="noopener nofollow">Vai alla fonte ↗</a>
         <button type="button" class="bott" data-azione="condividi" hidden>Condividi</button>
         <button type="button" class="bott" data-azione="calendario" hidden>Calendario</button>
+        <a class="bott portami" href="https://www.google.com/maps/dir/?api=1&amp;destination=45.74582%2C9.61638" data-dest="45.74582,9.61638" target="_blank" rel="noopener nofollow">Portami lì ↗</a>
       </div>
       
+      <p class="segnala"><a href="mailto:beninialessandro8@gmail.com?subject=Errore%20su%3A%20Ti%20Fidi%20di%20Me%3F%20-%20Musical%20in%20Danza%20%282026-12-12%29&amp;body=Pagina%3A%20https%3A//eventibergamo.it/evento/2026-12-12-ti-fidi-di-me-musical-in-danza/%0A%0ACosa%20non%20va%20%28orario%2C%20luogo%2C%20prezzo%2C%20annullato%E2%80%A6%29%3A%0A">Qualcosa non torna? Segnala un errore</a></p>
     </article>
     
+    <section class="giorno serata"><h2>Componi la serata</h2><p class="spec-nota">Lo stesso giorno, entro 10 km in linea d'aria.</p><h3>Dopo: musica e serate</h3><ul class="lista"><li><div class="ora">20:30</div><div class="corpo"><div class="nome"><i>🎸</i><a class="vai" href="/evento/2026-12-12-mantra-e-kirtan-cantati/">Mantra e Kirtan cantati</a></div><div class="dove"><span class="km">a 0,4 km</span> Centro Buddhista Tibetano Giang Ciub, Villa d'Almè</div></div><div class="prezzo nd">n.d.</div></li><li><div class="ora">21:00</div><div class="corpo"><div class="nome"><i>🎸</i><a class="vai" href="/evento/2026-12-12-kenda-sound-system/">Kenda Sound System</a></div><div class="dove"><span class="km">a 1,7 km</span> Ninfea Social Club, Sorisole</div></div><div class="prezzo">gratis</div></li><li><div class="ora">21:00</div><div class="corpo"><div class="nome"><i>🎭</i><a class="vai" href="/evento/2026-12-12-match-di-improvvisazione-teatrale/">Match di improvvisazione teatrale</a></div><div class="dove"><span class="km">a 5,1 km</span> Cineteatro Agorà, Mozzo</div></div><div class="prezzo pay">50€</div></li></ul></section>
     <section class="giorno"><h2>Anche sabato 12 dicembre</h2><ul class="lista"><li><div class="ora">20:30</div>
         <div class="corpo"><div class="nome"><i>🎸</i><a class="vai" href="/evento/2026-12-12-mantra-e-kirtan-cantati/">Mantra e Kirtan cantati</a></div>
         <div class="dove">Centro Buddhista Tibetano Giang Ciub, Villa d'Almè</div></div>
@@ -75,6 +90,7 @@
     <p class="minuto">Dove c'è scritto <strong>n.d.</strong> il prezzo non è pubblicato dalle fonti: chiedi all'ingresso.
       Gli orari possono cambiare — verifica sempre sul canale dell'organizzatore.<br>
       <a href="/">Tutti gli eventi</a> · <a href="/oggi/">Oggi</a> · <a href="/weekend/">Weekend</a> · <a href="/cinema/">Cinema</a> · <a href="/archivio/">Archivio</a> · <a href="/privacy/">Privacy e cookie</a></p>
+    <p class="minuto aspetto">Aspetto: <button type="button" class="link" data-aspetto="g" aria-pressed="false">Testo più grande</button> · <button type="button" class="link" data-aspetto="c" aria-pressed="false">Alto contrasto</button></p>
   </footer>
   </main>
 <script type="application/ld+json">{"@type":"Event","name":"Ti Fidi di Me? - Musical in Danza","startDate":"2026-12-12T16:00:00+01:00","eventStatus":"https://schema.org/EventScheduled","eventAttendanceMode":"https://schema.org/OfflineEventAttendanceMode","location":{"@type":"Place","name":"Teatro Serassi","address":{"@type":"PostalAddress","addressRegion":"BG","addressCountry":"IT","addressLocality":"Villa d'Almè"}},"url":"https://eventibergamo.it/evento/2026-12-12-ti-fidi-di-me-musical-in-danza/","@context":"https://schema.org","description":"Teatro e spettacoli: Ti Fidi di Me? - Musical in Danza. Sabato 12 dicembre alle 16:00 · Teatro Serassi, Villa d'Almè · Prezzo n.d..","image":["https://eventibergamo.it/media/og/evento/2026-12-12-ti-fidi-di-me-musical-in-danza.png?v=84f007ca7f"]}</script>
@@ -88,7 +104,7 @@ if(v)v.hidden=false;
 if(o===q){var h=document.querySelector(".giorno.corrente");if(h)h.classList.add("oggi");}
 })();
 </script>
-<script src="/evento.js?v=bc11105ccc"></script>
+<script src="/evento.js?v=d1943e3950"></script>
 <script>(function(){var r=new URLSearchParams(location.search).get("ref");if(r&&/^[a-z0-9-]{1,30}$/i.test(r))window.goatcounter={referrer:r};})();</script><script data-goatcounter="https://eventibergamo.goatcounter.com/count" async src="/conta.js"></script>
 </body>
 </html>

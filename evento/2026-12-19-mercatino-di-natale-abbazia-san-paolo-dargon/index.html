@@ -27,12 +27,24 @@
 <meta name="theme-color" content="#1F1D1B" media="(prefers-color-scheme: dark)">
 <meta name="theme-color" content="#EFE6D6" media="(prefers-color-scheme: light)">
 <link rel="preload" href="/font/archivo-latin-400-normal.woff2" as="font" type="font/woff2" crossorigin>
-<link rel="stylesheet" href="/stile.css?v=f7afceaa23">
+<link rel="stylesheet" href="/stile.css?v=bb45da4b40">
+<script>/* Aspetto: testo più grande e alto contrasto, scelti dal piede (localStorage eb_aspetto, vedi /privacy/) */
+(function(){var h=document.documentElement,K="eb_aspetto",C={g:"testo-grande",c:"contrasto"};h.classList.add("js");
+function leggi(){try{return JSON.parse(localStorage.getItem(K)||"{}")}catch(e){return {}}}
+var a=leggi();for(var k in C)if(a[k])h.classList.add(C[k]);
+function segna(){document.querySelectorAll("[data-aspetto]").forEach(function(b){b.setAttribute("aria-pressed",h.classList.contains(C[b.dataset.aspetto]))})}
+document.addEventListener("DOMContentLoaded",segna);window.ebSegnaAspetto=segna;
+document.addEventListener("click",function(e){var b=e.target.closest&&e.target.closest("[data-aspetto]");if(!b)return;
+var k=b.dataset.aspetto,on=!h.classList.contains(C[k]);h.classList.toggle(C[k],on);var a=leggi();if(on)a[k]=1;else delete a[k];
+try{if(Object.keys(a).length)localStorage.setItem(K,JSON.stringify(a));else localStorage.removeItem(K)}catch(x){}segna();});})();</script>
+<link rel="alternate" hreflang="it" href="https://eventibergamo.it/evento/2026-12-19-mercatino-di-natale-abbazia-san-paolo-dargon/">
+<link rel="alternate" hreflang="en" href="https://eventibergamo.it/en/evento/2026-12-19-mercatino-di-natale-abbazia-san-paolo-dargon/">
+<link rel="alternate" hreflang="x-default" href="https://eventibergamo.it/evento/2026-12-19-mercatino-di-natale-abbazia-san-paolo-dargon/">
 </head>
 <body>
   <main class="guscio" id="app">
     <header>
-      <div class="marchio"><a href="/"><span class="punto"></span><b>Eventibergamo</b></a></div>
+      <div class="marchio"><a href="/"><span class="punto"></span><b>Eventibergamo</b></a><nav class="lingua" aria-label="Lingua / Language"><a class="lingua-alt sel" href="/evento/2026-12-19-mercatino-di-natale-abbazia-san-paolo-dargon/" hreflang="it" lang="it" aria-current="true">IT</a><a class="lingua-alt" href="/en/evento/2026-12-19-mercatino-di-natale-abbazia-san-paolo-dargon/" hreflang="en" lang="en">EN</a></nav></div>
       <nav class="tabs" aria-label="Sezioni"><a class="tab" href="/2026/12/19-sabato/">← Sabato 19</a><a class="tab" href="/">Tutti gli eventi</a></nav>
     </header>
     <article class="scheda">
@@ -42,16 +54,19 @@
       <p class="anticipo" id="e-oggi" hidden>È oggi.</p>
       <dl class="fatti">
         <div><dt>Quando</dt><dd>Sabato 19 dicembre 2026<br>10:00</dd></div>
-        <div><dt>Dove</dt><dd>Abbazia benedettina di San Paolo d'Argon, San Paolo d'Argon <span class="zona">Bassa</span></dd></div>
+        <div><dt>Dove</dt><dd>Abbazia benedettina di San Paolo d'Argon, San Paolo d'Argon <span class="zona" data-z="Bassa">Bassa</span></dd></div>
         <div><dt>Prezzo</dt><dd>Prezzo n.d.</dd></div>
       </dl>
       <div class="azioni"><a class="bott pieno fonte" href="https://www.ecodibergamo.it/eventi/eppen/dettaglio/manifestazioni/san-paolo-dargon/merfcatino-di-natale-abbazia-san-paolo-dargon-bg_307775/" target="_blank" rel="noopener nofollow">Vai alla fonte ↗</a>
         <button type="button" class="bott" data-azione="condividi" hidden>Condividi</button>
         <button type="button" class="bott" data-azione="calendario" hidden>Calendario</button>
+        <a class="bott portami" href="https://www.google.com/maps/dir/?api=1&amp;destination=45.69155%2C9.80657" data-dest="45.69155,9.80657" target="_blank" rel="noopener nofollow">Portami lì ↗</a>
       </div>
       
+      <p class="segnala"><a href="mailto:beninialessandro8@gmail.com?subject=Errore%20su%3A%20Mercatino%20di%20Natale%20%282026-12-19%29&amp;body=Pagina%3A%20https%3A//eventibergamo.it/evento/2026-12-19-mercatino-di-natale-abbazia-san-paolo-dargon/%0A%0ACosa%20non%20va%20%28orario%2C%20luogo%2C%20prezzo%2C%20annullato%E2%80%A6%29%3A%0A">Qualcosa non torna? Segnala un errore</a></p>
     </article>
     <nav class="tabs speciali" aria-label="Speciali"><a class="tab" href="/mercatini-di-natale-bergamo/">Mercatini di Natale a Bergamo 2026 →</a></nav>
+    
     <section class="giorno"><h2>Anche sabato 19 dicembre</h2><ul class="lista"><li><div class="ora">08:30</div>
         <div class="corpo"><div class="nome"><i>🛍️</i><a class="vai" href="/evento/2026-12-19-mercatino-agricolo-km0/">Mercatino Agricolo Km0</a></div>
         <div class="dove">Via Municipio, Treviglio</div></div>
@@ -75,6 +90,7 @@
     <p class="minuto">Dove c'è scritto <strong>n.d.</strong> il prezzo non è pubblicato dalle fonti: chiedi all'ingresso.
       Gli orari possono cambiare — verifica sempre sul canale dell'organizzatore.<br>
       <a href="/">Tutti gli eventi</a> · <a href="/oggi/">Oggi</a> · <a href="/weekend/">Weekend</a> · <a href="/cinema/">Cinema</a> · <a href="/archivio/">Archivio</a> · <a href="/privacy/">Privacy e cookie</a></p>
+    <p class="minuto aspetto">Aspetto: <button type="button" class="link" data-aspetto="g" aria-pressed="false">Testo più grande</button> · <button type="button" class="link" data-aspetto="c" aria-pressed="false">Alto contrasto</button></p>
   </footer>
   </main>
 <script type="application/ld+json">{"@type":"Event","name":"Mercatino di Natale","startDate":"2026-12-19T10:00:00+01:00","eventStatus":"https://schema.org/EventScheduled","eventAttendanceMode":"https://schema.org/OfflineEventAttendanceMode","location":{"@type":"Place","name":"Abbazia benedettina di San Paolo d'Argon","address":{"@type":"PostalAddress","addressRegion":"BG","addressCountry":"IT","addressLocality":"San Paolo d'Argon"}},"url":"https://eventibergamo.it/evento/2026-12-19-mercatino-di-natale-abbazia-san-paolo-dargon/","@context":"https://schema.org","description":"Mercatini: Mercatino di Natale. Sabato 19 dicembre alle 10:00 · Abbazia benedettina di San Paolo d'Argon, San Paolo d'Argon · Prezzo n.d..","image":["https://eventibergamo.it/media/og/evento/2026-12-19-mercatino-di-natale-abbazia-san-paolo-dargon.png?v=a9f13d707b"]}</script>
@@ -88,7 +104,7 @@ if(v)v.hidden=false;
 if(o===q){var h=document.querySelector(".giorno.corrente");if(h)h.classList.add("oggi");}
 })();
 </script>
-<script src="/evento.js?v=bc11105ccc"></script>
+<script src="/evento.js?v=d1943e3950"></script>
 <script>(function(){var r=new URLSearchParams(location.search).get("ref");if(r&&/^[a-z0-9-]{1,30}$/i.test(r))window.goatcounter={referrer:r};})();</script><script data-goatcounter="https://eventibergamo.goatcounter.com/count" async src="/conta.js"></script>
 </body>
 </html>

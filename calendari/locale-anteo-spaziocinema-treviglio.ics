@@ -1,0 +1,43 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//eventibergamo.it//calendari//IT
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+X-WR-CALNAME:Anteo spazioCinema\, Treviglio · Eventibergamo
+X-WR-TIMEZONE:Europe/Rome
+REFRESH-INTERVAL;VALUE=DURATION:PT12H
+X-PUBLISHED-TTL:PT12H
+BEGIN:VEVENT
+UID:2026-11-16-digger@eventibergamo.it
+DTSTAMP:20261116T000000Z
+DTSTART:20261116T190000Z
+DTEND:20261116T210000Z
+SUMMARY:Digger
+LOCATION:Anteo spazioCinema\, Treviglio
+DESCRIPTION:3€. Orari e fonte: https://eventibergamo.it/2026/11/16-luned
+ i/
+URL:https://eventibergamo.it/2026/11/16-lunedi/
+END:VEVENT
+BEGIN:VEVENT
+UID:2026-11-18-non-moriro-di-fame@eventibergamo.it
+DTSTAMP:20261118T000000Z
+DTSTART:20261118T194500Z
+DTEND:20261118T214500Z
+SUMMARY:Non morirò di fame
+LOCATION:Anteo spazioCinema\, Treviglio
+DESCRIPTION:3€. Orari e fonte: https://eventibergamo.it/2026/11/18-merco
+ ledi/
+URL:https://eventibergamo.it/2026/11/18-mercoledi/
+END:VEVENT
+BEGIN:VEVENT
+UID:2026-11-25-se-domani-non-torno@eventibergamo.it
+DTSTAMP:20261125T000000Z
+DTSTART:20261125T193000Z
+DTEND:20261125T213000Z
+SUMMARY:Se domani non torno
+LOCATION:Anteo spazioCinema\, Treviglio
+DESCRIPTION:Prezzo n.d.. Orari e fonte: https://eventibergamo.it/2026/11/2
+ 5-mercoledi/
+URL:https://eventibergamo.it/2026/11/25-mercoledi/
+END:VEVENT
+END:VCALENDAR

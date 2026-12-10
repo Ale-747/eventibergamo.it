@@ -25,23 +25,35 @@
 <meta name="theme-color" content="#1F1D1B" media="(prefers-color-scheme: dark)">
 <meta name="theme-color" content="#EFE6D6" media="(prefers-color-scheme: light)">
 <link rel="preload" href="/font/archivo-latin-400-normal.woff2" as="font" type="font/woff2" crossorigin>
-<link rel="stylesheet" href="/stile.css?v=f7afceaa23">
+<link rel="stylesheet" href="/stile.css?v=bb45da4b40">
+<script>/* Aspetto: testo più grande e alto contrasto, scelti dal piede (localStorage eb_aspetto, vedi /privacy/) */
+(function(){var h=document.documentElement,K="eb_aspetto",C={g:"testo-grande",c:"contrasto"};h.classList.add("js");
+function leggi(){try{return JSON.parse(localStorage.getItem(K)||"{}")}catch(e){return {}}}
+var a=leggi();for(var k in C)if(a[k])h.classList.add(C[k]);
+function segna(){document.querySelectorAll("[data-aspetto]").forEach(function(b){b.setAttribute("aria-pressed",h.classList.contains(C[b.dataset.aspetto]))})}
+document.addEventListener("DOMContentLoaded",segna);window.ebSegnaAspetto=segna;
+document.addEventListener("click",function(e){var b=e.target.closest&&e.target.closest("[data-aspetto]");if(!b)return;
+var k=b.dataset.aspetto,on=!h.classList.contains(C[k]);h.classList.toggle(C[k],on);var a=leggi();if(on)a[k]=1;else delete a[k];
+try{if(Object.keys(a).length)localStorage.setItem(K,JSON.stringify(a));else localStorage.removeItem(K)}catch(x){}segna();});})();</script>
+<link rel="alternate" hreflang="it" href="https://eventibergamo.it/categoria/danza/">
+<link rel="alternate" hreflang="en" href="https://eventibergamo.it/en/categoria/danza/">
+<link rel="alternate" hreflang="x-default" href="https://eventibergamo.it/categoria/danza/">
 </head>
 <body>
   <main class="guscio" id="app">
     <header>
-      <div class="marchio"><a href="/"><span class="punto"></span><b>Eventibergamo</b></a></div>
+      <div class="marchio"><a href="/"><span class="punto"></span><b>Eventibergamo</b></a><nav class="lingua" aria-label="Lingua / Language"><a class="lingua-alt sel" href="/categoria/danza/" hreflang="it" lang="it" aria-current="true">IT</a><a class="lingua-alt" href="/en/categoria/danza/" hreflang="en" lang="en">EN</a></nav></div>
       <div class="occhiello"><span>Categoria</span></div>
       <h1>Danza<em>a Bergamo</em></h1>
       <div class="pillola">17 in arrivo · 108 in tutto</div>
       <p class="sommario">Danza a Bergamo e provincia: tutti gli appuntamenti che abbiamo pubblicato, con orario, luogo, zona e prezzo dove le fonti lo dicono.</p>
     </header>
-    
+    <nav class="tabs" aria-label="Calendario"><a class="tab cal-abbona" href="/calendari/#categoria-danza">Ricevi queste date nel calendario del telefono →</a></nav>
     <section class="giorno" id="arrivo"><h2>In arrivo</h2><ul class="lista"><li data-cat="danza" class="primo">
         <div class="ora">—</div>
         <div class="corpo">
           <div class="nome"><i>💃</i><a class="vai" href="/evento/2026-12-10-vai-di-liscio/">Vai di liscio</a></div>
-          <div class="dove"><a href="/2026/12/10-giovedi/">giovedì 10 dicembre 2026</a> · L'Oasi, Terno d'Isola <span class="zona">Isola</span> </div>
+          <div class="dove"><a href="/2026/12/10-giovedi/">giovedì 10 dicembre 2026</a> · L'Oasi, Terno d'Isola <span class="zona" data-z="Isola">Isola</span> </div>
           <div class="kw"><span>liscio</span><span>serata danzante</span></div>
         </div>
         <div class="prezzo nd">n.d.</div>
@@ -49,7 +61,7 @@
         <div class="ora">21:00</div>
         <div class="corpo">
           <div class="nome"><i>💃</i><a class="vai" href="/evento/2026-12-11-orchestra-roberto-polisano/">Orchestra Roberto Polisano</a></div>
-          <div class="dove"><a href="/2026/12/11-venerdi/">venerdì 11 dicembre 2026</a> · <a href="/locale/amadeus-dancing-urgnano/">Amadeus, Urgnano</a> <span class="zona">Bassa</span> </div>
+          <div class="dove"><a href="/2026/12/11-venerdi/">venerdì 11 dicembre 2026</a> · <a href="/locale/amadeus-dancing-urgnano/">Amadeus, Urgnano</a> <span class="zona" data-z="Bassa">Bassa</span> </div>
           <div class="kw"><span>orchestra</span></div>
         </div>
         <div class="prezzo pay">da 10€</div>
@@ -57,7 +69,7 @@
         <div class="ora">22:00</div>
         <div class="corpo">
           <div class="nome"><i>💃</i><a class="vai" href="/evento/2026-12-11-latin-night/">Latin Night</a></div>
-          <div class="dove"><a href="/2026/12/11-venerdi/">venerdì 11 dicembre 2026</a> · <a href="/locale/decibel-club-chignolo-d-isola/">Decibel Club, Chignolo d'Isola</a> <span class="zona">Isola</span> </div>
+          <div class="dove"><a href="/2026/12/11-venerdi/">venerdì 11 dicembre 2026</a> · <a href="/locale/decibel-club-chignolo-d-isola/">Decibel Club, Chignolo d'Isola</a> <span class="zona" data-z="Isola">Isola</span> </div>
           <div class="kw"><span>latino</span><span>dj set</span></div>
         </div>
         <div class="prezzo pay">13€</div>
@@ -65,7 +77,7 @@
         <div class="ora">22:30</div>
         <div class="corpo">
           <div class="nome"><i>💃</i><a class="vai" href="/evento/2026-12-11-noche-latina/">Noche Latina</a></div>
-          <div class="dove"><a href="/2026/12/11-venerdi/">venerdì 11 dicembre 2026</a> · <a href="/locale/thanka-seriate/">Thanka, Seriate</a> <span class="zona">Centro</span> </div>
+          <div class="dove"><a href="/2026/12/11-venerdi/">venerdì 11 dicembre 2026</a> · <a href="/locale/thanka-seriate/">Thanka, Seriate</a> <span class="zona" data-z="Centro">Centro</span> </div>
           <div class="kw"><span>latino</span></div>
         </div>
         <div class="prezzo pay">10€</div>
@@ -73,7 +85,7 @@
         <div class="ora">00:00</div>
         <div class="corpo">
           <div class="nome"><i>💃</i><a class="vai" href="/evento/2026-12-12-mundo-latino/">Mundo latino</a></div>
-          <div class="dove"><a href="/2026/12/12-sabato/">sabato 12 dicembre 2026</a> · <a href="/locale/garota-de-ipanema-curno/">Garota de Ipanema, Curno</a> <span class="zona">Centro</span> </div>
+          <div class="dove"><a href="/2026/12/12-sabato/">sabato 12 dicembre 2026</a> · <a href="/locale/garota-de-ipanema-curno/">Garota de Ipanema, Curno</a> <span class="zona" data-z="Centro">Centro</span> </div>
           <div class="kw"><span>latino</span></div>
         </div>
         <div class="prezzo nd">n.d.</div>
@@ -81,21 +93,21 @@
         <div class="ora">21:00</div>
         <div class="corpo">
           <div class="nome"><i>💃</i><a class="vai" href="/evento/2026-12-12-liscio-con-orchestra-gabry-e-frank/">Liscio con Orchestra Gabry e Frank</a></div>
-          <div class="dove"><a href="/2026/12/12-sabato/">sabato 12 dicembre 2026</a> · Via Circonvallazione, Cologno Al Serio <span class="zona">Bassa</span> </div>
+          <div class="dove"><a href="/2026/12/12-sabato/">sabato 12 dicembre 2026</a> · Via Circonvallazione, Cologno Al Serio <span class="zona" data-z="Bassa">Bassa</span> </div>
         </div>
         <div class="prezzo nd">n.d.</div>
       </li><li data-cat="danza">
         <div class="ora">21:00</div>
         <div class="corpo">
           <div class="nome"><i>💃</i><a class="vai" href="/evento/2026-12-12-tributo-pooh-classic-e-new-pop-orchestra/">Tributo Pooh Classic e New Pop Orchestra</a></div>
-          <div class="dove"><a href="/2026/12/12-sabato/">sabato 12 dicembre 2026</a> · Cinema Teatro L’incontro, Comun Nuovo <span class="zona">Bassa</span> </div>
+          <div class="dove"><a href="/2026/12/12-sabato/">sabato 12 dicembre 2026</a> · Cinema Teatro L’incontro, Comun Nuovo <span class="zona" data-z="Bassa">Bassa</span> </div>
         </div>
         <div class="prezzo nd">n.d.</div>
       </li><li data-cat="danza">
         <div class="ora">22:00</div>
         <div class="corpo">
           <div class="nome"><i>💃</i><a class="vai" href="/evento/2026-12-12-latin-night-sala-1/">Latin Night - sala 1</a></div>
-          <div class="dove"><a href="/2026/12/12-sabato/">sabato 12 dicembre 2026</a> · <a href="/locale/decibel-club-chignolo-d-isola/">Decibel Club, Chignolo d'Isola</a> <span class="zona">Isola</span> </div>
+          <div class="dove"><a href="/2026/12/12-sabato/">sabato 12 dicembre 2026</a> · <a href="/locale/decibel-club-chignolo-d-isola/">Decibel Club, Chignolo d'Isola</a> <span class="zona" data-z="Isola">Isola</span> </div>
           <div class="kw"><span>latino</span><span>dj set</span></div>
         </div>
         <div class="prezzo pay">13€</div>
@@ -103,7 +115,7 @@
         <div class="ora">22:00</div>
         <div class="corpo">
           <div class="nome"><i>💃</i><a class="vai" href="/evento/2026-12-12-liscio-con-orchestra-sala-2/">Liscio con orchestra - sala 2</a></div>
-          <div class="dove"><a href="/2026/12/12-sabato/">sabato 12 dicembre 2026</a> · <a href="/locale/decibel-club-chignolo-d-isola/">Decibel Club, Chignolo d'Isola</a> <span class="zona">Isola</span> </div>
+          <div class="dove"><a href="/2026/12/12-sabato/">sabato 12 dicembre 2026</a> · <a href="/locale/decibel-club-chignolo-d-isola/">Decibel Club, Chignolo d'Isola</a> <span class="zona" data-z="Isola">Isola</span> </div>
           <div class="kw"><span>liscio</span><span>orchestra</span></div>
         </div>
         <div class="prezzo pay">13€</div>
@@ -111,7 +123,7 @@
         <div class="ora">22:00</div>
         <div class="corpo">
           <div class="nome"><i>💃</i><a class="vai" href="/evento/2026-12-12-ritmo-latino/">Ritmo Latino</a></div>
-          <div class="dove"><a href="/2026/12/12-sabato/">sabato 12 dicembre 2026</a> · <a href="/locale/amadeus-dancing-urgnano/">Amadeus, Urgnano</a> <span class="zona">Bassa</span> </div>
+          <div class="dove"><a href="/2026/12/12-sabato/">sabato 12 dicembre 2026</a> · <a href="/locale/amadeus-dancing-urgnano/">Amadeus, Urgnano</a> <span class="zona" data-z="Bassa">Bassa</span> </div>
           <div class="kw"><span>latino</span><span>dj set</span></div>
         </div>
         <div class="prezzo pay">13€</div>
@@ -119,7 +131,7 @@
         <div class="ora">19:00</div>
         <div class="corpo">
           <div class="nome"><i>💃</i><a class="vai" href="/evento/2026-12-13-serata-latina/">Serata Latina</a></div>
-          <div class="dove"><a href="/2026/12/13-domenica/">domenica 13 dicembre 2026</a> · <a href="/locale/dieci10-bergamo/">Dieci10, Bergamo</a> <span class="zona">Centro</span> </div>
+          <div class="dove"><a href="/2026/12/13-domenica/">domenica 13 dicembre 2026</a> · <a href="/locale/dieci10-bergamo/">Dieci10, Bergamo</a> <span class="zona" data-z="Centro">Centro</span> </div>
           <div class="kw"><span>latino</span></div>
         </div>
         <div class="prezzo nd">n.d.</div>
@@ -127,7 +139,7 @@
         <div class="ora">21:30</div>
         <div class="corpo">
           <div class="nome"><i>💃</i><a class="vai" href="/evento/2026-12-13-bachata-sensual-sala-1/">Bachata Sensual - sala 1</a></div>
-          <div class="dove"><a href="/2026/12/13-domenica/">domenica 13 dicembre 2026</a> · <a href="/locale/decibel-club-chignolo-d-isola/">Decibel Club, Chignolo d'Isola</a> <span class="zona">Isola</span> </div>
+          <div class="dove"><a href="/2026/12/13-domenica/">domenica 13 dicembre 2026</a> · <a href="/locale/decibel-club-chignolo-d-isola/">Decibel Club, Chignolo d'Isola</a> <span class="zona" data-z="Isola">Isola</span> </div>
           <div class="kw"><span>bachata</span><span>latino</span></div>
         </div>
         <div class="prezzo pay">10€</div>
@@ -135,7 +147,7 @@
         <div class="ora">21:30</div>
         <div class="corpo">
           <div class="nome"><i>💃</i><a class="vai" href="/evento/2026-12-13-latino-360-sala-2/">Latino 360 - sala 2</a></div>
-          <div class="dove"><a href="/2026/12/13-domenica/">domenica 13 dicembre 2026</a> · <a href="/locale/decibel-club-chignolo-d-isola/">Decibel Club, Chignolo d'Isola</a> <span class="zona">Isola</span> </div>
+          <div class="dove"><a href="/2026/12/13-domenica/">domenica 13 dicembre 2026</a> · <a href="/locale/decibel-club-chignolo-d-isola/">Decibel Club, Chignolo d'Isola</a> <span class="zona" data-z="Isola">Isola</span> </div>
           <div class="kw"><span>latino</span><span>dj set</span></div>
         </div>
         <div class="prezzo pay">10€</div>
@@ -143,7 +155,7 @@
         <div class="ora">20:00</div>
         <div class="corpo">
           <div class="nome"><i>💃</i><a class="vai" href="/evento/2026-12-16-serata-tango/">Serata tango</a></div>
-          <div class="dove"><a href="/2026/12/16-mercoledi/">mercoledì 16 dicembre 2026</a> · <a href="/locale/nxt-station-bergamo/">NXT Bergamo, Bergamo</a> <span class="zona">Centro</span> </div>
+          <div class="dove"><a href="/2026/12/16-mercoledi/">mercoledì 16 dicembre 2026</a> · <a href="/locale/nxt-station-bergamo/">NXT Bergamo, Bergamo</a> <span class="zona" data-z="Centro">Centro</span> </div>
           <div class="kw"><span>tango</span></div>
         </div>
         <div class="prezzo">gratis</div>
@@ -151,7 +163,7 @@
         <div class="ora">20:00</div>
         <div class="corpo">
           <div class="nome"><i>💃</i><a class="vai" href="/evento/2026-12-18-the-hazzard-country-dance/">The Hazzard Country Dance</a></div>
-          <div class="dove"><a href="/2026/12/18-venerdi/">venerdì 18 dicembre 2026</a> · <a href="/locale/nxt-station-bergamo/">NXT Bergamo, Bergamo</a> <span class="zona">Centro</span> </div>
+          <div class="dove"><a href="/2026/12/18-venerdi/">venerdì 18 dicembre 2026</a> · <a href="/locale/nxt-station-bergamo/">NXT Bergamo, Bergamo</a> <span class="zona" data-z="Centro">Centro</span> </div>
           <div class="kw"><span>country</span><span>balli in linea</span></div>
         </div>
         <div class="prezzo">gratis</div>
@@ -159,14 +171,14 @@
         <div class="ora">21:00</div>
         <div class="corpo">
           <div class="nome"><i>💃</i><a class="vai" href="/evento/2026-12-19-liscio-con-orchestra-graziano-cianni/">Liscio con Orchestra Graziano Cianni</a></div>
-          <div class="dove"><a href="/2026/12/19-sabato/">sabato 19 dicembre 2026</a> · Centro Fiera Chiuduno, Chiuduno <span class="zona">Bassa</span> </div>
+          <div class="dove"><a href="/2026/12/19-sabato/">sabato 19 dicembre 2026</a> · Centro Fiera Chiuduno, Chiuduno <span class="zona" data-z="Bassa">Bassa</span> </div>
         </div>
         <div class="prezzo nd">n.d.</div>
       </li><li data-cat="danza">
         <div class="ora">14:30<small>→ 19:00</small></div>
         <div class="corpo">
           <div class="nome"><i>💃</i><a class="vai" href="/evento/2026-12-20-social-salsa-100x100/">Social Salsa 100x100</a></div>
-          <div class="dove"><a href="/2026/12/20-domenica/">domenica 20 dicembre 2026</a> · <a href="/locale/decibel-club-chignolo-d-isola/">Decibel Club, Chignolo d'Isola</a> <span class="zona">Isola</span> </div>
+          <div class="dove"><a href="/2026/12/20-domenica/">domenica 20 dicembre 2026</a> · <a href="/locale/decibel-club-chignolo-d-isola/">Decibel Club, Chignolo d'Isola</a> <span class="zona" data-z="Isola">Isola</span> </div>
           <div class="kw"><span>salsa</span><span>pomeridiano</span></div>
         </div>
         <div class="prezzo pay">10€</div>
@@ -175,7 +187,7 @@
         <div class="ora">20:00</div>
         <div class="corpo">
           <div class="nome"><i>💃</i><a class="vai" href="/evento/2026-12-09-tango/">Tango</a></div>
-          <div class="dove"><a href="/2026/12/09-mercoledi/">mercoledì 9 dicembre 2026</a> · NXT Bergamo, Piazzale degli Alpini, Bergamo <span class="zona">Centro</span> </div>
+          <div class="dove"><a href="/2026/12/09-mercoledi/">mercoledì 9 dicembre 2026</a> · NXT Bergamo, Piazzale degli Alpini, Bergamo <span class="zona" data-z="Centro">Centro</span> </div>
           <div class="kw"><span>tango</span></div>
         </div>
         <div class="prezzo">gratis</div>
@@ -183,7 +195,7 @@
         <div class="ora">21:30</div>
         <div class="corpo">
           <div class="nome"><i>💃</i><a class="vai" href="/evento/2026-12-08-latin-night-del-martedi/">Latin Night del martedì</a></div>
-          <div class="dove"><a href="/2026/12/08-martedi/">martedì 8 dicembre 2026</a> · <a href="/locale/cascina-del-sole-carobbio-degli-angeli/">Cascina del Sole, Carobbio degli Angeli</a> <span class="zona">Bassa</span> </div>
+          <div class="dove"><a href="/2026/12/08-martedi/">martedì 8 dicembre 2026</a> · <a href="/locale/cascina-del-sole-carobbio-degli-angeli/">Cascina del Sole, Carobbio degli Angeli</a> <span class="zona" data-z="Bassa">Bassa</span> </div>
           <div class="kw"><span>salsa</span><span>bachata</span></div>
         </div>
         <div class="prezzo nd">n.d.</div>
@@ -191,7 +203,7 @@
         <div class="ora">—</div>
         <div class="corpo">
           <div class="nome"><i>💃</i><a class="vai" href="/evento/2026-12-06-latin-night/">Latin Night</a></div>
-          <div class="dove"><a href="/2026/12/06-domenica/">domenica 6 dicembre 2026</a> · <a href="/locale/cascina-del-sole-carobbio-degli-angeli/">Cascina del Sole, Carobbio degli Angeli</a> <span class="zona">Bassa</span> </div>
+          <div class="dove"><a href="/2026/12/06-domenica/">domenica 6 dicembre 2026</a> · <a href="/locale/cascina-del-sole-carobbio-degli-angeli/">Cascina del Sole, Carobbio degli Angeli</a> <span class="zona" data-z="Bassa">Bassa</span> </div>
           <div class="kw"><span>latino</span><span>salsa</span><span>bachata</span></div>
         </div>
         <div class="prezzo nd">n.d.</div>
@@ -199,7 +211,7 @@
         <div class="ora">19:00</div>
         <div class="corpo">
           <div class="nome"><i>💃</i><a class="vai" href="/evento/2026-12-06-serata-latina/">Serata Latina</a></div>
-          <div class="dove"><a href="/2026/12/06-domenica/">domenica 6 dicembre 2026</a> · <a href="/locale/dieci10-bergamo/">Dieci10, Bergamo</a> <span class="zona">Centro</span> </div>
+          <div class="dove"><a href="/2026/12/06-domenica/">domenica 6 dicembre 2026</a> · <a href="/locale/dieci10-bergamo/">Dieci10, Bergamo</a> <span class="zona" data-z="Centro">Centro</span> </div>
           <div class="kw"><span>latino</span></div>
         </div>
         <div class="prezzo nd">n.d.</div>
@@ -207,7 +219,7 @@
         <div class="ora">21:30</div>
         <div class="corpo">
           <div class="nome"><i>💃</i><a class="vai" href="https://www.instagram.com/p/Dge4AFdiPTJ/" target="_blank" rel="noopener nofollow">Best Afro Music</a></div>
-          <div class="dove"><a href="/2026/12/05-sabato/">sabato 5 dicembre 2026</a> · Garden Bar, Berbenno <span class="zona">Valli</span> <span class="verso">fonte ↗</span></div>
+          <div class="dove"><a href="/2026/12/05-sabato/">sabato 5 dicembre 2026</a> · Garden Bar, Berbenno <span class="zona" data-z="Valli">Valli</span> <span class="verso">fonte ↗</span></div>
           <div class="kw"><span>afro</span></div>
         </div>
         <div class="prezzo">gratis</div>
@@ -215,28 +227,28 @@
         <div class="ora">21:00</div>
         <div class="corpo">
           <div class="nome"><i>💃</i><a class="vai" href="https://www.eventi.bergamo.it/evento/%f0%9f%95%ba-liscio-con-orchestra-dullymusic-vip-dance-cologno-al-serio/" target="_blank" rel="noopener nofollow">Liscio con Orchestra DullyMusic</a></div>
-          <div class="dove"><a href="/2026/12/05-sabato/">sabato 5 dicembre 2026</a> · Via Circonvallazione, Cologno Al Serio <span class="zona">Bassa</span> <span class="verso">fonte ↗</span></div>
+          <div class="dove"><a href="/2026/12/05-sabato/">sabato 5 dicembre 2026</a> · Via Circonvallazione, Cologno Al Serio <span class="zona" data-z="Bassa">Bassa</span> <span class="verso">fonte ↗</span></div>
         </div>
         <div class="prezzo nd">n.d.</div>
       </li><li data-cat="danza">
         <div class="ora">21:00</div>
         <div class="corpo">
           <div class="nome"><i>💃</i><a class="vai" href="https://www.eventi.bergamo.it/evento/%f0%9f%95%ba-liscio-con-orchestra-macho-palasettembre-chiuduno/" target="_blank" rel="noopener nofollow">Liscio con Orchestra Macho</a></div>
-          <div class="dove"><a href="/2026/12/05-sabato/">sabato 5 dicembre 2026</a> · Centro Fiera Chiuduno, Chiuduno <span class="zona">Bassa</span> <span class="verso">fonte ↗</span></div>
+          <div class="dove"><a href="/2026/12/05-sabato/">sabato 5 dicembre 2026</a> · Centro Fiera Chiuduno, Chiuduno <span class="zona" data-z="Bassa">Bassa</span> <span class="verso">fonte ↗</span></div>
         </div>
         <div class="prezzo nd">n.d.</div>
       </li><li data-cat="danza">
         <div class="ora">20:00</div>
         <div class="corpo">
           <div class="nome"><i>💃</i><a class="vai" href="https://www.ecodibergamo.it/eventi/eppen/dettaglio/spettacoli/chiuduno/serate-danzanti-2026_307557/" target="_blank" rel="noopener nofollow">Serate Danzanti</a></div>
-          <div class="dove"><a href="/2026/12/05-sabato/">sabato 5 dicembre 2026</a> · Palasettembre, Chiuduno <span class="zona">Bassa</span> <span class="verso">fonte ↗</span></div>
+          <div class="dove"><a href="/2026/12/05-sabato/">sabato 5 dicembre 2026</a> · Palasettembre, Chiuduno <span class="zona" data-z="Bassa">Bassa</span> <span class="verso">fonte ↗</span></div>
         </div>
         <div class="prezzo pay">10€</div>
       </li><li data-cat="danza">
         <div class="ora">21:00</div>
         <div class="corpo">
           <div class="nome"><i>💃</i><a class="vai" href="https://www.instagram.com/p/DgXCKmjAKqn/" target="_blank" rel="noopener nofollow">Raf Benzoni e la sua orchestra</a></div>
-          <div class="dove"><a href="/2026/12/04-venerdi/">venerdì 4 dicembre 2026</a> · <a href="/locale/amadeus-dancing-urgnano/">Amadeus, Urgnano</a> <span class="zona">Bassa</span> <span class="verso">fonte ↗</span></div>
+          <div class="dove"><a href="/2026/12/04-venerdi/">venerdì 4 dicembre 2026</a> · <a href="/locale/amadeus-dancing-urgnano/">Amadeus, Urgnano</a> <span class="zona" data-z="Bassa">Bassa</span> <span class="verso">fonte ↗</span></div>
           <div class="kw"><span>liscio</span><span>orchestra</span></div>
         </div>
         <div class="prezzo nd">n.d.</div>
@@ -244,7 +256,7 @@
         <div class="ora">20:00</div>
         <div class="corpo">
           <div class="nome"><i>💃</i><a class="vai" href="https://www.eventi.bergamo.it/evento/%f0%9f%95%ba-tango-argentino-el-ultimo-tren-nxt-piazzale-alpini-bergamo-citta-17/" target="_blank" rel="noopener nofollow">Tango argentino El Último Tren</a></div>
-          <div class="dove"><a href="/2026/12/02-mercoledi/">mercoledì 2 dicembre 2026</a> · <a href="/locale/nxt-station-bergamo/">NXT Piazzale Alpini, Bergamo</a> <span class="zona">Centro</span> <span class="verso">fonte ↗</span></div>
+          <div class="dove"><a href="/2026/12/02-mercoledi/">mercoledì 2 dicembre 2026</a> · <a href="/locale/nxt-station-bergamo/">NXT Piazzale Alpini, Bergamo</a> <span class="zona" data-z="Centro">Centro</span> <span class="verso">fonte ↗</span></div>
           <div class="kw"><span>tango</span><span>milonga</span></div>
         </div>
         <div class="prezzo nd">n.d.</div>
@@ -252,7 +264,7 @@
         <div class="ora">19:00</div>
         <div class="corpo">
           <div class="nome"><i>💃</i><a class="vai" href="https://www.instagram.com/p/DgKhOb7CJcl/" target="_blank" rel="noopener nofollow">Serata Latina</a></div>
-          <div class="dove"><a href="/2026/11/29-domenica/">domenica 29 novembre 2026</a> · <a href="/locale/dieci10-bergamo/">Dieci10, Bergamo</a> <span class="zona">Centro</span> <span class="verso">fonte ↗</span></div>
+          <div class="dove"><a href="/2026/11/29-domenica/">domenica 29 novembre 2026</a> · <a href="/locale/dieci10-bergamo/">Dieci10, Bergamo</a> <span class="zona" data-z="Centro">Centro</span> <span class="verso">fonte ↗</span></div>
           <div class="kw"><span>latino</span></div>
         </div>
         <div class="prezzo nd">n.d.</div>
@@ -260,7 +272,7 @@
         <div class="ora">18:30</div>
         <div class="corpo">
           <div class="nome"><i>💃</i><a class="vai" href="https://www.instagram.com/p/DgF9XM0n3TH/" target="_blank" rel="noopener nofollow">Ballo emozionale</a></div>
-          <div class="dove"><a href="/2026/11/29-domenica/">domenica 29 novembre 2026</a> · <a href="/locale/ninfea-social-club-sorisole/">Ninfea Social Club, Sorisole</a> <span class="zona">Centro</span> <span class="verso">fonte ↗</span></div>
+          <div class="dove"><a href="/2026/11/29-domenica/">domenica 29 novembre 2026</a> · <a href="/locale/ninfea-social-club-sorisole/">Ninfea Social Club, Sorisole</a> <span class="zona" data-z="Centro">Centro</span> <span class="verso">fonte ↗</span></div>
           <div class="kw"><span>ichnos didymos</span></div>
         </div>
         <div class="prezzo nd">n.d.</div>
@@ -268,7 +280,7 @@
         <div class="ora">15:00</div>
         <div class="corpo">
           <div class="nome"><i>💃</i><a class="vai" href="https://www.eventi.bergamo.it/evento/%f0%9f%95%ba-liscio-con-orchestra-gianni-cosmai-amadeus-urgnano-2/" target="_blank" rel="noopener nofollow">Liscio con Gianni Cosmai</a></div>
-          <div class="dove"><a href="/2026/11/29-domenica/">domenica 29 novembre 2026</a> · <a href="/locale/amadeus-dancing-urgnano/">Amadeus Dancing, Urgnano</a> <span class="zona">Bassa</span> <span class="verso">fonte ↗</span></div>
+          <div class="dove"><a href="/2026/11/29-domenica/">domenica 29 novembre 2026</a> · <a href="/locale/amadeus-dancing-urgnano/">Amadeus Dancing, Urgnano</a> <span class="zona" data-z="Bassa">Bassa</span> <span class="verso">fonte ↗</span></div>
           <div class="kw"><span>liscio</span><span>orchestra</span></div>
         </div>
         <div class="prezzo nd">n.d.</div>
@@ -276,7 +288,7 @@
         <div class="ora">15:00</div>
         <div class="corpo">
           <div class="nome"><i>💃</i><a class="vai" href="https://www.eventi.bergamo.it/evento/%f0%9f%95%ba-liscio-con-orchestra-mauri-band-discoteca-decibel-chignolo-disola-2/" target="_blank" rel="noopener nofollow">Liscio con la Mauri Band</a></div>
-          <div class="dove"><a href="/2026/11/29-domenica/">domenica 29 novembre 2026</a> · <a href="/locale/decibel-club-chignolo-d-isola/">Decibel Club, Chignolo d'Isola</a> <span class="zona">Isola</span> <span class="verso">fonte ↗</span></div>
+          <div class="dove"><a href="/2026/11/29-domenica/">domenica 29 novembre 2026</a> · <a href="/locale/decibel-club-chignolo-d-isola/">Decibel Club, Chignolo d'Isola</a> <span class="zona" data-z="Isola">Isola</span> <span class="verso">fonte ↗</span></div>
           <div class="kw"><span>liscio</span><span>orchestra</span></div>
         </div>
         <div class="prezzo nd">n.d.</div>
@@ -284,7 +296,7 @@
         <div class="ora">—</div>
         <div class="corpo">
           <div class="nome"><i>💃</i><a class="vai" href="https://www.instagram.com/p/DgGhr_6jxOE/" target="_blank" rel="noopener nofollow">Liscio con orchestra</a></div>
-          <div class="dove"><a href="/2026/11/28-sabato/">sabato 28 novembre 2026</a> · <a href="/locale/decibel-club-chignolo-d-isola/">Decibel Club, Chignolo d'Isola</a> <span class="zona">Isola</span> <span class="verso">fonte ↗</span></div>
+          <div class="dove"><a href="/2026/11/28-sabato/">sabato 28 novembre 2026</a> · <a href="/locale/decibel-club-chignolo-d-isola/">Decibel Club, Chignolo d'Isola</a> <span class="zona" data-z="Isola">Isola</span> <span class="verso">fonte ↗</span></div>
           <div class="kw"><span>liscio</span><span>orchestra</span></div>
         </div>
         <div class="prezzo pay">13€</div>
@@ -292,7 +304,7 @@
         <div class="ora">—</div>
         <div class="corpo">
           <div class="nome"><i>💃</i><a class="vai" href="https://www.instagram.com/p/DgKhOb7CJcl/" target="_blank" rel="noopener nofollow">Sabado De Salseros</a></div>
-          <div class="dove"><a href="/2026/11/28-sabato/">sabato 28 novembre 2026</a> · Khale Music, Curno <span class="zona">Centro</span> <span class="verso">fonte ↗</span></div>
+          <div class="dove"><a href="/2026/11/28-sabato/">sabato 28 novembre 2026</a> · Khale Music, Curno <span class="zona" data-z="Centro">Centro</span> <span class="verso">fonte ↗</span></div>
           <div class="kw"><span>latino</span></div>
         </div>
         <div class="prezzo">gratis</div>
@@ -300,7 +312,7 @@
         <div class="ora">23:00</div>
         <div class="corpo">
           <div class="nome"><i>💃</i><a class="vai" href="https://www.instagram.com/p/DgKhOb7CJcl/" target="_blank" rel="noopener nofollow">Sabado Latino</a></div>
-          <div class="dove"><a href="/2026/11/28-sabato/">sabato 28 novembre 2026</a> · <a href="/locale/ritrovo-brasil-ponte-san-pietro/">Ritrovo Brasil, Ponte San Pietro</a> <span class="zona">Isola</span> <span class="verso">fonte ↗</span></div>
+          <div class="dove"><a href="/2026/11/28-sabato/">sabato 28 novembre 2026</a> · <a href="/locale/ritrovo-brasil-ponte-san-pietro/">Ritrovo Brasil, Ponte San Pietro</a> <span class="zona" data-z="Isola">Isola</span> <span class="verso">fonte ↗</span></div>
           <div class="kw"><span>latino</span></div>
         </div>
         <div class="prezzo nd">n.d.</div>
@@ -308,7 +320,7 @@
         <div class="ora">23:00</div>
         <div class="corpo">
           <div class="nome"><i>💃</i><a class="vai" href="https://www.instagram.com/p/DgKhOb7CJcl/" target="_blank" rel="noopener nofollow">Cocorita</a></div>
-          <div class="dove"><a href="/2026/11/28-sabato/">sabato 28 novembre 2026</a> · Coco Clubbing, Rogno <span class="zona">Valli</span> <span class="verso">fonte ↗</span></div>
+          <div class="dove"><a href="/2026/11/28-sabato/">sabato 28 novembre 2026</a> · Coco Clubbing, Rogno <span class="zona" data-z="Valli">Valli</span> <span class="verso">fonte ↗</span></div>
           <div class="kw"><span>latino</span><span>trap</span></div>
         </div>
         <div class="prezzo pay">12€</div>
@@ -316,7 +328,7 @@
         <div class="ora">22:30</div>
         <div class="corpo">
           <div class="nome"><i>💃</i><a class="vai" href="https://www.instagram.com/p/DgKhOb7CJcl/" target="_blank" rel="noopener nofollow">Afrostation</a></div>
-          <div class="dove"><a href="/2026/11/28-sabato/">sabato 28 novembre 2026</a> · Al Campe, Isola di Fondra <span class="zona">Valli</span> <span class="verso">fonte ↗</span></div>
+          <div class="dove"><a href="/2026/11/28-sabato/">sabato 28 novembre 2026</a> · Al Campe, Isola di Fondra <span class="zona" data-z="Valli">Valli</span> <span class="verso">fonte ↗</span></div>
           <div class="kw"><span>afro</span></div>
         </div>
         <div class="prezzo">gratis</div>
@@ -324,7 +336,7 @@
         <div class="ora">—</div>
         <div class="corpo">
           <div class="nome"><i>💃</i><a class="vai" href="https://www.instagram.com/p/DgKhM3biGT_/" target="_blank" rel="noopener nofollow">Traviesa</a></div>
-          <div class="dove"><a href="/2026/11/27-venerdi/">venerdì 27 novembre 2026</a> · <a href="/locale/garota-de-ipanema-curno/">Garota de Ipanema, Curno</a> <span class="zona">Centro</span> <span class="verso">fonte ↗</span></div>
+          <div class="dove"><a href="/2026/11/27-venerdi/">venerdì 27 novembre 2026</a> · <a href="/locale/garota-de-ipanema-curno/">Garota de Ipanema, Curno</a> <span class="zona" data-z="Centro">Centro</span> <span class="verso">fonte ↗</span></div>
           <div class="kw"><span>latino</span></div>
         </div>
         <div class="prezzo nd">n.d.</div>
@@ -332,7 +344,7 @@
         <div class="ora">23:00</div>
         <div class="corpo">
           <div class="nome"><i>💃</i><a class="vai" href="https://www.instagram.com/p/DgKhM3biGT_/" target="_blank" rel="noopener nofollow">Friday Latin Party</a></div>
-          <div class="dove"><a href="/2026/11/27-venerdi/">venerdì 27 novembre 2026</a> · <a href="/locale/ritrovo-brasil-ponte-san-pietro/">Ritrovo Brasil, Ponte San Pietro</a> <span class="zona">Isola</span> <span class="verso">fonte ↗</span></div>
+          <div class="dove"><a href="/2026/11/27-venerdi/">venerdì 27 novembre 2026</a> · <a href="/locale/ritrovo-brasil-ponte-san-pietro/">Ritrovo Brasil, Ponte San Pietro</a> <span class="zona" data-z="Isola">Isola</span> <span class="verso">fonte ↗</span></div>
           <div class="kw"><span>latino</span></div>
         </div>
         <div class="prezzo nd">n.d.</div>
@@ -340,7 +352,7 @@
         <div class="ora">22:30</div>
         <div class="corpo">
           <div class="nome"><i>💃</i><a class="vai" href="https://www.instagram.com/p/DgKhM3biGT_/" target="_blank" rel="noopener nofollow">Noche Latina</a></div>
-          <div class="dove"><a href="/2026/11/27-venerdi/">venerdì 27 novembre 2026</a> · <a href="/locale/thanka-seriate/">Thanka, Seriate</a> <span class="zona">Centro</span> <span class="verso">fonte ↗</span></div>
+          <div class="dove"><a href="/2026/11/27-venerdi/">venerdì 27 novembre 2026</a> · <a href="/locale/thanka-seriate/">Thanka, Seriate</a> <span class="zona" data-z="Centro">Centro</span> <span class="verso">fonte ↗</span></div>
           <div class="kw"><span>latino</span></div>
         </div>
         <div class="prezzo pay">10€</div>
@@ -348,7 +360,7 @@
         <div class="ora">21:30</div>
         <div class="corpo">
           <div class="nome"><i>💃</i><a class="vai" href="https://www.instagram.com/p/DgKhM3biGT_/" target="_blank" rel="noopener nofollow">Matalo</a></div>
-          <div class="dove"><a href="/2026/11/27-venerdi/">venerdì 27 novembre 2026</a> · <a href="/locale/officina-panarari-treviglio/">Officina Panarari, Treviglio</a> <span class="zona">Bassa</span> <span class="verso">fonte ↗</span></div>
+          <div class="dove"><a href="/2026/11/27-venerdi/">venerdì 27 novembre 2026</a> · <a href="/locale/officina-panarari-treviglio/">Officina Panarari, Treviglio</a> <span class="zona" data-z="Bassa">Bassa</span> <span class="verso">fonte ↗</span></div>
           <div class="kw"><span>latino</span><span>house</span><span>dj set</span></div>
         </div>
         <div class="prezzo">gratis</div>
@@ -356,7 +368,7 @@
         <div class="ora">20:00</div>
         <div class="corpo">
           <div class="nome"><i>💃</i><a class="vai" href="https://www.eventi.bergamo.it/evento/%f0%9f%95%ba-tango-argentino-el-ultimo-tren-nxt-piazzale-alpini-bergamo-citta-16/" target="_blank" rel="noopener nofollow">Tango argentino El Último Tren</a></div>
-          <div class="dove"><a href="/2026/11/25-mercoledi/">mercoledì 25 novembre 2026</a> · <a href="/locale/nxt-station-bergamo/">NXT Piazzale Alpini, Bergamo</a> <span class="zona">Centro</span> <span class="verso">fonte ↗</span></div>
+          <div class="dove"><a href="/2026/11/25-mercoledi/">mercoledì 25 novembre 2026</a> · <a href="/locale/nxt-station-bergamo/">NXT Piazzale Alpini, Bergamo</a> <span class="zona" data-z="Centro">Centro</span> <span class="verso">fonte ↗</span></div>
           <div class="kw"><span>tango</span><span>milonga</span></div>
         </div>
         <div class="prezzo nd">n.d.</div>
@@ -364,7 +376,7 @@
         <div class="ora">21:30</div>
         <div class="corpo">
           <div class="nome"><i>💃</i><a class="vai" href="https://www.eventi.bergamo.it/evento/%f0%9f%95%ba-latinoamericano-con-dj-steve-romei-e-baila-conmigo-batik-bar-orio-al-serio-5/" target="_blank" rel="noopener nofollow">LatinoAmericano con Dj Steve Romei</a></div>
-          <div class="dove"><a href="/2026/11/22-domenica/">domenica 22 novembre 2026</a> · <a href="/locale/batik-orio-al-serio/">Batik Bar, Orio al Serio</a> <span class="zona">Centro</span> <span class="verso">fonte ↗</span></div>
+          <div class="dove"><a href="/2026/11/22-domenica/">domenica 22 novembre 2026</a> · <a href="/locale/batik-orio-al-serio/">Batik Bar, Orio al Serio</a> <span class="zona" data-z="Centro">Centro</span> <span class="verso">fonte ↗</span></div>
           <div class="kw"><span>latinoamericano</span></div>
         </div>
         <div class="prezzo nd">n.d.</div>
@@ -372,7 +384,7 @@
         <div class="ora">16:15</div>
         <div class="corpo">
           <div class="nome"><i>💃</i><a class="vai" href="https://www.eventi.bergamo.it/evento/%f0%9f%95%ba-kizomba-con-dj-michele-dieci-10-grassobbio-4/" target="_blank" rel="noopener nofollow">Kizomba con Dj Michele</a></div>
-          <div class="dove"><a href="/2026/11/22-domenica/">domenica 22 novembre 2026</a> · Dieci10, Grassobbio <span class="zona">Centro</span> <span class="verso">fonte ↗</span></div>
+          <div class="dove"><a href="/2026/11/22-domenica/">domenica 22 novembre 2026</a> · Dieci10, Grassobbio <span class="zona" data-z="Centro">Centro</span> <span class="verso">fonte ↗</span></div>
           <div class="kw"><span>kizomba</span></div>
         </div>
         <div class="prezzo nd">n.d.</div>
@@ -380,7 +392,7 @@
         <div class="ora">15:00</div>
         <div class="corpo">
           <div class="nome"><i>💃</i><a class="vai" href="https://www.eventi.bergamo.it/evento/%f0%9f%95%ba-liscio-con-orchestra-i-marea-amadeus-urgnano-3/" target="_blank" rel="noopener nofollow">Liscio con Orchestra I Marea</a></div>
-          <div class="dove"><a href="/2026/11/22-domenica/">domenica 22 novembre 2026</a> · <a href="/locale/amadeus-dancing-urgnano/">Amadeus, Urgnano</a> <span class="zona">Bassa</span> <span class="verso">fonte ↗</span></div>
+          <div class="dove"><a href="/2026/11/22-domenica/">domenica 22 novembre 2026</a> · <a href="/locale/amadeus-dancing-urgnano/">Amadeus, Urgnano</a> <span class="zona" data-z="Bassa">Bassa</span> <span class="verso">fonte ↗</span></div>
           <div class="kw"><span>liscio</span><span>orchestra dal vivo</span></div>
         </div>
         <div class="prezzo nd">n.d.</div>
@@ -388,7 +400,7 @@
         <div class="ora">15:00</div>
         <div class="corpo">
           <div class="nome"><i>💃</i><a class="vai" href="https://www.eventi.bergamo.it/evento/%f0%9f%95%ba-liscio-con-orchestra-flu-band-discoteca-decibel-chignolo-disola-6/" target="_blank" rel="noopener nofollow">Liscio con Orchestra Flu Band</a></div>
-          <div class="dove"><a href="/2026/11/22-domenica/">domenica 22 novembre 2026</a> · <a href="/locale/decibel-club-chignolo-d-isola/">Discoteca Decibel, Chignolo d'Isola</a> <span class="zona">Isola</span> <span class="verso">fonte ↗</span></div>
+          <div class="dove"><a href="/2026/11/22-domenica/">domenica 22 novembre 2026</a> · <a href="/locale/decibel-club-chignolo-d-isola/">Discoteca Decibel, Chignolo d'Isola</a> <span class="zona" data-z="Isola">Isola</span> <span class="verso">fonte ↗</span></div>
           <div class="kw"><span>liscio</span><span>orchestra dal vivo</span></div>
         </div>
         <div class="prezzo nd">n.d.</div>
@@ -396,7 +408,7 @@
         <div class="ora">23:00</div>
         <div class="corpo">
           <div class="nome"><i>💃</i><a class="vai" href="https://www.eventi.bergamo.it/evento/%f0%9f%95%ba-latinoamericano-dj-ricky-e-max-ritrovo-brasil-ponte-san-pietro-9/" target="_blank" rel="noopener nofollow">LatinoAmericano Dj Ricky e Max</a></div>
-          <div class="dove"><a href="/2026/11/21-sabato/">sabato 21 novembre 2026</a> · <a href="/locale/ritrovo-brasil-ponte-san-pietro/">Ritrovo Brasil, Ponte San Pietro</a> <span class="zona">Isola</span> <span class="verso">fonte ↗</span></div>
+          <div class="dove"><a href="/2026/11/21-sabato/">sabato 21 novembre 2026</a> · <a href="/locale/ritrovo-brasil-ponte-san-pietro/">Ritrovo Brasil, Ponte San Pietro</a> <span class="zona" data-z="Isola">Isola</span> <span class="verso">fonte ↗</span></div>
           <div class="kw"><span>latinoamericano</span></div>
         </div>
         <div class="prezzo nd">n.d.</div>
@@ -404,7 +416,7 @@
         <div class="ora">22:00</div>
         <div class="corpo">
           <div class="nome"><i>💃</i><a class="vai" href="https://www.eventi.bergamo.it/evento/%f0%9f%95%ba-latinoamericano-con-dj-steve-romei-discoteca-decibel-chignolo-disola-9/" target="_blank" rel="noopener nofollow">LatinoAmericano con Dj Steve Romei</a></div>
-          <div class="dove"><a href="/2026/11/21-sabato/">sabato 21 novembre 2026</a> · <a href="/locale/decibel-club-chignolo-d-isola/">Discoteca Decibel, Chignolo d'Isola</a> <span class="zona">Isola</span> <span class="verso">fonte ↗</span></div>
+          <div class="dove"><a href="/2026/11/21-sabato/">sabato 21 novembre 2026</a> · <a href="/locale/decibel-club-chignolo-d-isola/">Discoteca Decibel, Chignolo d'Isola</a> <span class="zona" data-z="Isola">Isola</span> <span class="verso">fonte ↗</span></div>
           <div class="kw"><span>latinoamericano</span></div>
         </div>
         <div class="prezzo nd">n.d.</div>
@@ -412,7 +424,7 @@
         <div class="ora">22:00</div>
         <div class="corpo">
           <div class="nome"><i>💃</i><a class="vai" href="https://www.eventi.bergamo.it/evento/%f0%9f%95%ba-liscio-con-orchestra-mary-maffeis-discoteca-decibel-chignolo-disola-5/" target="_blank" rel="noopener nofollow">Liscio con Orchestra Mary Maffeis</a></div>
-          <div class="dove"><a href="/2026/11/21-sabato/">sabato 21 novembre 2026</a> · <a href="/locale/decibel-club-chignolo-d-isola/">Discoteca Decibel, Chignolo d'Isola</a> <span class="zona">Isola</span> <span class="verso">fonte ↗</span></div>
+          <div class="dove"><a href="/2026/11/21-sabato/">sabato 21 novembre 2026</a> · <a href="/locale/decibel-club-chignolo-d-isola/">Discoteca Decibel, Chignolo d'Isola</a> <span class="zona" data-z="Isola">Isola</span> <span class="verso">fonte ↗</span></div>
           <div class="kw"><span>liscio</span><span>orchestra dal vivo</span></div>
         </div>
         <div class="prezzo nd">n.d.</div>
@@ -420,7 +432,7 @@
         <div class="ora">22:00</div>
         <div class="corpo">
           <div class="nome"><i>💃</i><a class="vai" href="https://www.eventi.bergamo.it/evento/%f0%9f%95%ba-latinoamericano-con-dj-silva-amadeus-urgnano-51/" target="_blank" rel="noopener nofollow">LatinoAmericano con Dj Andrea Loco</a></div>
-          <div class="dove"><a href="/2026/11/21-sabato/">sabato 21 novembre 2026</a> · <a href="/locale/amadeus-dancing-urgnano/">Amadeus, Urgnano</a> <span class="zona">Bassa</span> <span class="verso">fonte ↗</span></div>
+          <div class="dove"><a href="/2026/11/21-sabato/">sabato 21 novembre 2026</a> · <a href="/locale/amadeus-dancing-urgnano/">Amadeus, Urgnano</a> <span class="zona" data-z="Bassa">Bassa</span> <span class="verso">fonte ↗</span></div>
           <div class="kw"><span>latinoamericano</span></div>
         </div>
         <div class="prezzo pay">13€</div>
@@ -428,7 +440,7 @@
         <div class="ora">21:30</div>
         <div class="corpo">
           <div class="nome"><i>💃</i><a class="vai" href="https://www.instagram.com/p/Df471nrjNWL/" target="_blank" rel="noopener nofollow">Afrostation Happy Days</a></div>
-          <div class="dove"><a href="/2026/11/21-sabato/">sabato 21 novembre 2026</a> · Afrostation Happy Days, Clusone <span class="zona">Valli</span> <span class="verso">fonte ↗</span></div>
+          <div class="dove"><a href="/2026/11/21-sabato/">sabato 21 novembre 2026</a> · Afrostation Happy Days, Clusone <span class="zona" data-z="Valli">Valli</span> <span class="verso">fonte ↗</span></div>
           <div class="kw"><span>afro</span></div>
         </div>
         <div class="prezzo">gratis</div>
@@ -436,7 +448,7 @@
         <div class="ora">21:00</div>
         <div class="corpo">
           <div class="nome"><i>💃</i><a class="vai" href="https://www.eventi.bergamo.it/evento/%f0%9f%95%ba-liscio-con-orchestra-gabry-e-frank-vip-dance-cologno-al-serio-2/" target="_blank" rel="noopener nofollow">Liscio con Orchestra Gabry e Frank</a></div>
-          <div class="dove"><a href="/2026/11/21-sabato/">sabato 21 novembre 2026</a> · Vip Dance, Cologno al Serio <span class="zona">Bassa</span> <span class="verso">fonte ↗</span></div>
+          <div class="dove"><a href="/2026/11/21-sabato/">sabato 21 novembre 2026</a> · Vip Dance, Cologno al Serio <span class="zona" data-z="Bassa">Bassa</span> <span class="verso">fonte ↗</span></div>
           <div class="kw"><span>liscio</span><span>orchestra dal vivo</span></div>
         </div>
         <div class="prezzo nd">n.d.</div>
@@ -444,7 +456,7 @@
         <div class="ora">19:30</div>
         <div class="corpo">
           <div class="nome"><i>💃</i><a class="vai" href="https://www.eventi.bergamo.it/evento/%f0%9f%8e%aa-liscio-con-orchestra-ivan-anna-palafeste-grumello-del-monte/" target="_blank" rel="noopener nofollow">Liscio con Orchestra Ivan &amp; Anna</a></div>
-          <div class="dove"><a href="/2026/11/21-sabato/">sabato 21 novembre 2026</a> · Palafeste, Grumello del Monte <span class="zona">Bassa</span> <span class="verso">fonte ↗</span></div>
+          <div class="dove"><a href="/2026/11/21-sabato/">sabato 21 novembre 2026</a> · Palafeste, Grumello del Monte <span class="zona" data-z="Bassa">Bassa</span> <span class="verso">fonte ↗</span></div>
           <div class="kw"><span>liscio</span><span>orchestra dal vivo</span></div>
         </div>
         <div class="prezzo nd">n.d.</div>
@@ -452,7 +464,7 @@
         <div class="ora">23:00</div>
         <div class="corpo">
           <div class="nome"><i>💃</i><a class="vai" href="https://www.instagram.com/p/Df470IfDF5d/" target="_blank" rel="noopener nofollow">Afro Tropical</a></div>
-          <div class="dove"><a href="/2026/11/20-venerdi/">venerdì 20 novembre 2026</a> · Khale Music, Curno <span class="zona">Centro</span> <span class="verso">fonte ↗</span></div>
+          <div class="dove"><a href="/2026/11/20-venerdi/">venerdì 20 novembre 2026</a> · Khale Music, Curno <span class="zona" data-z="Centro">Centro</span> <span class="verso">fonte ↗</span></div>
           <div class="kw"><span>afro</span></div>
         </div>
         <div class="prezzo">gratis</div>
@@ -460,7 +472,7 @@
         <div class="ora">23:00</div>
         <div class="corpo">
           <div class="nome"><i>💃</i><a class="vai" href="https://www.eventi.bergamo.it/evento/%f0%9f%95%ba-latinoamericano-dj-mundial-ritrovo-brasil-ponte-san-pietro-24/" target="_blank" rel="noopener nofollow">LatinoAmericano Dj Mundial</a></div>
-          <div class="dove"><a href="/2026/11/20-venerdi/">venerdì 20 novembre 2026</a> · <a href="/locale/ritrovo-brasil-ponte-san-pietro/">Ritrovo Brasil, Ponte San Pietro</a> <span class="zona">Isola</span> <span class="verso">fonte ↗</span></div>
+          <div class="dove"><a href="/2026/11/20-venerdi/">venerdì 20 novembre 2026</a> · <a href="/locale/ritrovo-brasil-ponte-san-pietro/">Ritrovo Brasil, Ponte San Pietro</a> <span class="zona" data-z="Isola">Isola</span> <span class="verso">fonte ↗</span></div>
           <div class="kw"><span>latinoamericano</span></div>
         </div>
         <div class="prezzo nd">n.d.</div>
@@ -468,7 +480,7 @@
         <div class="ora">22:00</div>
         <div class="corpo">
           <div class="nome"><i>💃</i><a class="vai" href="https://www.eventi.bergamo.it/evento/%f0%9f%95%ba-latinoamericano-con-dj-roby-thanka-seriate/" target="_blank" rel="noopener nofollow">LatinoAmericano con Dj Roby</a></div>
-          <div class="dove"><a href="/2026/11/20-venerdi/">venerdì 20 novembre 2026</a> · <a href="/locale/thanka-seriate/">Thanka, Seriate</a> <span class="zona">Centro</span> <span class="verso">fonte ↗</span></div>
+          <div class="dove"><a href="/2026/11/20-venerdi/">venerdì 20 novembre 2026</a> · <a href="/locale/thanka-seriate/">Thanka, Seriate</a> <span class="zona" data-z="Centro">Centro</span> <span class="verso">fonte ↗</span></div>
           <div class="kw"><span>latinoamericano</span></div>
         </div>
         <div class="prezzo pay">10€</div>
@@ -476,7 +488,7 @@
         <div class="ora">22:00</div>
         <div class="corpo">
           <div class="nome"><i>💃</i><a class="vai" href="https://www.eventi.bergamo.it/evento/%f0%9f%95%ba-liscio-con-orchestra-francesca-mazzuccato-amadeus-urgnano-5/" target="_blank" rel="noopener nofollow">Liscio con Orchestra Francesca Mazzuccato</a></div>
-          <div class="dove"><a href="/2026/11/20-venerdi/">venerdì 20 novembre 2026</a> · <a href="/locale/amadeus-dancing-urgnano/">Amadeus, Urgnano</a> <span class="zona">Bassa</span> <span class="verso">fonte ↗</span></div>
+          <div class="dove"><a href="/2026/11/20-venerdi/">venerdì 20 novembre 2026</a> · <a href="/locale/amadeus-dancing-urgnano/">Amadeus, Urgnano</a> <span class="zona" data-z="Bassa">Bassa</span> <span class="verso">fonte ↗</span></div>
           <div class="kw"><span>liscio</span><span>orchestra dal vivo</span></div>
         </div>
         <div class="prezzo nd">n.d.</div>
@@ -484,7 +496,7 @@
         <div class="ora">21:00</div>
         <div class="corpo">
           <div class="nome"><i>💃</i><a class="vai" href="https://www.eventi.bergamo.it/evento/%f0%9f%95%ba-liscio-con-orchestra-nabila-oratorio-san-giovanni-bosco-sovere/" target="_blank" rel="noopener nofollow">Liscio con Orchestra Nabila</a></div>
-          <div class="dove"><a href="/2026/11/20-venerdi/">venerdì 20 novembre 2026</a> · Oratorio San Giovanni Bosco, Sovere <span class="zona">Valli</span> <span class="verso">fonte ↗</span></div>
+          <div class="dove"><a href="/2026/11/20-venerdi/">venerdì 20 novembre 2026</a> · Oratorio San Giovanni Bosco, Sovere <span class="zona" data-z="Valli">Valli</span> <span class="verso">fonte ↗</span></div>
           <div class="kw"><span>liscio</span><span>orchestra dal vivo</span></div>
         </div>
         <div class="prezzo nd">n.d.</div>
@@ -492,7 +504,7 @@
         <div class="ora">—</div>
         <div class="corpo">
           <div class="nome"><i>💃</i><a class="vai" href="https://www.instagram.com/reel/DfhvrCuMoVa/" target="_blank" rel="noopener nofollow">PUMP vol.2: 1vs1 mixstyle battle</a></div>
-          <div class="dove"><a href="/2026/11/14-sabato/">sabato 14 novembre 2026</a> · <a href="/locale/daste-bergamo/">Daste, Bergamo</a> <span class="zona">Centro</span> <span class="verso">fonte ↗</span></div>
+          <div class="dove"><a href="/2026/11/14-sabato/">sabato 14 novembre 2026</a> · <a href="/locale/daste-bergamo/">Daste, Bergamo</a> <span class="zona" data-z="Centro">Centro</span> <span class="verso">fonte ↗</span></div>
           <div class="kw"><span>battle</span><span>street dance</span></div>
         </div>
         <div class="prezzo nd">n.d.</div>
@@ -500,7 +512,7 @@
         <div class="ora">22:00</div>
         <div class="corpo">
           <div class="nome"><i>💃</i><a class="vai" href="https://www.instagram.com/p/Dfj1IERAD8D/" target="_blank" rel="noopener nofollow">Ritmo Latino Colours Night</a></div>
-          <div class="dove"><a href="/2026/11/14-sabato/">sabato 14 novembre 2026</a> · <a href="/locale/amadeus-dancing-urgnano/">Amadeus Dancing, Urgnano</a> <span class="zona">Bassa</span> <span class="verso">fonte ↗</span></div>
+          <div class="dove"><a href="/2026/11/14-sabato/">sabato 14 novembre 2026</a> · <a href="/locale/amadeus-dancing-urgnano/">Amadeus Dancing, Urgnano</a> <span class="zona" data-z="Bassa">Bassa</span> <span class="verso">fonte ↗</span></div>
           <div class="kw"><span>latino</span></div>
         </div>
         <div class="prezzo pay">13€</div>
@@ -508,7 +520,7 @@
         <div class="ora">21:00</div>
         <div class="corpo">
           <div class="nome"><i>💃</i><a class="vai" href="https://www.instagram.com/p/DfhHfodABL4/" target="_blank" rel="noopener nofollow">Marianna Lanteri e orchestra</a></div>
-          <div class="dove"><a href="/2026/11/13-venerdi/">venerdì 13 novembre 2026</a> · <a href="/locale/amadeus-dancing-urgnano/">Amadeus Dancing, Urgnano</a> <span class="zona">Bassa</span> <span class="verso">fonte ↗</span></div>
+          <div class="dove"><a href="/2026/11/13-venerdi/">venerdì 13 novembre 2026</a> · <a href="/locale/amadeus-dancing-urgnano/">Amadeus Dancing, Urgnano</a> <span class="zona" data-z="Bassa">Bassa</span> <span class="verso">fonte ↗</span></div>
           <div class="kw"><span>liscio</span></div>
         </div>
         <div class="prezzo pay">12€</div>
@@ -516,7 +528,7 @@
         <div class="ora">21:00</div>
         <div class="corpo">
           <div class="nome"><i>💃</i><a class="vai" href="https://www.instagram.com/p/Dfh047St0ey/" target="_blank" rel="noopener nofollow">L'Oasi in swing</a></div>
-          <div class="dove"><a href="/2026/11/13-venerdi/">venerdì 13 novembre 2026</a> · L'Oasi, Terno d'Isola <span class="zona">Isola</span> <span class="verso">fonte ↗</span></div>
+          <div class="dove"><a href="/2026/11/13-venerdi/">venerdì 13 novembre 2026</a> · L'Oasi, Terno d'Isola <span class="zona" data-z="Isola">Isola</span> <span class="verso">fonte ↗</span></div>
           <div class="kw"><span>swing</span></div>
         </div>
         <div class="prezzo nd">n.d.</div>
@@ -524,7 +536,7 @@
         <div class="ora">20:00</div>
         <div class="corpo">
           <div class="nome"><i>💃</i><a class="vai" href="https://www.ecodibergamo.it/eventi/eppen/dettaglio/spettacoli/bergamo/the-hazzard-country-dance_307509/" target="_blank" rel="noopener nofollow">The Hazzard Country Dance</a></div>
-          <div class="dove"><a href="/2026/11/13-venerdi/">venerdì 13 novembre 2026</a> · <a href="/locale/nxt-station-bergamo/">NXT Station, Bergamo</a> <span class="zona">Centro</span> <span class="verso">fonte ↗</span></div>
+          <div class="dove"><a href="/2026/11/13-venerdi/">venerdì 13 novembre 2026</a> · <a href="/locale/nxt-station-bergamo/">NXT Station, Bergamo</a> <span class="zona" data-z="Centro">Centro</span> <span class="verso">fonte ↗</span></div>
           <div class="kw"><span>country</span><span>balli in linea</span></div>
         </div>
         <div class="prezzo">gratis</div>
@@ -532,7 +544,7 @@
         <div class="ora">15:00</div>
         <div class="corpo">
           <div class="nome"><i>💃</i><a class="vai" href="https://www.eventi.bergamo.it/evento/%f0%9f%95%ba-liscio-con-orchestra-devis-ballerini-amadeus-urgnano-5/" target="_blank" rel="noopener nofollow">Liscio con Orchestra Devis Ballerini</a></div>
-          <div class="dove"><a href="/2026/11/08-domenica/">domenica 8 novembre 2026</a> · <a href="/locale/amadeus-dancing-urgnano/">Amadeus Dancing, Urgnano</a> <span class="zona">Bassa</span> <span class="verso">fonte ↗</span></div>
+          <div class="dove"><a href="/2026/11/08-domenica/">domenica 8 novembre 2026</a> · <a href="/locale/amadeus-dancing-urgnano/">Amadeus Dancing, Urgnano</a> <span class="zona" data-z="Bassa">Bassa</span> <span class="verso">fonte ↗</span></div>
           <div class="kw"><span>liscio</span></div>
         </div>
         <div class="prezzo nd">n.d.</div>
@@ -540,7 +552,7 @@
         <div class="ora">22:30</div>
         <div class="corpo">
           <div class="nome"><i>💃</i><a class="vai" href="https://www.instagram.com/p/DfSk0fNG9XM/" target="_blank" rel="noopener nofollow">Cena, musica e ballo alla Cascina</a></div>
-          <div class="dove"><a href="/2026/11/07-sabato/">sabato 7 novembre 2026</a> · <a href="/locale/cascina-del-sole-carobbio-degli-angeli/">Cascina del Sole, Carobbio degli Angeli</a> <span class="zona">Bassa</span> <span class="verso">fonte ↗</span></div>
+          <div class="dove"><a href="/2026/11/07-sabato/">sabato 7 novembre 2026</a> · <a href="/locale/cascina-del-sole-carobbio-degli-angeli/">Cascina del Sole, Carobbio degli Angeli</a> <span class="zona" data-z="Bassa">Bassa</span> <span class="verso">fonte ↗</span></div>
           <div class="kw"><span>menù fisso o grigliata</span></div>
         </div>
         <div class="prezzo">gratis</div>
@@ -548,7 +560,7 @@
         <div class="ora">22:00</div>
         <div class="corpo">
           <div class="nome"><i>💃</i><a class="vai" href="https://www.instagram.com/p/DfR3VqTgPv8/" target="_blank" rel="noopener nofollow">Ritmo Latino: Blue Jeans Night</a></div>
-          <div class="dove"><a href="/2026/11/07-sabato/">sabato 7 novembre 2026</a> · <a href="/locale/amadeus-dancing-urgnano/">Amadeus Dancing, Urgnano</a> <span class="zona">Bassa</span> <span class="verso">fonte ↗</span></div>
+          <div class="dove"><a href="/2026/11/07-sabato/">sabato 7 novembre 2026</a> · <a href="/locale/amadeus-dancing-urgnano/">Amadeus Dancing, Urgnano</a> <span class="zona" data-z="Bassa">Bassa</span> <span class="verso">fonte ↗</span></div>
           <div class="kw"><span>latino</span><span>ospite osvany sanchez</span></div>
         </div>
         <div class="prezzo pay">13€</div>
@@ -556,7 +568,7 @@
         <div class="ora">21:00</div>
         <div class="corpo">
           <div class="nome"><i>💃</i><a class="vai" href="https://www.instagram.com/p/DfPIKaJgmkG/" target="_blank" rel="noopener nofollow">Orchestra Rodigini</a></div>
-          <div class="dove"><a href="/2026/11/06-venerdi/">venerdì 6 novembre 2026</a> · <a href="/locale/amadeus-dancing-urgnano/">Amadeus Dancing, Urgnano</a> <span class="zona">Bassa</span> <span class="verso">fonte ↗</span></div>
+          <div class="dove"><a href="/2026/11/06-venerdi/">venerdì 6 novembre 2026</a> · <a href="/locale/amadeus-dancing-urgnano/">Amadeus Dancing, Urgnano</a> <span class="zona" data-z="Bassa">Bassa</span> <span class="verso">fonte ↗</span></div>
           <div class="kw"><span>liscio</span></div>
         </div>
         <div class="prezzo pay">da 10€</div>
@@ -564,7 +576,7 @@
         <div class="ora">—</div>
         <div class="corpo">
           <div class="nome"><i>💃</i><a class="vai" href="https://www.instagram.com/p/DfIFWjCtwvE/" target="_blank" rel="noopener nofollow">Queen Latin Night</a></div>
-          <div class="dove"><a href="/2026/11/04-mercoledi/">mercoledì 4 novembre 2026</a> · <a href="/locale/queen-club-seriate/">Queen, Seriate</a> <span class="zona">Centro</span> <span class="verso">fonte ↗</span></div>
+          <div class="dove"><a href="/2026/11/04-mercoledi/">mercoledì 4 novembre 2026</a> · <a href="/locale/queen-club-seriate/">Queen, Seriate</a> <span class="zona" data-z="Centro">Centro</span> <span class="verso">fonte ↗</span></div>
           <div class="kw"><span>latino</span><span>stage di bachata</span></div>
         </div>
         <div class="prezzo nd">n.d.</div>
@@ -572,7 +584,7 @@
         <div class="ora">21:30</div>
         <div class="corpo">
           <div class="nome"><i>💃</i><a class="vai" href="https://www.instagram.com/p/De-QNFtlGWL/" target="_blank" rel="noopener nofollow">Bachata e latino 360</a></div>
-          <div class="dove"><a href="/2026/11/01-domenica/">domenica 1 novembre 2026</a> · <a href="/locale/decibel-club-chignolo-d-isola/">Decibel Club, Chignolo d'Isola</a> <span class="zona">Isola</span> <span class="verso">fonte ↗</span></div>
+          <div class="dove"><a href="/2026/11/01-domenica/">domenica 1 novembre 2026</a> · <a href="/locale/decibel-club-chignolo-d-isola/">Decibel Club, Chignolo d'Isola</a> <span class="zona" data-z="Isola">Isola</span> <span class="verso">fonte ↗</span></div>
           <div class="kw"><span>bachata</span><span>latino</span></div>
         </div>
         <div class="prezzo pay">10€</div>
@@ -580,7 +592,7 @@
         <div class="ora">15:00</div>
         <div class="corpo">
           <div class="nome"><i>💃</i><a class="vai" href="https://nxtbergamo.it/alll-that-swing/" target="_blank" rel="noopener nofollow">All that Swing</a></div>
-          <div class="dove"><a href="/2026/11/01-domenica/">domenica 1 novembre 2026</a> · <a href="/locale/nxt-station-bergamo/">NXT Station, Bergamo</a> <span class="zona">Centro</span> <span class="verso">fonte ↗</span></div>
+          <div class="dove"><a href="/2026/11/01-domenica/">domenica 1 novembre 2026</a> · <a href="/locale/nxt-station-bergamo/">NXT Station, Bergamo</a> <span class="zona" data-z="Centro">Centro</span> <span class="verso">fonte ↗</span></div>
           <div class="kw"><span>swing</span></div>
         </div>
         <div class="prezzo">gratis</div>
@@ -588,7 +600,7 @@
         <div class="ora">15:00</div>
         <div class="corpo">
           <div class="nome"><i>💃</i><a class="vai" href="https://www.eventi.bergamo.it/evento/%f0%9f%95%ba-liscio-con-orchestra-raf-e-jade-amadeus-urgnano/" target="_blank" rel="noopener nofollow">Orchestra Raf e Jade</a></div>
-          <div class="dove"><a href="/2026/11/01-domenica/">domenica 1 novembre 2026</a> · <a href="/locale/amadeus-dancing-urgnano/">Amadeus Dancing, Urgnano</a> <span class="zona">Bassa</span> <span class="verso">fonte ↗</span></div>
+          <div class="dove"><a href="/2026/11/01-domenica/">domenica 1 novembre 2026</a> · <a href="/locale/amadeus-dancing-urgnano/">Amadeus Dancing, Urgnano</a> <span class="zona" data-z="Bassa">Bassa</span> <span class="verso">fonte ↗</span></div>
           <div class="kw"><span>liscio</span></div>
         </div>
         <div class="prezzo nd">n.d.</div>
@@ -596,7 +608,7 @@
         <div class="ora">22:00</div>
         <div class="corpo">
           <div class="nome"><i>💃</i><a class="vai" href="https://www.instagram.com/p/De-Q2RKFFXH/" target="_blank" rel="noopener nofollow">Latin night e liscio</a></div>
-          <div class="dove"><a href="/2026/10/31-sabato/">sabato 31 ottobre 2026</a> · <a href="/locale/decibel-club-chignolo-d-isola/">Decibel Club, Chignolo d'Isola</a> <span class="zona">Isola</span> <span class="verso">fonte ↗</span></div>
+          <div class="dove"><a href="/2026/10/31-sabato/">sabato 31 ottobre 2026</a> · <a href="/locale/decibel-club-chignolo-d-isola/">Decibel Club, Chignolo d'Isola</a> <span class="zona" data-z="Isola">Isola</span> <span class="verso">fonte ↗</span></div>
           <div class="kw"><span>latino</span><span>liscio</span></div>
         </div>
         <div class="prezzo pay">13€</div>
@@ -604,7 +616,7 @@
         <div class="ora">22:00</div>
         <div class="corpo">
           <div class="nome"><i>💃</i><a class="vai" href="https://www.instagram.com/p/De_3DJOgDCw/" target="_blank" rel="noopener nofollow">Halloween Night: ritmo latino</a></div>
-          <div class="dove"><a href="/2026/10/31-sabato/">sabato 31 ottobre 2026</a> · <a href="/locale/amadeus-dancing-urgnano/">Amadeus Dancing, Urgnano</a> <span class="zona">Bassa</span> <span class="verso">fonte ↗</span></div>
+          <div class="dove"><a href="/2026/10/31-sabato/">sabato 31 ottobre 2026</a> · <a href="/locale/amadeus-dancing-urgnano/">Amadeus Dancing, Urgnano</a> <span class="zona" data-z="Bassa">Bassa</span> <span class="verso">fonte ↗</span></div>
           <div class="kw"><span>latino</span><span>in maschera</span></div>
         </div>
         <div class="prezzo nd">n.d.</div>
@@ -612,7 +624,7 @@
         <div class="ora">22:00</div>
         <div class="corpo">
           <div class="nome"><i>💃</i><a class="vai" href="https://www.instagram.com/p/De-RfHoFEto/" target="_blank" rel="noopener nofollow">Latin Night</a></div>
-          <div class="dove"><a href="/2026/10/30-venerdi/">venerdì 30 ottobre 2026</a> · <a href="/locale/decibel-club-chignolo-d-isola/">Decibel Club, Chignolo d'Isola</a> <span class="zona">Isola</span> <span class="verso">fonte ↗</span></div>
+          <div class="dove"><a href="/2026/10/30-venerdi/">venerdì 30 ottobre 2026</a> · <a href="/locale/decibel-club-chignolo-d-isola/">Decibel Club, Chignolo d'Isola</a> <span class="zona" data-z="Isola">Isola</span> <span class="verso">fonte ↗</span></div>
           <div class="kw"><span>latino</span></div>
         </div>
         <div class="prezzo pay">13€</div>
@@ -620,7 +632,7 @@
         <div class="ora">21:00</div>
         <div class="corpo">
           <div class="nome"><i>💃</i><a class="vai" href="https://www.instagram.com/p/De9VDIaAqfA/" target="_blank" rel="noopener nofollow">Orchestra Gianmarco Bagutti</a></div>
-          <div class="dove"><a href="/2026/10/30-venerdi/">venerdì 30 ottobre 2026</a> · <a href="/locale/amadeus-dancing-urgnano/">Amadeus Dancing, Urgnano</a> <span class="zona">Bassa</span> <span class="verso">fonte ↗</span></div>
+          <div class="dove"><a href="/2026/10/30-venerdi/">venerdì 30 ottobre 2026</a> · <a href="/locale/amadeus-dancing-urgnano/">Amadeus Dancing, Urgnano</a> <span class="zona" data-z="Bassa">Bassa</span> <span class="verso">fonte ↗</span></div>
           <div class="kw"><span>liscio</span></div>
         </div>
         <div class="prezzo nd">n.d.</div>
@@ -628,7 +640,7 @@
         <div class="ora">20:00</div>
         <div class="corpo">
           <div class="nome"><i>💃</i><a class="vai" href="https://www.ecodibergamo.it/eventi/eppen/dettaglio/musica/bergamo/tango_306759/" target="_blank" rel="noopener nofollow">Tango</a></div>
-          <div class="dove"><a href="/2026/10/28-mercoledi/">mercoledì 28 ottobre 2026</a> · <a href="/locale/nxt-station-bergamo/">NXT Station, Bergamo</a> <span class="zona">Centro</span> <span class="verso">fonte ↗</span></div>
+          <div class="dove"><a href="/2026/10/28-mercoledi/">mercoledì 28 ottobre 2026</a> · <a href="/locale/nxt-station-bergamo/">NXT Station, Bergamo</a> <span class="zona" data-z="Centro">Centro</span> <span class="verso">fonte ↗</span></div>
           <div class="kw"><span>tango</span></div>
         </div>
         <div class="prezzo">gratis</div>
@@ -636,7 +648,7 @@
         <div class="ora">10:00</div>
         <div class="corpo">
           <div class="nome"><i>💃</i><a class="vai" href="https://www.ecodibergamo.it/eventi/eppen/dettaglio/spettacoli/bergamo/dance-well-bergamo_306266/" target="_blank" rel="noopener nofollow">Dance Well</a></div>
-          <div class="dove"><a href="/2026/10/28-mercoledi/">mercoledì 28 ottobre 2026</a> · <a href="/locale/accademia-carrara-bergamo/">Accademia Carrara, Bergamo</a> <span class="zona">Centro</span> <span class="verso">fonte ↗</span></div>
+          <div class="dove"><a href="/2026/10/28-mercoledi/">mercoledì 28 ottobre 2026</a> · <a href="/locale/accademia-carrara-bergamo/">Accademia Carrara, Bergamo</a> <span class="zona" data-z="Centro">Centro</span> <span class="verso">fonte ↗</span></div>
           <div class="kw"><span>parkinson</span><span>su prenotazione</span></div>
         </div>
         <div class="prezzo">gratis</div>
@@ -644,7 +656,7 @@
         <div class="ora">21:30</div>
         <div class="corpo">
           <div class="nome"><i>💃</i><a class="vai" href="https://www.eventi.bergamo.it/evento/%f0%9f%95%ba-latinoamericano-con-dj-gino-dieci-10-grassobbio-25/" target="_blank" rel="noopener nofollow">Latino con Dj Gino</a></div>
-          <div class="dove"><a href="/2026/10/25-domenica/">domenica 25 ottobre 2026</a> · Dieci 10, Grassobbio <span class="zona">Centro</span> <span class="verso">fonte ↗</span></div>
+          <div class="dove"><a href="/2026/10/25-domenica/">domenica 25 ottobre 2026</a> · Dieci 10, Grassobbio <span class="zona" data-z="Centro">Centro</span> <span class="verso">fonte ↗</span></div>
           <div class="kw"><span>latino</span></div>
         </div>
         <div class="prezzo nd">n.d.</div>
@@ -652,7 +664,7 @@
         <div class="ora">19:30</div>
         <div class="corpo">
           <div class="nome"><i>💃</i><a class="vai" href="https://www.instagram.com/p/Dew1ymigUQl/" target="_blank" rel="noopener nofollow">Karaoke e Latin Night</a></div>
-          <div class="dove"><a href="/2026/10/25-domenica/">domenica 25 ottobre 2026</a> · <a href="/locale/cascina-del-sole-carobbio-degli-angeli/">Cascina del Sole, Carobbio degli Angeli</a> <span class="zona">Bassa</span> <span class="verso">fonte ↗</span></div>
+          <div class="dove"><a href="/2026/10/25-domenica/">domenica 25 ottobre 2026</a> · <a href="/locale/cascina-del-sole-carobbio-degli-angeli/">Cascina del Sole, Carobbio degli Angeli</a> <span class="zona" data-z="Bassa">Bassa</span> <span class="verso">fonte ↗</span></div>
           <div class="kw"><span>karaoke</span><span>latino</span><span>apericena</span></div>
         </div>
         <div class="prezzo nd">n.d.</div>
@@ -660,7 +672,7 @@
         <div class="ora">18:00</div>
         <div class="corpo">
           <div class="nome"><i>💃</i><a class="vai" href="https://www.eventi.bergamo.it/evento/%f0%9f%95%ba-latinoamericano-con-dj-rafelin-khale-curno-2/" target="_blank" rel="noopener nofollow">Latino con Dj Rafelin</a></div>
-          <div class="dove"><a href="/2026/10/25-domenica/">domenica 25 ottobre 2026</a> · Khalè, Curno <span class="zona">Centro</span> <span class="verso">fonte ↗</span></div>
+          <div class="dove"><a href="/2026/10/25-domenica/">domenica 25 ottobre 2026</a> · Khalè, Curno <span class="zona" data-z="Centro">Centro</span> <span class="verso">fonte ↗</span></div>
           <div class="kw"><span>latino</span></div>
         </div>
         <div class="prezzo nd">n.d.</div>
@@ -668,7 +680,7 @@
         <div class="ora">15:00</div>
         <div class="corpo">
           <div class="nome"><i>💃</i><a class="vai" href="https://www.eventi.bergamo.it/evento/%f0%9f%95%ba-liscio-con-orchestra-jennifer-group-discoteca-decibel-chignolo-disola-4/" target="_blank" rel="noopener nofollow">Orchestra Jennifer Group</a></div>
-          <div class="dove"><a href="/2026/10/25-domenica/">domenica 25 ottobre 2026</a> · <a href="/locale/decibel-club-chignolo-d-isola/">Decibel Club, Chignolo d'Isola</a> <span class="zona">Isola</span> <span class="verso">fonte ↗</span></div>
+          <div class="dove"><a href="/2026/10/25-domenica/">domenica 25 ottobre 2026</a> · <a href="/locale/decibel-club-chignolo-d-isola/">Decibel Club, Chignolo d'Isola</a> <span class="zona" data-z="Isola">Isola</span> <span class="verso">fonte ↗</span></div>
           <div class="kw"><span>liscio</span><span>pomeriggio</span></div>
         </div>
         <div class="prezzo nd">n.d.</div>
@@ -676,7 +688,7 @@
         <div class="ora">15:00</div>
         <div class="corpo">
           <div class="nome"><i>💃</i><a class="vai" href="https://www.eventi.bergamo.it/evento/%f0%9f%95%ba-liscio-con-orchestra-sabrina-borghetti-amadeus-urgnano-5/" target="_blank" rel="noopener nofollow">Orchestra Sabrina Borghetti</a></div>
-          <div class="dove"><a href="/2026/10/25-domenica/">domenica 25 ottobre 2026</a> · <a href="/locale/amadeus-dancing-urgnano/">Amadeus Dancing, Urgnano</a> <span class="zona">Bassa</span> <span class="verso">fonte ↗</span></div>
+          <div class="dove"><a href="/2026/10/25-domenica/">domenica 25 ottobre 2026</a> · <a href="/locale/amadeus-dancing-urgnano/">Amadeus Dancing, Urgnano</a> <span class="zona" data-z="Bassa">Bassa</span> <span class="verso">fonte ↗</span></div>
           <div class="kw"><span>liscio</span></div>
         </div>
         <div class="prezzo nd">n.d.</div>
@@ -684,14 +696,14 @@
         <div class="ora">22:30</div>
         <div class="corpo">
           <div class="nome"><i>💃</i><a class="vai" href="https://www.instagram.com/p/DeyafzBAXMR/" target="_blank" rel="noopener nofollow">Sabato alla Cascina con Alex Pinna</a></div>
-          <div class="dove"><a href="/2026/10/24-sabato/">sabato 24 ottobre 2026</a> · <a href="/locale/cascina-del-sole-carobbio-degli-angeli/">Cascina del Sole, Carobbio degli Angeli</a> <span class="zona">Bassa</span> <span class="verso">fonte ↗</span></div>
+          <div class="dove"><a href="/2026/10/24-sabato/">sabato 24 ottobre 2026</a> · <a href="/locale/cascina-del-sole-carobbio-degli-angeli/">Cascina del Sole, Carobbio degli Angeli</a> <span class="zona" data-z="Bassa">Bassa</span> <span class="verso">fonte ↗</span></div>
         </div>
         <div class="prezzo nd">n.d.</div>
       </li><li data-cat="danza">
         <div class="ora">22:00</div>
         <div class="corpo">
           <div class="nome"><i>💃</i><a class="vai" href="https://www.eventi.bergamo.it/evento/%f0%9f%95%ba-liscio-con-orchestra-mary-maffeis-discoteca-decibel-chignolo-disola-4/" target="_blank" rel="noopener nofollow">Orchestra Mary Maffeis</a></div>
-          <div class="dove"><a href="/2026/10/24-sabato/">sabato 24 ottobre 2026</a> · <a href="/locale/decibel-club-chignolo-d-isola/">Decibel Club, Chignolo d'Isola</a> <span class="zona">Isola</span> <span class="verso">fonte ↗</span></div>
+          <div class="dove"><a href="/2026/10/24-sabato/">sabato 24 ottobre 2026</a> · <a href="/locale/decibel-club-chignolo-d-isola/">Decibel Club, Chignolo d'Isola</a> <span class="zona" data-z="Isola">Isola</span> <span class="verso">fonte ↗</span></div>
           <div class="kw"><span>liscio</span></div>
         </div>
         <div class="prezzo nd">n.d.</div>
@@ -699,7 +711,7 @@
         <div class="ora">22:00</div>
         <div class="corpo">
           <div class="nome"><i>💃</i><a class="vai" href="https://www.eventi.bergamo.it/evento/%f0%9f%95%ba-latinoamericano-con-dj-silva-amadeus-urgnano-47/" target="_blank" rel="noopener nofollow">Latino con Dj Silva</a></div>
-          <div class="dove"><a href="/2026/10/24-sabato/">sabato 24 ottobre 2026</a> · <a href="/locale/amadeus-dancing-urgnano/">Amadeus Dancing, Urgnano</a> <span class="zona">Bassa</span> <span class="verso">fonte ↗</span></div>
+          <div class="dove"><a href="/2026/10/24-sabato/">sabato 24 ottobre 2026</a> · <a href="/locale/amadeus-dancing-urgnano/">Amadeus Dancing, Urgnano</a> <span class="zona" data-z="Bassa">Bassa</span> <span class="verso">fonte ↗</span></div>
           <div class="kw"><span>latino</span></div>
         </div>
         <div class="prezzo nd">n.d.</div>
@@ -707,7 +719,7 @@
         <div class="ora">19:00</div>
         <div class="corpo">
           <div class="nome"><i>💃</i><a class="vai" href="https://www.ecodibergamo.it/eventi/eppen/dettaglio/musica/casnigo/pretty-party-country-edition_306057/" target="_blank" rel="noopener nofollow">Pritty Party, Country Edition</a></div>
-          <div class="dove"><a href="/2026/10/24-sabato/">sabato 24 ottobre 2026</a> · Circolo Fratellanza, Casnigo <span class="zona">Valli</span> <span class="verso">fonte ↗</span></div>
+          <div class="dove"><a href="/2026/10/24-sabato/">sabato 24 ottobre 2026</a> · Circolo Fratellanza, Casnigo <span class="zona" data-z="Valli">Valli</span> <span class="verso">fonte ↗</span></div>
           <div class="kw"><span>country</span></div>
         </div>
         <div class="prezzo nd">n.d.</div>
@@ -715,14 +727,14 @@
         <div class="ora">22:30</div>
         <div class="corpo">
           <div class="nome"><i>💃</i><a class="vai" href="https://www.instagram.com/p/DeyXhJzlS4a/" target="_blank" rel="noopener nofollow">Tiziano Amoroso alla Cascina</a></div>
-          <div class="dove"><a href="/2026/10/23-venerdi/">venerdì 23 ottobre 2026</a> · <a href="/locale/cascina-del-sole-carobbio-degli-angeli/">Cascina del Sole, Carobbio degli Angeli</a> <span class="zona">Bassa</span> <span class="verso">fonte ↗</span></div>
+          <div class="dove"><a href="/2026/10/23-venerdi/">venerdì 23 ottobre 2026</a> · <a href="/locale/cascina-del-sole-carobbio-degli-angeli/">Cascina del Sole, Carobbio degli Angeli</a> <span class="zona" data-z="Bassa">Bassa</span> <span class="verso">fonte ↗</span></div>
         </div>
         <div class="prezzo nd">n.d.</div>
       </li><li data-cat="danza">
         <div class="ora">22:00</div>
         <div class="corpo">
           <div class="nome"><i>💃</i><a class="vai" href="https://www.eventi.bergamo.it/evento/%f0%9f%95%ba-liscio-con-orchestra-federica-cocco-amadeus-urgnano-5/" target="_blank" rel="noopener nofollow">Orchestra Federica Cocco</a></div>
-          <div class="dove"><a href="/2026/10/23-venerdi/">venerdì 23 ottobre 2026</a> · <a href="/locale/amadeus-dancing-urgnano/">Amadeus Dancing, Urgnano</a> <span class="zona">Bassa</span> <span class="verso">fonte ↗</span></div>
+          <div class="dove"><a href="/2026/10/23-venerdi/">venerdì 23 ottobre 2026</a> · <a href="/locale/amadeus-dancing-urgnano/">Amadeus Dancing, Urgnano</a> <span class="zona" data-z="Bassa">Bassa</span> <span class="verso">fonte ↗</span></div>
           <div class="kw"><span>liscio</span></div>
         </div>
         <div class="prezzo nd">n.d.</div>
@@ -730,7 +742,7 @@
         <div class="ora">20:00</div>
         <div class="corpo">
           <div class="nome"><i>💃</i><a class="vai" href="https://nxtbergamo.it/eventi/" target="_blank" rel="noopener nofollow">Country dance</a></div>
-          <div class="dove"><a href="/2026/10/22-giovedi/">giovedì 22 ottobre 2026</a> · <a href="/locale/nxt-station-bergamo/">NXT Station, Bergamo</a> <span class="zona">Centro</span> <span class="verso">fonte ↗</span></div>
+          <div class="dove"><a href="/2026/10/22-giovedi/">giovedì 22 ottobre 2026</a> · <a href="/locale/nxt-station-bergamo/">NXT Station, Bergamo</a> <span class="zona" data-z="Centro">Centro</span> <span class="verso">fonte ↗</span></div>
           <div class="kw"><span>country</span></div>
         </div>
         <div class="prezzo">gratis</div>
@@ -738,7 +750,7 @@
         <div class="ora">20:00</div>
         <div class="corpo">
           <div class="nome"><i>💃</i><a class="vai" href="https://nxtbergamo.it/eventi/" target="_blank" rel="noopener nofollow">Tango</a></div>
-          <div class="dove"><a href="/2026/10/21-mercoledi/">mercoledì 21 ottobre 2026</a> · <a href="/locale/nxt-station-bergamo/">NXT Station, Bergamo</a> <span class="zona">Centro</span> <span class="verso">fonte ↗</span></div>
+          <div class="dove"><a href="/2026/10/21-mercoledi/">mercoledì 21 ottobre 2026</a> · <a href="/locale/nxt-station-bergamo/">NXT Station, Bergamo</a> <span class="zona" data-z="Centro">Centro</span> <span class="verso">fonte ↗</span></div>
           <div class="kw"><span>milonga</span></div>
         </div>
         <div class="prezzo">gratis</div>
@@ -746,7 +758,7 @@
         <div class="ora">10:00</div>
         <div class="corpo">
           <div class="nome"><i>💃</i><a class="vai" href="https://www.ecodibergamo.it/eventi/eppen/dettaglio/spettacoli/bergamo/dance-well-bergamo_306265/" target="_blank" rel="noopener nofollow">Dance Well</a></div>
-          <div class="dove"><a href="/2026/10/21-mercoledi/">mercoledì 21 ottobre 2026</a> · <a href="/locale/accademia-carrara-bergamo/">Accademia Carrara, Bergamo</a> <span class="zona">Centro</span> <span class="verso">fonte ↗</span></div>
+          <div class="dove"><a href="/2026/10/21-mercoledi/">mercoledì 21 ottobre 2026</a> · <a href="/locale/accademia-carrara-bergamo/">Accademia Carrara, Bergamo</a> <span class="zona" data-z="Centro">Centro</span> <span class="verso">fonte ↗</span></div>
           <div class="kw"><span>parkinson</span></div>
         </div>
         <div class="prezzo">gratis</div>
@@ -754,7 +766,7 @@
         <div class="ora">21:30</div>
         <div class="corpo">
           <div class="nome"><i>💃</i><a class="vai" href="https://www.instagram.com/p/DeaKo7ijSEx/" target="_blank" rel="noopener nofollow">Doppia serata latina</a></div>
-          <div class="dove"><a href="/2026/10/18-domenica/">domenica 18 ottobre 2026</a> · <a href="/locale/decibel-club-chignolo-d-isola/">Decibel Club, Chignolo d'Isola</a> <span class="zona">Isola</span> <span class="verso">fonte ↗</span></div>
+          <div class="dove"><a href="/2026/10/18-domenica/">domenica 18 ottobre 2026</a> · <a href="/locale/decibel-club-chignolo-d-isola/">Decibel Club, Chignolo d'Isola</a> <span class="zona" data-z="Isola">Isola</span> <span class="verso">fonte ↗</span></div>
           <div class="kw"><span>bachata</span><span>latino</span></div>
         </div>
         <div class="prezzo pay">10€</div>
@@ -762,7 +774,7 @@
         <div class="ora">21:30</div>
         <div class="corpo">
           <div class="nome"><i>💃</i><a class="vai" href="https://www.eventi.bergamo.it/evento/%f0%9f%95%ba-latinoamericano-con-dj-gino-dieci-10-grassobbio-app-bergamo-it-dieci10grassobbio/" target="_blank" rel="noopener nofollow">Latino con dj Gino</a></div>
-          <div class="dove"><a href="/2026/10/18-domenica/">domenica 18 ottobre 2026</a> · Dieci 10, Grassobbio <span class="zona">Centro</span> <span class="verso">fonte ↗</span></div>
+          <div class="dove"><a href="/2026/10/18-domenica/">domenica 18 ottobre 2026</a> · Dieci 10, Grassobbio <span class="zona" data-z="Centro">Centro</span> <span class="verso">fonte ↗</span></div>
           <div class="kw"><span>latino</span></div>
         </div>
         <div class="prezzo nd">n.d.</div>
@@ -770,7 +782,7 @@
         <div class="ora">21:30</div>
         <div class="corpo">
           <div class="nome"><i>💃</i><a class="vai" href="https://www.eventi.bergamo.it/evento/%f0%9f%95%ba-latinoamericano-con-steve-dp-oasi-terno-disola-2/" target="_blank" rel="noopener nofollow">Latino con Steve Dp</a></div>
-          <div class="dove"><a href="/2026/10/18-domenica/">domenica 18 ottobre 2026</a> · Oasi, Terno d'Isola <span class="zona">Isola</span> <span class="verso">fonte ↗</span></div>
+          <div class="dove"><a href="/2026/10/18-domenica/">domenica 18 ottobre 2026</a> · Oasi, Terno d'Isola <span class="zona" data-z="Isola">Isola</span> <span class="verso">fonte ↗</span></div>
           <div class="kw"><span>latino</span></div>
         </div>
         <div class="prezzo nd">n.d.</div>
@@ -778,7 +790,7 @@
         <div class="ora">19:30</div>
         <div class="corpo">
           <div class="nome"><i>💃</i><a class="vai" href="https://www.instagram.com/p/DeckTw2xL3i/" target="_blank" rel="noopener nofollow">Latin Domingo Party</a></div>
-          <div class="dove"><a href="/2026/10/18-domenica/">domenica 18 ottobre 2026</a> · <a href="/locale/cascina-del-sole-carobbio-degli-angeli/">Cascina del Sole, Carobbio degli Angeli</a> <span class="zona">Bassa</span> <span class="verso">fonte ↗</span></div>
+          <div class="dove"><a href="/2026/10/18-domenica/">domenica 18 ottobre 2026</a> · <a href="/locale/cascina-del-sole-carobbio-degli-angeli/">Cascina del Sole, Carobbio degli Angeli</a> <span class="zona" data-z="Bassa">Bassa</span> <span class="verso">fonte ↗</span></div>
           <div class="kw"><span>salsa</span><span>stage gratuito</span><span>apericena</span></div>
         </div>
         <div class="prezzo nd">n.d.</div>
@@ -786,7 +798,7 @@
         <div class="ora">16:15</div>
         <div class="corpo">
           <div class="nome"><i>💃</i><a class="vai" href="https://www.eventi.bergamo.it/evento/%f0%9f%95%ba-kizomba-con-dj-michele-dieci-10-grassobbio/" target="_blank" rel="noopener nofollow">Kizomba con dj Michele</a></div>
-          <div class="dove"><a href="/2026/10/18-domenica/">domenica 18 ottobre 2026</a> · Dieci 10, Grassobbio <span class="zona">Centro</span> <span class="verso">fonte ↗</span></div>
+          <div class="dove"><a href="/2026/10/18-domenica/">domenica 18 ottobre 2026</a> · Dieci 10, Grassobbio <span class="zona" data-z="Centro">Centro</span> <span class="verso">fonte ↗</span></div>
           <div class="kw"><span>kizomba</span></div>
         </div>
         <div class="prezzo nd">n.d.</div>
@@ -794,7 +806,7 @@
         <div class="ora">15:00</div>
         <div class="corpo">
           <div class="nome"><i>💃</i><a class="vai" href="https://www.eventi.bergamo.it/evento/%f0%9f%95%ba-liscio-con-orchestra-angelo-caravaggio-discoteca-decibel-chignolo-disola-5/" target="_blank" rel="noopener nofollow">Liscio con Orchestra Angelo Caravaggio</a></div>
-          <div class="dove"><a href="/2026/10/18-domenica/">domenica 18 ottobre 2026</a> · <a href="/locale/decibel-club-chignolo-d-isola/">Decibel Club, Chignolo d'Isola</a> <span class="zona">Isola</span> <span class="verso">fonte ↗</span></div>
+          <div class="dove"><a href="/2026/10/18-domenica/">domenica 18 ottobre 2026</a> · <a href="/locale/decibel-club-chignolo-d-isola/">Decibel Club, Chignolo d'Isola</a> <span class="zona" data-z="Isola">Isola</span> <span class="verso">fonte ↗</span></div>
           <div class="kw"><span>liscio</span><span>pomeriggio</span></div>
         </div>
         <div class="prezzo nd">n.d.</div>
@@ -802,7 +814,7 @@
         <div class="ora">22:00</div>
         <div class="corpo">
           <div class="nome"><i>💃</i><a class="vai" href="https://www.instagram.com/p/DeaLi7PjS9X/" target="_blank" rel="noopener nofollow">Latin night + liscio</a></div>
-          <div class="dove"><a href="/2026/10/17-sabato/">sabato 17 ottobre 2026</a> · <a href="/locale/decibel-club-chignolo-d-isola/">Decibel Club, Chignolo d'Isola</a> <span class="zona">Isola</span> <span class="verso">fonte ↗</span></div>
+          <div class="dove"><a href="/2026/10/17-sabato/">sabato 17 ottobre 2026</a> · <a href="/locale/decibel-club-chignolo-d-isola/">Decibel Club, Chignolo d'Isola</a> <span class="zona" data-z="Isola">Isola</span> <span class="verso">fonte ↗</span></div>
           <div class="kw"><span>latino</span><span>liscio</span><span>stage gratuito</span></div>
         </div>
         <div class="prezzo pay">13€</div>
@@ -810,11 +822,12 @@
     <footer class="piede">
     <div class="occhiello"><span>Scrivici</span></div>
     <div class="contatti"><a href="https://instagram.com/eventibergamo" rel="noopener">@eventibergamo</a></div>
-    <div class="trame"><a href="/oggi/">Oggi</a><a href="/weekend/">Weekend</a><a href="/santa-lucia-bergamo/">Santa Lucia</a><a href="/mercatini-di-natale-bergamo/">Mercatini di Natale</a><a href="/capodanno-bergamo/">Capodanno</a><a href="/2026/12/">Dicembre 2026</a><a href="/cinema/">Cinema</a><a href="/discoteche/">Discoteche</a><a href="/zona/centro/">Centro</a><a href="/zona/valli/">Valli</a><a href="/zona/bassa/">Bassa</a><a href="/zona/isola/">Isola</a><a href="/categoria/dj/">Dj set / party</a><a href="/categoria/live/">Concerti e live</a><a href="/categoria/incontro/">Incontri e libri</a><a href="/categoria/sagra/">Sagre e feste</a><a href="/categoria/altro/">Altro</a><a href="/categoria/teatro/">Teatro e spettacoli</a><a href="/categoria/mercatino/">Mercatini</a><a href="/categoria/cinema/">Cinema e proiezioni</a><a href="/categoria/visita/">Visite guidate</a><a href="/categoria/famiglia/">Con i bambini</a><a href="/categoria/aperitivo/">Aperitivi e serate</a><a href="/categoria/cena/">Cene e degustazioni</a><a href="/categoria/danza/">Danza</a><a href="/categoria/laboratorio/">Laboratori</a><a href="/categoria/sport/">Sport e outdoor</a><a href="/categoria/mostra/">Mostre e arte</a><a href="/categoria/torneo/">Giochi e tornei</a><a href="/archivio/">Archivio</a></div>
     <p class="minuto">
       Dove c'è scritto <strong>n.d.</strong> il prezzo non è pubblicato dalle fonti: chiedi all'ingresso.
-      Gli orari possono cambiare — verifica sempre sul canale dell'organizzatore.<br>
-      <a href="/">Home</a> · <a href="/archivio/">Archivio</a> · <a href="/privacy/">Privacy e cookie</a> · Bergamo, città e provincia.</p>
+      Gli orari possono cambiare — verifica sempre sul canale dell'organizzatore.</p>
+    <p class="minuto"><a href="/">Home</a> · <a href="/cinema/">Cinema</a> · <a href="/archivio/">Archivio</a> · <a href="/privacy/">Privacy e cookie</a></p>
+    <p class="minuto piede-link"><a href="/stasera/">Stasera</a> · <a href="/gratis/">Gratis</a> · <a href="/concerti/">Concerti</a> · <a href="/bambini/">Con i bambini</a> · <a href="/aperitivi/">Aperitivi</a> · <a href="/serate-fisse/">Serate fisse</a> · <a href="/locandine/">Locandine</a> · <a href="/artisti/">Dj e artisti</a> · <a href="/calendari/">Calendari</a> · <a href="/numeri/">Bergamo in numeri</a> · <a href="/per-i-locali/">Per i locali</a></p>
+    <p class="minuto aspetto">Aspetto: <button type="button" class="link" data-aspetto="g" aria-pressed="false">Testo più grande</button> · <button type="button" class="link" data-aspetto="c" aria-pressed="false">Alto contrasto</button></p>
   </footer>
   </main>
 <script type="application/ld+json">{"@context":"https://schema.org","@type":"ItemList","name":"Danza a Bergamo","itemListElement":[{"@type":"ListItem","position":1,"item":{"@type":"Event","name":"Vai di liscio","startDate":"2026-12-10","eventStatus":"https://schema.org/EventScheduled","eventAttendanceMode":"https://schema.org/OfflineEventAttendanceMode","location":{"@type":"Place","name":"L'Oasi","address":{"@type":"PostalAddress","addressRegion":"BG","addressCountry":"IT","addressLocality":"Terno d'Isola"}},"url":"https://eventibergamo.it/evento/2026-12-10-vai-di-liscio/","keywords":"liscio, serata danzante"}},{"@type":"ListItem","position":2,"item":{"@type":"Event","name":"Orchestra Roberto Polisano","startDate":"2026-12-11T21:00:00+01:00","eventStatus":"https://schema.org/EventScheduled","eventAttendanceMode":"https://schema.org/OfflineEventAttendanceMode","location":{"@type":"Place","name":"Amadeus","address":{"@type":"PostalAddress","addressRegion":"BG","addressCountry":"IT","addressLocality":"Urgnano"}},"url":"https://eventibergamo.it/evento/2026-12-11-orchestra-roberto-polisano/","offers":{"@type":"Offer","priceCurrency":"EUR","availability":"https://schema.org/InStock","url":"https://www.instagram.com/p/DgpPkuBNdFZ/","priceSpecification":{"@type":"PriceSpecification","minPrice":10,"priceCurrency":"EUR"}},"keywords":"orchestra"}},{"@type":"ListItem","position":3,"item":{"@type":"Event","name":"Latin Night","startDate":"2026-12-11T22:00:00+01:00","eventStatus":"https://schema.org/EventScheduled","eventAttendanceMode":"https://schema.org/OfflineEventAttendanceMode","location":{"@type":"Place","name":"Decibel Club","address":{"@type":"PostalAddress","addressRegion":"BG","addressCountry":"IT","addressLocality":"Chignolo d'Isola"}},"url":"https://eventibergamo.it/evento/2026-12-11-latin-night/","offers":{"@type":"Offer","priceCurrency":"EUR","availability":"https://schema.org/InStock","url":"https://www.instagram.com/p/DgtBDSrFF_w/","price":"13"},"keywords":"latino, dj set"}},{"@type":"ListItem","position":4,"item":{"@type":"Event","name":"Noche Latina","startDate":"2026-12-11T22:30:00+01:00","eventStatus":"https://schema.org/EventScheduled","eventAttendanceMode":"https://schema.org/OfflineEventAttendanceMode","location":{"@type":"Place","name":"Thanka","address":{"@type":"PostalAddress","addressRegion":"BG","addressCountry":"IT","addressLocality":"Seriate"}},"url":"https://eventibergamo.it/evento/2026-12-11-noche-latina/","offers":{"@type":"Offer","priceCurrency":"EUR","availability":"https://schema.org/InStock","price":"10"},"keywords":"latino"}},{"@type":"ListItem","position":5,"item":{"@type":"Event","name":"Mundo latino","startDate":"2026-12-12T00:00:00+01:00","eventStatus":"https://schema.org/EventScheduled","eventAttendanceMode":"https://schema.org/OfflineEventAttendanceMode","location":{"@type":"Place","name":"Garota de Ipanema","address":{"@type":"PostalAddress","addressRegion":"BG","addressCountry":"IT","addressLocality":"Curno"}},"url":"https://eventibergamo.it/evento/2026-12-12-mundo-latino/","keywords":"latino"}},{"@type":"ListItem","position":6,"item":{"@type":"Event","name":"Liscio con Orchestra Gabry e Frank","startDate":"2026-12-12T21:00:00+01:00","eventStatus":"https://schema.org/EventScheduled","eventAttendanceMode":"https://schema.org/OfflineEventAttendanceMode","location":{"@type":"Place","name":"Via Circonvallazione","address":{"@type":"PostalAddress","addressRegion":"BG","addressCountry":"IT","addressLocality":"Cologno Al Serio"}},"url":"https://eventibergamo.it/evento/2026-12-12-liscio-con-orchestra-gabry-e-frank/"}},{"@type":"ListItem","position":7,"item":{"@type":"Event","name":"Tributo Pooh Classic e New Pop Orchestra","startDate":"2026-12-12T21:00:00+01:00","eventStatus":"https://schema.org/EventScheduled","eventAttendanceMode":"https://schema.org/OfflineEventAttendanceMode","location":{"@type":"Place","name":"Cinema Teatro L’incontro","address":{"@type":"PostalAddress","addressRegion":"BG","addressCountry":"IT","addressLocality":"Comun Nuovo"}},"url":"https://eventibergamo.it/evento/2026-12-12-tributo-pooh-classic-e-new-pop-orchestra/"}},{"@type":"ListItem","position":8,"item":{"@type":"Event","name":"Latin Night - sala 1","startDate":"2026-12-12T22:00:00+01:00","eventStatus":"https://schema.org/EventScheduled","eventAttendanceMode":"https://schema.org/OfflineEventAttendanceMode","location":{"@type":"Place","name":"Decibel Club","address":{"@type":"PostalAddress","addressRegion":"BG","addressCountry":"IT","addressLocality":"Chignolo d'Isola"}},"url":"https://eventibergamo.it/evento/2026-12-12-latin-night-sala-1/","offers":{"@type":"Offer","priceCurrency":"EUR","availability":"https://schema.org/InStock","url":"https://www.instagram.com/p/DgtAusblGfE/","price":"13"},"keywords":"latino, dj set"}},{"@type":"ListItem","position":9,"item":{"@type":"Event","name":"Liscio con orchestra - sala 2","startDate":"2026-12-12T22:00:00+01:00","eventStatus":"https://schema.org/EventScheduled","eventAttendanceMode":"https://schema.org/OfflineEventAttendanceMode","location":{"@type":"Place","name":"Decibel Club","address":{"@type":"PostalAddress","addressRegion":"BG","addressCountry":"IT","addressLocality":"Chignolo d'Isola"}},"url":"https://eventibergamo.it/evento/2026-12-12-liscio-con-orchestra-sala-2/","offers":{"@type":"Offer","priceCurrency":"EUR","availability":"https://schema.org/InStock","url":"https://www.instagram.com/p/DgtAusblGfE/","price":"13"},"keywords":"liscio, orchestra"}},{"@type":"ListItem","position":10,"item":{"@type":"Event","name":"Ritmo Latino","startDate":"2026-12-12T22:00:00+01:00","eventStatus":"https://schema.org/EventScheduled","eventAttendanceMode":"https://schema.org/OfflineEventAttendanceMode","location":{"@type":"Place","name":"Amadeus","address":{"@type":"PostalAddress","addressRegion":"BG","addressCountry":"IT","addressLocality":"Urgnano"}},"url":"https://eventibergamo.it/evento/2026-12-12-ritmo-latino/","offers":{"@type":"Offer","priceCurrency":"EUR","availability":"https://schema.org/InStock","url":"https://www.instagram.com/p/DguRtkGgMP6/","price":"13"},"keywords":"latino, dj set"}},{"@type":"ListItem","position":11,"item":{"@type":"Event","name":"Serata Latina","startDate":"2026-12-13T19:00:00+01:00","eventStatus":"https://schema.org/EventScheduled","eventAttendanceMode":"https://schema.org/OfflineEventAttendanceMode","location":{"@type":"Place","name":"Dieci10","address":{"@type":"PostalAddress","addressRegion":"BG","addressCountry":"IT","addressLocality":"Bergamo"}},"url":"https://eventibergamo.it/evento/2026-12-13-serata-latina/","keywords":"latino"}},{"@type":"ListItem","position":12,"item":{"@type":"Event","name":"Bachata Sensual - sala 1","startDate":"2026-12-13T21:30:00+01:00","eventStatus":"https://schema.org/EventScheduled","eventAttendanceMode":"https://schema.org/OfflineEventAttendanceMode","location":{"@type":"Place","name":"Decibel Club","address":{"@type":"PostalAddress","addressRegion":"BG","addressCountry":"IT","addressLocality":"Chignolo d'Isola"}},"url":"https://eventibergamo.it/evento/2026-12-13-bachata-sensual-sala-1/","offers":{"@type":"Offer","priceCurrency":"EUR","availability":"https://schema.org/InStock","url":"https://www.instagram.com/p/Dgs_-W1FAoI/","price":"10"},"keywords":"bachata, latino"}},{"@type":"ListItem","position":13,"item":{"@type":"Event","name":"Latino 360 - sala 2","startDate":"2026-12-13T21:30:00+01:00","eventStatus":"https://schema.org/EventScheduled","eventAttendanceMode":"https://schema.org/OfflineEventAttendanceMode","location":{"@type":"Place","name":"Decibel Club","address":{"@type":"PostalAddress","addressRegion":"BG","addressCountry":"IT","addressLocality":"Chignolo d'Isola"}},"url":"https://eventibergamo.it/evento/2026-12-13-latino-360-sala-2/","offers":{"@type":"Offer","priceCurrency":"EUR","availability":"https://schema.org/InStock","url":"https://www.instagram.com/p/Dgs_-W1FAoI/","price":"10"},"keywords":"latino, dj set"}},{"@type":"ListItem","position":14,"item":{"@type":"Event","name":"Serata tango","startDate":"2026-12-16T20:00:00+01:00","eventStatus":"https://schema.org/EventScheduled","eventAttendanceMode":"https://schema.org/OfflineEventAttendanceMode","location":{"@type":"Place","name":"NXT Bergamo","address":{"@type":"PostalAddress","addressRegion":"BG","addressCountry":"IT","addressLocality":"Bergamo"}},"url":"https://eventibergamo.it/evento/2026-12-16-serata-tango/","offers":{"@type":"Offer","priceCurrency":"EUR","availability":"https://schema.org/InStock","url":"https://www.instagram.com/p/DgcotvJCNE4/","price":"0"},"keywords":"tango"}},{"@type":"ListItem","position":15,"item":{"@type":"Event","name":"The Hazzard Country Dance","startDate":"2026-12-18T20:00:00+01:00","eventStatus":"https://schema.org/EventScheduled","eventAttendanceMode":"https://schema.org/OfflineEventAttendanceMode","location":{"@type":"Place","name":"NXT Bergamo","address":{"@type":"PostalAddress","addressRegion":"BG","addressCountry":"IT","addressLocality":"Bergamo"}},"url":"https://eventibergamo.it/evento/2026-12-18-the-hazzard-country-dance/","offers":{"@type":"Offer","priceCurrency":"EUR","availability":"https://schema.org/InStock","url":"https://www.instagram.com/p/DgcyDteC6JW/","price":"0"},"keywords":"country, balli in linea"}},{"@type":"ListItem","position":16,"item":{"@type":"Event","name":"Liscio con Orchestra Graziano Cianni","startDate":"2026-12-19T21:00:00+01:00","eventStatus":"https://schema.org/EventScheduled","eventAttendanceMode":"https://schema.org/OfflineEventAttendanceMode","location":{"@type":"Place","name":"Centro Fiera Chiuduno","address":{"@type":"PostalAddress","addressRegion":"BG","addressCountry":"IT","addressLocality":"Chiuduno"}},"url":"https://eventibergamo.it/evento/2026-12-19-liscio-con-orchestra-graziano-cianni/"}},{"@type":"ListItem","position":17,"item":{"@type":"Event","name":"Social Salsa 100x100","startDate":"2026-12-20T14:30:00+01:00","eventStatus":"https://schema.org/EventScheduled","eventAttendanceMode":"https://schema.org/OfflineEventAttendanceMode","location":{"@type":"Place","name":"Decibel Club","address":{"@type":"PostalAddress","addressRegion":"BG","addressCountry":"IT","addressLocality":"Chignolo d'Isola"}},"url":"https://eventibergamo.it/evento/2026-12-20-social-salsa-100x100/","endDate":"2026-12-20T19:00:00+01:00","offers":{"@type":"Offer","priceCurrency":"EUR","availability":"https://schema.org/InStock","url":"https://www.instagram.com/p/Dgs_o7HFNjJ/","price":"10"},"keywords":"salsa, pomeridiano"}}]}</script>

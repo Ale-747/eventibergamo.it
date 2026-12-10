@@ -27,12 +27,24 @@
 <meta name="theme-color" content="#1F1D1B" media="(prefers-color-scheme: dark)">
 <meta name="theme-color" content="#EFE6D6" media="(prefers-color-scheme: light)">
 <link rel="preload" href="/font/archivo-latin-400-normal.woff2" as="font" type="font/woff2" crossorigin>
-<link rel="stylesheet" href="/stile.css?v=f7afceaa23">
+<link rel="stylesheet" href="/stile.css?v=bb45da4b40">
+<script>/* Aspetto: testo più grande e alto contrasto, scelti dal piede (localStorage eb_aspetto, vedi /privacy/) */
+(function(){var h=document.documentElement,K="eb_aspetto",C={g:"testo-grande",c:"contrasto"};h.classList.add("js");
+function leggi(){try{return JSON.parse(localStorage.getItem(K)||"{}")}catch(e){return {}}}
+var a=leggi();for(var k in C)if(a[k])h.classList.add(C[k]);
+function segna(){document.querySelectorAll("[data-aspetto]").forEach(function(b){b.setAttribute("aria-pressed",h.classList.contains(C[b.dataset.aspetto]))})}
+document.addEventListener("DOMContentLoaded",segna);window.ebSegnaAspetto=segna;
+document.addEventListener("click",function(e){var b=e.target.closest&&e.target.closest("[data-aspetto]");if(!b)return;
+var k=b.dataset.aspetto,on=!h.classList.contains(C[k]);h.classList.toggle(C[k],on);var a=leggi();if(on)a[k]=1;else delete a[k];
+try{if(Object.keys(a).length)localStorage.setItem(K,JSON.stringify(a));else localStorage.removeItem(K)}catch(x){}segna();});})();</script>
+<link rel="alternate" hreflang="it" href="https://eventibergamo.it/evento/2026-12-17-intorno-a-rosencrantz-e-guildenstern/">
+<link rel="alternate" hreflang="en" href="https://eventibergamo.it/en/evento/2026-12-17-intorno-a-rosencrantz-e-guildenstern/">
+<link rel="alternate" hreflang="x-default" href="https://eventibergamo.it/evento/2026-12-17-intorno-a-rosencrantz-e-guildenstern/">
 </head>
 <body>
   <main class="guscio" id="app">
     <div class="riposo"><header>
-      <div class="marchio"><a href="/"><span class="punto"></span><b>Eventibergamo</b></a></div>
+      <div class="marchio"><a href="/"><span class="punto"></span><b>Eventibergamo</b></a><nav class="lingua" aria-label="Lingua / Language"><a class="lingua-alt sel" href="/evento/2026-12-17-intorno-a-rosencrantz-e-guildenstern/" hreflang="it" lang="it" aria-current="true">IT</a><a class="lingua-alt" href="/en/evento/2026-12-17-intorno-a-rosencrantz-e-guildenstern/" hreflang="en" lang="en">EN</a></nav></div>
       <div class="occhiello"><span>giovedì 17 dicembre 2026</span></div>
       <h1 class="lungo">Intorno a Rosencrantz e Guildenstern</h1>
       <p class="lead">Questo evento non è più tra quelli in programma. Guarda
@@ -41,6 +53,7 @@
     <p class="minuto">Dove c'è scritto <strong>n.d.</strong> il prezzo non è pubblicato dalle fonti: chiedi all'ingresso.
       Gli orari possono cambiare — verifica sempre sul canale dell'organizzatore.<br>
       <a href="/">Tutti gli eventi</a> · <a href="/oggi/">Oggi</a> · <a href="/weekend/">Weekend</a> · <a href="/cinema/">Cinema</a> · <a href="/archivio/">Archivio</a> · <a href="/privacy/">Privacy e cookie</a></p>
+    <p class="minuto aspetto">Aspetto: <button type="button" class="link" data-aspetto="g" aria-pressed="false">Testo più grande</button> · <button type="button" class="link" data-aspetto="c" aria-pressed="false">Alto contrasto</button></p>
   </footer></div>
   </main>
 

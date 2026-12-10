@@ -25,17 +25,30 @@
 <meta name="theme-color" content="#1F1D1B" media="(prefers-color-scheme: dark)">
 <meta name="theme-color" content="#EFE6D6" media="(prefers-color-scheme: light)">
 <link rel="preload" href="/font/archivo-latin-400-normal.woff2" as="font" type="font/woff2" crossorigin>
-<link rel="stylesheet" href="/stile.css?v=f7afceaa23">
+<link rel="stylesheet" href="/stile.css?v=bb45da4b40">
+<script>/* Aspetto: testo più grande e alto contrasto, scelti dal piede (localStorage eb_aspetto, vedi /privacy/) */
+(function(){var h=document.documentElement,K="eb_aspetto",C={g:"testo-grande",c:"contrasto"};h.classList.add("js");
+function leggi(){try{return JSON.parse(localStorage.getItem(K)||"{}")}catch(e){return {}}}
+var a=leggi();for(var k in C)if(a[k])h.classList.add(C[k]);
+function segna(){document.querySelectorAll("[data-aspetto]").forEach(function(b){b.setAttribute("aria-pressed",h.classList.contains(C[b.dataset.aspetto]))})}
+document.addEventListener("DOMContentLoaded",segna);window.ebSegnaAspetto=segna;
+document.addEventListener("click",function(e){var b=e.target.closest&&e.target.closest("[data-aspetto]");if(!b)return;
+var k=b.dataset.aspetto,on=!h.classList.contains(C[k]);h.classList.toggle(C[k],on);var a=leggi();if(on)a[k]=1;else delete a[k];
+try{if(Object.keys(a).length)localStorage.setItem(K,JSON.stringify(a));else localStorage.removeItem(K)}catch(x){}segna();});})();</script>
+<link rel="alternate" hreflang="it" href="https://eventibergamo.it/2026/11/28-sabato/">
+<link rel="alternate" hreflang="en" href="https://eventibergamo.it/en/2026/11/28-sabato/">
+<link rel="alternate" hreflang="x-default" href="https://eventibergamo.it/2026/11/28-sabato/">
 </head>
 <body>
   <main class="guscio" id="app" data-giorno="2026-11-28">
     <header>
-      <div class="marchio"><a href="/"><span class="punto"></span><b>Eventibergamo</b></a></div>
+      <div class="marchio"><a href="/"><span class="punto"></span><b>Eventibergamo</b></a><nav class="lingua" aria-label="Lingua / Language"><a class="lingua-alt sel" href="/2026/11/28-sabato/" hreflang="it" lang="it" aria-current="true">IT</a><a class="lingua-alt" href="/en/2026/11/28-sabato/" hreflang="en" lang="en">EN</a></nav></div>
       <nav class="tabs" aria-label="Giorni vicini"><a class="tab" href="/2026/11/27-venerdi/">← venerdì 27 novembre 2026</a><a class="tab" href="/2026/11/">novembre 2026</a><a class="tab" href="/2026/11/29-domenica/">domenica 29 novembre 2026 →</a></nav>
       <nav class="tabs speciali" aria-label="Speciali"><a class="tab" href="/mercatini-di-natale-bergamo/">Mercatini di Natale</a></nav>
       <div class="occhiello"><span>Eventi a Bergamo</span></div>
       <h1>Sabato 28<em>novembre 2026</em></h1>
       <div class="pillola">87 eventi e 12 film al cinema</div>
+      
       <p class="anticipo" id="passata" hidden>Questa giornata è passata: la trovi qui perché resti consultabile. <a href="/">Vai agli eventi di adesso</a>.</p>
       <p class="anticipo" id="e-oggi" hidden>È oggi.</p>
       <p class="sommario">Concerti, dj set, sagre, mostre e feste a Bergamo città e in provincia
@@ -47,7 +60,7 @@
         <div class="ora">00:00</div>
         <div class="corpo">
           <div class="nome"><i>🎧</i><a class="vai" href="https://www.instagram.com/p/DgGCMsGIyPY/" target="_blank" rel="noopener nofollow">LOVA</a></div>
-          <div class="dove"><a href="/locale/hype-club-cortenuova/">Hype Club, Cortenuova</a> <span class="zona">Bassa</span> <span class="verso">fonte ↗</span></div>
+          <div class="dove"><a href="/locale/hype-club-cortenuova/">Hype Club, Cortenuova</a> <span class="zona" data-z="Bassa">Bassa</span> <span class="verso">fonte ↗</span></div>
           <div class="kw"><span>latino</span><span>commerciale</span></div>
         </div>
         <div class="prezzo nd">n.d.</div>
@@ -55,7 +68,7 @@
         <div class="ora">00:00</div>
         <div class="corpo">
           <div class="nome"><i>🎧</i><a class="vai" href="https://www.instagram.com/p/DgDT_qojmfr/" target="_blank" rel="noopener nofollow">Momento Lab</a></div>
-          <div class="dove"><a href="/locale/vibe-club-treviolo/">Vibe Club, Treviolo</a> <span class="zona">Centro</span> <span class="verso">fonte ↗</span></div>
+          <div class="dove"><a href="/locale/vibe-club-treviolo/">Vibe Club, Treviolo</a> <span class="zona" data-z="Centro">Centro</span> <span class="verso">fonte ↗</span></div>
           <div class="kw"><span>club</span></div>
         </div>
         <div class="prezzo nd">n.d.</div>
@@ -63,7 +76,7 @@
         <div class="ora">00:00</div>
         <div class="corpo">
           <div class="nome"><i>🎧</i><a class="vai" href="https://www.instagram.com/p/DgKhOb7CJcl/" target="_blank" rel="noopener nofollow">Nikita</a></div>
-          <div class="dove"><a href="/locale/nikita-grumello-del-monte/">Nikita, Grumello del Monte</a> <span class="zona">Bassa</span> <span class="verso">fonte ↗</span></div>
+          <div class="dove"><a href="/locale/nikita-grumello-del-monte/">Nikita, Grumello del Monte</a> <span class="zona" data-z="Bassa">Bassa</span> <span class="verso">fonte ↗</span></div>
           <div class="kw"><span>trap</span></div>
         </div>
         <div class="prezzo nd">n.d.</div>
@@ -71,7 +84,7 @@
         <div class="ora">00:30</div>
         <div class="corpo">
           <div class="nome"><i>🎧</i><a class="vai" href="https://www.instagram.com/reel/Df2kLG_Rfmx/" target="_blank" rel="noopener nofollow">Bar Florio con BSK Sound</a></div>
-          <div class="dove"><a href="/locale/zero-club-bergamo/">Zero Club, Bergamo</a> <span class="zona">Centro</span> <span class="verso">fonte ↗</span></div>
+          <div class="dove"><a href="/locale/zero-club-bergamo/">Zero Club, Bergamo</a> <span class="zona" data-z="Centro">Centro</span> <span class="verso">fonte ↗</span></div>
           <div class="kw"><span>club room</span><span>dj set</span></div>
         </div>
         <div class="prezzo pay">18€</div>
@@ -79,7 +92,7 @@
         <div class="ora">08:00</div>
         <div class="corpo">
           <div class="nome"><i>🛍️</i><a class="vai" href="https://www.eventi.bergamo.it/evento/%f0%9f%9b%8d%ef%b8%8f-mercatino-dellantiquariato-piazza-comune-albino-15/" target="_blank" rel="noopener nofollow">Mercatino dell'antiquariato</a></div>
-          <div class="dove">Piazza Libertà, Albino <span class="zona">Valli</span> <span class="verso">fonte ↗</span></div>
+          <div class="dove">Piazza Libertà, Albino <span class="zona" data-z="Valli">Valli</span> <span class="verso">fonte ↗</span></div>
           <div class="kw"><span>antiquariato</span></div>
         </div>
         <div class="prezzo nd">n.d.</div>
@@ -87,7 +100,7 @@
         <div class="ora">09:00</div>
         <div class="corpo">
           <div class="nome"><i>✨</i><a class="vai" href="https://www.ecodibergamo.it/eventi/eppen/dettaglio/manifestazioni/castione-della-presolana/rievocazione-storica-della-coppa-della-presolana_307849/" target="_blank" rel="noopener nofollow">Rievocazione storica Coppa della Presolana</a></div>
-          <div class="dove">Piazzale Donizetti, Castione della Presolana <span class="zona">Valli</span> <span class="verso">fonte ↗</span></div>
+          <div class="dove">Piazzale Donizetti, Castione della Presolana <span class="zona" data-z="Valli">Valli</span> <span class="verso">fonte ↗</span></div>
           <div class="kw"><span>auto storiche</span></div>
         </div>
         <div class="prezzo nd">n.d.</div>
@@ -95,7 +108,7 @@
         <div class="ora">10:00</div>
         <div class="corpo">
           <div class="nome"><i>🧸</i><a class="vai" href="https://www.instagram.com/p/DfuF1IZEVqX/" target="_blank" rel="noopener nofollow">La Casa di Babbo Natale</a></div>
-          <div class="dove"><a href="/locale/agriturismo-sadira-calusco-d-adda/">Agriturismo Sadira, Calusco d'Adda</a> <span class="zona">Isola</span> <span class="verso">fonte ↗</span></div>
+          <div class="dove"><a href="/locale/agriturismo-sadira-calusco-d-adda/">Agriturismo Sadira, Calusco d'Adda</a> <span class="zona" data-z="Isola">Isola</span> <span class="verso">fonte ↗</span></div>
           <div class="kw"><span>natale</span><span>bambini</span><span>babbo natale</span></div>
         </div>
         <div class="prezzo nd">n.d.</div>
@@ -103,7 +116,7 @@
         <div class="ora">10:00</div>
         <div class="corpo">
           <div class="nome"><i>🛍️</i><a class="vai" href="https://www.eventi.bergamo.it/evento/%f0%9f%9b%8d%ef%b8%8f-mercatino-di-natale-centro-paese-selvino-17/" target="_blank" rel="noopener nofollow">Mercatino di Natale</a></div>
-          <div class="dove">Centro paese, Selvino <span class="zona">Valli</span> <span class="verso">fonte ↗</span></div>
+          <div class="dove">Centro paese, Selvino <span class="zona" data-z="Valli">Valli</span> <span class="verso">fonte ↗</span></div>
           <div class="kw"><span>natale</span></div>
         </div>
         <div class="prezzo nd">n.d.</div>
@@ -111,7 +124,7 @@
         <div class="ora">11:00</div>
         <div class="corpo">
           <div class="nome"><i>🖼️</i><a class="vai" href="https://www.instagram.com/p/Dfmk-0GlaUg/" target="_blank" rel="noopener nofollow">Oriente Day</a></div>
-          <div class="dove">Spazio Fase, Alzano Lombardo <span class="zona">Valli</span> <span class="verso">fonte ↗</span></div>
+          <div class="dove">Spazio Fase, Alzano Lombardo <span class="zona" data-z="Valli">Valli</span> <span class="verso">fonte ↗</span></div>
           <div class="kw"><span>artigianato</span><span>benessere</span><span>street food</span></div>
         </div>
         <div class="prezzo pay">da 7€</div>
@@ -119,7 +132,7 @@
         <div class="ora">14:00</div>
         <div class="corpo">
           <div class="nome"><i>🛍️</i><a class="vai" href="https://www.instagram.com/p/Df9wejRM57R/" target="_blank" rel="noopener nofollow">Mercatino vintage di Baroneostu</a></div>
-          <div class="dove"><a href="/locale/daste-bergamo/">Daste Bergamo, Bergamo</a> <span class="zona">Centro</span> <span class="verso">fonte ↗</span></div>
+          <div class="dove"><a href="/locale/daste-bergamo/">Daste Bergamo, Bergamo</a> <span class="zona" data-z="Centro">Centro</span> <span class="verso">fonte ↗</span></div>
           <div class="kw"><span>vintage</span><span>second hand</span></div>
         </div>
         <div class="prezzo">gratis</div>
@@ -127,7 +140,7 @@
         <div class="ora">14:00</div>
         <div class="corpo">
           <div class="nome"><i>🧸</i><a class="vai" href="https://www.ecodibergamo.it/eventi/eppen/dettaglio/bambini/bergamo/safari-urbano-di-bergamo-alta_307801/" target="_blank" rel="noopener nofollow">Safari Urbano di Bergamo Alta</a></div>
-          <div class="dove">Colle Aperto, Bergamo <span class="zona">Centro</span> <span class="verso">fonte ↗</span></div>
+          <div class="dove">Colle Aperto, Bergamo <span class="zona" data-z="Centro">Centro</span> <span class="verso">fonte ↗</span></div>
           <div class="kw"><span>bambini</span><span>visita guidata</span></div>
         </div>
         <div class="prezzo pay">13€</div>
@@ -135,7 +148,7 @@
         <div class="ora">14:30</div>
         <div class="corpo">
           <div class="nome"><i>✨</i><a class="vai" href="https://www.instagram.com/p/DgCy2ODiMlg/" target="_blank" rel="noopener nofollow">Passeggiata agronomica guidata</a></div>
-          <div class="dove"><a href="/locale/ninfea-social-club-sorisole/">Ninfea Social Club, Sorisole</a> <span class="zona">Centro</span> <span class="verso">fonte ↗</span></div>
+          <div class="dove"><a href="/locale/ninfea-social-club-sorisole/">Ninfea Social Club, Sorisole</a> <span class="zona" data-z="Centro">Centro</span> <span class="verso">fonte ↗</span></div>
           <div class="kw"><span>passeggiata</span><span>natura</span><span>guidata</span></div>
         </div>
         <div class="prezzo">gratis</div>
@@ -143,7 +156,7 @@
         <div class="ora">15:00</div>
         <div class="corpo">
           <div class="nome"><i>🧸</i><a class="vai" href="https://www.bergamonews.it/evento/ad-alzano-torna-la-caccia-al-tesoro-di-natale/" target="_blank" rel="noopener nofollow">Caccia al tesoro di Natale</a></div>
-          <div class="dove">Vie del paese, Alzano Lombardo <span class="zona">Valli</span> <span class="verso">fonte ↗</span></div>
+          <div class="dove">Vie del paese, Alzano Lombardo <span class="zona" data-z="Valli">Valli</span> <span class="verso">fonte ↗</span></div>
           <div class="kw"><span>caccia al tesoro</span><span>natale</span></div>
         </div>
         <div class="prezzo nd">n.d.</div>
@@ -151,7 +164,7 @@
         <div class="ora">15:00</div>
         <div class="corpo">
           <div class="nome"><i>🥾</i><a class="vai" href="https://www.bergamonews.it/evento/le-stelle-della-ritmica-italiana-incantano-la-choruslife-arena/" target="_blank" rel="noopener nofollow">Top Events, ginnastica ritmica</a></div>
-          <div class="dove"><a href="/locale/choruslife-arena-bergamo/">ChorusLife Arena, Bergamo</a> <span class="zona">Centro</span> <span class="verso">fonte ↗</span></div>
+          <div class="dove"><a href="/locale/choruslife-arena-bergamo/">ChorusLife Arena, Bergamo</a> <span class="zona" data-z="Centro">Centro</span> <span class="verso">fonte ↗</span></div>
           <div class="kw"><span>ginnastica ritmica</span><span>serie a</span></div>
         </div>
         <div class="prezzo nd">n.d.</div>
@@ -159,7 +172,7 @@
         <div class="ora">15:00</div>
         <div class="corpo">
           <div class="nome"><i>🧸</i><a class="vai" href="https://www.instagram.com/p/DfPnKwOEdAG/" target="_blank" rel="noopener nofollow">Tornado Agata</a></div>
-          <div class="dove"><a href="/locale/teatro-donizetti-bergamo/">Teatro Donizetti, Bergamo</a> <span class="zona">Centro</span> <span class="verso">fonte ↗</span></div>
+          <div class="dove"><a href="/locale/teatro-donizetti-bergamo/">Teatro Donizetti, Bergamo</a> <span class="zona" data-z="Centro">Centro</span> <span class="verso">fonte ↗</span></div>
           <div class="kw"><span>bambini</span><span>opera family</span></div>
         </div>
         <div class="prezzo pay">da 5€</div>
@@ -167,7 +180,7 @@
         <div class="ora">16:30</div>
         <div class="corpo">
           <div class="nome"><i>🧸</i><a class="vai" href="https://www.eventi.bergamo.it/evento/%f0%9f%8e%aa-punto-e-punta-spettacolo-teatro-di-loreto-bergamo-citta/" target="_blank" rel="noopener nofollow">Punto e Punta</a></div>
-          <div class="dove"><a href="/locale/teatro-di-loreto-bergamo/">Teatro di Loreto, Bergamo</a> <span class="zona">Centro</span> <span class="verso">fonte ↗</span></div>
+          <div class="dove"><a href="/locale/teatro-di-loreto-bergamo/">Teatro di Loreto, Bergamo</a> <span class="zona" data-z="Centro">Centro</span> <span class="verso">fonte ↗</span></div>
           <div class="kw"><span>teatro ragazzi</span></div>
         </div>
         <div class="prezzo pay">7€</div>
@@ -175,14 +188,14 @@
         <div class="ora">18:00</div>
         <div class="corpo">
           <div class="nome"><i>✨</i><a class="vai" href="https://www.instagram.com/p/DgKhOb7CJcl/" target="_blank" rel="noopener nofollow">Donizetti Direttore Della Musica</a></div>
-          <div class="dove"><a href="/locale/teatro-donizetti-bergamo/">Teatro Donizetti, Bergamo</a> <span class="zona">Centro</span> <span class="verso">fonte ↗</span></div>
+          <div class="dove"><a href="/locale/teatro-donizetti-bergamo/">Teatro Donizetti, Bergamo</a> <span class="zona" data-z="Centro">Centro</span> <span class="verso">fonte ↗</span></div>
         </div>
         <div class="prezzo">gratis</div>
       </li><li data-cat="aperitivo">
         <div class="ora">18:00</div>
         <div class="corpo">
           <div class="nome"><i>🍹</i><a class="vai" href="https://www.instagram.com/p/DgJ9X-2tagK/" target="_blank" rel="noopener nofollow">Karaoke con Karaoby</a></div>
-          <div class="dove"><a href="/locale/le-pupe-bistro-ambivere/">Le Pupe Bistrò, via Marconi 44, Ambivere</a> <span class="zona">Isola</span> <span class="verso">fonte ↗</span></div>
+          <div class="dove"><a href="/locale/le-pupe-bistro-ambivere/">Le Pupe Bistrò, via Marconi 44, Ambivere</a> <span class="zona" data-z="Isola">Isola</span> <span class="verso">fonte ↗</span></div>
           <div class="kw"><span>karaoke</span><span>pizza</span></div>
         </div>
         <div class="prezzo pay">20€</div>
@@ -190,7 +203,7 @@
         <div class="ora">19:00</div>
         <div class="corpo">
           <div class="nome"><i>🍷</i><a class="vai" href="https://www.instagram.com/p/DgKhOb7CJcl/" target="_blank" rel="noopener nofollow">Cena Cantata + Dj Set</a></div>
-          <div class="dove"><a href="/locale/like-it-cenate-sotto/">Like It, Cenate Sotto</a> <span class="zona">Valli</span> <span class="verso">fonte ↗</span></div>
+          <div class="dove"><a href="/locale/like-it-cenate-sotto/">Like It, Cenate Sotto</a> <span class="zona" data-z="Valli">Valli</span> <span class="verso">fonte ↗</span></div>
           <div class="kw"><span>dj set</span><span>cena cantata</span></div>
         </div>
         <div class="prezzo">gratis</div>
@@ -198,7 +211,7 @@
         <div class="ora">19:00</div>
         <div class="corpo">
           <div class="nome"><i>🍷</i><a class="vai" href="https://www.instagram.com/p/DgF1VUyIYBv/" target="_blank" rel="noopener nofollow">Si mangia con le mani, si beve naturale</a></div>
-          <div class="dove"><a href="/locale/ninfea-social-club-sorisole/">Ninfea Social Club, Sorisole</a> <span class="zona">Centro</span> <span class="verso">fonte ↗</span></div>
+          <div class="dove"><a href="/locale/ninfea-social-club-sorisole/">Ninfea Social Club, Sorisole</a> <span class="zona" data-z="Centro">Centro</span> <span class="verso">fonte ↗</span></div>
           <div class="kw"><span>vino naturale</span><span>cucina stellata</span></div>
         </div>
         <div class="prezzo nd">n.d.</div>
@@ -206,7 +219,7 @@
         <div class="ora">19:30</div>
         <div class="corpo">
           <div class="nome"><i>🎉</i><a class="vai" href="https://www.eventi.bergamo.it/evento/%f0%9f%a5%b3-sagra-di-santandrea-sede-alpini-gorlago-4/" target="_blank" rel="noopener nofollow">Festa di Sant'Andrea</a></div>
-          <div class="dove">Sede Alpini, Gorlago <span class="zona">Bassa</span> <span class="verso">fonte ↗</span></div>
+          <div class="dove">Sede Alpini, Gorlago <span class="zona" data-z="Bassa">Bassa</span> <span class="verso">fonte ↗</span></div>
           <div class="kw"><span>alpini</span><span>tradizione</span></div>
         </div>
         <div class="prezzo nd">n.d.</div>
@@ -214,7 +227,7 @@
         <div class="ora">20:00</div>
         <div class="corpo">
           <div class="nome"><i>🍷</i><a class="vai" href="https://www.instagram.com/p/DgKhOb7CJcl/" target="_blank" rel="noopener nofollow">Cena Cantata</a></div>
-          <div class="dove"><a href="/locale/into-the-woods-torre-boldone/">Into the Woods, Torre Boldone</a> <span class="zona">Centro</span> <span class="verso">fonte ↗</span></div>
+          <div class="dove"><a href="/locale/into-the-woods-torre-boldone/">Into the Woods, Torre Boldone</a> <span class="zona" data-z="Centro">Centro</span> <span class="verso">fonte ↗</span></div>
           <div class="kw"><span>dj set</span><span>cena cantata</span></div>
         </div>
         <div class="prezzo">gratis</div>
@@ -222,7 +235,7 @@
         <div class="ora">20:00</div>
         <div class="corpo">
           <div class="nome"><i>🍷</i><a class="vai" href="https://www.instagram.com/p/Df4Zu8HCPUu/" target="_blank" rel="noopener nofollow">La cena spettacolo del Brina</a></div>
-          <div class="dove">Brina Bistrot, Brignano Gera d'Adda <span class="zona">Bassa</span> <span class="verso">fonte ↗</span></div>
+          <div class="dove">Brina Bistrot, Brignano Gera d'Adda <span class="zona" data-z="Bassa">Bassa</span> <span class="verso">fonte ↗</span></div>
           <div class="kw"><span>cena spettacolo</span><span>musica</span></div>
         </div>
         <div class="prezzo pay">35€</div>
@@ -230,7 +243,7 @@
         <div class="ora">20:00</div>
         <div class="corpo">
           <div class="nome"><i>🎭</i><a class="vai" href="https://www.instagram.com/p/DfPnKwOEdAG/" target="_blank" rel="noopener nofollow">Le convenienze ed inconvenienze teatrali</a></div>
-          <div class="dove"><a href="/locale/teatro-donizetti-bergamo/">Teatro Donizetti, Bergamo</a> <span class="zona">Centro</span> <span class="verso">fonte ↗</span></div>
+          <div class="dove"><a href="/locale/teatro-donizetti-bergamo/">Teatro Donizetti, Bergamo</a> <span class="zona" data-z="Centro">Centro</span> <span class="verso">fonte ↗</span></div>
           <div class="kw"><span>opera lirica</span><span>donizetti opera</span></div>
         </div>
         <div class="prezzo pay">da 38€</div>
@@ -238,7 +251,7 @@
         <div class="ora">20:00</div>
         <div class="corpo">
           <div class="nome"><i>🍷</i><a class="vai" href="https://www.instagram.com/p/DgIICvnt3L0/" target="_blank" rel="noopener nofollow">Serata Bolliti</a></div>
-          <div class="dove">Arturo Lounge Bar, Levate <span class="zona">Bassa</span> <span class="verso">fonte ↗</span></div>
+          <div class="dove">Arturo Lounge Bar, Levate <span class="zona" data-z="Bassa">Bassa</span> <span class="verso">fonte ↗</span></div>
           <div class="kw"><span>bollito</span><span>tradizione</span></div>
         </div>
         <div class="prezzo pay">45€</div>
@@ -246,14 +259,14 @@
         <div class="ora">20:00</div>
         <div class="corpo">
           <div class="nome"><i>🎉</i><a class="vai" href="https://www.instagram.com/p/DgKhOb7CJcl/" target="_blank" rel="noopener nofollow">Zola, Taleggio, Bollito</a></div>
-          <div class="dove"><a href="/locale/nxt-station-bergamo/">Nxt, Bergamo</a> <span class="zona">Centro</span> <span class="verso">fonte ↗</span></div>
+          <div class="dove"><a href="/locale/nxt-station-bergamo/">Nxt, Bergamo</a> <span class="zona" data-z="Centro">Centro</span> <span class="verso">fonte ↗</span></div>
         </div>
         <div class="prezzo">gratis</div>
       </li><li data-cat="dj">
         <div class="ora">20:00</div>
         <div class="corpo">
           <div class="nome"><i>🎧</i><a class="vai" href="https://www.instagram.com/p/DgFL4THoa40/" target="_blank" rel="noopener nofollow">utopia x Tassino</a></div>
-          <div class="dove">Tassino Cafè, Bergamo <span class="zona">Centro</span> <span class="verso">fonte ↗</span></div>
+          <div class="dove">Tassino Cafè, Bergamo <span class="zona" data-z="Centro">Centro</span> <span class="verso">fonte ↗</span></div>
           <div class="kw"><span>dj set</span><span>aperitivo</span></div>
         </div>
         <div class="prezzo">gratis</div>
@@ -261,7 +274,7 @@
         <div class="ora">20:30</div>
         <div class="corpo">
           <div class="nome"><i>🍷</i><a class="vai" href="https://www.instagram.com/reel/DfrlezPu5i9/" target="_blank" rel="noopener nofollow">Cena cantata anni 80-90-2000</a></div>
-          <div class="dove">Bro Eat Drinks, Bergamo <span class="zona">Centro</span> <span class="verso">fonte ↗</span></div>
+          <div class="dove">Bro Eat Drinks, Bergamo <span class="zona" data-z="Centro">Centro</span> <span class="verso">fonte ↗</span></div>
           <div class="kw"><span>cena cantata</span><span>karaoke</span></div>
         </div>
         <div class="prezzo">gratis</div>
@@ -269,7 +282,7 @@
         <div class="ora">20:30</div>
         <div class="corpo">
           <div class="nome"><i>🎸</i><a class="vai" href="https://www.eventi.bergamo.it/evento/%f0%9f%8e%b8-tributo-queen-vipers-e-new-pop-orchestra-seminario-vescovile-bergamo-citta/" target="_blank" rel="noopener nofollow">Vipers e New Pop Orchestra, tributo Queen</a></div>
-          <div class="dove">Teatro Vescovile, Bergamo <span class="zona">Centro</span> <span class="verso">fonte ↗</span></div>
+          <div class="dove">Teatro Vescovile, Bergamo <span class="zona" data-z="Centro">Centro</span> <span class="verso">fonte ↗</span></div>
           <div class="kw"><span>tributo</span><span>queen</span><span>orchestra</span></div>
         </div>
         <div class="prezzo nd">n.d.</div>
@@ -277,7 +290,7 @@
         <div class="ora">20:45</div>
         <div class="corpo">
           <div class="nome"><i>🎸</i><a class="vai" href="https://www.eventi.bergamo.it/evento/%f0%9f%8e%b8-tributo-zucchero-lurlo-auditorium-cuminetti-albino/" target="_blank" rel="noopener nofollow">Tributo Zucchero, L'Urlo</a></div>
-          <div class="dove">Auditorium Cuminetti, Albino <span class="zona">Valli</span> <span class="verso">fonte ↗</span></div>
+          <div class="dove">Auditorium Cuminetti, Albino <span class="zona" data-z="Valli">Valli</span> <span class="verso">fonte ↗</span></div>
           <div class="kw"><span>tributo</span><span>zucchero</span></div>
         </div>
         <div class="prezzo nd">n.d.</div>
@@ -285,21 +298,21 @@
         <div class="ora">21:00</div>
         <div class="corpo">
           <div class="nome"><i>🎧</i><a class="vai" href="https://www.instagram.com/p/DgKhOb7CJcl/" target="_blank" rel="noopener nofollow">Aura</a></div>
-          <div class="dove"><a href="/locale/karma-lounge-treviolo/">Karma Lounge, Treviolo</a> <span class="zona">Centro</span> <span class="verso">fonte ↗</span></div>
+          <div class="dove"><a href="/locale/karma-lounge-treviolo/">Karma Lounge, Treviolo</a> <span class="zona" data-z="Centro">Centro</span> <span class="verso">fonte ↗</span></div>
         </div>
         <div class="prezzo">gratis</div>
       </li><li data-cat="dj">
         <div class="ora">21:00</div>
         <div class="corpo">
           <div class="nome"><i>🎧</i><a class="vai" href="https://www.instagram.com/reel/DgNg5YjEitS/" target="_blank" rel="noopener nofollow">Berghem Arena</a></div>
-          <div class="dove"><a href="/locale/arya-lounge-romano-di-lombardia/">Arya Lounge, Romano di Lombardia</a> <span class="zona">Bassa</span> <span class="verso">fonte ↗</span></div>
+          <div class="dove"><a href="/locale/arya-lounge-romano-di-lombardia/">Arya Lounge, Romano di Lombardia</a> <span class="zona" data-z="Bassa">Bassa</span> <span class="verso">fonte ↗</span></div>
         </div>
         <div class="prezzo pay">10€</div>
       </li><li data-cat="cena">
         <div class="ora">21:00</div>
         <div class="corpo">
           <div class="nome"><i>🍷</i><a class="vai" href="https://www.instagram.com/p/DgKhOb7CJcl/" target="_blank" rel="noopener nofollow">Dinner Show</a></div>
-          <div class="dove">Casa Costez, Bergamo <span class="zona">Centro</span> <span class="verso">fonte ↗</span></div>
+          <div class="dove">Casa Costez, Bergamo <span class="zona" data-z="Centro">Centro</span> <span class="verso">fonte ↗</span></div>
           <div class="kw"><span>dj set</span><span>musica dal vivo</span></div>
         </div>
         <div class="prezzo nd">n.d.</div>
@@ -307,14 +320,14 @@
         <div class="ora">21:00</div>
         <div class="corpo">
           <div class="nome"><i>🎧</i><a class="vai" href="https://www.instagram.com/p/DgKhOb7CJcl/" target="_blank" rel="noopener nofollow">Divina</a></div>
-          <div class="dove"><a href="/locale/divina-grassobbio/">Divina, Grassobbio</a> <span class="zona">Centro</span> <span class="verso">fonte ↗</span></div>
+          <div class="dove"><a href="/locale/divina-grassobbio/">Divina, Grassobbio</a> <span class="zona" data-z="Centro">Centro</span> <span class="verso">fonte ↗</span></div>
         </div>
         <div class="prezzo">gratis</div>
       </li><li data-cat="live">
         <div class="ora">21:00</div>
         <div class="corpo">
           <div class="nome"><i>🎸</i><a class="vai" href="https://www.instagram.com/p/Dfkja3NjzoH/" target="_blank" rel="noopener nofollow">Duo Bucolico: Champagne Tour</a></div>
-          <div class="dove"><a href="/locale/ninfea-social-club-sorisole/">Ninfea Social Club, Sorisole</a> <span class="zona">Centro</span> <span class="verso">fonte ↗</span></div>
+          <div class="dove"><a href="/locale/ninfea-social-club-sorisole/">Ninfea Social Club, Sorisole</a> <span class="zona" data-z="Centro">Centro</span> <span class="verso">fonte ↗</span></div>
           <div class="kw"><span>cantautorato</span><span>folk</span><span>cabaret</span></div>
         </div>
         <div class="prezzo">gratis</div>
@@ -322,14 +335,14 @@
         <div class="ora">21:00</div>
         <div class="corpo">
           <div class="nome"><i>🎸</i><a class="vai" href="https://www.eventi.bergamo.it/evento/%f0%9f%8e%b8-fuori-tendenza-in-concerto-paprika-dalmine-2/" target="_blank" rel="noopener nofollow">Fuori tendenza</a></div>
-          <div class="dove">Paprika Jazz Club, Mariano al Brembo <span class="zona">Bassa</span> <span class="verso">fonte ↗</span></div>
+          <div class="dove">Paprika Jazz Club, Mariano al Brembo <span class="zona" data-z="Bassa">Bassa</span> <span class="verso">fonte ↗</span></div>
         </div>
         <div class="prezzo nd">n.d.</div>
       </li><li data-cat="altro">
         <div class="ora">21:00</div>
         <div class="corpo">
           <div class="nome"><i>✨</i><a class="vai" href="https://www.instagram.com/reel/Df2zL_iOYi0/" target="_blank" rel="noopener nofollow">Karaoke 2.0: canta che ti passa</a></div>
-          <div class="dove">Easy Drink &amp; Food, Capriate San Gervasio <span class="zona">Isola</span> <span class="verso">fonte ↗</span></div>
+          <div class="dove">Easy Drink &amp; Food, Capriate San Gervasio <span class="zona" data-z="Isola">Isola</span> <span class="verso">fonte ↗</span></div>
           <div class="kw"><span>karaoke</span></div>
         </div>
         <div class="prezzo">gratis</div>
@@ -337,7 +350,7 @@
         <div class="ora">21:00</div>
         <div class="corpo">
           <div class="nome"><i>🎧</i><a class="vai" href="https://www.instagram.com/reel/DfzPZPrtGfJ/" target="_blank" rel="noopener nofollow">Loft Hi-Fi Bar e Premium Club</a></div>
-          <div class="dove">Loft, Azzano San Paolo <span class="zona">Centro</span> <span class="verso">fonte ↗</span></div>
+          <div class="dove">Loft, Azzano San Paolo <span class="zona" data-z="Centro">Centro</span> <span class="verso">fonte ↗</span></div>
           <div class="kw"><span>deep house</span><span>vinyl</span><span>apericena</span></div>
         </div>
         <div class="prezzo">gratis</div>
@@ -345,7 +358,7 @@
         <div class="ora">21:00</div>
         <div class="corpo">
           <div class="nome"><i>🎧</i><a class="vai" href="https://www.instagram.com/p/DgKhOb7CJcl/" target="_blank" rel="noopener nofollow">Music Night</a></div>
-          <div class="dove">Posto Fisso, Palosco <span class="zona">Bassa</span> <span class="verso">fonte ↗</span></div>
+          <div class="dove">Posto Fisso, Palosco <span class="zona" data-z="Bassa">Bassa</span> <span class="verso">fonte ↗</span></div>
           <div class="kw"><span>dj set</span></div>
         </div>
         <div class="prezzo">gratis</div>
@@ -353,7 +366,7 @@
         <div class="ora">21:00</div>
         <div class="corpo">
           <div class="nome"><i>🎭</i><a class="vai" href="https://www.ecodibergamo.it/eventi/eppen/dettaglio/spettacoli/villa-dalme/sister-act_306303/" target="_blank" rel="noopener nofollow">Sister Act</a></div>
-          <div class="dove">Teatro Serassi, Villa d'Almè <span class="zona">Centro</span> <span class="verso">fonte ↗</span></div>
+          <div class="dove">Teatro Serassi, Villa d'Almè <span class="zona" data-z="Centro">Centro</span> <span class="verso">fonte ↗</span></div>
           <div class="kw"><span>commedia musicale</span><span>aido</span></div>
         </div>
         <div class="prezzo pay">10€</div>
@@ -361,7 +374,7 @@
         <div class="ora">21:00</div>
         <div class="corpo">
           <div class="nome"><i>🎸</i><a class="vai" href="https://www.instagram.com/reel/DgKMWA3xHt-/" target="_blank" rel="noopener nofollow">Skinhead Fest</a></div>
-          <div class="dove"><a href="/locale/ink-club-bergamo/">Ink Club, Bergamo</a> <span class="zona">Centro</span> <span class="verso">fonte ↗</span></div>
+          <div class="dove"><a href="/locale/ink-club-bergamo/">Ink Club, Bergamo</a> <span class="zona" data-z="Centro">Centro</span> <span class="verso">fonte ↗</span></div>
           <div class="kw"><span>punk</span><span>oi</span></div>
         </div>
         <div class="prezzo">gratis</div>
@@ -369,14 +382,14 @@
         <div class="ora">21:00</div>
         <div class="corpo">
           <div class="nome"><i>🎸</i><a class="vai" href="https://www.instagram.com/p/DgKhOb7CJcl/" target="_blank" rel="noopener nofollow">Terra Di Mezzo - Atalanta</a></div>
-          <div class="dove">Teatro San Fedele, Calusco d'Adda <span class="zona">Isola</span> <span class="verso">fonte ↗</span></div>
+          <div class="dove">Teatro San Fedele, Calusco d'Adda <span class="zona" data-z="Isola">Isola</span> <span class="verso">fonte ↗</span></div>
         </div>
         <div class="prezzo nd">n.d.</div>
       </li><li data-cat="aperitivo">
         <div class="ora">21:00</div>
         <div class="corpo">
           <div class="nome"><i>🍹</i><a class="vai" href="https://www.instagram.com/p/DgFpY0jAtyB/" target="_blank" rel="noopener nofollow">Unusual Cocktail Bar</a></div>
-          <div class="dove"><a href="/locale/mint-lounge-chiuduno/">Mint Lounge, Chiuduno</a> <span class="zona">Bassa</span> <span class="verso">fonte ↗</span></div>
+          <div class="dove"><a href="/locale/mint-lounge-chiuduno/">Mint Lounge, Chiuduno</a> <span class="zona" data-z="Bassa">Bassa</span> <span class="verso">fonte ↗</span></div>
           <div class="kw"><span>cocktail</span><span>drink list</span></div>
         </div>
         <div class="prezzo">gratis</div>
@@ -384,7 +397,7 @@
         <div class="ora">21:00</div>
         <div class="corpo">
           <div class="nome"><i>🎧</i><a class="vai" href="https://www.instagram.com/p/DfpN2UxG9wi/" target="_blank" rel="noopener nofollow">What's My Age Again? 2000 Party</a></div>
-          <div class="dove"><a href="/locale/nxt-station-bergamo/">NXT Bergamo, Bergamo</a> <span class="zona">Centro</span> <span class="verso">fonte ↗</span></div>
+          <div class="dove"><a href="/locale/nxt-station-bergamo/">NXT Bergamo, Bergamo</a> <span class="zona" data-z="Centro">Centro</span> <span class="verso">fonte ↗</span></div>
           <div class="kw"><span>anni 2000</span><span>party</span></div>
         </div>
         <div class="prezzo">gratis</div>
@@ -392,7 +405,7 @@
         <div class="ora">21:30</div>
         <div class="corpo">
           <div class="nome"><i>🎸</i><a class="vai" href="https://www.instagram.com/p/Dfudp8wh_96/" target="_blank" rel="noopener nofollow">2 Mondi, la musica di Lucio Battisti</a></div>
-          <div class="dove"><a href="/locale/torcio-s-villa-di-serio/">Torcio's Live, Villa di Serio</a> <span class="zona">Valli</span> <span class="verso">fonte ↗</span></div>
+          <div class="dove"><a href="/locale/torcio-s-villa-di-serio/">Torcio's Live, Villa di Serio</a> <span class="zona" data-z="Valli">Valli</span> <span class="verso">fonte ↗</span></div>
           <div class="kw"><span>lucio battisti</span></div>
         </div>
         <div class="prezzo pay">10€</div>
@@ -400,7 +413,7 @@
         <div class="ora">21:30</div>
         <div class="corpo">
           <div class="nome"><i>🎧</i><a class="vai" href="https://www.instagram.com/p/DgKhOb7CJcl/" target="_blank" rel="noopener nofollow">Dream Up</a></div>
-          <div class="dove"><a href="/locale/dream-cafe-seriate/">Dream Cafe, Seriate</a> <span class="zona">Centro</span> <span class="verso">fonte ↗</span></div>
+          <div class="dove"><a href="/locale/dream-cafe-seriate/">Dream Cafe, Seriate</a> <span class="zona" data-z="Centro">Centro</span> <span class="verso">fonte ↗</span></div>
           <div class="kw"><span>dj set</span></div>
         </div>
         <div class="prezzo">gratis</div>
@@ -408,14 +421,14 @@
         <div class="ora">21:30</div>
         <div class="corpo">
           <div class="nome"><i>🎸</i><a class="vai" href="https://www.instagram.com/p/DgKhOb7CJcl/" target="_blank" rel="noopener nofollow">Hi-Fi Fever</a></div>
-          <div class="dove">Sprint, Bergamo <span class="zona">Centro</span> <span class="verso">fonte ↗</span></div>
+          <div class="dove">Sprint, Bergamo <span class="zona" data-z="Centro">Centro</span> <span class="verso">fonte ↗</span></div>
         </div>
         <div class="prezzo">gratis</div>
       </li><li data-cat="aperitivo">
         <div class="ora">21:30</div>
         <div class="corpo">
           <div class="nome"><i>🍹</i><a class="vai" href="https://www.instagram.com/p/DgKhOb7CJcl/" target="_blank" rel="noopener nofollow">Karaoke night</a></div>
-          <div class="dove"><a href="/locale/eleven-11-bonate-sotto/">Eleven 11, Bonate Sotto</a> <span class="zona">Isola</span> <span class="verso">fonte ↗</span></div>
+          <div class="dove"><a href="/locale/eleven-11-bonate-sotto/">Eleven 11, Bonate Sotto</a> <span class="zona" data-z="Isola">Isola</span> <span class="verso">fonte ↗</span></div>
           <div class="kw"><span>karaoke</span></div>
         </div>
         <div class="prezzo">gratis</div>
@@ -423,7 +436,7 @@
         <div class="ora">21:30</div>
         <div class="corpo">
           <div class="nome"><i>🎸</i><a class="vai" href="https://www.eventi.bergamo.it/evento/%f0%9f%8e%b8-ladies-of-jazz-in-concerto-trattoria-pascoletto-mozzo-2/" target="_blank" rel="noopener nofollow">Ladies of Jazz</a></div>
-          <div class="dove">Trattoria Pascoletto, Mozzo <span class="zona">Centro</span> <span class="verso">fonte ↗</span></div>
+          <div class="dove">Trattoria Pascoletto, Mozzo <span class="zona" data-z="Centro">Centro</span> <span class="verso">fonte ↗</span></div>
           <div class="kw"><span>jazz</span></div>
         </div>
         <div class="prezzo nd">n.d.</div>
@@ -431,7 +444,7 @@
         <div class="ora">21:30</div>
         <div class="corpo">
           <div class="nome"><i>🎸</i><a class="vai" href="https://www.instagram.com/p/DgKhOb7CJcl/" target="_blank" rel="noopener nofollow">Melophiles Band</a></div>
-          <div class="dove"><a href="/locale/dieci10-bergamo/">Dieci10, Bergamo</a> <span class="zona">Centro</span> <span class="verso">fonte ↗</span></div>
+          <div class="dove"><a href="/locale/dieci10-bergamo/">Dieci10, Bergamo</a> <span class="zona" data-z="Centro">Centro</span> <span class="verso">fonte ↗</span></div>
           <div class="kw"><span>rock</span></div>
         </div>
         <div class="prezzo">gratis</div>
@@ -439,14 +452,14 @@
         <div class="ora">21:30</div>
         <div class="corpo">
           <div class="nome"><i>🎧</i><a class="vai" href="https://www.instagram.com/p/DgKhOb7CJcl/" target="_blank" rel="noopener nofollow">Play Your Music</a></div>
-          <div class="dove"><a href="/locale/be-up-albino/">Be Up, Albino</a> <span class="zona">Valli</span> <span class="verso">fonte ↗</span></div>
+          <div class="dove"><a href="/locale/be-up-albino/">Be Up, Albino</a> <span class="zona" data-z="Valli">Valli</span> <span class="verso">fonte ↗</span></div>
         </div>
         <div class="prezzo">gratis</div>
       </li><li data-cat="dj">
         <div class="ora">21:30</div>
         <div class="corpo">
           <div class="nome"><i>🎧</i><a class="vai" href="https://www.instagram.com/p/DgDT_qojmfr/" target="_blank" rel="noopener nofollow">Preset by Vibe - Logic</a></div>
-          <div class="dove"><a href="/locale/vibe-club-treviolo/">Vibe Club, Treviolo</a> <span class="zona">Centro</span> <span class="verso">fonte ↗</span></div>
+          <div class="dove"><a href="/locale/vibe-club-treviolo/">Vibe Club, Treviolo</a> <span class="zona" data-z="Centro">Centro</span> <span class="verso">fonte ↗</span></div>
           <div class="kw"><span>pre serata</span></div>
         </div>
         <div class="prezzo nd">n.d.</div>
@@ -454,7 +467,7 @@
         <div class="ora">21:30</div>
         <div class="corpo">
           <div class="nome"><i>🎸</i><a class="vai" href="https://www.instagram.com/p/DgKhOb7CJcl/" target="_blank" rel="noopener nofollow">Ruvido Tributo Rock Italiano</a></div>
-          <div class="dove"><a href="/locale/dieci10-bergamo/">Dieci10, Bergamo</a> <span class="zona">Centro</span> <span class="verso">fonte ↗</span></div>
+          <div class="dove"><a href="/locale/dieci10-bergamo/">Dieci10, Bergamo</a> <span class="zona" data-z="Centro">Centro</span> <span class="verso">fonte ↗</span></div>
           <div class="kw"><span>tributo</span><span>dj set</span><span>rock</span></div>
         </div>
         <div class="prezzo">gratis</div>
@@ -462,7 +475,7 @@
         <div class="ora">21:30</div>
         <div class="corpo">
           <div class="nome"><i>✨</i><a class="vai" href="https://www.instagram.com/p/DgKhOb7CJcl/" target="_blank" rel="noopener nofollow">The Swing Home</a></div>
-          <div class="dove"><a href="/locale/daste-bergamo/">Daste, Bergamo</a> <span class="zona">Centro</span> <span class="verso">fonte ↗</span></div>
+          <div class="dove"><a href="/locale/daste-bergamo/">Daste, Bergamo</a> <span class="zona" data-z="Centro">Centro</span> <span class="verso">fonte ↗</span></div>
           <div class="kw"><span>rock</span></div>
         </div>
         <div class="prezzo pay">15€</div>
@@ -470,7 +483,7 @@
         <div class="ora">21:30</div>
         <div class="corpo">
           <div class="nome"><i>🎸</i><a class="vai" href="https://www.eventi.bergamo.it/evento/%f0%9f%8e%b8-tributo-litfiba-arriba-litfiba-kraken-factory-alzano-lombardo-2/" target="_blank" rel="noopener nofollow">Tributo Litfiba, Arriba Litfiba</a></div>
-          <div class="dove"><a href="/locale/kraken-factory-alzano-lombardo/">Kraken Factory, Alzano Lombardo</a> <span class="zona">Valli</span> <span class="verso">fonte ↗</span></div>
+          <div class="dove"><a href="/locale/kraken-factory-alzano-lombardo/">Kraken Factory, Alzano Lombardo</a> <span class="zona" data-z="Valli">Valli</span> <span class="verso">fonte ↗</span></div>
           <div class="kw"><span>tributo</span><span>litfiba</span></div>
         </div>
         <div class="prezzo nd">n.d.</div>
@@ -478,7 +491,7 @@
         <div class="ora">22:00</div>
         <div class="corpo">
           <div class="nome"><i>🎧</i><a class="vai" href="https://www.instagram.com/p/DgGhr_6jxOE/" target="_blank" rel="noopener nofollow">Latin Night</a></div>
-          <div class="dove"><a href="/locale/decibel-club-chignolo-d-isola/">Decibel Club, Chignolo d'Isola</a> <span class="zona">Isola</span> <span class="verso">fonte ↗</span></div>
+          <div class="dove"><a href="/locale/decibel-club-chignolo-d-isola/">Decibel Club, Chignolo d'Isola</a> <span class="zona" data-z="Isola">Isola</span> <span class="verso">fonte ↗</span></div>
           <div class="kw"><span>latino</span></div>
         </div>
         <div class="prezzo pay">13€</div>
@@ -486,7 +499,7 @@
         <div class="ora">22:00</div>
         <div class="corpo">
           <div class="nome"><i>🎧</i><a class="vai" href="https://www.instagram.com/reel/DgGQAelsrT-/" target="_blank" rel="noopener nofollow">Night of Eagles</a></div>
-          <div class="dove"><a href="/locale/majorelle-lounge-bergamo/">Majorelle Lounge, Bergamo</a> <span class="zona">Centro</span> <span class="verso">fonte ↗</span></div>
+          <div class="dove"><a href="/locale/majorelle-lounge-bergamo/">Majorelle Lounge, Bergamo</a> <span class="zona" data-z="Centro">Centro</span> <span class="verso">fonte ↗</span></div>
           <div class="kw"><span>musica albanese</span></div>
         </div>
         <div class="prezzo">gratis</div>
@@ -494,7 +507,7 @@
         <div class="ora">22:00</div>
         <div class="corpo">
           <div class="nome"><i>🎧</i><a class="vai" href="https://www.instagram.com/p/DgIdmEfq6Ui/" target="_blank" rel="noopener nofollow">Over Time</a></div>
-          <div class="dove"><a href="/locale/bar-san-marco-sarnico/">Bar San Marco, Sarnico</a> <span class="zona">Valli</span> <span class="verso">fonte ↗</span></div>
+          <div class="dove"><a href="/locale/bar-san-marco-sarnico/">Bar San Marco, Sarnico</a> <span class="zona" data-z="Valli">Valli</span> <span class="verso">fonte ↗</span></div>
           <div class="kw"><span>dj set</span></div>
         </div>
         <div class="prezzo">gratis</div>
@@ -502,14 +515,14 @@
         <div class="ora">22:00</div>
         <div class="corpo">
           <div class="nome"><i>🎧</i><a class="vai" href="https://www.instagram.com/p/DgKhOb7CJcl/" target="_blank" rel="noopener nofollow">Parasson</a></div>
-          <div class="dove">JClub, Ponte San Pietro <span class="zona">Isola</span> <span class="verso">fonte ↗</span></div>
+          <div class="dove">JClub, Ponte San Pietro <span class="zona" data-z="Isola">Isola</span> <span class="verso">fonte ↗</span></div>
         </div>
         <div class="prezzo pay">15€</div>
       </li><li data-cat="dj">
         <div class="ora">22:00</div>
         <div class="corpo">
           <div class="nome"><i>🎧</i><a class="vai" href="https://www.instagram.com/p/DgH-BkzAMH8/" target="_blank" rel="noopener nofollow">Ritmo Latino School Party</a></div>
-          <div class="dove"><a href="/locale/amadeus-dancing-urgnano/">Amadeus, Urgnano</a> <span class="zona">Bassa</span> <span class="verso">fonte ↗</span></div>
+          <div class="dove"><a href="/locale/amadeus-dancing-urgnano/">Amadeus, Urgnano</a> <span class="zona" data-z="Bassa">Bassa</span> <span class="verso">fonte ↗</span></div>
           <div class="kw"><span>latino</span><span>school party</span></div>
         </div>
         <div class="prezzo pay">13€</div>
@@ -517,7 +530,7 @@
         <div class="ora">22:00</div>
         <div class="corpo">
           <div class="nome"><i>🎸</i><a class="vai" href="https://www.instagram.com/reel/Df71ERpAVju/" target="_blank" rel="noopener nofollow">Savana Funk</a></div>
-          <div class="dove"><a href="/locale/druso-ranica/">Druso, Ranica</a> <span class="zona">Valli</span> <span class="verso">fonte ↗</span></div>
+          <div class="dove"><a href="/locale/druso-ranica/">Druso, Ranica</a> <span class="zona" data-z="Valli">Valli</span> <span class="verso">fonte ↗</span></div>
           <div class="kw"><span>funk</span><span>jazz</span></div>
         </div>
         <div class="prezzo pay">15€</div>
@@ -525,21 +538,21 @@
         <div class="ora">22:00</div>
         <div class="corpo">
           <div class="nome"><i>🎧</i><a class="vai" href="https://www.instagram.com/p/DgKhOb7CJcl/" target="_blank" rel="noopener nofollow">Side A</a></div>
-          <div class="dove"><a href="/locale/in-croissanteria-lab-carobbio-degli-angeli/">In Croissanteria Lab, Carobbio degli Angeli</a> <span class="zona">Bassa</span> <span class="verso">fonte ↗</span></div>
+          <div class="dove"><a href="/locale/in-croissanteria-lab-carobbio-degli-angeli/">In Croissanteria Lab, Carobbio degli Angeli</a> <span class="zona" data-z="Bassa">Bassa</span> <span class="verso">fonte ↗</span></div>
         </div>
         <div class="prezzo">gratis</div>
       </li><li data-cat="torneo">
         <div class="ora">22:00</div>
         <div class="corpo">
           <div class="nome"><i>🎲</i><a class="vai" href="https://www.instagram.com/p/DgKhOb7CJcl/" target="_blank" rel="noopener nofollow">Smart Pong</a></div>
-          <div class="dove">Smart24, Nembro <span class="zona">Valli</span> <span class="verso">fonte ↗</span></div>
+          <div class="dove">Smart24, Nembro <span class="zona" data-z="Valli">Valli</span> <span class="verso">fonte ↗</span></div>
         </div>
         <div class="prezzo">gratis</div>
       </li><li data-cat="dj">
         <div class="ora">22:00</div>
         <div class="corpo">
           <div class="nome"><i>🎧</i><a class="vai" href="https://www.instagram.com/p/DgKhOb7CJcl/" target="_blank" rel="noopener nofollow">Tonda Bonita</a></div>
-          <div class="dove">Caffetteria Nuova Rotonda, Urgnano <span class="zona">Bassa</span> <span class="verso">fonte ↗</span></div>
+          <div class="dove">Caffetteria Nuova Rotonda, Urgnano <span class="zona" data-z="Bassa">Bassa</span> <span class="verso">fonte ↗</span></div>
           <div class="kw"><span>dj set</span></div>
         </div>
         <div class="prezzo">gratis</div>
@@ -547,7 +560,7 @@
         <div class="ora">22:00</div>
         <div class="corpo">
           <div class="nome"><i>🎸</i><a class="vai" href="https://www.eventi.bergamo.it/evento/%f0%9f%8e%b8-tributo-ligabue-ligastory-fabbrica-pedavena-treviglio-3/" target="_blank" rel="noopener nofollow">Tributo Ligabue, LigaStory</a></div>
-          <div class="dove">Fabbrica in Pedavena, Treviglio <span class="zona">Bassa</span> <span class="verso">fonte ↗</span></div>
+          <div class="dove">Fabbrica in Pedavena, Treviglio <span class="zona" data-z="Bassa">Bassa</span> <span class="verso">fonte ↗</span></div>
           <div class="kw"><span>tributo</span><span>ligabue</span></div>
         </div>
         <div class="prezzo nd">n.d.</div>
@@ -555,7 +568,7 @@
         <div class="ora">22:00</div>
         <div class="corpo">
           <div class="nome"><i>🎸</i><a class="vai" href="https://www.instagram.com/p/DgKhOb7CJcl/" target="_blank" rel="noopener nofollow">Yuppi Band e Dj Set</a></div>
-          <div class="dove"><a href="/locale/keller-factory-curno/">Keller Factory, Curno</a> <span class="zona">Centro</span> <span class="verso">fonte ↗</span></div>
+          <div class="dove"><a href="/locale/keller-factory-curno/">Keller Factory, Curno</a> <span class="zona" data-z="Centro">Centro</span> <span class="verso">fonte ↗</span></div>
           <div class="kw"><span>tributo</span><span>dj set</span></div>
         </div>
         <div class="prezzo">gratis</div>
@@ -563,7 +576,7 @@
         <div class="ora">22:30</div>
         <div class="corpo">
           <div class="nome"><i>💃</i><a class="vai" href="https://www.instagram.com/p/DgKhOb7CJcl/" target="_blank" rel="noopener nofollow">Afrostation</a></div>
-          <div class="dove">Al Campe, Isola di Fondra <span class="zona">Valli</span> <span class="verso">fonte ↗</span></div>
+          <div class="dove">Al Campe, Isola di Fondra <span class="zona" data-z="Valli">Valli</span> <span class="verso">fonte ↗</span></div>
           <div class="kw"><span>afro</span></div>
         </div>
         <div class="prezzo">gratis</div>
@@ -571,7 +584,7 @@
         <div class="ora">22:30</div>
         <div class="corpo">
           <div class="nome"><i>🎧</i><a class="vai" href="https://www.instagram.com/p/DgF4zOCjLge/" target="_blank" rel="noopener nofollow">BAIA - DJ set</a></div>
-          <div class="dove">Baia, Brignano Gera d'Adda <span class="zona">Bassa</span> <span class="verso">fonte ↗</span></div>
+          <div class="dove">Baia, Brignano Gera d'Adda <span class="zona" data-z="Bassa">Bassa</span> <span class="verso">fonte ↗</span></div>
           <div class="kw"><span>dj set</span></div>
         </div>
         <div class="prezzo">gratis</div>
@@ -579,7 +592,7 @@
         <div class="ora">22:30</div>
         <div class="corpo">
           <div class="nome"><i>🎧</i><a class="vai" href="https://www.instagram.com/reel/DgDTN_5tMpz/" target="_blank" rel="noopener nofollow">Boomer 90/2000 Party - Il Super Show</a></div>
-          <div class="dove"><a href="/locale/queen-club-seriate/">Discoteca Queen, Seriate</a> <span class="zona">Centro</span> <span class="verso">fonte ↗</span></div>
+          <div class="dove"><a href="/locale/queen-club-seriate/">Discoteca Queen, Seriate</a> <span class="zona" data-z="Centro">Centro</span> <span class="verso">fonte ↗</span></div>
           <div class="kw"><span>anni 90</span><span>anni 2000</span><span>show</span></div>
         </div>
         <div class="prezzo nd">n.d.</div>
@@ -587,7 +600,7 @@
         <div class="ora">22:30</div>
         <div class="corpo">
           <div class="nome"><i>🎧</i><a class="vai" href="https://www.instagram.com/p/DfHR80kiHf4/" target="_blank" rel="noopener nofollow">DJ set di Kino DJ</a></div>
-          <div class="dove"><a href="/locale/jam-live-studio-nembro/">Jam Live Studio, Nembro</a> <span class="zona">Valli</span> <span class="verso">fonte ↗</span></div>
+          <div class="dove"><a href="/locale/jam-live-studio-nembro/">Jam Live Studio, Nembro</a> <span class="zona" data-z="Valli">Valli</span> <span class="verso">fonte ↗</span></div>
           <div class="kw"><span>dj set</span></div>
         </div>
         <div class="prezzo">gratis</div>
@@ -595,7 +608,7 @@
         <div class="ora">22:30</div>
         <div class="corpo">
           <div class="nome"><i>🎧</i><a class="vai" href="https://www.instagram.com/p/DgKhOb7CJcl/" target="_blank" rel="noopener nofollow">Kontrol</a></div>
-          <div class="dove">Balzer, Bergamo <span class="zona">Centro</span> <span class="verso">fonte ↗</span></div>
+          <div class="dove">Balzer, Bergamo <span class="zona" data-z="Centro">Centro</span> <span class="verso">fonte ↗</span></div>
           <div class="kw"><span>house</span></div>
         </div>
         <div class="prezzo">gratis</div>
@@ -603,7 +616,7 @@
         <div class="ora">22:30</div>
         <div class="corpo">
           <div class="nome"><i>🍷</i><a class="vai" href="https://www.instagram.com/p/Dfm2odpG2Ux/" target="_blank" rel="noopener nofollow">Sabato alla Cascina: cena, musica e ballo</a></div>
-          <div class="dove"><a href="/locale/cascina-del-sole-carobbio-degli-angeli/">Cascina del Sole, Carobbio degli Angeli</a> <span class="zona">Bassa</span> <span class="verso">fonte ↗</span></div>
+          <div class="dove"><a href="/locale/cascina-del-sole-carobbio-degli-angeli/">Cascina del Sole, Carobbio degli Angeli</a> <span class="zona" data-z="Bassa">Bassa</span> <span class="verso">fonte ↗</span></div>
           <div class="kw"><span>musica</span><span>ballo</span></div>
         </div>
         <div class="prezzo">gratis</div>
@@ -611,7 +624,7 @@
         <div class="ora">23:00</div>
         <div class="corpo">
           <div class="nome"><i>💃</i><a class="vai" href="https://www.instagram.com/p/DgKhOb7CJcl/" target="_blank" rel="noopener nofollow">Cocorita</a></div>
-          <div class="dove">Coco Clubbing, Rogno <span class="zona">Valli</span> <span class="verso">fonte ↗</span></div>
+          <div class="dove">Coco Clubbing, Rogno <span class="zona" data-z="Valli">Valli</span> <span class="verso">fonte ↗</span></div>
           <div class="kw"><span>latino</span><span>trap</span></div>
         </div>
         <div class="prezzo pay">12€</div>
@@ -619,7 +632,7 @@
         <div class="ora">23:00</div>
         <div class="corpo">
           <div class="nome"><i>🎧</i><a class="vai" href="https://www.instagram.com/p/DgKhOb7CJcl/" target="_blank" rel="noopener nofollow">Groove Code</a></div>
-          <div class="dove"><a href="/locale/movida-the-club-chiuduno/">Movida The Club, Chiuduno</a> <span class="zona">Bassa</span> <span class="verso">fonte ↗</span></div>
+          <div class="dove"><a href="/locale/movida-the-club-chiuduno/">Movida The Club, Chiuduno</a> <span class="zona" data-z="Bassa">Bassa</span> <span class="verso">fonte ↗</span></div>
           <div class="kw"><span>house</span></div>
         </div>
         <div class="prezzo">gratis</div>
@@ -627,7 +640,7 @@
         <div class="ora">23:00</div>
         <div class="corpo">
           <div class="nome"><i>💃</i><a class="vai" href="https://www.instagram.com/p/DgKhOb7CJcl/" target="_blank" rel="noopener nofollow">Sabado Latino</a></div>
-          <div class="dove"><a href="/locale/ritrovo-brasil-ponte-san-pietro/">Ritrovo Brasil, Ponte San Pietro</a> <span class="zona">Isola</span> <span class="verso">fonte ↗</span></div>
+          <div class="dove"><a href="/locale/ritrovo-brasil-ponte-san-pietro/">Ritrovo Brasil, Ponte San Pietro</a> <span class="zona" data-z="Isola">Isola</span> <span class="verso">fonte ↗</span></div>
           <div class="kw"><span>latino</span></div>
         </div>
         <div class="prezzo nd">n.d.</div>
@@ -635,7 +648,7 @@
         <div class="ora">23:00</div>
         <div class="corpo">
           <div class="nome"><i>🎧</i><a class="vai" href="https://www.instagram.com/p/DgKhOb7CJcl/" target="_blank" rel="noopener nofollow">Urban</a></div>
-          <div class="dove"><a href="/locale/bobadilla-dalmine/">Bobadilla, Dalmine</a> <span class="zona">Bassa</span> <span class="verso">fonte ↗</span></div>
+          <div class="dove"><a href="/locale/bobadilla-dalmine/">Bobadilla, Dalmine</a> <span class="zona" data-z="Bassa">Bassa</span> <span class="verso">fonte ↗</span></div>
           <div class="kw"><span>trap</span></div>
         </div>
         <div class="prezzo nd">n.d.</div>
@@ -643,7 +656,7 @@
         <div class="ora">23:30</div>
         <div class="corpo">
           <div class="nome"><i>🎧</i><a class="vai" href="https://www.instagram.com/p/DgDPRidDM6R/" target="_blank" rel="noopener nofollow">Chéri</a></div>
-          <div class="dove"><a href="/locale/capogiro-joy-club-curno/">CaPoGiRo Joy Club, Curno</a> <span class="zona">Centro</span> <span class="verso">fonte ↗</span></div>
+          <div class="dove"><a href="/locale/capogiro-joy-club-curno/">CaPoGiRo Joy Club, Curno</a> <span class="zona" data-z="Centro">Centro</span> <span class="verso">fonte ↗</span></div>
           <div class="kw"><span>house</span></div>
         </div>
         <div class="prezzo nd">n.d.</div>
@@ -651,14 +664,14 @@
         <div class="ora">23:30</div>
         <div class="corpo">
           <div class="nome"><i>🎧</i><a class="vai" href="https://www.instagram.com/p/DgKhOb7CJcl/" target="_blank" rel="noopener nofollow">Face2face</a></div>
-          <div class="dove"><a href="/locale/setai-club-orio-al-serio/">Setai Club, Orio al Serio</a> <span class="zona">Centro</span> <span class="verso">fonte ↗</span></div>
+          <div class="dove"><a href="/locale/setai-club-orio-al-serio/">Setai Club, Orio al Serio</a> <span class="zona" data-z="Centro">Centro</span> <span class="verso">fonte ↗</span></div>
         </div>
         <div class="prezzo nd">n.d.</div>
       </li><li data-cat="dj">
         <div class="ora">23:30</div>
         <div class="corpo">
           <div class="nome"><i>🎧</i><a class="vai" href="https://www.instagram.com/p/DgDpB_Hq2m4/" target="_blank" rel="noopener nofollow">Fluo Party</a></div>
-          <div class="dove"><a href="/locale/sabbie-mobili-chignolo-d-isola/">Sabbie Mobili, Chignolo d'Isola</a> <span class="zona">Isola</span> <span class="verso">fonte ↗</span></div>
+          <div class="dove"><a href="/locale/sabbie-mobili-chignolo-d-isola/">Sabbie Mobili, Chignolo d'Isola</a> <span class="zona" data-z="Isola">Isola</span> <span class="verso">fonte ↗</span></div>
           <div class="kw"><span>afro</span><span>world music</span><span>fluo</span></div>
         </div>
         <div class="prezzo pay">15€</div>
@@ -666,7 +679,7 @@
         <div class="ora">23:30</div>
         <div class="corpo">
           <div class="nome"><i>🎧</i><a class="vai" href="https://www.instagram.com/p/DgH5QXzhP10/" target="_blank" rel="noopener nofollow">Gloss</a></div>
-          <div class="dove"><a href="/locale/thanka-seriate/">Thanka, Seriate</a> <span class="zona">Centro</span> <span class="verso">fonte ↗</span></div>
+          <div class="dove"><a href="/locale/thanka-seriate/">Thanka, Seriate</a> <span class="zona" data-z="Centro">Centro</span> <span class="verso">fonte ↗</span></div>
           <div class="kw"><span>nuovo format</span></div>
         </div>
         <div class="prezzo nd">n.d.</div>
@@ -674,7 +687,7 @@
         <div class="ora">23:30</div>
         <div class="corpo">
           <div class="nome"><i>🎧</i><a class="vai" href="https://www.instagram.com/reel/DgDK8MwxPQ_/" target="_blank" rel="noopener nofollow">La notte delle classi, coscritti</a></div>
-          <div class="dove">Life Club, Rovetta <span class="zona">Valli</span> <span class="verso">fonte ↗</span></div>
+          <div class="dove">Life Club, Rovetta <span class="zona" data-z="Valli">Valli</span> <span class="verso">fonte ↗</span></div>
           <div class="kw"><span>coscritti</span><span>anni 70 80 90</span></div>
         </div>
         <div class="prezzo pay">18€</div>
@@ -682,14 +695,14 @@
         <div class="ora">23:30</div>
         <div class="corpo">
           <div class="nome"><i>🎧</i><a class="vai" href="https://www.instagram.com/reel/DfmlzJmIigC/" target="_blank" rel="noopener nofollow">Marie Vaunt special guest</a></div>
-          <div class="dove"><a href="/locale/bolgia-osio-sopra/">Bolgia, Osio Sopra</a> <span class="zona">Bassa</span> <span class="verso">fonte ↗</span></div>
+          <div class="dove"><a href="/locale/bolgia-osio-sopra/">Bolgia, Osio Sopra</a> <span class="zona" data-z="Bassa">Bassa</span> <span class="verso">fonte ↗</span></div>
         </div>
         <div class="prezzo pay">20€</div>
       </li><li data-cat="live">
         <div class="ora">—</div>
         <div class="corpo">
           <div class="nome"><i>🎸</i><a class="vai" href="https://www.instagram.com/p/DgKhOb7CJcl/" target="_blank" rel="noopener nofollow">Bazzooka</a></div>
-          <div class="dove"><a href="/locale/oasi-fiorita-villongo/">Oasi Fiorita, Villongo</a> <span class="zona">Valli</span> <span class="verso">fonte ↗</span></div>
+          <div class="dove"><a href="/locale/oasi-fiorita-villongo/">Oasi Fiorita, Villongo</a> <span class="zona" data-z="Valli">Valli</span> <span class="verso">fonte ↗</span></div>
           <div class="kw"><span>anni '80</span></div>
         </div>
         <div class="prezzo">gratis</div>
@@ -697,7 +710,7 @@
         <div class="ora">—</div>
         <div class="corpo">
           <div class="nome"><i>💃</i><a class="vai" href="https://www.instagram.com/p/DgGhr_6jxOE/" target="_blank" rel="noopener nofollow">Liscio con orchestra</a></div>
-          <div class="dove"><a href="/locale/decibel-club-chignolo-d-isola/">Decibel Club, Chignolo d'Isola</a> <span class="zona">Isola</span> <span class="verso">fonte ↗</span></div>
+          <div class="dove"><a href="/locale/decibel-club-chignolo-d-isola/">Decibel Club, Chignolo d'Isola</a> <span class="zona" data-z="Isola">Isola</span> <span class="verso">fonte ↗</span></div>
           <div class="kw"><span>liscio</span><span>orchestra</span></div>
         </div>
         <div class="prezzo pay">13€</div>
@@ -705,14 +718,14 @@
         <div class="ora">—</div>
         <div class="corpo">
           <div class="nome"><i>🎧</i><a class="vai" href="https://www.instagram.com/p/DgKhOb7CJcl/" target="_blank" rel="noopener nofollow">Pikete</a></div>
-          <div class="dove"><a href="/locale/garota-de-ipanema-curno/">Garota de Ipanema, Curno</a> <span class="zona">Centro</span> <span class="verso">fonte ↗</span></div>
+          <div class="dove"><a href="/locale/garota-de-ipanema-curno/">Garota de Ipanema, Curno</a> <span class="zona" data-z="Centro">Centro</span> <span class="verso">fonte ↗</span></div>
         </div>
         <div class="prezzo nd">n.d.</div>
       </li><li data-cat="danza">
         <div class="ora">—</div>
         <div class="corpo">
           <div class="nome"><i>💃</i><a class="vai" href="https://www.instagram.com/p/DgKhOb7CJcl/" target="_blank" rel="noopener nofollow">Sabado De Salseros</a></div>
-          <div class="dove">Khale Music, Curno <span class="zona">Centro</span> <span class="verso">fonte ↗</span></div>
+          <div class="dove">Khale Music, Curno <span class="zona" data-z="Centro">Centro</span> <span class="verso">fonte ↗</span></div>
           <div class="kw"><span>latino</span></div>
         </div>
         <div class="prezzo">gratis</div>
@@ -720,7 +733,7 @@
         <div class="ora">—</div>
         <div class="corpo">
           <div class="nome"><i>✨</i><a class="vai" href="https://www.instagram.com/p/DgKhOb7CJcl/" target="_blank" rel="noopener nofollow">Saturday vibes</a></div>
-          <div class="dove"><a href="/locale/cafeteria-treviolo/">Cafeteria, Treviolo</a> <span class="zona">Centro</span> <span class="verso">fonte ↗</span></div>
+          <div class="dove"><a href="/locale/cafeteria-treviolo/">Cafeteria, Treviolo</a> <span class="zona" data-z="Centro">Centro</span> <span class="verso">fonte ↗</span></div>
         </div>
         <div class="prezzo">gratis</div>
       </li></ul>
@@ -730,11 +743,12 @@
     <footer class="piede">
     <div class="occhiello"><span>Scrivici</span></div>
     <div class="contatti"><a href="https://instagram.com/eventibergamo" rel="noopener">@eventibergamo</a></div>
-    <div class="trame"><a href="/oggi/">Oggi</a><a href="/weekend/">Weekend</a><a href="/santa-lucia-bergamo/">Santa Lucia</a><a href="/mercatini-di-natale-bergamo/">Mercatini di Natale</a><a href="/capodanno-bergamo/">Capodanno</a><a href="/2026/12/">Dicembre 2026</a><a href="/cinema/">Cinema</a><a href="/discoteche/">Discoteche</a><a href="/zona/centro/">Centro</a><a href="/zona/valli/">Valli</a><a href="/zona/bassa/">Bassa</a><a href="/zona/isola/">Isola</a><a href="/categoria/dj/">Dj set / party</a><a href="/categoria/live/">Concerti e live</a><a href="/categoria/incontro/">Incontri e libri</a><a href="/categoria/sagra/">Sagre e feste</a><a href="/categoria/altro/">Altro</a><a href="/categoria/teatro/">Teatro e spettacoli</a><a href="/categoria/mercatino/">Mercatini</a><a href="/categoria/cinema/">Cinema e proiezioni</a><a href="/categoria/visita/">Visite guidate</a><a href="/categoria/famiglia/">Con i bambini</a><a href="/categoria/aperitivo/">Aperitivi e serate</a><a href="/categoria/cena/">Cene e degustazioni</a><a href="/categoria/danza/">Danza</a><a href="/categoria/laboratorio/">Laboratori</a><a href="/categoria/sport/">Sport e outdoor</a><a href="/categoria/mostra/">Mostre e arte</a><a href="/categoria/torneo/">Giochi e tornei</a><a href="/archivio/">Archivio</a></div>
     <p class="minuto">
       Dove c'è scritto <strong>n.d.</strong> il prezzo non è pubblicato dalle fonti: chiedi all'ingresso.
-      Gli orari possono cambiare — verifica sempre sul canale dell'organizzatore.<br>
-      <a href="/">Home</a> · <a href="/archivio/">Archivio</a> · <a href="/privacy/">Privacy e cookie</a> · Bergamo, città e provincia.</p>
+      Gli orari possono cambiare — verifica sempre sul canale dell'organizzatore.</p>
+    <p class="minuto"><a href="/">Home</a> · <a href="/cinema/">Cinema</a> · <a href="/archivio/">Archivio</a> · <a href="/privacy/">Privacy e cookie</a></p>
+    <p class="minuto piede-link"><a href="/stasera/">Stasera</a> · <a href="/gratis/">Gratis</a> · <a href="/concerti/">Concerti</a> · <a href="/bambini/">Con i bambini</a> · <a href="/aperitivi/">Aperitivi</a> · <a href="/serate-fisse/">Serate fisse</a> · <a href="/locandine/">Locandine</a> · <a href="/artisti/">Dj e artisti</a> · <a href="/calendari/">Calendari</a> · <a href="/numeri/">Bergamo in numeri</a> · <a href="/per-i-locali/">Per i locali</a></p>
+    <p class="minuto aspetto">Aspetto: <button type="button" class="link" data-aspetto="g" aria-pressed="false">Testo più grande</button> · <button type="button" class="link" data-aspetto="c" aria-pressed="false">Alto contrasto</button></p>
   </footer>
   </main>
 <script type="application/ld+json">{"@context":"https://schema.org","@type":"ItemList","name":"Eventi a Bergamo — sabato 28 novembre 2026","itemListElement":[{"@type":"ListItem","position":1,"item":{"@type":"Event","name":"LOVA","startDate":"2026-11-28T00:00:00+01:00","eventStatus":"https://schema.org/EventScheduled","eventAttendanceMode":"https://schema.org/OfflineEventAttendanceMode","location":{"@type":"Place","name":"Hype Club","address":{"@type":"PostalAddress","addressRegion":"BG","addressCountry":"IT","addressLocality":"Cortenuova"}},"url":"https://eventibergamo.it/2026/11/28-sabato/","keywords":"latino, commerciale"}},{"@type":"ListItem","position":2,"item":{"@type":"Event","name":"Momento Lab","startDate":"2026-11-28T00:00:00+01:00","eventStatus":"https://schema.org/EventScheduled","eventAttendanceMode":"https://schema.org/OfflineEventAttendanceMode","location":{"@type":"Place","name":"Vibe Club","address":{"@type":"PostalAddress","addressRegion":"BG","addressCountry":"IT","addressLocality":"Treviolo"}},"url":"https://eventibergamo.it/2026/11/28-sabato/","keywords":"club"}},{"@type":"ListItem","position":3,"item":{"@type":"Event","name":"Nikita","startDate":"2026-11-28T00:00:00+01:00","eventStatus":"https://schema.org/EventScheduled","eventAttendanceMode":"https://schema.org/OfflineEventAttendanceMode","location":{"@type":"Place","name":"Nikita","address":{"@type":"PostalAddress","addressRegion":"BG","addressCountry":"IT","addressLocality":"Grumello del Monte"}},"url":"https://eventibergamo.it/2026/11/28-sabato/","keywords":"trap"}},{"@type":"ListItem","position":4,"item":{"@type":"Event","name":"Bar Florio con BSK Sound","startDate":"2026-11-28T00:30:00+01:00","eventStatus":"https://schema.org/EventScheduled","eventAttendanceMode":"https://schema.org/OfflineEventAttendanceMode","location":{"@type":"Place","name":"Zero Club","address":{"@type":"PostalAddress","addressRegion":"BG","addressCountry":"IT","addressLocality":"Bergamo"}},"url":"https://eventibergamo.it/2026/11/28-sabato/","offers":{"@type":"Offer","priceCurrency":"EUR","availability":"https://schema.org/InStock","url":"https://www.instagram.com/reel/Df2kLG_Rfmx/","price":"18"},"keywords":"club room, dj set"}},{"@type":"ListItem","position":5,"item":{"@type":"Event","name":"Mercatino dell'antiquariato","startDate":"2026-11-28T08:00:00+01:00","eventStatus":"https://schema.org/EventScheduled","eventAttendanceMode":"https://schema.org/OfflineEventAttendanceMode","location":{"@type":"Place","name":"Piazza Libertà","address":{"@type":"PostalAddress","addressRegion":"BG","addressCountry":"IT","addressLocality":"Albino"}},"url":"https://eventibergamo.it/2026/11/28-sabato/","keywords":"antiquariato"}},{"@type":"ListItem","position":6,"item":{"@type":"Event","name":"Rievocazione storica Coppa della Presolana","startDate":"2026-11-28T09:00:00+01:00","eventStatus":"https://schema.org/EventScheduled","eventAttendanceMode":"https://schema.org/OfflineEventAttendanceMode","location":{"@type":"Place","name":"Piazzale Donizetti","address":{"@type":"PostalAddress","addressRegion":"BG","addressCountry":"IT","addressLocality":"Castione della Presolana"}},"url":"https://eventibergamo.it/2026/11/28-sabato/","keywords":"auto storiche"}},{"@type":"ListItem","position":7,"item":{"@type":"Event","name":"La Casa di Babbo Natale","startDate":"2026-11-28T10:00:00+01:00","eventStatus":"https://schema.org/EventScheduled","eventAttendanceMode":"https://schema.org/OfflineEventAttendanceMode","location":{"@type":"Place","name":"Agriturismo Sadira","address":{"@type":"PostalAddress","addressRegion":"BG","addressCountry":"IT","addressLocality":"Calusco d'Adda"}},"url":"https://eventibergamo.it/2026/11/28-sabato/","keywords":"natale, bambini, babbo natale"}},{"@type":"ListItem","position":8,"item":{"@type":"Event","name":"Mercatino di Natale","startDate":"2026-11-28T10:00:00+01:00","eventStatus":"https://schema.org/EventScheduled","eventAttendanceMode":"https://schema.org/OfflineEventAttendanceMode","location":{"@type":"Place","name":"Centro paese","address":{"@type":"PostalAddress","addressRegion":"BG","addressCountry":"IT","addressLocality":"Selvino"}},"url":"https://eventibergamo.it/2026/11/28-sabato/","keywords":"natale"}},{"@type":"ListItem","position":9,"item":{"@type":"Event","name":"Oriente Day","startDate":"2026-11-28T11:00:00+01:00","eventStatus":"https://schema.org/EventScheduled","eventAttendanceMode":"https://schema.org/OfflineEventAttendanceMode","location":{"@type":"Place","name":"Spazio Fase","address":{"@type":"PostalAddress","addressRegion":"BG","addressCountry":"IT","addressLocality":"Alzano Lombardo"}},"url":"https://eventibergamo.it/2026/11/28-sabato/","offers":{"@type":"Offer","priceCurrency":"EUR","availability":"https://schema.org/InStock","url":"https://www.instagram.com/p/Dfmk-0GlaUg/","priceSpecification":{"@type":"PriceSpecification","minPrice":7,"priceCurrency":"EUR"}},"keywords":"artigianato, benessere, street food"}},{"@type":"ListItem","position":10,"item":{"@type":"Event","name":"Mercatino vintage di Baroneostu","startDate":"2026-11-28T14:00:00+01:00","eventStatus":"https://schema.org/EventScheduled","eventAttendanceMode":"https://schema.org/OfflineEventAttendanceMode","location":{"@type":"Place","name":"Daste Bergamo","address":{"@type":"PostalAddress","addressRegion":"BG","addressCountry":"IT","addressLocality":"Bergamo"}},"url":"https://eventibergamo.it/2026/11/28-sabato/","offers":{"@type":"Offer","priceCurrency":"EUR","availability":"https://schema.org/InStock","url":"https://www.instagram.com/p/Df9wejRM57R/","price":"0"},"keywords":"vintage, second hand"}},{"@type":"ListItem","position":11,"item":{"@type":"Event","name":"Safari Urbano di Bergamo Alta","startDate":"2026-11-28T14:00:00+01:00","eventStatus":"https://schema.org/EventScheduled","eventAttendanceMode":"https://schema.org/OfflineEventAttendanceMode","location":{"@type":"Place","name":"Colle Aperto","address":{"@type":"PostalAddress","addressRegion":"BG","addressCountry":"IT","addressLocality":"Bergamo"}},"url":"https://eventibergamo.it/2026/11/28-sabato/","offers":{"@type":"Offer","priceCurrency":"EUR","availability":"https://schema.org/InStock","url":"https://www.ecodibergamo.it/eventi/eppen/dettaglio/bambini/bergamo/safari-urbano-di-bergamo-alta_307801/","price":"13"},"keywords":"bambini, visita guidata"}},{"@type":"ListItem","position":12,"item":{"@type":"Event","name":"Passeggiata agronomica guidata","startDate":"2026-11-28T14:30:00+01:00","eventStatus":"https://schema.org/EventScheduled","eventAttendanceMode":"https://schema.org/OfflineEventAttendanceMode","location":{"@type":"Place","name":"Ninfea Social Club","address":{"@type":"PostalAddress","addressRegion":"BG","addressCountry":"IT","addressLocality":"Sorisole"}},"url":"https://eventibergamo.it/2026/11/28-sabato/","offers":{"@type":"Offer","priceCurrency":"EUR","availability":"https://schema.org/InStock","url":"https://www.instagram.com/p/DgCy2ODiMlg/","price":"0"},"keywords":"passeggiata, natura, guidata"}},{"@type":"ListItem","position":13,"item":{"@type":"Event","name":"Caccia al tesoro di Natale","startDate":"2026-11-28T15:00:00+01:00","eventStatus":"https://schema.org/EventScheduled","eventAttendanceMode":"https://schema.org/OfflineEventAttendanceMode","location":{"@type":"Place","name":"Vie del paese","address":{"@type":"PostalAddress","addressRegion":"BG","addressCountry":"IT","addressLocality":"Alzano Lombardo"}},"url":"https://eventibergamo.it/2026/11/28-sabato/","keywords":"caccia al tesoro, natale"}},{"@type":"ListItem","position":14,"item":{"@type":"Event","name":"Top Events, ginnastica ritmica","startDate":"2026-11-28T15:00:00+01:00","eventStatus":"https://schema.org/EventScheduled","eventAttendanceMode":"https://schema.org/OfflineEventAttendanceMode","location":{"@type":"Place","name":"ChorusLife Arena","address":{"@type":"PostalAddress","addressRegion":"BG","addressCountry":"IT","addressLocality":"Bergamo"}},"url":"https://eventibergamo.it/2026/11/28-sabato/","keywords":"ginnastica ritmica, serie a"}},{"@type":"ListItem","position":15,"item":{"@type":"Event","name":"Tornado Agata","startDate":"2026-11-28T15:00:00+01:00","eventStatus":"https://schema.org/EventScheduled","eventAttendanceMode":"https://schema.org/OfflineEventAttendanceMode","location":{"@type":"Place","name":"Teatro Donizetti","address":{"@type":"PostalAddress","addressRegion":"BG","addressCountry":"IT","addressLocality":"Bergamo"}},"url":"https://eventibergamo.it/2026/11/28-sabato/","offers":{"@type":"Offer","priceCurrency":"EUR","availability":"https://schema.org/InStock","url":"https://www.instagram.com/p/DfPnKwOEdAG/","priceSpecification":{"@type":"PriceSpecification","minPrice":5,"priceCurrency":"EUR"}},"keywords":"bambini, opera family"}},{"@type":"ListItem","position":16,"item":{"@type":"Event","name":"Punto e Punta","startDate":"2026-11-28T16:30:00+01:00","eventStatus":"https://schema.org/EventScheduled","eventAttendanceMode":"https://schema.org/OfflineEventAttendanceMode","location":{"@type":"Place","name":"Teatro di Loreto","address":{"@type":"PostalAddress","addressRegion":"BG","addressCountry":"IT","addressLocality":"Bergamo"}},"url":"https://eventibergamo.it/2026/11/28-sabato/","offers":{"@type":"Offer","priceCurrency":"EUR","availability":"https://schema.org/InStock","url":"https://www.eventi.bergamo.it/evento/%f0%9f%8e%aa-punto-e-punta-spettacolo-teatro-di-loreto-bergamo-citta/","price":"7"},"keywords":"teatro ragazzi"}},{"@type":"ListItem","position":17,"item":{"@type":"Event","name":"Donizetti Direttore Della Musica","startDate":"2026-11-28T18:00:00+01:00","eventStatus":"https://schema.org/EventScheduled","eventAttendanceMode":"https://schema.org/OfflineEventAttendanceMode","location":{"@type":"Place","name":"Teatro Donizetti","address":{"@type":"PostalAddress","addressRegion":"BG","addressCountry":"IT","addressLocality":"Bergamo"}},"url":"https://eventibergamo.it/2026/11/28-sabato/","offers":{"@type":"Offer","priceCurrency":"EUR","availability":"https://schema.org/InStock","price":"0"}}},{"@type":"ListItem","position":18,"item":{"@type":"Event","name":"Karaoke con Karaoby","startDate":"2026-11-28T18:00:00+01:00","eventStatus":"https://schema.org/EventScheduled","eventAttendanceMode":"https://schema.org/OfflineEventAttendanceMode","location":{"@type":"Place","name":"Le Pupe Bistrò, via Marconi 44","address":{"@type":"PostalAddress","addressRegion":"BG","addressCountry":"IT","addressLocality":"Ambivere"}},"url":"https://eventibergamo.it/2026/11/28-sabato/","offers":{"@type":"Offer","priceCurrency":"EUR","availability":"https://schema.org/InStock","url":"https://www.instagram.com/p/DgJ9X-2tagK/","price":"20"},"keywords":"karaoke, pizza"}},{"@type":"ListItem","position":19,"item":{"@type":"Event","name":"Cena Cantata + Dj Set","startDate":"2026-11-28T19:00:00+01:00","eventStatus":"https://schema.org/EventScheduled","eventAttendanceMode":"https://schema.org/OfflineEventAttendanceMode","location":{"@type":"Place","name":"Like It","address":{"@type":"PostalAddress","addressRegion":"BG","addressCountry":"IT","addressLocality":"Cenate Sotto"}},"url":"https://eventibergamo.it/2026/11/28-sabato/","offers":{"@type":"Offer","priceCurrency":"EUR","availability":"https://schema.org/InStock","price":"0"},"keywords":"dj set, cena cantata"}},{"@type":"ListItem","position":20,"item":{"@type":"Event","name":"Si mangia con le mani, si beve naturale","startDate":"2026-11-28T19:00:00+01:00","eventStatus":"https://schema.org/EventScheduled","eventAttendanceMode":"https://schema.org/OfflineEventAttendanceMode","location":{"@type":"Place","name":"Ninfea Social Club","address":{"@type":"PostalAddress","addressRegion":"BG","addressCountry":"IT","addressLocality":"Sorisole"}},"url":"https://eventibergamo.it/2026/11/28-sabato/","keywords":"vino naturale, cucina stellata"}},{"@type":"ListItem","position":21,"item":{"@type":"Event","name":"Festa di Sant'Andrea","startDate":"2026-11-28T19:30:00+01:00","eventStatus":"https://schema.org/EventScheduled","eventAttendanceMode":"https://schema.org/OfflineEventAttendanceMode","location":{"@type":"Place","name":"Sede Alpini","address":{"@type":"PostalAddress","addressRegion":"BG","addressCountry":"IT","addressLocality":"Gorlago"}},"url":"https://eventibergamo.it/2026/11/28-sabato/","keywords":"alpini, tradizione"}},{"@type":"ListItem","position":22,"item":{"@type":"Event","name":"Cena Cantata","startDate":"2026-11-28T20:00:00+01:00","eventStatus":"https://schema.org/EventScheduled","eventAttendanceMode":"https://schema.org/OfflineEventAttendanceMode","location":{"@type":"Place","name":"Into the Woods","address":{"@type":"PostalAddress","addressRegion":"BG","addressCountry":"IT","addressLocality":"Torre Boldone"}},"url":"https://eventibergamo.it/2026/11/28-sabato/","offers":{"@type":"Offer","priceCurrency":"EUR","availability":"https://schema.org/InStock","price":"0"},"keywords":"dj set, cena cantata"}},{"@type":"ListItem","position":23,"item":{"@type":"Event","name":"La cena spettacolo del Brina","startDate":"2026-11-28T20:00:00+01:00","eventStatus":"https://schema.org/EventScheduled","eventAttendanceMode":"https://schema.org/OfflineEventAttendanceMode","location":{"@type":"Place","name":"Brina Bistrot","address":{"@type":"PostalAddress","addressRegion":"BG","addressCountry":"IT","addressLocality":"Brignano Gera d'Adda"}},"url":"https://eventibergamo.it/2026/11/28-sabato/","offers":{"@type":"Offer","priceCurrency":"EUR","availability":"https://schema.org/InStock","url":"https://www.instagram.com/p/Df4Zu8HCPUu/","price":"35"},"keywords":"cena spettacolo, musica"}},{"@type":"ListItem","position":24,"item":{"@type":"Event","name":"Le convenienze ed inconvenienze teatrali","startDate":"2026-11-28T20:00:00+01:00","eventStatus":"https://schema.org/EventScheduled","eventAttendanceMode":"https://schema.org/OfflineEventAttendanceMode","location":{"@type":"Place","name":"Teatro Donizetti","address":{"@type":"PostalAddress","addressRegion":"BG","addressCountry":"IT","addressLocality":"Bergamo"}},"url":"https://eventibergamo.it/2026/11/28-sabato/","offers":{"@type":"Offer","priceCurrency":"EUR","availability":"https://schema.org/InStock","url":"https://www.instagram.com/p/DfPnKwOEdAG/","priceSpecification":{"@type":"PriceSpecification","minPrice":38,"priceCurrency":"EUR"}},"keywords":"opera lirica, donizetti opera"}},{"@type":"ListItem","position":25,"item":{"@type":"Event","name":"Serata Bolliti","startDate":"2026-11-28T20:00:00+01:00","eventStatus":"https://schema.org/EventScheduled","eventAttendanceMode":"https://schema.org/OfflineEventAttendanceMode","location":{"@type":"Place","name":"Arturo Lounge Bar","address":{"@type":"PostalAddress","addressRegion":"BG","addressCountry":"IT","addressLocality":"Levate"}},"url":"https://eventibergamo.it/2026/11/28-sabato/","offers":{"@type":"Offer","priceCurrency":"EUR","availability":"https://schema.org/InStock","url":"https://www.instagram.com/p/DgIICvnt3L0/","price":"45"},"keywords":"bollito, tradizione"}},{"@type":"ListItem","position":26,"item":{"@type":"Event","name":"Zola, Taleggio, Bollito","startDate":"2026-11-28T20:00:00+01:00","eventStatus":"https://schema.org/EventScheduled","eventAttendanceMode":"https://schema.org/OfflineEventAttendanceMode","location":{"@type":"Place","name":"Nxt","address":{"@type":"PostalAddress","addressRegion":"BG","addressCountry":"IT","addressLocality":"Bergamo"}},"url":"https://eventibergamo.it/2026/11/28-sabato/","offers":{"@type":"Offer","priceCurrency":"EUR","availability":"https://schema.org/InStock","price":"0"}}},{"@type":"ListItem","position":27,"item":{"@type":"Event","name":"utopia x Tassino","startDate":"2026-11-28T20:00:00+01:00","eventStatus":"https://schema.org/EventScheduled","eventAttendanceMode":"https://schema.org/OfflineEventAttendanceMode","location":{"@type":"Place","name":"Tassino Cafè","address":{"@type":"PostalAddress","addressRegion":"BG","addressCountry":"IT","addressLocality":"Bergamo"}},"url":"https://eventibergamo.it/2026/11/28-sabato/","offers":{"@type":"Offer","priceCurrency":"EUR","availability":"https://schema.org/InStock","url":"https://www.instagram.com/p/DgFL4THoa40/","price":"0"},"keywords":"dj set, aperitivo"}},{"@type":"ListItem","position":28,"item":{"@type":"Event","name":"Cena cantata anni 80-90-2000","startDate":"2026-11-28T20:30:00+01:00","eventStatus":"https://schema.org/EventScheduled","eventAttendanceMode":"https://schema.org/OfflineEventAttendanceMode","location":{"@type":"Place","name":"Bro Eat Drinks","address":{"@type":"PostalAddress","addressRegion":"BG","addressCountry":"IT","addressLocality":"Bergamo"}},"url":"https://eventibergamo.it/2026/11/28-sabato/","offers":{"@type":"Offer","priceCurrency":"EUR","availability":"https://schema.org/InStock","url":"https://www.instagram.com/reel/DfrlezPu5i9/","price":"0"},"keywords":"cena cantata, karaoke"}},{"@type":"ListItem","position":29,"item":{"@type":"Event","name":"Vipers e New Pop Orchestra, tributo Queen","startDate":"2026-11-28T20:30:00+01:00","eventStatus":"https://schema.org/EventScheduled","eventAttendanceMode":"https://schema.org/OfflineEventAttendanceMode","location":{"@type":"Place","name":"Teatro Vescovile","address":{"@type":"PostalAddress","addressRegion":"BG","addressCountry":"IT","addressLocality":"Bergamo"}},"url":"https://eventibergamo.it/2026/11/28-sabato/","keywords":"tributo, queen, orchestra"}},{"@type":"ListItem","position":30,"item":{"@type":"Event","name":"Tributo Zucchero, L'Urlo","startDate":"2026-11-28T20:45:00+01:00","eventStatus":"https://schema.org/EventScheduled","eventAttendanceMode":"https://schema.org/OfflineEventAttendanceMode","location":{"@type":"Place","name":"Auditorium Cuminetti","address":{"@type":"PostalAddress","addressRegion":"BG","addressCountry":"IT","addressLocality":"Albino"}},"url":"https://eventibergamo.it/2026/11/28-sabato/","keywords":"tributo, zucchero"}},{"@type":"ListItem","position":31,"item":{"@type":"Event","name":"Aura","startDate":"2026-11-28T21:00:00+01:00","eventStatus":"https://schema.org/EventScheduled","eventAttendanceMode":"https://schema.org/OfflineEventAttendanceMode","location":{"@type":"Place","name":"Karma Lounge","address":{"@type":"PostalAddress","addressRegion":"BG","addressCountry":"IT","addressLocality":"Treviolo"}},"url":"https://eventibergamo.it/2026/11/28-sabato/","offers":{"@type":"Offer","priceCurrency":"EUR","availability":"https://schema.org/InStock","price":"0"}}},{"@type":"ListItem","position":32,"item":{"@type":"Event","name":"Berghem Arena","startDate":"2026-11-28T21:00:00+01:00","eventStatus":"https://schema.org/EventScheduled","eventAttendanceMode":"https://schema.org/OfflineEventAttendanceMode","location":{"@type":"Place","name":"Arya Lounge","address":{"@type":"PostalAddress","addressRegion":"BG","addressCountry":"IT","addressLocality":"Romano di Lombardia"}},"url":"https://eventibergamo.it/2026/11/28-sabato/","offers":{"@type":"Offer","priceCurrency":"EUR","availability":"https://schema.org/InStock","url":"https://www.instagram.com/reel/DgNg5YjEitS/","price":"10"}}},{"@type":"ListItem","position":33,"item":{"@type":"Event","name":"Dinner Show","startDate":"2026-11-28T21:00:00+01:00","eventStatus":"https://schema.org/EventScheduled","eventAttendanceMode":"https://schema.org/OfflineEventAttendanceMode","location":{"@type":"Place","name":"Casa Costez","address":{"@type":"PostalAddress","addressRegion":"BG","addressCountry":"IT","addressLocality":"Bergamo"}},"url":"https://eventibergamo.it/2026/11/28-sabato/","keywords":"dj set, musica dal vivo"}},{"@type":"ListItem","position":34,"item":{"@type":"Event","name":"Divina","startDate":"2026-11-28T21:00:00+01:00","eventStatus":"https://schema.org/EventScheduled","eventAttendanceMode":"https://schema.org/OfflineEventAttendanceMode","location":{"@type":"Place","name":"Divina","address":{"@type":"PostalAddress","addressRegion":"BG","addressCountry":"IT","addressLocality":"Grassobbio"}},"url":"https://eventibergamo.it/2026/11/28-sabato/","offers":{"@type":"Offer","priceCurrency":"EUR","availability":"https://schema.org/InStock","price":"0"}}},{"@type":"ListItem","position":35,"item":{"@type":"Event","name":"Duo Bucolico: Champagne Tour","startDate":"2026-11-28T21:00:00+01:00","eventStatus":"https://schema.org/EventScheduled","eventAttendanceMode":"https://schema.org/OfflineEventAttendanceMode","location":{"@type":"Place","name":"Ninfea Social Club","address":{"@type":"PostalAddress","addressRegion":"BG","addressCountry":"IT","addressLocality":"Sorisole"}},"url":"https://eventibergamo.it/2026/11/28-sabato/","offers":{"@type":"Offer","priceCurrency":"EUR","availability":"https://schema.org/InStock","url":"https://www.instagram.com/p/Dfkja3NjzoH/","price":"0"},"keywords":"cantautorato, folk, cabaret"}},{"@type":"ListItem","position":36,"item":{"@type":"Event","name":"Fuori tendenza","startDate":"2026-11-28T21:00:00+01:00","eventStatus":"https://schema.org/EventScheduled","eventAttendanceMode":"https://schema.org/OfflineEventAttendanceMode","location":{"@type":"Place","name":"Paprika Jazz Club","address":{"@type":"PostalAddress","addressRegion":"BG","addressCountry":"IT","addressLocality":"Mariano al Brembo"}},"url":"https://eventibergamo.it/2026/11/28-sabato/"}},{"@type":"ListItem","position":37,"item":{"@type":"Event","name":"Karaoke 2.0: canta che ti passa","startDate":"2026-11-28T21:00:00+01:00","eventStatus":"https://schema.org/EventScheduled","eventAttendanceMode":"https://schema.org/OfflineEventAttendanceMode","location":{"@type":"Place","name":"Easy Drink & Food","address":{"@type":"PostalAddress","addressRegion":"BG","addressCountry":"IT","addressLocality":"Capriate San Gervasio"}},"url":"https://eventibergamo.it/2026/11/28-sabato/","offers":{"@type":"Offer","priceCurrency":"EUR","availability":"https://schema.org/InStock","url":"https://www.instagram.com/reel/Df2zL_iOYi0/","price":"0"},"keywords":"karaoke"}},{"@type":"ListItem","position":38,"item":{"@type":"Event","name":"Loft Hi-Fi Bar e Premium Club","startDate":"2026-11-28T21:00:00+01:00","eventStatus":"https://schema.org/EventScheduled","eventAttendanceMode":"https://schema.org/OfflineEventAttendanceMode","location":{"@type":"Place","name":"Loft","address":{"@type":"PostalAddress","addressRegion":"BG","addressCountry":"IT","addressLocality":"Azzano San Paolo"}},"url":"https://eventibergamo.it/2026/11/28-sabato/","offers":{"@type":"Offer","priceCurrency":"EUR","availability":"https://schema.org/InStock","url":"https://www.instagram.com/reel/DfzPZPrtGfJ/","price":"0"},"keywords":"deep house, vinyl, apericena"}},{"@type":"ListItem","position":39,"item":{"@type":"Event","name":"Music Night","startDate":"2026-11-28T21:00:00+01:00","eventStatus":"https://schema.org/EventScheduled","eventAttendanceMode":"https://schema.org/OfflineEventAttendanceMode","location":{"@type":"Place","name":"Posto Fisso","address":{"@type":"PostalAddress","addressRegion":"BG","addressCountry":"IT","addressLocality":"Palosco"}},"url":"https://eventibergamo.it/2026/11/28-sabato/","offers":{"@type":"Offer","priceCurrency":"EUR","availability":"https://schema.org/InStock","price":"0"},"keywords":"dj set"}},{"@type":"ListItem","position":40,"item":{"@type":"Event","name":"Sister Act","startDate":"2026-11-28T21:00:00+01:00","eventStatus":"https://schema.org/EventScheduled","eventAttendanceMode":"https://schema.org/OfflineEventAttendanceMode","location":{"@type":"Place","name":"Teatro Serassi","address":{"@type":"PostalAddress","addressRegion":"BG","addressCountry":"IT","addressLocality":"Villa d'Almè"}},"url":"https://eventibergamo.it/2026/11/28-sabato/","offers":{"@type":"Offer","priceCurrency":"EUR","availability":"https://schema.org/InStock","url":"https://www.ecodibergamo.it/eventi/eppen/dettaglio/spettacoli/villa-dalme/sister-act_306303/","price":"10"},"keywords":"commedia musicale, aido"}},{"@type":"ListItem","position":41,"item":{"@type":"Event","name":"Skinhead Fest","startDate":"2026-11-28T21:00:00+01:00","eventStatus":"https://schema.org/EventScheduled","eventAttendanceMode":"https://schema.org/OfflineEventAttendanceMode","location":{"@type":"Place","name":"Ink Club","address":{"@type":"PostalAddress","addressRegion":"BG","addressCountry":"IT","addressLocality":"Bergamo"}},"url":"https://eventibergamo.it/2026/11/28-sabato/","offers":{"@type":"Offer","priceCurrency":"EUR","availability":"https://schema.org/InStock","url":"https://www.instagram.com/reel/DgKMWA3xHt-/","price":"0"},"keywords":"punk, oi"}},{"@type":"ListItem","position":42,"item":{"@type":"Event","name":"Terra Di Mezzo - Atalanta","startDate":"2026-11-28T21:00:00+01:00","eventStatus":"https://schema.org/EventScheduled","eventAttendanceMode":"https://schema.org/OfflineEventAttendanceMode","location":{"@type":"Place","name":"Teatro San Fedele","address":{"@type":"PostalAddress","addressRegion":"BG","addressCountry":"IT","addressLocality":"Calusco d'Adda"}},"url":"https://eventibergamo.it/2026/11/28-sabato/"}},{"@type":"ListItem","position":43,"item":{"@type":"Event","name":"Unusual Cocktail Bar","startDate":"2026-11-28T21:00:00+01:00","eventStatus":"https://schema.org/EventScheduled","eventAttendanceMode":"https://schema.org/OfflineEventAttendanceMode","location":{"@type":"Place","name":"Mint Lounge","address":{"@type":"PostalAddress","addressRegion":"BG","addressCountry":"IT","addressLocality":"Chiuduno"}},"url":"https://eventibergamo.it/2026/11/28-sabato/","offers":{"@type":"Offer","priceCurrency":"EUR","availability":"https://schema.org/InStock","url":"https://www.instagram.com/p/DgFpY0jAtyB/","price":"0"},"keywords":"cocktail, drink list"}},{"@type":"ListItem","position":44,"item":{"@type":"Event","name":"What's My Age Again? 2000 Party","startDate":"2026-11-28T21:00:00+01:00","eventStatus":"https://schema.org/EventScheduled","eventAttendanceMode":"https://schema.org/OfflineEventAttendanceMode","location":{"@type":"Place","name":"NXT Bergamo","address":{"@type":"PostalAddress","addressRegion":"BG","addressCountry":"IT","addressLocality":"Bergamo"}},"url":"https://eventibergamo.it/2026/11/28-sabato/","offers":{"@type":"Offer","priceCurrency":"EUR","availability":"https://schema.org/InStock","url":"https://www.instagram.com/p/DfpN2UxG9wi/","price":"0"},"keywords":"anni 2000, party"}},{"@type":"ListItem","position":45,"item":{"@type":"Event","name":"2 Mondi, la musica di Lucio Battisti","startDate":"2026-11-28T21:30:00+01:00","eventStatus":"https://schema.org/EventScheduled","eventAttendanceMode":"https://schema.org/OfflineEventAttendanceMode","location":{"@type":"Place","name":"Torcio's Live","address":{"@type":"PostalAddress","addressRegion":"BG","addressCountry":"IT","addressLocality":"Villa di Serio"}},"url":"https://eventibergamo.it/2026/11/28-sabato/","offers":{"@type":"Offer","priceCurrency":"EUR","availability":"https://schema.org/InStock","url":"https://www.instagram.com/p/Dfudp8wh_96/","price":"10"},"keywords":"lucio battisti"}},{"@type":"ListItem","position":46,"item":{"@type":"Event","name":"Dream Up","startDate":"2026-11-28T21:30:00+01:00","eventStatus":"https://schema.org/EventScheduled","eventAttendanceMode":"https://schema.org/OfflineEventAttendanceMode","location":{"@type":"Place","name":"Dream Cafe","address":{"@type":"PostalAddress","addressRegion":"BG","addressCountry":"IT","addressLocality":"Seriate"}},"url":"https://eventibergamo.it/2026/11/28-sabato/","offers":{"@type":"Offer","priceCurrency":"EUR","availability":"https://schema.org/InStock","price":"0"},"keywords":"dj set"}},{"@type":"ListItem","position":47,"item":{"@type":"Event","name":"Hi-Fi Fever","startDate":"2026-11-28T21:30:00+01:00","eventStatus":"https://schema.org/EventScheduled","eventAttendanceMode":"https://schema.org/OfflineEventAttendanceMode","location":{"@type":"Place","name":"Sprint","address":{"@type":"PostalAddress","addressRegion":"BG","addressCountry":"IT","addressLocality":"Bergamo"}},"url":"https://eventibergamo.it/2026/11/28-sabato/","offers":{"@type":"Offer","priceCurrency":"EUR","availability":"https://schema.org/InStock","price":"0"}}},{"@type":"ListItem","position":48,"item":{"@type":"Event","name":"Karaoke night","startDate":"2026-11-28T21:30:00+01:00","eventStatus":"https://schema.org/EventScheduled","eventAttendanceMode":"https://schema.org/OfflineEventAttendanceMode","location":{"@type":"Place","name":"Eleven 11","address":{"@type":"PostalAddress","addressRegion":"BG","addressCountry":"IT","addressLocality":"Bonate Sotto"}},"url":"https://eventibergamo.it/2026/11/28-sabato/","offers":{"@type":"Offer","priceCurrency":"EUR","availability":"https://schema.org/InStock","price":"0"},"keywords":"karaoke"}},{"@type":"ListItem","position":49,"item":{"@type":"Event","name":"Ladies of Jazz","startDate":"2026-11-28T21:30:00+01:00","eventStatus":"https://schema.org/EventScheduled","eventAttendanceMode":"https://schema.org/OfflineEventAttendanceMode","location":{"@type":"Place","name":"Trattoria Pascoletto","address":{"@type":"PostalAddress","addressRegion":"BG","addressCountry":"IT","addressLocality":"Mozzo"}},"url":"https://eventibergamo.it/2026/11/28-sabato/","keywords":"jazz"}},{"@type":"ListItem","position":50,"item":{"@type":"Event","name":"Melophiles Band","startDate":"2026-11-28T21:30:00+01:00","eventStatus":"https://schema.org/EventScheduled","eventAttendanceMode":"https://schema.org/OfflineEventAttendanceMode","location":{"@type":"Place","name":"Dieci10","address":{"@type":"PostalAddress","addressRegion":"BG","addressCountry":"IT","addressLocality":"Bergamo"}},"url":"https://eventibergamo.it/2026/11/28-sabato/","offers":{"@type":"Offer","priceCurrency":"EUR","availability":"https://schema.org/InStock","price":"0"},"keywords":"rock"}},{"@type":"ListItem","position":51,"item":{"@type":"Event","name":"Play Your Music","startDate":"2026-11-28T21:30:00+01:00","eventStatus":"https://schema.org/EventScheduled","eventAttendanceMode":"https://schema.org/OfflineEventAttendanceMode","location":{"@type":"Place","name":"Be Up","address":{"@type":"PostalAddress","addressRegion":"BG","addressCountry":"IT","addressLocality":"Albino"}},"url":"https://eventibergamo.it/2026/11/28-sabato/","offers":{"@type":"Offer","priceCurrency":"EUR","availability":"https://schema.org/InStock","price":"0"}}},{"@type":"ListItem","position":52,"item":{"@type":"Event","name":"Preset by Vibe - Logic","startDate":"2026-11-28T21:30:00+01:00","eventStatus":"https://schema.org/EventScheduled","eventAttendanceMode":"https://schema.org/OfflineEventAttendanceMode","location":{"@type":"Place","name":"Vibe Club","address":{"@type":"PostalAddress","addressRegion":"BG","addressCountry":"IT","addressLocality":"Treviolo"}},"url":"https://eventibergamo.it/2026/11/28-sabato/","keywords":"pre serata"}},{"@type":"ListItem","position":53,"item":{"@type":"Event","name":"Ruvido Tributo Rock Italiano","startDate":"2026-11-28T21:30:00+01:00","eventStatus":"https://schema.org/EventScheduled","eventAttendanceMode":"https://schema.org/OfflineEventAttendanceMode","location":{"@type":"Place","name":"Dieci10","address":{"@type":"PostalAddress","addressRegion":"BG","addressCountry":"IT","addressLocality":"Bergamo"}},"url":"https://eventibergamo.it/2026/11/28-sabato/","offers":{"@type":"Offer","priceCurrency":"EUR","availability":"https://schema.org/InStock","price":"0"},"keywords":"tributo, dj set, rock"}},{"@type":"ListItem","position":54,"item":{"@type":"Event","name":"The Swing Home","startDate":"2026-11-28T21:30:00+01:00","eventStatus":"https://schema.org/EventScheduled","eventAttendanceMode":"https://schema.org/OfflineEventAttendanceMode","location":{"@type":"Place","name":"Daste","address":{"@type":"PostalAddress","addressRegion":"BG","addressCountry":"IT","addressLocality":"Bergamo"}},"url":"https://eventibergamo.it/2026/11/28-sabato/","offers":{"@type":"Offer","priceCurrency":"EUR","availability":"https://schema.org/InStock","price":"15"},"keywords":"rock"}},{"@type":"ListItem","position":55,"item":{"@type":"Event","name":"Tributo Litfiba, Arriba Litfiba","startDate":"2026-11-28T21:30:00+01:00","eventStatus":"https://schema.org/EventScheduled","eventAttendanceMode":"https://schema.org/OfflineEventAttendanceMode","location":{"@type":"Place","name":"Kraken Factory","address":{"@type":"PostalAddress","addressRegion":"BG","addressCountry":"IT","addressLocality":"Alzano Lombardo"}},"url":"https://eventibergamo.it/2026/11/28-sabato/","keywords":"tributo, litfiba"}},{"@type":"ListItem","position":56,"item":{"@type":"Event","name":"Latin Night","startDate":"2026-11-28T22:00:00+01:00","eventStatus":"https://schema.org/EventScheduled","eventAttendanceMode":"https://schema.org/OfflineEventAttendanceMode","location":{"@type":"Place","name":"Decibel Club","address":{"@type":"PostalAddress","addressRegion":"BG","addressCountry":"IT","addressLocality":"Chignolo d'Isola"}},"url":"https://eventibergamo.it/2026/11/28-sabato/","offers":{"@type":"Offer","priceCurrency":"EUR","availability":"https://schema.org/InStock","url":"https://www.instagram.com/p/DgGhr_6jxOE/","price":"13"},"keywords":"latino"}},{"@type":"ListItem","position":57,"item":{"@type":"Event","name":"Night of Eagles","startDate":"2026-11-28T22:00:00+01:00","eventStatus":"https://schema.org/EventScheduled","eventAttendanceMode":"https://schema.org/OfflineEventAttendanceMode","location":{"@type":"Place","name":"Majorelle Lounge","address":{"@type":"PostalAddress","addressRegion":"BG","addressCountry":"IT","addressLocality":"Bergamo"}},"url":"https://eventibergamo.it/2026/11/28-sabato/","offers":{"@type":"Offer","priceCurrency":"EUR","availability":"https://schema.org/InStock","url":"https://www.instagram.com/reel/DgGQAelsrT-/","price":"0"},"keywords":"musica albanese"}},{"@type":"ListItem","position":58,"item":{"@type":"Event","name":"Over Time","startDate":"2026-11-28T22:00:00+01:00","eventStatus":"https://schema.org/EventScheduled","eventAttendanceMode":"https://schema.org/OfflineEventAttendanceMode","location":{"@type":"Place","name":"Bar San Marco","address":{"@type":"PostalAddress","addressRegion":"BG","addressCountry":"IT","addressLocality":"Sarnico"}},"url":"https://eventibergamo.it/2026/11/28-sabato/","offers":{"@type":"Offer","priceCurrency":"EUR","availability":"https://schema.org/InStock","url":"https://www.instagram.com/p/DgIdmEfq6Ui/","price":"0"},"keywords":"dj set"}},{"@type":"ListItem","position":59,"item":{"@type":"Event","name":"Parasson","startDate":"2026-11-28T22:00:00+01:00","eventStatus":"https://schema.org/EventScheduled","eventAttendanceMode":"https://schema.org/OfflineEventAttendanceMode","location":{"@type":"Place","name":"JClub","address":{"@type":"PostalAddress","addressRegion":"BG","addressCountry":"IT","addressLocality":"Ponte San Pietro"}},"url":"https://eventibergamo.it/2026/11/28-sabato/","offers":{"@type":"Offer","priceCurrency":"EUR","availability":"https://schema.org/InStock","price":"15"}}},{"@type":"ListItem","position":60,"item":{"@type":"Event","name":"Ritmo Latino School Party","startDate":"2026-11-28T22:00:00+01:00","eventStatus":"https://schema.org/EventScheduled","eventAttendanceMode":"https://schema.org/OfflineEventAttendanceMode","location":{"@type":"Place","name":"Amadeus","address":{"@type":"PostalAddress","addressRegion":"BG","addressCountry":"IT","addressLocality":"Urgnano"}},"url":"https://eventibergamo.it/2026/11/28-sabato/","offers":{"@type":"Offer","priceCurrency":"EUR","availability":"https://schema.org/InStock","url":"https://www.instagram.com/p/DgH-BkzAMH8/","price":"13"},"keywords":"latino, school party"}},{"@type":"ListItem","position":61,"item":{"@type":"Event","name":"Savana Funk","startDate":"2026-11-28T22:00:00+01:00","eventStatus":"https://schema.org/EventScheduled","eventAttendanceMode":"https://schema.org/OfflineEventAttendanceMode","location":{"@type":"Place","name":"Druso","address":{"@type":"PostalAddress","addressRegion":"BG","addressCountry":"IT","addressLocality":"Ranica"}},"url":"https://eventibergamo.it/2026/11/28-sabato/","offers":{"@type":"Offer","priceCurrency":"EUR","availability":"https://schema.org/InStock","url":"https://www.instagram.com/reel/Df71ERpAVju/","price":"15"},"keywords":"funk, jazz"}},{"@type":"ListItem","position":62,"item":{"@type":"Event","name":"Side A","startDate":"2026-11-28T22:00:00+01:00","eventStatus":"https://schema.org/EventScheduled","eventAttendanceMode":"https://schema.org/OfflineEventAttendanceMode","location":{"@type":"Place","name":"In Croissanteria Lab","address":{"@type":"PostalAddress","addressRegion":"BG","addressCountry":"IT","addressLocality":"Carobbio degli Angeli"}},"url":"https://eventibergamo.it/2026/11/28-sabato/","offers":{"@type":"Offer","priceCurrency":"EUR","availability":"https://schema.org/InStock","price":"0"}}},{"@type":"ListItem","position":63,"item":{"@type":"Event","name":"Smart Pong","startDate":"2026-11-28T22:00:00+01:00","eventStatus":"https://schema.org/EventScheduled","eventAttendanceMode":"https://schema.org/OfflineEventAttendanceMode","location":{"@type":"Place","name":"Smart24","address":{"@type":"PostalAddress","addressRegion":"BG","addressCountry":"IT","addressLocality":"Nembro"}},"url":"https://eventibergamo.it/2026/11/28-sabato/","offers":{"@type":"Offer","priceCurrency":"EUR","availability":"https://schema.org/InStock","price":"0"}}},{"@type":"ListItem","position":64,"item":{"@type":"Event","name":"Tonda Bonita","startDate":"2026-11-28T22:00:00+01:00","eventStatus":"https://schema.org/EventScheduled","eventAttendanceMode":"https://schema.org/OfflineEventAttendanceMode","location":{"@type":"Place","name":"Caffetteria Nuova Rotonda","address":{"@type":"PostalAddress","addressRegion":"BG","addressCountry":"IT","addressLocality":"Urgnano"}},"url":"https://eventibergamo.it/2026/11/28-sabato/","offers":{"@type":"Offer","priceCurrency":"EUR","availability":"https://schema.org/InStock","price":"0"},"keywords":"dj set"}},{"@type":"ListItem","position":65,"item":{"@type":"Event","name":"Tributo Ligabue, LigaStory","startDate":"2026-11-28T22:00:00+01:00","eventStatus":"https://schema.org/EventScheduled","eventAttendanceMode":"https://schema.org/OfflineEventAttendanceMode","location":{"@type":"Place","name":"Fabbrica in Pedavena","address":{"@type":"PostalAddress","addressRegion":"BG","addressCountry":"IT","addressLocality":"Treviglio"}},"url":"https://eventibergamo.it/2026/11/28-sabato/","keywords":"tributo, ligabue"}},{"@type":"ListItem","position":66,"item":{"@type":"Event","name":"Yuppi Band e Dj Set","startDate":"2026-11-28T22:00:00+01:00","eventStatus":"https://schema.org/EventScheduled","eventAttendanceMode":"https://schema.org/OfflineEventAttendanceMode","location":{"@type":"Place","name":"Keller Factory","address":{"@type":"PostalAddress","addressRegion":"BG","addressCountry":"IT","addressLocality":"Curno"}},"url":"https://eventibergamo.it/2026/11/28-sabato/","offers":{"@type":"Offer","priceCurrency":"EUR","availability":"https://schema.org/InStock","price":"0"},"keywords":"tributo, dj set"}},{"@type":"ListItem","position":67,"item":{"@type":"Event","name":"Afrostation","startDate":"2026-11-28T22:30:00+01:00","eventStatus":"https://schema.org/EventScheduled","eventAttendanceMode":"https://schema.org/OfflineEventAttendanceMode","location":{"@type":"Place","name":"Al Campe","address":{"@type":"PostalAddress","addressRegion":"BG","addressCountry":"IT","addressLocality":"Isola di Fondra"}},"url":"https://eventibergamo.it/2026/11/28-sabato/","offers":{"@type":"Offer","priceCurrency":"EUR","availability":"https://schema.org/InStock","price":"0"},"keywords":"afro"}},{"@type":"ListItem","position":68,"item":{"@type":"Event","name":"BAIA - DJ set","startDate":"2026-11-28T22:30:00+01:00","eventStatus":"https://schema.org/EventScheduled","eventAttendanceMode":"https://schema.org/OfflineEventAttendanceMode","location":{"@type":"Place","name":"Baia","address":{"@type":"PostalAddress","addressRegion":"BG","addressCountry":"IT","addressLocality":"Brignano Gera d'Adda"}},"url":"https://eventibergamo.it/2026/11/28-sabato/","offers":{"@type":"Offer","priceCurrency":"EUR","availability":"https://schema.org/InStock","url":"https://www.instagram.com/p/DgF4zOCjLge/","price":"0"},"keywords":"dj set"}},{"@type":"ListItem","position":69,"item":{"@type":"Event","name":"Boomer 90/2000 Party - Il Super Show","startDate":"2026-11-28T22:30:00+01:00","eventStatus":"https://schema.org/EventScheduled","eventAttendanceMode":"https://schema.org/OfflineEventAttendanceMode","location":{"@type":"Place","name":"Discoteca Queen","address":{"@type":"PostalAddress","addressRegion":"BG","addressCountry":"IT","addressLocality":"Seriate"}},"url":"https://eventibergamo.it/2026/11/28-sabato/","keywords":"anni 90, anni 2000, show"}},{"@type":"ListItem","position":70,"item":{"@type":"Event","name":"DJ set di Kino DJ","startDate":"2026-11-28T22:30:00+01:00","eventStatus":"https://schema.org/EventScheduled","eventAttendanceMode":"https://schema.org/OfflineEventAttendanceMode","location":{"@type":"Place","name":"Jam Live Studio","address":{"@type":"PostalAddress","addressRegion":"BG","addressCountry":"IT","addressLocality":"Nembro"}},"url":"https://eventibergamo.it/2026/11/28-sabato/","offers":{"@type":"Offer","priceCurrency":"EUR","availability":"https://schema.org/InStock","url":"https://www.instagram.com/p/DfHR80kiHf4/","price":"0"},"keywords":"dj set"}},{"@type":"ListItem","position":71,"item":{"@type":"Event","name":"Kontrol","startDate":"2026-11-28T22:30:00+01:00","eventStatus":"https://schema.org/EventScheduled","eventAttendanceMode":"https://schema.org/OfflineEventAttendanceMode","location":{"@type":"Place","name":"Balzer","address":{"@type":"PostalAddress","addressRegion":"BG","addressCountry":"IT","addressLocality":"Bergamo"}},"url":"https://eventibergamo.it/2026/11/28-sabato/","offers":{"@type":"Offer","priceCurrency":"EUR","availability":"https://schema.org/InStock","price":"0"},"keywords":"house"}},{"@type":"ListItem","position":72,"item":{"@type":"Event","name":"Sabato alla Cascina: cena, musica e ballo","startDate":"2026-11-28T22:30:00+01:00","eventStatus":"https://schema.org/EventScheduled","eventAttendanceMode":"https://schema.org/OfflineEventAttendanceMode","location":{"@type":"Place","name":"Cascina del Sole","address":{"@type":"PostalAddress","addressRegion":"BG","addressCountry":"IT","addressLocality":"Carobbio degli Angeli"}},"url":"https://eventibergamo.it/2026/11/28-sabato/","offers":{"@type":"Offer","priceCurrency":"EUR","availability":"https://schema.org/InStock","url":"https://www.instagram.com/p/Dfm2odpG2Ux/","price":"0"},"keywords":"musica, ballo"}},{"@type":"ListItem","position":73,"item":{"@type":"Event","name":"Cocorita","startDate":"2026-11-28T23:00:00+01:00","eventStatus":"https://schema.org/EventScheduled","eventAttendanceMode":"https://schema.org/OfflineEventAttendanceMode","location":{"@type":"Place","name":"Coco Clubbing","address":{"@type":"PostalAddress","addressRegion":"BG","addressCountry":"IT","addressLocality":"Rogno"}},"url":"https://eventibergamo.it/2026/11/28-sabato/","offers":{"@type":"Offer","priceCurrency":"EUR","availability":"https://schema.org/InStock","price":"12"},"keywords":"latino, trap"}},{"@type":"ListItem","position":74,"item":{"@type":"Event","name":"Groove Code","startDate":"2026-11-28T23:00:00+01:00","eventStatus":"https://schema.org/EventScheduled","eventAttendanceMode":"https://schema.org/OfflineEventAttendanceMode","location":{"@type":"Place","name":"Movida The Club","address":{"@type":"PostalAddress","addressRegion":"BG","addressCountry":"IT","addressLocality":"Chiuduno"}},"url":"https://eventibergamo.it/2026/11/28-sabato/","offers":{"@type":"Offer","priceCurrency":"EUR","availability":"https://schema.org/InStock","price":"0"},"keywords":"house"}},{"@type":"ListItem","position":75,"item":{"@type":"Event","name":"Sabado Latino","startDate":"2026-11-28T23:00:00+01:00","eventStatus":"https://schema.org/EventScheduled","eventAttendanceMode":"https://schema.org/OfflineEventAttendanceMode","location":{"@type":"Place","name":"Ritrovo Brasil","address":{"@type":"PostalAddress","addressRegion":"BG","addressCountry":"IT","addressLocality":"Ponte San Pietro"}},"url":"https://eventibergamo.it/2026/11/28-sabato/","keywords":"latino"}},{"@type":"ListItem","position":76,"item":{"@type":"Event","name":"Urban","startDate":"2026-11-28T23:00:00+01:00","eventStatus":"https://schema.org/EventScheduled","eventAttendanceMode":"https://schema.org/OfflineEventAttendanceMode","location":{"@type":"Place","name":"Bobadilla","address":{"@type":"PostalAddress","addressRegion":"BG","addressCountry":"IT","addressLocality":"Dalmine"}},"url":"https://eventibergamo.it/2026/11/28-sabato/","keywords":"trap"}},{"@type":"ListItem","position":77,"item":{"@type":"Event","name":"Chéri","startDate":"2026-11-28T23:30:00+01:00","eventStatus":"https://schema.org/EventScheduled","eventAttendanceMode":"https://schema.org/OfflineEventAttendanceMode","location":{"@type":"Place","name":"CaPoGiRo Joy Club","address":{"@type":"PostalAddress","addressRegion":"BG","addressCountry":"IT","addressLocality":"Curno"}},"url":"https://eventibergamo.it/2026/11/28-sabato/","keywords":"house"}},{"@type":"ListItem","position":78,"item":{"@type":"Event","name":"Face2face","startDate":"2026-11-28T23:30:00+01:00","eventStatus":"https://schema.org/EventScheduled","eventAttendanceMode":"https://schema.org/OfflineEventAttendanceMode","location":{"@type":"Place","name":"Setai Club","address":{"@type":"PostalAddress","addressRegion":"BG","addressCountry":"IT","addressLocality":"Orio al Serio"}},"url":"https://eventibergamo.it/2026/11/28-sabato/"}},{"@type":"ListItem","position":79,"item":{"@type":"Event","name":"Fluo Party","startDate":"2026-11-28T23:30:00+01:00","eventStatus":"https://schema.org/EventScheduled","eventAttendanceMode":"https://schema.org/OfflineEventAttendanceMode","location":{"@type":"Place","name":"Sabbie Mobili","address":{"@type":"PostalAddress","addressRegion":"BG","addressCountry":"IT","addressLocality":"Chignolo d'Isola"}},"url":"https://eventibergamo.it/2026/11/28-sabato/","offers":{"@type":"Offer","priceCurrency":"EUR","availability":"https://schema.org/InStock","url":"https://www.instagram.com/p/DgDpB_Hq2m4/","price":"15"},"keywords":"afro, world music, fluo"}},{"@type":"ListItem","position":80,"item":{"@type":"Event","name":"Gloss","startDate":"2026-11-28T23:30:00+01:00","eventStatus":"https://schema.org/EventScheduled","eventAttendanceMode":"https://schema.org/OfflineEventAttendanceMode","location":{"@type":"Place","name":"Thanka","address":{"@type":"PostalAddress","addressRegion":"BG","addressCountry":"IT","addressLocality":"Seriate"}},"url":"https://eventibergamo.it/2026/11/28-sabato/","keywords":"nuovo format"}},{"@type":"ListItem","position":81,"item":{"@type":"Event","name":"La notte delle classi, coscritti","startDate":"2026-11-28T23:30:00+01:00","eventStatus":"https://schema.org/EventScheduled","eventAttendanceMode":"https://schema.org/OfflineEventAttendanceMode","location":{"@type":"Place","name":"Life Club","address":{"@type":"PostalAddress","addressRegion":"BG","addressCountry":"IT","addressLocality":"Rovetta"}},"url":"https://eventibergamo.it/2026/11/28-sabato/","offers":{"@type":"Offer","priceCurrency":"EUR","availability":"https://schema.org/InStock","url":"https://www.instagram.com/reel/DgDK8MwxPQ_/","price":"18"},"keywords":"coscritti, anni 70 80 90"}},{"@type":"ListItem","position":82,"item":{"@type":"Event","name":"Marie Vaunt special guest","startDate":"2026-11-28T23:30:00+01:00","eventStatus":"https://schema.org/EventScheduled","eventAttendanceMode":"https://schema.org/OfflineEventAttendanceMode","location":{"@type":"Place","name":"Bolgia","address":{"@type":"PostalAddress","addressRegion":"BG","addressCountry":"IT","addressLocality":"Osio Sopra"}},"url":"https://eventibergamo.it/2026/11/28-sabato/","offers":{"@type":"Offer","priceCurrency":"EUR","availability":"https://schema.org/InStock","url":"https://www.instagram.com/reel/DfmlzJmIigC/","price":"20"}}},{"@type":"ListItem","position":83,"item":{"@type":"Event","name":"Bazzooka","startDate":"2026-11-28","eventStatus":"https://schema.org/EventScheduled","eventAttendanceMode":"https://schema.org/OfflineEventAttendanceMode","location":{"@type":"Place","name":"Oasi Fiorita","address":{"@type":"PostalAddress","addressRegion":"BG","addressCountry":"IT","addressLocality":"Villongo"}},"url":"https://eventibergamo.it/2026/11/28-sabato/","offers":{"@type":"Offer","priceCurrency":"EUR","availability":"https://schema.org/InStock","price":"0"},"keywords":"anni '80"}},{"@type":"ListItem","position":84,"item":{"@type":"Event","name":"Liscio con orchestra","startDate":"2026-11-28","eventStatus":"https://schema.org/EventScheduled","eventAttendanceMode":"https://schema.org/OfflineEventAttendanceMode","location":{"@type":"Place","name":"Decibel Club","address":{"@type":"PostalAddress","addressRegion":"BG","addressCountry":"IT","addressLocality":"Chignolo d'Isola"}},"url":"https://eventibergamo.it/2026/11/28-sabato/","offers":{"@type":"Offer","priceCurrency":"EUR","availability":"https://schema.org/InStock","url":"https://www.instagram.com/p/DgGhr_6jxOE/","price":"13"},"keywords":"liscio, orchestra"}},{"@type":"ListItem","position":85,"item":{"@type":"Event","name":"Pikete","startDate":"2026-11-28","eventStatus":"https://schema.org/EventScheduled","eventAttendanceMode":"https://schema.org/OfflineEventAttendanceMode","location":{"@type":"Place","name":"Garota de Ipanema","address":{"@type":"PostalAddress","addressRegion":"BG","addressCountry":"IT","addressLocality":"Curno"}},"url":"https://eventibergamo.it/2026/11/28-sabato/"}},{"@type":"ListItem","position":86,"item":{"@type":"Event","name":"Sabado De Salseros","startDate":"2026-11-28","eventStatus":"https://schema.org/EventScheduled","eventAttendanceMode":"https://schema.org/OfflineEventAttendanceMode","location":{"@type":"Place","name":"Khale Music","address":{"@type":"PostalAddress","addressRegion":"BG","addressCountry":"IT","addressLocality":"Curno"}},"url":"https://eventibergamo.it/2026/11/28-sabato/","offers":{"@type":"Offer","priceCurrency":"EUR","availability":"https://schema.org/InStock","price":"0"},"keywords":"latino"}},{"@type":"ListItem","position":87,"item":{"@type":"Event","name":"Saturday vibes","startDate":"2026-11-28","eventStatus":"https://schema.org/EventScheduled","eventAttendanceMode":"https://schema.org/OfflineEventAttendanceMode","location":{"@type":"Place","name":"Cafeteria","address":{"@type":"PostalAddress","addressRegion":"BG","addressCountry":"IT","addressLocality":"Treviolo"}},"url":"https://eventibergamo.it/2026/11/28-sabato/","offers":{"@type":"Offer","priceCurrency":"EUR","availability":"https://schema.org/InStock","price":"0"}}}]}</script>
@@ -747,7 +761,7 @@ if(v)v.hidden=false;
 if(o===q){var h=document.querySelector(".giorno.corrente");if(h)h.classList.add("oggi");}
 })();
 </script>
-<script src="/app.js?v=a74e2bb2a4"></script>
+<script src="/app.js?v=f527339a58"></script>
 <script>(function(){var r=new URLSearchParams(location.search).get("ref");if(r&&/^[a-z0-9-]{1,30}$/i.test(r))window.goatcounter={referrer:r};})();</script><script data-goatcounter="https://eventibergamo.goatcounter.com/count" async src="/conta.js"></script>
 </body>
 </html>

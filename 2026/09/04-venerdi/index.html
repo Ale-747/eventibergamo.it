@@ -25,17 +25,30 @@
 <meta name="theme-color" content="#1F1D1B" media="(prefers-color-scheme: dark)">
 <meta name="theme-color" content="#EFE6D6" media="(prefers-color-scheme: light)">
 <link rel="preload" href="/font/archivo-latin-400-normal.woff2" as="font" type="font/woff2" crossorigin>
-<link rel="stylesheet" href="/stile.css?v=f7afceaa23">
+<link rel="stylesheet" href="/stile.css?v=bb45da4b40">
+<script>/* Aspetto: testo più grande e alto contrasto, scelti dal piede (localStorage eb_aspetto, vedi /privacy/) */
+(function(){var h=document.documentElement,K="eb_aspetto",C={g:"testo-grande",c:"contrasto"};h.classList.add("js");
+function leggi(){try{return JSON.parse(localStorage.getItem(K)||"{}")}catch(e){return {}}}
+var a=leggi();for(var k in C)if(a[k])h.classList.add(C[k]);
+function segna(){document.querySelectorAll("[data-aspetto]").forEach(function(b){b.setAttribute("aria-pressed",h.classList.contains(C[b.dataset.aspetto]))})}
+document.addEventListener("DOMContentLoaded",segna);window.ebSegnaAspetto=segna;
+document.addEventListener("click",function(e){var b=e.target.closest&&e.target.closest("[data-aspetto]");if(!b)return;
+var k=b.dataset.aspetto,on=!h.classList.contains(C[k]);h.classList.toggle(C[k],on);var a=leggi();if(on)a[k]=1;else delete a[k];
+try{if(Object.keys(a).length)localStorage.setItem(K,JSON.stringify(a));else localStorage.removeItem(K)}catch(x){}segna();});})();</script>
+<link rel="alternate" hreflang="it" href="https://eventibergamo.it/2026/09/04-venerdi/">
+<link rel="alternate" hreflang="en" href="https://eventibergamo.it/en/2026/09/04-venerdi/">
+<link rel="alternate" hreflang="x-default" href="https://eventibergamo.it/2026/09/04-venerdi/">
 </head>
 <body>
   <main class="guscio" id="app" data-giorno="2026-09-04">
     <header>
-      <div class="marchio"><a href="/"><span class="punto"></span><b>Eventibergamo</b></a></div>
+      <div class="marchio"><a href="/"><span class="punto"></span><b>Eventibergamo</b></a><nav class="lingua" aria-label="Lingua / Language"><a class="lingua-alt sel" href="/2026/09/04-venerdi/" hreflang="it" lang="it" aria-current="true">IT</a><a class="lingua-alt" href="/en/2026/09/04-venerdi/" hreflang="en" lang="en">EN</a></nav></div>
       <nav class="tabs" aria-label="Giorni vicini"><a class="tab" href="/2026/09/03-giovedi/">← giovedì 3 settembre 2026</a><a class="tab" href="/2026/09/">settembre 2026</a><a class="tab" href="/2026/09/05-sabato/">sabato 5 settembre 2026 →</a></nav>
       
       <div class="occhiello"><span>Eventi a Bergamo</span></div>
       <h1>Venerdì 4<em>settembre 2026</em></h1>
       <div class="pillola">10 eventi</div>
+      
       <p class="anticipo" id="passata" hidden>Questa giornata è passata: la trovi qui perché resti consultabile. <a href="/">Vai agli eventi di adesso</a>.</p>
       <p class="anticipo" id="e-oggi" hidden>È oggi.</p>
       <p class="sommario">Concerti, dj set, sagre, mostre e feste a Bergamo città e in provincia
@@ -47,70 +60,70 @@
         <div class="ora">20:00</div>
         <div class="corpo">
           <div class="nome"><i>🎸</i><a class="vai" href="https://www.eventi.bergamo.it/calendario/categoria/discoteche-e-locali-da-ballo-bergamo/" target="_blank" rel="noopener nofollow">Liscio con Rino Travagliante</a></div>
-          <div class="dove">Tetris, Ranica <span class="zona">Valli</span> <span class="verso">fonte ↗</span></div>
+          <div class="dove">Tetris, Ranica <span class="zona" data-z="Valli">Valli</span> <span class="verso">fonte ↗</span></div>
         </div>
         <div class="prezzo nd">n.d.</div>
       </li><li data-cat="live">
         <div class="ora">21:00</div>
         <div class="corpo">
           <div class="nome"><i>🎸</i><a class="vai" href="https://www.eventi.bergamo.it/calendario/categoria/concerti-bergamo/" target="_blank" rel="noopener nofollow">Frankie hi-nrg mc</a></div>
-          <div class="dove"><a href="/locale/nxt-station-bergamo/">NXT Station, Bergamo</a> <span class="zona">Centro</span> <span class="verso">fonte ↗</span></div>
+          <div class="dove"><a href="/locale/nxt-station-bergamo/">NXT Station, Bergamo</a> <span class="zona" data-z="Centro">Centro</span> <span class="verso">fonte ↗</span></div>
         </div>
         <div class="prezzo pay">1,5€</div>
       </li><li data-cat="live">
         <div class="ora">21:30</div>
         <div class="corpo">
           <div class="nome"><i>🎸</i><a class="vai" href="https://www.eventi.bergamo.it/calendario/categoria/concerti-bergamo/" target="_blank" rel="noopener nofollow">120 Coveriro</a></div>
-          <div class="dove">Pro Rock Beer Fest, Solza <span class="zona">Isola</span> <span class="verso">fonte ↗</span></div>
+          <div class="dove">Pro Rock Beer Fest, Solza <span class="zona" data-z="Isola">Isola</span> <span class="verso">fonte ↗</span></div>
         </div>
         <div class="prezzo nd">n.d.</div>
       </li><li data-cat="live">
         <div class="ora">21:30</div>
         <div class="corpo">
           <div class="nome"><i>🎸</i><a class="vai" href="https://www.eventi.bergamo.it/calendario/categoria/concerti-bergamo/" target="_blank" rel="noopener nofollow">ATN 2000 a Tuono</a></div>
-          <div class="dove">Sagra di Almè, Almè <span class="zona">Centro</span> <span class="verso">fonte ↗</span></div>
+          <div class="dove">Sagra di Almè, Almè <span class="zona" data-z="Centro">Centro</span> <span class="verso">fonte ↗</span></div>
         </div>
         <div class="prezzo nd">n.d.</div>
       </li><li data-cat="dj">
         <div class="ora">21:30</div>
         <div class="corpo">
           <div class="nome"><i>🎧</i><a class="vai" href="https://www.eventi.bergamo.it/calendario/categoria/discoteche-e-locali-da-ballo-bergamo/" target="_blank" rel="noopener nofollow">Afro con Dj's Vavi, Valo e Sira</a></div>
-          <div class="dove">In.con.tra, Palazzago <span class="zona">Valli</span> <span class="verso">fonte ↗</span></div>
+          <div class="dove">In.con.tra, Palazzago <span class="zona" data-z="Valli">Valli</span> <span class="verso">fonte ↗</span></div>
         </div>
         <div class="prezzo nd">n.d.</div>
       </li><li data-cat="live">
         <div class="ora">21:30</div>
         <div class="corpo">
           <div class="nome"><i>🎸</i><a class="vai" href="https://www.bergamonews.it/evento/gerundium-fest-a-casirate-dadda-il-programma-delledizione-2026/" target="_blank" rel="noopener nofollow">Deja Vu — cover 360° italiano</a></div>
-          <div class="dove">Gerundium Fest, Casirate d'Adda <span class="zona">Bassa</span> <span class="verso">fonte ↗</span></div>
+          <div class="dove">Gerundium Fest, Casirate d'Adda <span class="zona" data-z="Bassa">Bassa</span> <span class="verso">fonte ↗</span></div>
         </div>
         <div class="prezzo nd">n.d.</div>
       </li><li data-cat="live">
         <div class="ora">21:30</div>
         <div class="corpo">
           <div class="nome"><i>🎸</i><a class="vai" href="https://www.eventi.bergamo.it/calendario/categoria/concerti-bergamo/" target="_blank" rel="noopener nofollow">Evergreen</a></div>
-          <div class="dove">Festa patronale, Gorle <span class="zona">Centro</span> <span class="verso">fonte ↗</span></div>
+          <div class="dove">Festa patronale, Gorle <span class="zona" data-z="Centro">Centro</span> <span class="verso">fonte ↗</span></div>
         </div>
         <div class="prezzo nd">n.d.</div>
       </li><li data-cat="live">
         <div class="ora">21:30</div>
         <div class="corpo">
           <div class="nome"><i>🎸</i><a class="vai" href="https://www.eventi.bergamo.it/calendario/categoria/concerti-bergamo/" target="_blank" rel="noopener nofollow">Lady Lake</a></div>
-          <div class="dove">Festa Sant'Antonio, Martinengo <span class="zona">Bassa</span> <span class="verso">fonte ↗</span></div>
+          <div class="dove">Festa Sant'Antonio, Martinengo <span class="zona" data-z="Bassa">Bassa</span> <span class="verso">fonte ↗</span></div>
         </div>
         <div class="prezzo nd">n.d.</div>
       </li><li data-cat="dj">
         <div class="ora">21:30</div>
         <div class="corpo">
           <div class="nome"><i>🎧</i><a class="vai" href="https://www.eventi.bergamo.it/calendario/categoria/discoteche-e-locali-da-ballo-bergamo/" target="_blank" rel="noopener nofollow">Musica con Dj Stip &amp; Scrib</a></div>
-          <div class="dove">Oratorio Comenduno, Albino <span class="zona">Valli</span> <span class="verso">fonte ↗</span></div>
+          <div class="dove">Oratorio Comenduno, Albino <span class="zona" data-z="Valli">Valli</span> <span class="verso">fonte ↗</span></div>
         </div>
         <div class="prezzo nd">n.d.</div>
       </li><li data-cat="dj">
         <div class="ora">—</div>
         <div class="corpo">
           <div class="nome"><i>🎧</i><a class="vai" href="https://trovasagre.com/sagre/lombardia/bergamo" target="_blank" rel="noopener nofollow">Dosson Party Anni 80</a></div>
-          <div class="dove">Località Dosson, San Giovanni Bianco <span class="zona">Valli</span> <span class="verso">fonte ↗</span></div>
+          <div class="dove">Località Dosson, San Giovanni Bianco <span class="zona" data-z="Valli">Valli</span> <span class="verso">fonte ↗</span></div>
         </div>
         <div class="prezzo nd">n.d.</div>
       </li></ul>
@@ -120,11 +133,12 @@
     <footer class="piede">
     <div class="occhiello"><span>Scrivici</span></div>
     <div class="contatti"><a href="https://instagram.com/eventibergamo" rel="noopener">@eventibergamo</a></div>
-    <div class="trame"><a href="/oggi/">Oggi</a><a href="/weekend/">Weekend</a><a href="/santa-lucia-bergamo/">Santa Lucia</a><a href="/mercatini-di-natale-bergamo/">Mercatini di Natale</a><a href="/capodanno-bergamo/">Capodanno</a><a href="/2026/12/">Dicembre 2026</a><a href="/cinema/">Cinema</a><a href="/discoteche/">Discoteche</a><a href="/zona/centro/">Centro</a><a href="/zona/valli/">Valli</a><a href="/zona/bassa/">Bassa</a><a href="/zona/isola/">Isola</a><a href="/categoria/dj/">Dj set / party</a><a href="/categoria/live/">Concerti e live</a><a href="/categoria/incontro/">Incontri e libri</a><a href="/categoria/sagra/">Sagre e feste</a><a href="/categoria/altro/">Altro</a><a href="/categoria/teatro/">Teatro e spettacoli</a><a href="/categoria/mercatino/">Mercatini</a><a href="/categoria/cinema/">Cinema e proiezioni</a><a href="/categoria/visita/">Visite guidate</a><a href="/categoria/famiglia/">Con i bambini</a><a href="/categoria/aperitivo/">Aperitivi e serate</a><a href="/categoria/cena/">Cene e degustazioni</a><a href="/categoria/danza/">Danza</a><a href="/categoria/laboratorio/">Laboratori</a><a href="/categoria/sport/">Sport e outdoor</a><a href="/categoria/mostra/">Mostre e arte</a><a href="/categoria/torneo/">Giochi e tornei</a><a href="/archivio/">Archivio</a></div>
     <p class="minuto">
       Dove c'è scritto <strong>n.d.</strong> il prezzo non è pubblicato dalle fonti: chiedi all'ingresso.
-      Gli orari possono cambiare — verifica sempre sul canale dell'organizzatore.<br>
-      <a href="/">Home</a> · <a href="/archivio/">Archivio</a> · <a href="/privacy/">Privacy e cookie</a> · Bergamo, città e provincia.</p>
+      Gli orari possono cambiare — verifica sempre sul canale dell'organizzatore.</p>
+    <p class="minuto"><a href="/">Home</a> · <a href="/cinema/">Cinema</a> · <a href="/archivio/">Archivio</a> · <a href="/privacy/">Privacy e cookie</a></p>
+    <p class="minuto piede-link"><a href="/stasera/">Stasera</a> · <a href="/gratis/">Gratis</a> · <a href="/concerti/">Concerti</a> · <a href="/bambini/">Con i bambini</a> · <a href="/aperitivi/">Aperitivi</a> · <a href="/serate-fisse/">Serate fisse</a> · <a href="/locandine/">Locandine</a> · <a href="/artisti/">Dj e artisti</a> · <a href="/calendari/">Calendari</a> · <a href="/numeri/">Bergamo in numeri</a> · <a href="/per-i-locali/">Per i locali</a></p>
+    <p class="minuto aspetto">Aspetto: <button type="button" class="link" data-aspetto="g" aria-pressed="false">Testo più grande</button> · <button type="button" class="link" data-aspetto="c" aria-pressed="false">Alto contrasto</button></p>
   </footer>
   </main>
 <script type="application/ld+json">{"@context":"https://schema.org","@type":"ItemList","name":"Eventi a Bergamo — venerdì 4 settembre 2026","itemListElement":[{"@type":"ListItem","position":1,"item":{"@type":"Event","name":"Liscio con Rino Travagliante","startDate":"2026-09-04T20:00:00+02:00","eventStatus":"https://schema.org/EventScheduled","eventAttendanceMode":"https://schema.org/OfflineEventAttendanceMode","location":{"@type":"Place","name":"Tetris","address":{"@type":"PostalAddress","addressRegion":"BG","addressCountry":"IT","addressLocality":"Ranica"}},"url":"https://eventibergamo.it/2026/09/04-venerdi/"}},{"@type":"ListItem","position":2,"item":{"@type":"Event","name":"Frankie hi-nrg mc","startDate":"2026-09-04T21:00:00+02:00","eventStatus":"https://schema.org/EventScheduled","eventAttendanceMode":"https://schema.org/OfflineEventAttendanceMode","location":{"@type":"Place","name":"NXT Station","address":{"@type":"PostalAddress","addressRegion":"BG","addressCountry":"IT","addressLocality":"Bergamo"}},"url":"https://eventibergamo.it/2026/09/04-venerdi/","offers":{"@type":"Offer","priceCurrency":"EUR","availability":"https://schema.org/InStock","url":"https://www.eventi.bergamo.it/calendario/categoria/concerti-bergamo/","price":"1.5"}}},{"@type":"ListItem","position":3,"item":{"@type":"Event","name":"120 Coveriro","startDate":"2026-09-04T21:30:00+02:00","eventStatus":"https://schema.org/EventScheduled","eventAttendanceMode":"https://schema.org/OfflineEventAttendanceMode","location":{"@type":"Place","name":"Pro Rock Beer Fest","address":{"@type":"PostalAddress","addressRegion":"BG","addressCountry":"IT","addressLocality":"Solza"}},"url":"https://eventibergamo.it/2026/09/04-venerdi/"}},{"@type":"ListItem","position":4,"item":{"@type":"Event","name":"ATN 2000 a Tuono","startDate":"2026-09-04T21:30:00+02:00","eventStatus":"https://schema.org/EventScheduled","eventAttendanceMode":"https://schema.org/OfflineEventAttendanceMode","location":{"@type":"Place","name":"Sagra di Almè","address":{"@type":"PostalAddress","addressRegion":"BG","addressCountry":"IT","addressLocality":"Almè"}},"url":"https://eventibergamo.it/2026/09/04-venerdi/"}},{"@type":"ListItem","position":5,"item":{"@type":"Event","name":"Afro con Dj's Vavi, Valo e Sira","startDate":"2026-09-04T21:30:00+02:00","eventStatus":"https://schema.org/EventScheduled","eventAttendanceMode":"https://schema.org/OfflineEventAttendanceMode","location":{"@type":"Place","name":"In.con.tra","address":{"@type":"PostalAddress","addressRegion":"BG","addressCountry":"IT","addressLocality":"Palazzago"}},"url":"https://eventibergamo.it/2026/09/04-venerdi/"}},{"@type":"ListItem","position":6,"item":{"@type":"Event","name":"Deja Vu — cover 360° italiano","startDate":"2026-09-04T21:30:00+02:00","eventStatus":"https://schema.org/EventScheduled","eventAttendanceMode":"https://schema.org/OfflineEventAttendanceMode","location":{"@type":"Place","name":"Gerundium Fest","address":{"@type":"PostalAddress","addressRegion":"BG","addressCountry":"IT","addressLocality":"Casirate d'Adda"}},"url":"https://eventibergamo.it/2026/09/04-venerdi/"}},{"@type":"ListItem","position":7,"item":{"@type":"Event","name":"Evergreen","startDate":"2026-09-04T21:30:00+02:00","eventStatus":"https://schema.org/EventScheduled","eventAttendanceMode":"https://schema.org/OfflineEventAttendanceMode","location":{"@type":"Place","name":"Festa patronale","address":{"@type":"PostalAddress","addressRegion":"BG","addressCountry":"IT","addressLocality":"Gorle"}},"url":"https://eventibergamo.it/2026/09/04-venerdi/"}},{"@type":"ListItem","position":8,"item":{"@type":"Event","name":"Lady Lake","startDate":"2026-09-04T21:30:00+02:00","eventStatus":"https://schema.org/EventScheduled","eventAttendanceMode":"https://schema.org/OfflineEventAttendanceMode","location":{"@type":"Place","name":"Festa Sant'Antonio","address":{"@type":"PostalAddress","addressRegion":"BG","addressCountry":"IT","addressLocality":"Martinengo"}},"url":"https://eventibergamo.it/2026/09/04-venerdi/"}},{"@type":"ListItem","position":9,"item":{"@type":"Event","name":"Musica con Dj Stip & Scrib","startDate":"2026-09-04T21:30:00+02:00","eventStatus":"https://schema.org/EventScheduled","eventAttendanceMode":"https://schema.org/OfflineEventAttendanceMode","location":{"@type":"Place","name":"Oratorio Comenduno","address":{"@type":"PostalAddress","addressRegion":"BG","addressCountry":"IT","addressLocality":"Albino"}},"url":"https://eventibergamo.it/2026/09/04-venerdi/"}},{"@type":"ListItem","position":10,"item":{"@type":"Event","name":"Dosson Party Anni 80","startDate":"2026-09-04","eventStatus":"https://schema.org/EventScheduled","eventAttendanceMode":"https://schema.org/OfflineEventAttendanceMode","location":{"@type":"Place","name":"Località Dosson","address":{"@type":"PostalAddress","addressRegion":"BG","addressCountry":"IT","addressLocality":"San Giovanni Bianco"}},"url":"https://eventibergamo.it/2026/09/04-venerdi/"}}]}</script>
@@ -137,7 +151,7 @@ if(v)v.hidden=false;
 if(o===q){var h=document.querySelector(".giorno.corrente");if(h)h.classList.add("oggi");}
 })();
 </script>
-<script src="/app.js?v=a74e2bb2a4"></script>
+<script src="/app.js?v=f527339a58"></script>
 <script>(function(){var r=new URLSearchParams(location.search).get("ref");if(r&&/^[a-z0-9-]{1,30}$/i.test(r))window.goatcounter={referrer:r};})();</script><script data-goatcounter="https://eventibergamo.goatcounter.com/count" async src="/conta.js"></script>
 </body>
 </html>

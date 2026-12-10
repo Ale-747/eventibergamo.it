@@ -151,7 +151,8 @@ function riga(e, i, icona, data) {
   const salvato = SALVATI.has(k);
   const locale = e.luogo && STATO.dati.locali?.[e.luogo];
   const luogo = locale ? `<a href="/locale/${esc(locale)}/">${esc(e.luogo)}</a>` : esc(e.luogo ?? "");
-  const zona = e.zona ? `<span class="zona">${esc(e.zona)}</span>` : "";
+  const zona = zonaHtml(e.zona);
+  const nuovo = eNuovo(e);
   // "fonte ↗" solo quando la riga porta fuori dal sito (evento senza pagina).
   const verso = !e.pagina && e.link ? `<span class="verso">${e.cerca ? "cerca su Google ↗" : "fonte ↗"}</span>` : "";
   const dest = versoEvento(e);
@@ -159,14 +160,17 @@ function riga(e, i, icona, data) {
   const kw = e.keyword?.length
     ? `<div class="kw">${e.keyword.map((k) =>
         `<button type="button" data-kw="${esc(k)}" aria-pressed="false">${esc(k)}</button>`).join("")}</div>` : "";
-  const testo = norm([e.nome, e.luogo, e.comune, e.zona, ...(e.keyword ?? [])].join(" "));
+  // Nel testo cercabile anche categoria ed etichetta («concerti» trova i live) e «gratis».
+  const cat = STATO.dati.categorie.find((c) => c.chiave === e.categoria);
+  const testo = norm([e.nome, e.luogo, e.comune, e.zona, e.categoria, cat?.etichetta,
+    e.prezzo?.tipo === "gratis" ? "gratis" : "", ...(e.keyword ?? [])].join(" "));
   return `<li data-i="${i}" data-k="${esc(k)}" data-cat="${esc(e.categoria)}" data-zona="${esc(e.zona ?? "")}"
       data-f="${fasciaDi(e.ora)}" data-ora="${esc(e.ora ?? "")}"${
       ["gratis", "nd", undefined].includes(e.prezzo?.tipo) ? ' data-gratis="1"' : ""}${
-      ""}${e.keyword?.length ? ` data-kw="${esc(e.keyword.join("|"))}"` : ""} data-t="${esc(testo)}">
+      nuovo ? ' data-nuovo="1"' : ""}${e.keyword?.length ? ` data-kw="${esc(e.keyword.join("|"))}"` : ""} data-t="${esc(testo)}">
       ${ore(e)}
       <div class="corpo">
-        <div class="nome"><i>${esc(icona)}</i>${nome}</div>
+        <div class="nome"><i>${esc(icona)}</i>${nome}${nuovo ? '<span class="nuovo">nuovo</span>' : ""}</div>
         <div class="dove">${luogo} ${zona} ${verso}</div>${kw}
       </div>
       <div class="${p.cls}">${esc(p.testo)}</div>
@@ -356,7 +360,7 @@ const TITOLI = {
 
 function filtriVuoti(quando) {
   return { quando, q: "", cat: new Set(), zona: new Set(), fascia: new Set(),
-           gratis: false, top: false, kw: new Set(), salvati: false, vicino: false };
+           gratis: false, top: false, kw: new Set(), salvati: false, vicino: false, nuovi: false };
 }
 
 function leggiIndirizzo(f) {
@@ -399,6 +403,12 @@ function chip(attr, val, testo, on, icona = "") {
 
 /* Le pagine di stagione (Santa Lucia, mercatini, Capodanno): una fila di link sotto il titolo,
    finché la data di `fino` non è passata. Stesso markup di link_stagione() in statico.py. */
+/* Bergamo in numeri: una porta sotto il titolo (stesse di porte_pagine() in statico.py). */
+const ICONA_NUM = '<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><path d="M4 20V10M10 20V4M16 20v-7M22 20H2"/></svg>';
+function portePagine(oggi) {
+  return `<nav class="tabs porte" aria-label="Altre viste"><a class="tab porta" href="/numeri/">${ICONA_NUM}Bergamo in numeri</a></nav>`;
+}
+
 function linkSpeciali(dati, oggi) {
   const voci = (dati.speciali ?? []).filter((s) => s.fino >= oggi);
   if (!voci.length) return "";
@@ -418,7 +428,44 @@ function rimettiScorrimento(prima) {
   }));
 }
 
+/* La vista a orari mostra un giorno solo, quello scelto nella riga «quando» in alto: con Tutto o
+   Weekend (più giorni) si passa al primo di quei giorni, e la riga lo mostra acceso. */
+function giornoPerOrari() {
+  const f = STATO.f;
+  if (!STATO.griglia || STATO.giorno || /^\d{4}-/.test(f.quando) || ["oggi", "domani", "stasera"].includes(f.quando)) return;
+  const disp = STATO.dati.giorni.map((g) => g.data).filter((d) => d >= STATO.oggi);
+  const primo = giorniScelti(f, STATO.oggi, disp).giorni.find((d) => disp.includes(d)) ?? disp[0];
+  if (primo) f.quando = primo === STATO.oggi ? "oggi" : primo;
+}
+
+/* Con la mappa (o gli orari) aperta, cambiare un filtro non deve spostare la pagina: sopra possono
+   comparire o sparire pezzi (Adesso, locandine), e la vista scivolava giù fino alla lista. Si tiene
+   ferma la mappa dov'era sullo schermo. */
+function vistaAncorata() {
+  if (document.body.classList.contains("mappa-piena")) return null;
+  const el = STATO?.mappaAperta ? $("#mappa-blocco") : STATO?.griglia ? $("#griglia") : null;
+  return el && !el.hidden ? { sel: STATO.mappaAperta ? "#mappa-blocco" : "#griglia", top: el.getBoundingClientRect().top } : null;
+}
+function rimettiAncora(a) {
+  const el = a && $(a.sel);
+  if (!el || el.hidden) return;
+  const d = el.getBoundingClientRect().top - a.top;
+  if (Math.abs(d) > 1) scrollBy({ top: d, behavior: "instant" });
+}
+
+/* Il selettore di lingua (IT · EN) lo scrive statico.py; app.js rifà la testata, quindi lo si tiene
+   da parte e lo si rimette nella riga del marchio, accanto a Profilo, a ogni disegno. */
+let LINGUA = null;
+function rimettiLingua() {
+  LINGUA ??= document.querySelector("nav.lingua");
+  const m = document.querySelector("#app .testata .marchio, .testata .marchio");
+  if (LINGUA && m && LINGUA.parentNode !== m) m.appendChild(LINGUA);
+}
+
 function render() {
+  LINGUA ??= document.querySelector("nav.lingua");
+  const ancora = vistaAncorata();
+  giornoPerOrari();
   // La mappa non si rifà a ogni filtro: la sua cornice passa così com'è nella pagina nuova
   // (prima la si buttava e ricaricava tutta, a ogni giorno scelto).
   chiudiScheda();
@@ -459,7 +506,8 @@ function render() {
     }).join("");
     const eOggi = g.data === oggi;
     return `<section class="giorno${eOggi ? " oggi" : ""}" id="g-${g.data}" data-d="${g.data}">
-        <h2><a href="${urlGiorno(g.data)}">${esc(g.etichetta)}</a>${eOggi ? '<span class="oggi-bollo">oggi</span>' : ""}</h2>
+        <h2><a href="${urlGiorno(g.data)}">${esc(g.etichetta)}</a>${eOggi ? '<span class="oggi-bollo">oggi</span>' : ""}${meteoGiorno(g)}</h2>
+        ${avvisoPioggia(g)}
         <ul class="lista">${righe}</ul>
         ${g.nota ? `<p class="nota">${esc(g.nota)}</p>` : ""}
         ${bloccoCinema(g.data)}
@@ -506,10 +554,12 @@ function render() {
       <p class="sottotitolo">${nEventi} eventi in città e provincia${
         [...nelPeriodo].some((d) => cinemaDelGiorno(d).length) ? ", più i film in sala" : ""}. Tocca un evento per i dettagli e la fonte.</p>
       ${linkSpeciali(dati, oggi)}
+      ${portePagine(oggi)}
       ${invito()}
     </header>`;
   $("#app").innerHTML = `
     ${testata}
+    ${bloccoAdesso()}
     ${giorno ? "" : filaLocandine()}
 
     <div class="barra" id="barra">
@@ -520,11 +570,11 @@ function render() {
       </div>
       ${giorno ? "" : `<div class="quando-riga" id="filtro-quando" role="group" aria-label="Quando">${rapidi}<span class="sep"></span>${giorniBtn}</div>`}
       <div class="vista" role="group" aria-label="Come vedere gli eventi">
-        <button type="button" class="${STATO.mappaAperta ? "" : "sel"}" data-vista="lista" aria-pressed="${!STATO.mappaAperta}">☰ Lista</button>
-        <button type="button" class="${STATO.mappaAperta ? "sel" : ""}" data-vista="mappa" aria-pressed="${!!STATO.mappaAperta}">⌖ Mappa</button>
+        <button type="button" class="${STATO.mappaAperta || STATO.griglia ? "" : "sel"}" data-vista="lista" aria-pressed="${!STATO.mappaAperta && !STATO.griglia}"><span class="vi" aria-hidden="true">☰ </span>Lista</button>
+        <button type="button" class="${STATO.mappaAperta ? "sel" : ""}" data-vista="mappa" aria-pressed="${!!STATO.mappaAperta}"><span class="vi" aria-hidden="true">⌖ </span>Mappa</button>
+        <button type="button" class="${STATO.griglia ? "sel" : ""}" data-vista="orari" aria-pressed="${!!STATO.griglia}"><span class="vi" aria-hidden="true">▦ </span>Orari</button>
       </div>
     </div>
-    ${bloccoMappa()}
 
     <section class="filtri" aria-label="Filtri">
       <div class="tessere" id="filtro-cat" role="group" aria-label="Categoria">${tessere}</div>
@@ -533,6 +583,9 @@ function render() {
           <span class="icona-filtri" aria-hidden="true"></span>Filtri<b id="n-filtri" hidden></b></button>
         <button type="button" class="bott-filtri" id="solo-salvati" aria-pressed="false" hidden>★ Salvati <b></b></button>
         <button type="button" class="bott-filtri" id="vicino" aria-pressed="${f.vicino}">${ICONA_POS}<span>Vicino a me</span></button>
+        <button type="button" class="bott-filtri" id="nuovi" aria-pressed="false" hidden>✦ Novità</button>
+        <button type="button" class="bott-filtri" id="scorri">↔ Scorri</button>
+        <button type="button" class="bott-filtri" id="immagine" hidden>Crea l'immagine</button>
         <p id="conteggio" aria-live="polite"></p>
         <button type="button" class="link" data-azione="azzera" hidden>Azzera i filtri</button>
       </div>
@@ -562,6 +615,8 @@ function render() {
         </div>
       </dialog>
     </section>
+    ${bloccoMappa()}
+    <section class="griglia" id="griglia" aria-label="Gli eventi per orario" hidden></section>
     <p class="vuoto" id="vuoto" hidden></p>
     ${sezioni}
     <p class="altri-giorni" id="altri-giorni" hidden><button type="button" class="bott"></button></p>
@@ -570,10 +625,13 @@ function render() {
   `;
 
   if (cornice) document.querySelector("#mappa-blocco .mappa-cornice").replaceWith(cornice);
+  window.ebSegnaAspetto?.();
   collega();
   applicaFiltri();
   rimettiScorrimento(scorrimento);
   if (STATO.mappaAperta) apriMappa();
+  rimettiLingua();
+  rimettiAncora(ancora);
 }
 
 function collega() {
@@ -590,6 +648,14 @@ function collega() {
     $("#pannello-filtri").showModal(); aggiornaMostraKw();
   });
   document.querySelectorAll("#app [data-vista]").forEach((b) => b.addEventListener("click", () => {
+    if (b.dataset.vista === "orari") {
+      STATO.griglia = !STATO.griglia;
+      if (STATO.mappaAperta) chiudiMappa();
+      render();
+      if (STATO.griglia) $("#griglia").scrollIntoView({ block: "start" });
+      return;
+    }
+    if (STATO.griglia) { STATO.griglia = false; aggiornaGriglia(); aggiornaAdesso(); segnaVista(); }
     if (b.dataset.vista === "mappa") {
       apriMappa();
       if (!TELEFONO()) $("#mappa-blocco").scrollIntoView({ block: "start" });
@@ -626,6 +692,21 @@ function collega() {
     }));
   }
   $("#vicino")?.addEventListener("click", alternaVicino);
+  $("#scorri")?.addEventListener("click", apriScorri);
+  $("#immagine")?.addEventListener("click", immagineSalvati);
+  $("#nuovi")?.addEventListener("click", () => {
+    if (!NOVITA.attivo) {
+      attivaNovita();
+      aggiornaNovita();
+      avviso("Fatto: dalla prossima visita trovi segnati gli eventi aggiunti nel frattempo.");
+      return;
+    }
+    f.nuovi = !f.nuovi;
+    applicaFiltri();
+  });
+  document.querySelector('#app [data-azione="spegni-novita"]')?.addEventListener("click", () => {
+    spegniNovita(); f.nuovi = false; render(); avviso("Novità spente: il sito non ricorda più le tue visite.");
+  });
   $("#solo-salvati")?.addEventListener("click", () => {
     f.salvati = !f.salvati;
     applicaFiltri();
@@ -840,16 +921,21 @@ function aggiornaMostraKw() {
 }
 
 function applicaFiltri() {
+  const ancora = vistaAncorata();
+  applicaFiltriDentro();
+  rimettiAncora(ancora);
+}
+function applicaFiltriDentro() {
   const { f, oggi } = STATO;
   if (f.vicino && STATO.posizione) ordinaVicino();
   $("#vicino")?.classList.toggle("acceso", !!f.vicino);
   $("#vicino")?.setAttribute("aria-pressed", !!f.vicino);
   // «Salvati»: tutti i giorni, solo gli eventi con la stella.
   const disponibili = STATO.dati.giorni.map((g) => g.data);
-  const scelta = f.salvati ? { giorni: disponibili, ripiego: false } : giorniScelti(f, oggi, disponibili);
+  const scelta = f.salvati || f.nuovi ? { giorni: disponibili, ripiego: false } : giorniScelti(f, oggi, disponibili);
   const giorni = new Set(scelta.giorni);
   const q = norm(f.q).split(" ").filter(Boolean);
-  const testoOk = (t) => q.every((p) => t.includes(p));
+  const testoOk = (t) => q.every((p) => parolaOk(p, t));
   const stasera = f.quando === "stasera";
   // "Film in sala" è un chip di categoria come gli altri: da solo spegne gli eventi,
   // un'altra categoria senza di lui spegne i film.
@@ -883,7 +969,7 @@ function applicaFiltri() {
         && (!stasera || !d.ora || d.ora >= "17:00" || d.f === "notte")
         && (!f.gratis || d.gratis) && (!f.top || d.top) && testoOk(d.t);
       if (base && d.kw) d.kw.split("|").forEach((k) => kwVisti.add(k));
-      const mostra = base && kwOk(d) && (!f.salvati || SALVATI.has(d.k));
+      const mostra = base && kwOk(d) && (!f.salvati || SALVATI.has(d.k)) && (!f.nuovi || d.nuovo);
       li.hidden = !mostra;
       if (mostra) n += 1;
       li.classList.toggle("primo", mostra && n === 1);
@@ -925,7 +1011,7 @@ function applicaFiltri() {
   // non se nei primi sette non resta niente. La mappa li conta comunque (usa `hidden`, non questa classe).
   const sezioni = [...document.querySelectorAll("#app section.giorno[data-d]")];
   const limite = piuGiorni(oggi, GIORNI_A_VISTA - 1);
-  const taglia = f.quando === "tutto" && !STATO.tuttiGiorni && !f.salvati && !q.length
+  const taglia = f.quando === "tutto" && !STATO.tuttiGiorni && !f.salvati && !f.nuovi && !STATO.griglia && !q.length
     && sezioni.some((s) => !s.hidden && s.dataset.d <= limite);
   const oltre = sezioni.filter((s) => {
     const via = taglia && !s.hidden && s.dataset.d > limite;
@@ -982,8 +1068,11 @@ function applicaFiltri() {
   accendi("gratis", () => f.gratis);
   accendi("top", () => f.top);
 
-  const nAttivi = f.cat.size + f.zona.size + f.fascia.size + f.gratis + f.top + f.kw.size + f.salvati;
+  const nAttivi = f.cat.size + f.zona.size + f.fascia.size + f.gratis + f.top + f.kw.size + f.salvati + !!f.nuovi;
   aggiornaSalvati();
+  aggiornaNovita();
+  const im = $("#immagine");
+  if (im) im.hidden = !f.salvati;
   const parti = [`<b>${nEv}</b> ${nEv === 1 ? "evento" : "eventi"}`];
   if (nFilm) parti.push(`<b>${nFilm}</b> film al cinema`);
   if (nSempre) parti.push(`<b>${nSempre}</b> aperti più giorni`);
@@ -1020,6 +1109,8 @@ function applicaFiltri() {
 
   scriviIndirizzo();
   aggiornaMappa();
+  aggiornaAdesso();
+  aggiornaGriglia();
 }
 
 function piede(dati) {
@@ -1032,7 +1123,16 @@ function piede(dati) {
       non è pubblicato dalle fonti: chiedi all'ingresso. Gli orari possono cambiare — verifica sempre sul canale
       dell'organizzatore.</p>
     <p class="minuto"><button type="button" class="link" data-azione="tour">Come funziona il sito</button> ·
-      <a href="/cinema/">Cinema</a> · <a href="/archivio/">Archivio</a> · <a href="/privacy/">Privacy e cookie</a></p>
+      <a href="/cinema/">Cinema</a> ·
+      <a href="/archivio/">Archivio</a> · <a href="/privacy/">Privacy e cookie</a></p>
+    <p class="minuto piede-link"><a href="/stasera/">Stasera</a> · <a href="/gratis/">Gratis</a> · <a href="/concerti/">Concerti</a> ·
+      <a href="/bambini/">Con i bambini</a> · <a href="/aperitivi/">Aperitivi</a> · <a href="/serate-fisse/">Serate fisse</a> ·
+      <a href="/locandine/">Locandine</a> · <a href="/artisti/">Dj e artisti</a> · <a href="/calendari/">Calendari</a> ·
+      <a href="/numeri/">Bergamo in numeri</a> · <a href="/per-i-locali/">Per i locali</a></p>
+    <p class="minuto aspetto">Aspetto: <button type="button" class="link" data-aspetto="g" aria-pressed="false">Testo più grande</button> ·
+      <button type="button" class="link" data-aspetto="c" aria-pressed="false">Alto contrasto</button>${
+      NOVITA.attivo ? ' · <button type="button" class="link" data-azione="spegni-novita">Spegni le novità</button>' : ""}</p>
+    ${dati.meteo_fonte ? `<p class="minuto">Meteo: previsioni per Bergamo città di <a href="https://open-meteo.com/" rel="noopener">Open-Meteo.com</a> (CC BY 4.0).</p>` : ""}
     ${bloccoInstalla()}
   </footer>`;
 }
@@ -1185,7 +1285,8 @@ function bloccoMappa() {
 
 function segnaVista() {
   document.querySelectorAll("#app [data-vista]").forEach((b) => {
-    const on = (b.dataset.vista === "mappa") === !!STATO.mappaAperta;
+    const v = STATO.mappaAperta ? "mappa" : STATO.griglia ? "orari" : "lista";
+    const on = b.dataset.vista === v;
     b.classList.toggle("sel", on);
     b.setAttribute("aria-pressed", on);
   });
@@ -1696,12 +1797,18 @@ const TOUR = [
   { cerca: [".testata .speciali"], facoltativo: true,
     titolo: "Santa Lucia, mercatini, Capodanno",
     testo: "Sotto il titolo, le pagine delle feste: bancarelle e letterine di Santa Lucia, i mercatini di Natale paese per paese, cenoni e serate di Capodanno. Si aggiornano con il resto del sito." },
+  { cerca: ["#adesso"], facoltativo: true,
+    titolo: "Adesso e tra poco",
+    testo: "In cima, quello che è in corso e quello che comincia nelle prossime tre ore, con «tra 40 min» o «fino alle 4». Si aggiorna da solo ogni minuto; con ricerca o filtri accesi si nasconde." },
+  { cerca: [".testata .porte"],
+    titolo: "Bergamo in numeri",
+    testo: "Sotto il titolo, «Bergamo in numeri» mostra quanti eventi abbiamo pubblicato, per mese, giorno della settimana, zona, categoria e locale." },
   { cerca: ["#vetrine"], facoltativo: true,
     titolo: "Dj set e discoteche",
     testo: "In cima, le serate da ballare dei prossimi giorni, con la loro locandina. Scorri di lato e tocca una locandina per aprire la pagina della serata. Con ricerca o filtri accesi la fila si nasconde." },
   { cerca: [".barra"],
     titolo: "Cerca e scegli il giorno",
-    testo: "Scrivi un nome, un locale, un comune o un film. Sotto, quando: tutto, oggi, stasera (dalle 17), domani, il weekend che viene, o un giorno preciso. In «Tutto» vedi una settimana: il bottone in fondo apre i giorni dopo. La barra ti segue mentre scorri. Anche la pagina di ogni giorno (tocca il titolo di un giorno) ha questi filtri. Cinema e archivio delle serate passate sono in fondo alla pagina." },
+    testo: "Scrivi un nome, un locale, un comune, un artista o un film. Sotto, quando: tutto, oggi, stasera (dalle 17), domani, il weekend che viene, o un giorno preciso. In «Tutto» vedi una settimana: il bottone in fondo apre i giorni dopo. La barra ti segue mentre scorri. Anche la pagina di ogni giorno (tocca il titolo di un giorno) ha questi filtri. Cinema e archivio delle serate passate sono in fondo alla pagina." },
   { cerca: ["#filtro-cat"],
     titolo: "Categorie",
     testo: "Tocca una o più categorie: concerti, sagre, teatro… Il numero dice quanti eventi ci sono con il giorno e gli altri filtri che hai scelto. «Film in sala» mostra i film del giorno. Ritocca per spegnerle." },
@@ -1709,14 +1816,17 @@ const TOUR = [
     titolo: "Altri filtri",
     testo: "«Filtri» apre il pannello con zona e orario (anche più d'uno), «Gratis / n.d.» (gratis, o prezzo non pubblicato dalle fonti) e le parole chiave (puoi accenderne più d'una: basta che l'evento ne abbia una). Il numero dice quanti ne hai accesi; «Azzera i filtri» rimette tutto." },
   { cerca: [".vista"],
-    titolo: "Lista o mappa",
-    testo: "«Mappa» mostra dove sono gli eventi a vista, e segue i filtri. Da lontano i posti vicini si raggruppano in un cerchio col numero degli eventi: toccalo per avvicinarti. Ogni punto ha l'icona della categoria; toccalo: si accende e in fondo alla mappa appare la scheda con cosa c'è lì, e da lì tocchi un evento per aprirne la pagina. Bordo tratteggiato = sappiamo solo il comune, non il posto esatto. «Lista» la richiude. La prima volta ci mette qualche secondo: una barra mostra a che punto è, e se non arriva c'è «Riprova». Sul telefono la mappa si apre a tutto schermo, con giorni e filtri in alto: «×» o il tasto indietro la chiudono." },
+    titolo: "Lista, mappa o orari",
+    testo: "«Orari» mette un giorno in griglia, come il programma di un festival: le ore in orizzontale, i posti uno per riga, il colore dice se è una serata da ballare, musica dal vivo o altro, e una linea segna adesso. Il giorno e i filtri sono quelli in alto (con «Tutto» o «Weekend» mostra il primo giorno); tocca una barra per aprire l'evento, sul telefono scorri di lato. «Mappa» mostra dove sono gli eventi a vista, e segue i filtri. Da lontano i posti vicini si raggruppano in un cerchio col numero degli eventi: toccalo per avvicinarti. Ogni punto ha l'icona della categoria; toccalo: si accende e in fondo alla mappa appare la scheda con cosa c'è lì, e da lì tocchi un evento per aprirne la pagina. Bordo tratteggiato = sappiamo solo il comune, non il posto esatto. «Lista» la richiude. La prima volta ci mette qualche secondo: una barra mostra a che punto è, e se non arriva c'è «Riprova». Sul telefono la mappa si apre a tutto schermo, con giorni e filtri in alto: «×» o il tasto indietro la chiudono." },
   { cerca: [".giorno li[data-i]"], facoltativo: true,
     titolo: "Come si legge un evento",
     testo: "Ora d'inizio (e di fine, se la sappiamo), nome, luogo e zona, prezzo: «n.d.» vuol dire che le fonti non lo pubblicano. Tocca l'evento per aprire la sua pagina: lì il bottone «Vai alla fonte» porta al post o al sito del locale o dell'organizzatore, a un portale, o al post di una pagina che raccoglie eventi quando è l'unica fonte. Tornando indietro ritrovi la lista com'era." },
   { cerca: [".giorno li[data-i] .gesti"], facoltativo: true,
     titolo: "Salva, calendario, condividi",
-    testo: "«Salva» mette la stella all'evento: «★ Salvati», accanto a «Filtri», mostra solo quelli. Restano su questo dispositivo, senza account, e quelli passati spariscono da soli. «Calendario» lo aggiunge al calendario del telefono; «Condividi» manda a chi vuoi il link alla pagina di quell'evento. «Vicino a me», accanto a «Filtri», mette prima gli eventi più vicini a dove sei. Il luogo sottolineato porta alla pagina del locale, con tutte le sue serate." },
+    testo: "«Salva» mette la stella all'evento: «★ Salvati», accanto a «Filtri», mostra solo quelli. Restano su questo dispositivo, senza account, e quelli passati spariscono da soli. «Calendario» lo aggiunge al calendario del telefono; «Condividi» manda a chi vuoi il link alla pagina di quell'evento. Con «★ Salvati» acceso compare «Crea l'immagine»: una storia 9:16 con le tue serate, fatta nel telefono, da condividere. «Vicino a me», accanto a «Filtri», mette prima gli eventi più vicini a dove sei. Il luogo sottolineato porta alla pagina del locale, con tutte le sue serate; nella pagina di un evento trovi anche «Portami lì» e cosa c'è prima e dopo lì vicino." },
+  { cerca: ["#scorri"],
+    titolo: "Scorri e novità",
+    testo: "«↔ Scorri» ti mostra gli eventi uno alla volta, con i filtri che hai acceso: trascina a destra (o ★) per salvarlo, a sinistra (o ✕) per passare. «✦ Novità», se lo accendi, dalla volta dopo segna con «nuovo» gli eventi aggiunti dall'ultima visita, e il bottone «Nuovi» mostra solo quelli. La ricerca perdona: «techno» trova i dj set, «bimbi» gli eventi per famiglie, una lettera sbagliata passa." },
   { cerca: ["details.cine"], facoltativo: true,
     titolo: "Al cinema",
     testo: "In fondo a ogni giorno, i film in sala quel giorno, con sale e orari. Seguono zona, orario e ricerca." },
@@ -1724,7 +1834,7 @@ const TOUR = [
     titolo: "Il tuo profilo",
     testo: "Scegli i filtri che vuoi trovare già accesi quando torni: quando, categorie, zona, orario, gratis / n.d. (le parole chiave no). Resta su questo dispositivo, senza account." },
   { titolo: "Tutto qui",
-    testo: "Puoi rivedere questo giro quando vuoi da «Come funziona il sito», in fondo alla pagina. Lì accanto c'è anche cosa facciamo, e non facciamo, con i tuoi dati, e come mettere il sito sulla schermata Home come un'app." },
+    testo: "Puoi rivedere questo giro quando vuoi da «Come funziona il sito», in fondo alla pagina. Lì trovi anche le pagine Stasera, Gratis, Concerti, Serate fisse, Locandine, Dj e artisti, i calendari da abbonare, «Testo più grande» e «Alto contrasto», cosa facciamo (e non facciamo) con i tuoi dati e come mettere il sito sulla schermata Home come un'app." },
 ];
 
 const COOKIE_TOUR = "eb_tour";
@@ -1863,6 +1973,7 @@ function fotografa() {
     cine: [...document.querySelectorAll("#app details.cine[open]")].map((x) => x.closest("section").dataset.d),
     kwAperte: !!STATO.kwAperte,
     tuttiGiorni: !!STATO.tuttiGiorni,
+    griglia: STATO.griglia ? true : null,
     strisce: STRISCE.map((s) => $(`#app ${s}`)?.scrollLeft ?? 0),
     mappa: STATO.mappaAperta
       ? (m ? { centro: m.getCenter().toArray(), zoom: m.getZoom(), punto: STATO.puntoSel } : {}) : null,
@@ -1888,6 +1999,7 @@ function rimettiFiltri(eb) {
   STATO.f = f;
   STATO.kwAperte = eb.kwAperte;
   STATO.tuttiGiorni = eb.tuttiGiorni;
+  STATO.griglia = !!eb.griglia && !eb.mappa;
   STATO.mappaAperta = !!eb.mappa;
   STATO.vistaMappa = eb.mappa;
 }
@@ -1910,6 +2022,420 @@ function rimettiPosizione(eb) {
     await alternaVicino();
     scorri();
   }).catch(() => {});
+}
+
+/* ------------------------------------------------------------------ idee del 10/12/2026
+
+   Adesso e tra poco, vista a orari, novità dall'ultima visita, ricerca che perdona, modalità
+   «Scorri», immagine dei salvati da condividere, meteo sui giorni. Tutto nel browser: niente
+   esce da qui. Le sole cose che restano sul dispositivo sono `eb_visita` (se accendi le novità)
+   e, nella sessione, `eb_ultima`: vedi /privacy/ e CANCELLA_COOKIE in statico.py. */
+
+/* Minuti dall'inizio del giorno; prima delle 5 è la notte dopo (00:30 = 24:30). Come minuti() in extra.py. */
+function minutiDi(ora) {
+  const m = /^(\d{1,2})[:.](\d\d)/.exec(ora ?? "");
+  if (!m) return null;
+  const h = +m[1];
+  return h * 60 + +m[2] + (h < 5 ? 1440 : 0);
+}
+function adessoRoma() {
+  const p = Object.fromEntries(new Intl.DateTimeFormat("en-GB", { timeZone: ROMA, hourCycle: "h23",
+    year: "numeric", month: "2-digit", day: "2-digit", hour: "2-digit", minute: "2-digit" })
+    .formatToParts(new Date()).map((x) => [x.type, x.value]));
+  return { iso: `${p.year}-${p.month}-${p.day}T${p.hour}:${p.minute}`, data: `${p.year}-${p.month}-${p.day}`, min: +p.hour * 60 + +p.minute };
+}
+const traQuanto = (m) => (m < 60 ? `tra ${m} min` : `tra ${Math.floor(m / 60)} h${m % 60 ? " " + String(m % 60).padStart(2, "0") : ""}`);
+
+/* Adesso e tra poco: quello che è in corso e quello che comincia nelle prossime tre ore. */
+function adessoVoci() {
+  const ora = adessoRoma();
+  // Dopo mezzanotte (prima delle 5) la serata è ancora quella di ieri.
+  const notte = ora.min < 300;
+  const giorno = notte ? piuGiorni(ora.data, -1) : ora.data;
+  const adesso = ora.min + (notte ? 1440 : 0);
+  const g = STATO.dati.giorni.find((x) => x.data === giorno);
+  if (!g) return [];
+  const voci = [];
+  g.eventi.forEach((e) => {
+    const inizio = minutiDi(e.ora);
+    if (inizio == null) return;
+    let fine = minutiDi(e.ora_fine);
+    if (fine != null && fine <= inizio) fine += 1440;
+    if (inizio <= adesso) {
+      const finita = fine != null ? adesso >= fine : adesso - inizio > 60;
+      if (!finita) voci.push({ e, data: giorno, stato: "in corso", peso: 0, inizio,
+        detto: fine != null ? `in corso, fino alle ${e.ora_fine}` : `iniziato alle ${e.ora}` });
+    } else if (inizio - adesso <= 180) {
+      voci.push({ e, data: giorno, stato: "presto", peso: 1, inizio, detto: `${traQuanto(inizio - adesso)} · ${e.ora}` });
+    }
+  });
+  return voci.sort((a, b) => a.peso - b.peso || a.inizio - b.inizio).slice(0, 12);
+}
+function bloccoAdesso() {
+  if (STATO.giorno || !["tutto", "oggi", "stasera"].includes(STATO.f.quando)) return "";
+  return `<section class="adesso" id="adesso" aria-labelledby="adesso-t" hidden>${adessoInterno()}</section>`;
+}
+function adessoInterno() {
+  const voci = adessoVoci();
+  if (!voci.length) return "";
+  const carte = voci.map(({ e, stato, detto }) => `<a class="acarta${stato === "in corso" ? " live" : ""}" ${versoEvento(e)}>
+      <small>${stato === "in corso" ? '<span class="punto-live" aria-hidden="true"></span>' : ""}${esc(detto)}</small>
+      <b><i>${esc(STATO.icone[e.categoria] ?? "✨")}</i> ${esc(e.nome)}</b>
+      <span>${esc(e.luogo ?? e.comune ?? "")}</span></a>`).join("");
+  return `<h2 id="adesso-t">Adesso e tra poco</h2><div class="ascorri">${carte}</div>`;
+}
+function aggiornaAdesso() {
+  const box = $("#adesso");
+  if (!box) return;
+  const dentro = adessoInterno();
+  if (box.dataset.html !== dentro) { box.innerHTML = dentro; box.dataset.html = dentro; }
+  const f = STATO.f;
+  const filtri = f.cat.size + f.zona.size + f.fascia.size + f.gratis + f.kw.size + f.salvati + !!f.nuovi;
+  box.hidden = !dentro || !!(filtri || f.q) || STATO.griglia;
+}
+setInterval(() => { if (STATO && document.visibilityState === "visible") aggiornaAdesso(); }, 60000);
+
+/* Novità: gli eventi pubblicati dopo la tua ultima visita (campo `visto` in corrente.json). Si
+   accende solo se lo chiedi tu (bottone «Novità»): allora il browser ricorda l'ora della visita. */
+const NOVITA = (() => {
+  try {
+    const sess = sessionStorage.getItem("eb_ultima");
+    const prima = localStorage.getItem("eb_visita");
+    if (prima === null) return { attivo: false, ultima: "" };
+    if (sess !== null) return { attivo: true, ultima: sess };
+    sessionStorage.setItem("eb_ultima", prima);
+    localStorage.setItem("eb_visita", adessoRoma().iso);
+    return { attivo: true, ultima: prima };
+  } catch { return { attivo: false, ultima: "" }; }
+})();
+const eNuovo = (e) => NOVITA.attivo && NOVITA.ultima && e.visto && e.visto > NOVITA.ultima;
+function attivaNovita() {
+  try {
+    const t = adessoRoma().iso;
+    localStorage.setItem("eb_visita", t);
+    sessionStorage.setItem("eb_ultima", t);
+    Object.assign(NOVITA, { attivo: true, ultima: t });
+  } catch { /* navigazione privata */ }
+}
+function spegniNovita() {
+  try { localStorage.removeItem("eb_visita"); sessionStorage.removeItem("eb_ultima"); } catch { /* niente */ }
+  Object.assign(NOVITA, { attivo: false, ultima: "" });
+}
+function aggiornaNovita() {
+  const b = $("#nuovi");
+  if (!b) return;
+  const n = document.querySelectorAll("#app li[data-nuovo]").length;
+  if (!NOVITA.attivo) {
+    b.hidden = false;
+    b.innerHTML = "✦ Novità";
+    b.title = "Segna gli eventi aggiunti dopo la tua visita di oggi";
+    return;
+  }
+  if (!n) STATO.f.nuovi = false;
+  b.hidden = !n;
+  b.innerHTML = `✦ Nuovi <b>${n}</b>`;
+  b.title = "Gli eventi aggiunti dalla tua ultima visita";
+  b.classList.toggle("acceso", !!STATO.f.nuovi);
+  b.setAttribute("aria-pressed", !!STATO.f.nuovi);
+}
+function avviso(testo) {
+  let t = $(".avviso-volante");
+  if (!t) { t = document.createElement("div"); t.className = "avviso-volante"; t.setAttribute("role", "status"); document.body.append(t); }
+  t.textContent = testo;
+  t.classList.add("su");
+  clearTimeout(avviso.t);
+  avviso.t = setTimeout(() => t.classList.remove("su"), 3800);
+}
+
+/* Ricerca che perdona: sinonimi, e una lettera sbagliata (due nelle parole lunghe) passa lo stesso. */
+const SINONIMI = {
+  techno: ["dj", "techno", "house", "elettronic"], house: ["dj", "house"], disco: ["dj", "discotec"], discoteca: ["dj", "discotec"],
+  discoteche: ["dj", "discotec"], ballare: ["dj", "danza", "liscio", "latin"], party: ["dj", "party", "festa"], festa: ["festa", "sagra", "party"],
+  bimbi: ["famiglia", "bambin", "laborator"], bambini: ["famiglia", "bambin", "laborator"], famiglie: ["famiglia", "bambin"], kids: ["famiglia", "bambin"],
+  concerto: ["live", "concert"], concerti: ["live", "concert"], musica: ["live", "dj", "musica"], band: ["live", "band"], jazz: ["jazz"],
+  teatro: ["teatro", "spettacol"], spettacolo: ["teatro", "spettacol"], comico: ["teatro", "comic", "cabaret"], cabaret: ["teatro", "cabaret", "comic"],
+  cena: ["cena", "cenon", "degustaz"], mangiare: ["cena", "sagra", "food", "degustaz"], vino: ["vino", "degustaz", "enoteca", "cantina"],
+  birra: ["birra", "beer", "brew"], aperitivo: ["aperitiv", "apericena", "spritz"], aperitivi: ["aperitiv", "apericena"],
+  mostra: ["mostra", "arte", "esposiz"], mostre: ["mostra", "arte", "esposiz"], arte: ["mostra", "arte"], museo: ["museo", "mostra", "visita"],
+  libri: ["incontro", "libr", "presentaz"], libro: ["incontro", "libr", "presentaz"], sport: ["sport", "corsa", "run", "torneo"],
+  corsa: ["corsa", "run", "sport"], mercatino: ["mercatin"], mercatini: ["mercatin"], natale: ["natale", "mercatin", "presepe"],
+  karaoke: ["karaoke"], quiz: ["quiz", "trivia", "torneo"], latino: ["latin", "reggaeton", "salsa", "bachata"], latina: ["latin", "reggaeton", "salsa"],
+  liscio: ["liscio", "danza", "balera"], film: ["cinema", "film", "proiez"], cinema: ["cinema", "film", "proiez"], gita: ["visita", "escursion", "passeggiat"],
+};
+function lev(a, b, max) {
+  if (Math.abs(a.length - b.length) > max) return max + 1;
+  let prec = Array.from({ length: b.length + 1 }, (_, i) => i);
+  for (let i = 1; i <= a.length; i++) {
+    const riga = [i];
+    let minimo = i;
+    for (let j = 1; j <= b.length; j++) {
+      riga[j] = Math.min(prec[j] + 1, riga[j - 1] + 1, prec[j - 1] + (a[i - 1] === b[j - 1] ? 0 : 1));
+      minimo = Math.min(minimo, riga[j]);
+    }
+    if (minimo > max) return max + 1;
+    prec = riga;
+  }
+  return prec[b.length];
+}
+const PAROLE_T = new Map();
+function parolaOk(p, t) {
+  if (t.includes(p)) return true;
+  const alt = SINONIMI[p] ?? (p.length >= 5 ? SINONIMI[Object.keys(SINONIMI).find((k) => lev(k, p, 1) <= 1)] : null);
+  if (alt && alt.some((a) => t.includes(a))) return true;
+  if (p.length < 4) return false;
+  const tol = p.length >= 8 ? 2 : 1;
+  let parole = PAROLE_T.get(t);
+  if (!parole) { parole = t.split(/[^a-z0-9]+/).filter((w) => w.length >= 3); PAROLE_T.set(t, parole); }
+  return parole.some((w) => lev(w, p, tol) <= tol || (w.length > p.length && lev(w.slice(0, p.length), p, tol) <= tol));
+}
+
+/* La vista a orari: un giorno come il programma di un festival. Ore in orizzontale, posti in verticale.
+   Il giorno e i filtri sono quelli principali, in alto: qui non ce ne sono altri. */
+const DURATA = (e) => (e.categoria === "dj" ? 240 : ["mostra", "mercatino", "sagra"].includes(e.categoria) ? 300 : 120);
+// Tre famiglie di colore, con la legenda: la notte (dj, danza), la musica dal vivo, tutto il resto.
+const GRUPPO_ORARI = (c) => (["dj", "danza"].includes(c) ? "notte" : c === "live" ? "musica" : "altro");
+function grigliaHtml() {
+  const sez = [...document.querySelectorAll("#app section.giorno[data-d]")].find((x) => !x.hidden);
+  if (!sez) return '<p class="vuoto">Nessun evento con questi filtri.</p>';
+  const giorno = sez.dataset.d;
+  const righe = [...sez.querySelectorAll("ul.lista:not(.cine-lista) > li[data-i]:not([hidden])")].map((li) => STATO.righe[+li.dataset.i]);
+  const conOra = righe.filter((r) => minutiDi(r.e.ora) != null);
+  const senza = righe.filter((r) => minutiDi(r.e.ora) == null);
+  const titolo = `<h2 class="gg-titolo">${esc(giorno === STATO.oggi ? "Oggi" : nomeGiorno(giorno))} ${dataUTC(giorno).getUTCDate()} ${esc(MESI_IT[dataUTC(giorno).getUTCMonth()])}
+    <small>${conOra.length} ${conOra.length === 1 ? "evento" : "eventi"} con l'orario</small></h2>`;
+  if (!conOra.length) return `${titolo}<p class="vuoto">Quel giorno nessun evento ha un orario.</p>`;
+  const fineDi = (e) => { const i = minutiDi(e.ora); let f = minutiDi(e.ora_fine); if (f != null && f <= i) f += 1440; return f; };
+  let da = Math.min(...conOra.map((r) => minutiDi(r.e.ora)));
+  let a = Math.max(...conOra.map((r) => fineDi(r.e) ?? minutiDi(r.e.ora) + DURATA(r.e)));
+  da = Math.floor(da / 60) * 60;
+  a = Math.max(da + 180, Math.min(Math.ceil(a / 60) * 60, 30 * 60));
+  const ore = (a - da) / 60;
+  const pos = (m) => `${(((m - da) / (a - da)) * 100).toFixed(3)}%`;
+  const posti = new Map();
+  conOra.sort((x, y) => minutiDi(x.e.ora) - minutiDi(y.e.ora)).forEach((r) => {
+    const k = r.e.luogo || r.e.comune || "";
+    if (!posti.has(k)) posti.set(k, []);
+    posti.get(k).push(r);
+  });
+  const ora2 = (h) => String(h % 24).padStart(2, "0");
+  const testa = Array.from({ length: ore }, (_, i) => `<span style="left:${pos(da + i * 60)}">${ora2(da / 60 + i)}:00</span>`).join("");
+  const nomePosto = (l) => { const [n, ...c] = String(l).split(", "); return `<b>${esc(n)}</b>${c.length ? `<small>${esc(c.join(", "))}</small>` : ""}`; };
+  const html = [...posti].map(([luogo, rr]) => `<div class="gg-riga"><div class="gg-posto" title="${esc(luogo)}">${nomePosto(luogo)}</div>
+      <div class="gg-pista">${rr.map(({ e }) => {
+        const i = minutiDi(e.ora);
+        const fv = fineDi(e);
+        const f = Math.min(fv ?? i + DURATA(e), a);
+        const p = badgePrezzo(e.prezzo);
+        return `<a class="gg-ev${fv == null ? " stima" : ""}" data-g="${GRUPPO_ORARI(e.categoria)}" ${versoEvento(e)} style="left:${pos(i)};width:calc(${pos(f)} - ${pos(i)} - 4px)"
+          title="${esc(`${e.ora}${e.ora_fine ? "–" + e.ora_fine : ""} · ${e.nome} · ${p.testo}`)}"><span class="gg-t"><b><i>${esc(STATO.icone[e.categoria] ?? "✨")}</i> ${esc(e.nome)}</b>
+          <small>${esc(e.ora)}${e.ora_fine ? "–" + esc(e.ora_fine) : ""} · ${esc(p.testo)}</small></span></a>`;
+      }).join("")}</div></div>`).join("");
+  const ora = adessoRoma();
+  const adesso = giorno === ora.data ? ora.min : giorno === piuGiorni(ora.data, -1) && ora.min < 300 ? ora.min + 1440 : null;
+  const linea = adesso != null && adesso >= da && adesso <= a
+    ? `<div class="gg-adesso" style="left:calc(var(--posto) + (100% - var(--posto)) * ${((adesso - da) / (a - da)).toFixed(4)})" aria-hidden="true"><span>adesso</span></div>` : "";
+  return `${titolo}
+    <div class="gg-legenda" aria-label="Legenda"><span data-g="notte">Dj set e ballo</span><span data-g="musica">Musica dal vivo</span><span data-g="altro">Il resto</span>
+      <span class="stima">fine non indicata: durata stimata</span></div>
+    <div class="gg-scorri" style="--ore:${ore}" data-da="${da}" data-a="${a}" data-adesso="${adesso ?? ""}"><div class="gg-dentro">
+      <div class="gg-riga gg-ore"><div class="gg-posto"><small>Dove</small></div><div class="gg-pista">${testa}</div></div>
+      ${html}${linea}</div></div>
+    ${senza.length ? `<p class="gg-senza"><b>Senza orario:</b> ${senza.map(({ e }) => `<a ${versoEvento(e)}>${esc(e.nome)}</a>`).join(" · ")}</p>` : ""}`;
+}
+function aggiornaGriglia() {
+  const box = $("#griglia");
+  if (!box) return;
+  document.body.classList.toggle("griglia-aperta", !!STATO.griglia);
+  box.hidden = !STATO.griglia;
+  if (!STATO.griglia) return;
+  // Si ricorda l'ORA che si aveva a sinistra, non i pixel: un filtro cambia l'inizio della griglia.
+  const sc0 = box.querySelector(".gg-scorri");
+  const pista0 = sc0?.querySelector(".gg-riga .gg-pista");
+  const prima = sc0 && pista0 ? { t: +sc0.dataset.da + (sc0.scrollLeft / pista0.offsetWidth) * (sc0.dataset.a - sc0.dataset.da),
+    y: sc0.scrollTop, g: box.dataset.giorno } : null;
+  box.innerHTML = grigliaHtml();
+  const giorno = box.querySelector(".gg-scorri") ? [...document.querySelectorAll("#app section.giorno[data-d]")].find((x) => !x.hidden)?.dataset.d : null;
+  box.dataset.giorno = giorno ?? "";
+  // Si apre sull'ora che conta: adesso (un'ora prima), se no le 18. Un filtro non sposta la vista.
+  const sc = box.querySelector(".gg-scorri");
+  if (!sc) return;
+  const da = +sc.dataset.da, a = +sc.dataset.a, pista = sc.querySelector(".gg-riga .gg-pista");
+  const stesso = prima && prima.g === giorno;
+  if (stesso) sc.scrollTop = prima.y;
+  const meta = stesso ? prima.t : sc.dataset.adesso ? +sc.dataset.adesso - 60 : 18 * 60;
+  if (pista) sc.scrollLeft = Math.max(0, ((meta - da) / (a - da)) * pista.offsetWidth);
+}
+
+/* Il meteo sul titolo del giorno (scaricato da statico.py da Open-Meteo, non dal browser). */
+function meteoGiorno(g) {
+  const m = g.meteo;
+  if (!m) return "";
+  return `<span class="meteo" title="Meteo a Bergamo: ${esc(m.testo)}, ${m.min}–${m.max}°${m.pioggia ? `, pioggia ${m.pioggia}%` : ""}"><span aria-hidden="true">${esc(m.icona)}</span> ${m.max}°<span class="vh"> massima, ${esc(m.testo)}</span></span>`;
+}
+function avvisoPioggia(g) {
+  const m = g.meteo;
+  if (!m || (m.pioggia ?? 0) < 50 || !g.eventi.some((e) => ["sagra", "mercatino", "sport"].includes(e.categoria))) return "";
+  return `<p class="nota meteo-nota">${esc(m.icona)} Pioggia probabile (${m.pioggia}%): per sagre, mercatini e sport all'aperto controlla con l'organizzatore.</p>`;
+}
+
+const zonaHtml = (z) => (z ? `<span class="zona" data-z="${esc(z)}">${esc(z)}</span>` : "");
+
+/* Scorri: una scheda alla volta. A destra (o ★) salvi, a sinistra (o ✕) passi. */
+function apriScorri() {
+  const voci = [...document.querySelectorAll("#app section.giorno[data-d]:not([hidden]) ul.lista:not(.cine-lista) > li[data-i]:not([hidden])")]
+    .map((li) => ({ r: STATO.righe[+li.dataset.i], k: li.dataset.k }));
+  if (!voci.length) return avviso("Nessun evento da scorrere con questi filtri.");
+  const dlg = document.createElement("dialog");
+  dlg.className = "scorri-dlg";
+  dlg.setAttribute("aria-label", "Scorri gli eventi");
+  document.body.append(dlg);
+  let i = 0, salvati = 0;
+  const lento = !matchMedia("(prefers-reduced-motion: reduce)").matches;
+  function carta() {
+    if (i >= voci.length) {
+      dlg.innerHTML = `<div class="sc-fine"><h2>Finito</h2><p>${salvati ? `Hai salvato ${salvati} ${salvati === 1 ? "evento" : "eventi"}.` : "Non hai salvato niente, stavolta."}</p>
+        <div class="azioni">${SALVATI.size ? '<button type="button" class="bott pieno" data-sc="salvati">Vedi i salvati</button>' : ""}
+        <button type="button" class="bott" data-sc="chiudi">Chiudi</button></div></div>`;
+      return;
+    }
+    const { r, k } = voci[i];
+    const e = r.e, p = badgePrezzo(e.prezzo);
+    const img = STATO.locandine?.[`${r.data}|${e.nome}`];
+    const quando = `${r.data === STATO.oggi ? "Oggi" : nomeGiorno(r.data) + " " + giornoMese(r.data)}${e.ora ? " · " + e.ora : ""}`;
+    dlg.innerHTML = `<div class="sc-testa"><span>${i + 1} / ${voci.length}</span><button type="button" class="chiudi-pannello" data-sc="chiudi" aria-label="Chiudi">×</button></div>
+      <article class="sc-carta" tabindex="-1">
+        ${img ? `<img src="${esc(img)}" alt="" class="sc-img">` : `<div class="sc-icona" aria-hidden="true">${esc(STATO.icone[e.categoria] ?? "✨")}</div>`}
+        <div class="sc-testo"><small>${esc(quando)}</small><h2>${esc(e.nome)}</h2>
+          <p>${esc(e.luogo ?? e.comune ?? "")} ${zonaHtml(e.zona)}</p><p class="${p.cls}">${esc(p.testo)}</p>
+          ${e.pagina ? `<a class="link" href="${esc(e.pagina)}">Apri la pagina</a>` : ""}</div>
+      </article>
+      <div class="sc-azioni"><button type="button" class="bott sc-no" data-sc="no">✕ Passa</button>
+        <button type="button" class="bott pieno sc-si" data-sc="si">${SALVATI.has(k) ? "★ Già salvato" : "★ Salva"}</button></div>
+      <p class="sc-aiuto">Trascina a destra per salvare, a sinistra per passare (o usa le frecce).</p>`;
+    trascina(dlg.querySelector(".sc-carta"));
+  }
+  function via(salva) {
+    const el = dlg.querySelector(".sc-carta");
+    if (salva && i < voci.length) {
+      if (!SALVATI.has(voci[i].k)) { SALVATI.add(voci[i].k); salvati += 1; scriviSalvati(); }
+    }
+    i += 1;
+    if (el && lento) {
+      el.style.transition = "transform .22s ease-in, opacity .22s";
+      el.style.transform = `translateX(${salva ? 120 : -120}%) rotate(${salva ? 12 : -12}deg)`;
+      el.style.opacity = "0";
+      setTimeout(carta, 200);
+    } else carta();
+  }
+  function trascina(el) {
+    if (!el) return;
+    let x0 = null, dx = 0;
+    el.addEventListener("pointerdown", (ev) => { if (ev.target.closest("a")) return; x0 = ev.clientX; dx = 0; el.setPointerCapture(ev.pointerId); el.style.transition = "none"; });
+    el.addEventListener("pointermove", (ev) => {
+      if (x0 == null) return;
+      dx = ev.clientX - x0;
+      el.style.transform = `translateX(${dx}px) rotate(${dx / 25}deg)`;
+      el.dataset.verso = dx > 40 ? "si" : dx < -40 ? "no" : "";
+    });
+    const fine = () => {
+      if (x0 == null) return;
+      x0 = null;
+      if (Math.abs(dx) > 90) return via(dx > 0);
+      el.style.transition = "transform .18s"; el.style.transform = ""; el.dataset.verso = "";
+    };
+    el.addEventListener("pointerup", fine);
+    el.addEventListener("pointercancel", fine);
+  }
+  dlg.addEventListener("click", (ev) => {
+    const a = ev.target.closest("[data-sc]")?.dataset.sc;
+    if (a === "si") via(true);
+    else if (a === "no") via(false);
+    else if (a === "chiudi") dlg.close();
+    else if (a === "salvati") { dlg.close(); STATO.f.salvati = true; applicaFiltri(); $("#app .filtri").scrollIntoView({ block: "start" }); }
+  });
+  dlg.addEventListener("keydown", (ev) => {
+    if (ev.key === "ArrowRight") via(true);
+    else if (ev.key === "ArrowLeft") via(false);
+  });
+  dlg.addEventListener("close", () => {
+    dlg.remove();
+    document.querySelectorAll("#app li[data-k]").forEach((li) => {
+      const b = li.querySelector('[data-gesto="salva"]');
+      const on = SALVATI.has(li.dataset.k);
+      if (b) { b.setAttribute("aria-pressed", on); b.textContent = on ? "★ Salvato" : "☆ Salva"; }
+    });
+    applicaFiltri();
+  });
+  carta();
+  dlg.showModal();
+}
+
+/* L'immagine dei salvati, 1080×1920 da mettere nelle storie: disegnata qui, nel telefono. */
+async function immagineSalvati() {
+  const voci = [...document.querySelectorAll("#app li[data-k]")]
+    .filter((li) => SALVATI.has(li.dataset.k) && li.dataset.k.slice(0, 10) >= STATO.oggi)
+    .map((li) => STATO.righe[+li.dataset.i])
+    .sort((a, b) => a.data.localeCompare(b.data) || (minutiDi(a.e.ora) ?? 9999) - (minutiDi(b.e.ora) ?? 9999));
+  if (!voci.length) return avviso("Salva prima qualche evento con la stella.");
+  await Promise.all(["80px Anton", "700 40px Archivo", "400 30px Archivo"].map((f) => document.fonts.load(f).catch(() => null)));
+  const W = 1080, H = 1920, c = document.createElement("canvas");
+  c.width = W; c.height = H;
+  const x = c.getContext("2d");
+  const LIME = "#D8FA3C", HOT = "#FF2E93", FG = "#EFE9DE", MUT = "#8C877D", BG = "#141110";
+  x.fillStyle = BG; x.fillRect(0, 0, W, H);
+  // Il nostro segno: un cerchio lime in alto, come il punto del marchio.
+  x.fillStyle = LIME; x.beginPath(); x.arc(96, 150, 18, 0, 7); x.fill();
+  x.fillStyle = FG; x.font = "700 40px Archivo, sans-serif"; x.textBaseline = "middle"; x.fillText("Eventibergamo", 132, 152);
+  const giorni = new Set(voci.map((v) => v.data));
+  const weekend = [...giorni].every((d) => [5, 6, 0].includes(dataUTC(d).getUTCDay())) && giorni.size <= 3;
+  x.textBaseline = "alphabetic";
+  x.font = "170px Anton, Impact, sans-serif"; x.fillStyle = FG;
+  x.fillText(weekend ? "IL MIO" : "LE MIE", 80, 410);
+  x.fillStyle = LIME; x.fillText(weekend ? "WEEKEND" : "SERATE", 80, 580);
+  const righe = voci.slice(0, 7);
+  let y = 700;
+  const capo = (testo, max, font) => {
+    x.font = font;
+    const parole = String(testo).split(" "), out = [];
+    let r = "";
+    for (const p of parole) { const t = r ? r + " " + p : p; if (x.measureText(t).width > max && r) { out.push(r); r = p; } else r = t; }
+    out.push(r);
+    if (out.length > 2) { out.length = 2; out[1] = out[1].replace(/\s*\S*$/, "") + "…"; }
+    return out;
+  };
+  for (const { e, data } of righe) {
+    const dd = dataUTC(data);
+    x.fillStyle = HOT; x.font = "700 30px Archivo, sans-serif";
+    x.fillText(`${nomeGiorno(data).slice(0, 3).toUpperCase()} ${dd.getUTCDate()} ${MESI_IT[dd.getUTCMonth()].slice(0, 3).toUpperCase()}${e.ora ? " · " + e.ora : ""}`, 80, y);
+    y += 52;
+    x.fillStyle = FG;
+    for (const l of capo(e.nome, W - 160, "700 46px Archivo, sans-serif")) { x.fillText(l, 80, y); y += 54; }
+    x.fillStyle = MUT; x.font = "400 30px Archivo, sans-serif";
+    x.fillText(capo(e.luogo ?? e.comune ?? "", W - 160, "400 30px Archivo, sans-serif")[0], 80, y);
+    y += 70;
+    if (y > H - 300) break;
+  }
+  if (voci.length > righe.length) { x.fillStyle = MUT; x.font = "400 30px Archivo, sans-serif"; x.fillText(`+ altri ${voci.length - righe.length}`, 80, y); }
+  x.fillStyle = LIME; x.fillRect(80, H - 230, W - 160, 4);
+  x.fillStyle = FG; x.font = "92px Anton, Impact, sans-serif"; x.fillText("EVENTIBERGAMO.IT", 80, H - 110);
+  const blob = await new Promise((ok) => c.toBlob(ok, "image/png"));
+  const file = new File([blob], "il-mio-weekend-eventibergamo.png", { type: "image/png" });
+  const url = URL.createObjectURL(blob);
+  const dlg = document.createElement("dialog");
+  dlg.className = "pannello immagine-dlg";
+  dlg.innerHTML = `<div class="pannello-testa"><h2>La tua immagine</h2><button type="button" class="chiudi-pannello" aria-label="Chiudi">×</button></div>
+    <div class="pannello-corpo"><img src="${url}" alt="Anteprima dell'immagine con i tuoi eventi salvati">
+    <p class="minuto">Fatta qui, sul tuo telefono: non passa da noi. Mettila nelle storie e tagga @eventibergamo.</p></div>
+    <div class="pannello-piede">${navigator.canShare?.({ files: [file] }) ? '<button type="button" class="bott pieno" data-im="condividi">Condividi</button>' : ""}
+    <a class="bott${navigator.canShare?.({ files: [file] }) ? "" : " pieno"}" href="${url}" download="il-mio-weekend-eventibergamo.png">Scarica</a></div>`;
+  document.body.append(dlg);
+  dlg.querySelector(".chiudi-pannello").addEventListener("click", () => dlg.close());
+  dlg.addEventListener("click", (ev) => { if (ev.target === dlg) dlg.close(); });
+  dlg.querySelector('[data-im="condividi"]')?.addEventListener("click", async () => {
+    try { await navigator.share({ files: [file], title: "Il mio weekend", text: "eventibergamo.it" }); } catch { /* annullato */ }
+  });
+  dlg.addEventListener("close", () => { dlg.remove(); setTimeout(() => URL.revokeObjectURL(url), 1000); });
+  dlg.showModal();
 }
 
 /* ------------------------------------------------------------------ avvio */
@@ -1949,4 +2475,7 @@ fetch("/dati/corrente.json", { cache: "no-cache" })
      scritto statico.py, ed è più utile di un cartello di scuse. */
   .catch(() => {
     if (!document.querySelector("#app header")) renderRiposo(null);
-  });
+  })
+  // Finché app.js non ha disegnato, la parte sotto la testata resta nascosta (stile.css, «disegnato»):
+  // qui si scopre in ogni caso, anche se i dati non arrivano o la pagina resta quella di statico.py.
+  .finally(() => $("#app")?.classList.add("disegnato"));

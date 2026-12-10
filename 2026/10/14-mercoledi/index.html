@@ -25,17 +25,30 @@
 <meta name="theme-color" content="#1F1D1B" media="(prefers-color-scheme: dark)">
 <meta name="theme-color" content="#EFE6D6" media="(prefers-color-scheme: light)">
 <link rel="preload" href="/font/archivo-latin-400-normal.woff2" as="font" type="font/woff2" crossorigin>
-<link rel="stylesheet" href="/stile.css?v=f7afceaa23">
+<link rel="stylesheet" href="/stile.css?v=bb45da4b40">
+<script>/* Aspetto: testo più grande e alto contrasto, scelti dal piede (localStorage eb_aspetto, vedi /privacy/) */
+(function(){var h=document.documentElement,K="eb_aspetto",C={g:"testo-grande",c:"contrasto"};h.classList.add("js");
+function leggi(){try{return JSON.parse(localStorage.getItem(K)||"{}")}catch(e){return {}}}
+var a=leggi();for(var k in C)if(a[k])h.classList.add(C[k]);
+function segna(){document.querySelectorAll("[data-aspetto]").forEach(function(b){b.setAttribute("aria-pressed",h.classList.contains(C[b.dataset.aspetto]))})}
+document.addEventListener("DOMContentLoaded",segna);window.ebSegnaAspetto=segna;
+document.addEventListener("click",function(e){var b=e.target.closest&&e.target.closest("[data-aspetto]");if(!b)return;
+var k=b.dataset.aspetto,on=!h.classList.contains(C[k]);h.classList.toggle(C[k],on);var a=leggi();if(on)a[k]=1;else delete a[k];
+try{if(Object.keys(a).length)localStorage.setItem(K,JSON.stringify(a));else localStorage.removeItem(K)}catch(x){}segna();});})();</script>
+<link rel="alternate" hreflang="it" href="https://eventibergamo.it/2026/10/14-mercoledi/">
+<link rel="alternate" hreflang="en" href="https://eventibergamo.it/en/2026/10/14-mercoledi/">
+<link rel="alternate" hreflang="x-default" href="https://eventibergamo.it/2026/10/14-mercoledi/">
 </head>
 <body>
   <main class="guscio" id="app" data-giorno="2026-10-14">
     <header>
-      <div class="marchio"><a href="/"><span class="punto"></span><b>Eventibergamo</b></a></div>
+      <div class="marchio"><a href="/"><span class="punto"></span><b>Eventibergamo</b></a><nav class="lingua" aria-label="Lingua / Language"><a class="lingua-alt sel" href="/2026/10/14-mercoledi/" hreflang="it" lang="it" aria-current="true">IT</a><a class="lingua-alt" href="/en/2026/10/14-mercoledi/" hreflang="en" lang="en">EN</a></nav></div>
       <nav class="tabs" aria-label="Giorni vicini"><a class="tab" href="/2026/10/13-martedi/">← martedì 13 ottobre 2026</a><a class="tab" href="/2026/10/">ottobre 2026</a><a class="tab" href="/2026/10/15-giovedi/">giovedì 15 ottobre 2026 →</a></nav>
       
       <div class="occhiello"><span>Eventi a Bergamo</span></div>
       <h1>Mercoledì 14<em>ottobre 2026</em></h1>
       <div class="pillola">20 eventi e 10 film al cinema</div>
+      
       <p class="anticipo" id="passata" hidden>Questa giornata è passata: la trovi qui perché resti consultabile. <a href="/">Vai agli eventi di adesso</a>.</p>
       <p class="anticipo" id="e-oggi" hidden>È oggi.</p>
       <p class="sommario">Concerti, dj set, sagre, mostre e feste a Bergamo città e in provincia
@@ -47,7 +60,7 @@
         <div class="ora">05:00</div>
         <div class="corpo">
           <div class="nome"><i>🥾</i><a class="vai" href="https://www.ecodibergamo.it/eventi/eppen/dettaglio/outdoor/bergamo/urban-trekking-allalba-sui-colli-di-bergamo_305769/" target="_blank" rel="noopener nofollow">Urban trekking all'alba sui colli</a></div>
-          <div class="dove">Colli di Bergamo, Bergamo <span class="zona">Centro</span> <span class="verso">fonte ↗</span></div>
+          <div class="dove">Colli di Bergamo, Bergamo <span class="zona" data-z="Centro">Centro</span> <span class="verso">fonte ↗</span></div>
           <div class="kw"><span>colazione inclusa</span><span>8 km</span><span>su prenotazione</span></div>
         </div>
         <div class="prezzo pay">20€</div>
@@ -55,7 +68,7 @@
         <div class="ora">15:00</div>
         <div class="corpo">
           <div class="nome"><i>📚</i><a class="vai" href="https://www.ecodibergamo.it/eventi/eppen/dettaglio/incontri/treviglio/gino-bartali-campione-inimitabile-e-uomo-per-bene_305797/" target="_blank" rel="noopener nofollow">Gino Bartali, campione inimitabile</a></div>
-          <div class="dove">Centro Salesiano don Bosco, Treviglio <span class="zona">Bassa</span> <span class="verso">fonte ↗</span></div>
+          <div class="dove">Centro Salesiano don Bosco, Treviglio <span class="zona" data-z="Bassa">Bassa</span> <span class="verso">fonte ↗</span></div>
           <div class="kw"><span>ciclismo</span><span>seconda guerra mondiale</span></div>
         </div>
         <div class="prezzo nd">n.d.</div>
@@ -63,7 +76,7 @@
         <div class="ora">15:00</div>
         <div class="corpo">
           <div class="nome"><i>📚</i><a class="vai" href="https://www.ecodibergamo.it/eventi/eppen/dettaglio/incontri/nembro/un-altro-giro-di-giostra-di-tiziano-terzani_306378/" target="_blank" rel="noopener nofollow">Un altro giro di giostra, di Terzani</a></div>
-          <div class="dove">Auditorium San Giovanni, Nembro <span class="zona">Valli</span> <span class="verso">fonte ↗</span></div>
+          <div class="dove">Auditorium San Giovanni, Nembro <span class="zona" data-z="Valli">Valli</span> <span class="verso">fonte ↗</span></div>
           <div class="kw"><span>non violenza</span><span>su prenotazione</span></div>
         </div>
         <div class="prezzo nd">n.d.</div>
@@ -71,7 +84,7 @@
         <div class="ora">17:00</div>
         <div class="corpo">
           <div class="nome"><i>🧸</i><a class="vai" href="https://www.ecodibergamo.it/eventi/eppen/dettaglio/bambini/treviglio/baby-bookclub-il-gruppo-di-lettura-per-linfanzia_302513/" target="_blank" rel="noopener nofollow">Baby Bookclub</a></div>
-          <div class="dove"><a href="/locale/biblioteca-bambini-e-ragazzi-treviglio/">Biblioteca Bambini e Ragazzi, Treviglio</a> <span class="zona">Bassa</span> <span class="verso">fonte ↗</span></div>
+          <div class="dove"><a href="/locale/biblioteca-bambini-e-ragazzi-treviglio/">Biblioteca Bambini e Ragazzi, Treviglio</a> <span class="zona" data-z="Bassa">Bassa</span> <span class="verso">fonte ↗</span></div>
           <div class="kw"><span>gruppo di lettura</span><span>infanzia</span></div>
         </div>
         <div class="prezzo nd">n.d.</div>
@@ -79,7 +92,7 @@
         <div class="ora">17:00</div>
         <div class="corpo">
           <div class="nome"><i>🎬</i><a class="vai" href="https://www.lab80.it/programmazione/" target="_blank" rel="noopener nofollow">The Invite - Il piacere e tutto nostro</a></div>
-          <div class="dove"><a href="/locale/cult-sala-dell-orologio-bergamo/">CULT! Sala dell'Orologio, Bergamo</a> <span class="zona">Centro</span> <span class="verso">fonte ↗</span></div>
+          <div class="dove"><a href="/locale/cult-sala-dell-orologio-bergamo/">CULT! Sala dell'Orologio, Bergamo</a> <span class="zona" data-z="Centro">Centro</span> <span class="verso">fonte ↗</span></div>
           <div class="kw"><span>commedia</span><span>prima visione</span></div>
         </div>
         <div class="prezzo nd">n.d.</div>
@@ -87,7 +100,7 @@
         <div class="ora">18:30</div>
         <div class="corpo">
           <div class="nome"><i>🥾</i><a class="vai" href="https://www.ecodibergamo.it/eventi/eppen/dettaglio/corsi/bergamo/pratica-di-yoga-tutti-i-mercoledi_306151/" target="_blank" rel="noopener nofollow">Pratica di yoga</a></div>
-          <div class="dove"><a href="/locale/gres-art-671-bergamo/">gres art 671, Bergamo</a> <span class="zona">Centro</span> <span class="verso">fonte ↗</span></div>
+          <div class="dove"><a href="/locale/gres-art-671-bergamo/">gres art 671, Bergamo</a> <span class="zona" data-z="Centro">Centro</span> <span class="verso">fonte ↗</span></div>
           <div class="kw"><span>vinyasa</span><span>per principianti</span></div>
         </div>
         <div class="prezzo nd">n.d.</div>
@@ -95,7 +108,7 @@
         <div class="ora">19:30</div>
         <div class="corpo">
           <div class="nome"><i>🛠️</i><a class="vai" href="https://www.instagram.com/p/DeMoZLqDdB0/" target="_blank" rel="noopener nofollow">Gioielli in resina</a></div>
-          <div class="dove"><a href="/locale/daste-bergamo/">Daste, Bergamo</a> <span class="zona">Centro</span> <span class="verso">fonte ↗</span></div>
+          <div class="dove"><a href="/locale/daste-bergamo/">Daste, Bergamo</a> <span class="zona" data-z="Centro">Centro</span> <span class="verso">fonte ↗</span></div>
           <div class="kw"><span>resina uv</span><span>aperitivo incluso</span><span>su prenotazione</span><span>per principianti</span></div>
         </div>
         <div class="prezzo pay">40€</div>
@@ -103,7 +116,7 @@
         <div class="ora">19:30</div>
         <div class="corpo">
           <div class="nome"><i>🛠️</i><a class="vai" href="https://www.instagram.com/p/DeMIEWSKshU/" target="_blank" rel="noopener nofollow">Zucche in fiore</a></div>
-          <div class="dove"><a href="/locale/ninfea-social-club-sorisole/">Ninfea Social Club, Sorisole</a> <span class="zona">Centro</span> <span class="verso">fonte ↗</span></div>
+          <div class="dove"><a href="/locale/ninfea-social-club-sorisole/">Ninfea Social Club, Sorisole</a> <span class="zona" data-z="Centro">Centro</span> <span class="verso">fonte ↗</span></div>
           <div class="kw"><span>composizione floreale</span><span>aperitivo incluso</span><span>su prenotazione</span><span>solo tesserati</span></div>
         </div>
         <div class="prezzo pay">45€</div>
@@ -111,7 +124,7 @@
         <div class="ora">20:00</div>
         <div class="corpo">
           <div class="nome"><i>📚</i><a class="vai" href="https://www.ecodibergamo.it/eventi/eppen/dettaglio/incontri/bottanuco/crescere-consapevoli_306186/" target="_blank" rel="noopener nofollow">Crescere Consapevoli</a></div>
-          <div class="dove">Sala della Comunita, Bottanuco <span class="zona">Isola</span> <span class="verso">fonte ↗</span></div>
+          <div class="dove">Sala della Comunita, Bottanuco <span class="zona" data-z="Isola">Isola</span> <span class="verso">fonte ↗</span></div>
           <div class="kw"><span>sessualità</span><span>consenso</span><span>genitori e insegnanti</span></div>
         </div>
         <div class="prezzo nd">n.d.</div>
@@ -119,7 +132,7 @@
         <div class="ora">20:00</div>
         <div class="corpo">
           <div class="nome"><i>💃</i><a class="vai" href="https://www.ecodibergamo.it/eventi/eppen/dettaglio/spettacoli/bergamo/tango_305910/" target="_blank" rel="noopener nofollow">Tango</a></div>
-          <div class="dove"><a href="/locale/nxt-station-bergamo/">NXT Station, Bergamo</a> <span class="zona">Centro</span> <span class="verso">fonte ↗</span></div>
+          <div class="dove"><a href="/locale/nxt-station-bergamo/">NXT Station, Bergamo</a> <span class="zona" data-z="Centro">Centro</span> <span class="verso">fonte ↗</span></div>
           <div class="kw"><span>serata danzante</span><span>food e drink</span></div>
         </div>
         <div class="prezzo">gratis</div>
@@ -127,7 +140,7 @@
         <div class="ora">20:30</div>
         <div class="corpo">
           <div class="nome"><i>🍷</i><a class="vai" href="https://www.ecodibergamo.it/eventi/eppen/dettaglio/food/pedrengo/aperitivo-con-delitto-lorigine-del-mondo_306216/" target="_blank" rel="noopener nofollow">Aperitivo con Delitto: L'Origine del Mondo</a></div>
-          <div class="dove">Enoteca numero 14, Pedrengo <span class="zona">Centro</span> <span class="verso">fonte ↗</span></div>
+          <div class="dove">Enoteca numero 14, Pedrengo <span class="zona" data-z="Centro">Centro</span> <span class="verso">fonte ↗</span></div>
           <div class="kw"><span>giallo</span><span>gioco investigativo</span><span>su prenotazione</span></div>
         </div>
         <div class="prezzo pay">20€</div>
@@ -135,7 +148,7 @@
         <div class="ora">20:30</div>
         <div class="corpo">
           <div class="nome"><i>📚</i><a class="vai" href="https://www.ecodibergamo.it/eventi/eppen/dettaglio/incontri/capriate-san-gervasio/suggerimenti-pratici-nellassistere-a-domicilio-un-familiare-con-demenza_305857/" target="_blank" rel="noopener nofollow">Assistere in casa un familiare con demenza</a></div>
-          <div class="dove">Sala Vitali, biblioteca, Capriate San Gervasio <span class="zona">Isola</span> <span class="verso">fonte ↗</span></div>
+          <div class="dove">Sala Vitali, biblioteca, Capriate San Gervasio <span class="zona" data-z="Isola">Isola</span> <span class="verso">fonte ↗</span></div>
           <div class="kw"><span>cure palliative</span><span>assistenza domiciliare</span></div>
         </div>
         <div class="prezzo nd">n.d.</div>
@@ -143,7 +156,7 @@
         <div class="ora">20:30</div>
         <div class="corpo">
           <div class="nome"><i>🎸</i><a class="vai" href="https://www.ecodibergamo.it/eventi/eppen/dettaglio/musica/cenate-sotto/opening-act_306357/" target="_blank" rel="noopener nofollow">Mystery Fight, la serata Battle</a></div>
-          <div class="dove"><a href="/locale/like-it-cenate-sotto/">Like it, Cenate Sotto</a> <span class="zona">Valli</span> <span class="verso">fonte ↗</span></div>
+          <div class="dove"><a href="/locale/like-it-cenate-sotto/">Like it, Cenate Sotto</a> <span class="zona" data-z="Valli">Valli</span> <span class="verso">fonte ↗</span></div>
           <div class="kw"><span>concorso canoro</span><span>cantanti emergenti</span><span>televoto</span></div>
         </div>
         <div class="prezzo nd">n.d.</div>
@@ -151,7 +164,7 @@
         <div class="ora">20:45</div>
         <div class="corpo">
           <div class="nome"><i>📚</i><a class="vai" href="https://www.ecodibergamo.it/eventi/eppen/dettaglio/incontri/mapello/dove-va-il-mondo_305210/" target="_blank" rel="noopener nofollow">Dove va il mondo?</a></div>
-          <div class="dove">Auditorium Papa Giovanni XXIII, Mapello <span class="zona">Isola</span> <span class="verso">fonte ↗</span></div>
+          <div class="dove">Auditorium Papa Giovanni XXIII, Mapello <span class="zona" data-z="Isola">Isola</span> <span class="verso">fonte ↗</span></div>
           <div class="kw"><span>attualità</span><span>giornalismo</span></div>
         </div>
         <div class="prezzo nd">n.d.</div>
@@ -159,7 +172,7 @@
         <div class="ora">20:45</div>
         <div class="corpo">
           <div class="nome"><i>📚</i><a class="vai" href="https://www.ecodibergamo.it/eventi/eppen/dettaglio/letteratura/bergamo/lavorare-per-gli-altri-uneconomia-del-significato_303390/" target="_blank" rel="noopener nofollow">Lavorare per gli altri</a></div>
-          <div class="dove">Casa del Giovane, Bergamo <span class="zona">Centro</span> <span class="verso">fonte ↗</span></div>
+          <div class="dove">Casa del Giovane, Bergamo <span class="zona" data-z="Centro">Centro</span> <span class="verso">fonte ↗</span></div>
           <div class="kw"><span>presentazione libro</span><span>economia</span><span>lavoro</span></div>
         </div>
         <div class="prezzo">gratis</div>
@@ -167,7 +180,7 @@
         <div class="ora">20:45</div>
         <div class="corpo">
           <div class="nome"><i>🎬</i><a class="vai" href="https://www.ecodibergamo.it/eventi/eppen/dettaglio/cinema/bergamo/proiezione-di-black-narcissus-narciso-nero_306138/" target="_blank" rel="noopener nofollow">Narciso nero, e poi il dibattito</a></div>
-          <div class="dove"><a href="/locale/cult-auditorium-bergamo/">CULT! Auditorium, Bergamo</a> <span class="zona">Centro</span> <span class="verso">fonte ↗</span></div>
+          <div class="dove"><a href="/locale/cult-auditorium-bergamo/">CULT! Auditorium, Bergamo</a> <span class="zona" data-z="Centro">Centro</span> <span class="verso">fonte ↗</span></div>
           <div class="kw"><span>versione originale</span><span>cinema classico</span></div>
         </div>
         <div class="prezzo pay">5,5€</div>
@@ -175,7 +188,7 @@
         <div class="ora">21:00</div>
         <div class="corpo">
           <div class="nome"><i>🎸</i><a class="vai" href="https://www.ecodibergamo.it/eventi/eppen/dettaglio/musica/bergamo/bodini-canta-guccini_306048/" target="_blank" rel="noopener nofollow">Bodini canta Guccini</a></div>
-          <div class="dove"><a href="/locale/circolo-arci-maite-bergamo/">Circolo Arci Maite, Bergamo</a> <span class="zona">Centro</span> <span class="verso">fonte ↗</span></div>
+          <div class="dove"><a href="/locale/circolo-arci-maite-bergamo/">Circolo Arci Maite, Bergamo</a> <span class="zona" data-z="Centro">Centro</span> <span class="verso">fonte ↗</span></div>
           <div class="kw"><span>cantautori</span><span>tributo</span><span>tessera arci</span></div>
         </div>
         <div class="prezzo nd">n.d.</div>
@@ -183,7 +196,7 @@
         <div class="ora">21:00</div>
         <div class="corpo">
           <div class="nome"><i>🎬</i><a class="vai" href="https://www.ecodibergamo.it/eventi/eppen/dettaglio/cinema/seriate/rassegna-cinematografica-cronaca-degli-anni-di-brace_306044/" target="_blank" rel="noopener nofollow">Cronaca degli anni di brace</a></div>
-          <div class="dove"><a href="/locale/biblioteca-di-seriate-seriate/">Biblioteca di Seriate, Seriate</a> <span class="zona">Centro</span> <span class="verso">fonte ↗</span></div>
+          <div class="dove"><a href="/locale/biblioteca-di-seriate-seriate/">Biblioteca di Seriate, Seriate</a> <span class="zona" data-z="Centro">Centro</span> <span class="verso">fonte ↗</span></div>
           <div class="kw"><span>versione originale</span><span>cinema d'autore</span></div>
         </div>
         <div class="prezzo nd">n.d.</div>
@@ -191,7 +204,7 @@
         <div class="ora">21:00</div>
         <div class="corpo">
           <div class="nome"><i>🎬</i><a class="vai" href="https://www.lab80.it/programmazione/" target="_blank" rel="noopener nofollow">Naza</a></div>
-          <div class="dove"><a href="/locale/lo-schermo-bianco-bergamo/">Lo Schermo Bianco, Bergamo</a> <span class="zona">Centro</span> <span class="verso">fonte ↗</span></div>
+          <div class="dove"><a href="/locale/lo-schermo-bianco-bergamo/">Lo Schermo Bianco, Bergamo</a> <span class="zona" data-z="Centro">Centro</span> <span class="verso">fonte ↗</span></div>
           <div class="kw"><span>versione originale</span><span>prima visione</span><span>gaza</span></div>
         </div>
         <div class="prezzo nd">n.d.</div>
@@ -199,7 +212,7 @@
         <div class="ora">21:00</div>
         <div class="corpo">
           <div class="nome"><i>🎭</i><a class="vai" href="https://www.instagram.com/p/DeOq28ADADZ/" target="_blank" rel="noopener nofollow">Yoko Yamada - Stellina Scintillina</a></div>
-          <div class="dove"><a href="/locale/daste-bergamo/">Daste, Bergamo</a> <span class="zona">Centro</span> <span class="verso">fonte ↗</span></div>
+          <div class="dove"><a href="/locale/daste-bergamo/">Daste, Bergamo</a> <span class="zona" data-z="Centro">Centro</span> <span class="verso">fonte ↗</span></div>
           <div class="kw"><span>stand-up comedy</span><span>satira</span></div>
         </div>
         <div class="prezzo nd">n.d.</div>
@@ -210,11 +223,12 @@
     <footer class="piede">
     <div class="occhiello"><span>Scrivici</span></div>
     <div class="contatti"><a href="https://instagram.com/eventibergamo" rel="noopener">@eventibergamo</a></div>
-    <div class="trame"><a href="/oggi/">Oggi</a><a href="/weekend/">Weekend</a><a href="/santa-lucia-bergamo/">Santa Lucia</a><a href="/mercatini-di-natale-bergamo/">Mercatini di Natale</a><a href="/capodanno-bergamo/">Capodanno</a><a href="/2026/12/">Dicembre 2026</a><a href="/cinema/">Cinema</a><a href="/discoteche/">Discoteche</a><a href="/zona/centro/">Centro</a><a href="/zona/valli/">Valli</a><a href="/zona/bassa/">Bassa</a><a href="/zona/isola/">Isola</a><a href="/categoria/dj/">Dj set / party</a><a href="/categoria/live/">Concerti e live</a><a href="/categoria/incontro/">Incontri e libri</a><a href="/categoria/sagra/">Sagre e feste</a><a href="/categoria/altro/">Altro</a><a href="/categoria/teatro/">Teatro e spettacoli</a><a href="/categoria/mercatino/">Mercatini</a><a href="/categoria/cinema/">Cinema e proiezioni</a><a href="/categoria/visita/">Visite guidate</a><a href="/categoria/famiglia/">Con i bambini</a><a href="/categoria/aperitivo/">Aperitivi e serate</a><a href="/categoria/cena/">Cene e degustazioni</a><a href="/categoria/danza/">Danza</a><a href="/categoria/laboratorio/">Laboratori</a><a href="/categoria/sport/">Sport e outdoor</a><a href="/categoria/mostra/">Mostre e arte</a><a href="/categoria/torneo/">Giochi e tornei</a><a href="/archivio/">Archivio</a></div>
     <p class="minuto">
       Dove c'è scritto <strong>n.d.</strong> il prezzo non è pubblicato dalle fonti: chiedi all'ingresso.
-      Gli orari possono cambiare — verifica sempre sul canale dell'organizzatore.<br>
-      <a href="/">Home</a> · <a href="/archivio/">Archivio</a> · <a href="/privacy/">Privacy e cookie</a> · Bergamo, città e provincia.</p>
+      Gli orari possono cambiare — verifica sempre sul canale dell'organizzatore.</p>
+    <p class="minuto"><a href="/">Home</a> · <a href="/cinema/">Cinema</a> · <a href="/archivio/">Archivio</a> · <a href="/privacy/">Privacy e cookie</a></p>
+    <p class="minuto piede-link"><a href="/stasera/">Stasera</a> · <a href="/gratis/">Gratis</a> · <a href="/concerti/">Concerti</a> · <a href="/bambini/">Con i bambini</a> · <a href="/aperitivi/">Aperitivi</a> · <a href="/serate-fisse/">Serate fisse</a> · <a href="/locandine/">Locandine</a> · <a href="/artisti/">Dj e artisti</a> · <a href="/calendari/">Calendari</a> · <a href="/numeri/">Bergamo in numeri</a> · <a href="/per-i-locali/">Per i locali</a></p>
+    <p class="minuto aspetto">Aspetto: <button type="button" class="link" data-aspetto="g" aria-pressed="false">Testo più grande</button> · <button type="button" class="link" data-aspetto="c" aria-pressed="false">Alto contrasto</button></p>
   </footer>
   </main>
 <script type="application/ld+json">{"@context":"https://schema.org","@type":"ItemList","name":"Eventi a Bergamo — mercoledì 14 ottobre 2026","itemListElement":[{"@type":"ListItem","position":1,"item":{"@type":"Event","name":"Urban trekking all'alba sui colli","startDate":"2026-10-14T05:00:00+02:00","eventStatus":"https://schema.org/EventScheduled","eventAttendanceMode":"https://schema.org/OfflineEventAttendanceMode","location":{"@type":"Place","name":"Colli di Bergamo","address":{"@type":"PostalAddress","addressRegion":"BG","addressCountry":"IT","addressLocality":"Bergamo"}},"url":"https://eventibergamo.it/2026/10/14-mercoledi/","offers":{"@type":"Offer","priceCurrency":"EUR","availability":"https://schema.org/InStock","url":"https://www.ecodibergamo.it/eventi/eppen/dettaglio/outdoor/bergamo/urban-trekking-allalba-sui-colli-di-bergamo_305769/","price":"20"},"keywords":"colazione inclusa, 8 km, su prenotazione"}},{"@type":"ListItem","position":2,"item":{"@type":"Event","name":"Gino Bartali, campione inimitabile","startDate":"2026-10-14T15:00:00+02:00","eventStatus":"https://schema.org/EventScheduled","eventAttendanceMode":"https://schema.org/OfflineEventAttendanceMode","location":{"@type":"Place","name":"Centro Salesiano don Bosco","address":{"@type":"PostalAddress","addressRegion":"BG","addressCountry":"IT","addressLocality":"Treviglio"}},"url":"https://eventibergamo.it/2026/10/14-mercoledi/","keywords":"ciclismo, seconda guerra mondiale"}},{"@type":"ListItem","position":3,"item":{"@type":"Event","name":"Un altro giro di giostra, di Terzani","startDate":"2026-10-14T15:00:00+02:00","eventStatus":"https://schema.org/EventScheduled","eventAttendanceMode":"https://schema.org/OfflineEventAttendanceMode","location":{"@type":"Place","name":"Auditorium San Giovanni","address":{"@type":"PostalAddress","addressRegion":"BG","addressCountry":"IT","addressLocality":"Nembro"}},"url":"https://eventibergamo.it/2026/10/14-mercoledi/","keywords":"non violenza, su prenotazione"}},{"@type":"ListItem","position":4,"item":{"@type":"Event","name":"Baby Bookclub","startDate":"2026-10-14T17:00:00+02:00","eventStatus":"https://schema.org/EventScheduled","eventAttendanceMode":"https://schema.org/OfflineEventAttendanceMode","location":{"@type":"Place","name":"Biblioteca Bambini e Ragazzi","address":{"@type":"PostalAddress","addressRegion":"BG","addressCountry":"IT","addressLocality":"Treviglio"}},"url":"https://eventibergamo.it/2026/10/14-mercoledi/","keywords":"gruppo di lettura, infanzia"}},{"@type":"ListItem","position":5,"item":{"@type":"Event","name":"The Invite - Il piacere e tutto nostro","startDate":"2026-10-14T17:00:00+02:00","eventStatus":"https://schema.org/EventScheduled","eventAttendanceMode":"https://schema.org/OfflineEventAttendanceMode","location":{"@type":"Place","name":"CULT! Sala dell'Orologio","address":{"@type":"PostalAddress","addressRegion":"BG","addressCountry":"IT","addressLocality":"Bergamo"}},"url":"https://eventibergamo.it/2026/10/14-mercoledi/","keywords":"commedia, prima visione"}},{"@type":"ListItem","position":6,"item":{"@type":"Event","name":"Pratica di yoga","startDate":"2026-10-14T18:30:00+02:00","eventStatus":"https://schema.org/EventScheduled","eventAttendanceMode":"https://schema.org/OfflineEventAttendanceMode","location":{"@type":"Place","name":"gres art 671","address":{"@type":"PostalAddress","addressRegion":"BG","addressCountry":"IT","addressLocality":"Bergamo"}},"url":"https://eventibergamo.it/2026/10/14-mercoledi/","keywords":"vinyasa, per principianti"}},{"@type":"ListItem","position":7,"item":{"@type":"Event","name":"Gioielli in resina","startDate":"2026-10-14T19:30:00+02:00","eventStatus":"https://schema.org/EventScheduled","eventAttendanceMode":"https://schema.org/OfflineEventAttendanceMode","location":{"@type":"Place","name":"Daste","address":{"@type":"PostalAddress","addressRegion":"BG","addressCountry":"IT","addressLocality":"Bergamo"}},"url":"https://eventibergamo.it/2026/10/14-mercoledi/","offers":{"@type":"Offer","priceCurrency":"EUR","availability":"https://schema.org/InStock","url":"https://www.instagram.com/p/DeMoZLqDdB0/","price":"40"},"keywords":"resina uv, aperitivo incluso, su prenotazione, per principianti"}},{"@type":"ListItem","position":8,"item":{"@type":"Event","name":"Zucche in fiore","startDate":"2026-10-14T19:30:00+02:00","eventStatus":"https://schema.org/EventScheduled","eventAttendanceMode":"https://schema.org/OfflineEventAttendanceMode","location":{"@type":"Place","name":"Ninfea Social Club","address":{"@type":"PostalAddress","addressRegion":"BG","addressCountry":"IT","addressLocality":"Sorisole"}},"url":"https://eventibergamo.it/2026/10/14-mercoledi/","offers":{"@type":"Offer","priceCurrency":"EUR","availability":"https://schema.org/InStock","url":"https://www.instagram.com/p/DeMIEWSKshU/","price":"45"},"keywords":"composizione floreale, aperitivo incluso, su prenotazione, solo tesserati"}},{"@type":"ListItem","position":9,"item":{"@type":"Event","name":"Crescere Consapevoli","startDate":"2026-10-14T20:00:00+02:00","eventStatus":"https://schema.org/EventScheduled","eventAttendanceMode":"https://schema.org/OfflineEventAttendanceMode","location":{"@type":"Place","name":"Sala della Comunita","address":{"@type":"PostalAddress","addressRegion":"BG","addressCountry":"IT","addressLocality":"Bottanuco"}},"url":"https://eventibergamo.it/2026/10/14-mercoledi/","keywords":"sessualità, consenso, genitori e insegnanti"}},{"@type":"ListItem","position":10,"item":{"@type":"Event","name":"Tango","startDate":"2026-10-14T20:00:00+02:00","eventStatus":"https://schema.org/EventScheduled","eventAttendanceMode":"https://schema.org/OfflineEventAttendanceMode","location":{"@type":"Place","name":"NXT Station","address":{"@type":"PostalAddress","addressRegion":"BG","addressCountry":"IT","addressLocality":"Bergamo"}},"url":"https://eventibergamo.it/2026/10/14-mercoledi/","offers":{"@type":"Offer","priceCurrency":"EUR","availability":"https://schema.org/InStock","url":"https://www.ecodibergamo.it/eventi/eppen/dettaglio/spettacoli/bergamo/tango_305910/","price":"0"},"keywords":"serata danzante, food e drink"}},{"@type":"ListItem","position":11,"item":{"@type":"Event","name":"Aperitivo con Delitto: L'Origine del Mondo","startDate":"2026-10-14T20:30:00+02:00","eventStatus":"https://schema.org/EventScheduled","eventAttendanceMode":"https://schema.org/OfflineEventAttendanceMode","location":{"@type":"Place","name":"Enoteca numero 14","address":{"@type":"PostalAddress","addressRegion":"BG","addressCountry":"IT","addressLocality":"Pedrengo"}},"url":"https://eventibergamo.it/2026/10/14-mercoledi/","offers":{"@type":"Offer","priceCurrency":"EUR","availability":"https://schema.org/InStock","url":"https://www.ecodibergamo.it/eventi/eppen/dettaglio/food/pedrengo/aperitivo-con-delitto-lorigine-del-mondo_306216/","price":"20"},"keywords":"giallo, gioco investigativo, su prenotazione"}},{"@type":"ListItem","position":12,"item":{"@type":"Event","name":"Assistere in casa un familiare con demenza","startDate":"2026-10-14T20:30:00+02:00","eventStatus":"https://schema.org/EventScheduled","eventAttendanceMode":"https://schema.org/OfflineEventAttendanceMode","location":{"@type":"Place","name":"Sala Vitali, biblioteca","address":{"@type":"PostalAddress","addressRegion":"BG","addressCountry":"IT","addressLocality":"Capriate San Gervasio"}},"url":"https://eventibergamo.it/2026/10/14-mercoledi/","keywords":"cure palliative, assistenza domiciliare"}},{"@type":"ListItem","position":13,"item":{"@type":"Event","name":"Mystery Fight, la serata Battle","startDate":"2026-10-14T20:30:00+02:00","eventStatus":"https://schema.org/EventScheduled","eventAttendanceMode":"https://schema.org/OfflineEventAttendanceMode","location":{"@type":"Place","name":"Like it","address":{"@type":"PostalAddress","addressRegion":"BG","addressCountry":"IT","addressLocality":"Cenate Sotto"}},"url":"https://eventibergamo.it/2026/10/14-mercoledi/","keywords":"concorso canoro, cantanti emergenti, televoto"}},{"@type":"ListItem","position":14,"item":{"@type":"Event","name":"Dove va il mondo?","startDate":"2026-10-14T20:45:00+02:00","eventStatus":"https://schema.org/EventScheduled","eventAttendanceMode":"https://schema.org/OfflineEventAttendanceMode","location":{"@type":"Place","name":"Auditorium Papa Giovanni XXIII","address":{"@type":"PostalAddress","addressRegion":"BG","addressCountry":"IT","addressLocality":"Mapello"}},"url":"https://eventibergamo.it/2026/10/14-mercoledi/","keywords":"attualità, giornalismo"}},{"@type":"ListItem","position":15,"item":{"@type":"Event","name":"Lavorare per gli altri","startDate":"2026-10-14T20:45:00+02:00","eventStatus":"https://schema.org/EventScheduled","eventAttendanceMode":"https://schema.org/OfflineEventAttendanceMode","location":{"@type":"Place","name":"Casa del Giovane","address":{"@type":"PostalAddress","addressRegion":"BG","addressCountry":"IT","addressLocality":"Bergamo"}},"url":"https://eventibergamo.it/2026/10/14-mercoledi/","offers":{"@type":"Offer","priceCurrency":"EUR","availability":"https://schema.org/InStock","url":"https://www.ecodibergamo.it/eventi/eppen/dettaglio/letteratura/bergamo/lavorare-per-gli-altri-uneconomia-del-significato_303390/","price":"0"},"keywords":"presentazione libro, economia, lavoro"}},{"@type":"ListItem","position":16,"item":{"@type":"Event","name":"Narciso nero, e poi il dibattito","startDate":"2026-10-14T20:45:00+02:00","eventStatus":"https://schema.org/EventScheduled","eventAttendanceMode":"https://schema.org/OfflineEventAttendanceMode","location":{"@type":"Place","name":"CULT! Auditorium","address":{"@type":"PostalAddress","addressRegion":"BG","addressCountry":"IT","addressLocality":"Bergamo"}},"url":"https://eventibergamo.it/2026/10/14-mercoledi/","offers":{"@type":"Offer","priceCurrency":"EUR","availability":"https://schema.org/InStock","url":"https://www.ecodibergamo.it/eventi/eppen/dettaglio/cinema/bergamo/proiezione-di-black-narcissus-narciso-nero_306138/","price":"5.5"},"keywords":"versione originale, cinema classico"}},{"@type":"ListItem","position":17,"item":{"@type":"Event","name":"Bodini canta Guccini","startDate":"2026-10-14T21:00:00+02:00","eventStatus":"https://schema.org/EventScheduled","eventAttendanceMode":"https://schema.org/OfflineEventAttendanceMode","location":{"@type":"Place","name":"Circolo Arci Maite","address":{"@type":"PostalAddress","addressRegion":"BG","addressCountry":"IT","addressLocality":"Bergamo"}},"url":"https://eventibergamo.it/2026/10/14-mercoledi/","keywords":"cantautori, tributo, tessera arci"}},{"@type":"ListItem","position":18,"item":{"@type":"Event","name":"Cronaca degli anni di brace","startDate":"2026-10-14T21:00:00+02:00","eventStatus":"https://schema.org/EventScheduled","eventAttendanceMode":"https://schema.org/OfflineEventAttendanceMode","location":{"@type":"Place","name":"Biblioteca di Seriate","address":{"@type":"PostalAddress","addressRegion":"BG","addressCountry":"IT","addressLocality":"Seriate"}},"url":"https://eventibergamo.it/2026/10/14-mercoledi/","keywords":"versione originale, cinema d'autore"}},{"@type":"ListItem","position":19,"item":{"@type":"Event","name":"Naza","startDate":"2026-10-14T21:00:00+02:00","eventStatus":"https://schema.org/EventScheduled","eventAttendanceMode":"https://schema.org/OfflineEventAttendanceMode","location":{"@type":"Place","name":"Lo Schermo Bianco","address":{"@type":"PostalAddress","addressRegion":"BG","addressCountry":"IT","addressLocality":"Bergamo"}},"url":"https://eventibergamo.it/2026/10/14-mercoledi/","keywords":"versione originale, prima visione, gaza"}},{"@type":"ListItem","position":20,"item":{"@type":"Event","name":"Yoko Yamada - Stellina Scintillina","startDate":"2026-10-14T21:00:00+02:00","eventStatus":"https://schema.org/EventScheduled","eventAttendanceMode":"https://schema.org/OfflineEventAttendanceMode","location":{"@type":"Place","name":"Daste","address":{"@type":"PostalAddress","addressRegion":"BG","addressCountry":"IT","addressLocality":"Bergamo"}},"url":"https://eventibergamo.it/2026/10/14-mercoledi/","keywords":"stand-up comedy, satira"}}]}</script>
@@ -227,7 +241,7 @@ if(v)v.hidden=false;
 if(o===q){var h=document.querySelector(".giorno.corrente");if(h)h.classList.add("oggi");}
 })();
 </script>
-<script src="/app.js?v=a74e2bb2a4"></script>
+<script src="/app.js?v=f527339a58"></script>
 <script>(function(){var r=new URLSearchParams(location.search).get("ref");if(r&&/^[a-z0-9-]{1,30}$/i.test(r))window.goatcounter={referrer:r};})();</script><script data-goatcounter="https://eventibergamo.goatcounter.com/count" async src="/conta.js"></script>
 </body>
 </html>

@@ -25,17 +25,30 @@
 <meta name="theme-color" content="#1F1D1B" media="(prefers-color-scheme: dark)">
 <meta name="theme-color" content="#EFE6D6" media="(prefers-color-scheme: light)">
 <link rel="preload" href="/font/archivo-latin-400-normal.woff2" as="font" type="font/woff2" crossorigin>
-<link rel="stylesheet" href="/stile.css?v=f7afceaa23">
+<link rel="stylesheet" href="/stile.css?v=bb45da4b40">
+<script>/* Aspetto: testo più grande e alto contrasto, scelti dal piede (localStorage eb_aspetto, vedi /privacy/) */
+(function(){var h=document.documentElement,K="eb_aspetto",C={g:"testo-grande",c:"contrasto"};h.classList.add("js");
+function leggi(){try{return JSON.parse(localStorage.getItem(K)||"{}")}catch(e){return {}}}
+var a=leggi();for(var k in C)if(a[k])h.classList.add(C[k]);
+function segna(){document.querySelectorAll("[data-aspetto]").forEach(function(b){b.setAttribute("aria-pressed",h.classList.contains(C[b.dataset.aspetto]))})}
+document.addEventListener("DOMContentLoaded",segna);window.ebSegnaAspetto=segna;
+document.addEventListener("click",function(e){var b=e.target.closest&&e.target.closest("[data-aspetto]");if(!b)return;
+var k=b.dataset.aspetto,on=!h.classList.contains(C[k]);h.classList.toggle(C[k],on);var a=leggi();if(on)a[k]=1;else delete a[k];
+try{if(Object.keys(a).length)localStorage.setItem(K,JSON.stringify(a));else localStorage.removeItem(K)}catch(x){}segna();});})();</script>
+<link rel="alternate" hreflang="it" href="https://eventibergamo.it/2026/09/27-domenica/">
+<link rel="alternate" hreflang="en" href="https://eventibergamo.it/en/2026/09/27-domenica/">
+<link rel="alternate" hreflang="x-default" href="https://eventibergamo.it/2026/09/27-domenica/">
 </head>
 <body>
   <main class="guscio" id="app" data-giorno="2026-09-27">
     <header>
-      <div class="marchio"><a href="/"><span class="punto"></span><b>Eventibergamo</b></a></div>
+      <div class="marchio"><a href="/"><span class="punto"></span><b>Eventibergamo</b></a><nav class="lingua" aria-label="Lingua / Language"><a class="lingua-alt sel" href="/2026/09/27-domenica/" hreflang="it" lang="it" aria-current="true">IT</a><a class="lingua-alt" href="/en/2026/09/27-domenica/" hreflang="en" lang="en">EN</a></nav></div>
       <nav class="tabs" aria-label="Giorni vicini"><a class="tab" href="/2026/09/26-sabato/">← sabato 26 settembre 2026</a><a class="tab" href="/2026/09/">settembre 2026</a><a class="tab" href="/2026/09/28-lunedi/">lunedì 28 settembre 2026 →</a></nav>
       
       <div class="occhiello"><span>Eventi a Bergamo</span></div>
       <h1>Domenica 27<em>settembre 2026</em></h1>
       <div class="pillola">8 eventi e 14 film al cinema</div>
+      
       <p class="anticipo" id="passata" hidden>Questa giornata è passata: la trovi qui perché resti consultabile. <a href="/">Vai agli eventi di adesso</a>.</p>
       <p class="anticipo" id="e-oggi" hidden>È oggi.</p>
       <p class="sommario">Concerti, dj set, sagre, mostre e feste a Bergamo città e in provincia
@@ -47,56 +60,56 @@
         <div class="ora">10:30</div>
         <div class="corpo">
           <div class="nome"><i>🎉</i><a class="vai" href="https://www.eventi.bergamo.it/evento/%f0%9f%a5%b3-festa-del-tartufo-nero-area-feste-bracca-2/" target="_blank" rel="noopener nofollow">Festa del Tartufo Nero</a></div>
-          <div class="dove">Area feste, Bracca <span class="zona">Valli</span> <span class="verso">fonte ↗</span></div>
+          <div class="dove">Area feste, Bracca <span class="zona" data-z="Valli">Valli</span> <span class="verso">fonte ↗</span></div>
         </div>
         <div class="prezzo nd">n.d.</div>
       </li><li data-cat="sagra">
         <div class="ora">12:00</div>
         <div class="corpo">
           <div class="nome"><i>🎉</i><a class="vai" href="https://www.eventi.bergamo.it/evento/%f0%9f%a5%b3-festa-di-san-michele-cambianica-tavernola-bergamasca/" target="_blank" rel="noopener nofollow">Festa di San Michele</a></div>
-          <div class="dove">Cambianica, Tavernola Bergamasca <span class="zona">Valli</span> <span class="verso">fonte ↗</span></div>
+          <div class="dove">Cambianica, Tavernola Bergamasca <span class="zona" data-z="Valli">Valli</span> <span class="verso">fonte ↗</span></div>
         </div>
         <div class="prezzo nd">n.d.</div>
       </li><li data-cat="dj">
         <div class="ora">15:00</div>
         <div class="corpo">
           <div class="nome"><i>🎧</i><a class="vai" href="https://www.eventi.bergamo.it/evento/%f0%9f%95%ba-liscio-con-orchestra-grazia-voice-discoteca-decibel-chignolo-disola-7/" target="_blank" rel="noopener nofollow">Liscio con Grazia Voice</a></div>
-          <div class="dove"><a href="/locale/decibel-club-chignolo-d-isola/">Decibel Club, Chignolo d'Isola</a> <span class="zona">Isola</span> <span class="verso">fonte ↗</span></div>
+          <div class="dove"><a href="/locale/decibel-club-chignolo-d-isola/">Decibel Club, Chignolo d'Isola</a> <span class="zona" data-z="Isola">Isola</span> <span class="verso">fonte ↗</span></div>
         </div>
         <div class="prezzo nd">n.d.</div>
       </li><li data-cat="live">
         <div class="ora">16:30</div>
         <div class="corpo">
           <div class="nome"><i>🎸</i><a class="vai" href="https://www.eventi.bergamo.it/evento/%f0%9f%8e%b8-le-filandere-e-luciano-ravasio-in-concerto-auditorium-san-zeno-osio-sopra/" target="_blank" rel="noopener nofollow">Le Filandere e Luciano Ravasio</a></div>
-          <div class="dove">Auditorium San Zeno, Osio Sopra <span class="zona">Bassa</span> <span class="verso">fonte ↗</span></div>
+          <div class="dove">Auditorium San Zeno, Osio Sopra <span class="zona" data-z="Bassa">Bassa</span> <span class="verso">fonte ↗</span></div>
         </div>
         <div class="prezzo">gratis</div>
       </li><li data-cat="live">
         <div class="ora">17:00</div>
         <div class="corpo">
           <div class="nome"><i>🎸</i><a class="vai" href="https://www.eventi.bergamo.it/evento/%f0%9f%8e%b8-chester-e-i-finalmente-li-conosco-in-concerto-druso-ranica-app-bergamo-it-drusoranica/" target="_blank" rel="noopener nofollow">Chester e i Finalmente li conosco</a></div>
-          <div class="dove"><a href="/locale/druso-ranica/">Druso, Ranica</a> <span class="zona">Valli</span> <span class="verso">fonte ↗</span></div>
+          <div class="dove"><a href="/locale/druso-ranica/">Druso, Ranica</a> <span class="zona" data-z="Valli">Valli</span> <span class="verso">fonte ↗</span></div>
         </div>
         <div class="prezzo">gratis</div>
       </li><li data-cat="dj">
         <div class="ora">19:30</div>
         <div class="corpo">
           <div class="nome"><i>🎧</i><a class="vai" href="https://www.eventi.bergamo.it/evento/%f0%9f%95%ba-party-dj-set-sue-ln-druso-ranica-app-bergamo-it-drusoranica/" target="_blank" rel="noopener nofollow">Party dj set Sue LN</a></div>
-          <div class="dove"><a href="/locale/druso-ranica/">Druso, Ranica</a> <span class="zona">Valli</span> <span class="verso">fonte ↗</span></div>
+          <div class="dove"><a href="/locale/druso-ranica/">Druso, Ranica</a> <span class="zona" data-z="Valli">Valli</span> <span class="verso">fonte ↗</span></div>
         </div>
         <div class="prezzo nd">n.d.</div>
       </li><li data-cat="dj">
         <div class="ora">21:00</div>
         <div class="corpo">
           <div class="nome"><i>🎧</i><a class="vai" href="https://www.eventi.bergamo.it/evento/%f0%9f%95%ba-afro-con-djs-vavi-valo-sira-lussy-ninfea-sorisole/" target="_blank" rel="noopener nofollow">Afro con Vavi, Valo, Sira e Lussy</a></div>
-          <div class="dove"><a href="/locale/ninfea-social-club-sorisole/">Ninfea Social Club, Sorisole</a> <span class="zona">Centro</span> <span class="verso">fonte ↗</span></div>
+          <div class="dove"><a href="/locale/ninfea-social-club-sorisole/">Ninfea Social Club, Sorisole</a> <span class="zona" data-z="Centro">Centro</span> <span class="verso">fonte ↗</span></div>
         </div>
         <div class="prezzo nd">n.d.</div>
       </li><li data-cat="live">
         <div class="ora">21:00</div>
         <div class="corpo">
           <div class="nome"><i>🎸</i><a class="vai" href="https://arena.choruslife.com/it/events/ligabue/" target="_blank" rel="noopener nofollow">Ligabue, la notte di Certe Notti</a></div>
-          <div class="dove"><a href="/locale/choruslife-arena-bergamo/">ChorusLife Arena, Bergamo</a> <span class="zona">Centro</span> <span class="verso">fonte ↗</span></div>
+          <div class="dove"><a href="/locale/choruslife-arena-bergamo/">ChorusLife Arena, Bergamo</a> <span class="zona" data-z="Centro">Centro</span> <span class="verso">fonte ↗</span></div>
         </div>
         <div class="prezzo pay">da 99€</div>
       </li></ul>
@@ -106,11 +119,12 @@
     <footer class="piede">
     <div class="occhiello"><span>Scrivici</span></div>
     <div class="contatti"><a href="https://instagram.com/eventibergamo" rel="noopener">@eventibergamo</a></div>
-    <div class="trame"><a href="/oggi/">Oggi</a><a href="/weekend/">Weekend</a><a href="/santa-lucia-bergamo/">Santa Lucia</a><a href="/mercatini-di-natale-bergamo/">Mercatini di Natale</a><a href="/capodanno-bergamo/">Capodanno</a><a href="/2026/12/">Dicembre 2026</a><a href="/cinema/">Cinema</a><a href="/discoteche/">Discoteche</a><a href="/zona/centro/">Centro</a><a href="/zona/valli/">Valli</a><a href="/zona/bassa/">Bassa</a><a href="/zona/isola/">Isola</a><a href="/categoria/dj/">Dj set / party</a><a href="/categoria/live/">Concerti e live</a><a href="/categoria/incontro/">Incontri e libri</a><a href="/categoria/sagra/">Sagre e feste</a><a href="/categoria/altro/">Altro</a><a href="/categoria/teatro/">Teatro e spettacoli</a><a href="/categoria/mercatino/">Mercatini</a><a href="/categoria/cinema/">Cinema e proiezioni</a><a href="/categoria/visita/">Visite guidate</a><a href="/categoria/famiglia/">Con i bambini</a><a href="/categoria/aperitivo/">Aperitivi e serate</a><a href="/categoria/cena/">Cene e degustazioni</a><a href="/categoria/danza/">Danza</a><a href="/categoria/laboratorio/">Laboratori</a><a href="/categoria/sport/">Sport e outdoor</a><a href="/categoria/mostra/">Mostre e arte</a><a href="/categoria/torneo/">Giochi e tornei</a><a href="/archivio/">Archivio</a></div>
     <p class="minuto">
       Dove c'è scritto <strong>n.d.</strong> il prezzo non è pubblicato dalle fonti: chiedi all'ingresso.
-      Gli orari possono cambiare — verifica sempre sul canale dell'organizzatore.<br>
-      <a href="/">Home</a> · <a href="/archivio/">Archivio</a> · <a href="/privacy/">Privacy e cookie</a> · Bergamo, città e provincia.</p>
+      Gli orari possono cambiare — verifica sempre sul canale dell'organizzatore.</p>
+    <p class="minuto"><a href="/">Home</a> · <a href="/cinema/">Cinema</a> · <a href="/archivio/">Archivio</a> · <a href="/privacy/">Privacy e cookie</a></p>
+    <p class="minuto piede-link"><a href="/stasera/">Stasera</a> · <a href="/gratis/">Gratis</a> · <a href="/concerti/">Concerti</a> · <a href="/bambini/">Con i bambini</a> · <a href="/aperitivi/">Aperitivi</a> · <a href="/serate-fisse/">Serate fisse</a> · <a href="/locandine/">Locandine</a> · <a href="/artisti/">Dj e artisti</a> · <a href="/calendari/">Calendari</a> · <a href="/numeri/">Bergamo in numeri</a> · <a href="/per-i-locali/">Per i locali</a></p>
+    <p class="minuto aspetto">Aspetto: <button type="button" class="link" data-aspetto="g" aria-pressed="false">Testo più grande</button> · <button type="button" class="link" data-aspetto="c" aria-pressed="false">Alto contrasto</button></p>
   </footer>
   </main>
 <script type="application/ld+json">{"@context":"https://schema.org","@type":"ItemList","name":"Eventi a Bergamo — domenica 27 settembre 2026","itemListElement":[{"@type":"ListItem","position":1,"item":{"@type":"Event","name":"Festa del Tartufo Nero","startDate":"2026-09-27T10:30:00+02:00","eventStatus":"https://schema.org/EventScheduled","eventAttendanceMode":"https://schema.org/OfflineEventAttendanceMode","location":{"@type":"Place","name":"Area feste","address":{"@type":"PostalAddress","addressRegion":"BG","addressCountry":"IT","addressLocality":"Bracca"}},"url":"https://eventibergamo.it/2026/09/27-domenica/"}},{"@type":"ListItem","position":2,"item":{"@type":"Event","name":"Festa di San Michele","startDate":"2026-09-27T12:00:00+02:00","eventStatus":"https://schema.org/EventScheduled","eventAttendanceMode":"https://schema.org/OfflineEventAttendanceMode","location":{"@type":"Place","name":"Cambianica","address":{"@type":"PostalAddress","addressRegion":"BG","addressCountry":"IT","addressLocality":"Tavernola Bergamasca"}},"url":"https://eventibergamo.it/2026/09/27-domenica/"}},{"@type":"ListItem","position":3,"item":{"@type":"Event","name":"Liscio con Grazia Voice","startDate":"2026-09-27T15:00:00+02:00","eventStatus":"https://schema.org/EventScheduled","eventAttendanceMode":"https://schema.org/OfflineEventAttendanceMode","location":{"@type":"Place","name":"Decibel Club","address":{"@type":"PostalAddress","addressRegion":"BG","addressCountry":"IT","addressLocality":"Chignolo d'Isola"}},"url":"https://eventibergamo.it/2026/09/27-domenica/"}},{"@type":"ListItem","position":4,"item":{"@type":"Event","name":"Le Filandere e Luciano Ravasio","startDate":"2026-09-27T16:30:00+02:00","eventStatus":"https://schema.org/EventScheduled","eventAttendanceMode":"https://schema.org/OfflineEventAttendanceMode","location":{"@type":"Place","name":"Auditorium San Zeno","address":{"@type":"PostalAddress","addressRegion":"BG","addressCountry":"IT","addressLocality":"Osio Sopra"}},"url":"https://eventibergamo.it/2026/09/27-domenica/","offers":{"@type":"Offer","priceCurrency":"EUR","availability":"https://schema.org/InStock","url":"https://www.eventi.bergamo.it/evento/%f0%9f%8e%b8-le-filandere-e-luciano-ravasio-in-concerto-auditorium-san-zeno-osio-sopra/","price":"0"}}},{"@type":"ListItem","position":5,"item":{"@type":"Event","name":"Chester e i Finalmente li conosco","startDate":"2026-09-27T17:00:00+02:00","eventStatus":"https://schema.org/EventScheduled","eventAttendanceMode":"https://schema.org/OfflineEventAttendanceMode","location":{"@type":"Place","name":"Druso","address":{"@type":"PostalAddress","addressRegion":"BG","addressCountry":"IT","addressLocality":"Ranica"}},"url":"https://eventibergamo.it/2026/09/27-domenica/","offers":{"@type":"Offer","priceCurrency":"EUR","availability":"https://schema.org/InStock","url":"https://www.eventi.bergamo.it/evento/%f0%9f%8e%b8-chester-e-i-finalmente-li-conosco-in-concerto-druso-ranica-app-bergamo-it-drusoranica/","price":"0"}}},{"@type":"ListItem","position":6,"item":{"@type":"Event","name":"Party dj set Sue LN","startDate":"2026-09-27T19:30:00+02:00","eventStatus":"https://schema.org/EventScheduled","eventAttendanceMode":"https://schema.org/OfflineEventAttendanceMode","location":{"@type":"Place","name":"Druso","address":{"@type":"PostalAddress","addressRegion":"BG","addressCountry":"IT","addressLocality":"Ranica"}},"url":"https://eventibergamo.it/2026/09/27-domenica/"}},{"@type":"ListItem","position":7,"item":{"@type":"Event","name":"Afro con Vavi, Valo, Sira e Lussy","startDate":"2026-09-27T21:00:00+02:00","eventStatus":"https://schema.org/EventScheduled","eventAttendanceMode":"https://schema.org/OfflineEventAttendanceMode","location":{"@type":"Place","name":"Ninfea Social Club","address":{"@type":"PostalAddress","addressRegion":"BG","addressCountry":"IT","addressLocality":"Sorisole"}},"url":"https://eventibergamo.it/2026/09/27-domenica/"}},{"@type":"ListItem","position":8,"item":{"@type":"Event","name":"Ligabue, la notte di Certe Notti","startDate":"2026-09-27T21:00:00+02:00","eventStatus":"https://schema.org/EventScheduled","eventAttendanceMode":"https://schema.org/OfflineEventAttendanceMode","location":{"@type":"Place","name":"ChorusLife Arena","address":{"@type":"PostalAddress","addressRegion":"BG","addressCountry":"IT","addressLocality":"Bergamo"}},"url":"https://eventibergamo.it/2026/09/27-domenica/","offers":{"@type":"Offer","priceCurrency":"EUR","availability":"https://schema.org/InStock","url":"https://arena.choruslife.com/it/events/ligabue/","priceSpecification":{"@type":"PriceSpecification","minPrice":99,"priceCurrency":"EUR"}}}}]}</script>
@@ -123,7 +137,7 @@ if(v)v.hidden=false;
 if(o===q){var h=document.querySelector(".giorno.corrente");if(h)h.classList.add("oggi");}
 })();
 </script>
-<script src="/app.js?v=a74e2bb2a4"></script>
+<script src="/app.js?v=f527339a58"></script>
 <script>(function(){var r=new URLSearchParams(location.search).get("ref");if(r&&/^[a-z0-9-]{1,30}$/i.test(r))window.goatcounter={referrer:r};})();</script><script data-goatcounter="https://eventibergamo.goatcounter.com/count" async src="/conta.js"></script>
 </body>
 </html>

@@ -25,17 +25,30 @@
 <meta name="theme-color" content="#1F1D1B" media="(prefers-color-scheme: dark)">
 <meta name="theme-color" content="#EFE6D6" media="(prefers-color-scheme: light)">
 <link rel="preload" href="/font/archivo-latin-400-normal.woff2" as="font" type="font/woff2" crossorigin>
-<link rel="stylesheet" href="/stile.css?v=f7afceaa23">
+<link rel="stylesheet" href="/stile.css?v=bb45da4b40">
+<script>/* Aspetto: testo più grande e alto contrasto, scelti dal piede (localStorage eb_aspetto, vedi /privacy/) */
+(function(){var h=document.documentElement,K="eb_aspetto",C={g:"testo-grande",c:"contrasto"};h.classList.add("js");
+function leggi(){try{return JSON.parse(localStorage.getItem(K)||"{}")}catch(e){return {}}}
+var a=leggi();for(var k in C)if(a[k])h.classList.add(C[k]);
+function segna(){document.querySelectorAll("[data-aspetto]").forEach(function(b){b.setAttribute("aria-pressed",h.classList.contains(C[b.dataset.aspetto]))})}
+document.addEventListener("DOMContentLoaded",segna);window.ebSegnaAspetto=segna;
+document.addEventListener("click",function(e){var b=e.target.closest&&e.target.closest("[data-aspetto]");if(!b)return;
+var k=b.dataset.aspetto,on=!h.classList.contains(C[k]);h.classList.toggle(C[k],on);var a=leggi();if(on)a[k]=1;else delete a[k];
+try{if(Object.keys(a).length)localStorage.setItem(K,JSON.stringify(a));else localStorage.removeItem(K)}catch(x){}segna();});})();</script>
+<link rel="alternate" hreflang="it" href="https://eventibergamo.it/2026/10/11-domenica/">
+<link rel="alternate" hreflang="en" href="https://eventibergamo.it/en/2026/10/11-domenica/">
+<link rel="alternate" hreflang="x-default" href="https://eventibergamo.it/2026/10/11-domenica/">
 </head>
 <body>
   <main class="guscio" id="app" data-giorno="2026-10-11">
     <header>
-      <div class="marchio"><a href="/"><span class="punto"></span><b>Eventibergamo</b></a></div>
+      <div class="marchio"><a href="/"><span class="punto"></span><b>Eventibergamo</b></a><nav class="lingua" aria-label="Lingua / Language"><a class="lingua-alt sel" href="/2026/10/11-domenica/" hreflang="it" lang="it" aria-current="true">IT</a><a class="lingua-alt" href="/en/2026/10/11-domenica/" hreflang="en" lang="en">EN</a></nav></div>
       <nav class="tabs" aria-label="Giorni vicini"><a class="tab" href="/2026/10/10-sabato/">← sabato 10 ottobre 2026</a><a class="tab" href="/2026/10/">ottobre 2026</a><a class="tab" href="/2026/10/13-martedi/">martedì 13 ottobre 2026 →</a></nav>
       
       <div class="occhiello"><span>Eventi a Bergamo</span></div>
       <h1>Domenica 11<em>ottobre 2026</em></h1>
       <div class="pillola">45 eventi e 12 film al cinema</div>
+      
       <p class="anticipo" id="passata" hidden>Questa giornata è passata: la trovi qui perché resti consultabile. <a href="/">Vai agli eventi di adesso</a>.</p>
       <p class="anticipo" id="e-oggi" hidden>È oggi.</p>
       <p class="sommario">Concerti, dj set, sagre, mostre e feste a Bergamo città e in provincia
@@ -47,315 +60,315 @@
         <div class="ora">07:30</div>
         <div class="corpo">
           <div class="nome"><i>🥾</i><a class="vai" href="https://www.ecodibergamo.it/eventi/eppen/data/2026/10/11" target="_blank" rel="noopener nofollow">30a Camminata del volontariato</a></div>
-          <div class="dove">Parco degli Alpini, Nembro <span class="zona">Valli</span> <span class="verso">fonte ↗</span></div>
+          <div class="dove">Parco degli Alpini, Nembro <span class="zona" data-z="Valli">Valli</span> <span class="verso">fonte ↗</span></div>
         </div>
         <div class="prezzo nd">n.d.</div>
       </li><li data-cat="sport">
         <div class="ora">07:30</div>
         <div class="corpo">
           <div class="nome"><i>🥾</i><a class="vai" href="https://www.ilombardia.it/en/news/bergamo-and-il-lombardia-a-weekend-of-great-cycling/" target="_blank" rel="noopener nofollow">Gran Fondo Il Lombardia F. Gimondi</a></div>
-          <div class="dove">Partenza dalla città, Bergamo <span class="zona">Centro</span> <span class="verso">fonte ↗</span></div>
+          <div class="dove">Partenza dalla città, Bergamo <span class="zona" data-z="Centro">Centro</span> <span class="verso">fonte ↗</span></div>
         </div>
         <div class="prezzo nd">n.d.</div>
       </li><li data-cat="sport">
         <div class="ora">07:30</div>
         <div class="corpo">
           <div class="nome"><i>🥾</i><a class="vai" href="https://www.ecodibergamo.it/eventi/eppen/data/2026/10/11" target="_blank" rel="noopener nofollow">In vetta al monte Ferrante</a></div>
-          <div class="dove">Centro paese, Colere <span class="zona">Valli</span> <span class="verso">fonte ↗</span></div>
+          <div class="dove">Centro paese, Colere <span class="zona" data-z="Valli">Valli</span> <span class="verso">fonte ↗</span></div>
         </div>
         <div class="prezzo nd">n.d.</div>
       </li><li data-cat="sport">
         <div class="ora">07:30</div>
         <div class="corpo">
           <div class="nome"><i>🥾</i><a class="vai" href="https://www.ecodibergamo.it/eventi/eppen/data/2026/10/11" target="_blank" rel="noopener nofollow">Sulle orme di Papa Giovanni</a></div>
-          <div class="dove">Oratorio, Sotto il Monte <span class="zona">Isola</span> <span class="verso">fonte ↗</span></div>
+          <div class="dove">Oratorio, Sotto il Monte <span class="zona" data-z="Isola">Isola</span> <span class="verso">fonte ↗</span></div>
         </div>
         <div class="prezzo nd">n.d.</div>
       </li><li data-cat="sagra">
         <div class="ora">09:00</div>
         <div class="corpo">
           <div class="nome"><i>🎉</i><a class="vai" href="https://www.ecodibergamo.it/eventi/eppen/data/2026/10/11" target="_blank" rel="noopener nofollow">Festa della Madonna della Gamba</a></div>
-          <div class="dove">Desenzano, Albino <span class="zona">Valli</span> <span class="verso">fonte ↗</span></div>
+          <div class="dove">Desenzano, Albino <span class="zona" data-z="Valli">Valli</span> <span class="verso">fonte ↗</span></div>
         </div>
         <div class="prezzo nd">n.d.</div>
       </li><li data-cat="incontro">
         <div class="ora">09:00</div>
         <div class="corpo">
           <div class="nome"><i>📚</i><a class="vai" href="https://www.ecodibergamo.it/eventi/eppen/data/2026/10/11" target="_blank" rel="noopener nofollow">L'illusione del Se</a></div>
-          <div class="dove"><a href="/locale/palascienza-bergamo/">PalaScienza, Bergamo</a> <span class="zona">Centro</span> <span class="verso">fonte ↗</span></div>
+          <div class="dove"><a href="/locale/palascienza-bergamo/">PalaScienza, Bergamo</a> <span class="zona" data-z="Centro">Centro</span> <span class="verso">fonte ↗</span></div>
         </div>
         <div class="prezzo nd">n.d.</div>
       </li><li data-cat="mostra">
         <div class="ora">10:00</div>
         <div class="corpo">
           <div class="nome"><i>🖼️</i><a class="vai" href="https://www.ecodibergamo.it/eventi/eppen/data/2026/10/11" target="_blank" rel="noopener nofollow">A tavola d'argento</a></div>
-          <div class="dove">Filandone, Martinengo <span class="zona">Bassa</span> <span class="verso">fonte ↗</span></div>
+          <div class="dove">Filandone, Martinengo <span class="zona" data-z="Bassa">Bassa</span> <span class="verso">fonte ↗</span></div>
         </div>
         <div class="prezzo nd">n.d.</div>
       </li><li data-cat="visita">
         <div class="ora">10:00</div>
         <div class="corpo">
           <div class="nome"><i>🏛️</i><a class="vai" href="https://www.ecodibergamo.it/eventi/eppen/data/2026/10/11" target="_blank" rel="noopener nofollow">Il Castello di Valverde</a></div>
-          <div class="dove">Castello di Valverde, Bergamo <span class="zona">Centro</span> <span class="verso">fonte ↗</span></div>
+          <div class="dove">Castello di Valverde, Bergamo <span class="zona" data-z="Centro">Centro</span> <span class="verso">fonte ↗</span></div>
         </div>
         <div class="prezzo nd">n.d.</div>
       </li><li data-cat="mercatino">
         <div class="ora">10:00</div>
         <div class="corpo">
           <div class="nome"><i>🛍️</i><a class="vai" href="https://www.ecodibergamo.it/eventi/eppen/data/2026/10/11" target="_blank" rel="noopener nofollow">Super Duper Market</a></div>
-          <div class="dove">Spazio Fase, Alzano Lombardo <span class="zona">Valli</span> <span class="verso">fonte ↗</span></div>
+          <div class="dove">Spazio Fase, Alzano Lombardo <span class="zona" data-z="Valli">Valli</span> <span class="verso">fonte ↗</span></div>
         </div>
         <div class="prezzo nd">n.d.</div>
       </li><li data-cat="visita">
         <div class="ora">10:30</div>
         <div class="corpo">
           <div class="nome"><i>🏛️</i><a class="vai" href="https://www.ecodibergamo.it/eventi/eppen/data/2026/10/11" target="_blank" rel="noopener nofollow">Cavellas experience</a></div>
-          <div class="dove">Area archeologica di Cavellas, Casazza <span class="zona">Valli</span> <span class="verso">fonte ↗</span></div>
+          <div class="dove">Area archeologica di Cavellas, Casazza <span class="zona" data-z="Valli">Valli</span> <span class="verso">fonte ↗</span></div>
         </div>
         <div class="prezzo nd">n.d.</div>
       </li><li data-cat="live">
         <div class="ora">10:30</div>
         <div class="corpo">
           <div class="nome"><i>🎸</i><a class="vai" href="https://www.ecodibergamo.it/eventi/eppen/data/2026/10/11" target="_blank" rel="noopener nofollow">I Grandi Classici</a></div>
-          <div class="dove"><a href="/locale/piazza-dellorologio-clusone/">Piazza dell'Orologio, Clusone</a> <span class="zona">Valli</span> <span class="verso">fonte ↗</span></div>
+          <div class="dove"><a href="/locale/piazza-dellorologio-clusone/">Piazza dell'Orologio, Clusone</a> <span class="zona" data-z="Valli">Valli</span> <span class="verso">fonte ↗</span></div>
         </div>
         <div class="prezzo nd">n.d.</div>
       </li><li data-cat="visita">
         <div class="ora">10:30</div>
         <div class="corpo">
           <div class="nome"><i>🏛️</i><a class="vai" href="https://www.ecodibergamo.it/eventi/eppen/data/2026/10/11" target="_blank" rel="noopener nofollow">Visita al Convento dei Neveri</a></div>
-          <div class="dove">Convento dei Neveri, Bariano <span class="zona">Bassa</span> <span class="verso">fonte ↗</span></div>
+          <div class="dove">Convento dei Neveri, Bariano <span class="zona" data-z="Bassa">Bassa</span> <span class="verso">fonte ↗</span></div>
         </div>
         <div class="prezzo nd">n.d.</div>
       </li><li data-cat="visita">
         <div class="ora">10:30</div>
         <div class="corpo">
           <div class="nome"><i>🏛️</i><a class="vai" href="https://www.ecodibergamo.it/eventi/eppen/data/2026/10/11" target="_blank" rel="noopener nofollow">Visita all'ex monastero di Astino</a></div>
-          <div class="dove">Monastero di Astino, Bergamo <span class="zona">Centro</span> <span class="verso">fonte ↗</span></div>
+          <div class="dove">Monastero di Astino, Bergamo <span class="zona" data-z="Centro">Centro</span> <span class="verso">fonte ↗</span></div>
         </div>
         <div class="prezzo nd">n.d.</div>
       </li><li data-cat="visita">
         <div class="ora">10:30</div>
         <div class="corpo">
           <div class="nome"><i>🏛️</i><a class="vai" href="https://www.ecodibergamo.it/eventi/eppen/data/2026/10/11" target="_blank" rel="noopener nofollow">Visita guidata a Gromo</a></div>
-          <div class="dove">Parcheggio Strada Provinciale, Gromo <span class="zona">Valli</span> <span class="verso">fonte ↗</span></div>
+          <div class="dove">Parcheggio Strada Provinciale, Gromo <span class="zona" data-z="Valli">Valli</span> <span class="verso">fonte ↗</span></div>
         </div>
         <div class="prezzo nd">n.d.</div>
       </li><li data-cat="laboratorio">
         <div class="ora">11:00</div>
         <div class="corpo">
           <div class="nome"><i>🛠️</i><a class="vai" href="https://www.instagram.com/p/Dd_MssKM-44/" target="_blank" rel="noopener nofollow">Aritmica: laboratorio di percussioni</a></div>
-          <div class="dove"><a href="/locale/daste-bergamo/">Daste, Bergamo</a> <span class="zona">Centro</span> <span class="verso">fonte ↗</span></div>
+          <div class="dove"><a href="/locale/daste-bergamo/">Daste, Bergamo</a> <span class="zona" data-z="Centro">Centro</span> <span class="verso">fonte ↗</span></div>
         </div>
         <div class="prezzo">gratis</div>
       </li><li data-cat="laboratorio">
         <div class="ora">11:00</div>
         <div class="corpo">
           <div class="nome"><i>🛠️</i><a class="vai" href="https://www.ecodibergamo.it/eventi/eppen/data/2026/10/11" target="_blank" rel="noopener nofollow">Cianotipia Tricolore</a></div>
-          <div class="dove">HYLA Creative Studio, Gorle <span class="zona">Centro</span> <span class="verso">fonte ↗</span></div>
+          <div class="dove">HYLA Creative Studio, Gorle <span class="zona" data-z="Centro">Centro</span> <span class="verso">fonte ↗</span></div>
         </div>
         <div class="prezzo nd">n.d.</div>
       </li><li data-cat="visita">
         <div class="ora">11:00</div>
         <div class="corpo">
           <div class="nome"><i>🏛️</i><a class="vai" href="https://www.ecodibergamo.it/eventi/eppen/data/2026/10/11" target="_blank" rel="noopener nofollow">Moroni e dintorni</a></div>
-          <div class="dove"><a href="/locale/palazzo-moroni-bergamo/">Palazzo Moroni, Bergamo</a> <span class="zona">Centro</span> <span class="verso">fonte ↗</span></div>
+          <div class="dove"><a href="/locale/palazzo-moroni-bergamo/">Palazzo Moroni, Bergamo</a> <span class="zona" data-z="Centro">Centro</span> <span class="verso">fonte ↗</span></div>
         </div>
         <div class="prezzo nd">n.d.</div>
       </li><li data-cat="visita">
         <div class="ora">11:00</div>
         <div class="corpo">
           <div class="nome"><i>🏛️</i><a class="vai" href="https://www.ecodibergamo.it/eventi/eppen/data/2026/10/11" target="_blank" rel="noopener nofollow">Villa Pagnoncelli Folcieri</a></div>
-          <div class="dove">Villa Pagnoncelli Folcieri, Scanzorosciate <span class="zona">Centro</span> <span class="verso">fonte ↗</span></div>
+          <div class="dove">Villa Pagnoncelli Folcieri, Scanzorosciate <span class="zona" data-z="Centro">Centro</span> <span class="verso">fonte ↗</span></div>
         </div>
         <div class="prezzo nd">n.d.</div>
       </li><li data-cat="dj">
         <div class="ora">12:00</div>
         <div class="corpo">
           <div class="nome"><i>🎧</i><a class="vai" href="https://www.instagram.com/p/DeE7bk9KXxp/" target="_blank" rel="noopener nofollow">utōpia stellata, 12 ore di dj set</a></div>
-          <div class="dove"><a href="/locale/ninfea-social-club-sorisole/">Ninfea Social Club, Sorisole</a> <span class="zona">Centro</span> <span class="verso">fonte ↗</span></div>
+          <div class="dove"><a href="/locale/ninfea-social-club-sorisole/">Ninfea Social Club, Sorisole</a> <span class="zona" data-z="Centro">Centro</span> <span class="verso">fonte ↗</span></div>
         </div>
         <div class="prezzo nd">n.d.</div>
       </li><li data-cat="visita">
         <div class="ora">14:30</div>
         <div class="corpo">
           <div class="nome"><i>🏛️</i><a class="vai" href="https://www.ecodibergamo.it/eventi/eppen/data/2026/10/11" target="_blank" rel="noopener nofollow">Apertura del castello di Urgnano</a></div>
-          <div class="dove">Castello di Urgnano, Urgnano <span class="zona">Bassa</span> <span class="verso">fonte ↗</span></div>
+          <div class="dove">Castello di Urgnano, Urgnano <span class="zona" data-z="Bassa">Bassa</span> <span class="verso">fonte ↗</span></div>
         </div>
         <div class="prezzo nd">n.d.</div>
       </li><li data-cat="sagra">
         <div class="ora">14:30</div>
         <div class="corpo">
           <div class="nome"><i>🎉</i><a class="vai" href="https://www.ecodibergamo.it/eventi/eppen/data/2026/10/11" target="_blank" rel="noopener nofollow">Borolada</a></div>
-          <div class="dove">Localita Bratte, Premolo <span class="zona">Valli</span> <span class="verso">fonte ↗</span></div>
+          <div class="dove">Localita Bratte, Premolo <span class="zona" data-z="Valli">Valli</span> <span class="verso">fonte ↗</span></div>
         </div>
         <div class="prezzo nd">n.d.</div>
       </li><li data-cat="visita">
         <div class="ora">14:30</div>
         <div class="corpo">
           <div class="nome"><i>🏛️</i><a class="vai" href="https://www.ecodibergamo.it/eventi/eppen/data/2026/10/11" target="_blank" rel="noopener nofollow">Luogo Pio Colleoni e Cappella Colleoni</a></div>
-          <div class="dove">Luogo Pio della Pieta, Bergamo <span class="zona">Centro</span> <span class="verso">fonte ↗</span></div>
+          <div class="dove">Luogo Pio della Pieta, Bergamo <span class="zona" data-z="Centro">Centro</span> <span class="verso">fonte ↗</span></div>
         </div>
         <div class="prezzo nd">n.d.</div>
       </li><li data-cat="visita">
         <div class="ora">14:30</div>
         <div class="corpo">
           <div class="nome"><i>🏛️</i><a class="vai" href="https://www.ecodibergamo.it/eventi/eppen/data/2026/10/11" target="_blank" rel="noopener nofollow">Visite al Santuario della SS. Trinita</a></div>
-          <div class="dove">Santuario della SS. Trinita, Casnigo <span class="zona">Valli</span> <span class="verso">fonte ↗</span></div>
+          <div class="dove">Santuario della SS. Trinita, Casnigo <span class="zona" data-z="Valli">Valli</span> <span class="verso">fonte ↗</span></div>
         </div>
         <div class="prezzo nd">n.d.</div>
       </li><li data-cat="visita">
         <div class="ora">14:45</div>
         <div class="corpo">
           <div class="nome"><i>🏛️</i><a class="vai" href="https://www.ecodibergamo.it/eventi/eppen/data/2026/10/11" target="_blank" rel="noopener nofollow">Alla scoperta di Oneta</a></div>
-          <div class="dove">Vie del paese, Oneta <span class="zona">Valli</span> <span class="verso">fonte ↗</span></div>
+          <div class="dove">Vie del paese, Oneta <span class="zona" data-z="Valli">Valli</span> <span class="verso">fonte ↗</span></div>
         </div>
         <div class="prezzo nd">n.d.</div>
       </li><li data-cat="sagra">
         <div class="ora">15:00</div>
         <div class="corpo">
           <div class="nome"><i>🎉</i><a class="vai" href="https://primabergamo.it/tempo-libero/sagre-e-feste/feste-e-sagre-gli-appuntamenti-del-weekend-9-11-ottobre-nella-bergamasca/" target="_blank" rel="noopener nofollow">Castagnata a Cirano</a></div>
-          <div class="dove">Oratorio Giovanni XXIII, Gandino <span class="zona">Valli</span> <span class="verso">fonte ↗</span></div>
+          <div class="dove">Oratorio Giovanni XXIII, Gandino <span class="zona" data-z="Valli">Valli</span> <span class="verso">fonte ↗</span></div>
         </div>
         <div class="prezzo nd">n.d.</div>
       </li><li data-cat="visita">
         <div class="ora">15:00</div>
         <div class="corpo">
           <div class="nome"><i>🏛️</i><a class="vai" href="https://www.ecodibergamo.it/eventi/eppen/data/2026/10/11" target="_blank" rel="noopener nofollow">Conoscere le miniere di Gorno</a></div>
-          <div class="dove">Museo minerario, Gorno <span class="zona">Valli</span> <span class="verso">fonte ↗</span></div>
+          <div class="dove">Museo minerario, Gorno <span class="zona" data-z="Valli">Valli</span> <span class="verso">fonte ↗</span></div>
         </div>
         <div class="prezzo nd">n.d.</div>
       </li><li data-cat="famiglia">
         <div class="ora">15:00</div>
         <div class="corpo">
           <div class="nome"><i>🧸</i><a class="vai" href="https://www.ecodibergamo.it/eventi/eppen/data/2026/10/11" target="_blank" rel="noopener nofollow">Germogli: il respiro del bosco</a></div>
-          <div class="dove">Laghetto Corrado, Gandino <span class="zona">Valli</span> <span class="verso">fonte ↗</span></div>
+          <div class="dove">Laghetto Corrado, Gandino <span class="zona" data-z="Valli">Valli</span> <span class="verso">fonte ↗</span></div>
         </div>
         <div class="prezzo nd">n.d.</div>
       </li><li data-cat="famiglia">
         <div class="ora">15:00</div>
         <div class="corpo">
           <div class="nome"><i>🧸</i><a class="vai" href="https://www.ecodibergamo.it/eventi/eppen/data/2026/10/11" target="_blank" rel="noopener nofollow">Il respiro del bosco: Germogli</a></div>
-          <div class="dove">Laghetto di Valcanale, Ardesio <span class="zona">Valli</span> <span class="verso">fonte ↗</span></div>
+          <div class="dove">Laghetto di Valcanale, Ardesio <span class="zona" data-z="Valli">Valli</span> <span class="verso">fonte ↗</span></div>
         </div>
         <div class="prezzo nd">n.d.</div>
       </li><li data-cat="incontro">
         <div class="ora">15:00</div>
         <div class="corpo">
           <div class="nome"><i>📚</i><a class="vai" href="https://www.ecodibergamo.it/eventi/eppen/data/2026/10/11" target="_blank" rel="noopener nofollow">L'energia del futuro</a></div>
-          <div class="dove"><a href="/locale/palascienza-bergamo/">PalaScienza, Bergamo</a> <span class="zona">Centro</span> <span class="verso">fonte ↗</span></div>
+          <div class="dove"><a href="/locale/palascienza-bergamo/">PalaScienza, Bergamo</a> <span class="zona" data-z="Centro">Centro</span> <span class="verso">fonte ↗</span></div>
         </div>
         <div class="prezzo nd">n.d.</div>
       </li><li data-cat="danza">
         <div class="ora">15:00</div>
         <div class="corpo">
           <div class="nome"><i>💃</i><a class="vai" href="https://www.eventi.bergamo.it/calendario/categoria/discoteche-e-locali-da-ballo-bergamo/" target="_blank" rel="noopener nofollow">Liscio con l'Orchestra Mirte</a></div>
-          <div class="dove"><a href="/locale/decibel-club-chignolo-d-isola/">Discoteca Decibel, Chignolo d'Isola</a> <span class="zona">Isola</span> <span class="verso">fonte ↗</span></div>
+          <div class="dove"><a href="/locale/decibel-club-chignolo-d-isola/">Discoteca Decibel, Chignolo d'Isola</a> <span class="zona" data-z="Isola">Isola</span> <span class="verso">fonte ↗</span></div>
         </div>
         <div class="prezzo nd">n.d.</div>
       </li><li data-cat="sport">
         <div class="ora">15:30</div>
         <div class="corpo">
           <div class="nome"><i>🥾</i><a class="vai" href="https://www.ecodibergamo.it/eventi/eppen/data/2026/10/11" target="_blank" rel="noopener nofollow">Cane &amp; Selvatico</a></div>
-          <div class="dove">Passo Zambla, Ponte Nossa <span class="zona">Valli</span> <span class="verso">fonte ↗</span></div>
+          <div class="dove">Passo Zambla, Ponte Nossa <span class="zona" data-z="Valli">Valli</span> <span class="verso">fonte ↗</span></div>
         </div>
         <div class="prezzo nd">n.d.</div>
       </li><li data-cat="incontro">
         <div class="ora">15:30</div>
         <div class="corpo">
           <div class="nome"><i>📚</i><a class="vai" href="https://www.ecodibergamo.it/eventi/eppen/data/2026/10/11" target="_blank" rel="noopener nofollow">Radici e Orizzonti</a></div>
-          <div class="dove">Casa dell'Orfano, Clusone <span class="zona">Valli</span> <span class="verso">fonte ↗</span></div>
+          <div class="dove">Casa dell'Orfano, Clusone <span class="zona" data-z="Valli">Valli</span> <span class="verso">fonte ↗</span></div>
         </div>
         <div class="prezzo nd">n.d.</div>
       </li><li data-cat="visita">
         <div class="ora">16:00</div>
         <div class="corpo">
           <div class="nome"><i>🏛️</i><a class="vai" href="https://www.ecodibergamo.it/eventi/eppen/data/2026/10/11" target="_blank" rel="noopener nofollow">Castello Camozzi Vertova</a></div>
-          <div class="dove">Castello Camozzi Vertova, Costa di Mezzate <span class="zona">Centro</span> <span class="verso">fonte ↗</span></div>
+          <div class="dove">Castello Camozzi Vertova, Costa di Mezzate <span class="zona" data-z="Centro">Centro</span> <span class="verso">fonte ↗</span></div>
         </div>
         <div class="prezzo nd">n.d.</div>
       </li><li data-cat="famiglia">
         <div class="ora">16:30</div>
         <div class="corpo">
           <div class="nome"><i>🧸</i><a class="vai" href="https://www.ecodibergamo.it/eventi/eppen/data/2026/10/11" target="_blank" rel="noopener nofollow">La Bua</a></div>
-          <div class="dove"><a href="/locale/teatro-di-loreto-bergamo/">Teatro di Loreto, Bergamo</a> <span class="zona">Centro</span> <span class="verso">fonte ↗</span></div>
+          <div class="dove"><a href="/locale/teatro-di-loreto-bergamo/">Teatro di Loreto, Bergamo</a> <span class="zona" data-z="Centro">Centro</span> <span class="verso">fonte ↗</span></div>
         </div>
         <div class="prezzo nd">n.d.</div>
       </li><li data-cat="famiglia">
         <div class="ora">16:30</div>
         <div class="corpo">
           <div class="nome"><i>🧸</i><a class="vai" href="https://www.ecodibergamo.it/eventi/eppen/data/2026/10/11" target="_blank" rel="noopener nofollow">Peli. Storia dell'orso che non lo era</a></div>
-          <div class="dove"><a href="/locale/teatro-degli-storti-alzano-lombardo/">Teatro degli Storti, Alzano Lombardo</a> <span class="zona">Valli</span> <span class="verso">fonte ↗</span></div>
+          <div class="dove"><a href="/locale/teatro-degli-storti-alzano-lombardo/">Teatro degli Storti, Alzano Lombardo</a> <span class="zona" data-z="Valli">Valli</span> <span class="verso">fonte ↗</span></div>
         </div>
         <div class="prezzo nd">n.d.</div>
       </li><li data-cat="incontro">
         <div class="ora">17:00</div>
         <div class="corpo">
           <div class="nome"><i>📚</i><a class="vai" href="https://www.ecodibergamo.it/eventi/eppen/data/2026/10/11" target="_blank" rel="noopener nofollow">C'e Spazio per tutti</a></div>
-          <div class="dove"><a href="/locale/palascienza-bergamo/">PalaScienza, Bergamo</a> <span class="zona">Centro</span> <span class="verso">fonte ↗</span></div>
+          <div class="dove"><a href="/locale/palascienza-bergamo/">PalaScienza, Bergamo</a> <span class="zona" data-z="Centro">Centro</span> <span class="verso">fonte ↗</span></div>
         </div>
         <div class="prezzo nd">n.d.</div>
       </li><li data-cat="famiglia">
         <div class="ora">17:00</div>
         <div class="corpo">
           <div class="nome"><i>🧸</i><a class="vai" href="https://www.ecodibergamo.it/eventi/eppen/data/2026/10/11" target="_blank" rel="noopener nofollow">Hans e Gre</a></div>
-          <div class="dove">Teatro Prova, Bergamo <span class="zona">Centro</span> <span class="verso">fonte ↗</span></div>
+          <div class="dove">Teatro Prova, Bergamo <span class="zona" data-z="Centro">Centro</span> <span class="verso">fonte ↗</span></div>
         </div>
         <div class="prezzo nd">n.d.</div>
       </li><li data-cat="live">
         <div class="ora">17:00</div>
         <div class="corpo">
           <div class="nome"><i>🎸</i><a class="vai" href="https://www.ecodibergamo.it/eventi/eppen/data/2026/10/11" target="_blank" rel="noopener nofollow">Organista Andrea Malzahn</a></div>
-          <div class="dove">Chiesa SS. Bartolomeo e Stefano, Bergamo <span class="zona">Centro</span> <span class="verso">fonte ↗</span></div>
+          <div class="dove">Chiesa SS. Bartolomeo e Stefano, Bergamo <span class="zona" data-z="Centro">Centro</span> <span class="verso">fonte ↗</span></div>
         </div>
         <div class="prezzo nd">n.d.</div>
       </li><li data-cat="live">
         <div class="ora">18:00</div>
         <div class="corpo">
           <div class="nome"><i>🎸</i><a class="vai" href="https://www.ecodibergamo.it/eventi/eppen/data/2026/10/11" target="_blank" rel="noopener nofollow">Around the Beatles</a></div>
-          <div class="dove"><a href="/locale/druso-ranica/">Druso, Ranica</a> <span class="zona">Valli</span> <span class="verso">fonte ↗</span></div>
+          <div class="dove"><a href="/locale/druso-ranica/">Druso, Ranica</a> <span class="zona" data-z="Valli">Valli</span> <span class="verso">fonte ↗</span></div>
         </div>
         <div class="prezzo nd">n.d.</div>
       </li><li data-cat="live">
         <div class="ora">18:00</div>
         <div class="corpo">
           <div class="nome"><i>🎸</i><a class="vai" href="https://allevents.in/bergamo/parties--this-weekend" target="_blank" rel="noopener nofollow">Eternal Song: Bolcato e Geremia</a></div>
-          <div class="dove">Palazzo Terzi, Bergamo <span class="zona">Centro</span> <span class="verso">fonte ↗</span></div>
+          <div class="dove">Palazzo Terzi, Bergamo <span class="zona" data-z="Centro">Centro</span> <span class="verso">fonte ↗</span></div>
         </div>
         <div class="prezzo">gratis</div>
       </li><li data-cat="aperitivo">
         <div class="ora">18:00</div>
         <div class="corpo">
           <div class="nome"><i>🍹</i><a class="vai" href="https://www.ecodibergamo.it/eventi/eppen/data/2026/10/11" target="_blank" rel="noopener nofollow">Karaoke night</a></div>
-          <div class="dove">Enoteca numero 14, Pedrengo <span class="zona">Centro</span> <span class="verso">fonte ↗</span></div>
+          <div class="dove">Enoteca numero 14, Pedrengo <span class="zona" data-z="Centro">Centro</span> <span class="verso">fonte ↗</span></div>
         </div>
         <div class="prezzo nd">n.d.</div>
       </li><li data-cat="dj">
         <div class="ora">20:00</div>
         <div class="corpo">
           <div class="nome"><i>🎧</i><a class="vai" href="https://www.ecodibergamo.it/eventi/eppen/data/2026/10/11" target="_blank" rel="noopener nofollow">Point Break VDJ</a></div>
-          <div class="dove"><a href="/locale/nxt-station-bergamo/">NXT Station, Bergamo</a> <span class="zona">Centro</span> <span class="verso">fonte ↗</span></div>
+          <div class="dove"><a href="/locale/nxt-station-bergamo/">NXT Station, Bergamo</a> <span class="zona" data-z="Centro">Centro</span> <span class="verso">fonte ↗</span></div>
         </div>
         <div class="prezzo nd">n.d.</div>
       </li><li data-cat="incontro">
         <div class="ora">20:45</div>
         <div class="corpo">
           <div class="nome"><i>📚</i><a class="vai" href="https://moltefedi.it/edizione-2026/" target="_blank" rel="noopener nofollow">Gli Stati Uniti dopo le Midterm</a></div>
-          <div class="dove">Cinema Conca Verde, Bergamo <span class="zona">Centro</span> <span class="verso">fonte ↗</span></div>
+          <div class="dove">Cinema Conca Verde, Bergamo <span class="zona" data-z="Centro">Centro</span> <span class="verso">fonte ↗</span></div>
         </div>
         <div class="prezzo nd">n.d.</div>
       </li><li data-cat="cinema">
         <div class="ora">21:00</div>
         <div class="corpo">
           <div class="nome"><i>🎬</i><a class="vai" href="https://www.ecodibergamo.it/eventi/eppen/data/2026/10/11" target="_blank" rel="noopener nofollow">Metropolis</a></div>
-          <div class="dove"><a href="/locale/auditorium-cult-bergamo/">Auditorium CULT!, Bergamo</a> <span class="zona">Centro</span> <span class="verso">fonte ↗</span></div>
+          <div class="dove"><a href="/locale/auditorium-cult-bergamo/">Auditorium CULT!, Bergamo</a> <span class="zona" data-z="Centro">Centro</span> <span class="verso">fonte ↗</span></div>
         </div>
         <div class="prezzo nd">n.d.</div>
       </li><li data-cat="teatro">
         <div class="ora">21:00</div>
         <div class="corpo">
           <div class="nome"><i>🎭</i><a class="vai" href="https://www.ecodibergamo.it/eventi/eppen/data/2026/10/11" target="_blank" rel="noopener nofollow">Notre Dame de Paris</a></div>
-          <div class="dove"><a href="/locale/choruslife-arena-bergamo/">ChorusLife Arena, Bergamo</a> <span class="zona">Centro</span> <span class="verso">fonte ↗</span></div>
+          <div class="dove"><a href="/locale/choruslife-arena-bergamo/">ChorusLife Arena, Bergamo</a> <span class="zona" data-z="Centro">Centro</span> <span class="verso">fonte ↗</span></div>
         </div>
         <div class="prezzo nd">n.d.</div>
       </li></ul>
@@ -365,11 +378,12 @@
     <footer class="piede">
     <div class="occhiello"><span>Scrivici</span></div>
     <div class="contatti"><a href="https://instagram.com/eventibergamo" rel="noopener">@eventibergamo</a></div>
-    <div class="trame"><a href="/oggi/">Oggi</a><a href="/weekend/">Weekend</a><a href="/santa-lucia-bergamo/">Santa Lucia</a><a href="/mercatini-di-natale-bergamo/">Mercatini di Natale</a><a href="/capodanno-bergamo/">Capodanno</a><a href="/2026/12/">Dicembre 2026</a><a href="/cinema/">Cinema</a><a href="/discoteche/">Discoteche</a><a href="/zona/centro/">Centro</a><a href="/zona/valli/">Valli</a><a href="/zona/bassa/">Bassa</a><a href="/zona/isola/">Isola</a><a href="/categoria/dj/">Dj set / party</a><a href="/categoria/live/">Concerti e live</a><a href="/categoria/incontro/">Incontri e libri</a><a href="/categoria/sagra/">Sagre e feste</a><a href="/categoria/altro/">Altro</a><a href="/categoria/teatro/">Teatro e spettacoli</a><a href="/categoria/mercatino/">Mercatini</a><a href="/categoria/cinema/">Cinema e proiezioni</a><a href="/categoria/visita/">Visite guidate</a><a href="/categoria/famiglia/">Con i bambini</a><a href="/categoria/aperitivo/">Aperitivi e serate</a><a href="/categoria/cena/">Cene e degustazioni</a><a href="/categoria/danza/">Danza</a><a href="/categoria/laboratorio/">Laboratori</a><a href="/categoria/sport/">Sport e outdoor</a><a href="/categoria/mostra/">Mostre e arte</a><a href="/categoria/torneo/">Giochi e tornei</a><a href="/archivio/">Archivio</a></div>
     <p class="minuto">
       Dove c'è scritto <strong>n.d.</strong> il prezzo non è pubblicato dalle fonti: chiedi all'ingresso.
-      Gli orari possono cambiare — verifica sempre sul canale dell'organizzatore.<br>
-      <a href="/">Home</a> · <a href="/archivio/">Archivio</a> · <a href="/privacy/">Privacy e cookie</a> · Bergamo, città e provincia.</p>
+      Gli orari possono cambiare — verifica sempre sul canale dell'organizzatore.</p>
+    <p class="minuto"><a href="/">Home</a> · <a href="/cinema/">Cinema</a> · <a href="/archivio/">Archivio</a> · <a href="/privacy/">Privacy e cookie</a></p>
+    <p class="minuto piede-link"><a href="/stasera/">Stasera</a> · <a href="/gratis/">Gratis</a> · <a href="/concerti/">Concerti</a> · <a href="/bambini/">Con i bambini</a> · <a href="/aperitivi/">Aperitivi</a> · <a href="/serate-fisse/">Serate fisse</a> · <a href="/locandine/">Locandine</a> · <a href="/artisti/">Dj e artisti</a> · <a href="/calendari/">Calendari</a> · <a href="/numeri/">Bergamo in numeri</a> · <a href="/per-i-locali/">Per i locali</a></p>
+    <p class="minuto aspetto">Aspetto: <button type="button" class="link" data-aspetto="g" aria-pressed="false">Testo più grande</button> · <button type="button" class="link" data-aspetto="c" aria-pressed="false">Alto contrasto</button></p>
   </footer>
   </main>
 <script type="application/ld+json">{"@context":"https://schema.org","@type":"ItemList","name":"Eventi a Bergamo — domenica 11 ottobre 2026","itemListElement":[{"@type":"ListItem","position":1,"item":{"@type":"Event","name":"30a Camminata del volontariato","startDate":"2026-10-11T07:30:00+02:00","eventStatus":"https://schema.org/EventScheduled","eventAttendanceMode":"https://schema.org/OfflineEventAttendanceMode","location":{"@type":"Place","name":"Parco degli Alpini","address":{"@type":"PostalAddress","addressRegion":"BG","addressCountry":"IT","addressLocality":"Nembro"}},"url":"https://eventibergamo.it/2026/10/11-domenica/"}},{"@type":"ListItem","position":2,"item":{"@type":"Event","name":"Gran Fondo Il Lombardia F. Gimondi","startDate":"2026-10-11T07:30:00+02:00","eventStatus":"https://schema.org/EventScheduled","eventAttendanceMode":"https://schema.org/OfflineEventAttendanceMode","location":{"@type":"Place","name":"Partenza dalla città","address":{"@type":"PostalAddress","addressRegion":"BG","addressCountry":"IT","addressLocality":"Bergamo"}},"url":"https://eventibergamo.it/2026/10/11-domenica/"}},{"@type":"ListItem","position":3,"item":{"@type":"Event","name":"In vetta al monte Ferrante","startDate":"2026-10-11T07:30:00+02:00","eventStatus":"https://schema.org/EventScheduled","eventAttendanceMode":"https://schema.org/OfflineEventAttendanceMode","location":{"@type":"Place","name":"Centro paese","address":{"@type":"PostalAddress","addressRegion":"BG","addressCountry":"IT","addressLocality":"Colere"}},"url":"https://eventibergamo.it/2026/10/11-domenica/"}},{"@type":"ListItem","position":4,"item":{"@type":"Event","name":"Sulle orme di Papa Giovanni","startDate":"2026-10-11T07:30:00+02:00","eventStatus":"https://schema.org/EventScheduled","eventAttendanceMode":"https://schema.org/OfflineEventAttendanceMode","location":{"@type":"Place","name":"Oratorio","address":{"@type":"PostalAddress","addressRegion":"BG","addressCountry":"IT","addressLocality":"Sotto il Monte"}},"url":"https://eventibergamo.it/2026/10/11-domenica/"}},{"@type":"ListItem","position":5,"item":{"@type":"Event","name":"Festa della Madonna della Gamba","startDate":"2026-10-11T09:00:00+02:00","eventStatus":"https://schema.org/EventScheduled","eventAttendanceMode":"https://schema.org/OfflineEventAttendanceMode","location":{"@type":"Place","name":"Desenzano","address":{"@type":"PostalAddress","addressRegion":"BG","addressCountry":"IT","addressLocality":"Albino"}},"url":"https://eventibergamo.it/2026/10/11-domenica/"}},{"@type":"ListItem","position":6,"item":{"@type":"Event","name":"L'illusione del Se","startDate":"2026-10-11T09:00:00+02:00","eventStatus":"https://schema.org/EventScheduled","eventAttendanceMode":"https://schema.org/OfflineEventAttendanceMode","location":{"@type":"Place","name":"PalaScienza","address":{"@type":"PostalAddress","addressRegion":"BG","addressCountry":"IT","addressLocality":"Bergamo"}},"url":"https://eventibergamo.it/2026/10/11-domenica/"}},{"@type":"ListItem","position":7,"item":{"@type":"Event","name":"A tavola d'argento","startDate":"2026-10-11T10:00:00+02:00","eventStatus":"https://schema.org/EventScheduled","eventAttendanceMode":"https://schema.org/OfflineEventAttendanceMode","location":{"@type":"Place","name":"Filandone","address":{"@type":"PostalAddress","addressRegion":"BG","addressCountry":"IT","addressLocality":"Martinengo"}},"url":"https://eventibergamo.it/2026/10/11-domenica/"}},{"@type":"ListItem","position":8,"item":{"@type":"Event","name":"Il Castello di Valverde","startDate":"2026-10-11T10:00:00+02:00","eventStatus":"https://schema.org/EventScheduled","eventAttendanceMode":"https://schema.org/OfflineEventAttendanceMode","location":{"@type":"Place","name":"Castello di Valverde","address":{"@type":"PostalAddress","addressRegion":"BG","addressCountry":"IT","addressLocality":"Bergamo"}},"url":"https://eventibergamo.it/2026/10/11-domenica/"}},{"@type":"ListItem","position":9,"item":{"@type":"Event","name":"Super Duper Market","startDate":"2026-10-11T10:00:00+02:00","eventStatus":"https://schema.org/EventScheduled","eventAttendanceMode":"https://schema.org/OfflineEventAttendanceMode","location":{"@type":"Place","name":"Spazio Fase","address":{"@type":"PostalAddress","addressRegion":"BG","addressCountry":"IT","addressLocality":"Alzano Lombardo"}},"url":"https://eventibergamo.it/2026/10/11-domenica/"}},{"@type":"ListItem","position":10,"item":{"@type":"Event","name":"Cavellas experience","startDate":"2026-10-11T10:30:00+02:00","eventStatus":"https://schema.org/EventScheduled","eventAttendanceMode":"https://schema.org/OfflineEventAttendanceMode","location":{"@type":"Place","name":"Area archeologica di Cavellas","address":{"@type":"PostalAddress","addressRegion":"BG","addressCountry":"IT","addressLocality":"Casazza"}},"url":"https://eventibergamo.it/2026/10/11-domenica/"}},{"@type":"ListItem","position":11,"item":{"@type":"Event","name":"I Grandi Classici","startDate":"2026-10-11T10:30:00+02:00","eventStatus":"https://schema.org/EventScheduled","eventAttendanceMode":"https://schema.org/OfflineEventAttendanceMode","location":{"@type":"Place","name":"Piazza dell'Orologio","address":{"@type":"PostalAddress","addressRegion":"BG","addressCountry":"IT","addressLocality":"Clusone"}},"url":"https://eventibergamo.it/2026/10/11-domenica/"}},{"@type":"ListItem","position":12,"item":{"@type":"Event","name":"Visita al Convento dei Neveri","startDate":"2026-10-11T10:30:00+02:00","eventStatus":"https://schema.org/EventScheduled","eventAttendanceMode":"https://schema.org/OfflineEventAttendanceMode","location":{"@type":"Place","name":"Convento dei Neveri","address":{"@type":"PostalAddress","addressRegion":"BG","addressCountry":"IT","addressLocality":"Bariano"}},"url":"https://eventibergamo.it/2026/10/11-domenica/"}},{"@type":"ListItem","position":13,"item":{"@type":"Event","name":"Visita all'ex monastero di Astino","startDate":"2026-10-11T10:30:00+02:00","eventStatus":"https://schema.org/EventScheduled","eventAttendanceMode":"https://schema.org/OfflineEventAttendanceMode","location":{"@type":"Place","name":"Monastero di Astino","address":{"@type":"PostalAddress","addressRegion":"BG","addressCountry":"IT","addressLocality":"Bergamo"}},"url":"https://eventibergamo.it/2026/10/11-domenica/"}},{"@type":"ListItem","position":14,"item":{"@type":"Event","name":"Visita guidata a Gromo","startDate":"2026-10-11T10:30:00+02:00","eventStatus":"https://schema.org/EventScheduled","eventAttendanceMode":"https://schema.org/OfflineEventAttendanceMode","location":{"@type":"Place","name":"Parcheggio Strada Provinciale","address":{"@type":"PostalAddress","addressRegion":"BG","addressCountry":"IT","addressLocality":"Gromo"}},"url":"https://eventibergamo.it/2026/10/11-domenica/"}},{"@type":"ListItem","position":15,"item":{"@type":"Event","name":"Aritmica: laboratorio di percussioni","startDate":"2026-10-11T11:00:00+02:00","eventStatus":"https://schema.org/EventScheduled","eventAttendanceMode":"https://schema.org/OfflineEventAttendanceMode","location":{"@type":"Place","name":"Daste","address":{"@type":"PostalAddress","addressRegion":"BG","addressCountry":"IT","addressLocality":"Bergamo"}},"url":"https://eventibergamo.it/2026/10/11-domenica/","offers":{"@type":"Offer","priceCurrency":"EUR","availability":"https://schema.org/InStock","url":"https://www.instagram.com/p/Dd_MssKM-44/","price":"0"}}},{"@type":"ListItem","position":16,"item":{"@type":"Event","name":"Cianotipia Tricolore","startDate":"2026-10-11T11:00:00+02:00","eventStatus":"https://schema.org/EventScheduled","eventAttendanceMode":"https://schema.org/OfflineEventAttendanceMode","location":{"@type":"Place","name":"HYLA Creative Studio","address":{"@type":"PostalAddress","addressRegion":"BG","addressCountry":"IT","addressLocality":"Gorle"}},"url":"https://eventibergamo.it/2026/10/11-domenica/"}},{"@type":"ListItem","position":17,"item":{"@type":"Event","name":"Moroni e dintorni","startDate":"2026-10-11T11:00:00+02:00","eventStatus":"https://schema.org/EventScheduled","eventAttendanceMode":"https://schema.org/OfflineEventAttendanceMode","location":{"@type":"Place","name":"Palazzo Moroni","address":{"@type":"PostalAddress","addressRegion":"BG","addressCountry":"IT","addressLocality":"Bergamo"}},"url":"https://eventibergamo.it/2026/10/11-domenica/"}},{"@type":"ListItem","position":18,"item":{"@type":"Event","name":"Villa Pagnoncelli Folcieri","startDate":"2026-10-11T11:00:00+02:00","eventStatus":"https://schema.org/EventScheduled","eventAttendanceMode":"https://schema.org/OfflineEventAttendanceMode","location":{"@type":"Place","name":"Villa Pagnoncelli Folcieri","address":{"@type":"PostalAddress","addressRegion":"BG","addressCountry":"IT","addressLocality":"Scanzorosciate"}},"url":"https://eventibergamo.it/2026/10/11-domenica/"}},{"@type":"ListItem","position":19,"item":{"@type":"Event","name":"utōpia stellata, 12 ore di dj set","startDate":"2026-10-11T12:00:00+02:00","eventStatus":"https://schema.org/EventScheduled","eventAttendanceMode":"https://schema.org/OfflineEventAttendanceMode","location":{"@type":"Place","name":"Ninfea Social Club","address":{"@type":"PostalAddress","addressRegion":"BG","addressCountry":"IT","addressLocality":"Sorisole"}},"url":"https://eventibergamo.it/2026/10/11-domenica/"}},{"@type":"ListItem","position":20,"item":{"@type":"Event","name":"Apertura del castello di Urgnano","startDate":"2026-10-11T14:30:00+02:00","eventStatus":"https://schema.org/EventScheduled","eventAttendanceMode":"https://schema.org/OfflineEventAttendanceMode","location":{"@type":"Place","name":"Castello di Urgnano","address":{"@type":"PostalAddress","addressRegion":"BG","addressCountry":"IT","addressLocality":"Urgnano"}},"url":"https://eventibergamo.it/2026/10/11-domenica/"}},{"@type":"ListItem","position":21,"item":{"@type":"Event","name":"Borolada","startDate":"2026-10-11T14:30:00+02:00","eventStatus":"https://schema.org/EventScheduled","eventAttendanceMode":"https://schema.org/OfflineEventAttendanceMode","location":{"@type":"Place","name":"Localita Bratte","address":{"@type":"PostalAddress","addressRegion":"BG","addressCountry":"IT","addressLocality":"Premolo"}},"url":"https://eventibergamo.it/2026/10/11-domenica/"}},{"@type":"ListItem","position":22,"item":{"@type":"Event","name":"Luogo Pio Colleoni e Cappella Colleoni","startDate":"2026-10-11T14:30:00+02:00","eventStatus":"https://schema.org/EventScheduled","eventAttendanceMode":"https://schema.org/OfflineEventAttendanceMode","location":{"@type":"Place","name":"Luogo Pio della Pieta","address":{"@type":"PostalAddress","addressRegion":"BG","addressCountry":"IT","addressLocality":"Bergamo"}},"url":"https://eventibergamo.it/2026/10/11-domenica/"}},{"@type":"ListItem","position":23,"item":{"@type":"Event","name":"Visite al Santuario della SS. Trinita","startDate":"2026-10-11T14:30:00+02:00","eventStatus":"https://schema.org/EventScheduled","eventAttendanceMode":"https://schema.org/OfflineEventAttendanceMode","location":{"@type":"Place","name":"Santuario della SS. Trinita","address":{"@type":"PostalAddress","addressRegion":"BG","addressCountry":"IT","addressLocality":"Casnigo"}},"url":"https://eventibergamo.it/2026/10/11-domenica/"}},{"@type":"ListItem","position":24,"item":{"@type":"Event","name":"Alla scoperta di Oneta","startDate":"2026-10-11T14:45:00+02:00","eventStatus":"https://schema.org/EventScheduled","eventAttendanceMode":"https://schema.org/OfflineEventAttendanceMode","location":{"@type":"Place","name":"Vie del paese","address":{"@type":"PostalAddress","addressRegion":"BG","addressCountry":"IT","addressLocality":"Oneta"}},"url":"https://eventibergamo.it/2026/10/11-domenica/"}},{"@type":"ListItem","position":25,"item":{"@type":"Event","name":"Castagnata a Cirano","startDate":"2026-10-11T15:00:00+02:00","eventStatus":"https://schema.org/EventScheduled","eventAttendanceMode":"https://schema.org/OfflineEventAttendanceMode","location":{"@type":"Place","name":"Oratorio Giovanni XXIII","address":{"@type":"PostalAddress","addressRegion":"BG","addressCountry":"IT","addressLocality":"Gandino"}},"url":"https://eventibergamo.it/2026/10/11-domenica/"}},{"@type":"ListItem","position":26,"item":{"@type":"Event","name":"Conoscere le miniere di Gorno","startDate":"2026-10-11T15:00:00+02:00","eventStatus":"https://schema.org/EventScheduled","eventAttendanceMode":"https://schema.org/OfflineEventAttendanceMode","location":{"@type":"Place","name":"Museo minerario","address":{"@type":"PostalAddress","addressRegion":"BG","addressCountry":"IT","addressLocality":"Gorno"}},"url":"https://eventibergamo.it/2026/10/11-domenica/"}},{"@type":"ListItem","position":27,"item":{"@type":"Event","name":"Germogli: il respiro del bosco","startDate":"2026-10-11T15:00:00+02:00","eventStatus":"https://schema.org/EventScheduled","eventAttendanceMode":"https://schema.org/OfflineEventAttendanceMode","location":{"@type":"Place","name":"Laghetto Corrado","address":{"@type":"PostalAddress","addressRegion":"BG","addressCountry":"IT","addressLocality":"Gandino"}},"url":"https://eventibergamo.it/2026/10/11-domenica/"}},{"@type":"ListItem","position":28,"item":{"@type":"Event","name":"Il respiro del bosco: Germogli","startDate":"2026-10-11T15:00:00+02:00","eventStatus":"https://schema.org/EventScheduled","eventAttendanceMode":"https://schema.org/OfflineEventAttendanceMode","location":{"@type":"Place","name":"Laghetto di Valcanale","address":{"@type":"PostalAddress","addressRegion":"BG","addressCountry":"IT","addressLocality":"Ardesio"}},"url":"https://eventibergamo.it/2026/10/11-domenica/"}},{"@type":"ListItem","position":29,"item":{"@type":"Event","name":"L'energia del futuro","startDate":"2026-10-11T15:00:00+02:00","eventStatus":"https://schema.org/EventScheduled","eventAttendanceMode":"https://schema.org/OfflineEventAttendanceMode","location":{"@type":"Place","name":"PalaScienza","address":{"@type":"PostalAddress","addressRegion":"BG","addressCountry":"IT","addressLocality":"Bergamo"}},"url":"https://eventibergamo.it/2026/10/11-domenica/"}},{"@type":"ListItem","position":30,"item":{"@type":"Event","name":"Liscio con l'Orchestra Mirte","startDate":"2026-10-11T15:00:00+02:00","eventStatus":"https://schema.org/EventScheduled","eventAttendanceMode":"https://schema.org/OfflineEventAttendanceMode","location":{"@type":"Place","name":"Discoteca Decibel","address":{"@type":"PostalAddress","addressRegion":"BG","addressCountry":"IT","addressLocality":"Chignolo d'Isola"}},"url":"https://eventibergamo.it/2026/10/11-domenica/"}},{"@type":"ListItem","position":31,"item":{"@type":"Event","name":"Cane & Selvatico","startDate":"2026-10-11T15:30:00+02:00","eventStatus":"https://schema.org/EventScheduled","eventAttendanceMode":"https://schema.org/OfflineEventAttendanceMode","location":{"@type":"Place","name":"Passo Zambla","address":{"@type":"PostalAddress","addressRegion":"BG","addressCountry":"IT","addressLocality":"Ponte Nossa"}},"url":"https://eventibergamo.it/2026/10/11-domenica/"}},{"@type":"ListItem","position":32,"item":{"@type":"Event","name":"Radici e Orizzonti","startDate":"2026-10-11T15:30:00+02:00","eventStatus":"https://schema.org/EventScheduled","eventAttendanceMode":"https://schema.org/OfflineEventAttendanceMode","location":{"@type":"Place","name":"Casa dell'Orfano","address":{"@type":"PostalAddress","addressRegion":"BG","addressCountry":"IT","addressLocality":"Clusone"}},"url":"https://eventibergamo.it/2026/10/11-domenica/"}},{"@type":"ListItem","position":33,"item":{"@type":"Event","name":"Castello Camozzi Vertova","startDate":"2026-10-11T16:00:00+02:00","eventStatus":"https://schema.org/EventScheduled","eventAttendanceMode":"https://schema.org/OfflineEventAttendanceMode","location":{"@type":"Place","name":"Castello Camozzi Vertova","address":{"@type":"PostalAddress","addressRegion":"BG","addressCountry":"IT","addressLocality":"Costa di Mezzate"}},"url":"https://eventibergamo.it/2026/10/11-domenica/"}},{"@type":"ListItem","position":34,"item":{"@type":"Event","name":"La Bua","startDate":"2026-10-11T16:30:00+02:00","eventStatus":"https://schema.org/EventScheduled","eventAttendanceMode":"https://schema.org/OfflineEventAttendanceMode","location":{"@type":"Place","name":"Teatro di Loreto","address":{"@type":"PostalAddress","addressRegion":"BG","addressCountry":"IT","addressLocality":"Bergamo"}},"url":"https://eventibergamo.it/2026/10/11-domenica/"}},{"@type":"ListItem","position":35,"item":{"@type":"Event","name":"Peli. Storia dell'orso che non lo era","startDate":"2026-10-11T16:30:00+02:00","eventStatus":"https://schema.org/EventScheduled","eventAttendanceMode":"https://schema.org/OfflineEventAttendanceMode","location":{"@type":"Place","name":"Teatro degli Storti","address":{"@type":"PostalAddress","addressRegion":"BG","addressCountry":"IT","addressLocality":"Alzano Lombardo"}},"url":"https://eventibergamo.it/2026/10/11-domenica/"}},{"@type":"ListItem","position":36,"item":{"@type":"Event","name":"C'e Spazio per tutti","startDate":"2026-10-11T17:00:00+02:00","eventStatus":"https://schema.org/EventScheduled","eventAttendanceMode":"https://schema.org/OfflineEventAttendanceMode","location":{"@type":"Place","name":"PalaScienza","address":{"@type":"PostalAddress","addressRegion":"BG","addressCountry":"IT","addressLocality":"Bergamo"}},"url":"https://eventibergamo.it/2026/10/11-domenica/"}},{"@type":"ListItem","position":37,"item":{"@type":"Event","name":"Hans e Gre","startDate":"2026-10-11T17:00:00+02:00","eventStatus":"https://schema.org/EventScheduled","eventAttendanceMode":"https://schema.org/OfflineEventAttendanceMode","location":{"@type":"Place","name":"Teatro Prova","address":{"@type":"PostalAddress","addressRegion":"BG","addressCountry":"IT","addressLocality":"Bergamo"}},"url":"https://eventibergamo.it/2026/10/11-domenica/"}},{"@type":"ListItem","position":38,"item":{"@type":"Event","name":"Organista Andrea Malzahn","startDate":"2026-10-11T17:00:00+02:00","eventStatus":"https://schema.org/EventScheduled","eventAttendanceMode":"https://schema.org/OfflineEventAttendanceMode","location":{"@type":"Place","name":"Chiesa SS. Bartolomeo e Stefano","address":{"@type":"PostalAddress","addressRegion":"BG","addressCountry":"IT","addressLocality":"Bergamo"}},"url":"https://eventibergamo.it/2026/10/11-domenica/"}},{"@type":"ListItem","position":39,"item":{"@type":"Event","name":"Around the Beatles","startDate":"2026-10-11T18:00:00+02:00","eventStatus":"https://schema.org/EventScheduled","eventAttendanceMode":"https://schema.org/OfflineEventAttendanceMode","location":{"@type":"Place","name":"Druso","address":{"@type":"PostalAddress","addressRegion":"BG","addressCountry":"IT","addressLocality":"Ranica"}},"url":"https://eventibergamo.it/2026/10/11-domenica/"}},{"@type":"ListItem","position":40,"item":{"@type":"Event","name":"Eternal Song: Bolcato e Geremia","startDate":"2026-10-11T18:00:00+02:00","eventStatus":"https://schema.org/EventScheduled","eventAttendanceMode":"https://schema.org/OfflineEventAttendanceMode","location":{"@type":"Place","name":"Palazzo Terzi","address":{"@type":"PostalAddress","addressRegion":"BG","addressCountry":"IT","addressLocality":"Bergamo"}},"url":"https://eventibergamo.it/2026/10/11-domenica/","offers":{"@type":"Offer","priceCurrency":"EUR","availability":"https://schema.org/InStock","url":"https://allevents.in/bergamo/parties--this-weekend","price":"0"}}},{"@type":"ListItem","position":41,"item":{"@type":"Event","name":"Karaoke night","startDate":"2026-10-11T18:00:00+02:00","eventStatus":"https://schema.org/EventScheduled","eventAttendanceMode":"https://schema.org/OfflineEventAttendanceMode","location":{"@type":"Place","name":"Enoteca numero 14","address":{"@type":"PostalAddress","addressRegion":"BG","addressCountry":"IT","addressLocality":"Pedrengo"}},"url":"https://eventibergamo.it/2026/10/11-domenica/"}},{"@type":"ListItem","position":42,"item":{"@type":"Event","name":"Point Break VDJ","startDate":"2026-10-11T20:00:00+02:00","eventStatus":"https://schema.org/EventScheduled","eventAttendanceMode":"https://schema.org/OfflineEventAttendanceMode","location":{"@type":"Place","name":"NXT Station","address":{"@type":"PostalAddress","addressRegion":"BG","addressCountry":"IT","addressLocality":"Bergamo"}},"url":"https://eventibergamo.it/2026/10/11-domenica/"}},{"@type":"ListItem","position":43,"item":{"@type":"Event","name":"Gli Stati Uniti dopo le Midterm","startDate":"2026-10-11T20:45:00+02:00","eventStatus":"https://schema.org/EventScheduled","eventAttendanceMode":"https://schema.org/OfflineEventAttendanceMode","location":{"@type":"Place","name":"Cinema Conca Verde","address":{"@type":"PostalAddress","addressRegion":"BG","addressCountry":"IT","addressLocality":"Bergamo"}},"url":"https://eventibergamo.it/2026/10/11-domenica/"}},{"@type":"ListItem","position":44,"item":{"@type":"Event","name":"Metropolis","startDate":"2026-10-11T21:00:00+02:00","eventStatus":"https://schema.org/EventScheduled","eventAttendanceMode":"https://schema.org/OfflineEventAttendanceMode","location":{"@type":"Place","name":"Auditorium CULT!","address":{"@type":"PostalAddress","addressRegion":"BG","addressCountry":"IT","addressLocality":"Bergamo"}},"url":"https://eventibergamo.it/2026/10/11-domenica/"}},{"@type":"ListItem","position":45,"item":{"@type":"Event","name":"Notre Dame de Paris","startDate":"2026-10-11T21:00:00+02:00","eventStatus":"https://schema.org/EventScheduled","eventAttendanceMode":"https://schema.org/OfflineEventAttendanceMode","location":{"@type":"Place","name":"ChorusLife Arena","address":{"@type":"PostalAddress","addressRegion":"BG","addressCountry":"IT","addressLocality":"Bergamo"}},"url":"https://eventibergamo.it/2026/10/11-domenica/"}}]}</script>
@@ -382,7 +396,7 @@ if(v)v.hidden=false;
 if(o===q){var h=document.querySelector(".giorno.corrente");if(h)h.classList.add("oggi");}
 })();
 </script>
-<script src="/app.js?v=a74e2bb2a4"></script>
+<script src="/app.js?v=f527339a58"></script>
 <script>(function(){var r=new URLSearchParams(location.search).get("ref");if(r&&/^[a-z0-9-]{1,30}$/i.test(r))window.goatcounter={referrer:r};})();</script><script data-goatcounter="https://eventibergamo.goatcounter.com/count" async src="/conta.js"></script>
 </body>
 </html>

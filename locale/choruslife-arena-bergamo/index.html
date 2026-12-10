@@ -27,30 +27,42 @@
 <meta name="theme-color" content="#1F1D1B" media="(prefers-color-scheme: dark)">
 <meta name="theme-color" content="#EFE6D6" media="(prefers-color-scheme: light)">
 <link rel="preload" href="/font/archivo-latin-400-normal.woff2" as="font" type="font/woff2" crossorigin>
-<link rel="stylesheet" href="/stile.css?v=f7afceaa23">
+<link rel="stylesheet" href="/stile.css?v=bb45da4b40">
+<script>/* Aspetto: testo più grande e alto contrasto, scelti dal piede (localStorage eb_aspetto, vedi /privacy/) */
+(function(){var h=document.documentElement,K="eb_aspetto",C={g:"testo-grande",c:"contrasto"};h.classList.add("js");
+function leggi(){try{return JSON.parse(localStorage.getItem(K)||"{}")}catch(e){return {}}}
+var a=leggi();for(var k in C)if(a[k])h.classList.add(C[k]);
+function segna(){document.querySelectorAll("[data-aspetto]").forEach(function(b){b.setAttribute("aria-pressed",h.classList.contains(C[b.dataset.aspetto]))})}
+document.addEventListener("DOMContentLoaded",segna);window.ebSegnaAspetto=segna;
+document.addEventListener("click",function(e){var b=e.target.closest&&e.target.closest("[data-aspetto]");if(!b)return;
+var k=b.dataset.aspetto,on=!h.classList.contains(C[k]);h.classList.toggle(C[k],on);var a=leggi();if(on)a[k]=1;else delete a[k];
+try{if(Object.keys(a).length)localStorage.setItem(K,JSON.stringify(a));else localStorage.removeItem(K)}catch(x){}segna();});})();</script>
+<link rel="alternate" hreflang="it" href="https://eventibergamo.it/locale/choruslife-arena-bergamo/">
+<link rel="alternate" hreflang="en" href="https://eventibergamo.it/en/locale/choruslife-arena-bergamo/">
+<link rel="alternate" hreflang="x-default" href="https://eventibergamo.it/locale/choruslife-arena-bergamo/">
 </head>
 <body>
   <main class="guscio" id="app">
     <header>
-      <div class="marchio"><a href="/"><span class="punto"></span><b>Eventibergamo</b></a></div>
+      <div class="marchio"><a href="/"><span class="punto"></span><b>Eventibergamo</b></a><nav class="lingua" aria-label="Lingua / Language"><a class="lingua-alt sel" href="/locale/choruslife-arena-bergamo/" hreflang="it" lang="it" aria-current="true">IT</a><a class="lingua-alt" href="/en/locale/choruslife-arena-bergamo/" hreflang="en" lang="en">EN</a></nav></div>
       <div class="occhiello"><span>Locale</span></div>
       <h1>ChorusLife Arena<em>Bergamo</em></h1>
       <div class="pillola">5 in arrivo · 36 in tutto</div>
       <p class="sommario">ChorusLife Arena, Bergamo: le prossime serate e gli eventi, con orario e prezzo dove le fonti lo dicono. Soprattutto teatro e spettacoli e concerti e live. Sotto, quello che c'è già stato.</p>
     </header>
-    
+    <nav class="tabs" aria-label="Calendario"><a class="tab cal-abbona" href="/calendari/#locale-choruslife-arena-bergamo">Ricevi queste date nel calendario del telefono →</a></nav>
     <section class="giorno" id="arrivo"><h2>In arrivo</h2><ul class="lista"><li data-cat="cena" class="primo">
         <div class="ora">09:00</div>
         <div class="corpo">
           <div class="nome"><i>🍷</i><a class="vai" href="/evento/2026-12-11-bancarelle-di-dolci-e-golosita-di-santa-lucia/">Bancarelle di dolci e golosità di Santa Lucia</a></div>
-          <div class="dove"><a href="/2026/12/11-venerdi/">venerdì 11 dicembre 2026</a> · <a href="/locale/choruslife-arena-bergamo/">ChorusLife, Bergamo</a> <span class="zona">Centro</span> </div>
+          <div class="dove"><a href="/2026/12/11-venerdi/">venerdì 11 dicembre 2026</a> · <a href="/locale/choruslife-arena-bergamo/">ChorusLife, Bergamo</a> <span class="zona" data-z="Centro">Centro</span> </div>
         </div>
         <div class="prezzo nd">n.d.</div>
       </li><li data-cat="teatro">
         <div class="ora">21:00</div>
         <div class="corpo">
           <div class="nome"><i>🎭</i><a class="vai" href="/evento/2026-12-11-masters-of-magic/">Masters of Magic</a></div>
-          <div class="dove"><a href="/2026/12/11-venerdi/">venerdì 11 dicembre 2026</a> · <a href="/locale/choruslife-arena-bergamo/">ChorusLife, Bergamo</a> <span class="zona">Centro</span> </div>
+          <div class="dove"><a href="/2026/12/11-venerdi/">venerdì 11 dicembre 2026</a> · <a href="/locale/choruslife-arena-bergamo/">ChorusLife, Bergamo</a> <span class="zona" data-z="Centro">Centro</span> </div>
           <div class="kw"><span>magia</span></div>
         </div>
         <div class="prezzo pay">da 40€</div>
@@ -58,14 +70,14 @@
         <div class="ora">20:00</div>
         <div class="corpo">
           <div class="nome"><i>🧸</i><a class="vai" href="/evento/2026-12-12-aspettando-santa-lucia-bergamo-2/">Aspettando Santa Lucia</a></div>
-          <div class="dove"><a href="/2026/12/12-sabato/">sabato 12 dicembre 2026</a> · <a href="/locale/choruslife-arena-bergamo/">ChorusLife, Bergamo</a> <span class="zona">Centro</span> </div>
+          <div class="dove"><a href="/2026/12/12-sabato/">sabato 12 dicembre 2026</a> · <a href="/locale/choruslife-arena-bergamo/">ChorusLife, Bergamo</a> <span class="zona" data-z="Centro">Centro</span> </div>
         </div>
         <div class="prezzo nd">n.d.</div>
       </li><li data-cat="altro">
         <div class="ora">—</div>
         <div class="corpo">
           <div class="nome"><i>✨</i><a class="vai" href="/evento/2026-12-13-masters-of-magic/">Masters of Magic</a></div>
-          <div class="dove"><a href="/2026/12/13-domenica/">domenica 13 dicembre 2026</a> · <a href="/locale/choruslife-arena-bergamo/">ChorusLife Arena, Bergamo</a> <span class="zona">Centro</span> </div>
+          <div class="dove"><a href="/2026/12/13-domenica/">domenica 13 dicembre 2026</a> · <a href="/locale/choruslife-arena-bergamo/">ChorusLife Arena, Bergamo</a> <span class="zona" data-z="Centro">Centro</span> </div>
           <div class="kw"><span>magia</span></div>
         </div>
         <div class="prezzo nd">n.d.</div>
@@ -73,7 +85,7 @@
         <div class="ora">10:30</div>
         <div class="corpo">
           <div class="nome"><i>🎸</i><a class="vai" href="/evento/2026-12-20-concerto-del-corpo-musicale-elia-astori-di-nese/">Concerto del Corpo Musicale Elia Astori di Nese</a></div>
-          <div class="dove"><a href="/2026/12/20-domenica/">domenica 20 dicembre 2026</a> · <a href="/locale/choruslife-arena-bergamo/">ChorusLife, Bergamo</a> <span class="zona">Centro</span> </div>
+          <div class="dove"><a href="/2026/12/20-domenica/">domenica 20 dicembre 2026</a> · <a href="/locale/choruslife-arena-bergamo/">ChorusLife, Bergamo</a> <span class="zona" data-z="Centro">Centro</span> </div>
         </div>
         <div class="prezzo nd">n.d.</div>
       </li></ul></section>
@@ -81,21 +93,21 @@
         <div class="ora">15:00</div>
         <div class="corpo">
           <div class="nome"><i>🎭</i><a class="vai" href="/evento/2026-12-08-flash-mob-degli-elfi-in-attesa-di-santa-lucia/">Flash mob degli elfi, in attesa di Santa Lucia</a></div>
-          <div class="dove"><a href="/2026/12/08-martedi/">martedì 8 dicembre 2026</a> · <a href="/locale/choruslife-arena-bergamo/">ChorusLife, Bergamo</a> <span class="zona">Centro</span> </div>
+          <div class="dove"><a href="/2026/12/08-martedi/">martedì 8 dicembre 2026</a> · <a href="/locale/choruslife-arena-bergamo/">ChorusLife, Bergamo</a> <span class="zona" data-z="Centro">Centro</span> </div>
         </div>
         <div class="prezzo nd">n.d.</div>
       </li><li data-cat="famiglia">
         <div class="ora">15:00</div>
         <div class="corpo">
           <div class="nome"><i>🧸</i><a class="vai" href="/evento/2026-12-06-baby-moto-in-piazza/">Baby moto in Piazza</a></div>
-          <div class="dove"><a href="/2026/12/06-domenica/">domenica 6 dicembre 2026</a> · <a href="/locale/choruslife-arena-bergamo/">ChorusLife, Bergamo</a> <span class="zona">Centro</span> </div>
+          <div class="dove"><a href="/2026/12/06-domenica/">domenica 6 dicembre 2026</a> · <a href="/locale/choruslife-arena-bergamo/">ChorusLife, Bergamo</a> <span class="zona" data-z="Centro">Centro</span> </div>
         </div>
         <div class="prezzo">gratis</div>
       </li><li data-cat="teatro">
         <div class="ora">21:00</div>
         <div class="corpo">
           <div class="nome"><i>🎭</i><a class="vai" href="https://www.ecodibergamo.it/eventi/eppen/dettaglio/spettacoli/bergamo/marco-goldin-monet-una-vita-a-colori_305636/" target="_blank" rel="noopener nofollow">Marco Goldin – Monet una vita a colori</a></div>
-          <div class="dove"><a href="/2026/12/05-sabato/">sabato 5 dicembre 2026</a> · <a href="/locale/choruslife-arena-bergamo/">ChorusLife Arena, Bergamo</a> <span class="zona">Centro</span> <span class="verso">fonte ↗</span></div>
+          <div class="dove"><a href="/2026/12/05-sabato/">sabato 5 dicembre 2026</a> · <a href="/locale/choruslife-arena-bergamo/">ChorusLife Arena, Bergamo</a> <span class="zona" data-z="Centro">Centro</span> <span class="verso">fonte ↗</span></div>
           <div class="kw"><span>arte</span></div>
         </div>
         <div class="prezzo pay">da 23€</div>
@@ -103,14 +115,14 @@
         <div class="ora">16:00</div>
         <div class="corpo">
           <div class="nome"><i>🎸</i><a class="vai" href="https://www.ecodibergamo.it/eventi/eppen/dettaglio/musica/bergamo/concerto-del-minicoro-di-monterosso_308102/" target="_blank" rel="noopener nofollow">Concerto del Minicoro di Monterosso</a></div>
-          <div class="dove"><a href="/2026/12/05-sabato/">sabato 5 dicembre 2026</a> · <a href="/locale/choruslife-arena-bergamo/">ChorusLife, Bergamo</a> <span class="zona">Centro</span> <span class="verso">fonte ↗</span></div>
+          <div class="dove"><a href="/2026/12/05-sabato/">sabato 5 dicembre 2026</a> · <a href="/locale/choruslife-arena-bergamo/">ChorusLife, Bergamo</a> <span class="zona" data-z="Centro">Centro</span> <span class="verso">fonte ↗</span></div>
         </div>
         <div class="prezzo nd">n.d.</div>
       </li><li data-cat="teatro">
         <div class="ora">21:00</div>
         <div class="corpo">
           <div class="nome"><i>🎭</i><a class="vai" href="https://www.ecodibergamo.it/eventi/eppen/dettaglio/spettacoli/bergamo/benvenuto-nellai-di-alessandro-cattelan_305635/" target="_blank" rel="noopener nofollow">Benvenuto nell'AI! di Alessandro Cattelan</a></div>
-          <div class="dove"><a href="/2026/12/01-martedi/">martedì 1 dicembre 2026</a> · <a href="/locale/choruslife-arena-bergamo/">ChorusLife Arena, Bergamo</a> <span class="zona">Centro</span> <span class="verso">fonte ↗</span></div>
+          <div class="dove"><a href="/2026/12/01-martedi/">martedì 1 dicembre 2026</a> · <a href="/locale/choruslife-arena-bergamo/">ChorusLife Arena, Bergamo</a> <span class="zona" data-z="Centro">Centro</span> <span class="verso">fonte ↗</span></div>
           <div class="kw"><span>one man show</span><span>intelligenza artificiale</span><span>comicità</span></div>
         </div>
         <div class="prezzo nd">n.d.</div>
@@ -118,7 +130,7 @@
         <div class="ora">21:00</div>
         <div class="corpo">
           <div class="nome"><i>🥾</i><a class="vai" href="https://www.bergamonews.it/evento/le-stelle-della-ritmica-italiana-incantano-la-choruslife-arena/" target="_blank" rel="noopener nofollow">Top Events, ginnastica ritmica</a></div>
-          <div class="dove"><a href="/2026/11/29-domenica/">domenica 29 novembre 2026</a> · <a href="/locale/choruslife-arena-bergamo/">ChorusLife Arena, Bergamo</a> <span class="zona">Centro</span> <span class="verso">fonte ↗</span></div>
+          <div class="dove"><a href="/2026/11/29-domenica/">domenica 29 novembre 2026</a> · <a href="/locale/choruslife-arena-bergamo/">ChorusLife Arena, Bergamo</a> <span class="zona" data-z="Centro">Centro</span> <span class="verso">fonte ↗</span></div>
           <div class="kw"><span>ginnastica ritmica</span><span>serie a</span></div>
         </div>
         <div class="prezzo nd">n.d.</div>
@@ -126,7 +138,7 @@
         <div class="ora">15:00</div>
         <div class="corpo">
           <div class="nome"><i>🥾</i><a class="vai" href="https://www.bergamonews.it/evento/le-stelle-della-ritmica-italiana-incantano-la-choruslife-arena/" target="_blank" rel="noopener nofollow">Top Events, ginnastica ritmica</a></div>
-          <div class="dove"><a href="/2026/11/28-sabato/">sabato 28 novembre 2026</a> · <a href="/locale/choruslife-arena-bergamo/">ChorusLife Arena, Bergamo</a> <span class="zona">Centro</span> <span class="verso">fonte ↗</span></div>
+          <div class="dove"><a href="/2026/11/28-sabato/">sabato 28 novembre 2026</a> · <a href="/locale/choruslife-arena-bergamo/">ChorusLife Arena, Bergamo</a> <span class="zona" data-z="Centro">Centro</span> <span class="verso">fonte ↗</span></div>
           <div class="kw"><span>ginnastica ritmica</span><span>serie a</span></div>
         </div>
         <div class="prezzo nd">n.d.</div>
@@ -134,7 +146,7 @@
         <div class="ora">21:00</div>
         <div class="corpo">
           <div class="nome"><i>🎸</i><a class="vai" href="https://www.eventi.bergamo.it/evento/%f0%9f%8e%b8-gigi-dalessio-in-concerto-choruslife-bergamo-citta-biglietti-https-tidd-ly-4uxutcg/" target="_blank" rel="noopener nofollow">Gigi D'Alessio in concerto</a></div>
-          <div class="dove"><a href="/2026/11/25-mercoledi/">mercoledì 25 novembre 2026</a> · <a href="/locale/choruslife-arena-bergamo/">ChorusLife Arena, Bergamo</a> <span class="zona">Centro</span> <span class="verso">fonte ↗</span></div>
+          <div class="dove"><a href="/2026/11/25-mercoledi/">mercoledì 25 novembre 2026</a> · <a href="/locale/choruslife-arena-bergamo/">ChorusLife Arena, Bergamo</a> <span class="zona" data-z="Centro">Centro</span> <span class="verso">fonte ↗</span></div>
           <div class="kw"><span>pop</span><span>cantautore</span><span>gigi palasport</span></div>
         </div>
         <div class="prezzo pay">da 39€</div>
@@ -142,7 +154,7 @@
         <div class="ora">17:00</div>
         <div class="corpo">
           <div class="nome"><i>🎭</i><a class="vai" href="https://www.eventi.bergamo.it/evento/%f0%9f%8e%aa-osvaldo-poli-spettacolo-choruslife-bergamo-citta-biglietti-https-tidd-ly-4vkroxl/" target="_blank" rel="noopener nofollow">Osvaldo Poli</a></div>
-          <div class="dove"><a href="/2026/11/22-domenica/">domenica 22 novembre 2026</a> · <a href="/locale/choruslife-arena-bergamo/">ChorusLife, Bergamo</a> <span class="zona">Centro</span> <span class="verso">fonte ↗</span></div>
+          <div class="dove"><a href="/2026/11/22-domenica/">domenica 22 novembre 2026</a> · <a href="/locale/choruslife-arena-bergamo/">ChorusLife, Bergamo</a> <span class="zona" data-z="Centro">Centro</span> <span class="verso">fonte ↗</span></div>
           <div class="kw"><span>spettacoli</span></div>
         </div>
         <div class="prezzo pay">da 36€</div>
@@ -150,7 +162,7 @@
         <div class="ora">10:00</div>
         <div class="corpo">
           <div class="nome"><i>🛍️</i><a class="vai" href="https://www.ecodibergamo.it/eventi/eppen/dettaglio/manifestazioni/bergamo/vintage-pitstop_307330/" target="_blank" rel="noopener nofollow">Vintage Pitstop</a></div>
-          <div class="dove"><a href="/2026/11/22-domenica/">domenica 22 novembre 2026</a> · <a href="/locale/choruslife-arena-bergamo/">ChorusLife, Bergamo</a> <span class="zona">Centro</span> <span class="verso">fonte ↗</span></div>
+          <div class="dove"><a href="/2026/11/22-domenica/">domenica 22 novembre 2026</a> · <a href="/locale/choruslife-arena-bergamo/">ChorusLife, Bergamo</a> <span class="zona" data-z="Centro">Centro</span> <span class="verso">fonte ↗</span></div>
           <div class="kw"><span>vintage</span></div>
         </div>
         <div class="prezzo nd">n.d.</div>
@@ -158,7 +170,7 @@
         <div class="ora">21:00</div>
         <div class="corpo">
           <div class="nome"><i>🎸</i><a class="vai" href="https://www.eventi.bergamo.it/evento/%f0%9f%8e%b8-fiorella-mannoia-in-concerto-choruslife-bergamo-citta-biglietti-60-e-tidd-ly-3rf2tdy/" target="_blank" rel="noopener nofollow">Fiorella Mannoia in concerto</a></div>
-          <div class="dove"><a href="/2026/11/21-sabato/">sabato 21 novembre 2026</a> · <a href="/locale/choruslife-arena-bergamo/">ChorusLife, Bergamo</a> <span class="zona">Centro</span> <span class="verso">fonte ↗</span></div>
+          <div class="dove"><a href="/2026/11/21-sabato/">sabato 21 novembre 2026</a> · <a href="/locale/choruslife-arena-bergamo/">ChorusLife, Bergamo</a> <span class="zona" data-z="Centro">Centro</span> <span class="verso">fonte ↗</span></div>
           <div class="kw"><span>cantautore</span></div>
         </div>
         <div class="prezzo pay">da 60€</div>
@@ -166,7 +178,7 @@
         <div class="ora">21:00</div>
         <div class="corpo">
           <div class="nome"><i>🎭</i><a class="vai" href="https://www.eventi.bergamo.it/evento/%f0%9f%8e%aa-fratello-sole-sorella-luna-spettacolo-choruslife-bergamo-citta-biglietti-3220-e/" target="_blank" rel="noopener nofollow">Fratello Sole Sorella Luna</a></div>
-          <div class="dove"><a href="/2026/11/20-venerdi/">venerdì 20 novembre 2026</a> · <a href="/locale/choruslife-arena-bergamo/">ChorusLife, Bergamo</a> <span class="zona">Centro</span> <span class="verso">fonte ↗</span></div>
+          <div class="dove"><a href="/2026/11/20-venerdi/">venerdì 20 novembre 2026</a> · <a href="/locale/choruslife-arena-bergamo/">ChorusLife, Bergamo</a> <span class="zona" data-z="Centro">Centro</span> <span class="verso">fonte ↗</span></div>
           <div class="kw"><span>musica</span></div>
         </div>
         <div class="prezzo pay">32,2€</div>
@@ -174,7 +186,7 @@
         <div class="ora">21:00</div>
         <div class="corpo">
           <div class="nome"><i>🎭</i><a class="vai" href="https://www.ecodibergamo.it/eventi/eppen/dettaglio/spettacoli/bergamo/federico-buffa-number-23-vita-e-splendori-di-micheal-jordan_301733/" target="_blank" rel="noopener nofollow">Federico Buffa: Number 23</a></div>
-          <div class="dove"><a href="/2026/11/19-giovedi/">giovedì 19 novembre 2026</a> · <a href="/locale/choruslife-arena-bergamo/">ChorusLife Arena, Bergamo</a> <span class="zona">Centro</span> <span class="verso">fonte ↗</span></div>
+          <div class="dove"><a href="/2026/11/19-giovedi/">giovedì 19 novembre 2026</a> · <a href="/locale/choruslife-arena-bergamo/">ChorusLife Arena, Bergamo</a> <span class="zona" data-z="Centro">Centro</span> <span class="verso">fonte ↗</span></div>
           <div class="kw"><span>michael jordan</span><span>chicago bulls</span></div>
         </div>
         <div class="prezzo pay">da 28€</div>
@@ -182,7 +194,7 @@
         <div class="ora">20:00</div>
         <div class="corpo">
           <div class="nome"><i>🥾</i><a class="vai" href="https://www.instagram.com/p/DfmY6Siktyk/" target="_blank" rel="noopener nofollow">Volley: Bergamo - Imoco Conegliano</a></div>
-          <div class="dove"><a href="/2026/11/15-domenica/">domenica 15 novembre 2026</a> · <a href="/locale/choruslife-arena-bergamo/">ChorusLife Arena, Bergamo</a> <span class="zona">Centro</span> <span class="verso">fonte ↗</span></div>
+          <div class="dove"><a href="/2026/11/15-domenica/">domenica 15 novembre 2026</a> · <a href="/locale/choruslife-arena-bergamo/">ChorusLife Arena, Bergamo</a> <span class="zona" data-z="Centro">Centro</span> <span class="verso">fonte ↗</span></div>
           <div class="kw"><span>pallavolo</span></div>
         </div>
         <div class="prezzo nd">n.d.</div>
@@ -190,7 +202,7 @@
         <div class="ora">21:00</div>
         <div class="corpo">
           <div class="nome"><i>🎸</i><a class="vai" href="https://www.ecodibergamo.it/eventi/eppen/dettaglio/musica/bergamo/papa-roach-rise-of-the-roach_306222/" target="_blank" rel="noopener nofollow">Papa Roach: Rise Of The Roach</a></div>
-          <div class="dove"><a href="/2026/11/14-sabato/">sabato 14 novembre 2026</a> · <a href="/locale/choruslife-arena-bergamo/">ChorusLife Arena, Bergamo</a> <span class="zona">Centro</span> <span class="verso">fonte ↗</span></div>
+          <div class="dove"><a href="/2026/11/14-sabato/">sabato 14 novembre 2026</a> · <a href="/locale/choruslife-arena-bergamo/">ChorusLife Arena, Bergamo</a> <span class="zona" data-z="Centro">Centro</span> <span class="verso">fonte ↗</span></div>
           <div class="kw"><span>nu metal</span><span>alternative rock</span></div>
         </div>
         <div class="prezzo pay">da 53€</div>
@@ -198,7 +210,7 @@
         <div class="ora">17:00</div>
         <div class="corpo">
           <div class="nome"><i>🧸</i><a class="vai" href="https://www.eventi.bergamo.it/evento/%f0%9f%8e%aa-belle-e-la-bestia-musical-choruslife-bergamo-citta-biglietti-40-e-tidd-ly-4yrburb/" target="_blank" rel="noopener nofollow">Belle e la Bestia, il musical</a></div>
-          <div class="dove"><a href="/2026/11/07-sabato/">sabato 7 novembre 2026</a> · <a href="/locale/choruslife-arena-bergamo/">ChorusLife Arena, Bergamo</a> <span class="zona">Centro</span> <span class="verso">fonte ↗</span></div>
+          <div class="dove"><a href="/2026/11/07-sabato/">sabato 7 novembre 2026</a> · <a href="/locale/choruslife-arena-bergamo/">ChorusLife Arena, Bergamo</a> <span class="zona" data-z="Centro">Centro</span> <span class="verso">fonte ↗</span></div>
           <div class="kw"><span>musica</span><span>famiglie</span></div>
         </div>
         <div class="prezzo pay">da 40€</div>
@@ -206,7 +218,7 @@
         <div class="ora">21:00</div>
         <div class="corpo">
           <div class="nome"><i>🎸</i><a class="vai" href="https://arena.choruslife.com/it/events/dire-straits-legacy/" target="_blank" rel="noopener nofollow">Dire Straits Legacy</a></div>
-          <div class="dove"><a href="/2026/11/04-mercoledi/">mercoledì 4 novembre 2026</a> · <a href="/locale/choruslife-arena-bergamo/">ChorusLife Arena, Bergamo</a> <span class="zona">Centro</span> <span class="verso">fonte ↗</span></div>
+          <div class="dove"><a href="/2026/11/04-mercoledi/">mercoledì 4 novembre 2026</a> · <a href="/locale/choruslife-arena-bergamo/">ChorusLife Arena, Bergamo</a> <span class="zona" data-z="Centro">Centro</span> <span class="verso">fonte ↗</span></div>
           <div class="kw"><span>world tour</span><span>tributo</span></div>
         </div>
         <div class="prezzo pay">da 50€</div>
@@ -214,7 +226,7 @@
         <div class="ora">21:00</div>
         <div class="corpo">
           <div class="nome"><i>🎭</i><a class="vai" href="https://www.ecodibergamo.it/eventi/eppen/dettaglio/spettacoli/bergamo/fabio-de-luigi-biol-in-carne-e-ossa-tour_304236/" target="_blank" rel="noopener nofollow">Fabio De Luigi: BIOL In carne e ossa</a></div>
-          <div class="dove"><a href="/2026/10/28-mercoledi/">mercoledì 28 ottobre 2026</a> · <a href="/locale/choruslife-arena-bergamo/">ChorusLife Arena, Bergamo</a> <span class="zona">Centro</span> <span class="verso">fonte ↗</span></div>
+          <div class="dove"><a href="/2026/10/28-mercoledi/">mercoledì 28 ottobre 2026</a> · <a href="/locale/choruslife-arena-bergamo/">ChorusLife Arena, Bergamo</a> <span class="zona" data-z="Centro">Centro</span> <span class="verso">fonte ↗</span></div>
           <div class="kw"><span>comicità</span></div>
         </div>
         <div class="prezzo pay">da 46€</div>
@@ -222,7 +234,7 @@
         <div class="ora">17:00</div>
         <div class="corpo">
           <div class="nome"><i>🎭</i><a class="vai" href="https://www.ecodibergamo.it/eventi/eppen/dettaglio/spettacoli/bergamo/pablo-trincia_304237/" target="_blank" rel="noopener nofollow">Pablo Trincia: L'uomo sbagliato</a></div>
-          <div class="dove"><a href="/2026/10/25-domenica/">domenica 25 ottobre 2026</a> · <a href="/locale/choruslife-arena-bergamo/">ChorusLife Arena, Bergamo</a> <span class="zona">Centro</span> <span class="verso">fonte ↗</span></div>
+          <div class="dove"><a href="/2026/10/25-domenica/">domenica 25 ottobre 2026</a> · <a href="/locale/choruslife-arena-bergamo/">ChorusLife Arena, Bergamo</a> <span class="zona" data-z="Centro">Centro</span> <span class="verso">fonte ↗</span></div>
           <div class="kw"><span>cronaca nera</span></div>
         </div>
         <div class="prezzo pay">32€</div>
@@ -230,7 +242,7 @@
         <div class="ora">21:00</div>
         <div class="corpo">
           <div class="nome"><i>🎸</i><a class="vai" href="https://www.ecodibergamo.it/eventi/eppen/dettaglio/spettacoli/bergamo/nino-frassica-los-plaggers-band_303200/" target="_blank" rel="noopener nofollow">Nino Frassica &amp; Los Plaggers Band</a></div>
-          <div class="dove"><a href="/2026/10/24-sabato/">sabato 24 ottobre 2026</a> · <a href="/locale/choruslife-arena-bergamo/">ChorusLife Arena, Bergamo</a> <span class="zona">Centro</span> <span class="verso">fonte ↗</span></div>
+          <div class="dove"><a href="/2026/10/24-sabato/">sabato 24 ottobre 2026</a> · <a href="/locale/choruslife-arena-bergamo/">ChorusLife Arena, Bergamo</a> <span class="zona" data-z="Centro">Centro</span> <span class="verso">fonte ↗</span></div>
           <div class="kw"><span>cabaret</span></div>
         </div>
         <div class="prezzo pay">da 34,5€</div>
@@ -238,7 +250,7 @@
         <div class="ora">20:30</div>
         <div class="corpo">
           <div class="nome"><i>🥾</i><a class="vai" href="https://www.ecodibergamo.it/eventi/eppen/dettaglio/manifestazioni/bergamo/choruslife-volley-bergamo-vs-numia-vero-volley-milano-lvf-serie-a1-fineco_306427/" target="_blank" rel="noopener nofollow">Volley Bergamo - Vero Volley Milano</a></div>
-          <div class="dove"><a href="/2026/10/21-mercoledi/">mercoledì 21 ottobre 2026</a> · <a href="/locale/choruslife-arena-bergamo/">ChorusLife Arena, Bergamo</a> <span class="zona">Centro</span> <span class="verso">fonte ↗</span></div>
+          <div class="dove"><a href="/2026/10/21-mercoledi/">mercoledì 21 ottobre 2026</a> · <a href="/locale/choruslife-arena-bergamo/">ChorusLife Arena, Bergamo</a> <span class="zona" data-z="Centro">Centro</span> <span class="verso">fonte ↗</span></div>
           <div class="kw"><span>serie a1</span><span>pallavolo</span></div>
         </div>
         <div class="prezzo pay">da 10€</div>
@@ -246,81 +258,82 @@
         <div class="ora">21:00</div>
         <div class="corpo">
           <div class="nome"><i>🎭</i><a class="vai" href="https://www.ecodibergamo.it/eventi/eppen/data/2026/10/11" target="_blank" rel="noopener nofollow">Notre Dame de Paris</a></div>
-          <div class="dove"><a href="/2026/10/11-domenica/">domenica 11 ottobre 2026</a> · <a href="/locale/choruslife-arena-bergamo/">ChorusLife Arena, Bergamo</a> <span class="zona">Centro</span> <span class="verso">fonte ↗</span></div>
+          <div class="dove"><a href="/2026/10/11-domenica/">domenica 11 ottobre 2026</a> · <a href="/locale/choruslife-arena-bergamo/">ChorusLife Arena, Bergamo</a> <span class="zona" data-z="Centro">Centro</span> <span class="verso">fonte ↗</span></div>
         </div>
         <div class="prezzo nd">n.d.</div>
       </li><li data-cat="teatro">
         <div class="ora">21:00</div>
         <div class="corpo">
           <div class="nome"><i>🎭</i><a class="vai" href="https://www.ecodibergamo.it/eventi/eppen/data/2026/10/10" target="_blank" rel="noopener nofollow">Notre Dame de Paris</a></div>
-          <div class="dove"><a href="/2026/10/10-sabato/">sabato 10 ottobre 2026</a> · <a href="/locale/choruslife-arena-bergamo/">ChorusLife Arena, Bergamo</a> <span class="zona">Centro</span> <span class="verso">fonte ↗</span></div>
+          <div class="dove"><a href="/2026/10/10-sabato/">sabato 10 ottobre 2026</a> · <a href="/locale/choruslife-arena-bergamo/">ChorusLife Arena, Bergamo</a> <span class="zona" data-z="Centro">Centro</span> <span class="verso">fonte ↗</span></div>
         </div>
         <div class="prezzo nd">n.d.</div>
       </li><li data-cat="teatro">
         <div class="ora">21:00</div>
         <div class="corpo">
           <div class="nome"><i>🎭</i><a class="vai" href="https://www.ecodibergamo.it/eventi/eppen/data/2026/10/09" target="_blank" rel="noopener nofollow">Notre Dame de Paris</a></div>
-          <div class="dove"><a href="/2026/10/09-venerdi/">venerdì 9 ottobre 2026</a> · <a href="/locale/choruslife-arena-bergamo/">ChorusLife Arena, Bergamo</a> <span class="zona">Centro</span> <span class="verso">fonte ↗</span></div>
+          <div class="dove"><a href="/2026/10/09-venerdi/">venerdì 9 ottobre 2026</a> · <a href="/locale/choruslife-arena-bergamo/">ChorusLife Arena, Bergamo</a> <span class="zona" data-z="Centro">Centro</span> <span class="verso">fonte ↗</span></div>
         </div>
         <div class="prezzo nd">n.d.</div>
       </li><li data-cat="live">
         <div class="ora">21:00</div>
         <div class="corpo">
           <div class="nome"><i>🎸</i><a class="vai" href="https://www.eventi.bergamo.it/evento/%f0%9f%8e%b8-gianni-morandi-in-concerto-choruslife-bergamo-citta-biglietti-tidd-ly-3rgpzcq/" target="_blank" rel="noopener nofollow">Gianni Morandi — C'era un ragazzo</a></div>
-          <div class="dove"><a href="/2026/09/28-lunedi/">lunedì 28 settembre 2026</a> · <a href="/locale/choruslife-arena-bergamo/">ChorusLife Arena, Bergamo</a> <span class="zona">Centro</span> <span class="verso">fonte ↗</span></div>
+          <div class="dove"><a href="/2026/09/28-lunedi/">lunedì 28 settembre 2026</a> · <a href="/locale/choruslife-arena-bergamo/">ChorusLife Arena, Bergamo</a> <span class="zona" data-z="Centro">Centro</span> <span class="verso">fonte ↗</span></div>
         </div>
         <div class="prezzo pay">da 46€</div>
       </li><li data-cat="live">
         <div class="ora">21:00</div>
         <div class="corpo">
           <div class="nome"><i>🎸</i><a class="vai" href="https://arena.choruslife.com/it/events/ligabue/" target="_blank" rel="noopener nofollow">Ligabue, la notte di Certe Notti</a></div>
-          <div class="dove"><a href="/2026/09/27-domenica/">domenica 27 settembre 2026</a> · <a href="/locale/choruslife-arena-bergamo/">ChorusLife Arena, Bergamo</a> <span class="zona">Centro</span> <span class="verso">fonte ↗</span></div>
+          <div class="dove"><a href="/2026/09/27-domenica/">domenica 27 settembre 2026</a> · <a href="/locale/choruslife-arena-bergamo/">ChorusLife Arena, Bergamo</a> <span class="zona" data-z="Centro">Centro</span> <span class="verso">fonte ↗</span></div>
         </div>
         <div class="prezzo pay">da 99€</div>
       </li><li data-cat="live">
         <div class="ora">21:00</div>
         <div class="corpo">
           <div class="nome"><i>🎸</i><a class="vai" href="https://www.ticketone.it/event/pooh-la-nostra-storia-choruslife-arena-20861375/" target="_blank" rel="noopener nofollow">Pooh, 60 anni: la nostra storia</a></div>
-          <div class="dove"><a href="/2026/09/26-sabato/">sabato 26 settembre 2026</a> · <a href="/locale/choruslife-arena-bergamo/">ChorusLife Arena, Bergamo</a> <span class="zona">Centro</span> <span class="verso">fonte ↗</span></div>
+          <div class="dove"><a href="/2026/09/26-sabato/">sabato 26 settembre 2026</a> · <a href="/locale/choruslife-arena-bergamo/">ChorusLife Arena, Bergamo</a> <span class="zona" data-z="Centro">Centro</span> <span class="verso">fonte ↗</span></div>
         </div>
         <div class="prezzo pay">da 49€</div>
       </li><li data-cat="live">
         <div class="ora">21:00</div>
         <div class="corpo">
           <div class="nome"><i>🎸</i><a class="vai" href="https://www.ticketone.it/event/pooh-la-nostra-storia-choruslife-arena-20798598/" target="_blank" rel="noopener nofollow">Pooh, 60 anni: la nostra storia</a></div>
-          <div class="dove"><a href="/2026/09/25-venerdi/">venerdì 25 settembre 2026</a> · <a href="/locale/choruslife-arena-bergamo/">ChorusLife Arena, Bergamo</a> <span class="zona">Centro</span> <span class="verso">fonte ↗</span></div>
+          <div class="dove"><a href="/2026/09/25-venerdi/">venerdì 25 settembre 2026</a> · <a href="/locale/choruslife-arena-bergamo/">ChorusLife Arena, Bergamo</a> <span class="zona" data-z="Centro">Centro</span> <span class="verso">fonte ↗</span></div>
         </div>
         <div class="prezzo pay">da 49€</div>
       </li><li data-cat="altro">
         <div class="ora">19:00</div>
         <div class="corpo">
           <div class="nome"><i>✨</i><a class="vai" href="https://www.ecodibergamo.it/stories/premium/bergamo-citta/festa-del-borgo-e-buskers-festival-due-giorni-di-eventi-a-bergamo-o_3950828_11/" target="_blank" rel="noopener nofollow">Anteprima Bergamo Buskers Festival</a></div>
-          <div class="dove"><a href="/2026/09/19-sabato/">sabato 19 settembre 2026</a> · <a href="/locale/choruslife-arena-bergamo/">ChorusLife, piazza Sagittario, Bergamo</a> <span class="zona">Centro</span> <span class="verso">fonte ↗</span></div>
+          <div class="dove"><a href="/2026/09/19-sabato/">sabato 19 settembre 2026</a> · <a href="/locale/choruslife-arena-bergamo/">ChorusLife, piazza Sagittario, Bergamo</a> <span class="zona" data-z="Centro">Centro</span> <span class="verso">fonte ↗</span></div>
         </div>
         <div class="prezzo">gratis</div>
       </li><li data-cat="famiglia">
         <div class="ora">17:30</div>
         <div class="corpo">
           <div class="nome"><i>🧸</i><a class="vai" href="https://www.bergamonews.it/2026/09/10/landscape-festival-tante-sagre-e-balli-cosa-fare-stasera-a-bergamo-e-provincia/920336" target="_blank" rel="noopener nofollow">Babykart Electric</a></div>
-          <div class="dove"><a href="/2026/09/17-giovedi/">giovedì 17 settembre 2026</a> · <a href="/locale/choruslife-arena-bergamo/">ChorusLife, Bergamo</a> <span class="zona">Centro</span> <span class="verso">fonte ↗</span></div>
+          <div class="dove"><a href="/2026/09/17-giovedi/">giovedì 17 settembre 2026</a> · <a href="/locale/choruslife-arena-bergamo/">ChorusLife, Bergamo</a> <span class="zona" data-z="Centro">Centro</span> <span class="verso">fonte ↗</span></div>
         </div>
         <div class="prezzo nd">n.d.</div>
       </li><li data-cat="famiglia">
         <div class="ora">—</div>
         <div class="corpo">
           <div class="nome"><i>🧸</i><a class="vai" href="https://www.ojeventi.it/eventi/mattoncini-a-bergamo-dal-12-al-13-settembre-2026-bg/" target="_blank" rel="noopener nofollow">MAB – Mattoncini a Bergamo</a></div>
-          <div class="dove"><a href="/2026/09/12-sabato/">sabato 12 settembre 2026</a> · <a href="/locale/choruslife-arena-bergamo/">ChorusLife, Bergamo</a> <span class="zona">Centro</span> <span class="verso">fonte ↗</span></div>
+          <div class="dove"><a href="/2026/09/12-sabato/">sabato 12 settembre 2026</a> · <a href="/locale/choruslife-arena-bergamo/">ChorusLife, Bergamo</a> <span class="zona" data-z="Centro">Centro</span> <span class="verso">fonte ↗</span></div>
         </div>
         <div class="prezzo">gratis</div>
       </li></ul></section>
     <footer class="piede">
     <div class="occhiello"><span>Scrivici</span></div>
     <div class="contatti"><a href="https://instagram.com/eventibergamo" rel="noopener">@eventibergamo</a></div>
-    <div class="trame"><a href="/oggi/">Oggi</a><a href="/weekend/">Weekend</a><a href="/santa-lucia-bergamo/">Santa Lucia</a><a href="/mercatini-di-natale-bergamo/">Mercatini di Natale</a><a href="/capodanno-bergamo/">Capodanno</a><a href="/2026/12/">Dicembre 2026</a><a href="/cinema/">Cinema</a><a href="/discoteche/">Discoteche</a><a href="/zona/centro/">Centro</a><a href="/zona/valli/">Valli</a><a href="/zona/bassa/">Bassa</a><a href="/zona/isola/">Isola</a><a href="/categoria/dj/">Dj set / party</a><a href="/categoria/live/">Concerti e live</a><a href="/categoria/incontro/">Incontri e libri</a><a href="/categoria/sagra/">Sagre e feste</a><a href="/categoria/altro/">Altro</a><a href="/categoria/teatro/">Teatro e spettacoli</a><a href="/categoria/mercatino/">Mercatini</a><a href="/categoria/cinema/">Cinema e proiezioni</a><a href="/categoria/visita/">Visite guidate</a><a href="/categoria/famiglia/">Con i bambini</a><a href="/categoria/aperitivo/">Aperitivi e serate</a><a href="/categoria/cena/">Cene e degustazioni</a><a href="/categoria/danza/">Danza</a><a href="/categoria/laboratorio/">Laboratori</a><a href="/categoria/sport/">Sport e outdoor</a><a href="/categoria/mostra/">Mostre e arte</a><a href="/categoria/torneo/">Giochi e tornei</a><a href="/archivio/">Archivio</a></div>
     <p class="minuto">
       Dove c'è scritto <strong>n.d.</strong> il prezzo non è pubblicato dalle fonti: chiedi all'ingresso.
-      Gli orari possono cambiare — verifica sempre sul canale dell'organizzatore.<br>
-      <a href="/">Home</a> · <a href="/archivio/">Archivio</a> · <a href="/privacy/">Privacy e cookie</a> · Bergamo, città e provincia.</p>
+      Gli orari possono cambiare — verifica sempre sul canale dell'organizzatore.</p>
+    <p class="minuto"><a href="/">Home</a> · <a href="/cinema/">Cinema</a> · <a href="/archivio/">Archivio</a> · <a href="/privacy/">Privacy e cookie</a></p>
+    <p class="minuto piede-link"><a href="/stasera/">Stasera</a> · <a href="/gratis/">Gratis</a> · <a href="/concerti/">Concerti</a> · <a href="/bambini/">Con i bambini</a> · <a href="/aperitivi/">Aperitivi</a> · <a href="/serate-fisse/">Serate fisse</a> · <a href="/locandine/">Locandine</a> · <a href="/artisti/">Dj e artisti</a> · <a href="/calendari/">Calendari</a> · <a href="/numeri/">Bergamo in numeri</a> · <a href="/per-i-locali/">Per i locali</a></p>
+    <p class="minuto aspetto">Aspetto: <button type="button" class="link" data-aspetto="g" aria-pressed="false">Testo più grande</button> · <button type="button" class="link" data-aspetto="c" aria-pressed="false">Alto contrasto</button></p>
   </footer>
   </main>
 <script type="application/ld+json">{"@context":"https://schema.org","@type":"ItemList","name":"ChorusLife Arena Bergamo","itemListElement":[{"@type":"ListItem","position":1,"item":{"@type":"Event","name":"Bancarelle di dolci e golosità di Santa Lucia","startDate":"2026-12-11T09:00:00+01:00","eventStatus":"https://schema.org/EventScheduled","eventAttendanceMode":"https://schema.org/OfflineEventAttendanceMode","location":{"@type":"Place","name":"ChorusLife","address":{"@type":"PostalAddress","addressRegion":"BG","addressCountry":"IT","addressLocality":"Bergamo"}},"url":"https://eventibergamo.it/evento/2026-12-11-bancarelle-di-dolci-e-golosita-di-santa-lucia/"}},{"@type":"ListItem","position":2,"item":{"@type":"Event","name":"Masters of Magic","startDate":"2026-12-11T21:00:00+01:00","eventStatus":"https://schema.org/EventScheduled","eventAttendanceMode":"https://schema.org/OfflineEventAttendanceMode","location":{"@type":"Place","name":"ChorusLife","address":{"@type":"PostalAddress","addressRegion":"BG","addressCountry":"IT","addressLocality":"Bergamo"}},"url":"https://eventibergamo.it/evento/2026-12-11-masters-of-magic/","offers":{"@type":"Offer","priceCurrency":"EUR","availability":"https://schema.org/InStock","url":"https://www.ecodibergamo.it/eventi/eppen/dettaglio/spettacoli/bergamo/masters-of-magic_305637/","priceSpecification":{"@type":"PriceSpecification","minPrice":40,"priceCurrency":"EUR"}},"keywords":"magia"}},{"@type":"ListItem","position":3,"item":{"@type":"Event","name":"Aspettando Santa Lucia","startDate":"2026-12-12T20:00:00+01:00","eventStatus":"https://schema.org/EventScheduled","eventAttendanceMode":"https://schema.org/OfflineEventAttendanceMode","location":{"@type":"Place","name":"ChorusLife","address":{"@type":"PostalAddress","addressRegion":"BG","addressCountry":"IT","addressLocality":"Bergamo"}},"url":"https://eventibergamo.it/evento/2026-12-12-aspettando-santa-lucia-bergamo-2/"}},{"@type":"ListItem","position":4,"item":{"@type":"Event","name":"Masters of Magic","startDate":"2026-12-13","eventStatus":"https://schema.org/EventScheduled","eventAttendanceMode":"https://schema.org/OfflineEventAttendanceMode","location":{"@type":"Place","name":"ChorusLife Arena","address":{"@type":"PostalAddress","addressRegion":"BG","addressCountry":"IT","addressLocality":"Bergamo"}},"url":"https://eventibergamo.it/evento/2026-12-13-masters-of-magic/","keywords":"magia"}},{"@type":"ListItem","position":5,"item":{"@type":"Event","name":"Concerto del Corpo Musicale Elia Astori di Nese","startDate":"2026-12-20T10:30:00+01:00","eventStatus":"https://schema.org/EventScheduled","eventAttendanceMode":"https://schema.org/OfflineEventAttendanceMode","location":{"@type":"Place","name":"ChorusLife","address":{"@type":"PostalAddress","addressRegion":"BG","addressCountry":"IT","addressLocality":"Bergamo"}},"url":"https://eventibergamo.it/evento/2026-12-20-concerto-del-corpo-musicale-elia-astori-di-nese/"}}]}</script>

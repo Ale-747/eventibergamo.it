@@ -25,121 +25,133 @@
 <meta name="theme-color" content="#1F1D1B" media="(prefers-color-scheme: dark)">
 <meta name="theme-color" content="#EFE6D6" media="(prefers-color-scheme: light)">
 <link rel="preload" href="/font/archivo-latin-400-normal.woff2" as="font" type="font/woff2" crossorigin>
-<link rel="stylesheet" href="/stile.css?v=f7afceaa23">
+<link rel="stylesheet" href="/stile.css?v=bb45da4b40">
+<script>/* Aspetto: testo più grande e alto contrasto, scelti dal piede (localStorage eb_aspetto, vedi /privacy/) */
+(function(){var h=document.documentElement,K="eb_aspetto",C={g:"testo-grande",c:"contrasto"};h.classList.add("js");
+function leggi(){try{return JSON.parse(localStorage.getItem(K)||"{}")}catch(e){return {}}}
+var a=leggi();for(var k in C)if(a[k])h.classList.add(C[k]);
+function segna(){document.querySelectorAll("[data-aspetto]").forEach(function(b){b.setAttribute("aria-pressed",h.classList.contains(C[b.dataset.aspetto]))})}
+document.addEventListener("DOMContentLoaded",segna);window.ebSegnaAspetto=segna;
+document.addEventListener("click",function(e){var b=e.target.closest&&e.target.closest("[data-aspetto]");if(!b)return;
+var k=b.dataset.aspetto,on=!h.classList.contains(C[k]);h.classList.toggle(C[k],on);var a=leggi();if(on)a[k]=1;else delete a[k];
+try{if(Object.keys(a).length)localStorage.setItem(K,JSON.stringify(a));else localStorage.removeItem(K)}catch(x){}segna();});})();</script>
+<link rel="alternate" hreflang="it" href="https://eventibergamo.it/categoria/mercatino/">
+<link rel="alternate" hreflang="en" href="https://eventibergamo.it/en/categoria/mercatino/">
+<link rel="alternate" hreflang="x-default" href="https://eventibergamo.it/categoria/mercatino/">
 </head>
 <body>
   <main class="guscio" id="app">
     <header>
-      <div class="marchio"><a href="/"><span class="punto"></span><b>Eventibergamo</b></a></div>
+      <div class="marchio"><a href="/"><span class="punto"></span><b>Eventibergamo</b></a><nav class="lingua" aria-label="Lingua / Language"><a class="lingua-alt sel" href="/categoria/mercatino/" hreflang="it" lang="it" aria-current="true">IT</a><a class="lingua-alt" href="/en/categoria/mercatino/" hreflang="en" lang="en">EN</a></nav></div>
       <div class="occhiello"><span>Categoria</span></div>
       <h1>Mercatini<em>a Bergamo</em></h1>
       <div class="pillola">77 in arrivo · 176 in tutto</div>
       <p class="sommario">Mercatini a Bergamo e provincia: tutti gli appuntamenti che abbiamo pubblicato, con orario, luogo, zona e prezzo dove le fonti lo dicono.</p>
     </header>
-    <nav class="tabs speciali"><a class="tab" href="/mercatini-di-natale-bergamo/">Mercatini di Natale a Bergamo 2026 →</a></nav><nav class="tabs speciali"><a class="tab" href="/santa-lucia-bergamo/">Santa Lucia a Bergamo 2026 →</a></nav>
+    <nav class="tabs speciali"><a class="tab" href="/mercatini-di-natale-bergamo/">Mercatini di Natale a Bergamo 2026 →</a></nav><nav class="tabs speciali"><a class="tab" href="/santa-lucia-bergamo/">Santa Lucia a Bergamo 2026 →</a></nav><nav class="tabs" aria-label="Calendario"><a class="tab cal-abbona" href="/calendari/#categoria-mercatino">Ricevi queste date nel calendario del telefono →</a></nav>
     <section class="giorno" id="arrivo"><h2>In arrivo</h2><ul class="lista"><li data-cat="mercatino" class="primo">
         <div class="ora">09:30</div>
         <div class="corpo">
           <div class="nome"><i>🛍️</i><a class="vai" href="/evento/2026-12-10-mercatino-villaggio-di-natale/">Mercatino Villaggio di Natale</a></div>
-          <div class="dove"><a href="/2026/12/10-giovedi/">giovedì 10 dicembre 2026</a> · <a href="/locale/viale-papa-giovanni-xxiii-bergamo/">Viale Papa Giovanni XXIII, Bergamo</a> <span class="zona">Centro</span> </div>
+          <div class="dove"><a href="/2026/12/10-giovedi/">giovedì 10 dicembre 2026</a> · <a href="/locale/viale-papa-giovanni-xxiii-bergamo/">Viale Papa Giovanni XXIII, Bergamo</a> <span class="zona" data-z="Centro">Centro</span> </div>
         </div>
         <div class="prezzo nd">n.d.</div>
       </li><li data-cat="mercatino">
         <div class="ora">10:00</div>
         <div class="corpo">
           <div class="nome"><i>🛍️</i><a class="vai" href="/evento/2026-12-10-mercatino-di-natale/">Mercatino di Natale</a></div>
-          <div class="dove"><a href="/2026/12/10-giovedi/">giovedì 10 dicembre 2026</a> · <a href="/locale/lungolago-sarnico-sarnico/">Lungolago Sarnico, Sarnico</a> <span class="zona">Valli</span> </div>
+          <div class="dove"><a href="/2026/12/10-giovedi/">giovedì 10 dicembre 2026</a> · <a href="/locale/lungolago-sarnico-sarnico/">Lungolago Sarnico, Sarnico</a> <span class="zona" data-z="Valli">Valli</span> </div>
         </div>
         <div class="prezzo nd">n.d.</div>
       </li><li data-cat="mercatino">
         <div class="ora">09:30</div>
         <div class="corpo">
           <div class="nome"><i>🛍️</i><a class="vai" href="/evento/2026-12-11-mercatino-villaggio-di-natale/">Mercatino Villaggio di Natale</a></div>
-          <div class="dove"><a href="/2026/12/11-venerdi/">venerdì 11 dicembre 2026</a> · <a href="/locale/viale-papa-giovanni-xxiii-bergamo/">Viale Papa Giovanni XXIII, Bergamo</a> <span class="zona">Centro</span> </div>
+          <div class="dove"><a href="/2026/12/11-venerdi/">venerdì 11 dicembre 2026</a> · <a href="/locale/viale-papa-giovanni-xxiii-bergamo/">Viale Papa Giovanni XXIII, Bergamo</a> <span class="zona" data-z="Centro">Centro</span> </div>
         </div>
         <div class="prezzo nd">n.d.</div>
       </li><li data-cat="mercatino">
         <div class="ora">10:00</div>
         <div class="corpo">
           <div class="nome"><i>🛍️</i><a class="vai" href="/evento/2026-12-11-mercatino-di-natale/">Mercatino di Natale</a></div>
-          <div class="dove"><a href="/2026/12/11-venerdi/">venerdì 11 dicembre 2026</a> · <a href="/locale/lungolago-sarnico-sarnico/">Lungolago Sarnico, Sarnico</a> <span class="zona">Valli</span> </div>
+          <div class="dove"><a href="/2026/12/11-venerdi/">venerdì 11 dicembre 2026</a> · <a href="/locale/lungolago-sarnico-sarnico/">Lungolago Sarnico, Sarnico</a> <span class="zona" data-z="Valli">Valli</span> </div>
         </div>
         <div class="prezzo nd">n.d.</div>
       </li><li data-cat="mercatino">
         <div class="ora">08:00</div>
         <div class="corpo">
           <div class="nome"><i>🛍️</i><a class="vai" href="/evento/2026-12-12-mercatino-dellantiquariato/">Mercatino dell’Antiquariato</a></div>
-          <div class="dove"><a href="/2026/12/12-sabato/">sabato 12 dicembre 2026</a> · Piazza Della Libertà, Ponte San Pietro <span class="zona">Isola</span> </div>
+          <div class="dove"><a href="/2026/12/12-sabato/">sabato 12 dicembre 2026</a> · Piazza Della Libertà, Ponte San Pietro <span class="zona" data-z="Isola">Isola</span> </div>
         </div>
         <div class="prezzo nd">n.d.</div>
       </li><li data-cat="mercatino">
         <div class="ora">08:30</div>
         <div class="corpo">
           <div class="nome"><i>🛍️</i><a class="vai" href="/evento/2026-12-12-mercato-agricolo-e-non-solo-12-dicembre-2026/">Mercato agricolo e non solo 12 dicembre 2026</a></div>
-          <div class="dove"><a href="/2026/12/12-sabato/">sabato 12 dicembre 2026</a> · Municipio, Albino <span class="zona">Valli</span> </div>
+          <div class="dove"><a href="/2026/12/12-sabato/">sabato 12 dicembre 2026</a> · Municipio, Albino <span class="zona" data-z="Valli">Valli</span> </div>
         </div>
         <div class="prezzo">gratis</div>
       </li><li data-cat="mercatino">
         <div class="ora">09:00</div>
         <div class="corpo">
           <div class="nome"><i>🛍️</i><a class="vai" href="/evento/2026-12-12-mercatino-dellantiquariato-torre-boldone/">Mercatino dell’Antiquariato</a></div>
-          <div class="dove"><a href="/2026/12/12-sabato/">sabato 12 dicembre 2026</a> · Piazza del Bersagliere, Torre Boldone <span class="zona">Centro</span> </div>
+          <div class="dove"><a href="/2026/12/12-sabato/">sabato 12 dicembre 2026</a> · Piazza del Bersagliere, Torre Boldone <span class="zona" data-z="Centro">Centro</span> </div>
         </div>
         <div class="prezzo nd">n.d.</div>
       </li><li data-cat="mercatino">
         <div class="ora">09:30</div>
         <div class="corpo">
           <div class="nome"><i>🛍️</i><a class="vai" href="/evento/2026-12-12-mercatino-villaggio-di-natale/">Mercatino Villaggio di Natale</a></div>
-          <div class="dove"><a href="/2026/12/12-sabato/">sabato 12 dicembre 2026</a> · <a href="/locale/viale-papa-giovanni-xxiii-bergamo/">Viale Papa Giovanni XXIII, Bergamo</a> <span class="zona">Centro</span> </div>
+          <div class="dove"><a href="/2026/12/12-sabato/">sabato 12 dicembre 2026</a> · <a href="/locale/viale-papa-giovanni-xxiii-bergamo/">Viale Papa Giovanni XXIII, Bergamo</a> <span class="zona" data-z="Centro">Centro</span> </div>
         </div>
         <div class="prezzo nd">n.d.</div>
       </li><li data-cat="mercatino">
         <div class="ora">10:00</div>
         <div class="corpo">
           <div class="nome"><i>🛍️</i><a class="vai" href="/evento/2026-12-12-mercatino-di-natale/">Mercatino di Natale</a></div>
-          <div class="dove"><a href="/2026/12/12-sabato/">sabato 12 dicembre 2026</a> · Via Gaetano Donizetti, Castione della Presolana <span class="zona">Valli</span> </div>
+          <div class="dove"><a href="/2026/12/12-sabato/">sabato 12 dicembre 2026</a> · Via Gaetano Donizetti, Castione della Presolana <span class="zona" data-z="Valli">Valli</span> </div>
         </div>
         <div class="prezzo nd">n.d.</div>
       </li><li data-cat="mercatino">
         <div class="ora">10:00</div>
         <div class="corpo">
           <div class="nome"><i>🛍️</i><a class="vai" href="/evento/2026-12-12-mercatino-di-natale-selvino/">Mercatino di Natale</a></div>
-          <div class="dove"><a href="/2026/12/12-sabato/">sabato 12 dicembre 2026</a> · Comune di Selvino, Selvino <span class="zona">Valli</span> </div>
+          <div class="dove"><a href="/2026/12/12-sabato/">sabato 12 dicembre 2026</a> · Comune di Selvino, Selvino <span class="zona" data-z="Valli">Valli</span> </div>
         </div>
         <div class="prezzo nd">n.d.</div>
       </li><li data-cat="mercatino">
         <div class="ora">10:00</div>
         <div class="corpo">
           <div class="nome"><i>🛍️</i><a class="vai" href="/evento/2026-12-12-mercatino-di-natale-sarnico/">Mercatino di Natale</a></div>
-          <div class="dove"><a href="/2026/12/12-sabato/">sabato 12 dicembre 2026</a> · <a href="/locale/lungolago-sarnico-sarnico/">Lungolago Sarnico, Sarnico</a> <span class="zona">Valli</span> </div>
+          <div class="dove"><a href="/2026/12/12-sabato/">sabato 12 dicembre 2026</a> · <a href="/locale/lungolago-sarnico-sarnico/">Lungolago Sarnico, Sarnico</a> <span class="zona" data-z="Valli">Valli</span> </div>
         </div>
         <div class="prezzo nd">n.d.</div>
       </li><li data-cat="mercatino">
         <div class="ora">10:00</div>
         <div class="corpo">
           <div class="nome"><i>🛍️</i><a class="vai" href="/evento/2026-12-12-mercatino-di-natale-clusone/">Mercatino di Natale</a></div>
-          <div class="dove"><a href="/2026/12/12-sabato/">sabato 12 dicembre 2026</a> · <a href="/locale/piazza-dellorologio-clusone/">Piazza dell’Orologio, Clusone</a> <span class="zona">Valli</span> </div>
+          <div class="dove"><a href="/2026/12/12-sabato/">sabato 12 dicembre 2026</a> · <a href="/locale/piazza-dellorologio-clusone/">Piazza dell’Orologio, Clusone</a> <span class="zona" data-z="Valli">Valli</span> </div>
         </div>
         <div class="prezzo nd">n.d.</div>
       </li><li data-cat="mercatino">
         <div class="ora">14:00</div>
         <div class="corpo">
           <div class="nome"><i>🛍️</i><a class="vai" href="/evento/2026-12-12-mercatino-di-natale-solza/">Mercatino di Natale</a></div>
-          <div class="dove"><a href="/2026/12/12-sabato/">sabato 12 dicembre 2026</a> · Castello Colleoni di Solza, Solza <span class="zona">Isola</span> </div>
+          <div class="dove"><a href="/2026/12/12-sabato/">sabato 12 dicembre 2026</a> · Castello Colleoni di Solza, Solza <span class="zona" data-z="Isola">Isola</span> </div>
         </div>
         <div class="prezzo nd">n.d.</div>
       </li><li data-cat="mercatino">
         <div class="ora">14:30</div>
         <div class="corpo">
           <div class="nome"><i>🛍️</i><a class="vai" href="/evento/2026-12-12-mercatino-di-natale-zogno/">Mercatino di Natale</a></div>
-          <div class="dove"><a href="/2026/12/12-sabato/">sabato 12 dicembre 2026</a> · Piazza Genieri d’ Italia, Zogno <span class="zona">Valli</span> </div>
+          <div class="dove"><a href="/2026/12/12-sabato/">sabato 12 dicembre 2026</a> · Piazza Genieri d’ Italia, Zogno <span class="zona" data-z="Valli">Valli</span> </div>
         </div>
         <div class="prezzo nd">n.d.</div>
       </li><li data-cat="mercatino">
         <div class="ora">—</div>
         <div class="corpo">
           <div class="nome"><i>🛍️</i><a class="vai" href="/evento/2026-12-12-factory-market/">Factory Market</a></div>
-          <div class="dove"><a href="/2026/12/12-sabato/">sabato 12 dicembre 2026</a> · Spazio Fase, Alzano Lombardo <span class="zona">Valli</span> </div>
+          <div class="dove"><a href="/2026/12/12-sabato/">sabato 12 dicembre 2026</a> · Spazio Fase, Alzano Lombardo <span class="zona" data-z="Valli">Valli</span> </div>
           <div class="kw"><span>artigianato</span><span>handmade</span><span>natale</span></div>
         </div>
         <div class="prezzo nd">n.d.</div>
@@ -147,140 +159,140 @@
         <div class="ora">08:00</div>
         <div class="corpo">
           <div class="nome"><i>🛍️</i><a class="vai" href="/evento/2026-12-13-mercatino-hobbisti-e-riciclo/">Mercatino Hobbisti e Riciclo</a></div>
-          <div class="dove"><a href="/2026/12/13-domenica/">domenica 13 dicembre 2026</a> · Mercato Gazzaniga, Gazzaniga <span class="zona">Valli</span> </div>
+          <div class="dove"><a href="/2026/12/13-domenica/">domenica 13 dicembre 2026</a> · Mercato Gazzaniga, Gazzaniga <span class="zona" data-z="Valli">Valli</span> </div>
         </div>
         <div class="prezzo nd">n.d.</div>
       </li><li data-cat="mercatino">
         <div class="ora">08:00</div>
         <div class="corpo">
           <div class="nome"><i>🛍️</i><a class="vai" href="/evento/2026-12-13-mercatino-di-natale/">Mercatino di Natale</a></div>
-          <div class="dove"><a href="/2026/12/13-domenica/">domenica 13 dicembre 2026</a> · Comune Di Montello, Montello <span class="zona">Bassa</span> </div>
+          <div class="dove"><a href="/2026/12/13-domenica/">domenica 13 dicembre 2026</a> · Comune Di Montello, Montello <span class="zona" data-z="Bassa">Bassa</span> </div>
         </div>
         <div class="prezzo nd">n.d.</div>
       </li><li data-cat="mercatino">
         <div class="ora">09:00</div>
         <div class="corpo">
           <div class="nome"><i>🛍️</i><a class="vai" href="/evento/2026-12-13-mercatino-di-natale-scanzorosciate/">Mercatino di Natale</a></div>
-          <div class="dove"><a href="/2026/12/13-domenica/">domenica 13 dicembre 2026</a> · Comune di Scanzorosciate, Scanzorosciate <span class="zona">Centro</span> </div>
+          <div class="dove"><a href="/2026/12/13-domenica/">domenica 13 dicembre 2026</a> · Comune di Scanzorosciate, Scanzorosciate <span class="zona" data-z="Centro">Centro</span> </div>
         </div>
         <div class="prezzo nd">n.d.</div>
       </li><li data-cat="mercatino">
         <div class="ora">09:00</div>
         <div class="corpo">
           <div class="nome"><i>🛍️</i><a class="vai" href="/evento/2026-12-13-mercatino-di-natale-brembate/">Mercatino di Natale</a></div>
-          <div class="dove"><a href="/2026/12/13-domenica/">domenica 13 dicembre 2026</a> · Piazza Don Todeschini, Brembate <span class="zona">Isola</span> </div>
+          <div class="dove"><a href="/2026/12/13-domenica/">domenica 13 dicembre 2026</a> · Piazza Don Todeschini, Brembate <span class="zona" data-z="Isola">Isola</span> </div>
         </div>
         <div class="prezzo nd">n.d.</div>
       </li><li data-cat="mercatino">
         <div class="ora">09:00</div>
         <div class="corpo">
           <div class="nome"><i>🛍️</i><a class="vai" href="/evento/2026-12-13-mercatino-di-natale-osio-sotto/">Mercatino di Natale</a></div>
-          <div class="dove"><a href="/2026/12/13-domenica/">domenica 13 dicembre 2026</a> · Corso Vittorio Veneto, Osio Sotto <span class="zona">Bassa</span> </div>
+          <div class="dove"><a href="/2026/12/13-domenica/">domenica 13 dicembre 2026</a> · Corso Vittorio Veneto, Osio Sotto <span class="zona" data-z="Bassa">Bassa</span> </div>
         </div>
         <div class="prezzo nd">n.d.</div>
       </li><li data-cat="mercatino">
         <div class="ora">09:00</div>
         <div class="corpo">
           <div class="nome"><i>🛍️</i><a class="vai" href="/evento/2026-12-13-mercatino-di-natale-madone/">Mercatino di Natale</a></div>
-          <div class="dove"><a href="/2026/12/13-domenica/">domenica 13 dicembre 2026</a> · Piazza San Giovanni, Madone <span class="zona">Isola</span> </div>
+          <div class="dove"><a href="/2026/12/13-domenica/">domenica 13 dicembre 2026</a> · Piazza San Giovanni, Madone <span class="zona" data-z="Isola">Isola</span> </div>
         </div>
         <div class="prezzo nd">n.d.</div>
       </li><li data-cat="mercatino">
         <div class="ora">09:30</div>
         <div class="corpo">
           <div class="nome"><i>🛍️</i><a class="vai" href="/evento/2026-12-13-mercatini-di-natale/">Mercatini di Natale</a></div>
-          <div class="dove"><a href="/2026/12/13-domenica/">domenica 13 dicembre 2026</a> · Via Campolungo, Carobbio degli Angeli <span class="zona">Bassa</span> </div>
+          <div class="dove"><a href="/2026/12/13-domenica/">domenica 13 dicembre 2026</a> · Via Campolungo, Carobbio degli Angeli <span class="zona" data-z="Bassa">Bassa</span> </div>
         </div>
         <div class="prezzo nd">n.d.</div>
       </li><li data-cat="mercatino">
         <div class="ora">09:30</div>
         <div class="corpo">
           <div class="nome"><i>🛍️</i><a class="vai" href="/evento/2026-12-13-mercatino-villaggio-di-natale/">Mercatino Villaggio di Natale</a></div>
-          <div class="dove"><a href="/2026/12/13-domenica/">domenica 13 dicembre 2026</a> · <a href="/locale/viale-papa-giovanni-xxiii-bergamo/">Viale Papa Giovanni XXIII, Bergamo</a> <span class="zona">Centro</span> </div>
+          <div class="dove"><a href="/2026/12/13-domenica/">domenica 13 dicembre 2026</a> · <a href="/locale/viale-papa-giovanni-xxiii-bergamo/">Viale Papa Giovanni XXIII, Bergamo</a> <span class="zona" data-z="Centro">Centro</span> </div>
         </div>
         <div class="prezzo nd">n.d.</div>
       </li><li data-cat="mercatino">
         <div class="ora">09:30</div>
         <div class="corpo">
           <div class="nome"><i>🛍️</i><a class="vai" href="/evento/2026-12-13-mercatino-di-natale-tavernola-bergamasca/">Mercatino di Natale</a></div>
-          <div class="dove"><a href="/2026/12/13-domenica/">domenica 13 dicembre 2026</a> · Via Cambianica, Tavernola Bergamasca <span class="zona">Valli</span> </div>
+          <div class="dove"><a href="/2026/12/13-domenica/">domenica 13 dicembre 2026</a> · Via Cambianica, Tavernola Bergamasca <span class="zona" data-z="Valli">Valli</span> </div>
         </div>
         <div class="prezzo nd">n.d.</div>
       </li><li data-cat="mercatino">
         <div class="ora">09:30</div>
         <div class="corpo">
           <div class="nome"><i>🛍️</i><a class="vai" href="/evento/2026-12-13-mercato-campagna-amica/">Mercato «Campagna Amica»</a></div>
-          <div class="dove"><a href="/2026/12/13-domenica/">domenica 13 dicembre 2026</a> · Piazza Tredici Martiri, Lovere <span class="zona">Valli</span> </div>
+          <div class="dove"><a href="/2026/12/13-domenica/">domenica 13 dicembre 2026</a> · Piazza Tredici Martiri, Lovere <span class="zona" data-z="Valli">Valli</span> </div>
         </div>
         <div class="prezzo nd">n.d.</div>
       </li><li data-cat="mercatino">
         <div class="ora">10:00</div>
         <div class="corpo">
           <div class="nome"><i>🛍️</i><a class="vai" href="/evento/2026-12-13-mercatino-di-natale-zogno/">Mercatino di Natale</a></div>
-          <div class="dove"><a href="/2026/12/13-domenica/">domenica 13 dicembre 2026</a> · Piazza Genieri d’ Italia, Zogno <span class="zona">Valli</span> </div>
+          <div class="dove"><a href="/2026/12/13-domenica/">domenica 13 dicembre 2026</a> · Piazza Genieri d’ Italia, Zogno <span class="zona" data-z="Valli">Valli</span> </div>
         </div>
         <div class="prezzo nd">n.d.</div>
       </li><li data-cat="mercatino">
         <div class="ora">10:00</div>
         <div class="corpo">
           <div class="nome"><i>🛍️</i><a class="vai" href="/evento/2026-12-13-mercatino-di-natale-castione-della-presolana/">Mercatino di Natale</a></div>
-          <div class="dove"><a href="/2026/12/13-domenica/">domenica 13 dicembre 2026</a> · Via Gaetano Donizetti, Castione della Presolana <span class="zona">Valli</span> </div>
+          <div class="dove"><a href="/2026/12/13-domenica/">domenica 13 dicembre 2026</a> · Via Gaetano Donizetti, Castione della Presolana <span class="zona" data-z="Valli">Valli</span> </div>
         </div>
         <div class="prezzo nd">n.d.</div>
       </li><li data-cat="mercatino">
         <div class="ora">10:00</div>
         <div class="corpo">
           <div class="nome"><i>🛍️</i><a class="vai" href="/evento/2026-12-13-mercatino-di-natale-sarnico/">Mercatino di Natale</a></div>
-          <div class="dove"><a href="/2026/12/13-domenica/">domenica 13 dicembre 2026</a> · <a href="/locale/lungolago-sarnico-sarnico/">Lungolago Sarnico, Sarnico</a> <span class="zona">Valli</span> </div>
+          <div class="dove"><a href="/2026/12/13-domenica/">domenica 13 dicembre 2026</a> · <a href="/locale/lungolago-sarnico-sarnico/">Lungolago Sarnico, Sarnico</a> <span class="zona" data-z="Valli">Valli</span> </div>
         </div>
         <div class="prezzo nd">n.d.</div>
       </li><li data-cat="mercatino">
         <div class="ora">10:00</div>
         <div class="corpo">
           <div class="nome"><i>🛍️</i><a class="vai" href="/evento/2026-12-13-mercatino-di-natale-casazza/">Mercatino di Natale</a></div>
-          <div class="dove"><a href="/2026/12/13-domenica/">domenica 13 dicembre 2026</a> · Piazza della Pieve, Casazza <span class="zona">Valli</span> </div>
+          <div class="dove"><a href="/2026/12/13-domenica/">domenica 13 dicembre 2026</a> · Piazza della Pieve, Casazza <span class="zona" data-z="Valli">Valli</span> </div>
         </div>
         <div class="prezzo nd">n.d.</div>
       </li><li data-cat="mercatino">
         <div class="ora">10:00</div>
         <div class="corpo">
           <div class="nome"><i>🛍️</i><a class="vai" href="/evento/2026-12-13-mercatino-di-natale-selvino/">Mercatino di Natale</a></div>
-          <div class="dove"><a href="/2026/12/13-domenica/">domenica 13 dicembre 2026</a> · Comune di Selvino, Selvino <span class="zona">Valli</span> </div>
+          <div class="dove"><a href="/2026/12/13-domenica/">domenica 13 dicembre 2026</a> · Comune di Selvino, Selvino <span class="zona" data-z="Valli">Valli</span> </div>
         </div>
         <div class="prezzo nd">n.d.</div>
       </li><li data-cat="mercatino">
         <div class="ora">10:00</div>
         <div class="corpo">
           <div class="nome"><i>🛍️</i><a class="vai" href="/evento/2026-12-13-mercatino-di-natale-clusone/">Mercatino di Natale</a></div>
-          <div class="dove"><a href="/2026/12/13-domenica/">domenica 13 dicembre 2026</a> · <a href="/locale/piazza-dellorologio-clusone/">Piazza dell’Orologio, Clusone</a> <span class="zona">Valli</span> </div>
+          <div class="dove"><a href="/2026/12/13-domenica/">domenica 13 dicembre 2026</a> · <a href="/locale/piazza-dellorologio-clusone/">Piazza dell’Orologio, Clusone</a> <span class="zona" data-z="Valli">Valli</span> </div>
         </div>
         <div class="prezzo nd">n.d.</div>
       </li><li data-cat="mercatino">
         <div class="ora">10:00</div>
         <div class="corpo">
           <div class="nome"><i>🛍️</i><a class="vai" href="/evento/2026-12-13-mercatino-di-natale-leffe/">Mercatino di Natale</a></div>
-          <div class="dove"><a href="/2026/12/13-domenica/">domenica 13 dicembre 2026</a> · Comune di Leffe, Leffe <span class="zona">Valli</span> </div>
+          <div class="dove"><a href="/2026/12/13-domenica/">domenica 13 dicembre 2026</a> · Comune di Leffe, Leffe <span class="zona" data-z="Valli">Valli</span> </div>
         </div>
         <div class="prezzo nd">n.d.</div>
       </li><li data-cat="mercatino">
         <div class="ora">12:00</div>
         <div class="corpo">
           <div class="nome"><i>🛍️</i><a class="vai" href="/evento/2026-12-13-mercatino-di-natale-chignolo-d-isola/">Mercatino di Natale</a></div>
-          <div class="dove"><a href="/2026/12/13-domenica/">domenica 13 dicembre 2026</a> · Piazza Papa Giovanni XXIII, Chignolo d'Isola <span class="zona">Isola</span> </div>
+          <div class="dove"><a href="/2026/12/13-domenica/">domenica 13 dicembre 2026</a> · Piazza Papa Giovanni XXIII, Chignolo d'Isola <span class="zona" data-z="Isola">Isola</span> </div>
         </div>
         <div class="prezzo nd">n.d.</div>
       </li><li data-cat="mercatino">
         <div class="ora">15:00</div>
         <div class="corpo">
           <div class="nome"><i>🛍️</i><a class="vai" href="/evento/2026-12-13-mercatino-di-natale-corna-imagna/">Mercatino di Natale</a></div>
-          <div class="dove"><a href="/2026/12/13-domenica/">domenica 13 dicembre 2026</a> · Piazza della Rinascita, Corna Imagna <span class="zona">Valli</span> </div>
+          <div class="dove"><a href="/2026/12/13-domenica/">domenica 13 dicembre 2026</a> · Piazza della Rinascita, Corna Imagna <span class="zona" data-z="Valli">Valli</span> </div>
         </div>
         <div class="prezzo nd">n.d.</div>
       </li><li data-cat="mercatino">
         <div class="ora">—</div>
         <div class="corpo">
           <div class="nome"><i>🛍️</i><a class="vai" href="/evento/2026-12-13-factory-market/">Factory Market</a></div>
-          <div class="dove"><a href="/2026/12/13-domenica/">domenica 13 dicembre 2026</a> · Spazio Fase, Alzano Lombardo <span class="zona">Valli</span> </div>
+          <div class="dove"><a href="/2026/12/13-domenica/">domenica 13 dicembre 2026</a> · Spazio Fase, Alzano Lombardo <span class="zona" data-z="Valli">Valli</span> </div>
           <div class="kw"><span>artigianato</span><span>handmade</span><span>natale</span></div>
         </div>
         <div class="prezzo nd">n.d.</div>
@@ -288,154 +300,154 @@
         <div class="ora">09:30</div>
         <div class="corpo">
           <div class="nome"><i>🛍️</i><a class="vai" href="/evento/2026-12-14-mercatino-villaggio-di-natale/">Mercatino Villaggio di Natale</a></div>
-          <div class="dove"><a href="/2026/12/14-lunedi/">lunedì 14 dicembre 2026</a> · <a href="/locale/viale-papa-giovanni-xxiii-bergamo/">Viale Papa Giovanni XXIII, Bergamo</a> <span class="zona">Centro</span> </div>
+          <div class="dove"><a href="/2026/12/14-lunedi/">lunedì 14 dicembre 2026</a> · <a href="/locale/viale-papa-giovanni-xxiii-bergamo/">Viale Papa Giovanni XXIII, Bergamo</a> <span class="zona" data-z="Centro">Centro</span> </div>
         </div>
         <div class="prezzo nd">n.d.</div>
       </li><li data-cat="mercatino">
         <div class="ora">09:00</div>
         <div class="corpo">
           <div class="nome"><i>🛍️</i><a class="vai" href="/evento/2026-12-15-mercato-agricolo-di-gandino/">Mercato Agricolo di Gandino</a></div>
-          <div class="dove"><a href="/2026/12/15-martedi/">martedì 15 dicembre 2026</a> · Piazza Vittorio Veneto, Gandino <span class="zona">Valli</span> </div>
+          <div class="dove"><a href="/2026/12/15-martedi/">martedì 15 dicembre 2026</a> · Piazza Vittorio Veneto, Gandino <span class="zona" data-z="Valli">Valli</span> </div>
         </div>
         <div class="prezzo nd">n.d.</div>
       </li><li data-cat="mercatino">
         <div class="ora">10:00</div>
         <div class="corpo">
           <div class="nome"><i>🛍️</i><a class="vai" href="/evento/2026-12-17-mercatino-di-natale/">Mercatino di Natale</a></div>
-          <div class="dove"><a href="/2026/12/17-giovedi/">giovedì 17 dicembre 2026</a> · <a href="/locale/lungolago-sarnico-sarnico/">Lungolago Sarnico, Sarnico</a> <span class="zona">Valli</span> </div>
+          <div class="dove"><a href="/2026/12/17-giovedi/">giovedì 17 dicembre 2026</a> · <a href="/locale/lungolago-sarnico-sarnico/">Lungolago Sarnico, Sarnico</a> <span class="zona" data-z="Valli">Valli</span> </div>
         </div>
         <div class="prezzo nd">n.d.</div>
       </li><li data-cat="mercatino">
         <div class="ora">09:30</div>
         <div class="corpo">
           <div class="nome"><i>🛍️</i><a class="vai" href="/evento/2026-12-18-mercatino-villaggio-di-natale/">Mercatino Villaggio di Natale</a></div>
-          <div class="dove"><a href="/2026/12/18-venerdi/">venerdì 18 dicembre 2026</a> · <a href="/locale/viale-papa-giovanni-xxiii-bergamo/">Viale Papa Giovanni XXIII, Bergamo</a> <span class="zona">Centro</span> </div>
+          <div class="dove"><a href="/2026/12/18-venerdi/">venerdì 18 dicembre 2026</a> · <a href="/locale/viale-papa-giovanni-xxiii-bergamo/">Viale Papa Giovanni XXIII, Bergamo</a> <span class="zona" data-z="Centro">Centro</span> </div>
         </div>
         <div class="prezzo nd">n.d.</div>
       </li><li data-cat="mercatino">
         <div class="ora">10:00</div>
         <div class="corpo">
           <div class="nome"><i>🛍️</i><a class="vai" href="/evento/2026-12-18-mercatino-di-natale/">Mercatino di Natale</a></div>
-          <div class="dove"><a href="/2026/12/18-venerdi/">venerdì 18 dicembre 2026</a> · <a href="/locale/lungolago-sarnico-sarnico/">Lungolago Sarnico, Sarnico</a> <span class="zona">Valli</span> </div>
+          <div class="dove"><a href="/2026/12/18-venerdi/">venerdì 18 dicembre 2026</a> · <a href="/locale/lungolago-sarnico-sarnico/">Lungolago Sarnico, Sarnico</a> <span class="zona" data-z="Valli">Valli</span> </div>
         </div>
         <div class="prezzo nd">n.d.</div>
       </li><li data-cat="mercatino">
         <div class="ora">08:00</div>
         <div class="corpo">
           <div class="nome"><i>🛍️</i><a class="vai" href="/evento/2026-12-19-mercatino-dellusato/">Mercatino dell’usato</a></div>
-          <div class="dove"><a href="/2026/12/19-sabato/">sabato 19 dicembre 2026</a> · Piazza Giacomo Manzù, Clusone <span class="zona">Valli</span> </div>
+          <div class="dove"><a href="/2026/12/19-sabato/">sabato 19 dicembre 2026</a> · Piazza Giacomo Manzù, Clusone <span class="zona" data-z="Valli">Valli</span> </div>
         </div>
         <div class="prezzo nd">n.d.</div>
       </li><li data-cat="mercatino">
         <div class="ora">08:30</div>
         <div class="corpo">
           <div class="nome"><i>🛍️</i><a class="vai" href="/evento/2026-12-19-mercatino-agricolo-km0/">Mercatino Agricolo Km0</a></div>
-          <div class="dove"><a href="/2026/12/19-sabato/">sabato 19 dicembre 2026</a> · Via Municipio, Treviglio <span class="zona">Bassa</span> </div>
+          <div class="dove"><a href="/2026/12/19-sabato/">sabato 19 dicembre 2026</a> · Via Municipio, Treviglio <span class="zona" data-z="Bassa">Bassa</span> </div>
         </div>
         <div class="prezzo nd">n.d.</div>
       </li><li data-cat="mercatino">
         <div class="ora">08:30</div>
         <div class="corpo">
           <div class="nome"><i>🛍️</i><a class="vai" href="/evento/2026-12-19-mercatino-agricolo-km-0/">Mercatino Agricolo Km 0</a></div>
-          <div class="dove"><a href="/2026/12/19-sabato/">sabato 19 dicembre 2026</a> · Leffe, Leffe <span class="zona">Valli</span> </div>
+          <div class="dove"><a href="/2026/12/19-sabato/">sabato 19 dicembre 2026</a> · Leffe, Leffe <span class="zona" data-z="Valli">Valli</span> </div>
         </div>
         <div class="prezzo nd">n.d.</div>
       </li><li data-cat="mercatino">
         <div class="ora">08:30</div>
         <div class="corpo">
           <div class="nome"><i>🛍️</i><a class="vai" href="/evento/2026-12-19-mercato-agricolo-linea-verde/">Mercato Agricolo Linea Verde</a></div>
-          <div class="dove"><a href="/2026/12/19-sabato/">sabato 19 dicembre 2026</a> · Piazzetta Servalli, Leffe <span class="zona">Valli</span> </div>
+          <div class="dove"><a href="/2026/12/19-sabato/">sabato 19 dicembre 2026</a> · Piazzetta Servalli, Leffe <span class="zona" data-z="Valli">Valli</span> </div>
         </div>
         <div class="prezzo">gratis</div>
       </li><li data-cat="mercatino">
         <div class="ora">08:30</div>
         <div class="corpo">
           <div class="nome"><i>🛍️</i><a class="vai" href="/evento/2026-12-19-mercato-della-terra-treviglio-e-gera-d-adda-speciale-natal/">Mercato della Terra Treviglio e Gera d'Adda | Speciale Natal</a></div>
-          <div class="dove"><a href="/2026/12/19-sabato/">sabato 19 dicembre 2026</a> · Piazza Setti, Treviglio <span class="zona">Bassa</span> </div>
+          <div class="dove"><a href="/2026/12/19-sabato/">sabato 19 dicembre 2026</a> · Piazza Setti, Treviglio <span class="zona" data-z="Bassa">Bassa</span> </div>
         </div>
         <div class="prezzo nd">n.d.</div>
       </li><li data-cat="mercatino">
         <div class="ora">09:00</div>
         <div class="corpo">
           <div class="nome"><i>🛍️</i><a class="vai" href="/evento/2026-12-19-mercatini-in-riva-al-lago/">Mercatini in riva al lago</a></div>
-          <div class="dove"><a href="/2026/12/19-sabato/">sabato 19 dicembre 2026</a> · Piazza Tredici Martiri, Lovere <span class="zona">Valli</span> </div>
+          <div class="dove"><a href="/2026/12/19-sabato/">sabato 19 dicembre 2026</a> · Piazza Tredici Martiri, Lovere <span class="zona" data-z="Valli">Valli</span> </div>
         </div>
         <div class="prezzo nd">n.d.</div>
       </li><li data-cat="mercatino">
         <div class="ora">09:00</div>
         <div class="corpo">
           <div class="nome"><i>🛍️</i><a class="vai" href="/evento/2026-12-19-mercatino-di-natale-curno/">Mercatino di Natale</a></div>
-          <div class="dove"><a href="/2026/12/19-sabato/">sabato 19 dicembre 2026</a> · Piazza Papa Giovanni XXIII, Curno <span class="zona">Centro</span> </div>
+          <div class="dove"><a href="/2026/12/19-sabato/">sabato 19 dicembre 2026</a> · Piazza Papa Giovanni XXIII, Curno <span class="zona" data-z="Centro">Centro</span> </div>
         </div>
         <div class="prezzo nd">n.d.</div>
       </li><li data-cat="mercatino">
         <div class="ora">09:00</div>
         <div class="corpo">
           <div class="nome"><i>🛍️</i><a class="vai" href="/evento/2026-12-19-mercatino-di-natale-a-lovere/">Mercatino di Natale a Lovere</a></div>
-          <div class="dove"><a href="/2026/12/19-sabato/">sabato 19 dicembre 2026</a> · Lovere <span class="zona">Valli</span> </div>
+          <div class="dove"><a href="/2026/12/19-sabato/">sabato 19 dicembre 2026</a> · Lovere <span class="zona" data-z="Valli">Valli</span> </div>
         </div>
         <div class="prezzo nd">n.d.</div>
       </li><li data-cat="mercatino">
         <div class="ora">09:30</div>
         <div class="corpo">
           <div class="nome"><i>🛍️</i><a class="vai" href="/evento/2026-12-19-mercatino-villaggio-di-natale/">Mercatino Villaggio di Natale</a></div>
-          <div class="dove"><a href="/2026/12/19-sabato/">sabato 19 dicembre 2026</a> · <a href="/locale/viale-papa-giovanni-xxiii-bergamo/">Viale Papa Giovanni XXIII, Bergamo</a> <span class="zona">Centro</span> </div>
+          <div class="dove"><a href="/2026/12/19-sabato/">sabato 19 dicembre 2026</a> · <a href="/locale/viale-papa-giovanni-xxiii-bergamo/">Viale Papa Giovanni XXIII, Bergamo</a> <span class="zona" data-z="Centro">Centro</span> </div>
         </div>
         <div class="prezzo nd">n.d.</div>
       </li><li data-cat="mercatino">
         <div class="ora">10:00</div>
         <div class="corpo">
           <div class="nome"><i>🛍️</i><a class="vai" href="/evento/2026-12-19-mercatino-hobbisti-vintage/">Mercatino Hobbisti Vintage</a></div>
-          <div class="dove"><a href="/2026/12/19-sabato/">sabato 19 dicembre 2026</a> · Piazza Caduti di Nassiriya, Alzano Lombardo <span class="zona">Valli</span> </div>
+          <div class="dove"><a href="/2026/12/19-sabato/">sabato 19 dicembre 2026</a> · Piazza Caduti di Nassiriya, Alzano Lombardo <span class="zona" data-z="Valli">Valli</span> </div>
         </div>
         <div class="prezzo nd">n.d.</div>
       </li><li data-cat="mercatino">
         <div class="ora">10:00</div>
         <div class="corpo">
           <div class="nome"><i>🛍️</i><a class="vai" href="/evento/2026-12-19-mercatino-di-natale/">Mercatino di Natale</a></div>
-          <div class="dove"><a href="/2026/12/19-sabato/">sabato 19 dicembre 2026</a> · Piazza Genieri d’ Italia, Zogno <span class="zona">Valli</span> </div>
+          <div class="dove"><a href="/2026/12/19-sabato/">sabato 19 dicembre 2026</a> · Piazza Genieri d’ Italia, Zogno <span class="zona" data-z="Valli">Valli</span> </div>
         </div>
         <div class="prezzo nd">n.d.</div>
       </li><li data-cat="mercatino">
         <div class="ora">10:00</div>
         <div class="corpo">
           <div class="nome"><i>🛍️</i><a class="vai" href="/evento/2026-12-19-mercatino-di-natale-castione-della-presolana/">Mercatino di Natale</a></div>
-          <div class="dove"><a href="/2026/12/19-sabato/">sabato 19 dicembre 2026</a> · Via Gaetano Donizetti, Castione della Presolana <span class="zona">Valli</span> </div>
+          <div class="dove"><a href="/2026/12/19-sabato/">sabato 19 dicembre 2026</a> · Via Gaetano Donizetti, Castione della Presolana <span class="zona" data-z="Valli">Valli</span> </div>
         </div>
         <div class="prezzo nd">n.d.</div>
       </li><li data-cat="mercatino">
         <div class="ora">10:00</div>
         <div class="corpo">
           <div class="nome"><i>🛍️</i><a class="vai" href="/evento/2026-12-19-mercatino-di-natale-selvino/">Mercatino di Natale</a></div>
-          <div class="dove"><a href="/2026/12/19-sabato/">sabato 19 dicembre 2026</a> · Comune di Selvino, Selvino <span class="zona">Valli</span> </div>
+          <div class="dove"><a href="/2026/12/19-sabato/">sabato 19 dicembre 2026</a> · Comune di Selvino, Selvino <span class="zona" data-z="Valli">Valli</span> </div>
         </div>
         <div class="prezzo nd">n.d.</div>
       </li><li data-cat="mercatino">
         <div class="ora">10:00</div>
         <div class="corpo">
           <div class="nome"><i>🛍️</i><a class="vai" href="/evento/2026-12-19-mercatino-di-natale-sarnico/">Mercatino di Natale</a></div>
-          <div class="dove"><a href="/2026/12/19-sabato/">sabato 19 dicembre 2026</a> · <a href="/locale/lungolago-sarnico-sarnico/">Lungolago Sarnico, Sarnico</a> <span class="zona">Valli</span> </div>
+          <div class="dove"><a href="/2026/12/19-sabato/">sabato 19 dicembre 2026</a> · <a href="/locale/lungolago-sarnico-sarnico/">Lungolago Sarnico, Sarnico</a> <span class="zona" data-z="Valli">Valli</span> </div>
         </div>
         <div class="prezzo nd">n.d.</div>
       </li><li data-cat="mercatino">
         <div class="ora">10:00</div>
         <div class="corpo">
           <div class="nome"><i>🛍️</i><a class="vai" href="/evento/2026-12-19-mercatino-di-natale-abbazia-san-paolo-dargon/">Mercatino di Natale</a></div>
-          <div class="dove"><a href="/2026/12/19-sabato/">sabato 19 dicembre 2026</a> · Abbazia benedettina di San Paolo d'Argon, San Paolo d'Argon <span class="zona">Bassa</span> </div>
+          <div class="dove"><a href="/2026/12/19-sabato/">sabato 19 dicembre 2026</a> · Abbazia benedettina di San Paolo d'Argon, San Paolo d'Argon <span class="zona" data-z="Bassa">Bassa</span> </div>
         </div>
         <div class="prezzo nd">n.d.</div>
       </li><li data-cat="mercatino">
         <div class="ora">10:00</div>
         <div class="corpo">
           <div class="nome"><i>🛍️</i><a class="vai" href="/evento/2026-12-19-mercatino-di-natale-clusone/">Mercatino di Natale</a></div>
-          <div class="dove"><a href="/2026/12/19-sabato/">sabato 19 dicembre 2026</a> · <a href="/locale/piazza-dellorologio-clusone/">Piazza dell’Orologio, Clusone</a> <span class="zona">Valli</span> </div>
+          <div class="dove"><a href="/2026/12/19-sabato/">sabato 19 dicembre 2026</a> · <a href="/locale/piazza-dellorologio-clusone/">Piazza dell’Orologio, Clusone</a> <span class="zona" data-z="Valli">Valli</span> </div>
         </div>
         <div class="prezzo nd">n.d.</div>
       </li><li data-cat="mercatino">
         <div class="ora">14:00</div>
         <div class="corpo">
           <div class="nome"><i>🛍️</i><a class="vai" href="/evento/2026-12-19-il-mercatino-vintage-di-baroneostu/">Il mercatino vintage di Baroneostu</a></div>
-          <div class="dove"><a href="/2026/12/19-sabato/">sabato 19 dicembre 2026</a> · <a href="/locale/daste-bergamo/">Daste, Bergamo</a> <span class="zona">Centro</span> </div>
+          <div class="dove"><a href="/2026/12/19-sabato/">sabato 19 dicembre 2026</a> · <a href="/locale/daste-bergamo/">Daste, Bergamo</a> <span class="zona" data-z="Centro">Centro</span> </div>
           <div class="kw"><span>vintage</span></div>
         </div>
         <div class="prezzo nd">n.d.</div>
@@ -443,7 +455,7 @@
         <div class="ora">15:00</div>
         <div class="corpo">
           <div class="nome"><i>🛍️</i><a class="vai" href="/evento/2026-12-19-mercatino-delle-zecche-solstizio-d-inverno/">Mercatino delle Zecche: solstizio d'inverno</a></div>
-          <div class="dove"><a href="/2026/12/19-sabato/">sabato 19 dicembre 2026</a> · <a href="/locale/circolo-al-bafo-seriate/">Circolo Al Bafo, Seriate</a> <span class="zona">Centro</span> </div>
+          <div class="dove"><a href="/2026/12/19-sabato/">sabato 19 dicembre 2026</a> · <a href="/locale/circolo-al-bafo-seriate/">Circolo Al Bafo, Seriate</a> <span class="zona" data-z="Centro">Centro</span> </div>
           <div class="kw"><span>mercatino</span><span>autoproduzioni</span></div>
         </div>
         <div class="prezzo nd">n.d.</div>
@@ -451,63 +463,63 @@
         <div class="ora">08:30</div>
         <div class="corpo">
           <div class="nome"><i>🛍️</i><a class="vai" href="/evento/2026-12-20-mercatino-agricolo-km0/">Mercatino Agricolo Km0</a></div>
-          <div class="dove"><a href="/2026/12/20-domenica/">domenica 20 dicembre 2026</a> · Comune di Rota d’Imagna, Rota d'Imagna <span class="zona">Valli</span> </div>
+          <div class="dove"><a href="/2026/12/20-domenica/">domenica 20 dicembre 2026</a> · Comune di Rota d’Imagna, Rota d'Imagna <span class="zona" data-z="Valli">Valli</span> </div>
         </div>
         <div class="prezzo nd">n.d.</div>
       </li><li data-cat="mercatino">
         <div class="ora">08:30</div>
         <div class="corpo">
           <div class="nome"><i>🛍️</i><a class="vai" href="/evento/2026-12-20-mercatino-antico-in-via/">Mercatino Antico in Via</a></div>
-          <div class="dove"><a href="/2026/12/20-domenica/">domenica 20 dicembre 2026</a> · Via Municipio, Treviglio <span class="zona">Bassa</span> </div>
+          <div class="dove"><a href="/2026/12/20-domenica/">domenica 20 dicembre 2026</a> · Via Municipio, Treviglio <span class="zona" data-z="Bassa">Bassa</span> </div>
         </div>
         <div class="prezzo nd">n.d.</div>
       </li><li data-cat="mercatino">
         <div class="ora">09:00</div>
         <div class="corpo">
           <div class="nome"><i>🛍️</i><a class="vai" href="/evento/2026-12-20-mercatino-di-natale/">Mercatino di Natale</a></div>
-          <div class="dove"><a href="/2026/12/20-domenica/">domenica 20 dicembre 2026</a> · Comune di Scanzorosciate, Scanzorosciate <span class="zona">Centro</span> </div>
+          <div class="dove"><a href="/2026/12/20-domenica/">domenica 20 dicembre 2026</a> · Comune di Scanzorosciate, Scanzorosciate <span class="zona" data-z="Centro">Centro</span> </div>
         </div>
         <div class="prezzo nd">n.d.</div>
       </li><li data-cat="mercatino">
         <div class="ora">09:00</div>
         <div class="corpo">
           <div class="nome"><i>🛍️</i><a class="vai" href="/evento/2026-12-20-agrimercato-natalizio/">Agrimercato Natalizio</a></div>
-          <div class="dove"><a href="/2026/12/20-domenica/">domenica 20 dicembre 2026</a> · Berzo San Fermo, Berzo San Fermo <span class="zona">Valli</span> </div>
+          <div class="dove"><a href="/2026/12/20-domenica/">domenica 20 dicembre 2026</a> · Berzo San Fermo, Berzo San Fermo <span class="zona" data-z="Valli">Valli</span> </div>
         </div>
         <div class="prezzo nd">n.d.</div>
       </li><li data-cat="mercatino">
         <div class="ora">09:00</div>
         <div class="corpo">
           <div class="nome"><i>🛍️</i><a class="vai" href="/evento/2026-12-20-mercatini-di-natale/">Mercatini di Natale</a></div>
-          <div class="dove"><a href="/2026/12/20-domenica/">domenica 20 dicembre 2026</a> · Trescore Balneario, Trescore Balneario <span class="zona">Valli</span> </div>
+          <div class="dove"><a href="/2026/12/20-domenica/">domenica 20 dicembre 2026</a> · Trescore Balneario, Trescore Balneario <span class="zona" data-z="Valli">Valli</span> </div>
         </div>
         <div class="prezzo nd">n.d.</div>
       </li><li data-cat="mercatino">
         <div class="ora">09:30</div>
         <div class="corpo">
           <div class="nome"><i>🛍️</i><a class="vai" href="/evento/2026-12-20-mercatino-villaggio-di-natale/">Mercatino Villaggio di Natale</a></div>
-          <div class="dove"><a href="/2026/12/20-domenica/">domenica 20 dicembre 2026</a> · <a href="/locale/viale-papa-giovanni-xxiii-bergamo/">Viale Papa Giovanni XXIII, Bergamo</a> <span class="zona">Centro</span> </div>
+          <div class="dove"><a href="/2026/12/20-domenica/">domenica 20 dicembre 2026</a> · <a href="/locale/viale-papa-giovanni-xxiii-bergamo/">Viale Papa Giovanni XXIII, Bergamo</a> <span class="zona" data-z="Centro">Centro</span> </div>
         </div>
         <div class="prezzo nd">n.d.</div>
       </li><li data-cat="mercatino">
         <div class="ora">09:30</div>
         <div class="corpo">
           <div class="nome"><i>🛍️</i><a class="vai" href="/evento/2026-12-20-mercatino-di-natale-tavernola-bergamasca/">Mercatino di Natale</a></div>
-          <div class="dove"><a href="/2026/12/20-domenica/">domenica 20 dicembre 2026</a> · Via Cambianica, Tavernola Bergamasca <span class="zona">Valli</span> </div>
+          <div class="dove"><a href="/2026/12/20-domenica/">domenica 20 dicembre 2026</a> · Via Cambianica, Tavernola Bergamasca <span class="zona" data-z="Valli">Valli</span> </div>
         </div>
         <div class="prezzo nd">n.d.</div>
       </li><li data-cat="mercatino">
         <div class="ora">09:30</div>
         <div class="corpo">
           <div class="nome"><i>🛍️</i><a class="vai" href="/evento/2026-12-20-villaggio-di-natale/">Villaggio di Natale</a></div>
-          <div class="dove"><a href="/2026/12/20-domenica/">domenica 20 dicembre 2026</a> · Comune Di Peia, Peia <span class="zona">Valli</span> </div>
+          <div class="dove"><a href="/2026/12/20-domenica/">domenica 20 dicembre 2026</a> · Comune Di Peia, Peia <span class="zona" data-z="Valli">Valli</span> </div>
         </div>
         <div class="prezzo nd">n.d.</div>
       </li><li data-cat="mercatino">
         <div class="ora">10:00</div>
         <div class="corpo">
           <div class="nome"><i>🛍️</i><a class="vai" href="/evento/2026-12-20-col-cavolo-il-vegan-che-non-ti-aspetti/">Col Cavolo: il vegan che non ti aspetti</a></div>
-          <div class="dove"><a href="/2026/12/20-domenica/">domenica 20 dicembre 2026</a> · <a href="/locale/daste-bergamo/">Daste, Bergamo</a> <span class="zona">Centro</span> </div>
+          <div class="dove"><a href="/2026/12/20-domenica/">domenica 20 dicembre 2026</a> · <a href="/locale/daste-bergamo/">Daste, Bergamo</a> <span class="zona" data-z="Centro">Centro</span> </div>
           <div class="kw"><span>vegan</span><span>festival</span></div>
         </div>
         <div class="prezzo nd">n.d.</div>
@@ -515,70 +527,70 @@
         <div class="ora">10:00</div>
         <div class="corpo">
           <div class="nome"><i>🛍️</i><a class="vai" href="/evento/2026-12-20-mercatino-di-natale-zogno/">Mercatino di Natale</a></div>
-          <div class="dove"><a href="/2026/12/20-domenica/">domenica 20 dicembre 2026</a> · Piazza Genieri d’ Italia, Zogno <span class="zona">Valli</span> </div>
+          <div class="dove"><a href="/2026/12/20-domenica/">domenica 20 dicembre 2026</a> · Piazza Genieri d’ Italia, Zogno <span class="zona" data-z="Valli">Valli</span> </div>
         </div>
         <div class="prezzo nd">n.d.</div>
       </li><li data-cat="mercatino">
         <div class="ora">10:00</div>
         <div class="corpo">
           <div class="nome"><i>🛍️</i><a class="vai" href="/evento/2026-12-20-mercatino-di-natale-castione-della-presolana/">Mercatino di Natale</a></div>
-          <div class="dove"><a href="/2026/12/20-domenica/">domenica 20 dicembre 2026</a> · Via Gaetano Donizetti, Castione della Presolana <span class="zona">Valli</span> </div>
+          <div class="dove"><a href="/2026/12/20-domenica/">domenica 20 dicembre 2026</a> · Via Gaetano Donizetti, Castione della Presolana <span class="zona" data-z="Valli">Valli</span> </div>
         </div>
         <div class="prezzo nd">n.d.</div>
       </li><li data-cat="mercatino">
         <div class="ora">10:00</div>
         <div class="corpo">
           <div class="nome"><i>🛍️</i><a class="vai" href="/evento/2026-12-20-mercatino-di-natale-sarnico/">Mercatino di Natale</a></div>
-          <div class="dove"><a href="/2026/12/20-domenica/">domenica 20 dicembre 2026</a> · <a href="/locale/lungolago-sarnico-sarnico/">Lungolago Sarnico, Sarnico</a> <span class="zona">Valli</span> </div>
+          <div class="dove"><a href="/2026/12/20-domenica/">domenica 20 dicembre 2026</a> · <a href="/locale/lungolago-sarnico-sarnico/">Lungolago Sarnico, Sarnico</a> <span class="zona" data-z="Valli">Valli</span> </div>
         </div>
         <div class="prezzo nd">n.d.</div>
       </li><li data-cat="mercatino">
         <div class="ora">10:00</div>
         <div class="corpo">
           <div class="nome"><i>🛍️</i><a class="vai" href="/evento/2026-12-20-mercatino-di-natale-selvino/">Mercatino di Natale</a></div>
-          <div class="dove"><a href="/2026/12/20-domenica/">domenica 20 dicembre 2026</a> · Comune di Selvino, Selvino <span class="zona">Valli</span> </div>
+          <div class="dove"><a href="/2026/12/20-domenica/">domenica 20 dicembre 2026</a> · Comune di Selvino, Selvino <span class="zona" data-z="Valli">Valli</span> </div>
         </div>
         <div class="prezzo nd">n.d.</div>
       </li><li data-cat="mercatino">
         <div class="ora">10:00</div>
         <div class="corpo">
           <div class="nome"><i>🛍️</i><a class="vai" href="/evento/2026-12-20-mercatino-di-natale-clusone/">Mercatino di Natale</a></div>
-          <div class="dove"><a href="/2026/12/20-domenica/">domenica 20 dicembre 2026</a> · <a href="/locale/piazza-dellorologio-clusone/">Piazza dell’Orologio, Clusone</a> <span class="zona">Valli</span> </div>
+          <div class="dove"><a href="/2026/12/20-domenica/">domenica 20 dicembre 2026</a> · <a href="/locale/piazza-dellorologio-clusone/">Piazza dell’Orologio, Clusone</a> <span class="zona" data-z="Valli">Valli</span> </div>
         </div>
         <div class="prezzo nd">n.d.</div>
       </li><li data-cat="mercatino">
         <div class="ora">14:00</div>
         <div class="corpo">
           <div class="nome"><i>🛍️</i><a class="vai" href="/evento/2026-12-20-mercatino-di-natale-colzate/">Mercatino di Natale</a></div>
-          <div class="dove"><a href="/2026/12/20-domenica/">domenica 20 dicembre 2026</a> · Palestra Centro Sociale – Colzate, Colzate <span class="zona">Valli</span> </div>
+          <div class="dove"><a href="/2026/12/20-domenica/">domenica 20 dicembre 2026</a> · Palestra Centro Sociale – Colzate, Colzate <span class="zona" data-z="Valli">Valli</span> </div>
         </div>
         <div class="prezzo nd">n.d.</div>
       </li><li data-cat="mercatino">
         <div class="ora">09:30</div>
         <div class="corpo">
           <div class="nome"><i>🛍️</i><a class="vai" href="/evento/2026-12-21-mercatino-villaggio-di-natale/">Mercatino Villaggio di Natale</a></div>
-          <div class="dove"><a href="/2026/12/21-lunedi/">lunedì 21 dicembre 2026</a> · <a href="/locale/viale-papa-giovanni-xxiii-bergamo/">Viale Papa Giovanni XXIII, Bergamo</a> <span class="zona">Centro</span> </div>
+          <div class="dove"><a href="/2026/12/21-lunedi/">lunedì 21 dicembre 2026</a> · <a href="/locale/viale-papa-giovanni-xxiii-bergamo/">Viale Papa Giovanni XXIII, Bergamo</a> <span class="zona" data-z="Centro">Centro</span> </div>
         </div>
         <div class="prezzo nd">n.d.</div>
       </li><li data-cat="mercatino">
         <div class="ora">10:00</div>
         <div class="corpo">
           <div class="nome"><i>🛍️</i><a class="vai" href="/evento/2026-12-21-mercatino-di-natale/">Mercatino di Natale</a></div>
-          <div class="dove"><a href="/2026/12/21-lunedi/">lunedì 21 dicembre 2026</a> · <a href="/locale/piazza-dellorologio-clusone/">Piazza dell’Orologio, Clusone</a> <span class="zona">Valli</span> </div>
+          <div class="dove"><a href="/2026/12/21-lunedi/">lunedì 21 dicembre 2026</a> · <a href="/locale/piazza-dellorologio-clusone/">Piazza dell’Orologio, Clusone</a> <span class="zona" data-z="Valli">Valli</span> </div>
         </div>
         <div class="prezzo nd">n.d.</div>
       </li><li data-cat="mercatino">
         <div class="ora">09:30</div>
         <div class="corpo">
           <div class="nome"><i>🛍️</i><a class="vai" href="/evento/2026-12-22-mercatino-villaggio-di-natale/">Mercatino Villaggio di Natale</a></div>
-          <div class="dove"><a href="/2026/12/22-martedi/">martedì 22 dicembre 2026</a> · <a href="/locale/viale-papa-giovanni-xxiii-bergamo/">Viale Papa Giovanni XXIII, Bergamo</a> <span class="zona">Centro</span> </div>
+          <div class="dove"><a href="/2026/12/22-martedi/">martedì 22 dicembre 2026</a> · <a href="/locale/viale-papa-giovanni-xxiii-bergamo/">Viale Papa Giovanni XXIII, Bergamo</a> <span class="zona" data-z="Centro">Centro</span> </div>
         </div>
         <div class="prezzo nd">n.d.</div>
       </li><li data-cat="mercatino">
         <div class="ora">10:00</div>
         <div class="corpo">
           <div class="nome"><i>🛍️</i><a class="vai" href="/evento/2026-12-22-mercatino-di-natale/">Mercatino di Natale</a></div>
-          <div class="dove"><a href="/2026/12/22-martedi/">martedì 22 dicembre 2026</a> · <a href="/locale/piazza-dellorologio-clusone/">Piazza dell’Orologio, Clusone</a> <span class="zona">Valli</span> </div>
+          <div class="dove"><a href="/2026/12/22-martedi/">martedì 22 dicembre 2026</a> · <a href="/locale/piazza-dellorologio-clusone/">Piazza dell’Orologio, Clusone</a> <span class="zona" data-z="Valli">Valli</span> </div>
         </div>
         <div class="prezzo nd">n.d.</div>
       </li></ul></section>
@@ -586,266 +598,266 @@
         <div class="ora">09:30</div>
         <div class="corpo">
           <div class="nome"><i>🛍️</i><a class="vai" href="/evento/2026-12-09-mercatino-villaggio-di-natale/">Mercatino Villaggio di Natale</a></div>
-          <div class="dove"><a href="/2026/12/09-mercoledi/">mercoledì 9 dicembre 2026</a> · <a href="/locale/viale-papa-giovanni-xxiii-bergamo/">Viale Papa Giovanni XXIII, Bergamo</a> <span class="zona">Centro</span> </div>
+          <div class="dove"><a href="/2026/12/09-mercoledi/">mercoledì 9 dicembre 2026</a> · <a href="/locale/viale-papa-giovanni-xxiii-bergamo/">Viale Papa Giovanni XXIII, Bergamo</a> <span class="zona" data-z="Centro">Centro</span> </div>
         </div>
         <div class="prezzo nd">n.d.</div>
       </li><li data-cat="mercatino">
         <div class="ora">10:00</div>
         <div class="corpo">
           <div class="nome"><i>🛍️</i><a class="vai" href="/evento/2026-12-08-mercatino-magia-del-natale/">Mercatino Magia del Natale</a></div>
-          <div class="dove"><a href="/2026/12/08-martedi/">martedì 8 dicembre 2026</a> · Brumano, Brumano <span class="zona">Valli</span> </div>
+          <div class="dove"><a href="/2026/12/08-martedi/">martedì 8 dicembre 2026</a> · Brumano, Brumano <span class="zona" data-z="Valli">Valli</span> </div>
         </div>
         <div class="prezzo nd">n.d.</div>
       </li><li data-cat="mercatino">
         <div class="ora">10:00</div>
         <div class="corpo">
           <div class="nome"><i>🛍️</i><a class="vai" href="/evento/2026-12-08-mercatino-di-natale-castione-della-presolana/">Mercatino di Natale</a></div>
-          <div class="dove"><a href="/2026/12/08-martedi/">martedì 8 dicembre 2026</a> · Via Gaetano Donizetti, Castione della Presolana <span class="zona">Valli</span> </div>
+          <div class="dove"><a href="/2026/12/08-martedi/">martedì 8 dicembre 2026</a> · Via Gaetano Donizetti, Castione della Presolana <span class="zona" data-z="Valli">Valli</span> </div>
         </div>
         <div class="prezzo nd">n.d.</div>
       </li><li data-cat="mercatino">
         <div class="ora">10:00</div>
         <div class="corpo">
           <div class="nome"><i>🛍️</i><a class="vai" href="/evento/2026-12-08-mercatino-di-natale-gromlongo/">Mercatino di Natale</a></div>
-          <div class="dove"><a href="/2026/12/08-martedi/">martedì 8 dicembre 2026</a> · Gromlongo, Gromlongo <span class="zona">Valli</span> </div>
+          <div class="dove"><a href="/2026/12/08-martedi/">martedì 8 dicembre 2026</a> · Gromlongo, Gromlongo <span class="zona" data-z="Valli">Valli</span> </div>
         </div>
         <div class="prezzo nd">n.d.</div>
       </li><li data-cat="mercatino">
         <div class="ora">10:00</div>
         <div class="corpo">
           <div class="nome"><i>🛍️</i><a class="vai" href="/evento/2026-12-08-mercatino-di-natale-comun-nuovo/">Mercatino di Natale</a></div>
-          <div class="dove"><a href="/2026/12/08-martedi/">martedì 8 dicembre 2026</a> · Via Azzurri 2006, Comun Nuovo <span class="zona">Bassa</span> </div>
+          <div class="dove"><a href="/2026/12/08-martedi/">martedì 8 dicembre 2026</a> · Via Azzurri 2006, Comun Nuovo <span class="zona" data-z="Bassa">Bassa</span> </div>
         </div>
         <div class="prezzo nd">n.d.</div>
       </li><li data-cat="mercatino">
         <div class="ora">10:00</div>
         <div class="corpo">
           <div class="nome"><i>🛍️</i><a class="vai" href="/evento/2026-12-08-mercatino-di-natale-vertova/">Mercatino di Natale</a></div>
-          <div class="dove"><a href="/2026/12/08-martedi/">martedì 8 dicembre 2026</a> · Piazza San Marco, Vertova <span class="zona">Valli</span> </div>
+          <div class="dove"><a href="/2026/12/08-martedi/">martedì 8 dicembre 2026</a> · Piazza San Marco, Vertova <span class="zona" data-z="Valli">Valli</span> </div>
         </div>
         <div class="prezzo nd">n.d.</div>
       </li><li data-cat="mercatino">
         <div class="ora">10:00</div>
         <div class="corpo">
           <div class="nome"><i>🛍️</i><a class="vai" href="/evento/2026-12-08-mercatino-di-natale-val-brembilla/">Mercatino di Natale</a></div>
-          <div class="dove"><a href="/2026/12/08-martedi/">martedì 8 dicembre 2026</a> · Comune di Val Brembilla, Val Brembilla <span class="zona">Valli</span> </div>
+          <div class="dove"><a href="/2026/12/08-martedi/">martedì 8 dicembre 2026</a> · Comune di Val Brembilla, Val Brembilla <span class="zona" data-z="Valli">Valli</span> </div>
         </div>
         <div class="prezzo nd">n.d.</div>
       </li><li data-cat="mercatino">
         <div class="ora">10:00</div>
         <div class="corpo">
           <div class="nome"><i>🛍️</i><a class="vai" href="/evento/2026-12-08-mercatino-di-natale-selvino/">Mercatino di Natale</a></div>
-          <div class="dove"><a href="/2026/12/08-martedi/">martedì 8 dicembre 2026</a> · Comune di Selvino, Selvino <span class="zona">Valli</span> </div>
+          <div class="dove"><a href="/2026/12/08-martedi/">martedì 8 dicembre 2026</a> · Comune di Selvino, Selvino <span class="zona" data-z="Valli">Valli</span> </div>
         </div>
         <div class="prezzo nd">n.d.</div>
       </li><li data-cat="mercatino">
         <div class="ora">10:00</div>
         <div class="corpo">
           <div class="nome"><i>🛍️</i><a class="vai" href="/evento/2026-12-08-mercatino-di-natale-clusone/">Mercatino di Natale</a></div>
-          <div class="dove"><a href="/2026/12/08-martedi/">martedì 8 dicembre 2026</a> · <a href="/locale/piazza-dellorologio-clusone/">Piazza dell’Orologio, Clusone</a> <span class="zona">Valli</span> </div>
+          <div class="dove"><a href="/2026/12/08-martedi/">martedì 8 dicembre 2026</a> · <a href="/locale/piazza-dellorologio-clusone/">Piazza dell’Orologio, Clusone</a> <span class="zona" data-z="Valli">Valli</span> </div>
         </div>
         <div class="prezzo nd">n.d.</div>
       </li><li data-cat="mercatino">
         <div class="ora">10:00</div>
         <div class="corpo">
           <div class="nome"><i>🛍️</i><a class="vai" href="/evento/2026-12-08-mercatino-di-natale-casnigo/">Mercatino di Natale</a></div>
-          <div class="dove"><a href="/2026/12/08-martedi/">martedì 8 dicembre 2026</a> · Piazza S. Giovanni Battista, Casnigo <span class="zona">Valli</span> </div>
+          <div class="dove"><a href="/2026/12/08-martedi/">martedì 8 dicembre 2026</a> · Piazza S. Giovanni Battista, Casnigo <span class="zona" data-z="Valli">Valli</span> </div>
         </div>
         <div class="prezzo nd">n.d.</div>
       </li><li data-cat="mercatino">
         <div class="ora">09:30</div>
         <div class="corpo">
           <div class="nome"><i>🛍️</i><a class="vai" href="/evento/2026-12-08-il-bello-il-buono-il-bio/">Mercatino Villaggio di Natale</a></div>
-          <div class="dove"><a href="/2026/12/08-martedi/">martedì 8 dicembre 2026</a> · <a href="/locale/viale-papa-giovanni-xxiii-bergamo/">Viale Papa Giovanni XXIII, Bergamo</a> <span class="zona">Centro</span> </div>
+          <div class="dove"><a href="/2026/12/08-martedi/">martedì 8 dicembre 2026</a> · <a href="/locale/viale-papa-giovanni-xxiii-bergamo/">Viale Papa Giovanni XXIII, Bergamo</a> <span class="zona" data-z="Centro">Centro</span> </div>
         </div>
         <div class="prezzo nd">n.d.</div>
       </li><li data-cat="mercatino">
         <div class="ora">09:30</div>
         <div class="corpo">
           <div class="nome"><i>🛍️</i><a class="vai" href="/evento/2026-12-08-mercatino-di-natale-ambivere/">Mercatino di Natale</a></div>
-          <div class="dove"><a href="/2026/12/08-martedi/">martedì 8 dicembre 2026</a> · Comune di Ambivere, Ambivere <span class="zona">Isola</span> </div>
+          <div class="dove"><a href="/2026/12/08-martedi/">martedì 8 dicembre 2026</a> · Comune di Ambivere, Ambivere <span class="zona" data-z="Isola">Isola</span> </div>
         </div>
         <div class="prezzo nd">n.d.</div>
       </li><li data-cat="mercatino">
         <div class="ora">09:30</div>
         <div class="corpo">
           <div class="nome"><i>🛍️</i><a class="vai" href="/evento/2026-12-08-mercatino-di-natale-grassobbio/">Mercatino di Natale</a></div>
-          <div class="dove"><a href="/2026/12/08-martedi/">martedì 8 dicembre 2026</a> · Via Zanica, Grassobbio <span class="zona">Centro</span> </div>
+          <div class="dove"><a href="/2026/12/08-martedi/">martedì 8 dicembre 2026</a> · Via Zanica, Grassobbio <span class="zona" data-z="Centro">Centro</span> </div>
         </div>
         <div class="prezzo nd">n.d.</div>
       </li><li data-cat="mercatino">
         <div class="ora">09:00</div>
         <div class="corpo">
           <div class="nome"><i>🛍️</i><a class="vai" href="/evento/2026-12-08-mercatini-in-riva-al-lago/">Mercatini in riva al lago</a></div>
-          <div class="dove"><a href="/2026/12/08-martedi/">martedì 8 dicembre 2026</a> · Piazza Tredici Martiri, Lovere <span class="zona">Valli</span> </div>
+          <div class="dove"><a href="/2026/12/08-martedi/">martedì 8 dicembre 2026</a> · Piazza Tredici Martiri, Lovere <span class="zona" data-z="Valli">Valli</span> </div>
         </div>
         <div class="prezzo nd">n.d.</div>
       </li><li data-cat="mercatino">
         <div class="ora">09:00</div>
         <div class="corpo">
           <div class="nome"><i>🛍️</i><a class="vai" href="/evento/2026-12-08-mercatino-agricolo-km-0/">Mercatino Agricolo Km 0</a></div>
-          <div class="dove"><a href="/2026/12/08-martedi/">martedì 8 dicembre 2026</a> · Comune di San Pellegrino Terme, San Pellegrino Terme <span class="zona">Valli</span> </div>
+          <div class="dove"><a href="/2026/12/08-martedi/">martedì 8 dicembre 2026</a> · Comune di San Pellegrino Terme, San Pellegrino Terme <span class="zona" data-z="Valli">Valli</span> </div>
         </div>
         <div class="prezzo nd">n.d.</div>
       </li><li data-cat="mercatino">
         <div class="ora">09:00</div>
         <div class="corpo">
           <div class="nome"><i>🛍️</i><a class="vai" href="/evento/2026-12-08-mercatino-di-natale/">Mercatino di Natale</a></div>
-          <div class="dove"><a href="/2026/12/08-martedi/">martedì 8 dicembre 2026</a> · Comune di Scanzorosciate, Scanzorosciate <span class="zona">Centro</span> </div>
+          <div class="dove"><a href="/2026/12/08-martedi/">martedì 8 dicembre 2026</a> · Comune di Scanzorosciate, Scanzorosciate <span class="zona" data-z="Centro">Centro</span> </div>
         </div>
         <div class="prezzo nd">n.d.</div>
       </li><li data-cat="mercatino">
         <div class="ora">09:00</div>
         <div class="corpo">
           <div class="nome"><i>🛍️</i><a class="vai" href="/evento/2026-12-08-mercatino-di-natale-san-giovanni-bianco/">Mercatino di Natale</a></div>
-          <div class="dove"><a href="/2026/12/08-martedi/">martedì 8 dicembre 2026</a> · Piazzale degli Alpini, San Giovanni Bianco <span class="zona">Valli</span> </div>
+          <div class="dove"><a href="/2026/12/08-martedi/">martedì 8 dicembre 2026</a> · Piazzale degli Alpini, San Giovanni Bianco <span class="zona" data-z="Valli">Valli</span> </div>
         </div>
         <div class="prezzo nd">n.d.</div>
       </li><li data-cat="mercatino">
         <div class="ora">09:00</div>
         <div class="corpo">
           <div class="nome"><i>🛍️</i><a class="vai" href="/evento/2026-12-08-mercatino-di-natale-ciserano/">Mercatino di Natale</a></div>
-          <div class="dove"><a href="/2026/12/08-martedi/">martedì 8 dicembre 2026</a> · Comune di Ciserano, Ciserano <span class="zona">Bassa</span> </div>
+          <div class="dove"><a href="/2026/12/08-martedi/">martedì 8 dicembre 2026</a> · Comune di Ciserano, Ciserano <span class="zona" data-z="Bassa">Bassa</span> </div>
         </div>
         <div class="prezzo nd">n.d.</div>
       </li><li data-cat="mercatino">
         <div class="ora">09:00</div>
         <div class="corpo">
           <div class="nome"><i>🛍️</i><a class="vai" href="/evento/2026-12-08-mercatino-di-natale-telgate/">Mercatino di Natale</a></div>
-          <div class="dove"><a href="/2026/12/08-martedi/">martedì 8 dicembre 2026</a> · Comune di Telgate, Telgate <span class="zona">Bassa</span> </div>
+          <div class="dove"><a href="/2026/12/08-martedi/">martedì 8 dicembre 2026</a> · Comune di Telgate, Telgate <span class="zona" data-z="Bassa">Bassa</span> </div>
         </div>
         <div class="prezzo nd">n.d.</div>
       </li><li data-cat="mercatino">
         <div class="ora">09:00</div>
         <div class="corpo">
           <div class="nome"><i>🛍️</i><a class="vai" href="/evento/2026-12-08-mercatino-di-natale-martinengo/">Mercatino di Natale</a></div>
-          <div class="dove"><a href="/2026/12/08-martedi/">martedì 8 dicembre 2026</a> · Piazza Papa Giovanni XXIII, Martinengo <span class="zona">Bassa</span> </div>
+          <div class="dove"><a href="/2026/12/08-martedi/">martedì 8 dicembre 2026</a> · Piazza Papa Giovanni XXIII, Martinengo <span class="zona" data-z="Bassa">Bassa</span> </div>
         </div>
         <div class="prezzo nd">n.d.</div>
       </li><li data-cat="mercatino">
         <div class="ora">08:30</div>
         <div class="corpo">
           <div class="nome"><i>🛍️</i><a class="vai" href="/evento/2026-12-08-mercatino-agricolo-km0/">Mercatino Agricolo Km0</a></div>
-          <div class="dove"><a href="/2026/12/08-martedi/">martedì 8 dicembre 2026</a> · Comune di Rota d’Imagna, Rota d'Imagna <span class="zona">Valli</span> </div>
+          <div class="dove"><a href="/2026/12/08-martedi/">martedì 8 dicembre 2026</a> · Comune di Rota d’Imagna, Rota d'Imagna <span class="zona" data-z="Valli">Valli</span> </div>
         </div>
         <div class="prezzo nd">n.d.</div>
       </li><li data-cat="mercatino">
         <div class="ora">08:00</div>
         <div class="corpo">
           <div class="nome"><i>🛍️</i><a class="vai" href="/evento/2026-12-08-mercatini-natalizi-a-rovetta/">Mercatini natalizi a Rovetta</a></div>
-          <div class="dove"><a href="/2026/12/08-martedi/">martedì 8 dicembre 2026</a> · Piazza Ferrari, Rovetta <span class="zona">Valli</span> </div>
+          <div class="dove"><a href="/2026/12/08-martedi/">martedì 8 dicembre 2026</a> · Piazza Ferrari, Rovetta <span class="zona" data-z="Valli">Valli</span> </div>
         </div>
         <div class="prezzo nd">n.d.</div>
       </li><li data-cat="mercatino">
         <div class="ora">10:00</div>
         <div class="corpo">
           <div class="nome"><i>🛍️</i><a class="vai" href="/evento/2026-12-07-mercatino-magia-del-natale/">Mercatino Magia del Natale</a></div>
-          <div class="dove"><a href="/2026/12/07-lunedi/">lunedì 7 dicembre 2026</a> · Brumano, Brumano <span class="zona">Valli</span> </div>
+          <div class="dove"><a href="/2026/12/07-lunedi/">lunedì 7 dicembre 2026</a> · Brumano, Brumano <span class="zona" data-z="Valli">Valli</span> </div>
         </div>
         <div class="prezzo nd">n.d.</div>
       </li><li data-cat="mercatino">
         <div class="ora">10:00</div>
         <div class="corpo">
           <div class="nome"><i>🛍️</i><a class="vai" href="/evento/2026-12-07-mercatino-di-natale-castione-della-presolana/">Mercatino di Natale</a></div>
-          <div class="dove"><a href="/2026/12/07-lunedi/">lunedì 7 dicembre 2026</a> · Via Gaetano Donizetti, Castione della Presolana <span class="zona">Valli</span> </div>
+          <div class="dove"><a href="/2026/12/07-lunedi/">lunedì 7 dicembre 2026</a> · Via Gaetano Donizetti, Castione della Presolana <span class="zona" data-z="Valli">Valli</span> </div>
         </div>
         <div class="prezzo nd">n.d.</div>
       </li><li data-cat="mercatino">
         <div class="ora">10:00</div>
         <div class="corpo">
           <div class="nome"><i>🛍️</i><a class="vai" href="/evento/2026-12-07-mercatino-di-natale-selvino/">Mercatino di Natale</a></div>
-          <div class="dove"><a href="/2026/12/07-lunedi/">lunedì 7 dicembre 2026</a> · Comune di Selvino, Selvino <span class="zona">Valli</span> </div>
+          <div class="dove"><a href="/2026/12/07-lunedi/">lunedì 7 dicembre 2026</a> · Comune di Selvino, Selvino <span class="zona" data-z="Valli">Valli</span> </div>
         </div>
         <div class="prezzo nd">n.d.</div>
       </li><li data-cat="mercatino">
         <div class="ora">09:30</div>
         <div class="corpo">
           <div class="nome"><i>🛍️</i><a class="vai" href="/evento/2026-12-07-mercatino-villaggio-di-natale/">Mercatino Villaggio di Natale</a></div>
-          <div class="dove"><a href="/2026/12/07-lunedi/">lunedì 7 dicembre 2026</a> · <a href="/locale/viale-papa-giovanni-xxiii-bergamo/">Viale Papa Giovanni XXIII, Bergamo</a> <span class="zona">Centro</span> </div>
+          <div class="dove"><a href="/2026/12/07-lunedi/">lunedì 7 dicembre 2026</a> · <a href="/locale/viale-papa-giovanni-xxiii-bergamo/">Viale Papa Giovanni XXIII, Bergamo</a> <span class="zona" data-z="Centro">Centro</span> </div>
         </div>
         <div class="prezzo nd">n.d.</div>
       </li><li data-cat="mercatino">
         <div class="ora">09:30</div>
         <div class="corpo">
           <div class="nome"><i>🛍️</i><a class="vai" href="/evento/2026-12-07-mercatino-di-natale/">Mercatino di Natale</a></div>
-          <div class="dove"><a href="/2026/12/07-lunedi/">lunedì 7 dicembre 2026</a> · Via Zanica, Grassobbio <span class="zona">Centro</span> </div>
+          <div class="dove"><a href="/2026/12/07-lunedi/">lunedì 7 dicembre 2026</a> · Via Zanica, Grassobbio <span class="zona" data-z="Centro">Centro</span> </div>
         </div>
         <div class="prezzo nd">n.d.</div>
       </li><li data-cat="mercatino">
         <div class="ora">08:30</div>
         <div class="corpo">
           <div class="nome"><i>🛍️</i><a class="vai" href="/evento/2026-12-07-mercatino-agricolo-km0/">Mercatino Agricolo Km0</a></div>
-          <div class="dove"><a href="/2026/12/07-lunedi/">lunedì 7 dicembre 2026</a> · Comune di Rota d’Imagna, Rota d'Imagna <span class="zona">Valli</span> </div>
+          <div class="dove"><a href="/2026/12/07-lunedi/">lunedì 7 dicembre 2026</a> · Comune di Rota d’Imagna, Rota d'Imagna <span class="zona" data-z="Valli">Valli</span> </div>
         </div>
         <div class="prezzo nd">n.d.</div>
       </li><li data-cat="mercatino">
         <div class="ora">—</div>
         <div class="corpo">
           <div class="nome"><i>🛍️</i><a class="vai" href="/evento/2026-12-06-a-brumano-tornano-i-mercatini-di-natale-e-il-villaggio-incan/">A Brumano tornano i mercatini di Natale e il Villaggio incan</a></div>
-          <div class="dove"><a href="/2026/12/06-domenica/">domenica 6 dicembre 2026</a> · Brumano <span class="zona">Valli</span> </div>
+          <div class="dove"><a href="/2026/12/06-domenica/">domenica 6 dicembre 2026</a> · Brumano <span class="zona" data-z="Valli">Valli</span> </div>
         </div>
         <div class="prezzo nd">n.d.</div>
       </li><li data-cat="mercatino">
         <div class="ora">—</div>
         <div class="corpo">
           <div class="nome"><i>🛍️</i><a class="vai" href="/evento/2026-12-06-mercatini-di-natale-a-brusaporto/">Mercatini di Natale a Brusaporto</a></div>
-          <div class="dove"><a href="/2026/12/06-domenica/">domenica 6 dicembre 2026</a> · Brusaporto <span class="zona">Centro</span> </div>
+          <div class="dove"><a href="/2026/12/06-domenica/">domenica 6 dicembre 2026</a> · Brusaporto <span class="zona" data-z="Centro">Centro</span> </div>
         </div>
         <div class="prezzo nd">n.d.</div>
       </li><li data-cat="mercatino">
         <div class="ora">—</div>
         <div class="corpo">
           <div class="nome"><i>🛍️</i><a class="vai" href="/evento/2026-12-06-mercatini-di-natale-a-grone/">“Mercatini di Natale” a Grone</a></div>
-          <div class="dove"><a href="/2026/12/06-domenica/">domenica 6 dicembre 2026</a> · Grone <span class="zona">Valli</span> </div>
+          <div class="dove"><a href="/2026/12/06-domenica/">domenica 6 dicembre 2026</a> · Grone <span class="zona" data-z="Valli">Valli</span> </div>
         </div>
         <div class="prezzo nd">n.d.</div>
       </li><li data-cat="mercatino">
         <div class="ora">10:00</div>
         <div class="corpo">
           <div class="nome"><i>🛍️</i><a class="vai" href="/evento/2026-12-06-mercatino-magia-del-natale/">Mercatino Magia del Natale</a></div>
-          <div class="dove"><a href="/2026/12/06-domenica/">domenica 6 dicembre 2026</a> · Brumano, Brumano <span class="zona">Valli</span> </div>
+          <div class="dove"><a href="/2026/12/06-domenica/">domenica 6 dicembre 2026</a> · Brumano, Brumano <span class="zona" data-z="Valli">Valli</span> </div>
         </div>
         <div class="prezzo nd">n.d.</div>
       </li><li data-cat="mercatino">
         <div class="ora">09:30</div>
         <div class="corpo">
           <div class="nome"><i>🛍️</i><a class="vai" href="/evento/2026-12-06-mercatino-villaggio-di-natale/">Mercatino Villaggio di Natale</a></div>
-          <div class="dove"><a href="/2026/12/06-domenica/">domenica 6 dicembre 2026</a> · <a href="/locale/viale-papa-giovanni-xxiii-bergamo/">Viale Papa Giovanni XXIII, Bergamo</a> <span class="zona">Centro</span> </div>
+          <div class="dove"><a href="/2026/12/06-domenica/">domenica 6 dicembre 2026</a> · <a href="/locale/viale-papa-giovanni-xxiii-bergamo/">Viale Papa Giovanni XXIII, Bergamo</a> <span class="zona" data-z="Centro">Centro</span> </div>
         </div>
         <div class="prezzo nd">n.d.</div>
       </li><li data-cat="mercatino">
         <div class="ora">08:30</div>
         <div class="corpo">
           <div class="nome"><i>🛍️</i><a class="vai" href="/evento/2026-12-06-mercatino-agricolo-km0/">Mercatino Agricolo Km0</a></div>
-          <div class="dove"><a href="/2026/12/06-domenica/">domenica 6 dicembre 2026</a> · Comune di Rota d’Imagna, Rota d'Imagna <span class="zona">Valli</span> </div>
+          <div class="dove"><a href="/2026/12/06-domenica/">domenica 6 dicembre 2026</a> · Comune di Rota d’Imagna, Rota d'Imagna <span class="zona" data-z="Valli">Valli</span> </div>
         </div>
         <div class="prezzo nd">n.d.</div>
       </li><li data-cat="mercatino">
         <div class="ora">08:00</div>
         <div class="corpo">
           <div class="nome"><i>🛍️</i><a class="vai" href="/evento/2026-12-06-mercatino-antiquariato-e-modernariato/">Mercatino Antiquariato e Modernariato</a></div>
-          <div class="dove"><a href="/2026/12/06-domenica/">domenica 6 dicembre 2026</a> · Piazza Giovanni Paolo II, Sotto il Monte Giovanni XXIII <span class="zona">Isola</span> </div>
+          <div class="dove"><a href="/2026/12/06-domenica/">domenica 6 dicembre 2026</a> · Piazza Giovanni Paolo II, Sotto il Monte Giovanni XXIII <span class="zona" data-z="Isola">Isola</span> </div>
         </div>
         <div class="prezzo nd">n.d.</div>
       </li><li data-cat="mercatino">
         <div class="ora">08:00</div>
         <div class="corpo">
           <div class="nome"><i>🛍️</i><a class="vai" href="/evento/2026-12-06-mercatino-dellantiquariato/">Mercatino dell’Antiquariato</a></div>
-          <div class="dove"><a href="/2026/12/06-domenica/">domenica 6 dicembre 2026</a> · Portici Medievali, Martinengo <span class="zona">Bassa</span> </div>
+          <div class="dove"><a href="/2026/12/06-domenica/">domenica 6 dicembre 2026</a> · Portici Medievali, Martinengo <span class="zona" data-z="Bassa">Bassa</span> </div>
         </div>
         <div class="prezzo">gratis</div>
       </li><li data-cat="mercatino">
         <div class="ora">15:00</div>
         <div class="corpo">
           <div class="nome"><i>🛍️</i><a class="vai" href="https://www.ecodibergamo.it/eventi/eppen/dettaglio/bambini/gandino/mercatino-dei-bambini_307717/" target="_blank" rel="noopener nofollow">Mercatino dei bambini</a></div>
-          <div class="dove"><a href="/2026/12/05-sabato/">sabato 5 dicembre 2026</a> · Piazza Vittorio Veneto, Gandino <span class="zona">Valli</span> <span class="verso">fonte ↗</span></div>
+          <div class="dove"><a href="/2026/12/05-sabato/">sabato 5 dicembre 2026</a> · Piazza Vittorio Veneto, Gandino <span class="zona" data-z="Valli">Valli</span> <span class="verso">fonte ↗</span></div>
         </div>
         <div class="prezzo nd">n.d.</div>
       </li><li data-cat="mercatino">
         <div class="ora">10:00</div>
         <div class="corpo">
           <div class="nome"><i>🛍️</i><a class="vai" href="https://www.eventi.bergamo.it/evento/%f0%9f%9b%8d%ef%b8%8f-mercatino-flea-market-druso-ranica-2/" target="_blank" rel="noopener nofollow">Mercatino Flea Market</a></div>
-          <div class="dove"><a href="/2026/12/05-sabato/">sabato 5 dicembre 2026</a> · <a href="/locale/druso-ranica/">Druso, Ranica</a> <span class="zona">Valli</span> <span class="verso">fonte ↗</span></div>
+          <div class="dove"><a href="/2026/12/05-sabato/">sabato 5 dicembre 2026</a> · <a href="/locale/druso-ranica/">Druso, Ranica</a> <span class="zona" data-z="Valli">Valli</span> <span class="verso">fonte ↗</span></div>
           <div class="kw"><span>vintage</span><span>handmade</span><span>artigianato</span></div>
         </div>
         <div class="prezzo">gratis</div>
@@ -853,91 +865,91 @@
         <div class="ora">10:00</div>
         <div class="corpo">
           <div class="nome"><i>🛍️</i><a class="vai" href="https://www.ecodibergamo.it/eventi/eppen/dettaglio/manifestazioni/spinone-al-lago/autori-al-lago_308152/" target="_blank" rel="noopener nofollow">Mercatini di Natale</a></div>
-          <div class="dove"><a href="/2026/12/05-sabato/">sabato 5 dicembre 2026</a> · Il borgo dei Cigni, Spinone al Lago <span class="zona">Valli</span> <span class="verso">fonte ↗</span></div>
+          <div class="dove"><a href="/2026/12/05-sabato/">sabato 5 dicembre 2026</a> · Il borgo dei Cigni, Spinone al Lago <span class="zona" data-z="Valli">Valli</span> <span class="verso">fonte ↗</span></div>
         </div>
         <div class="prezzo nd">n.d.</div>
       </li><li data-cat="mercatino">
         <div class="ora">09:00</div>
         <div class="corpo">
           <div class="nome"><i>🛍️</i><a class="vai" href="https://www.ecodibergamo.it/eventi/eppen/dettaglio/manifestazioni/bergamo/mercato-della-malpensata_295350/" target="_blank" rel="noopener nofollow">Mercato della Malpensata</a></div>
-          <div class="dove"><a href="/2026/12/05-sabato/">sabato 5 dicembre 2026</a> · Malpensata, Bergamo <span class="zona">Centro</span> <span class="verso">fonte ↗</span></div>
+          <div class="dove"><a href="/2026/12/05-sabato/">sabato 5 dicembre 2026</a> · Malpensata, Bergamo <span class="zona" data-z="Centro">Centro</span> <span class="verso">fonte ↗</span></div>
         </div>
         <div class="prezzo nd">n.d.</div>
       </li><li data-cat="mercatino">
         <div class="ora">09:00</div>
         <div class="corpo">
           <div class="nome"><i>🛍️</i><a class="vai" href="https://www.eventi.bergamo.it/evento/%f0%9f%9b%8d%ef%b8%8f-mercatino-di-natale-piazza-ranica-3/" target="_blank" rel="noopener nofollow">Mercatino di Natale</a></div>
-          <div class="dove"><a href="/2026/12/05-sabato/">sabato 5 dicembre 2026</a> · Piazza Italia, Ranica <span class="zona">Valli</span> <span class="verso">fonte ↗</span></div>
+          <div class="dove"><a href="/2026/12/05-sabato/">sabato 5 dicembre 2026</a> · Piazza Italia, Ranica <span class="zona" data-z="Valli">Valli</span> <span class="verso">fonte ↗</span></div>
         </div>
         <div class="prezzo nd">n.d.</div>
       </li><li data-cat="mercatino">
         <div class="ora">08:30</div>
         <div class="corpo">
           <div class="nome"><i>🛍️</i><a class="vai" href="https://www.eventi.bergamo.it/evento/%f0%9f%9b%8d%ef%b8%8f-mercatino-agricolo-km0-piazzale-scuole-rota-dimagna-15/" target="_blank" rel="noopener nofollow">Mercatino Agricolo Km0</a></div>
-          <div class="dove"><a href="/2026/12/05-sabato/">sabato 5 dicembre 2026</a> · Comune di Rota d’Imagna, Rota d'Imagna <span class="zona">Valli</span> <span class="verso">fonte ↗</span></div>
+          <div class="dove"><a href="/2026/12/05-sabato/">sabato 5 dicembre 2026</a> · Comune di Rota d’Imagna, Rota d'Imagna <span class="zona" data-z="Valli">Valli</span> <span class="verso">fonte ↗</span></div>
         </div>
         <div class="prezzo nd">n.d.</div>
       </li><li data-cat="mercatino">
         <div class="ora">08:30</div>
         <div class="corpo">
           <div class="nome"><i>🛍️</i><a class="vai" href="https://www.ecodibergamo.it/eventi/eppen/dettaglio/food/pontida/mercatino-agricolo-in-cantina_302889/" target="_blank" rel="noopener nofollow">Mercatino agricolo in cantina</a></div>
-          <div class="dove"><a href="/2026/12/05-sabato/">sabato 5 dicembre 2026</a> · Cantina Val San Martino, Pontida <span class="zona">Isola</span> <span class="verso">fonte ↗</span></div>
+          <div class="dove"><a href="/2026/12/05-sabato/">sabato 5 dicembre 2026</a> · Cantina Val San Martino, Pontida <span class="zona" data-z="Isola">Isola</span> <span class="verso">fonte ↗</span></div>
         </div>
         <div class="prezzo nd">n.d.</div>
       </li><li data-cat="mercatino">
         <div class="ora">08:00</div>
         <div class="corpo">
           <div class="nome"><i>🛍️</i><a class="vai" href="https://www.eventi.bergamo.it/evento/%f0%9f%9b%8d%ef%b8%8f-mercatino-dellantiquariato-piazzale-frosio-santomobono-terme-6/" target="_blank" rel="noopener nofollow">Mercatino dell’Antiquariato</a></div>
-          <div class="dove"><a href="/2026/12/05-sabato/">sabato 5 dicembre 2026</a> · Piazza Nani Frosio, Selino Basso <span class="zona">Valli</span> <span class="verso">fonte ↗</span></div>
+          <div class="dove"><a href="/2026/12/05-sabato/">sabato 5 dicembre 2026</a> · Piazza Nani Frosio, Selino Basso <span class="zona" data-z="Valli">Valli</span> <span class="verso">fonte ↗</span></div>
         </div>
         <div class="prezzo nd">n.d.</div>
       </li><li data-cat="mercatino">
         <div class="ora">10:00</div>
         <div class="corpo">
           <div class="nome"><i>🛍️</i><a class="vai" href="https://www.eventi.bergamo.it/evento/%f0%9f%9b%8d%ef%b8%8f-mercatino-di-natale-lungolago-sarnico-27/" target="_blank" rel="noopener nofollow">Mercatino di Natale</a></div>
-          <div class="dove"><a href="/2026/12/04-venerdi/">venerdì 4 dicembre 2026</a> · <a href="/locale/lungolago-sarnico-sarnico/">Lungolago Sarnico, Sarnico</a> <span class="zona">Valli</span> <span class="verso">fonte ↗</span></div>
+          <div class="dove"><a href="/2026/12/04-venerdi/">venerdì 4 dicembre 2026</a> · <a href="/locale/lungolago-sarnico-sarnico/">Lungolago Sarnico, Sarnico</a> <span class="zona" data-z="Valli">Valli</span> <span class="verso">fonte ↗</span></div>
         </div>
         <div class="prezzo nd">n.d.</div>
       </li><li data-cat="mercatino">
         <div class="ora">09:30</div>
         <div class="corpo">
           <div class="nome"><i>🛍️</i><a class="vai" href="https://www.eventi.bergamo.it/evento/%f0%9f%9b%8d%ef%b8%8f-mercatino-villaggio-di-natale-piazzale-alpini-bergamo-citta-21/" target="_blank" rel="noopener nofollow">Mercatino Villaggio di Natale</a></div>
-          <div class="dove"><a href="/2026/12/04-venerdi/">venerdì 4 dicembre 2026</a> · <a href="/locale/viale-papa-giovanni-xxiii-bergamo/">Viale Papa Giovanni XXIII, Bergamo</a> <span class="zona">Centro</span> <span class="verso">fonte ↗</span></div>
+          <div class="dove"><a href="/2026/12/04-venerdi/">venerdì 4 dicembre 2026</a> · <a href="/locale/viale-papa-giovanni-xxiii-bergamo/">Viale Papa Giovanni XXIII, Bergamo</a> <span class="zona" data-z="Centro">Centro</span> <span class="verso">fonte ↗</span></div>
         </div>
         <div class="prezzo nd">n.d.</div>
       </li><li data-cat="mercatino">
         <div class="ora">10:00</div>
         <div class="corpo">
           <div class="nome"><i>🛍️</i><a class="vai" href="https://www.eventi.bergamo.it/evento/%f0%9f%9b%8d%ef%b8%8f-mercatino-di-natale-lungolago-sarnico-26/" target="_blank" rel="noopener nofollow">Mercatino di Natale</a></div>
-          <div class="dove"><a href="/2026/12/03-giovedi/">giovedì 3 dicembre 2026</a> · <a href="/locale/lungolago-sarnico-sarnico/">Lungolago Sarnico, Sarnico</a> <span class="zona">Valli</span> <span class="verso">fonte ↗</span></div>
+          <div class="dove"><a href="/2026/12/03-giovedi/">giovedì 3 dicembre 2026</a> · <a href="/locale/lungolago-sarnico-sarnico/">Lungolago Sarnico, Sarnico</a> <span class="zona" data-z="Valli">Valli</span> <span class="verso">fonte ↗</span></div>
         </div>
         <div class="prezzo nd">n.d.</div>
       </li><li data-cat="mercatino">
         <div class="ora">09:30</div>
         <div class="corpo">
           <div class="nome"><i>🛍️</i><a class="vai" href="https://www.eventi.bergamo.it/evento/%f0%9f%9b%8d%ef%b8%8f-mercatino-villaggio-di-natale-piazzale-alpini-bergamo-citta-20/" target="_blank" rel="noopener nofollow">Mercatino Villaggio di Natale</a></div>
-          <div class="dove"><a href="/2026/12/03-giovedi/">giovedì 3 dicembre 2026</a> · <a href="/locale/viale-papa-giovanni-xxiii-bergamo/">Viale Papa Giovanni XXIII, Bergamo</a> <span class="zona">Centro</span> <span class="verso">fonte ↗</span></div>
+          <div class="dove"><a href="/2026/12/03-giovedi/">giovedì 3 dicembre 2026</a> · <a href="/locale/viale-papa-giovanni-xxiii-bergamo/">Viale Papa Giovanni XXIII, Bergamo</a> <span class="zona" data-z="Centro">Centro</span> <span class="verso">fonte ↗</span></div>
         </div>
         <div class="prezzo nd">n.d.</div>
       </li><li data-cat="mercatino">
         <div class="ora">14:00</div>
         <div class="corpo">
           <div class="nome"><i>🛍️</i><a class="vai" href="https://www.instagram.com/p/DgKhOb7CJcl/" target="_blank" rel="noopener nofollow">Cibi e Cultura Del Territorio</a></div>
-          <div class="dove"><a href="/2026/11/29-domenica/">domenica 29 novembre 2026</a> · Sapori &amp; Cultura, Zogno <span class="zona">Valli</span> <span class="verso">fonte ↗</span></div>
+          <div class="dove"><a href="/2026/11/29-domenica/">domenica 29 novembre 2026</a> · Sapori &amp; Cultura, Zogno <span class="zona" data-z="Valli">Valli</span> <span class="verso">fonte ↗</span></div>
         </div>
         <div class="prezzo">gratis</div>
       </li><li data-cat="mercatino">
         <div class="ora">11:00</div>
         <div class="corpo">
           <div class="nome"><i>🛍️</i><a class="vai" href="https://www.instagram.com/p/DgKhOb7CJcl/" target="_blank" rel="noopener nofollow">Domenichissima</a></div>
-          <div class="dove"><a href="/2026/11/29-domenica/">domenica 29 novembre 2026</a> · Bombonera Social Pub, Bergamo <span class="zona">Centro</span> <span class="verso">fonte ↗</span></div>
+          <div class="dove"><a href="/2026/11/29-domenica/">domenica 29 novembre 2026</a> · Bombonera Social Pub, Bergamo <span class="zona" data-z="Centro">Centro</span> <span class="verso">fonte ↗</span></div>
         </div>
         <div class="prezzo">gratis</div>
       </li><li data-cat="mercatino">
         <div class="ora">10:00</div>
         <div class="corpo">
           <div class="nome"><i>🛍️</i><a class="vai" href="https://www.ecodibergamo.it/eventi/eppen/dettaglio/handmade/gorlago/mercatini-di-santandrea_307403/" target="_blank" rel="noopener nofollow">Fiera di Sant'Andrea</a></div>
-          <div class="dove"><a href="/2026/11/29-domenica/">domenica 29 novembre 2026</a> · Centro paese, Gorlago <span class="zona">Bassa</span> <span class="verso">fonte ↗</span></div>
+          <div class="dove"><a href="/2026/11/29-domenica/">domenica 29 novembre 2026</a> · Centro paese, Gorlago <span class="zona" data-z="Bassa">Bassa</span> <span class="verso">fonte ↗</span></div>
           <div class="kw"><span>bancarelle</span><span>km0</span></div>
         </div>
         <div class="prezzo nd">n.d.</div>
@@ -945,7 +957,7 @@
         <div class="ora">10:00</div>
         <div class="corpo">
           <div class="nome"><i>🛍️</i><a class="vai" href="https://www.ecodibergamo.it/eventi/eppen/dettaglio/incontri/sarnico/mercatini-di-natale-a-sarnico_306963/" target="_blank" rel="noopener nofollow">Mercatini di Natale</a></div>
-          <div class="dove"><a href="/2026/11/29-domenica/">domenica 29 novembre 2026</a> · Lungolago Garibaldi, Sarnico <span class="zona">Valli</span> <span class="verso">fonte ↗</span></div>
+          <div class="dove"><a href="/2026/11/29-domenica/">domenica 29 novembre 2026</a> · Lungolago Garibaldi, Sarnico <span class="zona" data-z="Valli">Valli</span> <span class="verso">fonte ↗</span></div>
           <div class="kw"><span>natale</span><span>lago</span></div>
         </div>
         <div class="prezzo nd">n.d.</div>
@@ -953,7 +965,7 @@
         <div class="ora">10:00</div>
         <div class="corpo">
           <div class="nome"><i>🛍️</i><a class="vai" href="https://www.eventi.bergamo.it/evento/%f0%9f%9b%8d%ef%b8%8f-mercatino-di-natale-centro-paese-selvino-18/" target="_blank" rel="noopener nofollow">Mercatino di Natale</a></div>
-          <div class="dove"><a href="/2026/11/29-domenica/">domenica 29 novembre 2026</a> · Centro paese, Selvino <span class="zona">Valli</span> <span class="verso">fonte ↗</span></div>
+          <div class="dove"><a href="/2026/11/29-domenica/">domenica 29 novembre 2026</a> · Centro paese, Selvino <span class="zona" data-z="Valli">Valli</span> <span class="verso">fonte ↗</span></div>
           <div class="kw"><span>natale</span></div>
         </div>
         <div class="prezzo nd">n.d.</div>
@@ -961,7 +973,7 @@
         <div class="ora">09:00</div>
         <div class="corpo">
           <div class="nome"><i>🛍️</i><a class="vai" href="https://www.eventi.bergamo.it/evento/%f0%9f%9b%8d%ef%b8%8f-mercatino-antiquariato-viale-papa-giovanni-san-pellegrino-terme-17/" target="_blank" rel="noopener nofollow">Mercatino dell'antiquariato</a></div>
-          <div class="dove"><a href="/2026/11/29-domenica/">domenica 29 novembre 2026</a> · Viale Papa Giovanni XXIII, San Pellegrino Terme <span class="zona">Valli</span> <span class="verso">fonte ↗</span></div>
+          <div class="dove"><a href="/2026/11/29-domenica/">domenica 29 novembre 2026</a> · Viale Papa Giovanni XXIII, San Pellegrino Terme <span class="zona" data-z="Valli">Valli</span> <span class="verso">fonte ↗</span></div>
           <div class="kw"><span>antiquariato</span></div>
         </div>
         <div class="prezzo nd">n.d.</div>
@@ -969,7 +981,7 @@
         <div class="ora">14:00</div>
         <div class="corpo">
           <div class="nome"><i>🛍️</i><a class="vai" href="https://www.instagram.com/p/Df9wejRM57R/" target="_blank" rel="noopener nofollow">Mercatino vintage di Baroneostu</a></div>
-          <div class="dove"><a href="/2026/11/28-sabato/">sabato 28 novembre 2026</a> · <a href="/locale/daste-bergamo/">Daste Bergamo, Bergamo</a> <span class="zona">Centro</span> <span class="verso">fonte ↗</span></div>
+          <div class="dove"><a href="/2026/11/28-sabato/">sabato 28 novembre 2026</a> · <a href="/locale/daste-bergamo/">Daste Bergamo, Bergamo</a> <span class="zona" data-z="Centro">Centro</span> <span class="verso">fonte ↗</span></div>
           <div class="kw"><span>vintage</span><span>second hand</span></div>
         </div>
         <div class="prezzo">gratis</div>
@@ -977,7 +989,7 @@
         <div class="ora">10:00</div>
         <div class="corpo">
           <div class="nome"><i>🛍️</i><a class="vai" href="https://www.eventi.bergamo.it/evento/%f0%9f%9b%8d%ef%b8%8f-mercatino-di-natale-centro-paese-selvino-17/" target="_blank" rel="noopener nofollow">Mercatino di Natale</a></div>
-          <div class="dove"><a href="/2026/11/28-sabato/">sabato 28 novembre 2026</a> · Centro paese, Selvino <span class="zona">Valli</span> <span class="verso">fonte ↗</span></div>
+          <div class="dove"><a href="/2026/11/28-sabato/">sabato 28 novembre 2026</a> · Centro paese, Selvino <span class="zona" data-z="Valli">Valli</span> <span class="verso">fonte ↗</span></div>
           <div class="kw"><span>natale</span></div>
         </div>
         <div class="prezzo nd">n.d.</div>
@@ -985,7 +997,7 @@
         <div class="ora">08:00</div>
         <div class="corpo">
           <div class="nome"><i>🛍️</i><a class="vai" href="https://www.eventi.bergamo.it/evento/%f0%9f%9b%8d%ef%b8%8f-mercatino-dellantiquariato-piazza-comune-albino-15/" target="_blank" rel="noopener nofollow">Mercatino dell'antiquariato</a></div>
-          <div class="dove"><a href="/2026/11/28-sabato/">sabato 28 novembre 2026</a> · Piazza Libertà, Albino <span class="zona">Valli</span> <span class="verso">fonte ↗</span></div>
+          <div class="dove"><a href="/2026/11/28-sabato/">sabato 28 novembre 2026</a> · Piazza Libertà, Albino <span class="zona" data-z="Valli">Valli</span> <span class="verso">fonte ↗</span></div>
           <div class="kw"><span>antiquariato</span></div>
         </div>
         <div class="prezzo nd">n.d.</div>
@@ -993,7 +1005,7 @@
         <div class="ora">09:30</div>
         <div class="corpo">
           <div class="nome"><i>🛍️</i><a class="vai" href="https://www.eventi.bergamo.it/evento/%f0%9f%9b%8d%ef%b8%8f-mercatino-villaggio-di-natale-piazzale-alpini-bergamo-citta-14/" target="_blank" rel="noopener nofollow">Mercatino Villaggio di Natale</a></div>
-          <div class="dove"><a href="/2026/11/27-venerdi/">venerdì 27 novembre 2026</a> · <a href="/locale/piazzale-degli-alpini-bergamo/">Piazzale degli Alpini, Bergamo</a> <span class="zona">Centro</span> <span class="verso">fonte ↗</span></div>
+          <div class="dove"><a href="/2026/11/27-venerdi/">venerdì 27 novembre 2026</a> · <a href="/locale/piazzale-degli-alpini-bergamo/">Piazzale degli Alpini, Bergamo</a> <span class="zona" data-z="Centro">Centro</span> <span class="verso">fonte ↗</span></div>
           <div class="kw"><span>natale</span><span>artigianato</span></div>
         </div>
         <div class="prezzo nd">n.d.</div>
@@ -1001,7 +1013,7 @@
         <div class="ora">10:00</div>
         <div class="corpo">
           <div class="nome"><i>🛍️</i><a class="vai" href="https://www.ecodibergamo.it/eventi/eppen/dettaglio/manifestazioni/bergamo/vintage-pitstop_307330/" target="_blank" rel="noopener nofollow">Vintage Pitstop</a></div>
-          <div class="dove"><a href="/2026/11/22-domenica/">domenica 22 novembre 2026</a> · <a href="/locale/choruslife-arena-bergamo/">ChorusLife, Bergamo</a> <span class="zona">Centro</span> <span class="verso">fonte ↗</span></div>
+          <div class="dove"><a href="/2026/11/22-domenica/">domenica 22 novembre 2026</a> · <a href="/locale/choruslife-arena-bergamo/">ChorusLife, Bergamo</a> <span class="zona" data-z="Centro">Centro</span> <span class="verso">fonte ↗</span></div>
           <div class="kw"><span>vintage</span></div>
         </div>
         <div class="prezzo nd">n.d.</div>
@@ -1009,7 +1021,7 @@
         <div class="ora">10:00</div>
         <div class="corpo">
           <div class="nome"><i>🛍️</i><a class="vai" href="https://www.eventi.bergamo.it/evento/%f0%9f%9b%8d%ef%b8%8f-mercatino-di-natale-piazza-dorga-castione-della-presolana-13/" target="_blank" rel="noopener nofollow">Mercatino di Natale a Castione della Presolana</a></div>
-          <div class="dove"><a href="/2026/11/22-domenica/">domenica 22 novembre 2026</a> · Piazza Dorga, Castione della Presolana <span class="zona">Valli</span> <span class="verso">fonte ↗</span></div>
+          <div class="dove"><a href="/2026/11/22-domenica/">domenica 22 novembre 2026</a> · Piazza Dorga, Castione della Presolana <span class="zona" data-z="Valli">Valli</span> <span class="verso">fonte ↗</span></div>
           <div class="kw"><span>natale</span></div>
         </div>
         <div class="prezzo nd">n.d.</div>
@@ -1017,7 +1029,7 @@
         <div class="ora">10:00</div>
         <div class="corpo">
           <div class="nome"><i>🛍️</i><a class="vai" href="https://www.eventi.bergamo.it/evento/%f0%9f%9b%8d%ef%b8%8f-mercatino-di-natale-centro-paese-clusone-2/" target="_blank" rel="noopener nofollow">Mercatino di Natale a Clusone</a></div>
-          <div class="dove"><a href="/2026/11/22-domenica/">domenica 22 novembre 2026</a> · Centro paese, Clusone <span class="zona">Valli</span> <span class="verso">fonte ↗</span></div>
+          <div class="dove"><a href="/2026/11/22-domenica/">domenica 22 novembre 2026</a> · Centro paese, Clusone <span class="zona" data-z="Valli">Valli</span> <span class="verso">fonte ↗</span></div>
           <div class="kw"><span>natale</span></div>
         </div>
         <div class="prezzo nd">n.d.</div>
@@ -1025,7 +1037,7 @@
         <div class="ora">09:30</div>
         <div class="corpo">
           <div class="nome"><i>🛍️</i><a class="vai" href="https://www.eventi.bergamo.it/evento/%f0%9f%9b%8d%ef%b8%8f-mercatino-villaggio-di-natale-piazzale-alpini-bergamo-citta-9/" target="_blank" rel="noopener nofollow">Mercatino Villaggio di Natale</a></div>
-          <div class="dove"><a href="/2026/11/22-domenica/">domenica 22 novembre 2026</a> · Piazzale Alpini, Bergamo <span class="zona">Centro</span> <span class="verso">fonte ↗</span></div>
+          <div class="dove"><a href="/2026/11/22-domenica/">domenica 22 novembre 2026</a> · Piazzale Alpini, Bergamo <span class="zona" data-z="Centro">Centro</span> <span class="verso">fonte ↗</span></div>
           <div class="kw"><span>natale</span><span>casette</span></div>
         </div>
         <div class="prezzo nd">n.d.</div>
@@ -1033,7 +1045,7 @@
         <div class="ora">10:00</div>
         <div class="corpo">
           <div class="nome"><i>🛍️</i><a class="vai" href="https://www.eventi.bergamo.it/evento/%f0%9f%9b%8d%ef%b8%8f-mercatino-di-natale-piazza-dorga-castione-della-presolana-12/" target="_blank" rel="noopener nofollow">Mercatino di Natale a Castione della Presolana</a></div>
-          <div class="dove"><a href="/2026/11/21-sabato/">sabato 21 novembre 2026</a> · Piazza Dorga, Castione della Presolana <span class="zona">Valli</span> <span class="verso">fonte ↗</span></div>
+          <div class="dove"><a href="/2026/11/21-sabato/">sabato 21 novembre 2026</a> · Piazza Dorga, Castione della Presolana <span class="zona" data-z="Valli">Valli</span> <span class="verso">fonte ↗</span></div>
           <div class="kw"><span>natale</span></div>
         </div>
         <div class="prezzo nd">n.d.</div>
@@ -1041,7 +1053,7 @@
         <div class="ora">10:00</div>
         <div class="corpo">
           <div class="nome"><i>🛍️</i><a class="vai" href="https://www.eventi.bergamo.it/evento/%f0%9f%9b%8d%ef%b8%8f-mercatino-di-natale-centro-paese-clusone/" target="_blank" rel="noopener nofollow">Mercatino di Natale a Clusone</a></div>
-          <div class="dove"><a href="/2026/11/21-sabato/">sabato 21 novembre 2026</a> · Centro paese, Clusone <span class="zona">Valli</span> <span class="verso">fonte ↗</span></div>
+          <div class="dove"><a href="/2026/11/21-sabato/">sabato 21 novembre 2026</a> · Centro paese, Clusone <span class="zona" data-z="Valli">Valli</span> <span class="verso">fonte ↗</span></div>
           <div class="kw"><span>natale</span></div>
         </div>
         <div class="prezzo nd">n.d.</div>
@@ -1049,7 +1061,7 @@
         <div class="ora">09:30</div>
         <div class="corpo">
           <div class="nome"><i>🛍️</i><a class="vai" href="https://www.eventi.bergamo.it/evento/%f0%9f%9b%8d%ef%b8%8f-mercatino-villaggio-di-natale-piazzale-alpini-bergamo-citta-8/" target="_blank" rel="noopener nofollow">Mercatino Villaggio di Natale</a></div>
-          <div class="dove"><a href="/2026/11/21-sabato/">sabato 21 novembre 2026</a> · Piazzale Alpini, Bergamo <span class="zona">Centro</span> <span class="verso">fonte ↗</span></div>
+          <div class="dove"><a href="/2026/11/21-sabato/">sabato 21 novembre 2026</a> · Piazzale Alpini, Bergamo <span class="zona" data-z="Centro">Centro</span> <span class="verso">fonte ↗</span></div>
           <div class="kw"><span>natale</span><span>casette</span></div>
         </div>
         <div class="prezzo nd">n.d.</div>
@@ -1057,7 +1069,7 @@
         <div class="ora">—</div>
         <div class="corpo">
           <div class="nome"><i>🛍️</i><a class="vai" href="https://www.bergamonews.it/evento/christmas-village-in-piazza-matteotti-4/" target="_blank" rel="noopener nofollow">“Christmas Village” in Piazza Matteotti</a></div>
-          <div class="dove"><a href="/2026/11/20-venerdi/">venerdì 20 novembre 2026</a> · Piazza Matteotti, Bergamo <span class="zona">Centro</span> <span class="verso">fonte ↗</span></div>
+          <div class="dove"><a href="/2026/11/20-venerdi/">venerdì 20 novembre 2026</a> · Piazza Matteotti, Bergamo <span class="zona" data-z="Centro">Centro</span> <span class="verso">fonte ↗</span></div>
           <div class="kw"><span>natale</span><span>casette</span></div>
         </div>
         <div class="prezzo nd">n.d.</div>
@@ -1065,7 +1077,7 @@
         <div class="ora">09:30</div>
         <div class="corpo">
           <div class="nome"><i>🛍️</i><a class="vai" href="https://www.eventi.bergamo.it/evento/%f0%9f%9b%8d%ef%b8%8f-mercatino-villaggio-di-natale-piazzale-alpini-bergamo-citta-7/" target="_blank" rel="noopener nofollow">Mercatino Villaggio di Natale</a></div>
-          <div class="dove"><a href="/2026/11/20-venerdi/">venerdì 20 novembre 2026</a> · Piazzale Alpini, Bergamo <span class="zona">Centro</span> <span class="verso">fonte ↗</span></div>
+          <div class="dove"><a href="/2026/11/20-venerdi/">venerdì 20 novembre 2026</a> · Piazzale Alpini, Bergamo <span class="zona" data-z="Centro">Centro</span> <span class="verso">fonte ↗</span></div>
           <div class="kw"><span>natale</span><span>casette</span></div>
         </div>
         <div class="prezzo nd">n.d.</div>
@@ -1073,7 +1085,7 @@
         <div class="ora">—</div>
         <div class="corpo">
           <div class="nome"><i>🛍️</i><a class="vai" href="https://www.ecodibergamo.it/eventi/eppen/dettaglio/manifestazioni/bergamo/villaggio-di-natale_307600/" target="_blank" rel="noopener nofollow">Villaggio di Natale</a></div>
-          <div class="dove"><a href="/2026/11/16-lunedi/">lunedì 16 novembre 2026</a> · <a href="/locale/piazzale-degli-alpini-bergamo/">Piazzale degli Alpini, Bergamo</a> <span class="zona">Centro</span> <span class="verso">fonte ↗</span></div>
+          <div class="dove"><a href="/2026/11/16-lunedi/">lunedì 16 novembre 2026</a> · <a href="/locale/piazzale-degli-alpini-bergamo/">Piazzale degli Alpini, Bergamo</a> <span class="zona" data-z="Centro">Centro</span> <span class="verso">fonte ↗</span></div>
           <div class="kw"><span>casette di legno</span><span>artigianato</span></div>
         </div>
         <div class="prezzo nd">n.d.</div>
@@ -1081,7 +1093,7 @@
         <div class="ora">—</div>
         <div class="corpo">
           <div class="nome"><i>🛍️</i><a class="vai" href="https://www.bergamonews.it/evento/villaggio-di-natale-al-piazzale-degli-alpini-3/" target="_blank" rel="noopener nofollow">Villaggio di Natale agli Alpini</a></div>
-          <div class="dove"><a href="/2026/11/15-domenica/">domenica 15 novembre 2026</a> · <a href="/locale/piazzale-degli-alpini-bergamo/">Piazzale degli Alpini, Bergamo</a> <span class="zona">Centro</span> <span class="verso">fonte ↗</span></div>
+          <div class="dove"><a href="/2026/11/15-domenica/">domenica 15 novembre 2026</a> · <a href="/locale/piazzale-degli-alpini-bergamo/">Piazzale degli Alpini, Bergamo</a> <span class="zona" data-z="Centro">Centro</span> <span class="verso">fonte ↗</span></div>
           <div class="kw"><span>mercatini di natale</span><span>food</span></div>
         </div>
         <div class="prezzo nd">n.d.</div>
@@ -1089,7 +1101,7 @@
         <div class="ora">08:30</div>
         <div class="corpo">
           <div class="nome"><i>🛍️</i><a class="vai" href="https://www.eventi.bergamo.it/evento/%f0%9f%9b%8d%ef%b8%8f-mercatino-antico-in-via-centro-storico-treviglio-20/" target="_blank" rel="noopener nofollow">Mercatino Antico in Via</a></div>
-          <div class="dove"><a href="/2026/11/15-domenica/">domenica 15 novembre 2026</a> · Centro storico, Treviglio <span class="zona">Bassa</span> <span class="verso">fonte ↗</span></div>
+          <div class="dove"><a href="/2026/11/15-domenica/">domenica 15 novembre 2026</a> · Centro storico, Treviglio <span class="zona" data-z="Bassa">Bassa</span> <span class="verso">fonte ↗</span></div>
           <div class="kw"><span>antiquariato</span></div>
         </div>
         <div class="prezzo nd">n.d.</div>
@@ -1097,7 +1109,7 @@
         <div class="ora">—</div>
         <div class="corpo">
           <div class="nome"><i>🛍️</i><a class="vai" href="https://www.bergamonews.it/evento/villaggio-di-natale-al-piazzale-degli-alpini-3/" target="_blank" rel="noopener nofollow">Villaggio di Natale agli Alpini</a></div>
-          <div class="dove"><a href="/2026/11/14-sabato/">sabato 14 novembre 2026</a> · <a href="/locale/piazzale-degli-alpini-bergamo/">Piazzale degli Alpini, Bergamo</a> <span class="zona">Centro</span> <span class="verso">fonte ↗</span></div>
+          <div class="dove"><a href="/2026/11/14-sabato/">sabato 14 novembre 2026</a> · <a href="/locale/piazzale-degli-alpini-bergamo/">Piazzale degli Alpini, Bergamo</a> <span class="zona" data-z="Centro">Centro</span> <span class="verso">fonte ↗</span></div>
           <div class="kw"><span>mercatini di natale</span><span>food</span></div>
         </div>
         <div class="prezzo nd">n.d.</div>
@@ -1105,7 +1117,7 @@
         <div class="ora">09:00</div>
         <div class="corpo">
           <div class="nome"><i>🛍️</i><a class="vai" href="https://www.eventi.bergamo.it/evento/%f0%9f%9b%8d%ef%b8%8f-mercatino-dellantiquariato-piazzale-bersagliere-torre-boldone-2/" target="_blank" rel="noopener nofollow">Mercatino dell'antiquariato</a></div>
-          <div class="dove"><a href="/2026/11/14-sabato/">sabato 14 novembre 2026</a> · Piazzale Bersagliere, Torre Boldone <span class="zona">Centro</span> <span class="verso">fonte ↗</span></div>
+          <div class="dove"><a href="/2026/11/14-sabato/">sabato 14 novembre 2026</a> · Piazzale Bersagliere, Torre Boldone <span class="zona" data-z="Centro">Centro</span> <span class="verso">fonte ↗</span></div>
           <div class="kw"><span>antiquariato</span></div>
         </div>
         <div class="prezzo nd">n.d.</div>
@@ -1113,7 +1125,7 @@
         <div class="ora">08:00</div>
         <div class="corpo">
           <div class="nome"><i>🛍️</i><a class="vai" href="https://www.eventi.bergamo.it/evento/%f0%9f%8e%88-fiera-di-san-martino-centro-paese-alzano-lombardo-4/" target="_blank" rel="noopener nofollow">Fiera di San Martino</a></div>
-          <div class="dove"><a href="/2026/11/11-mercoledi/">mercoledì 11 novembre 2026</a> · Centro paese, Alzano Lombardo <span class="zona">Valli</span> <span class="verso">fonte ↗</span></div>
+          <div class="dove"><a href="/2026/11/11-mercoledi/">mercoledì 11 novembre 2026</a> · Centro paese, Alzano Lombardo <span class="zona" data-z="Valli">Valli</span> <span class="verso">fonte ↗</span></div>
           <div class="kw"><span>banchi tradizionali</span><span>fiera</span></div>
         </div>
         <div class="prezzo nd">n.d.</div>
@@ -1121,7 +1133,7 @@
         <div class="ora">08:00</div>
         <div class="corpo">
           <div class="nome"><i>🛍️</i><a class="vai" href="https://www.eventi.bergamo.it/evento/%f0%9f%8e%88-fiera-di-san-martino-centro-paese-alzano-lombardo-3/" target="_blank" rel="noopener nofollow">Fiera di San Martino</a></div>
-          <div class="dove"><a href="/2026/11/08-domenica/">domenica 8 novembre 2026</a> · Centro paese, Alzano Lombardo <span class="zona">Valli</span> <span class="verso">fonte ↗</span></div>
+          <div class="dove"><a href="/2026/11/08-domenica/">domenica 8 novembre 2026</a> · Centro paese, Alzano Lombardo <span class="zona" data-z="Valli">Valli</span> <span class="verso">fonte ↗</span></div>
           <div class="kw"><span>banchi</span></div>
         </div>
         <div class="prezzo nd">n.d.</div>
@@ -1129,7 +1141,7 @@
         <div class="ora">09:00</div>
         <div class="corpo">
           <div class="nome"><i>🛍️</i><a class="vai" href="https://www.eventi.bergamo.it/evento/%f0%9f%8e%88-fiera-del-disco-vinile-ipercoop-treviglio/" target="_blank" rel="noopener nofollow">Fiera del Disco Vinile</a></div>
-          <div class="dove"><a href="/2026/11/07-sabato/">sabato 7 novembre 2026</a> · Ipercoop, Treviglio <span class="zona">Bassa</span> <span class="verso">fonte ↗</span></div>
+          <div class="dove"><a href="/2026/11/07-sabato/">sabato 7 novembre 2026</a> · Ipercoop, Treviglio <span class="zona" data-z="Bassa">Bassa</span> <span class="verso">fonte ↗</span></div>
           <div class="kw"><span>vinili</span></div>
         </div>
         <div class="prezzo nd">n.d.</div>
@@ -1137,7 +1149,7 @@
         <div class="ora">08:00</div>
         <div class="corpo">
           <div class="nome"><i>🛍️</i><a class="vai" href="https://www.eventi.bergamo.it/evento/%f0%9f%9b%8d%ef%b8%8f-mercatino-dellantiquariato-piazzale-frosio-santomobono-terme-5/" target="_blank" rel="noopener nofollow">Mercatino dell'Antiquariato</a></div>
-          <div class="dove"><a href="/2026/11/07-sabato/">sabato 7 novembre 2026</a> · Piazzale Frosio, Sant'Omobono Terme <span class="zona">Valli</span> <span class="verso">fonte ↗</span></div>
+          <div class="dove"><a href="/2026/11/07-sabato/">sabato 7 novembre 2026</a> · Piazzale Frosio, Sant'Omobono Terme <span class="zona" data-z="Valli">Valli</span> <span class="verso">fonte ↗</span></div>
           <div class="kw"><span>antiquariato</span></div>
         </div>
         <div class="prezzo nd">n.d.</div>
@@ -1145,7 +1157,7 @@
         <div class="ora">09:00</div>
         <div class="corpo">
           <div class="nome"><i>🛍️</i><a class="vai" href="https://www.ecodibergamo.it/eventi/eppen/dettaglio/food/gandino/mercato-agricolo-di-gandino_303652/" target="_blank" rel="noopener nofollow">Mercato Agricolo di Gandino</a></div>
-          <div class="dove"><a href="/2026/11/03-martedi/">martedì 3 novembre 2026</a> · Piazza Vittorio Veneto, Gandino <span class="zona">Valli</span> <span class="verso">fonte ↗</span></div>
+          <div class="dove"><a href="/2026/11/03-martedi/">martedì 3 novembre 2026</a> · Piazza Vittorio Veneto, Gandino <span class="zona" data-z="Valli">Valli</span> <span class="verso">fonte ↗</span></div>
           <div class="kw"><span>prodotti locali</span></div>
         </div>
         <div class="prezzo nd">n.d.</div>
@@ -1153,14 +1165,14 @@
         <div class="ora">08:00</div>
         <div class="corpo">
           <div class="nome"><i>🛍️</i><a class="vai" href="https://www.eventi.bergamo.it/evento/%f0%9f%9b%8d%ef%b8%8f-mercatino-dellantiquariato-portici-medievali-martinengo-13/" target="_blank" rel="noopener nofollow">Mercatino dell'antiquariato</a></div>
-          <div class="dove"><a href="/2026/11/01-domenica/">domenica 1 novembre 2026</a> · Portici medievali, Martinengo <span class="zona">Bassa</span> <span class="verso">fonte ↗</span></div>
+          <div class="dove"><a href="/2026/11/01-domenica/">domenica 1 novembre 2026</a> · Portici medievali, Martinengo <span class="zona" data-z="Bassa">Bassa</span> <span class="verso">fonte ↗</span></div>
         </div>
         <div class="prezzo">gratis</div>
       </li><li data-cat="mercatino">
         <div class="ora">09:00</div>
         <div class="corpo">
           <div class="nome"><i>🛍️</i><a class="vai" href="https://www.ecodibergamo.it/eventi/eppen/dettaglio/manifestazioni/san-pellegrino-terme/mercatino-dellantiquariato-e-dellingegno-italiano_294932/" target="_blank" rel="noopener nofollow">Mercatino dell'antiquariato</a></div>
-          <div class="dove"><a href="/2026/10/25-domenica/">domenica 25 ottobre 2026</a> · Viale Papa Giovanni XXIII, San Pellegrino Terme <span class="zona">Valli</span> <span class="verso">fonte ↗</span></div>
+          <div class="dove"><a href="/2026/10/25-domenica/">domenica 25 ottobre 2026</a> · Viale Papa Giovanni XXIII, San Pellegrino Terme <span class="zona" data-z="Valli">Valli</span> <span class="verso">fonte ↗</span></div>
           <div class="kw"><span>antiquariato</span></div>
         </div>
         <div class="prezzo nd">n.d.</div>
@@ -1168,7 +1180,7 @@
         <div class="ora">09:00</div>
         <div class="corpo">
           <div class="nome"><i>🛍️</i><a class="vai" href="https://www.ecodibergamo.it/eventi/eppen/dettaglio/manifestazioni/seriate/festa-dautunno_306757/" target="_blank" rel="noopener nofollow">Festa d'Autunno</a></div>
-          <div class="dove"><a href="/2026/10/25-domenica/">domenica 25 ottobre 2026</a> · Centro, Seriate <span class="zona">Centro</span> <span class="verso">fonte ↗</span></div>
+          <div class="dove"><a href="/2026/10/25-domenica/">domenica 25 ottobre 2026</a> · Centro, Seriate <span class="zona" data-z="Centro">Centro</span> <span class="verso">fonte ↗</span></div>
           <div class="kw"><span>bancarelle</span><span>famiglie</span></div>
         </div>
         <div class="prezzo nd">n.d.</div>
@@ -1176,11 +1188,12 @@
     <footer class="piede">
     <div class="occhiello"><span>Scrivici</span></div>
     <div class="contatti"><a href="https://instagram.com/eventibergamo" rel="noopener">@eventibergamo</a></div>
-    <div class="trame"><a href="/oggi/">Oggi</a><a href="/weekend/">Weekend</a><a href="/santa-lucia-bergamo/">Santa Lucia</a><a href="/mercatini-di-natale-bergamo/">Mercatini di Natale</a><a href="/capodanno-bergamo/">Capodanno</a><a href="/2026/12/">Dicembre 2026</a><a href="/cinema/">Cinema</a><a href="/discoteche/">Discoteche</a><a href="/zona/centro/">Centro</a><a href="/zona/valli/">Valli</a><a href="/zona/bassa/">Bassa</a><a href="/zona/isola/">Isola</a><a href="/categoria/dj/">Dj set / party</a><a href="/categoria/live/">Concerti e live</a><a href="/categoria/incontro/">Incontri e libri</a><a href="/categoria/sagra/">Sagre e feste</a><a href="/categoria/altro/">Altro</a><a href="/categoria/teatro/">Teatro e spettacoli</a><a href="/categoria/mercatino/">Mercatini</a><a href="/categoria/cinema/">Cinema e proiezioni</a><a href="/categoria/visita/">Visite guidate</a><a href="/categoria/famiglia/">Con i bambini</a><a href="/categoria/aperitivo/">Aperitivi e serate</a><a href="/categoria/cena/">Cene e degustazioni</a><a href="/categoria/danza/">Danza</a><a href="/categoria/laboratorio/">Laboratori</a><a href="/categoria/sport/">Sport e outdoor</a><a href="/categoria/mostra/">Mostre e arte</a><a href="/categoria/torneo/">Giochi e tornei</a><a href="/archivio/">Archivio</a></div>
     <p class="minuto">
       Dove c'è scritto <strong>n.d.</strong> il prezzo non è pubblicato dalle fonti: chiedi all'ingresso.
-      Gli orari possono cambiare — verifica sempre sul canale dell'organizzatore.<br>
-      <a href="/">Home</a> · <a href="/archivio/">Archivio</a> · <a href="/privacy/">Privacy e cookie</a> · Bergamo, città e provincia.</p>
+      Gli orari possono cambiare — verifica sempre sul canale dell'organizzatore.</p>
+    <p class="minuto"><a href="/">Home</a> · <a href="/cinema/">Cinema</a> · <a href="/archivio/">Archivio</a> · <a href="/privacy/">Privacy e cookie</a></p>
+    <p class="minuto piede-link"><a href="/stasera/">Stasera</a> · <a href="/gratis/">Gratis</a> · <a href="/concerti/">Concerti</a> · <a href="/bambini/">Con i bambini</a> · <a href="/aperitivi/">Aperitivi</a> · <a href="/serate-fisse/">Serate fisse</a> · <a href="/locandine/">Locandine</a> · <a href="/artisti/">Dj e artisti</a> · <a href="/calendari/">Calendari</a> · <a href="/numeri/">Bergamo in numeri</a> · <a href="/per-i-locali/">Per i locali</a></p>
+    <p class="minuto aspetto">Aspetto: <button type="button" class="link" data-aspetto="g" aria-pressed="false">Testo più grande</button> · <button type="button" class="link" data-aspetto="c" aria-pressed="false">Alto contrasto</button></p>
   </footer>
   </main>
 <script type="application/ld+json">{"@context":"https://schema.org","@type":"ItemList","name":"Mercatini a Bergamo","itemListElement":[{"@type":"ListItem","position":1,"item":{"@type":"Event","name":"Mercatino Villaggio di Natale","startDate":"2026-12-10T09:30:00+01:00","eventStatus":"https://schema.org/EventScheduled","eventAttendanceMode":"https://schema.org/OfflineEventAttendanceMode","location":{"@type":"Place","name":"Viale Papa Giovanni XXIII","address":{"@type":"PostalAddress","addressRegion":"BG","addressCountry":"IT","addressLocality":"Bergamo"}},"url":"https://eventibergamo.it/evento/2026-12-10-mercatino-villaggio-di-natale/"}},{"@type":"ListItem","position":2,"item":{"@type":"Event","name":"Mercatino di Natale","startDate":"2026-12-10T10:00:00+01:00","eventStatus":"https://schema.org/EventScheduled","eventAttendanceMode":"https://schema.org/OfflineEventAttendanceMode","location":{"@type":"Place","name":"Lungolago Sarnico","address":{"@type":"PostalAddress","addressRegion":"BG","addressCountry":"IT","addressLocality":"Sarnico"}},"url":"https://eventibergamo.it/evento/2026-12-10-mercatino-di-natale/"}},{"@type":"ListItem","position":3,"item":{"@type":"Event","name":"Mercatino Villaggio di Natale","startDate":"2026-12-11T09:30:00+01:00","eventStatus":"https://schema.org/EventScheduled","eventAttendanceMode":"https://schema.org/OfflineEventAttendanceMode","location":{"@type":"Place","name":"Viale Papa Giovanni XXIII","address":{"@type":"PostalAddress","addressRegion":"BG","addressCountry":"IT","addressLocality":"Bergamo"}},"url":"https://eventibergamo.it/evento/2026-12-11-mercatino-villaggio-di-natale/"}},{"@type":"ListItem","position":4,"item":{"@type":"Event","name":"Mercatino di Natale","startDate":"2026-12-11T10:00:00+01:00","eventStatus":"https://schema.org/EventScheduled","eventAttendanceMode":"https://schema.org/OfflineEventAttendanceMode","location":{"@type":"Place","name":"Lungolago Sarnico","address":{"@type":"PostalAddress","addressRegion":"BG","addressCountry":"IT","addressLocality":"Sarnico"}},"url":"https://eventibergamo.it/evento/2026-12-11-mercatino-di-natale/"}},{"@type":"ListItem","position":5,"item":{"@type":"Event","name":"Mercatino dell’Antiquariato","startDate":"2026-12-12T08:00:00+01:00","eventStatus":"https://schema.org/EventScheduled","eventAttendanceMode":"https://schema.org/OfflineEventAttendanceMode","location":{"@type":"Place","name":"Piazza Della Libertà","address":{"@type":"PostalAddress","addressRegion":"BG","addressCountry":"IT","addressLocality":"Ponte San Pietro"}},"url":"https://eventibergamo.it/evento/2026-12-12-mercatino-dellantiquariato/"}},{"@type":"ListItem","position":6,"item":{"@type":"Event","name":"Mercato agricolo e non solo 12 dicembre 2026","startDate":"2026-12-12T08:30:00+01:00","eventStatus":"https://schema.org/EventScheduled","eventAttendanceMode":"https://schema.org/OfflineEventAttendanceMode","location":{"@type":"Place","name":"Municipio","address":{"@type":"PostalAddress","addressRegion":"BG","addressCountry":"IT","addressLocality":"Albino"}},"url":"https://eventibergamo.it/evento/2026-12-12-mercato-agricolo-e-non-solo-12-dicembre-2026/","offers":{"@type":"Offer","priceCurrency":"EUR","availability":"https://schema.org/InStock","url":"https://www.comune.albino.bg.it/it/eventi/mercato-agricolo-e-non-solo-12-dicembre-2026","price":"0"}}},{"@type":"ListItem","position":7,"item":{"@type":"Event","name":"Mercatino dell’Antiquariato","startDate":"2026-12-12T09:00:00+01:00","eventStatus":"https://schema.org/EventScheduled","eventAttendanceMode":"https://schema.org/OfflineEventAttendanceMode","location":{"@type":"Place","name":"Piazza del Bersagliere","address":{"@type":"PostalAddress","addressRegion":"BG","addressCountry":"IT","addressLocality":"Torre Boldone"}},"url":"https://eventibergamo.it/evento/2026-12-12-mercatino-dellantiquariato-torre-boldone/"}},{"@type":"ListItem","position":8,"item":{"@type":"Event","name":"Mercatino Villaggio di Natale","startDate":"2026-12-12T09:30:00+01:00","eventStatus":"https://schema.org/EventScheduled","eventAttendanceMode":"https://schema.org/OfflineEventAttendanceMode","location":{"@type":"Place","name":"Viale Papa Giovanni XXIII","address":{"@type":"PostalAddress","addressRegion":"BG","addressCountry":"IT","addressLocality":"Bergamo"}},"url":"https://eventibergamo.it/evento/2026-12-12-mercatino-villaggio-di-natale/"}},{"@type":"ListItem","position":9,"item":{"@type":"Event","name":"Mercatino di Natale","startDate":"2026-12-12T10:00:00+01:00","eventStatus":"https://schema.org/EventScheduled","eventAttendanceMode":"https://schema.org/OfflineEventAttendanceMode","location":{"@type":"Place","name":"Via Gaetano Donizetti","address":{"@type":"PostalAddress","addressRegion":"BG","addressCountry":"IT","addressLocality":"Castione della Presolana"}},"url":"https://eventibergamo.it/evento/2026-12-12-mercatino-di-natale/"}},{"@type":"ListItem","position":10,"item":{"@type":"Event","name":"Mercatino di Natale","startDate":"2026-12-12T10:00:00+01:00","eventStatus":"https://schema.org/EventScheduled","eventAttendanceMode":"https://schema.org/OfflineEventAttendanceMode","location":{"@type":"Place","name":"Comune di Selvino","address":{"@type":"PostalAddress","addressRegion":"BG","addressCountry":"IT","addressLocality":"Selvino"}},"url":"https://eventibergamo.it/evento/2026-12-12-mercatino-di-natale-selvino/"}},{"@type":"ListItem","position":11,"item":{"@type":"Event","name":"Mercatino di Natale","startDate":"2026-12-12T10:00:00+01:00","eventStatus":"https://schema.org/EventScheduled","eventAttendanceMode":"https://schema.org/OfflineEventAttendanceMode","location":{"@type":"Place","name":"Lungolago Sarnico","address":{"@type":"PostalAddress","addressRegion":"BG","addressCountry":"IT","addressLocality":"Sarnico"}},"url":"https://eventibergamo.it/evento/2026-12-12-mercatino-di-natale-sarnico/"}},{"@type":"ListItem","position":12,"item":{"@type":"Event","name":"Mercatino di Natale","startDate":"2026-12-12T10:00:00+01:00","eventStatus":"https://schema.org/EventScheduled","eventAttendanceMode":"https://schema.org/OfflineEventAttendanceMode","location":{"@type":"Place","name":"Piazza dell’Orologio","address":{"@type":"PostalAddress","addressRegion":"BG","addressCountry":"IT","addressLocality":"Clusone"}},"url":"https://eventibergamo.it/evento/2026-12-12-mercatino-di-natale-clusone/"}},{"@type":"ListItem","position":13,"item":{"@type":"Event","name":"Mercatino di Natale","startDate":"2026-12-12T14:00:00+01:00","eventStatus":"https://schema.org/EventScheduled","eventAttendanceMode":"https://schema.org/OfflineEventAttendanceMode","location":{"@type":"Place","name":"Castello Colleoni di Solza","address":{"@type":"PostalAddress","addressRegion":"BG","addressCountry":"IT","addressLocality":"Solza"}},"url":"https://eventibergamo.it/evento/2026-12-12-mercatino-di-natale-solza/"}},{"@type":"ListItem","position":14,"item":{"@type":"Event","name":"Mercatino di Natale","startDate":"2026-12-12T14:30:00+01:00","eventStatus":"https://schema.org/EventScheduled","eventAttendanceMode":"https://schema.org/OfflineEventAttendanceMode","location":{"@type":"Place","name":"Piazza Genieri d’ Italia","address":{"@type":"PostalAddress","addressRegion":"BG","addressCountry":"IT","addressLocality":"Zogno"}},"url":"https://eventibergamo.it/evento/2026-12-12-mercatino-di-natale-zogno/"}},{"@type":"ListItem","position":15,"item":{"@type":"Event","name":"Factory Market","startDate":"2026-12-12","eventStatus":"https://schema.org/EventScheduled","eventAttendanceMode":"https://schema.org/OfflineEventAttendanceMode","location":{"@type":"Place","name":"Spazio Fase","address":{"@type":"PostalAddress","addressRegion":"BG","addressCountry":"IT","addressLocality":"Alzano Lombardo"}},"url":"https://eventibergamo.it/evento/2026-12-12-factory-market/","keywords":"artigianato, handmade, natale"}},{"@type":"ListItem","position":16,"item":{"@type":"Event","name":"Mercatino Hobbisti e Riciclo","startDate":"2026-12-13T08:00:00+01:00","eventStatus":"https://schema.org/EventScheduled","eventAttendanceMode":"https://schema.org/OfflineEventAttendanceMode","location":{"@type":"Place","name":"Mercato Gazzaniga","address":{"@type":"PostalAddress","addressRegion":"BG","addressCountry":"IT","addressLocality":"Gazzaniga"}},"url":"https://eventibergamo.it/evento/2026-12-13-mercatino-hobbisti-e-riciclo/"}},{"@type":"ListItem","position":17,"item":{"@type":"Event","name":"Mercatino di Natale","startDate":"2026-12-13T08:00:00+01:00","eventStatus":"https://schema.org/EventScheduled","eventAttendanceMode":"https://schema.org/OfflineEventAttendanceMode","location":{"@type":"Place","name":"Comune Di Montello","address":{"@type":"PostalAddress","addressRegion":"BG","addressCountry":"IT","addressLocality":"Montello"}},"url":"https://eventibergamo.it/evento/2026-12-13-mercatino-di-natale/"}},{"@type":"ListItem","position":18,"item":{"@type":"Event","name":"Mercatino di Natale","startDate":"2026-12-13T09:00:00+01:00","eventStatus":"https://schema.org/EventScheduled","eventAttendanceMode":"https://schema.org/OfflineEventAttendanceMode","location":{"@type":"Place","name":"Comune di Scanzorosciate","address":{"@type":"PostalAddress","addressRegion":"BG","addressCountry":"IT","addressLocality":"Scanzorosciate"}},"url":"https://eventibergamo.it/evento/2026-12-13-mercatino-di-natale-scanzorosciate/"}},{"@type":"ListItem","position":19,"item":{"@type":"Event","name":"Mercatino di Natale","startDate":"2026-12-13T09:00:00+01:00","eventStatus":"https://schema.org/EventScheduled","eventAttendanceMode":"https://schema.org/OfflineEventAttendanceMode","location":{"@type":"Place","name":"Piazza Don Todeschini","address":{"@type":"PostalAddress","addressRegion":"BG","addressCountry":"IT","addressLocality":"Brembate"}},"url":"https://eventibergamo.it/evento/2026-12-13-mercatino-di-natale-brembate/"}},{"@type":"ListItem","position":20,"item":{"@type":"Event","name":"Mercatino di Natale","startDate":"2026-12-13T09:00:00+01:00","eventStatus":"https://schema.org/EventScheduled","eventAttendanceMode":"https://schema.org/OfflineEventAttendanceMode","location":{"@type":"Place","name":"Corso Vittorio Veneto","address":{"@type":"PostalAddress","addressRegion":"BG","addressCountry":"IT","addressLocality":"Osio Sotto"}},"url":"https://eventibergamo.it/evento/2026-12-13-mercatino-di-natale-osio-sotto/"}},{"@type":"ListItem","position":21,"item":{"@type":"Event","name":"Mercatino di Natale","startDate":"2026-12-13T09:00:00+01:00","eventStatus":"https://schema.org/EventScheduled","eventAttendanceMode":"https://schema.org/OfflineEventAttendanceMode","location":{"@type":"Place","name":"Piazza San Giovanni","address":{"@type":"PostalAddress","addressRegion":"BG","addressCountry":"IT","addressLocality":"Madone"}},"url":"https://eventibergamo.it/evento/2026-12-13-mercatino-di-natale-madone/"}},{"@type":"ListItem","position":22,"item":{"@type":"Event","name":"Mercatini di Natale","startDate":"2026-12-13T09:30:00+01:00","eventStatus":"https://schema.org/EventScheduled","eventAttendanceMode":"https://schema.org/OfflineEventAttendanceMode","location":{"@type":"Place","name":"Via Campolungo","address":{"@type":"PostalAddress","addressRegion":"BG","addressCountry":"IT","addressLocality":"Carobbio degli Angeli"}},"url":"https://eventibergamo.it/evento/2026-12-13-mercatini-di-natale/"}},{"@type":"ListItem","position":23,"item":{"@type":"Event","name":"Mercatino Villaggio di Natale","startDate":"2026-12-13T09:30:00+01:00","eventStatus":"https://schema.org/EventScheduled","eventAttendanceMode":"https://schema.org/OfflineEventAttendanceMode","location":{"@type":"Place","name":"Viale Papa Giovanni XXIII","address":{"@type":"PostalAddress","addressRegion":"BG","addressCountry":"IT","addressLocality":"Bergamo"}},"url":"https://eventibergamo.it/evento/2026-12-13-mercatino-villaggio-di-natale/"}},{"@type":"ListItem","position":24,"item":{"@type":"Event","name":"Mercatino di Natale","startDate":"2026-12-13T09:30:00+01:00","eventStatus":"https://schema.org/EventScheduled","eventAttendanceMode":"https://schema.org/OfflineEventAttendanceMode","location":{"@type":"Place","name":"Via Cambianica","address":{"@type":"PostalAddress","addressRegion":"BG","addressCountry":"IT","addressLocality":"Tavernola Bergamasca"}},"url":"https://eventibergamo.it/evento/2026-12-13-mercatino-di-natale-tavernola-bergamasca/"}},{"@type":"ListItem","position":25,"item":{"@type":"Event","name":"Mercato «Campagna Amica»","startDate":"2026-12-13T09:30:00+01:00","eventStatus":"https://schema.org/EventScheduled","eventAttendanceMode":"https://schema.org/OfflineEventAttendanceMode","location":{"@type":"Place","name":"Piazza Tredici Martiri","address":{"@type":"PostalAddress","addressRegion":"BG","addressCountry":"IT","addressLocality":"Lovere"}},"url":"https://eventibergamo.it/evento/2026-12-13-mercato-campagna-amica/"}},{"@type":"ListItem","position":26,"item":{"@type":"Event","name":"Mercatino di Natale","startDate":"2026-12-13T10:00:00+01:00","eventStatus":"https://schema.org/EventScheduled","eventAttendanceMode":"https://schema.org/OfflineEventAttendanceMode","location":{"@type":"Place","name":"Piazza Genieri d’ Italia","address":{"@type":"PostalAddress","addressRegion":"BG","addressCountry":"IT","addressLocality":"Zogno"}},"url":"https://eventibergamo.it/evento/2026-12-13-mercatino-di-natale-zogno/"}},{"@type":"ListItem","position":27,"item":{"@type":"Event","name":"Mercatino di Natale","startDate":"2026-12-13T10:00:00+01:00","eventStatus":"https://schema.org/EventScheduled","eventAttendanceMode":"https://schema.org/OfflineEventAttendanceMode","location":{"@type":"Place","name":"Via Gaetano Donizetti","address":{"@type":"PostalAddress","addressRegion":"BG","addressCountry":"IT","addressLocality":"Castione della Presolana"}},"url":"https://eventibergamo.it/evento/2026-12-13-mercatino-di-natale-castione-della-presolana/"}},{"@type":"ListItem","position":28,"item":{"@type":"Event","name":"Mercatino di Natale","startDate":"2026-12-13T10:00:00+01:00","eventStatus":"https://schema.org/EventScheduled","eventAttendanceMode":"https://schema.org/OfflineEventAttendanceMode","location":{"@type":"Place","name":"Lungolago Sarnico","address":{"@type":"PostalAddress","addressRegion":"BG","addressCountry":"IT","addressLocality":"Sarnico"}},"url":"https://eventibergamo.it/evento/2026-12-13-mercatino-di-natale-sarnico/"}},{"@type":"ListItem","position":29,"item":{"@type":"Event","name":"Mercatino di Natale","startDate":"2026-12-13T10:00:00+01:00","eventStatus":"https://schema.org/EventScheduled","eventAttendanceMode":"https://schema.org/OfflineEventAttendanceMode","location":{"@type":"Place","name":"Piazza della Pieve","address":{"@type":"PostalAddress","addressRegion":"BG","addressCountry":"IT","addressLocality":"Casazza"}},"url":"https://eventibergamo.it/evento/2026-12-13-mercatino-di-natale-casazza/"}},{"@type":"ListItem","position":30,"item":{"@type":"Event","name":"Mercatino di Natale","startDate":"2026-12-13T10:00:00+01:00","eventStatus":"https://schema.org/EventScheduled","eventAttendanceMode":"https://schema.org/OfflineEventAttendanceMode","location":{"@type":"Place","name":"Comune di Selvino","address":{"@type":"PostalAddress","addressRegion":"BG","addressCountry":"IT","addressLocality":"Selvino"}},"url":"https://eventibergamo.it/evento/2026-12-13-mercatino-di-natale-selvino/"}},{"@type":"ListItem","position":31,"item":{"@type":"Event","name":"Mercatino di Natale","startDate":"2026-12-13T10:00:00+01:00","eventStatus":"https://schema.org/EventScheduled","eventAttendanceMode":"https://schema.org/OfflineEventAttendanceMode","location":{"@type":"Place","name":"Piazza dell’Orologio","address":{"@type":"PostalAddress","addressRegion":"BG","addressCountry":"IT","addressLocality":"Clusone"}},"url":"https://eventibergamo.it/evento/2026-12-13-mercatino-di-natale-clusone/"}},{"@type":"ListItem","position":32,"item":{"@type":"Event","name":"Mercatino di Natale","startDate":"2026-12-13T10:00:00+01:00","eventStatus":"https://schema.org/EventScheduled","eventAttendanceMode":"https://schema.org/OfflineEventAttendanceMode","location":{"@type":"Place","name":"Comune di Leffe","address":{"@type":"PostalAddress","addressRegion":"BG","addressCountry":"IT","addressLocality":"Leffe"}},"url":"https://eventibergamo.it/evento/2026-12-13-mercatino-di-natale-leffe/"}},{"@type":"ListItem","position":33,"item":{"@type":"Event","name":"Mercatino di Natale","startDate":"2026-12-13T12:00:00+01:00","eventStatus":"https://schema.org/EventScheduled","eventAttendanceMode":"https://schema.org/OfflineEventAttendanceMode","location":{"@type":"Place","name":"Piazza Papa Giovanni XXIII","address":{"@type":"PostalAddress","addressRegion":"BG","addressCountry":"IT","addressLocality":"Chignolo d'Isola"}},"url":"https://eventibergamo.it/evento/2026-12-13-mercatino-di-natale-chignolo-d-isola/"}},{"@type":"ListItem","position":34,"item":{"@type":"Event","name":"Mercatino di Natale","startDate":"2026-12-13T15:00:00+01:00","eventStatus":"https://schema.org/EventScheduled","eventAttendanceMode":"https://schema.org/OfflineEventAttendanceMode","location":{"@type":"Place","name":"Piazza della Rinascita","address":{"@type":"PostalAddress","addressRegion":"BG","addressCountry":"IT","addressLocality":"Corna Imagna"}},"url":"https://eventibergamo.it/evento/2026-12-13-mercatino-di-natale-corna-imagna/"}},{"@type":"ListItem","position":35,"item":{"@type":"Event","name":"Factory Market","startDate":"2026-12-13","eventStatus":"https://schema.org/EventScheduled","eventAttendanceMode":"https://schema.org/OfflineEventAttendanceMode","location":{"@type":"Place","name":"Spazio Fase","address":{"@type":"PostalAddress","addressRegion":"BG","addressCountry":"IT","addressLocality":"Alzano Lombardo"}},"url":"https://eventibergamo.it/evento/2026-12-13-factory-market/","keywords":"artigianato, handmade, natale"}},{"@type":"ListItem","position":36,"item":{"@type":"Event","name":"Mercatino Villaggio di Natale","startDate":"2026-12-14T09:30:00+01:00","eventStatus":"https://schema.org/EventScheduled","eventAttendanceMode":"https://schema.org/OfflineEventAttendanceMode","location":{"@type":"Place","name":"Viale Papa Giovanni XXIII","address":{"@type":"PostalAddress","addressRegion":"BG","addressCountry":"IT","addressLocality":"Bergamo"}},"url":"https://eventibergamo.it/evento/2026-12-14-mercatino-villaggio-di-natale/"}},{"@type":"ListItem","position":37,"item":{"@type":"Event","name":"Mercato Agricolo di Gandino","startDate":"2026-12-15T09:00:00+01:00","eventStatus":"https://schema.org/EventScheduled","eventAttendanceMode":"https://schema.org/OfflineEventAttendanceMode","location":{"@type":"Place","name":"Piazza Vittorio Veneto","address":{"@type":"PostalAddress","addressRegion":"BG","addressCountry":"IT","addressLocality":"Gandino"}},"url":"https://eventibergamo.it/evento/2026-12-15-mercato-agricolo-di-gandino/"}},{"@type":"ListItem","position":38,"item":{"@type":"Event","name":"Mercatino di Natale","startDate":"2026-12-17T10:00:00+01:00","eventStatus":"https://schema.org/EventScheduled","eventAttendanceMode":"https://schema.org/OfflineEventAttendanceMode","location":{"@type":"Place","name":"Lungolago Sarnico","address":{"@type":"PostalAddress","addressRegion":"BG","addressCountry":"IT","addressLocality":"Sarnico"}},"url":"https://eventibergamo.it/evento/2026-12-17-mercatino-di-natale/"}},{"@type":"ListItem","position":39,"item":{"@type":"Event","name":"Mercatino Villaggio di Natale","startDate":"2026-12-18T09:30:00+01:00","eventStatus":"https://schema.org/EventScheduled","eventAttendanceMode":"https://schema.org/OfflineEventAttendanceMode","location":{"@type":"Place","name":"Viale Papa Giovanni XXIII","address":{"@type":"PostalAddress","addressRegion":"BG","addressCountry":"IT","addressLocality":"Bergamo"}},"url":"https://eventibergamo.it/evento/2026-12-18-mercatino-villaggio-di-natale/"}},{"@type":"ListItem","position":40,"item":{"@type":"Event","name":"Mercatino di Natale","startDate":"2026-12-18T10:00:00+01:00","eventStatus":"https://schema.org/EventScheduled","eventAttendanceMode":"https://schema.org/OfflineEventAttendanceMode","location":{"@type":"Place","name":"Lungolago Sarnico","address":{"@type":"PostalAddress","addressRegion":"BG","addressCountry":"IT","addressLocality":"Sarnico"}},"url":"https://eventibergamo.it/evento/2026-12-18-mercatino-di-natale/"}},{"@type":"ListItem","position":41,"item":{"@type":"Event","name":"Mercatino dell’usato","startDate":"2026-12-19T08:00:00+01:00","eventStatus":"https://schema.org/EventScheduled","eventAttendanceMode":"https://schema.org/OfflineEventAttendanceMode","location":{"@type":"Place","name":"Piazza Giacomo Manzù","address":{"@type":"PostalAddress","addressRegion":"BG","addressCountry":"IT","addressLocality":"Clusone"}},"url":"https://eventibergamo.it/evento/2026-12-19-mercatino-dellusato/"}},{"@type":"ListItem","position":42,"item":{"@type":"Event","name":"Mercatino Agricolo Km0","startDate":"2026-12-19T08:30:00+01:00","eventStatus":"https://schema.org/EventScheduled","eventAttendanceMode":"https://schema.org/OfflineEventAttendanceMode","location":{"@type":"Place","name":"Via Municipio","address":{"@type":"PostalAddress","addressRegion":"BG","addressCountry":"IT","addressLocality":"Treviglio"}},"url":"https://eventibergamo.it/evento/2026-12-19-mercatino-agricolo-km0/"}},{"@type":"ListItem","position":43,"item":{"@type":"Event","name":"Mercatino Agricolo Km 0","startDate":"2026-12-19T08:30:00+01:00","eventStatus":"https://schema.org/EventScheduled","eventAttendanceMode":"https://schema.org/OfflineEventAttendanceMode","location":{"@type":"Place","name":"Leffe","address":{"@type":"PostalAddress","addressRegion":"BG","addressCountry":"IT","addressLocality":"Leffe"}},"url":"https://eventibergamo.it/evento/2026-12-19-mercatino-agricolo-km-0/"}},{"@type":"ListItem","position":44,"item":{"@type":"Event","name":"Mercato Agricolo Linea Verde","startDate":"2026-12-19T08:30:00+01:00","eventStatus":"https://schema.org/EventScheduled","eventAttendanceMode":"https://schema.org/OfflineEventAttendanceMode","location":{"@type":"Place","name":"Piazzetta Servalli","address":{"@type":"PostalAddress","addressRegion":"BG","addressCountry":"IT","addressLocality":"Leffe"}},"url":"https://eventibergamo.it/evento/2026-12-19-mercato-agricolo-linea-verde/","offers":{"@type":"Offer","priceCurrency":"EUR","availability":"https://schema.org/InStock","url":"https://www.comune.leffe.bg.it/it/eventi/mercato-agricolo-linea-verde-659640-660710-660715-660716-666164-666173-666176-674497-676433-677237-677238-681572-684827-684828-688758-688760-698638-700745-700748-703683-703684-705647-709549-709550-709551-709552-717047-717049-724467-724470-728218-728222","price":"0"}}},{"@type":"ListItem","position":45,"item":{"@type":"Event","name":"Mercato della Terra Treviglio e Gera d'Adda | Speciale Natal","startDate":"2026-12-19T08:30:00+01:00","eventStatus":"https://schema.org/EventScheduled","eventAttendanceMode":"https://schema.org/OfflineEventAttendanceMode","location":{"@type":"Place","name":"Piazza Setti","address":{"@type":"PostalAddress","addressRegion":"BG","addressCountry":"IT","addressLocality":"Treviglio"}},"url":"https://eventibergamo.it/evento/2026-12-19-mercato-della-terra-treviglio-e-gera-d-adda-speciale-natal/"}},{"@type":"ListItem","position":46,"item":{"@type":"Event","name":"Mercatini in riva al lago","startDate":"2026-12-19T09:00:00+01:00","eventStatus":"https://schema.org/EventScheduled","eventAttendanceMode":"https://schema.org/OfflineEventAttendanceMode","location":{"@type":"Place","name":"Piazza Tredici Martiri","address":{"@type":"PostalAddress","addressRegion":"BG","addressCountry":"IT","addressLocality":"Lovere"}},"url":"https://eventibergamo.it/evento/2026-12-19-mercatini-in-riva-al-lago/"}},{"@type":"ListItem","position":47,"item":{"@type":"Event","name":"Mercatino di Natale","startDate":"2026-12-19T09:00:00+01:00","eventStatus":"https://schema.org/EventScheduled","eventAttendanceMode":"https://schema.org/OfflineEventAttendanceMode","location":{"@type":"Place","name":"Piazza Papa Giovanni XXIII","address":{"@type":"PostalAddress","addressRegion":"BG","addressCountry":"IT","addressLocality":"Curno"}},"url":"https://eventibergamo.it/evento/2026-12-19-mercatino-di-natale-curno/"}},{"@type":"ListItem","position":48,"item":{"@type":"Event","name":"Mercatino di Natale a Lovere","startDate":"2026-12-19T09:00:00+01:00","eventStatus":"https://schema.org/EventScheduled","eventAttendanceMode":"https://schema.org/OfflineEventAttendanceMode","location":{"@type":"Place","name":"Lovere","address":{"@type":"PostalAddress","addressRegion":"BG","addressCountry":"IT","addressLocality":"Lovere"}},"url":"https://eventibergamo.it/evento/2026-12-19-mercatino-di-natale-a-lovere/"}},{"@type":"ListItem","position":49,"item":{"@type":"Event","name":"Mercatino Villaggio di Natale","startDate":"2026-12-19T09:30:00+01:00","eventStatus":"https://schema.org/EventScheduled","eventAttendanceMode":"https://schema.org/OfflineEventAttendanceMode","location":{"@type":"Place","name":"Viale Papa Giovanni XXIII","address":{"@type":"PostalAddress","addressRegion":"BG","addressCountry":"IT","addressLocality":"Bergamo"}},"url":"https://eventibergamo.it/evento/2026-12-19-mercatino-villaggio-di-natale/"}},{"@type":"ListItem","position":50,"item":{"@type":"Event","name":"Mercatino Hobbisti Vintage","startDate":"2026-12-19T10:00:00+01:00","eventStatus":"https://schema.org/EventScheduled","eventAttendanceMode":"https://schema.org/OfflineEventAttendanceMode","location":{"@type":"Place","name":"Piazza Caduti di Nassiriya","address":{"@type":"PostalAddress","addressRegion":"BG","addressCountry":"IT","addressLocality":"Alzano Lombardo"}},"url":"https://eventibergamo.it/evento/2026-12-19-mercatino-hobbisti-vintage/"}},{"@type":"ListItem","position":51,"item":{"@type":"Event","name":"Mercatino di Natale","startDate":"2026-12-19T10:00:00+01:00","eventStatus":"https://schema.org/EventScheduled","eventAttendanceMode":"https://schema.org/OfflineEventAttendanceMode","location":{"@type":"Place","name":"Piazza Genieri d’ Italia","address":{"@type":"PostalAddress","addressRegion":"BG","addressCountry":"IT","addressLocality":"Zogno"}},"url":"https://eventibergamo.it/evento/2026-12-19-mercatino-di-natale/"}},{"@type":"ListItem","position":52,"item":{"@type":"Event","name":"Mercatino di Natale","startDate":"2026-12-19T10:00:00+01:00","eventStatus":"https://schema.org/EventScheduled","eventAttendanceMode":"https://schema.org/OfflineEventAttendanceMode","location":{"@type":"Place","name":"Via Gaetano Donizetti","address":{"@type":"PostalAddress","addressRegion":"BG","addressCountry":"IT","addressLocality":"Castione della Presolana"}},"url":"https://eventibergamo.it/evento/2026-12-19-mercatino-di-natale-castione-della-presolana/"}},{"@type":"ListItem","position":53,"item":{"@type":"Event","name":"Mercatino di Natale","startDate":"2026-12-19T10:00:00+01:00","eventStatus":"https://schema.org/EventScheduled","eventAttendanceMode":"https://schema.org/OfflineEventAttendanceMode","location":{"@type":"Place","name":"Comune di Selvino","address":{"@type":"PostalAddress","addressRegion":"BG","addressCountry":"IT","addressLocality":"Selvino"}},"url":"https://eventibergamo.it/evento/2026-12-19-mercatino-di-natale-selvino/"}},{"@type":"ListItem","position":54,"item":{"@type":"Event","name":"Mercatino di Natale","startDate":"2026-12-19T10:00:00+01:00","eventStatus":"https://schema.org/EventScheduled","eventAttendanceMode":"https://schema.org/OfflineEventAttendanceMode","location":{"@type":"Place","name":"Lungolago Sarnico","address":{"@type":"PostalAddress","addressRegion":"BG","addressCountry":"IT","addressLocality":"Sarnico"}},"url":"https://eventibergamo.it/evento/2026-12-19-mercatino-di-natale-sarnico/"}},{"@type":"ListItem","position":55,"item":{"@type":"Event","name":"Mercatino di Natale","startDate":"2026-12-19T10:00:00+01:00","eventStatus":"https://schema.org/EventScheduled","eventAttendanceMode":"https://schema.org/OfflineEventAttendanceMode","location":{"@type":"Place","name":"Abbazia benedettina di San Paolo d'Argon","address":{"@type":"PostalAddress","addressRegion":"BG","addressCountry":"IT","addressLocality":"San Paolo d'Argon"}},"url":"https://eventibergamo.it/evento/2026-12-19-mercatino-di-natale-abbazia-san-paolo-dargon/"}},{"@type":"ListItem","position":56,"item":{"@type":"Event","name":"Mercatino di Natale","startDate":"2026-12-19T10:00:00+01:00","eventStatus":"https://schema.org/EventScheduled","eventAttendanceMode":"https://schema.org/OfflineEventAttendanceMode","location":{"@type":"Place","name":"Piazza dell’Orologio","address":{"@type":"PostalAddress","addressRegion":"BG","addressCountry":"IT","addressLocality":"Clusone"}},"url":"https://eventibergamo.it/evento/2026-12-19-mercatino-di-natale-clusone/"}},{"@type":"ListItem","position":57,"item":{"@type":"Event","name":"Il mercatino vintage di Baroneostu","startDate":"2026-12-19T14:00:00+01:00","eventStatus":"https://schema.org/EventScheduled","eventAttendanceMode":"https://schema.org/OfflineEventAttendanceMode","location":{"@type":"Place","name":"Daste","address":{"@type":"PostalAddress","addressRegion":"BG","addressCountry":"IT","addressLocality":"Bergamo"}},"url":"https://eventibergamo.it/evento/2026-12-19-il-mercatino-vintage-di-baroneostu/","keywords":"vintage"}},{"@type":"ListItem","position":58,"item":{"@type":"Event","name":"Mercatino delle Zecche: solstizio d'inverno","startDate":"2026-12-19T15:00:00+01:00","eventStatus":"https://schema.org/EventScheduled","eventAttendanceMode":"https://schema.org/OfflineEventAttendanceMode","location":{"@type":"Place","name":"Circolo Al Bafo","address":{"@type":"PostalAddress","addressRegion":"BG","addressCountry":"IT","addressLocality":"Seriate"}},"url":"https://eventibergamo.it/evento/2026-12-19-mercatino-delle-zecche-solstizio-d-inverno/","keywords":"mercatino, autoproduzioni"}},{"@type":"ListItem","position":59,"item":{"@type":"Event","name":"Mercatino Agricolo Km0","startDate":"2026-12-20T08:30:00+01:00","eventStatus":"https://schema.org/EventScheduled","eventAttendanceMode":"https://schema.org/OfflineEventAttendanceMode","location":{"@type":"Place","name":"Comune di Rota d’Imagna","address":{"@type":"PostalAddress","addressRegion":"BG","addressCountry":"IT","addressLocality":"Rota d'Imagna"}},"url":"https://eventibergamo.it/evento/2026-12-20-mercatino-agricolo-km0/"}},{"@type":"ListItem","position":60,"item":{"@type":"Event","name":"Mercatino Antico in Via","startDate":"2026-12-20T08:30:00+01:00","eventStatus":"https://schema.org/EventScheduled","eventAttendanceMode":"https://schema.org/OfflineEventAttendanceMode","location":{"@type":"Place","name":"Via Municipio","address":{"@type":"PostalAddress","addressRegion":"BG","addressCountry":"IT","addressLocality":"Treviglio"}},"url":"https://eventibergamo.it/evento/2026-12-20-mercatino-antico-in-via/"}},{"@type":"ListItem","position":61,"item":{"@type":"Event","name":"Mercatino di Natale","startDate":"2026-12-20T09:00:00+01:00","eventStatus":"https://schema.org/EventScheduled","eventAttendanceMode":"https://schema.org/OfflineEventAttendanceMode","location":{"@type":"Place","name":"Comune di Scanzorosciate","address":{"@type":"PostalAddress","addressRegion":"BG","addressCountry":"IT","addressLocality":"Scanzorosciate"}},"url":"https://eventibergamo.it/evento/2026-12-20-mercatino-di-natale/"}},{"@type":"ListItem","position":62,"item":{"@type":"Event","name":"Agrimercato Natalizio","startDate":"2026-12-20T09:00:00+01:00","eventStatus":"https://schema.org/EventScheduled","eventAttendanceMode":"https://schema.org/OfflineEventAttendanceMode","location":{"@type":"Place","name":"Berzo San Fermo","address":{"@type":"PostalAddress","addressRegion":"BG","addressCountry":"IT","addressLocality":"Berzo San Fermo"}},"url":"https://eventibergamo.it/evento/2026-12-20-agrimercato-natalizio/"}},{"@type":"ListItem","position":63,"item":{"@type":"Event","name":"Mercatini di Natale","startDate":"2026-12-20T09:00:00+01:00","eventStatus":"https://schema.org/EventScheduled","eventAttendanceMode":"https://schema.org/OfflineEventAttendanceMode","location":{"@type":"Place","name":"Trescore Balneario","address":{"@type":"PostalAddress","addressRegion":"BG","addressCountry":"IT","addressLocality":"Trescore Balneario"}},"url":"https://eventibergamo.it/evento/2026-12-20-mercatini-di-natale/"}},{"@type":"ListItem","position":64,"item":{"@type":"Event","name":"Mercatino Villaggio di Natale","startDate":"2026-12-20T09:30:00+01:00","eventStatus":"https://schema.org/EventScheduled","eventAttendanceMode":"https://schema.org/OfflineEventAttendanceMode","location":{"@type":"Place","name":"Viale Papa Giovanni XXIII","address":{"@type":"PostalAddress","addressRegion":"BG","addressCountry":"IT","addressLocality":"Bergamo"}},"url":"https://eventibergamo.it/evento/2026-12-20-mercatino-villaggio-di-natale/"}},{"@type":"ListItem","position":65,"item":{"@type":"Event","name":"Mercatino di Natale","startDate":"2026-12-20T09:30:00+01:00","eventStatus":"https://schema.org/EventScheduled","eventAttendanceMode":"https://schema.org/OfflineEventAttendanceMode","location":{"@type":"Place","name":"Via Cambianica","address":{"@type":"PostalAddress","addressRegion":"BG","addressCountry":"IT","addressLocality":"Tavernola Bergamasca"}},"url":"https://eventibergamo.it/evento/2026-12-20-mercatino-di-natale-tavernola-bergamasca/"}},{"@type":"ListItem","position":66,"item":{"@type":"Event","name":"Villaggio di Natale","startDate":"2026-12-20T09:30:00+01:00","eventStatus":"https://schema.org/EventScheduled","eventAttendanceMode":"https://schema.org/OfflineEventAttendanceMode","location":{"@type":"Place","name":"Comune Di Peia","address":{"@type":"PostalAddress","addressRegion":"BG","addressCountry":"IT","addressLocality":"Peia"}},"url":"https://eventibergamo.it/evento/2026-12-20-villaggio-di-natale/"}},{"@type":"ListItem","position":67,"item":{"@type":"Event","name":"Col Cavolo: il vegan che non ti aspetti","startDate":"2026-12-20T10:00:00+01:00","eventStatus":"https://schema.org/EventScheduled","eventAttendanceMode":"https://schema.org/OfflineEventAttendanceMode","location":{"@type":"Place","name":"Daste","address":{"@type":"PostalAddress","addressRegion":"BG","addressCountry":"IT","addressLocality":"Bergamo"}},"url":"https://eventibergamo.it/evento/2026-12-20-col-cavolo-il-vegan-che-non-ti-aspetti/","keywords":"vegan, festival"}},{"@type":"ListItem","position":68,"item":{"@type":"Event","name":"Mercatino di Natale","startDate":"2026-12-20T10:00:00+01:00","eventStatus":"https://schema.org/EventScheduled","eventAttendanceMode":"https://schema.org/OfflineEventAttendanceMode","location":{"@type":"Place","name":"Piazza Genieri d’ Italia","address":{"@type":"PostalAddress","addressRegion":"BG","addressCountry":"IT","addressLocality":"Zogno"}},"url":"https://eventibergamo.it/evento/2026-12-20-mercatino-di-natale-zogno/"}},{"@type":"ListItem","position":69,"item":{"@type":"Event","name":"Mercatino di Natale","startDate":"2026-12-20T10:00:00+01:00","eventStatus":"https://schema.org/EventScheduled","eventAttendanceMode":"https://schema.org/OfflineEventAttendanceMode","location":{"@type":"Place","name":"Via Gaetano Donizetti","address":{"@type":"PostalAddress","addressRegion":"BG","addressCountry":"IT","addressLocality":"Castione della Presolana"}},"url":"https://eventibergamo.it/evento/2026-12-20-mercatino-di-natale-castione-della-presolana/"}},{"@type":"ListItem","position":70,"item":{"@type":"Event","name":"Mercatino di Natale","startDate":"2026-12-20T10:00:00+01:00","eventStatus":"https://schema.org/EventScheduled","eventAttendanceMode":"https://schema.org/OfflineEventAttendanceMode","location":{"@type":"Place","name":"Lungolago Sarnico","address":{"@type":"PostalAddress","addressRegion":"BG","addressCountry":"IT","addressLocality":"Sarnico"}},"url":"https://eventibergamo.it/evento/2026-12-20-mercatino-di-natale-sarnico/"}},{"@type":"ListItem","position":71,"item":{"@type":"Event","name":"Mercatino di Natale","startDate":"2026-12-20T10:00:00+01:00","eventStatus":"https://schema.org/EventScheduled","eventAttendanceMode":"https://schema.org/OfflineEventAttendanceMode","location":{"@type":"Place","name":"Comune di Selvino","address":{"@type":"PostalAddress","addressRegion":"BG","addressCountry":"IT","addressLocality":"Selvino"}},"url":"https://eventibergamo.it/evento/2026-12-20-mercatino-di-natale-selvino/"}},{"@type":"ListItem","position":72,"item":{"@type":"Event","name":"Mercatino di Natale","startDate":"2026-12-20T10:00:00+01:00","eventStatus":"https://schema.org/EventScheduled","eventAttendanceMode":"https://schema.org/OfflineEventAttendanceMode","location":{"@type":"Place","name":"Piazza dell’Orologio","address":{"@type":"PostalAddress","addressRegion":"BG","addressCountry":"IT","addressLocality":"Clusone"}},"url":"https://eventibergamo.it/evento/2026-12-20-mercatino-di-natale-clusone/"}},{"@type":"ListItem","position":73,"item":{"@type":"Event","name":"Mercatino di Natale","startDate":"2026-12-20T14:00:00+01:00","eventStatus":"https://schema.org/EventScheduled","eventAttendanceMode":"https://schema.org/OfflineEventAttendanceMode","location":{"@type":"Place","name":"Palestra Centro Sociale – Colzate","address":{"@type":"PostalAddress","addressRegion":"BG","addressCountry":"IT","addressLocality":"Colzate"}},"url":"https://eventibergamo.it/evento/2026-12-20-mercatino-di-natale-colzate/"}},{"@type":"ListItem","position":74,"item":{"@type":"Event","name":"Mercatino Villaggio di Natale","startDate":"2026-12-21T09:30:00+01:00","eventStatus":"https://schema.org/EventScheduled","eventAttendanceMode":"https://schema.org/OfflineEventAttendanceMode","location":{"@type":"Place","name":"Viale Papa Giovanni XXIII","address":{"@type":"PostalAddress","addressRegion":"BG","addressCountry":"IT","addressLocality":"Bergamo"}},"url":"https://eventibergamo.it/evento/2026-12-21-mercatino-villaggio-di-natale/"}},{"@type":"ListItem","position":75,"item":{"@type":"Event","name":"Mercatino di Natale","startDate":"2026-12-21T10:00:00+01:00","eventStatus":"https://schema.org/EventScheduled","eventAttendanceMode":"https://schema.org/OfflineEventAttendanceMode","location":{"@type":"Place","name":"Piazza dell’Orologio","address":{"@type":"PostalAddress","addressRegion":"BG","addressCountry":"IT","addressLocality":"Clusone"}},"url":"https://eventibergamo.it/evento/2026-12-21-mercatino-di-natale/"}},{"@type":"ListItem","position":76,"item":{"@type":"Event","name":"Mercatino Villaggio di Natale","startDate":"2026-12-22T09:30:00+01:00","eventStatus":"https://schema.org/EventScheduled","eventAttendanceMode":"https://schema.org/OfflineEventAttendanceMode","location":{"@type":"Place","name":"Viale Papa Giovanni XXIII","address":{"@type":"PostalAddress","addressRegion":"BG","addressCountry":"IT","addressLocality":"Bergamo"}},"url":"https://eventibergamo.it/evento/2026-12-22-mercatino-villaggio-di-natale/"}},{"@type":"ListItem","position":77,"item":{"@type":"Event","name":"Mercatino di Natale","startDate":"2026-12-22T10:00:00+01:00","eventStatus":"https://schema.org/EventScheduled","eventAttendanceMode":"https://schema.org/OfflineEventAttendanceMode","location":{"@type":"Place","name":"Piazza dell’Orologio","address":{"@type":"PostalAddress","addressRegion":"BG","addressCountry":"IT","addressLocality":"Clusone"}},"url":"https://eventibergamo.it/evento/2026-12-22-mercatino-di-natale/"}}]}</script>

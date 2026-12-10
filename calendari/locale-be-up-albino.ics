@@ -1,0 +1,99 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//eventibergamo.it//calendari//IT
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+X-WR-CALNAME:Be Up\, Albino · Eventibergamo
+X-WR-TIMEZONE:Europe/Rome
+REFRESH-INTERVAL;VALUE=DURATION:PT12H
+X-PUBLISHED-TTL:PT12H
+BEGIN:VEVENT
+UID:2026-11-20-canta-tu@eventibergamo.it
+DTSTAMP:20261120T000000Z
+DTSTART:20261120T193000Z
+DTEND:20261120T233000Z
+SUMMARY:Canta tu!
+LOCATION:Be Up\, Albino
+DESCRIPTION:Ingresso gratis. Orari e fonte: https://eventibergamo.it/2026/
+ 11/20-venerdi/
+URL:https://eventibergamo.it/2026/11/20-venerdi/
+END:VEVENT
+BEGIN:VEVENT
+UID:2026-11-21-play-your-music@eventibergamo.it
+DTSTAMP:20261121T000000Z
+DTSTART:20261121T203000Z
+DTEND:20261122T003000Z
+SUMMARY:Play Your Music
+LOCATION:Be Up\, Albino
+DESCRIPTION:Ingresso gratis. Orari e fonte: https://eventibergamo.it/2026/
+ 11/21-sabato/
+URL:https://eventibergamo.it/2026/11/21-sabato/
+END:VEVENT
+BEGIN:VEVENT
+UID:2026-11-28-play-your-music@eventibergamo.it
+DTSTAMP:20261128T000000Z
+DTSTART:20261128T203000Z
+DTEND:20261129T003000Z
+SUMMARY:Play Your Music
+LOCATION:Be Up\, Albino
+DESCRIPTION:Ingresso gratis. Orari e fonte: https://eventibergamo.it/2026/
+ 11/28-sabato/
+URL:https://eventibergamo.it/2026/11/28-sabato/
+END:VEVENT
+BEGIN:VEVENT
+UID:2026-12-04-be-up-dj-set@eventibergamo.it
+DTSTAMP:20261204T000000Z
+DTSTART;VALUE=DATE:20261204
+DTEND;VALUE=DATE:20261205
+SUMMARY:Be Up: Dj Set
+LOCATION:Be Up\, Albino
+DESCRIPTION:Ingresso gratis. Orari e fonte: https://eventibergamo.it/2026/
+ 12/04-venerdi/
+URL:https://eventibergamo.it/2026/12/04-venerdi/
+END:VEVENT
+BEGIN:VEVENT
+UID:2026-12-05-canta-tu@eventibergamo.it
+DTSTAMP:20261205T000000Z
+DTSTART;VALUE=DATE:20261205
+DTEND;VALUE=DATE:20261206
+SUMMARY:Canta Tu
+LOCATION:Be Up\, Albino
+DESCRIPTION:Ingresso gratis. Orari e fonte: https://eventibergamo.it/2026/
+ 12/05-sabato/
+URL:https://eventibergamo.it/2026/12/05-sabato/
+END:VEVENT
+BEGIN:VEVENT
+UID:2026-12-06-apericena-domenicale@eventibergamo.it
+DTSTAMP:20261207T152000Z
+DTSTART;VALUE=DATE:20261206
+DTEND;VALUE=DATE:20261207
+SUMMARY:Apericena Domenicale
+LOCATION:Be Up\, Albino
+DESCRIPTION:Ingresso gratis. Orari e fonte: https://eventibergamo.it/event
+ o/2026-12-06-apericena-domenicale/
+URL:https://eventibergamo.it/evento/2026-12-06-apericena-domenicale/
+END:VEVENT
+BEGIN:VEVENT
+UID:2026-12-17-olly-live-tribute@eventibergamo.it
+DTSTAMP:20261207T161500Z
+DTSTART;VALUE=DATE:20261217
+DTEND;VALUE=DATE:20261218
+SUMMARY:Olly Live Tribute
+LOCATION:Be Up\, Albino
+DESCRIPTION:Prezzo n.d.. Orari e fonte: https://eventibergamo.it/evento/20
+ 26-12-17-olly-live-tribute/
+URL:https://eventibergamo.it/evento/2026-12-17-olly-live-tribute/
+END:VEVENT
+BEGIN:VEVENT
+UID:2026-12-23-american-christmas-rock-party@eventibergamo.it
+DTSTAMP:20261210T121400Z
+DTSTART;VALUE=DATE:20261223
+DTEND;VALUE=DATE:20261224
+SUMMARY:American Christmas Rock Party
+LOCATION:Be Up\, Albino
+DESCRIPTION:Prezzo n.d.. Orari e fonte: https://eventibergamo.it/evento/20
+ 26-12-23-american-christmas-rock-party/
+URL:https://eventibergamo.it/evento/2026-12-23-american-christmas-rock-par
+ ty/
+END:VEVENT
+END:VCALENDAR

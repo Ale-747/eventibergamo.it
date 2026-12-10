@@ -27,17 +27,30 @@
 <meta name="theme-color" content="#1F1D1B" media="(prefers-color-scheme: dark)">
 <meta name="theme-color" content="#EFE6D6" media="(prefers-color-scheme: light)">
 <link rel="preload" href="/font/archivo-latin-400-normal.woff2" as="font" type="font/woff2" crossorigin>
-<link rel="stylesheet" href="/stile.css?v=f7afceaa23">
+<link rel="stylesheet" href="/stile.css?v=bb45da4b40">
+<script>/* Aspetto: testo più grande e alto contrasto, scelti dal piede (localStorage eb_aspetto, vedi /privacy/) */
+(function(){var h=document.documentElement,K="eb_aspetto",C={g:"testo-grande",c:"contrasto"};h.classList.add("js");
+function leggi(){try{return JSON.parse(localStorage.getItem(K)||"{}")}catch(e){return {}}}
+var a=leggi();for(var k in C)if(a[k])h.classList.add(C[k]);
+function segna(){document.querySelectorAll("[data-aspetto]").forEach(function(b){b.setAttribute("aria-pressed",h.classList.contains(C[b.dataset.aspetto]))})}
+document.addEventListener("DOMContentLoaded",segna);window.ebSegnaAspetto=segna;
+document.addEventListener("click",function(e){var b=e.target.closest&&e.target.closest("[data-aspetto]");if(!b)return;
+var k=b.dataset.aspetto,on=!h.classList.contains(C[k]);h.classList.toggle(C[k],on);var a=leggi();if(on)a[k]=1;else delete a[k];
+try{if(Object.keys(a).length)localStorage.setItem(K,JSON.stringify(a));else localStorage.removeItem(K)}catch(x){}segna();});})();</script>
+<link rel="alternate" hreflang="it" href="https://eventibergamo.it/2026/12/18-venerdi/">
+<link rel="alternate" hreflang="en" href="https://eventibergamo.it/en/2026/12/18-venerdi/">
+<link rel="alternate" hreflang="x-default" href="https://eventibergamo.it/2026/12/18-venerdi/">
 </head>
 <body>
   <main class="guscio" id="app" data-giorno="2026-12-18">
     <header>
-      <div class="marchio"><a href="/"><span class="punto"></span><b>Eventibergamo</b></a></div>
+      <div class="marchio"><a href="/"><span class="punto"></span><b>Eventibergamo</b></a><nav class="lingua" aria-label="Lingua / Language"><a class="lingua-alt sel" href="/2026/12/18-venerdi/" hreflang="it" lang="it" aria-current="true">IT</a><a class="lingua-alt" href="/en/2026/12/18-venerdi/" hreflang="en" lang="en">EN</a></nav></div>
       <nav class="tabs" aria-label="Giorni vicini"><a class="tab" href="/2026/12/17-giovedi/">← giovedì 17 dicembre 2026</a><a class="tab" href="/2026/12/">dicembre 2026</a><a class="tab" href="/2026/12/19-sabato/">sabato 19 dicembre 2026 →</a></nav>
       <nav class="tabs speciali" aria-label="Speciali"><a class="tab" href="/mercatini-di-natale-bergamo/">Mercatini di Natale</a></nav>
       <div class="occhiello"><span>Eventi a Bergamo</span></div>
       <h1>Venerdì 18<em>dicembre 2026</em></h1>
       <div class="pillola">58 eventi</div>
+      <p class="meteo-giorno"><span aria-hidden="true">🌦️</span> Meteo a Bergamo: pioviggine, 5–6°, pioggia 41% <small>(previsione Open-Meteo)</small></p>
       <p class="anticipo" id="passata" hidden>Questa giornata è passata: la trovi qui perché resti consultabile. <a href="/">Vai agli eventi di adesso</a>.</p>
       <p class="anticipo" id="e-oggi" hidden>È oggi.</p>
       <p class="sommario">Concerti, dj set, sagre, mostre e feste a Bergamo città e in provincia
@@ -49,98 +62,98 @@
         <div class="ora">08:45</div>
         <div class="corpo">
           <div class="nome"><i>🥾</i><a class="vai" href="/evento/2026-12-18-escursione-invernale-al-rifugio-albani/">Escursione invernale al Rifugio Albani</a></div>
-          <div class="dove">Rifugio Albani, Colere <span class="zona">Valli</span> </div>
+          <div class="dove">Rifugio Albani, Colere <span class="zona" data-z="Valli">Valli</span> </div>
         </div>
         <div class="prezzo pay">25€</div>
       </li><li data-cat="mercatino">
         <div class="ora">09:30</div>
         <div class="corpo">
           <div class="nome"><i>🛍️</i><a class="vai" href="/evento/2026-12-18-mercatino-villaggio-di-natale/">Mercatino Villaggio di Natale</a></div>
-          <div class="dove"><a href="/locale/viale-papa-giovanni-xxiii-bergamo/">Viale Papa Giovanni XXIII, Bergamo</a> <span class="zona">Centro</span> </div>
+          <div class="dove"><a href="/locale/viale-papa-giovanni-xxiii-bergamo/">Viale Papa Giovanni XXIII, Bergamo</a> <span class="zona" data-z="Centro">Centro</span> </div>
         </div>
         <div class="prezzo nd">n.d.</div>
       </li><li data-cat="sagra">
         <div class="ora">10:00</div>
         <div class="corpo">
           <div class="nome"><i>🎉</i><a class="vai" href="/evento/2026-12-18-busker-artisti-di-strada/">Busker Artisti di Strada</a></div>
-          <div class="dove">Borgo Palazzo, Bergamo <span class="zona">Centro</span> </div>
+          <div class="dove">Borgo Palazzo, Bergamo <span class="zona" data-z="Centro">Centro</span> </div>
         </div>
         <div class="prezzo nd">n.d.</div>
       </li><li data-cat="mercatino">
         <div class="ora">10:00</div>
         <div class="corpo">
           <div class="nome"><i>🛍️</i><a class="vai" href="/evento/2026-12-18-mercatino-di-natale/">Mercatino di Natale</a></div>
-          <div class="dove"><a href="/locale/lungolago-sarnico-sarnico/">Lungolago Sarnico, Sarnico</a> <span class="zona">Valli</span> </div>
+          <div class="dove"><a href="/locale/lungolago-sarnico-sarnico/">Lungolago Sarnico, Sarnico</a> <span class="zona" data-z="Valli">Valli</span> </div>
         </div>
         <div class="prezzo nd">n.d.</div>
       </li><li data-cat="altro">
         <div class="ora">14:00</div>
         <div class="corpo">
           <div class="nome"><i>✨</i><a class="vai" href="/evento/2026-12-18-il-benessere-nell-anziano/">Il benessere nell'anziano</a></div>
-          <div class="dove">Centro Diurno Anziani (CDA), Dalmine <span class="zona">Bassa</span> </div>
+          <div class="dove">Centro Diurno Anziani (CDA), Dalmine <span class="zona" data-z="Bassa">Bassa</span> </div>
         </div>
         <div class="prezzo">gratis</div>
       </li><li data-cat="laboratorio">
         <div class="ora">15:00</div>
         <div class="corpo">
           <div class="nome"><i>🛠️</i><a class="vai" href="/evento/2026-12-18-laboratorio-oculus/">Laboratorio Oculus</a></div>
-          <div class="dove">Centro Civico di San Bernardino, Caravaggio <span class="zona">Bassa</span> </div>
+          <div class="dove">Centro Civico di San Bernardino, Caravaggio <span class="zona" data-z="Bassa">Bassa</span> </div>
         </div>
         <div class="prezzo">gratis</div>
       </li><li data-cat="visita">
         <div class="ora">15:00</div>
         <div class="corpo">
           <div class="nome"><i>🏛️</i><a class="vai" href="/evento/2026-12-18-valori-tattili-laccamina-carrara-raccontata-da-persone-cie/">Valori Tattili: l’Accamina Carrara raccontata da persone cie</a></div>
-          <div class="dove"><a href="/locale/accademia-carrara-bergamo/">Accademia Carrara, Bergamo</a> <span class="zona">Centro</span> </div>
+          <div class="dove"><a href="/locale/accademia-carrara-bergamo/">Accademia Carrara, Bergamo</a> <span class="zona" data-z="Centro">Centro</span> </div>
         </div>
         <div class="prezzo">gratis</div>
       </li><li data-cat="altro">
         <div class="ora">16:00</div>
         <div class="corpo">
           <div class="nome"><i>✨</i><a class="vai" href="/evento/2026-12-18-arriva-babbo-natale-a-caravaggio/">Arriva Babbo Natale a Caravaggio</a></div>
-          <div class="dove">Piazza Locatelli, Caravaggio <span class="zona">Bassa</span> </div>
+          <div class="dove">Piazza Locatelli, Caravaggio <span class="zona" data-z="Bassa">Bassa</span> </div>
         </div>
         <div class="prezzo">gratis</div>
       </li><li data-cat="incontro">
         <div class="ora">16:00</div>
         <div class="corpo">
           <div class="nome"><i>📚</i><a class="vai" href="/evento/2026-12-18-gruppo-di-lettura-del-venerdi/">Gruppo di lettura del venerdì</a></div>
-          <div class="dove">Spazio HUB, Treviglio <span class="zona">Bassa</span> </div>
+          <div class="dove">Spazio HUB, Treviglio <span class="zona" data-z="Bassa">Bassa</span> </div>
         </div>
         <div class="prezzo">gratis</div>
       </li><li data-cat="incontro">
         <div class="ora">16:30</div>
         <div class="corpo">
           <div class="nome"><i>📚</i><a class="vai" href="/evento/2026-12-18-i-libri-del-cuore/">I libri del cuore</a></div>
-          <div class="dove">Biblioteca Caversazzi, Bergamo <span class="zona">Centro</span> </div>
+          <div class="dove">Biblioteca Caversazzi, Bergamo <span class="zona" data-z="Centro">Centro</span> </div>
         </div>
         <div class="prezzo">gratis</div>
       </li><li data-cat="famiglia">
         <div class="ora">16:30</div>
         <div class="corpo">
           <div class="nome"><i>🧸</i><a class="vai" href="/evento/2026-12-18-rudolph-la-renna-raccontastorie/">Rudolph, la renna raccontastorie</a></div>
-          <div class="dove">Palazzo comunale, Treviglio <span class="zona">Bassa</span> </div>
+          <div class="dove">Palazzo comunale, Treviglio <span class="zona" data-z="Bassa">Bassa</span> </div>
         </div>
         <div class="prezzo">gratis</div>
       </li><li data-cat="visita">
         <div class="ora">17:30</div>
         <div class="corpo">
           <div class="nome"><i>🏛️</i><a class="vai" href="/evento/2026-12-18-visita-guidata-serale-con-aperitivo/">Visita guidata serale con aperitivo</a></div>
-          <div class="dove"><a href="/locale/palazzo-moroni-bergamo/">Palazzo Moroni, Bergamo</a> <span class="zona">Centro</span> </div>
+          <div class="dove"><a href="/locale/palazzo-moroni-bergamo/">Palazzo Moroni, Bergamo</a> <span class="zona" data-z="Centro">Centro</span> </div>
         </div>
         <div class="prezzo pay">40€</div>
       </li><li data-cat="sagra">
         <div class="ora">19:00</div>
         <div class="corpo">
           <div class="nome"><i>🎉</i><a class="vai" href="/evento/2026-12-18-sagra-del-porsel/">Sagra del Porsèl</a></div>
-          <div class="dove">Palaspirà, Spirano <span class="zona">Bassa</span> </div>
+          <div class="dove">Palaspirà, Spirano <span class="zona" data-z="Bassa">Bassa</span> </div>
         </div>
         <div class="prezzo">gratis</div>
       </li><li data-cat="altro">
         <div class="ora">19:00</div>
         <div class="corpo">
           <div class="nome"><i>✨</i><a class="vai" href="/evento/2026-12-18-serata-di-natale/">Serata di Natale</a></div>
-          <div class="dove"><a href="/locale/crazy-padel-treviolo/">Crazy Padel, Treviolo</a> <span class="zona">Centro</span> </div>
+          <div class="dove"><a href="/locale/crazy-padel-treviolo/">Crazy Padel, Treviolo</a> <span class="zona" data-z="Centro">Centro</span> </div>
           <div class="kw"><span>panettone</span><span>brindisi</span></div>
         </div>
         <div class="prezzo nd">n.d.</div>
@@ -148,7 +161,7 @@
         <div class="ora">19:30<small>→ 01:00</small></div>
         <div class="corpo">
           <div class="nome"><i>🎸</i><a class="vai" href="/evento/2026-12-18-totem-happy-b-day/">Totem happy b-day</a></div>
-          <div class="dove"><a href="/locale/totem-brewing-scanzorosciate/">Totem Brewing, Scanzorosciate</a> <span class="zona">Centro</span> </div>
+          <div class="dove"><a href="/locale/totem-brewing-scanzorosciate/">Totem Brewing, Scanzorosciate</a> <span class="zona" data-z="Centro">Centro</span> </div>
           <div class="kw"><span>compleanno</span></div>
         </div>
         <div class="prezzo nd">n.d.</div>
@@ -156,7 +169,7 @@
         <div class="ora">20:00</div>
         <div class="corpo">
           <div class="nome"><i>💃</i><a class="vai" href="/evento/2026-12-18-the-hazzard-country-dance/">The Hazzard Country Dance</a></div>
-          <div class="dove"><a href="/locale/nxt-station-bergamo/">NXT Bergamo, Bergamo</a> <span class="zona">Centro</span> </div>
+          <div class="dove"><a href="/locale/nxt-station-bergamo/">NXT Bergamo, Bergamo</a> <span class="zona" data-z="Centro">Centro</span> </div>
           <div class="kw"><span>country</span><span>balli in linea</span></div>
         </div>
         <div class="prezzo">gratis</div>
@@ -164,56 +177,56 @@
         <div class="ora">20:30</div>
         <div class="corpo">
           <div class="nome"><i>📚</i><a class="vai" href="/evento/2026-12-18-in-montibus-de-val-ardexie/">In montibus de Val Ardexie</a></div>
-          <div class="dove">Comune di Ardesio, Ardesio <span class="zona">Valli</span> </div>
+          <div class="dove">Comune di Ardesio, Ardesio <span class="zona" data-z="Valli">Valli</span> </div>
         </div>
         <div class="prezzo">gratis</div>
       </li><li data-cat="altro">
         <div class="ora">20:30</div>
         <div class="corpo">
           <div class="nome"><i>✨</i><a class="vai" href="/evento/2026-12-18-onlife-una-serata-in-gioco-2-appuntamento/">OnLife: una serata in gioco, 2° appuntamento</a></div>
-          <div class="dove">Clusone <span class="zona">Valli</span> </div>
+          <div class="dove">Clusone <span class="zona" data-z="Valli">Valli</span> </div>
         </div>
         <div class="prezzo nd">n.d.</div>
       </li><li data-cat="teatro">
         <div class="ora">20:30</div>
         <div class="corpo">
           <div class="nome"><i>🎭</i><a class="vai" href="/evento/2026-12-18-rosencratz-e-guildenstern-sono-morti/">Rosencratz e Guildenstern sono morti</a></div>
-          <div class="dove"><a href="/locale/teatro-donizetti-bergamo/">Teatro Donizetti, Bergamo</a> <span class="zona">Centro</span> </div>
+          <div class="dove"><a href="/locale/teatro-donizetti-bergamo/">Teatro Donizetti, Bergamo</a> <span class="zona" data-z="Centro">Centro</span> </div>
         </div>
         <div class="prezzo pay">45€</div>
       </li><li data-cat="incontro">
         <div class="ora">20:45</div>
         <div class="corpo">
           <div class="nome"><i>📚</i><a class="vai" href="/evento/2026-12-18-alcide-pierantozzi/">Alcide Pierantozzi</a></div>
-          <div class="dove">Sala delle Carrozze, Villa di Serio <span class="zona">Valli</span> </div>
+          <div class="dove">Sala delle Carrozze, Villa di Serio <span class="zona" data-z="Valli">Valli</span> </div>
         </div>
         <div class="prezzo nd">n.d.</div>
       </li><li data-cat="sagra">
         <div class="ora">20:45</div>
         <div class="corpo">
           <div class="nome"><i>🎉</i><a class="vai" href="/evento/2026-12-18-canti-e-poesia-in-compagnia/">Canti e poesia in compagnia</a></div>
-          <div class="dove">Oratorio Don Antonio Seghezzi, Premolo <span class="zona">Valli</span> </div>
+          <div class="dove">Oratorio Don Antonio Seghezzi, Premolo <span class="zona" data-z="Valli">Valli</span> </div>
         </div>
         <div class="prezzo">gratis</div>
       </li><li data-cat="sagra">
         <div class="ora">20:45</div>
         <div class="corpo">
           <div class="nome"><i>🎉</i><a class="vai" href="/evento/2026-12-18-tombola-letteraria-di-natale/">Tombola letteraria di Natale</a></div>
-          <div class="dove">Biblioteca di Bottanuco, Bottanuco <span class="zona">Isola</span> </div>
+          <div class="dove">Biblioteca di Bottanuco, Bottanuco <span class="zona" data-z="Isola">Isola</span> </div>
         </div>
         <div class="prezzo">gratis</div>
       </li><li data-cat="live">
         <div class="ora">21:00</div>
         <div class="corpo">
           <div class="nome"><i>🎸</i><a class="vai" href="/evento/2026-12-18-accademia-musicale-treviglio-in-concerto/">Accademia Musicale Treviglio in concerto</a></div>
-          <div class="dove">Santuario Madonna delle Lacrime, Treviglio <span class="zona">Bassa</span> </div>
+          <div class="dove">Santuario Madonna delle Lacrime, Treviglio <span class="zona" data-z="Bassa">Bassa</span> </div>
         </div>
         <div class="prezzo">gratis</div>
       </li><li data-cat="dj">
         <div class="ora">21:00</div>
         <div class="corpo">
           <div class="nome"><i>🎧</i><a class="vai" href="/evento/2026-12-18-btmnt/">BTMNT</a></div>
-          <div class="dove"><a href="/locale/ninfea-social-club-sorisole/">Ninfea Social Club, Sorisole</a> <span class="zona">Centro</span> </div>
+          <div class="dove"><a href="/locale/ninfea-social-club-sorisole/">Ninfea Social Club, Sorisole</a> <span class="zona" data-z="Centro">Centro</span> </div>
           <div class="kw"><span>techno</span><span>percussioni live</span></div>
         </div>
         <div class="prezzo">gratis</div>
@@ -221,7 +234,7 @@
         <div class="ora">21:00</div>
         <div class="corpo">
           <div class="nome"><i>🎸</i><a class="vai" href="/evento/2026-12-18-ballate-orobiche/">Ballate Orobiche</a></div>
-          <div class="dove"><a href="/locale/ink-club-bergamo/">Ink Club, Bergamo</a> <span class="zona">Centro</span> </div>
+          <div class="dove"><a href="/locale/ink-club-bergamo/">Ink Club, Bergamo</a> <span class="zona" data-z="Centro">Centro</span> </div>
           <div class="kw"><span>folk</span><span>country</span></div>
         </div>
         <div class="prezzo nd">n.d.</div>
@@ -229,7 +242,7 @@
         <div class="ora">21:00</div>
         <div class="corpo">
           <div class="nome"><i>🍷</i><a class="vai" href="/evento/2026-12-18-cena-cantata-bell-atmosfera/">Cena cantata Bell'Atmosfera</a></div>
-          <div class="dove"><a href="/locale/bobadilla-dalmine/">Bobadilla, Dalmine</a> <span class="zona">Bassa</span> </div>
+          <div class="dove"><a href="/locale/bobadilla-dalmine/">Bobadilla, Dalmine</a> <span class="zona" data-z="Bassa">Bassa</span> </div>
           <div class="kw"><span>cena cantata</span><span>anni '80</span><span>anni '90</span></div>
         </div>
         <div class="prezzo nd">n.d.</div>
@@ -237,77 +250,77 @@
         <div class="ora">21:00</div>
         <div class="corpo">
           <div class="nome"><i>🍹</i><a class="vai" href="/evento/2026-12-18-cena-cantata-con-umberto-e-rudy-smaila/">Cena cantata con Umberto e Rudy Smaila</a></div>
-          <div class="dove">Brò, Bergamo <span class="zona">Centro</span> </div>
+          <div class="dove">Brò, Bergamo <span class="zona" data-z="Centro">Centro</span> </div>
         </div>
         <div class="prezzo nd">n.d.</div>
       </li><li data-cat="live">
         <div class="ora">21:00</div>
         <div class="corpo">
           <div class="nome"><i>🎸</i><a class="vai" href="/evento/2026-12-18-concerto-di-natale-in-parrocchia-s-giuliano/">Concerto di Natale in Parrocchia S. Giuliano</a></div>
-          <div class="dove">Chiesa parrocchiale San Giuliano, Albino <span class="zona">Valli</span> </div>
+          <div class="dove">Chiesa parrocchiale San Giuliano, Albino <span class="zona" data-z="Valli">Valli</span> </div>
         </div>
         <div class="prezzo nd">n.d.</div>
       </li><li data-cat="live">
         <div class="ora">21:00</div>
         <div class="corpo">
           <div class="nome"><i>🎸</i><a class="vai" href="/evento/2026-12-18-dr-faust-e-simone-pirola-in-concerto/">Dr Faust e Simone Pirola in concerto</a></div>
-          <div class="dove">Drink Responsibly Club, Spinone al Lago <span class="zona">Valli</span> </div>
+          <div class="dove">Drink Responsibly Club, Spinone al Lago <span class="zona" data-z="Valli">Valli</span> </div>
         </div>
         <div class="prezzo nd">n.d.</div>
       </li><li data-cat="incontro">
         <div class="ora">21:00</div>
         <div class="corpo">
           <div class="nome"><i>📚</i><a class="vai" href="/evento/2026-12-18-incontro-con-paola-negroni/">Incontro con Paola Negroni</a></div>
-          <div class="dove">Club Alpino Italiano, Albino <span class="zona">Valli</span> </div>
+          <div class="dove">Club Alpino Italiano, Albino <span class="zona" data-z="Valli">Valli</span> </div>
         </div>
         <div class="prezzo nd">n.d.</div>
       </li><li data-cat="incontro">
         <div class="ora">21:00</div>
         <div class="corpo">
           <div class="nome"><i>📚</i><a class="vai" href="/evento/2026-12-18-india-un-viaggio-con-i-libri/">India: un viaggio con i libri</a></div>
-          <div class="dove">Sede CAI, Albino <span class="zona">Valli</span> </div>
+          <div class="dove">Sede CAI, Albino <span class="zona" data-z="Valli">Valli</span> </div>
         </div>
         <div class="prezzo">gratis</div>
       </li><li data-cat="aperitivo">
         <div class="ora">21:00</div>
         <div class="corpo">
           <div class="nome"><i>🍹</i><a class="vai" href="/evento/2026-12-18-karaoke-con-seba/">Karaoke con Seba</a></div>
-          <div class="dove">Via Giovanni Carnovali, Bergamo <span class="zona">Centro</span> </div>
+          <div class="dove">Via Giovanni Carnovali, Bergamo <span class="zona" data-z="Centro">Centro</span> </div>
         </div>
         <div class="prezzo nd">n.d.</div>
       </li><li data-cat="aperitivo">
         <div class="ora">21:00</div>
         <div class="corpo">
           <div class="nome"><i>🍹</i><a class="vai" href="/evento/2026-12-18-karaoke-con-silvia/">Karaoke con Silvia</a></div>
-          <div class="dove"><a href="/locale/il-pirata-lurano/">Il Pirata, Lurano</a> <span class="zona">Bassa</span> </div>
+          <div class="dove"><a href="/locale/il-pirata-lurano/">Il Pirata, Lurano</a> <span class="zona" data-z="Bassa">Bassa</span> </div>
         </div>
         <div class="prezzo nd">n.d.</div>
       </li><li data-cat="live">
         <div class="ora">21:00</div>
         <div class="corpo">
           <div class="nome"><i>🎸</i><a class="vai" href="/evento/2026-12-18-natale-1914/">Natale 1914</a></div>
-          <div class="dove">Chiesa San Michele Arcangelo, Mapello <span class="zona">Isola</span> </div>
+          <div class="dove">Chiesa San Michele Arcangelo, Mapello <span class="zona" data-z="Isola">Isola</span> </div>
         </div>
         <div class="prezzo">gratis</div>
       </li><li data-cat="incontro">
         <div class="ora">21:00</div>
         <div class="corpo">
           <div class="nome"><i>📚</i><a class="vai" href="/evento/2026-12-18-per-vivere-anzi-per-sopravvivere-memoria-di-un-natale-di-g/">Per vivere anzi, per sopravvivere. Memoria di un Natale di g</a></div>
-          <div class="dove">Sala Civica, Levate <span class="zona">Bassa</span> </div>
+          <div class="dove">Sala Civica, Levate <span class="zona" data-z="Bassa">Bassa</span> </div>
         </div>
         <div class="prezzo nd">n.d.</div>
       </li><li data-cat="live">
         <div class="ora">21:00</div>
         <div class="corpo">
           <div class="nome"><i>🎸</i><a class="vai" href="/evento/2026-12-18-philosophical-performance/">Philosophical performance</a></div>
-          <div class="dove"><a href="/locale/circolo-arci-maite-bergamo/">Circolo Arci Maite, Bergamo</a> <span class="zona">Centro</span> </div>
+          <div class="dove"><a href="/locale/circolo-arci-maite-bergamo/">Circolo Arci Maite, Bergamo</a> <span class="zona" data-z="Centro">Centro</span> </div>
         </div>
         <div class="prezzo nd">n.d.</div>
       </li><li data-cat="live">
         <div class="ora">21:00</div>
         <div class="corpo">
           <div class="nome"><i>🎸</i><a class="vai" href="/evento/2026-12-18-rude-night-chapter-2-opcio-k-95/">Rude Night Chapter 2: Opcio K-95</a></div>
-          <div class="dove">CSA Pacì Paciana, Bergamo <span class="zona">Centro</span> </div>
+          <div class="dove">CSA Pacì Paciana, Bergamo <span class="zona" data-z="Centro">Centro</span> </div>
           <div class="kw"><span>punk oi</span></div>
         </div>
         <div class="prezzo nd">n.d.</div>
@@ -315,7 +328,7 @@
         <div class="ora">21:30</div>
         <div class="corpo">
           <div class="nome"><i>🎸</i><a class="vai" href="/evento/2026-12-18-bardomagno/">BardoMagno</a></div>
-          <div class="dove"><a href="/locale/druso-ranica/">Druso, Ranica</a> <span class="zona">Valli</span> </div>
+          <div class="dove"><a href="/locale/druso-ranica/">Druso, Ranica</a> <span class="zona" data-z="Valli">Valli</span> </div>
           <div class="kw"><span>folk</span></div>
         </div>
         <div class="prezzo pay">26€</div>
@@ -323,7 +336,7 @@
         <div class="ora">21:30</div>
         <div class="corpo">
           <div class="nome"><i>🎧</i><a class="vai" href="/evento/2026-12-18-hi-fi-fever-andrea-passenger/">Hi-Fi Fever: Andrea Passenger</a></div>
-          <div class="dove">Sprint, Bergamo <span class="zona">Centro</span> </div>
+          <div class="dove">Sprint, Bergamo <span class="zona" data-z="Centro">Centro</span> </div>
           <div class="kw"><span>dj set</span></div>
         </div>
         <div class="prezzo nd">n.d.</div>
@@ -331,21 +344,21 @@
         <div class="ora">21:30</div>
         <div class="corpo">
           <div class="nome"><i>🍹</i><a class="vai" href="/evento/2026-12-18-karaoke-con-francesco/">Karaoke con Francesco</a></div>
-          <div class="dove">Via Ranica, Premolo <span class="zona">Valli</span> </div>
+          <div class="dove">Via Ranica, Premolo <span class="zona" data-z="Valli">Valli</span> </div>
         </div>
         <div class="prezzo nd">n.d.</div>
       </li><li data-cat="aperitivo">
         <div class="ora">21:30</div>
         <div class="corpo">
           <div class="nome"><i>🍹</i><a class="vai" href="/evento/2026-12-18-karaoke-con-francy/">Karaoke con Francy</a></div>
-          <div class="dove">Via Francesca, Verdello <span class="zona">Bassa</span> </div>
+          <div class="dove">Via Francesca, Verdello <span class="zona" data-z="Bassa">Bassa</span> </div>
         </div>
         <div class="prezzo nd">n.d.</div>
       </li><li data-cat="live">
         <div class="ora">21:30</div>
         <div class="corpo">
           <div class="nome"><i>🎸</i><a class="vai" href="/evento/2026-12-18-numax-sax-beats-in-concerto/">Numax Sax &amp; Beats in concerto</a></div>
-          <div class="dove"><a href="/locale/batik-orio-al-serio/">Batik, Orio al Serio</a> <span class="zona">Centro</span> </div>
+          <div class="dove"><a href="/locale/batik-orio-al-serio/">Batik, Orio al Serio</a> <span class="zona" data-z="Centro">Centro</span> </div>
           <div class="kw"><span>sax</span><span>house</span><span>musica italiana</span></div>
         </div>
         <div class="prezzo nd">n.d.</div>
@@ -353,14 +366,14 @@
         <div class="ora">21:30</div>
         <div class="corpo">
           <div class="nome"><i>🎸</i><a class="vai" href="/evento/2026-12-18-ondaradio-due-in-concerto/">Ondaradio Due in concerto</a></div>
-          <div class="dove"><a href="/locale/officina-del-luppolo-dalmine/">OFFICINA DEL LUPPOLO Dalmine, Dalmine</a> <span class="zona">Bassa</span> </div>
+          <div class="dove"><a href="/locale/officina-del-luppolo-dalmine/">OFFICINA DEL LUPPOLO Dalmine, Dalmine</a> <span class="zona" data-z="Bassa">Bassa</span> </div>
         </div>
         <div class="prezzo nd">n.d.</div>
       </li><li data-cat="live">
         <div class="ora">21:30</div>
         <div class="corpo">
           <div class="nome"><i>🎸</i><a class="vai" href="/evento/2026-12-18-tributo-moda-senzazione-moda/">Tributo Modà Senzazione Modà</a></div>
-          <div class="dove">Torcio’S Pizza DRINK&amp;FOOD, Villa di Serio <span class="zona">Valli</span> </div>
+          <div class="dove">Torcio’S Pizza DRINK&amp;FOOD, Villa di Serio <span class="zona" data-z="Valli">Valli</span> </div>
           <div class="kw"><span>tribute band</span><span>cena con musica</span></div>
         </div>
         <div class="prezzo nd">n.d.</div>
@@ -368,28 +381,28 @@
         <div class="ora">21:30</div>
         <div class="corpo">
           <div class="nome"><i>🎸</i><a class="vai" href="/evento/2026-12-18-tributo-olly-zona-olly/">Tributo Olly Zona Olly</a></div>
-          <div class="dove">OFFICINA DEL LUPPOLO SERIATE (EX BISBOCCIA), Seriate <span class="zona">Centro</span> </div>
+          <div class="dove">OFFICINA DEL LUPPOLO SERIATE (EX BISBOCCIA), Seriate <span class="zona" data-z="Centro">Centro</span> </div>
         </div>
         <div class="prezzo nd">n.d.</div>
       </li><li data-cat="live">
         <div class="ora">21:30</div>
         <div class="corpo">
           <div class="nome"><i>🎸</i><a class="vai" href="/evento/2026-12-18-wow-band-in-concerto/">Wow Band in concerto</a></div>
-          <div class="dove"><a href="/locale/via-don-luigi-sturzo-cenate-sotto/">Via Don Luigi Sturzo, Cenate Sotto</a> <span class="zona">Valli</span> </div>
+          <div class="dove"><a href="/locale/via-don-luigi-sturzo-cenate-sotto/">Via Don Luigi Sturzo, Cenate Sotto</a> <span class="zona" data-z="Valli">Valli</span> </div>
         </div>
         <div class="prezzo nd">n.d.</div>
       </li><li data-cat="dj">
         <div class="ora">22:00</div>
         <div class="corpo">
           <div class="nome"><i>🎧</i><a class="vai" href="/evento/2026-12-18-latinoamericano-con-dj-richy/">LatinoAmericano con Dj Richy</a></div>
-          <div class="dove">On Off, Calusco d'Adda <span class="zona">Isola</span> </div>
+          <div class="dove">On Off, Calusco d'Adda <span class="zona" data-z="Isola">Isola</span> </div>
         </div>
         <div class="prezzo nd">n.d.</div>
       </li><li data-cat="dj">
         <div class="ora">22:00</div>
         <div class="corpo">
           <div class="nome"><i>🎧</i><a class="vai" href="/evento/2026-12-18-side-a-vinyl-sessions-winstan/">Side A Vinyl Sessions: Winstan</a></div>
-          <div class="dove"><a href="/locale/in-croissanteria-lab-carobbio-degli-angeli/">In Croissanteria Lab, Carobbio degli Angeli</a> <span class="zona">Bassa</span> </div>
+          <div class="dove"><a href="/locale/in-croissanteria-lab-carobbio-degli-angeli/">In Croissanteria Lab, Carobbio degli Angeli</a> <span class="zona" data-z="Bassa">Bassa</span> </div>
           <div class="kw"><span>vinile</span></div>
         </div>
         <div class="prezzo nd">n.d.</div>
@@ -397,28 +410,28 @@
         <div class="ora">22:00</div>
         <div class="corpo">
           <div class="nome"><i>🎸</i><a class="vai" href="/evento/2026-12-18-tributo-lucio-battisti-due-mondi/">Tributo Lucio Battisti Due Mondi</a></div>
-          <div class="dove"><a href="/locale/keller-factory-curno/">Keller Factory, Curno</a> <span class="zona">Centro</span> </div>
+          <div class="dove"><a href="/locale/keller-factory-curno/">Keller Factory, Curno</a> <span class="zona" data-z="Centro">Centro</span> </div>
         </div>
         <div class="prezzo nd">n.d.</div>
       </li><li data-cat="live">
         <div class="ora">22:30</div>
         <div class="corpo">
           <div class="nome"><i>🎸</i><a class="vai" href="/evento/2026-12-18-berghem-irish-brigade-in-concerto/">Berghem Irish Brigade in concerto</a></div>
-          <div class="dove">Monangi Brew Pub, Dalmine <span class="zona">Bassa</span> </div>
+          <div class="dove">Monangi Brew Pub, Dalmine <span class="zona" data-z="Bassa">Bassa</span> </div>
         </div>
         <div class="prezzo nd">n.d.</div>
       </li><li data-cat="dj">
         <div class="ora">23:00</div>
         <div class="corpo">
           <div class="nome"><i>🎧</i><a class="vai" href="/evento/2026-12-18-musica-con-dj-paolo-arrigoni/">Musica con Dj Paolo Arrigoni</a></div>
-          <div class="dove"><a href="/locale/via-don-luigi-sturzo-cenate-sotto/">Via Don Luigi Sturzo, Cenate Sotto</a> <span class="zona">Valli</span> </div>
+          <div class="dove"><a href="/locale/via-don-luigi-sturzo-cenate-sotto/">Via Don Luigi Sturzo, Cenate Sotto</a> <span class="zona" data-z="Valli">Valli</span> </div>
         </div>
         <div class="prezzo nd">n.d.</div>
       </li><li data-cat="dj">
         <div class="ora">23:30<small>→ 04:00</small></div>
         <div class="corpo">
           <div class="nome"><i>🎧</i><a class="vai" href="/evento/2026-12-18-hardcore-night-sala-2/">Hardcore Night - sala 2</a></div>
-          <div class="dove"><a href="/locale/sabbie-mobili-chignolo-d-isola/">Sabbie Mobili, Chignolo d'Isola</a> <span class="zona">Isola</span> </div>
+          <div class="dove"><a href="/locale/sabbie-mobili-chignolo-d-isola/">Sabbie Mobili, Chignolo d'Isola</a> <span class="zona" data-z="Isola">Isola</span> </div>
           <div class="kw"><span>hardcore</span></div>
         </div>
         <div class="prezzo nd">n.d.</div>
@@ -426,7 +439,7 @@
         <div class="ora">—</div>
         <div class="corpo">
           <div class="nome"><i>🎧</i><a class="vai" href="/evento/2026-12-18-djset-by-dj-dach/">Djset by Dj Dach</a></div>
-          <div class="dove"><a href="/locale/jam-live-studio-nembro/">Jam Live Studio, Nembro</a> <span class="zona">Valli</span> </div>
+          <div class="dove"><a href="/locale/jam-live-studio-nembro/">Jam Live Studio, Nembro</a> <span class="zona" data-z="Valli">Valli</span> </div>
           <div class="kw"><span>dj set</span></div>
         </div>
         <div class="prezzo">gratis</div>
@@ -434,21 +447,21 @@
         <div class="ora">—</div>
         <div class="corpo">
           <div class="nome"><i>🎧</i><a class="vai" href="/evento/2026-12-18-euphoria/">Euphoria</a></div>
-          <div class="dove"><a href="/locale/bobadilla-dalmine/">Bobadilla, Dalmine</a> <span class="zona">Bassa</span> </div>
+          <div class="dove"><a href="/locale/bobadilla-dalmine/">Bobadilla, Dalmine</a> <span class="zona" data-z="Bassa">Bassa</span> </div>
         </div>
         <div class="prezzo nd">n.d.</div>
       </li><li data-cat="dj">
         <div class="ora">—</div>
         <div class="corpo">
           <div class="nome"><i>🎧</i><a class="vai" href="/evento/2026-12-18-levels/">Levels</a></div>
-          <div class="dove"><a href="/locale/zero-club-bergamo/">Zero Club, Bergamo</a> <span class="zona">Centro</span> </div>
+          <div class="dove"><a href="/locale/zero-club-bergamo/">Zero Club, Bergamo</a> <span class="zona" data-z="Centro">Centro</span> </div>
         </div>
         <div class="prezzo nd">n.d.</div>
       </li><li data-cat="dj">
         <div class="ora">—</div>
         <div class="corpo">
           <div class="nome"><i>🎧</i><a class="vai" href="/evento/2026-12-18-one-night-malemodels/">One night #malemodels</a></div>
-          <div class="dove"><a href="/locale/divina-grassobbio/">Divina, Grassobbio</a> <span class="zona">Centro</span> </div>
+          <div class="dove"><a href="/locale/divina-grassobbio/">Divina, Grassobbio</a> <span class="zona" data-z="Centro">Centro</span> </div>
           <div class="kw"><span>male models</span><span>calendario 2027</span></div>
         </div>
         <div class="prezzo nd">n.d.</div>
@@ -456,7 +469,7 @@
         <div class="ora">—</div>
         <div class="corpo">
           <div class="nome"><i>🎸</i><a class="vai" href="/evento/2026-12-18-open-jam-session/">Open Jam Session</a></div>
-          <div class="dove">UFO Rock Live, Mozzo <span class="zona">Centro</span> </div>
+          <div class="dove">UFO Rock Live, Mozzo <span class="zona" data-z="Centro">Centro</span> </div>
           <div class="kw"><span>jam session</span></div>
         </div>
         <div class="prezzo nd">n.d.</div>
@@ -464,7 +477,7 @@
         <div class="ora">—</div>
         <div class="corpo">
           <div class="nome"><i>🎉</i><a class="vai" href="/evento/2026-12-18-sagra-polenta-brasato-e-stracotto/">Sagra polenta, brasato e stracotto</a></div>
-          <div class="dove"><a href="/locale/nxt-station-bergamo/">NXT Bergamo, Bergamo</a> <span class="zona">Centro</span> </div>
+          <div class="dove"><a href="/locale/nxt-station-bergamo/">NXT Bergamo, Bergamo</a> <span class="zona" data-z="Centro">Centro</span> </div>
           <div class="kw"><span>polenta</span></div>
         </div>
         <div class="prezzo">gratis</div>
@@ -475,11 +488,12 @@
     <footer class="piede">
     <div class="occhiello"><span>Scrivici</span></div>
     <div class="contatti"><a href="https://instagram.com/eventibergamo" rel="noopener">@eventibergamo</a></div>
-    <div class="trame"><a href="/oggi/">Oggi</a><a href="/weekend/">Weekend</a><a href="/santa-lucia-bergamo/">Santa Lucia</a><a href="/mercatini-di-natale-bergamo/">Mercatini di Natale</a><a href="/capodanno-bergamo/">Capodanno</a><a href="/2026/12/">Dicembre 2026</a><a href="/cinema/">Cinema</a><a href="/discoteche/">Discoteche</a><a href="/zona/centro/">Centro</a><a href="/zona/valli/">Valli</a><a href="/zona/bassa/">Bassa</a><a href="/zona/isola/">Isola</a><a href="/categoria/dj/">Dj set / party</a><a href="/categoria/live/">Concerti e live</a><a href="/categoria/incontro/">Incontri e libri</a><a href="/categoria/sagra/">Sagre e feste</a><a href="/categoria/altro/">Altro</a><a href="/categoria/teatro/">Teatro e spettacoli</a><a href="/categoria/mercatino/">Mercatini</a><a href="/categoria/cinema/">Cinema e proiezioni</a><a href="/categoria/visita/">Visite guidate</a><a href="/categoria/famiglia/">Con i bambini</a><a href="/categoria/aperitivo/">Aperitivi e serate</a><a href="/categoria/cena/">Cene e degustazioni</a><a href="/categoria/danza/">Danza</a><a href="/categoria/laboratorio/">Laboratori</a><a href="/categoria/sport/">Sport e outdoor</a><a href="/categoria/mostra/">Mostre e arte</a><a href="/categoria/torneo/">Giochi e tornei</a><a href="/archivio/">Archivio</a></div>
     <p class="minuto">
       Dove c'è scritto <strong>n.d.</strong> il prezzo non è pubblicato dalle fonti: chiedi all'ingresso.
-      Gli orari possono cambiare — verifica sempre sul canale dell'organizzatore.<br>
-      <a href="/">Home</a> · <a href="/archivio/">Archivio</a> · <a href="/privacy/">Privacy e cookie</a> · Bergamo, città e provincia.</p>
+      Gli orari possono cambiare — verifica sempre sul canale dell'organizzatore.</p>
+    <p class="minuto"><a href="/">Home</a> · <a href="/cinema/">Cinema</a> · <a href="/archivio/">Archivio</a> · <a href="/privacy/">Privacy e cookie</a></p>
+    <p class="minuto piede-link"><a href="/stasera/">Stasera</a> · <a href="/gratis/">Gratis</a> · <a href="/concerti/">Concerti</a> · <a href="/bambini/">Con i bambini</a> · <a href="/aperitivi/">Aperitivi</a> · <a href="/serate-fisse/">Serate fisse</a> · <a href="/locandine/">Locandine</a> · <a href="/artisti/">Dj e artisti</a> · <a href="/calendari/">Calendari</a> · <a href="/numeri/">Bergamo in numeri</a> · <a href="/per-i-locali/">Per i locali</a></p>
+    <p class="minuto aspetto">Aspetto: <button type="button" class="link" data-aspetto="g" aria-pressed="false">Testo più grande</button> · <button type="button" class="link" data-aspetto="c" aria-pressed="false">Alto contrasto</button></p>
   </footer>
   </main>
 <script type="application/ld+json">{"@context":"https://schema.org","@type":"ItemList","name":"Eventi a Bergamo — venerdì 18 dicembre 2026","itemListElement":[{"@type":"ListItem","position":1,"item":{"@type":"Event","name":"Escursione invernale al Rifugio Albani","startDate":"2026-12-18T08:45:00+01:00","eventStatus":"https://schema.org/EventScheduled","eventAttendanceMode":"https://schema.org/OfflineEventAttendanceMode","location":{"@type":"Place","name":"Rifugio Albani","address":{"@type":"PostalAddress","addressRegion":"BG","addressCountry":"IT","addressLocality":"Colere"}},"url":"https://eventibergamo.it/evento/2026-12-18-escursione-invernale-al-rifugio-albani/","offers":{"@type":"Offer","priceCurrency":"EUR","availability":"https://schema.org/InStock","url":"https://www.ecodibergamo.it/eventi/eppen/dettaglio/outdoor/colere/escursione-invernale-al-rifugio-albani_308435/","price":"25"}}},{"@type":"ListItem","position":2,"item":{"@type":"Event","name":"Mercatino Villaggio di Natale","startDate":"2026-12-18T09:30:00+01:00","eventStatus":"https://schema.org/EventScheduled","eventAttendanceMode":"https://schema.org/OfflineEventAttendanceMode","location":{"@type":"Place","name":"Viale Papa Giovanni XXIII","address":{"@type":"PostalAddress","addressRegion":"BG","addressCountry":"IT","addressLocality":"Bergamo"}},"url":"https://eventibergamo.it/evento/2026-12-18-mercatino-villaggio-di-natale/"}},{"@type":"ListItem","position":3,"item":{"@type":"Event","name":"Busker Artisti di Strada","startDate":"2026-12-18T10:00:00+01:00","eventStatus":"https://schema.org/EventScheduled","eventAttendanceMode":"https://schema.org/OfflineEventAttendanceMode","location":{"@type":"Place","name":"Borgo Palazzo","address":{"@type":"PostalAddress","addressRegion":"BG","addressCountry":"IT","addressLocality":"Bergamo"}},"url":"https://eventibergamo.it/evento/2026-12-18-busker-artisti-di-strada/"}},{"@type":"ListItem","position":4,"item":{"@type":"Event","name":"Mercatino di Natale","startDate":"2026-12-18T10:00:00+01:00","eventStatus":"https://schema.org/EventScheduled","eventAttendanceMode":"https://schema.org/OfflineEventAttendanceMode","location":{"@type":"Place","name":"Lungolago Sarnico","address":{"@type":"PostalAddress","addressRegion":"BG","addressCountry":"IT","addressLocality":"Sarnico"}},"url":"https://eventibergamo.it/evento/2026-12-18-mercatino-di-natale/"}},{"@type":"ListItem","position":5,"item":{"@type":"Event","name":"Il benessere nell'anziano","startDate":"2026-12-18T14:00:00+01:00","eventStatus":"https://schema.org/EventScheduled","eventAttendanceMode":"https://schema.org/OfflineEventAttendanceMode","location":{"@type":"Place","name":"Centro Diurno Anziani (CDA)","address":{"@type":"PostalAddress","addressRegion":"BG","addressCountry":"IT","addressLocality":"Dalmine"}},"url":"https://eventibergamo.it/evento/2026-12-18-il-benessere-nell-anziano/","offers":{"@type":"Offer","priceCurrency":"EUR","availability":"https://schema.org/InStock","url":"https://www.comune.dalmine.bg.it/it/eventi/il-benessere-nell-anziano-734143-736788","price":"0"}}},{"@type":"ListItem","position":6,"item":{"@type":"Event","name":"Laboratorio Oculus","startDate":"2026-12-18T15:00:00+01:00","eventStatus":"https://schema.org/EventScheduled","eventAttendanceMode":"https://schema.org/OfflineEventAttendanceMode","location":{"@type":"Place","name":"Centro Civico di San Bernardino","address":{"@type":"PostalAddress","addressRegion":"BG","addressCountry":"IT","addressLocality":"Caravaggio"}},"url":"https://eventibergamo.it/evento/2026-12-18-laboratorio-oculus/","offers":{"@type":"Offer","priceCurrency":"EUR","availability":"https://schema.org/InStock","url":"https://www.comune.caravaggio.bg.it/it/eventi/laboratorio-oculus-734009","price":"0"}}},{"@type":"ListItem","position":7,"item":{"@type":"Event","name":"Valori Tattili: l’Accamina Carrara raccontata da persone cie","startDate":"2026-12-18T15:00:00+01:00","eventStatus":"https://schema.org/EventScheduled","eventAttendanceMode":"https://schema.org/OfflineEventAttendanceMode","location":{"@type":"Place","name":"Accademia Carrara","address":{"@type":"PostalAddress","addressRegion":"BG","addressCountry":"IT","addressLocality":"Bergamo"}},"url":"https://eventibergamo.it/evento/2026-12-18-valori-tattili-laccamina-carrara-raccontata-da-persone-cie/","offers":{"@type":"Offer","priceCurrency":"EUR","availability":"https://schema.org/InStock","url":"https://www.ecodibergamo.it/eventi/eppen/dettaglio/visite_guidate/bergamo/valori-tattili-laccamina-carrara-raccontata-da-persone-cieche_306172/","price":"0"}}},{"@type":"ListItem","position":8,"item":{"@type":"Event","name":"Arriva Babbo Natale a Caravaggio","startDate":"2026-12-18T16:00:00+01:00","eventStatus":"https://schema.org/EventScheduled","eventAttendanceMode":"https://schema.org/OfflineEventAttendanceMode","location":{"@type":"Place","name":"Piazza Locatelli","address":{"@type":"PostalAddress","addressRegion":"BG","addressCountry":"IT","addressLocality":"Caravaggio"}},"url":"https://eventibergamo.it/evento/2026-12-18-arriva-babbo-natale-a-caravaggio/","offers":{"@type":"Offer","priceCurrency":"EUR","availability":"https://schema.org/InStock","url":"https://www.comune.caravaggio.bg.it/it/eventi/arriva-babbo-natale-a-caravaggio","price":"0"}}},{"@type":"ListItem","position":9,"item":{"@type":"Event","name":"Gruppo di lettura del venerdì","startDate":"2026-12-18T16:00:00+01:00","eventStatus":"https://schema.org/EventScheduled","eventAttendanceMode":"https://schema.org/OfflineEventAttendanceMode","location":{"@type":"Place","name":"Spazio HUB","address":{"@type":"PostalAddress","addressRegion":"BG","addressCountry":"IT","addressLocality":"Treviglio"}},"url":"https://eventibergamo.it/evento/2026-12-18-gruppo-di-lettura-del-venerdi/","offers":{"@type":"Offer","priceCurrency":"EUR","availability":"https://schema.org/InStock","url":"https://www.ecodibergamo.it/eventi/eppen/dettaglio/letteratura/treviglio/gruppo-di-lettura-del-venerdi_306105/","price":"0"}}},{"@type":"ListItem","position":10,"item":{"@type":"Event","name":"I libri del cuore","startDate":"2026-12-18T16:30:00+01:00","eventStatus":"https://schema.org/EventScheduled","eventAttendanceMode":"https://schema.org/OfflineEventAttendanceMode","location":{"@type":"Place","name":"Biblioteca Caversazzi","address":{"@type":"PostalAddress","addressRegion":"BG","addressCountry":"IT","addressLocality":"Bergamo"}},"url":"https://eventibergamo.it/evento/2026-12-18-i-libri-del-cuore/","offers":{"@type":"Offer","priceCurrency":"EUR","availability":"https://schema.org/InStock","url":"https://www.ecodibergamo.it/eventi/eppen/dettaglio/letteratura/bergamo/i-libri-del-cuore_305965/","price":"0"}}},{"@type":"ListItem","position":11,"item":{"@type":"Event","name":"Rudolph, la renna raccontastorie","startDate":"2026-12-18T16:30:00+01:00","eventStatus":"https://schema.org/EventScheduled","eventAttendanceMode":"https://schema.org/OfflineEventAttendanceMode","location":{"@type":"Place","name":"Palazzo comunale","address":{"@type":"PostalAddress","addressRegion":"BG","addressCountry":"IT","addressLocality":"Treviglio"}},"url":"https://eventibergamo.it/evento/2026-12-18-rudolph-la-renna-raccontastorie/","offers":{"@type":"Offer","priceCurrency":"EUR","availability":"https://schema.org/InStock","url":"https://www.ecodibergamo.it/eventi/eppen/dettaglio/bambini/treviglio/rudolph-la-renna-raccontastorie-lettura-animata_308445/","price":"0"}}},{"@type":"ListItem","position":12,"item":{"@type":"Event","name":"Visita guidata serale con aperitivo","startDate":"2026-12-18T17:30:00+01:00","eventStatus":"https://schema.org/EventScheduled","eventAttendanceMode":"https://schema.org/OfflineEventAttendanceMode","location":{"@type":"Place","name":"Palazzo Moroni","address":{"@type":"PostalAddress","addressRegion":"BG","addressCountry":"IT","addressLocality":"Bergamo"}},"url":"https://eventibergamo.it/evento/2026-12-18-visita-guidata-serale-con-aperitivo/","offers":{"@type":"Offer","priceCurrency":"EUR","availability":"https://schema.org/InStock","url":"https://www.ecodibergamo.it/eventi/eppen/dettaglio/food/bergamo/visita-guidata-serale-con-aperitivo_307987/","price":"40"}}},{"@type":"ListItem","position":13,"item":{"@type":"Event","name":"Sagra del Porsèl","startDate":"2026-12-18T19:00:00+01:00","eventStatus":"https://schema.org/EventScheduled","eventAttendanceMode":"https://schema.org/OfflineEventAttendanceMode","location":{"@type":"Place","name":"Palaspirà","address":{"@type":"PostalAddress","addressRegion":"BG","addressCountry":"IT","addressLocality":"Spirano"}},"url":"https://eventibergamo.it/evento/2026-12-18-sagra-del-porsel/","offers":{"@type":"Offer","priceCurrency":"EUR","availability":"https://schema.org/InStock","url":"https://www.ecodibergamo.it/eventi/eppen/dettaglio/food/spirano/12a-sagra-del-porsel_308230/","price":"0"}}},{"@type":"ListItem","position":14,"item":{"@type":"Event","name":"Serata di Natale","startDate":"2026-12-18T19:00:00+01:00","eventStatus":"https://schema.org/EventScheduled","eventAttendanceMode":"https://schema.org/OfflineEventAttendanceMode","location":{"@type":"Place","name":"Crazy Padel","address":{"@type":"PostalAddress","addressRegion":"BG","addressCountry":"IT","addressLocality":"Treviolo"}},"url":"https://eventibergamo.it/evento/2026-12-18-serata-di-natale/","keywords":"panettone, brindisi"}},{"@type":"ListItem","position":15,"item":{"@type":"Event","name":"Totem happy b-day","startDate":"2026-12-18T19:30:00+01:00","eventStatus":"https://schema.org/EventScheduled","eventAttendanceMode":"https://schema.org/OfflineEventAttendanceMode","location":{"@type":"Place","name":"Totem Brewing","address":{"@type":"PostalAddress","addressRegion":"BG","addressCountry":"IT","addressLocality":"Scanzorosciate"}},"url":"https://eventibergamo.it/evento/2026-12-18-totem-happy-b-day/","endDate":"2026-12-19T01:00:00+01:00","keywords":"compleanno"}},{"@type":"ListItem","position":16,"item":{"@type":"Event","name":"The Hazzard Country Dance","startDate":"2026-12-18T20:00:00+01:00","eventStatus":"https://schema.org/EventScheduled","eventAttendanceMode":"https://schema.org/OfflineEventAttendanceMode","location":{"@type":"Place","name":"NXT Bergamo","address":{"@type":"PostalAddress","addressRegion":"BG","addressCountry":"IT","addressLocality":"Bergamo"}},"url":"https://eventibergamo.it/evento/2026-12-18-the-hazzard-country-dance/","offers":{"@type":"Offer","priceCurrency":"EUR","availability":"https://schema.org/InStock","url":"https://www.instagram.com/p/DgcyDteC6JW/","price":"0"},"keywords":"country, balli in linea"}},{"@type":"ListItem","position":17,"item":{"@type":"Event","name":"In montibus de Val Ardexie","startDate":"2026-12-18T20:30:00+01:00","eventStatus":"https://schema.org/EventScheduled","eventAttendanceMode":"https://schema.org/OfflineEventAttendanceMode","location":{"@type":"Place","name":"Comune di Ardesio","address":{"@type":"PostalAddress","addressRegion":"BG","addressCountry":"IT","addressLocality":"Ardesio"}},"url":"https://eventibergamo.it/evento/2026-12-18-in-montibus-de-val-ardexie/","offers":{"@type":"Offer","priceCurrency":"EUR","availability":"https://schema.org/InStock","url":"https://www.ecodibergamo.it/eventi/eppen/dettaglio/incontri/ardesio/ricerca-in-montibus-de-val-ardexie_308172/","price":"0"}}},{"@type":"ListItem","position":18,"item":{"@type":"Event","name":"OnLife: una serata in gioco, 2° appuntamento","startDate":"2026-12-18T20:30:00+01:00","eventStatus":"https://schema.org/EventScheduled","eventAttendanceMode":"https://schema.org/OfflineEventAttendanceMode","location":{"@type":"Place","name":"Clusone","address":{"@type":"PostalAddress","addressRegion":"BG","addressCountry":"IT","addressLocality":"Clusone"}},"url":"https://eventibergamo.it/evento/2026-12-18-onlife-una-serata-in-gioco-2-appuntamento/"}},{"@type":"ListItem","position":19,"item":{"@type":"Event","name":"Rosencratz e Guildenstern sono morti","startDate":"2026-12-18T20:30:00+01:00","eventStatus":"https://schema.org/EventScheduled","eventAttendanceMode":"https://schema.org/OfflineEventAttendanceMode","location":{"@type":"Place","name":"Teatro Donizetti","address":{"@type":"PostalAddress","addressRegion":"BG","addressCountry":"IT","addressLocality":"Bergamo"}},"url":"https://eventibergamo.it/evento/2026-12-18-rosencratz-e-guildenstern-sono-morti/","offers":{"@type":"Offer","priceCurrency":"EUR","availability":"https://schema.org/InStock","url":"https://www.ecodibergamo.it/eventi/eppen/dettaglio/teatro/bergamo/rosencratz-e-guildenstern-sono-morti_306446/","price":"45"}}},{"@type":"ListItem","position":20,"item":{"@type":"Event","name":"Alcide Pierantozzi","startDate":"2026-12-18T20:45:00+01:00","eventStatus":"https://schema.org/EventScheduled","eventAttendanceMode":"https://schema.org/OfflineEventAttendanceMode","location":{"@type":"Place","name":"Sala delle Carrozze","address":{"@type":"PostalAddress","addressRegion":"BG","addressCountry":"IT","addressLocality":"Villa di Serio"}},"url":"https://eventibergamo.it/evento/2026-12-18-alcide-pierantozzi/"}},{"@type":"ListItem","position":21,"item":{"@type":"Event","name":"Canti e poesia in compagnia","startDate":"2026-12-18T20:45:00+01:00","eventStatus":"https://schema.org/EventScheduled","eventAttendanceMode":"https://schema.org/OfflineEventAttendanceMode","location":{"@type":"Place","name":"Oratorio Don Antonio Seghezzi","address":{"@type":"PostalAddress","addressRegion":"BG","addressCountry":"IT","addressLocality":"Premolo"}},"url":"https://eventibergamo.it/evento/2026-12-18-canti-e-poesia-in-compagnia/","offers":{"@type":"Offer","priceCurrency":"EUR","availability":"https://schema.org/InStock","url":"https://www.ecodibergamo.it/eventi/eppen/dettaglio/manifestazioni/premolo/canti-e-poesia-in-compagnia_308462/","price":"0"}}},{"@type":"ListItem","position":22,"item":{"@type":"Event","name":"Tombola letteraria di Natale","startDate":"2026-12-18T20:45:00+01:00","eventStatus":"https://schema.org/EventScheduled","eventAttendanceMode":"https://schema.org/OfflineEventAttendanceMode","location":{"@type":"Place","name":"Biblioteca di Bottanuco","address":{"@type":"PostalAddress","addressRegion":"BG","addressCountry":"IT","addressLocality":"Bottanuco"}},"url":"https://eventibergamo.it/evento/2026-12-18-tombola-letteraria-di-natale/","offers":{"@type":"Offer","priceCurrency":"EUR","availability":"https://schema.org/InStock","url":"https://www.ecodibergamo.it/eventi/eppen/dettaglio/incontri/bottanuco/tombola-letteraria-di-natale_308242/","price":"0"}}},{"@type":"ListItem","position":23,"item":{"@type":"Event","name":"Accademia Musicale Treviglio in concerto","startDate":"2026-12-18T21:00:00+01:00","eventStatus":"https://schema.org/EventScheduled","eventAttendanceMode":"https://schema.org/OfflineEventAttendanceMode","location":{"@type":"Place","name":"Santuario Madonna delle Lacrime","address":{"@type":"PostalAddress","addressRegion":"BG","addressCountry":"IT","addressLocality":"Treviglio"}},"url":"https://eventibergamo.it/evento/2026-12-18-accademia-musicale-treviglio-in-concerto/","offers":{"@type":"Offer","priceCurrency":"EUR","availability":"https://schema.org/InStock","url":"https://www.eventi.bergamo.it/evento/%f0%9f%8e%b8-accademia-musicale-treviglio-in-concerto-santuario-madonna-lacrime-treviglio/","price":"0"}}},{"@type":"ListItem","position":24,"item":{"@type":"Event","name":"BTMNT","startDate":"2026-12-18T21:00:00+01:00","eventStatus":"https://schema.org/EventScheduled","eventAttendanceMode":"https://schema.org/OfflineEventAttendanceMode","location":{"@type":"Place","name":"Ninfea Social Club","address":{"@type":"PostalAddress","addressRegion":"BG","addressCountry":"IT","addressLocality":"Sorisole"}},"url":"https://eventibergamo.it/evento/2026-12-18-btmnt/","offers":{"@type":"Offer","priceCurrency":"EUR","availability":"https://schema.org/InStock","url":"https://www.instagram.com/reel/DgfrPXhImsr/","price":"0"},"keywords":"techno, percussioni live"}},{"@type":"ListItem","position":25,"item":{"@type":"Event","name":"Ballate Orobiche","startDate":"2026-12-18T21:00:00+01:00","eventStatus":"https://schema.org/EventScheduled","eventAttendanceMode":"https://schema.org/OfflineEventAttendanceMode","location":{"@type":"Place","name":"Ink Club","address":{"@type":"PostalAddress","addressRegion":"BG","addressCountry":"IT","addressLocality":"Bergamo"}},"url":"https://eventibergamo.it/evento/2026-12-18-ballate-orobiche/","keywords":"folk, country"}},{"@type":"ListItem","position":26,"item":{"@type":"Event","name":"Cena cantata Bell'Atmosfera","startDate":"2026-12-18T21:00:00+01:00","eventStatus":"https://schema.org/EventScheduled","eventAttendanceMode":"https://schema.org/OfflineEventAttendanceMode","location":{"@type":"Place","name":"Bobadilla","address":{"@type":"PostalAddress","addressRegion":"BG","addressCountry":"IT","addressLocality":"Dalmine"}},"url":"https://eventibergamo.it/evento/2026-12-18-cena-cantata-bell-atmosfera/","keywords":"cena cantata, anni '80, anni '90"}},{"@type":"ListItem","position":27,"item":{"@type":"Event","name":"Cena cantata con Umberto e Rudy Smaila","startDate":"2026-12-18T21:00:00+01:00","eventStatus":"https://schema.org/EventScheduled","eventAttendanceMode":"https://schema.org/OfflineEventAttendanceMode","location":{"@type":"Place","name":"Brò","address":{"@type":"PostalAddress","addressRegion":"BG","addressCountry":"IT","addressLocality":"Bergamo"}},"url":"https://eventibergamo.it/evento/2026-12-18-cena-cantata-con-umberto-e-rudy-smaila/"}},{"@type":"ListItem","position":28,"item":{"@type":"Event","name":"Concerto di Natale in Parrocchia S. Giuliano","startDate":"2026-12-18T21:00:00+01:00","eventStatus":"https://schema.org/EventScheduled","eventAttendanceMode":"https://schema.org/OfflineEventAttendanceMode","location":{"@type":"Place","name":"Chiesa parrocchiale San Giuliano","address":{"@type":"PostalAddress","addressRegion":"BG","addressCountry":"IT","addressLocality":"Albino"}},"url":"https://eventibergamo.it/evento/2026-12-18-concerto-di-natale-in-parrocchia-s-giuliano/"}},{"@type":"ListItem","position":29,"item":{"@type":"Event","name":"Dr Faust e Simone Pirola in concerto","startDate":"2026-12-18T21:00:00+01:00","eventStatus":"https://schema.org/EventScheduled","eventAttendanceMode":"https://schema.org/OfflineEventAttendanceMode","location":{"@type":"Place","name":"Drink Responsibly Club","address":{"@type":"PostalAddress","addressRegion":"BG","addressCountry":"IT","addressLocality":"Spinone al Lago"}},"url":"https://eventibergamo.it/evento/2026-12-18-dr-faust-e-simone-pirola-in-concerto/"}},{"@type":"ListItem","position":30,"item":{"@type":"Event","name":"Incontro con Paola Negroni","startDate":"2026-12-18T21:00:00+01:00","eventStatus":"https://schema.org/EventScheduled","eventAttendanceMode":"https://schema.org/OfflineEventAttendanceMode","location":{"@type":"Place","name":"Club Alpino Italiano","address":{"@type":"PostalAddress","addressRegion":"BG","addressCountry":"IT","addressLocality":"Albino"}},"url":"https://eventibergamo.it/evento/2026-12-18-incontro-con-paola-negroni/"}},{"@type":"ListItem","position":31,"item":{"@type":"Event","name":"India: un viaggio con i libri","startDate":"2026-12-18T21:00:00+01:00","eventStatus":"https://schema.org/EventScheduled","eventAttendanceMode":"https://schema.org/OfflineEventAttendanceMode","location":{"@type":"Place","name":"Sede CAI","address":{"@type":"PostalAddress","addressRegion":"BG","addressCountry":"IT","addressLocality":"Albino"}},"url":"https://eventibergamo.it/evento/2026-12-18-india-un-viaggio-con-i-libri/","offers":{"@type":"Offer","priceCurrency":"EUR","availability":"https://schema.org/InStock","url":"https://www.ecodibergamo.it/eventi/eppen/dettaglio/incontri/albino/afghanistan-un-viaggio-nel-paese-dei-contrasti_306243/","price":"0"}}},{"@type":"ListItem","position":32,"item":{"@type":"Event","name":"Karaoke con Seba","startDate":"2026-12-18T21:00:00+01:00","eventStatus":"https://schema.org/EventScheduled","eventAttendanceMode":"https://schema.org/OfflineEventAttendanceMode","location":{"@type":"Place","name":"Via Giovanni Carnovali","address":{"@type":"PostalAddress","addressRegion":"BG","addressCountry":"IT","addressLocality":"Bergamo"}},"url":"https://eventibergamo.it/evento/2026-12-18-karaoke-con-seba/"}},{"@type":"ListItem","position":33,"item":{"@type":"Event","name":"Karaoke con Silvia","startDate":"2026-12-18T21:00:00+01:00","eventStatus":"https://schema.org/EventScheduled","eventAttendanceMode":"https://schema.org/OfflineEventAttendanceMode","location":{"@type":"Place","name":"Il Pirata","address":{"@type":"PostalAddress","addressRegion":"BG","addressCountry":"IT","addressLocality":"Lurano"}},"url":"https://eventibergamo.it/evento/2026-12-18-karaoke-con-silvia/"}},{"@type":"ListItem","position":34,"item":{"@type":"Event","name":"Natale 1914","startDate":"2026-12-18T21:00:00+01:00","eventStatus":"https://schema.org/EventScheduled","eventAttendanceMode":"https://schema.org/OfflineEventAttendanceMode","location":{"@type":"Place","name":"Chiesa San Michele Arcangelo","address":{"@type":"PostalAddress","addressRegion":"BG","addressCountry":"IT","addressLocality":"Mapello"}},"url":"https://eventibergamo.it/evento/2026-12-18-natale-1914/","offers":{"@type":"Offer","priceCurrency":"EUR","availability":"https://schema.org/InStock","url":"https://www.ecodibergamo.it/eventi/eppen/dettaglio/musica/mapello/natale-1914_307990/","price":"0"}}},{"@type":"ListItem","position":35,"item":{"@type":"Event","name":"Per vivere anzi, per sopravvivere. Memoria di un Natale di g","startDate":"2026-12-18T21:00:00+01:00","eventStatus":"https://schema.org/EventScheduled","eventAttendanceMode":"https://schema.org/OfflineEventAttendanceMode","location":{"@type":"Place","name":"Sala Civica","address":{"@type":"PostalAddress","addressRegion":"BG","addressCountry":"IT","addressLocality":"Levate"}},"url":"https://eventibergamo.it/evento/2026-12-18-per-vivere-anzi-per-sopravvivere-memoria-di-un-natale-di-g/"}},{"@type":"ListItem","position":36,"item":{"@type":"Event","name":"Philosophical performance","startDate":"2026-12-18T21:00:00+01:00","eventStatus":"https://schema.org/EventScheduled","eventAttendanceMode":"https://schema.org/OfflineEventAttendanceMode","location":{"@type":"Place","name":"Circolo Arci Maite","address":{"@type":"PostalAddress","addressRegion":"BG","addressCountry":"IT","addressLocality":"Bergamo"}},"url":"https://eventibergamo.it/evento/2026-12-18-philosophical-performance/"}},{"@type":"ListItem","position":37,"item":{"@type":"Event","name":"Rude Night Chapter 2: Opcio K-95","startDate":"2026-12-18T21:00:00+01:00","eventStatus":"https://schema.org/EventScheduled","eventAttendanceMode":"https://schema.org/OfflineEventAttendanceMode","location":{"@type":"Place","name":"CSA Pacì Paciana","address":{"@type":"PostalAddress","addressRegion":"BG","addressCountry":"IT","addressLocality":"Bergamo"}},"url":"https://eventibergamo.it/evento/2026-12-18-rude-night-chapter-2-opcio-k-95/","keywords":"punk oi"}},{"@type":"ListItem","position":38,"item":{"@type":"Event","name":"BardoMagno","startDate":"2026-12-18T21:30:00+01:00","eventStatus":"https://schema.org/EventScheduled","eventAttendanceMode":"https://schema.org/OfflineEventAttendanceMode","location":{"@type":"Place","name":"Druso","address":{"@type":"PostalAddress","addressRegion":"BG","addressCountry":"IT","addressLocality":"Ranica"}},"url":"https://eventibergamo.it/evento/2026-12-18-bardomagno/","offers":{"@type":"Offer","priceCurrency":"EUR","availability":"https://schema.org/InStock","url":"https://www.eventi.bergamo.it/evento/%f0%9f%8e%b8-barbomagno-in-concerto-druso-ranica/","price":"26"},"keywords":"folk"}},{"@type":"ListItem","position":39,"item":{"@type":"Event","name":"Hi-Fi Fever: Andrea Passenger","startDate":"2026-12-18T21:30:00+01:00","eventStatus":"https://schema.org/EventScheduled","eventAttendanceMode":"https://schema.org/OfflineEventAttendanceMode","location":{"@type":"Place","name":"Sprint","address":{"@type":"PostalAddress","addressRegion":"BG","addressCountry":"IT","addressLocality":"Bergamo"}},"url":"https://eventibergamo.it/evento/2026-12-18-hi-fi-fever-andrea-passenger/","keywords":"dj set"}},{"@type":"ListItem","position":40,"item":{"@type":"Event","name":"Karaoke con Francesco","startDate":"2026-12-18T21:30:00+01:00","eventStatus":"https://schema.org/EventScheduled","eventAttendanceMode":"https://schema.org/OfflineEventAttendanceMode","location":{"@type":"Place","name":"Via Ranica","address":{"@type":"PostalAddress","addressRegion":"BG","addressCountry":"IT","addressLocality":"Premolo"}},"url":"https://eventibergamo.it/evento/2026-12-18-karaoke-con-francesco/"}},{"@type":"ListItem","position":41,"item":{"@type":"Event","name":"Karaoke con Francy","startDate":"2026-12-18T21:30:00+01:00","eventStatus":"https://schema.org/EventScheduled","eventAttendanceMode":"https://schema.org/OfflineEventAttendanceMode","location":{"@type":"Place","name":"Via Francesca","address":{"@type":"PostalAddress","addressRegion":"BG","addressCountry":"IT","addressLocality":"Verdello"}},"url":"https://eventibergamo.it/evento/2026-12-18-karaoke-con-francy/"}},{"@type":"ListItem","position":42,"item":{"@type":"Event","name":"Numax Sax & Beats in concerto","startDate":"2026-12-18T21:30:00+01:00","eventStatus":"https://schema.org/EventScheduled","eventAttendanceMode":"https://schema.org/OfflineEventAttendanceMode","location":{"@type":"Place","name":"Batik","address":{"@type":"PostalAddress","addressRegion":"BG","addressCountry":"IT","addressLocality":"Orio al Serio"}},"url":"https://eventibergamo.it/evento/2026-12-18-numax-sax-beats-in-concerto/","keywords":"sax, house, musica italiana"}},{"@type":"ListItem","position":43,"item":{"@type":"Event","name":"Ondaradio Due in concerto","startDate":"2026-12-18T21:30:00+01:00","eventStatus":"https://schema.org/EventScheduled","eventAttendanceMode":"https://schema.org/OfflineEventAttendanceMode","location":{"@type":"Place","name":"OFFICINA DEL LUPPOLO Dalmine","address":{"@type":"PostalAddress","addressRegion":"BG","addressCountry":"IT","addressLocality":"Dalmine"}},"url":"https://eventibergamo.it/evento/2026-12-18-ondaradio-due-in-concerto/"}},{"@type":"ListItem","position":44,"item":{"@type":"Event","name":"Tributo Modà Senzazione Modà","startDate":"2026-12-18T21:30:00+01:00","eventStatus":"https://schema.org/EventScheduled","eventAttendanceMode":"https://schema.org/OfflineEventAttendanceMode","location":{"@type":"Place","name":"Torcio’S Pizza DRINK&FOOD","address":{"@type":"PostalAddress","addressRegion":"BG","addressCountry":"IT","addressLocality":"Villa di Serio"}},"url":"https://eventibergamo.it/evento/2026-12-18-tributo-moda-senzazione-moda/","keywords":"tribute band, cena con musica"}},{"@type":"ListItem","position":45,"item":{"@type":"Event","name":"Tributo Olly Zona Olly","startDate":"2026-12-18T21:30:00+01:00","eventStatus":"https://schema.org/EventScheduled","eventAttendanceMode":"https://schema.org/OfflineEventAttendanceMode","location":{"@type":"Place","name":"OFFICINA DEL LUPPOLO SERIATE (EX BISBOCCIA)","address":{"@type":"PostalAddress","addressRegion":"BG","addressCountry":"IT","addressLocality":"Seriate"}},"url":"https://eventibergamo.it/evento/2026-12-18-tributo-olly-zona-olly/"}},{"@type":"ListItem","position":46,"item":{"@type":"Event","name":"Wow Band in concerto","startDate":"2026-12-18T21:30:00+01:00","eventStatus":"https://schema.org/EventScheduled","eventAttendanceMode":"https://schema.org/OfflineEventAttendanceMode","location":{"@type":"Place","name":"Via Don Luigi Sturzo","address":{"@type":"PostalAddress","addressRegion":"BG","addressCountry":"IT","addressLocality":"Cenate Sotto"}},"url":"https://eventibergamo.it/evento/2026-12-18-wow-band-in-concerto/"}},{"@type":"ListItem","position":47,"item":{"@type":"Event","name":"LatinoAmericano con Dj Richy","startDate":"2026-12-18T22:00:00+01:00","eventStatus":"https://schema.org/EventScheduled","eventAttendanceMode":"https://schema.org/OfflineEventAttendanceMode","location":{"@type":"Place","name":"On Off","address":{"@type":"PostalAddress","addressRegion":"BG","addressCountry":"IT","addressLocality":"Calusco d'Adda"}},"url":"https://eventibergamo.it/evento/2026-12-18-latinoamericano-con-dj-richy/"}},{"@type":"ListItem","position":48,"item":{"@type":"Event","name":"Side A Vinyl Sessions: Winstan","startDate":"2026-12-18T22:00:00+01:00","eventStatus":"https://schema.org/EventScheduled","eventAttendanceMode":"https://schema.org/OfflineEventAttendanceMode","location":{"@type":"Place","name":"In Croissanteria Lab","address":{"@type":"PostalAddress","addressRegion":"BG","addressCountry":"IT","addressLocality":"Carobbio degli Angeli"}},"url":"https://eventibergamo.it/evento/2026-12-18-side-a-vinyl-sessions-winstan/","keywords":"vinile"}},{"@type":"ListItem","position":49,"item":{"@type":"Event","name":"Tributo Lucio Battisti Due Mondi","startDate":"2026-12-18T22:00:00+01:00","eventStatus":"https://schema.org/EventScheduled","eventAttendanceMode":"https://schema.org/OfflineEventAttendanceMode","location":{"@type":"Place","name":"Keller Factory","address":{"@type":"PostalAddress","addressRegion":"BG","addressCountry":"IT","addressLocality":"Curno"}},"url":"https://eventibergamo.it/evento/2026-12-18-tributo-lucio-battisti-due-mondi/"}},{"@type":"ListItem","position":50,"item":{"@type":"Event","name":"Berghem Irish Brigade in concerto","startDate":"2026-12-18T22:30:00+01:00","eventStatus":"https://schema.org/EventScheduled","eventAttendanceMode":"https://schema.org/OfflineEventAttendanceMode","location":{"@type":"Place","name":"Monangi Brew Pub","address":{"@type":"PostalAddress","addressRegion":"BG","addressCountry":"IT","addressLocality":"Dalmine"}},"url":"https://eventibergamo.it/evento/2026-12-18-berghem-irish-brigade-in-concerto/"}},{"@type":"ListItem","position":51,"item":{"@type":"Event","name":"Musica con Dj Paolo Arrigoni","startDate":"2026-12-18T23:00:00+01:00","eventStatus":"https://schema.org/EventScheduled","eventAttendanceMode":"https://schema.org/OfflineEventAttendanceMode","location":{"@type":"Place","name":"Via Don Luigi Sturzo","address":{"@type":"PostalAddress","addressRegion":"BG","addressCountry":"IT","addressLocality":"Cenate Sotto"}},"url":"https://eventibergamo.it/evento/2026-12-18-musica-con-dj-paolo-arrigoni/"}},{"@type":"ListItem","position":52,"item":{"@type":"Event","name":"Hardcore Night - sala 2","startDate":"2026-12-18T23:30:00+01:00","eventStatus":"https://schema.org/EventScheduled","eventAttendanceMode":"https://schema.org/OfflineEventAttendanceMode","location":{"@type":"Place","name":"Sabbie Mobili","address":{"@type":"PostalAddress","addressRegion":"BG","addressCountry":"IT","addressLocality":"Chignolo d'Isola"}},"url":"https://eventibergamo.it/evento/2026-12-18-hardcore-night-sala-2/","endDate":"2026-12-19T04:00:00+01:00","keywords":"hardcore"}},{"@type":"ListItem","position":53,"item":{"@type":"Event","name":"Djset by Dj Dach","startDate":"2026-12-18","eventStatus":"https://schema.org/EventScheduled","eventAttendanceMode":"https://schema.org/OfflineEventAttendanceMode","location":{"@type":"Place","name":"Jam Live Studio","address":{"@type":"PostalAddress","addressRegion":"BG","addressCountry":"IT","addressLocality":"Nembro"}},"url":"https://eventibergamo.it/evento/2026-12-18-djset-by-dj-dach/","offers":{"@type":"Offer","priceCurrency":"EUR","availability":"https://schema.org/InStock","url":"https://www.instagram.com/p/DgX5FkaCPNU/","price":"0"},"keywords":"dj set"}},{"@type":"ListItem","position":54,"item":{"@type":"Event","name":"Euphoria","startDate":"2026-12-18","eventStatus":"https://schema.org/EventScheduled","eventAttendanceMode":"https://schema.org/OfflineEventAttendanceMode","location":{"@type":"Place","name":"Bobadilla","address":{"@type":"PostalAddress","addressRegion":"BG","addressCountry":"IT","addressLocality":"Dalmine"}},"url":"https://eventibergamo.it/evento/2026-12-18-euphoria/"}},{"@type":"ListItem","position":55,"item":{"@type":"Event","name":"Levels","startDate":"2026-12-18","eventStatus":"https://schema.org/EventScheduled","eventAttendanceMode":"https://schema.org/OfflineEventAttendanceMode","location":{"@type":"Place","name":"Zero Club","address":{"@type":"PostalAddress","addressRegion":"BG","addressCountry":"IT","addressLocality":"Bergamo"}},"url":"https://eventibergamo.it/evento/2026-12-18-levels/"}},{"@type":"ListItem","position":56,"item":{"@type":"Event","name":"One night #malemodels","startDate":"2026-12-18","eventStatus":"https://schema.org/EventScheduled","eventAttendanceMode":"https://schema.org/OfflineEventAttendanceMode","location":{"@type":"Place","name":"Divina","address":{"@type":"PostalAddress","addressRegion":"BG","addressCountry":"IT","addressLocality":"Grassobbio"}},"url":"https://eventibergamo.it/evento/2026-12-18-one-night-malemodels/","keywords":"male models, calendario 2027"}},{"@type":"ListItem","position":57,"item":{"@type":"Event","name":"Open Jam Session","startDate":"2026-12-18","eventStatus":"https://schema.org/EventScheduled","eventAttendanceMode":"https://schema.org/OfflineEventAttendanceMode","location":{"@type":"Place","name":"UFO Rock Live","address":{"@type":"PostalAddress","addressRegion":"BG","addressCountry":"IT","addressLocality":"Mozzo"}},"url":"https://eventibergamo.it/evento/2026-12-18-open-jam-session/","keywords":"jam session"}},{"@type":"ListItem","position":58,"item":{"@type":"Event","name":"Sagra polenta, brasato e stracotto","startDate":"2026-12-18","eventStatus":"https://schema.org/EventScheduled","eventAttendanceMode":"https://schema.org/OfflineEventAttendanceMode","location":{"@type":"Place","name":"NXT Bergamo","address":{"@type":"PostalAddress","addressRegion":"BG","addressCountry":"IT","addressLocality":"Bergamo"}},"url":"https://eventibergamo.it/evento/2026-12-18-sagra-polenta-brasato-e-stracotto/","offers":{"@type":"Offer","priceCurrency":"EUR","availability":"https://schema.org/InStock","url":"https://www.instagram.com/p/DgfWLCUiluR/","price":"0"},"keywords":"polenta"}}]}</script>
@@ -492,7 +506,7 @@ if(v)v.hidden=false;
 if(o===q){var h=document.querySelector(".giorno.corrente");if(h)h.classList.add("oggi");}
 })();
 </script>
-<script src="/app.js?v=a74e2bb2a4"></script>
+<script src="/app.js?v=f527339a58"></script>
 <script>(function(){var r=new URLSearchParams(location.search).get("ref");if(r&&/^[a-z0-9-]{1,30}$/i.test(r))window.goatcounter={referrer:r};})();</script><script data-goatcounter="https://eventibergamo.goatcounter.com/count" async src="/conta.js"></script>
 </body>
 </html>

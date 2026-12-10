@@ -25,23 +25,35 @@
 <meta name="theme-color" content="#1F1D1B" media="(prefers-color-scheme: dark)">
 <meta name="theme-color" content="#EFE6D6" media="(prefers-color-scheme: light)">
 <link rel="preload" href="/font/archivo-latin-400-normal.woff2" as="font" type="font/woff2" crossorigin>
-<link rel="stylesheet" href="/stile.css?v=f7afceaa23">
+<link rel="stylesheet" href="/stile.css?v=bb45da4b40">
+<script>/* Aspetto: testo più grande e alto contrasto, scelti dal piede (localStorage eb_aspetto, vedi /privacy/) */
+(function(){var h=document.documentElement,K="eb_aspetto",C={g:"testo-grande",c:"contrasto"};h.classList.add("js");
+function leggi(){try{return JSON.parse(localStorage.getItem(K)||"{}")}catch(e){return {}}}
+var a=leggi();for(var k in C)if(a[k])h.classList.add(C[k]);
+function segna(){document.querySelectorAll("[data-aspetto]").forEach(function(b){b.setAttribute("aria-pressed",h.classList.contains(C[b.dataset.aspetto]))})}
+document.addEventListener("DOMContentLoaded",segna);window.ebSegnaAspetto=segna;
+document.addEventListener("click",function(e){var b=e.target.closest&&e.target.closest("[data-aspetto]");if(!b)return;
+var k=b.dataset.aspetto,on=!h.classList.contains(C[k]);h.classList.toggle(C[k],on);var a=leggi();if(on)a[k]=1;else delete a[k];
+try{if(Object.keys(a).length)localStorage.setItem(K,JSON.stringify(a));else localStorage.removeItem(K)}catch(x){}segna();});})();</script>
+<link rel="alternate" hreflang="it" href="https://eventibergamo.it/zona/isola/">
+<link rel="alternate" hreflang="en" href="https://eventibergamo.it/en/zona/isola/">
+<link rel="alternate" hreflang="x-default" href="https://eventibergamo.it/zona/isola/">
 </head>
 <body>
   <main class="guscio" id="app">
     <header>
-      <div class="marchio"><a href="/"><span class="punto"></span><b>Eventibergamo</b></a></div>
+      <div class="marchio"><a href="/"><span class="punto"></span><b>Eventibergamo</b></a><nav class="lingua" aria-label="Lingua / Language"><a class="lingua-alt sel" href="/zona/isola/" hreflang="it" lang="it" aria-current="true">IT</a><a class="lingua-alt" href="/en/zona/isola/" hreflang="en" lang="en">EN</a></nav></div>
       <div class="occhiello"><span>Zona</span></div>
       <h1>Isola<em>a Bergamo</em></h1>
       <div class="pillola">63 in arrivo · 261 in tutto</div>
       <p class="sommario">L'Isola bergamasca: Ponte San Pietro, Bonate, Osio e i comuni fra Brembo e Adda.</p>
     </header>
-    
+    <nav class="tabs" aria-label="Calendario"><a class="tab cal-abbona" href="/calendari/#zona-isola">Ricevi queste date nel calendario del telefono →</a></nav>
     <section class="giorno" id="arrivo"><h2>In arrivo</h2><ul class="lista"><li data-cat="altro" class="primo">
         <div class="ora">21:00</div>
         <div class="corpo">
           <div class="nome"><i>✨</i><a class="vai" href="/evento/2026-12-10-4e-for-events/">4E_For_Events</a></div>
-          <div class="dove"><a href="/2026/12/10-giovedi/">giovedì 10 dicembre 2026</a> · Birra Miamal, Brembate <span class="zona">Isola</span> </div>
+          <div class="dove"><a href="/2026/12/10-giovedi/">giovedì 10 dicembre 2026</a> · Birra Miamal, Brembate <span class="zona" data-z="Isola">Isola</span> </div>
           <div class="kw"><span>musica dal vivo</span></div>
         </div>
         <div class="prezzo">gratis</div>
@@ -49,7 +61,7 @@
         <div class="ora">—</div>
         <div class="corpo">
           <div class="nome"><i>💃</i><a class="vai" href="/evento/2026-12-10-vai-di-liscio/">Vai di liscio</a></div>
-          <div class="dove"><a href="/2026/12/10-giovedi/">giovedì 10 dicembre 2026</a> · L'Oasi, Terno d'Isola <span class="zona">Isola</span> </div>
+          <div class="dove"><a href="/2026/12/10-giovedi/">giovedì 10 dicembre 2026</a> · L'Oasi, Terno d'Isola <span class="zona" data-z="Isola">Isola</span> </div>
           <div class="kw"><span>liscio</span><span>serata danzante</span></div>
         </div>
         <div class="prezzo nd">n.d.</div>
@@ -57,14 +69,14 @@
         <div class="ora">16:00</div>
         <div class="corpo">
           <div class="nome"><i>🧸</i><a class="vai" href="/evento/2026-12-11-aspettando-santa-lucia-e-il-natale-che-magia/">Aspettando Santa Lucia e il Natale... che magia!</a></div>
-          <div class="dove"><a href="/2026/12/11-venerdi/">venerdì 11 dicembre 2026</a> · Biblioteca di Bottanuco, Bottanuco <span class="zona">Isola</span> </div>
+          <div class="dove"><a href="/2026/12/11-venerdi/">venerdì 11 dicembre 2026</a> · Biblioteca di Bottanuco, Bottanuco <span class="zona" data-z="Isola">Isola</span> </div>
         </div>
         <div class="prezzo">gratis</div>
       </li><li data-cat="aperitivo">
         <div class="ora">18:00</div>
         <div class="corpo">
           <div class="nome"><i>🍹</i><a class="vai" href="/evento/2026-12-11-nunzio-rosanna-karaoke/">Nunzio &amp; Rosanna Karaoke</a></div>
-          <div class="dove"><a href="/2026/12/11-venerdi/">venerdì 11 dicembre 2026</a> · <a href="/locale/eleven-11-bonate-sotto/">Eleven 11, Bonate Sotto</a> <span class="zona">Isola</span> </div>
+          <div class="dove"><a href="/2026/12/11-venerdi/">venerdì 11 dicembre 2026</a> · <a href="/locale/eleven-11-bonate-sotto/">Eleven 11, Bonate Sotto</a> <span class="zona" data-z="Isola">Isola</span> </div>
           <div class="kw"><span>karaoke</span></div>
         </div>
         <div class="prezzo">gratis</div>
@@ -72,28 +84,28 @@
         <div class="ora">18:30</div>
         <div class="corpo">
           <div class="nome"><i>🎭</i><a class="vai" href="/evento/2026-12-11-in-volo-con-santa-lucia-spettacolo/">In volo con Santa Lucia Spettacolo</a></div>
-          <div class="dove"><a href="/2026/12/11-venerdi/">venerdì 11 dicembre 2026</a> · Piazza Vittorio Veneto, Brembate di Sopra <span class="zona">Isola</span> </div>
+          <div class="dove"><a href="/2026/12/11-venerdi/">venerdì 11 dicembre 2026</a> · Piazza Vittorio Veneto, Brembate di Sopra <span class="zona" data-z="Isola">Isola</span> </div>
         </div>
         <div class="prezzo nd">n.d.</div>
       </li><li data-cat="cinema">
         <div class="ora">21:00</div>
         <div class="corpo">
           <div class="nome"><i>🎬</i><a class="vai" href="/evento/2026-12-11-ciak-si-parla/">Ciak...si parla!</a></div>
-          <div class="dove"><a href="/2026/12/11-venerdi/">venerdì 11 dicembre 2026</a> · Biblioteca di Bottanuco, Bottanuco <span class="zona">Isola</span> </div>
+          <div class="dove"><a href="/2026/12/11-venerdi/">venerdì 11 dicembre 2026</a> · Biblioteca di Bottanuco, Bottanuco <span class="zona" data-z="Isola">Isola</span> </div>
         </div>
         <div class="prezzo">gratis</div>
       </li><li data-cat="visita">
         <div class="ora">21:00</div>
         <div class="corpo">
           <div class="nome"><i>🏛️</i><a class="vai" href="/evento/2026-12-11-lai-e-gia-qui-come-restare-umani-nellera-delle-macchine-p/">L’AI è già qui: come restare umani nell’era delle macchine p</a></div>
-          <div class="dove"><a href="/2026/12/11-venerdi/">venerdì 11 dicembre 2026</a> · <a href="/locale/parco-astronomico-la-torre-del-sole-brembate-di-sopra/">Parco Astronomico La Torre del Sole, Brembate di Sopra</a> <span class="zona">Isola</span> </div>
+          <div class="dove"><a href="/2026/12/11-venerdi/">venerdì 11 dicembre 2026</a> · <a href="/locale/parco-astronomico-la-torre-del-sole-brembate-di-sopra/">Parco Astronomico La Torre del Sole, Brembate di Sopra</a> <span class="zona" data-z="Isola">Isola</span> </div>
         </div>
         <div class="prezzo nd">n.d.</div>
       </li><li data-cat="danza">
         <div class="ora">22:00</div>
         <div class="corpo">
           <div class="nome"><i>💃</i><a class="vai" href="/evento/2026-12-11-latin-night/">Latin Night</a></div>
-          <div class="dove"><a href="/2026/12/11-venerdi/">venerdì 11 dicembre 2026</a> · <a href="/locale/decibel-club-chignolo-d-isola/">Decibel Club, Chignolo d'Isola</a> <span class="zona">Isola</span> </div>
+          <div class="dove"><a href="/2026/12/11-venerdi/">venerdì 11 dicembre 2026</a> · <a href="/locale/decibel-club-chignolo-d-isola/">Decibel Club, Chignolo d'Isola</a> <span class="zona" data-z="Isola">Isola</span> </div>
           <div class="kw"><span>latino</span><span>dj set</span></div>
         </div>
         <div class="prezzo pay">13€</div>
@@ -101,21 +113,21 @@
         <div class="ora">22:00</div>
         <div class="corpo">
           <div class="nome"><i>🎧</i><a class="vai" href="/evento/2026-12-11-perlage-coffee-lounge-bar/">Perlage Coffee &amp; Lounge Bar</a></div>
-          <div class="dove"><a href="/2026/12/11-venerdi/">venerdì 11 dicembre 2026</a> · Perlage Coffee &amp; Lounge Bar, Bonate Sopra <span class="zona">Isola</span> </div>
+          <div class="dove"><a href="/2026/12/11-venerdi/">venerdì 11 dicembre 2026</a> · Perlage Coffee &amp; Lounge Bar, Bonate Sopra <span class="zona" data-z="Isola">Isola</span> </div>
         </div>
         <div class="prezzo">gratis</div>
       </li><li data-cat="dj">
         <div class="ora">22:00</div>
         <div class="corpo">
           <div class="nome"><i>🎧</i><a class="vai" href="/evento/2026-12-11-vibes-dell-est-europa/">Vibes Dell'est Europa</a></div>
-          <div class="dove"><a href="/2026/12/11-venerdi/">venerdì 11 dicembre 2026</a> · J Club, Ponte San Pietro <span class="zona">Isola</span> </div>
+          <div class="dove"><a href="/2026/12/11-venerdi/">venerdì 11 dicembre 2026</a> · J Club, Ponte San Pietro <span class="zona" data-z="Isola">Isola</span> </div>
         </div>
         <div class="prezzo pay">15€</div>
       </li><li data-cat="dj">
         <div class="ora">23:00</div>
         <div class="corpo">
           <div class="nome"><i>🎧</i><a class="vai" href="/evento/2026-12-11-sempre-latino-al-ritrovo-brasil-di-ponte-san-pietro/">Friday Latin Party</a></div>
-          <div class="dove"><a href="/2026/12/11-venerdi/">venerdì 11 dicembre 2026</a> · <a href="/locale/ritrovo-brasil-ponte-san-pietro/">Ritrovo Brasil, Ponte San Pietro</a> <span class="zona">Isola</span> </div>
+          <div class="dove"><a href="/2026/12/11-venerdi/">venerdì 11 dicembre 2026</a> · <a href="/locale/ritrovo-brasil-ponte-san-pietro/">Ritrovo Brasil, Ponte San Pietro</a> <span class="zona" data-z="Isola">Isola</span> </div>
           <div class="kw"><span>latino</span><span>reggaeton</span></div>
         </div>
         <div class="prezzo nd">n.d.</div>
@@ -123,21 +135,21 @@
         <div class="ora">—</div>
         <div class="corpo">
           <div class="nome"><i>✨</i><a class="vai" href="/evento/2026-12-11-doppio-divertimento-sabbie-mobili/">Doppio Divertimento @ Sabbie Mobili!</a></div>
-          <div class="dove"><a href="/2026/12/11-venerdi/">venerdì 11 dicembre 2026</a> · <a href="/locale/sabbie-mobili-chignolo-d-isola/">Sabbie Mobili, Chignolo d'Isola</a> <span class="zona">Isola</span> </div>
+          <div class="dove"><a href="/2026/12/11-venerdi/">venerdì 11 dicembre 2026</a> · <a href="/locale/sabbie-mobili-chignolo-d-isola/">Sabbie Mobili, Chignolo d'Isola</a> <span class="zona" data-z="Isola">Isola</span> </div>
         </div>
         <div class="prezzo nd">n.d.</div>
       </li><li data-cat="mercatino">
         <div class="ora">08:00</div>
         <div class="corpo">
           <div class="nome"><i>🛍️</i><a class="vai" href="/evento/2026-12-12-mercatino-dellantiquariato/">Mercatino dell’Antiquariato</a></div>
-          <div class="dove"><a href="/2026/12/12-sabato/">sabato 12 dicembre 2026</a> · Piazza Della Libertà, Ponte San Pietro <span class="zona">Isola</span> </div>
+          <div class="dove"><a href="/2026/12/12-sabato/">sabato 12 dicembre 2026</a> · Piazza Della Libertà, Ponte San Pietro <span class="zona" data-z="Isola">Isola</span> </div>
         </div>
         <div class="prezzo nd">n.d.</div>
       </li><li data-cat="famiglia">
         <div class="ora">10:00</div>
         <div class="corpo">
           <div class="nome"><i>🧸</i><a class="vai" href="/evento/2026-12-12-la-casa-di-babbo-natale/">La Casa di Babbo Natale</a></div>
-          <div class="dove"><a href="/2026/12/12-sabato/">sabato 12 dicembre 2026</a> · <a href="/locale/agriturismo-sadira-calusco-d-adda/">Agriturismo Sadira, Calusco d'Adda</a> <span class="zona">Isola</span> </div>
+          <div class="dove"><a href="/2026/12/12-sabato/">sabato 12 dicembre 2026</a> · <a href="/locale/agriturismo-sadira-calusco-d-adda/">Agriturismo Sadira, Calusco d'Adda</a> <span class="zona" data-z="Isola">Isola</span> </div>
           <div class="kw"><span>natale</span><span>bambini</span><span>babbo natale</span></div>
         </div>
         <div class="prezzo nd">n.d.</div>
@@ -145,42 +157,42 @@
         <div class="ora">10:00</div>
         <div class="corpo">
           <div class="nome"><i>🖼️</i><a class="vai" href="/evento/2026-12-12-segno-e-colore/">Segno e colore</a></div>
-          <div class="dove"><a href="/2026/12/12-sabato/">sabato 12 dicembre 2026</a> · Sala Fallaci, Ponte San Pietro <span class="zona">Isola</span> </div>
+          <div class="dove"><a href="/2026/12/12-sabato/">sabato 12 dicembre 2026</a> · Sala Fallaci, Ponte San Pietro <span class="zona" data-z="Isola">Isola</span> </div>
         </div>
         <div class="prezzo nd">n.d.</div>
       </li><li data-cat="mercatino">
         <div class="ora">14:00</div>
         <div class="corpo">
           <div class="nome"><i>🛍️</i><a class="vai" href="/evento/2026-12-12-mercatino-di-natale-solza/">Mercatino di Natale</a></div>
-          <div class="dove"><a href="/2026/12/12-sabato/">sabato 12 dicembre 2026</a> · Castello Colleoni di Solza, Solza <span class="zona">Isola</span> </div>
+          <div class="dove"><a href="/2026/12/12-sabato/">sabato 12 dicembre 2026</a> · Castello Colleoni di Solza, Solza <span class="zona" data-z="Isola">Isola</span> </div>
         </div>
         <div class="prezzo nd">n.d.</div>
       </li><li data-cat="sagra">
         <div class="ora">14:00</div>
         <div class="corpo">
           <div class="nome"><i>🎉</i><a class="vai" href="/evento/2026-12-12-christmas-village/">Christmas Village</a></div>
-          <div class="dove"><a href="/2026/12/12-sabato/">sabato 12 dicembre 2026</a> · Viale Rimembranze, Bonate Sotto <span class="zona">Isola</span> </div>
+          <div class="dove"><a href="/2026/12/12-sabato/">sabato 12 dicembre 2026</a> · Viale Rimembranze, Bonate Sotto <span class="zona" data-z="Isola">Isola</span> </div>
         </div>
         <div class="prezzo">gratis</div>
       </li><li data-cat="teatro">
         <div class="ora">16:30</div>
         <div class="corpo">
           <div class="nome"><i>🎭</i><a class="vai" href="/evento/2026-12-12-aspettando-santa-lucia-ponte-san-pietro/">Aspettando Santa Lucia</a></div>
-          <div class="dove"><a href="/2026/12/12-sabato/">sabato 12 dicembre 2026</a> · Centro polifunzionale UFO, Ponte San Pietro <span class="zona">Isola</span> </div>
+          <div class="dove"><a href="/2026/12/12-sabato/">sabato 12 dicembre 2026</a> · Centro polifunzionale UFO, Ponte San Pietro <span class="zona" data-z="Isola">Isola</span> </div>
         </div>
         <div class="prezzo">gratis</div>
       </li><li data-cat="visita">
         <div class="ora">17:30</div>
         <div class="corpo">
           <div class="nome"><i>🏛️</i><a class="vai" href="/evento/2026-12-12-saturno-e-il-cielo-dinverno/">Saturno e il Cielo d’Inverno</a></div>
-          <div class="dove"><a href="/2026/12/12-sabato/">sabato 12 dicembre 2026</a> · <a href="/locale/parco-astronomico-la-torre-del-sole-brembate-di-sopra/">Parco Astronomico La Torre del Sole, Brembate di Sopra</a> <span class="zona">Isola</span> </div>
+          <div class="dove"><a href="/2026/12/12-sabato/">sabato 12 dicembre 2026</a> · <a href="/locale/parco-astronomico-la-torre-del-sole-brembate-di-sopra/">Parco Astronomico La Torre del Sole, Brembate di Sopra</a> <span class="zona" data-z="Isola">Isola</span> </div>
         </div>
         <div class="prezzo nd">n.d.</div>
       </li><li data-cat="cena">
         <div class="ora">18:00</div>
         <div class="corpo">
           <div class="nome"><i>🍷</i><a class="vai" href="/evento/2026-12-12-cena-cantata-e-karaoke/">Cena Cantata e Karaoke</a></div>
-          <div class="dove"><a href="/2026/12/12-sabato/">sabato 12 dicembre 2026</a> · <a href="/locale/eleven-11-bonate-sotto/">Eleven 11, Bonate Sotto</a> <span class="zona">Isola</span> </div>
+          <div class="dove"><a href="/2026/12/12-sabato/">sabato 12 dicembre 2026</a> · <a href="/locale/eleven-11-bonate-sotto/">Eleven 11, Bonate Sotto</a> <span class="zona" data-z="Isola">Isola</span> </div>
           <div class="kw"><span>karaoke</span><span>cena cantata</span></div>
         </div>
         <div class="prezzo">gratis</div>
@@ -188,14 +200,14 @@
         <div class="ora">21:00</div>
         <div class="corpo">
           <div class="nome"><i>🎸</i><a class="vai" href="/evento/2026-12-12-gospel-the-golden-guys/">Gospel The Golden Guys</a></div>
-          <div class="dove"><a href="/2026/12/12-sabato/">sabato 12 dicembre 2026</a> · Piazza Papa Giovanni XXIII, Suisio <span class="zona">Isola</span> </div>
+          <div class="dove"><a href="/2026/12/12-sabato/">sabato 12 dicembre 2026</a> · Piazza Papa Giovanni XXIII, Suisio <span class="zona" data-z="Isola">Isola</span> </div>
         </div>
         <div class="prezzo nd">n.d.</div>
       </li><li data-cat="dj">
         <div class="ora">21:30</div>
         <div class="corpo">
           <div class="nome"><i>🎧</i><a class="vai" href="/evento/2026-12-12-play-that-funky-music/">Play that Funky Music</a></div>
-          <div class="dove"><a href="/2026/12/12-sabato/">sabato 12 dicembre 2026</a> · Easy Drink and Food, Capriate San Gervasio <span class="zona">Isola</span> </div>
+          <div class="dove"><a href="/2026/12/12-sabato/">sabato 12 dicembre 2026</a> · Easy Drink and Food, Capriate San Gervasio <span class="zona" data-z="Isola">Isola</span> </div>
           <div class="kw"><span>vinili</span><span>sax dal vivo</span></div>
         </div>
         <div class="prezzo">gratis</div>
@@ -203,14 +215,14 @@
         <div class="ora">21:30</div>
         <div class="corpo">
           <div class="nome"><i>🎧</i><a class="vai" href="/evento/2026-12-12-revival-con-dj-tragnoz/">Revival con Dj Tragnoz</a></div>
-          <div class="dove"><a href="/2026/12/12-sabato/">sabato 12 dicembre 2026</a> · On Off, Calusco d'Adda <span class="zona">Isola</span> </div>
+          <div class="dove"><a href="/2026/12/12-sabato/">sabato 12 dicembre 2026</a> · On Off, Calusco d'Adda <span class="zona" data-z="Isola">Isola</span> </div>
         </div>
         <div class="prezzo nd">n.d.</div>
       </li><li data-cat="danza">
         <div class="ora">22:00</div>
         <div class="corpo">
           <div class="nome"><i>💃</i><a class="vai" href="/evento/2026-12-12-latin-night-sala-1/">Latin Night - sala 1</a></div>
-          <div class="dove"><a href="/2026/12/12-sabato/">sabato 12 dicembre 2026</a> · <a href="/locale/decibel-club-chignolo-d-isola/">Decibel Club, Chignolo d'Isola</a> <span class="zona">Isola</span> </div>
+          <div class="dove"><a href="/2026/12/12-sabato/">sabato 12 dicembre 2026</a> · <a href="/locale/decibel-club-chignolo-d-isola/">Decibel Club, Chignolo d'Isola</a> <span class="zona" data-z="Isola">Isola</span> </div>
           <div class="kw"><span>latino</span><span>dj set</span></div>
         </div>
         <div class="prezzo pay">13€</div>
@@ -218,7 +230,7 @@
         <div class="ora">22:00</div>
         <div class="corpo">
           <div class="nome"><i>💃</i><a class="vai" href="/evento/2026-12-12-liscio-con-orchestra-sala-2/">Liscio con orchestra - sala 2</a></div>
-          <div class="dove"><a href="/2026/12/12-sabato/">sabato 12 dicembre 2026</a> · <a href="/locale/decibel-club-chignolo-d-isola/">Decibel Club, Chignolo d'Isola</a> <span class="zona">Isola</span> </div>
+          <div class="dove"><a href="/2026/12/12-sabato/">sabato 12 dicembre 2026</a> · <a href="/locale/decibel-club-chignolo-d-isola/">Decibel Club, Chignolo d'Isola</a> <span class="zona" data-z="Isola">Isola</span> </div>
           <div class="kw"><span>liscio</span><span>orchestra</span></div>
         </div>
         <div class="prezzo pay">13€</div>
@@ -226,7 +238,7 @@
         <div class="ora">23:00</div>
         <div class="corpo">
           <div class="nome"><i>🎧</i><a class="vai" href="/evento/2026-12-12-sabado-latino/">Sabado Latino</a></div>
-          <div class="dove"><a href="/2026/12/12-sabato/">sabato 12 dicembre 2026</a> · <a href="/locale/ritrovo-brasil-ponte-san-pietro/">Ritrovo Brasil, Ponte San Pietro</a> <span class="zona">Isola</span> </div>
+          <div class="dove"><a href="/2026/12/12-sabato/">sabato 12 dicembre 2026</a> · <a href="/locale/ritrovo-brasil-ponte-san-pietro/">Ritrovo Brasil, Ponte San Pietro</a> <span class="zona" data-z="Isola">Isola</span> </div>
           <div class="kw"><span>latino</span><span>salsa</span><span>bachata</span></div>
         </div>
         <div class="prezzo">gratis</div>
@@ -234,7 +246,7 @@
         <div class="ora">23:30<small>→ 04:00</small></div>
         <div class="corpo">
           <div class="nome"><i>🎧</i><a class="vai" href="/evento/2026-12-12-sabbie-on-saturday/">Sabbie Explosión</a></div>
-          <div class="dove"><a href="/2026/12/12-sabato/">sabato 12 dicembre 2026</a> · <a href="/locale/sabbie-mobili-chignolo-d-isola/">Sabbie Mobili, Chignolo d'Isola</a> <span class="zona">Isola</span> </div>
+          <div class="dove"><a href="/2026/12/12-sabato/">sabato 12 dicembre 2026</a> · <a href="/locale/sabbie-mobili-chignolo-d-isola/">Sabbie Mobili, Chignolo d'Isola</a> <span class="zona" data-z="Isola">Isola</span> </div>
           <div class="kw"><span>afro</span><span>world music</span></div>
         </div>
         <div class="prezzo nd">n.d.</div>
@@ -242,7 +254,7 @@
         <div class="ora">—</div>
         <div class="corpo">
           <div class="nome"><i>🎸</i><a class="vai" href="/evento/2026-12-12-zeroni-tributo-a-renato-zero/">ZeroNi': tributo a Renato Zero</a></div>
-          <div class="dove"><a href="/2026/12/12-sabato/">sabato 12 dicembre 2026</a> · L'Oasi, Terno d'Isola <span class="zona">Isola</span> </div>
+          <div class="dove"><a href="/2026/12/12-sabato/">sabato 12 dicembre 2026</a> · L'Oasi, Terno d'Isola <span class="zona" data-z="Isola">Isola</span> </div>
           <div class="kw"><span>tributo</span></div>
         </div>
         <div class="prezzo nd">n.d.</div>
@@ -250,35 +262,35 @@
         <div class="ora">—</div>
         <div class="corpo">
           <div class="nome"><i>🎉</i><a class="vai" href="/evento/2026-12-12-a-solza-natale-con-le-associazioni-e-i-commercianti/">A Solza Natale con le associazioni e i commercianti</a></div>
-          <div class="dove"><a href="/2026/12/12-sabato/">sabato 12 dicembre 2026</a> · Solza <span class="zona">Isola</span> </div>
+          <div class="dove"><a href="/2026/12/12-sabato/">sabato 12 dicembre 2026</a> · Solza <span class="zona" data-z="Isola">Isola</span> </div>
         </div>
         <div class="prezzo nd">n.d.</div>
       </li><li data-cat="sagra">
         <div class="ora">—</div>
         <div class="corpo">
           <div class="nome"><i>🎉</i><a class="vai" href="/evento/2026-12-12-festa-di-santa-lucia-a-suisio/">“Festa di Santa Lucia” a Suisio</a></div>
-          <div class="dove"><a href="/2026/12/12-sabato/">sabato 12 dicembre 2026</a> · Suisio <span class="zona">Isola</span> </div>
+          <div class="dove"><a href="/2026/12/12-sabato/">sabato 12 dicembre 2026</a> · Suisio <span class="zona" data-z="Isola">Isola</span> </div>
         </div>
         <div class="prezzo nd">n.d.</div>
       </li><li data-cat="mercatino">
         <div class="ora">09:00</div>
         <div class="corpo">
           <div class="nome"><i>🛍️</i><a class="vai" href="/evento/2026-12-13-mercatino-di-natale-brembate/">Mercatino di Natale</a></div>
-          <div class="dove"><a href="/2026/12/13-domenica/">domenica 13 dicembre 2026</a> · Piazza Don Todeschini, Brembate <span class="zona">Isola</span> </div>
+          <div class="dove"><a href="/2026/12/13-domenica/">domenica 13 dicembre 2026</a> · Piazza Don Todeschini, Brembate <span class="zona" data-z="Isola">Isola</span> </div>
         </div>
         <div class="prezzo nd">n.d.</div>
       </li><li data-cat="mercatino">
         <div class="ora">09:00</div>
         <div class="corpo">
           <div class="nome"><i>🛍️</i><a class="vai" href="/evento/2026-12-13-mercatino-di-natale-madone/">Mercatino di Natale</a></div>
-          <div class="dove"><a href="/2026/12/13-domenica/">domenica 13 dicembre 2026</a> · Piazza San Giovanni, Madone <span class="zona">Isola</span> </div>
+          <div class="dove"><a href="/2026/12/13-domenica/">domenica 13 dicembre 2026</a> · Piazza San Giovanni, Madone <span class="zona" data-z="Isola">Isola</span> </div>
         </div>
         <div class="prezzo nd">n.d.</div>
       </li><li data-cat="famiglia">
         <div class="ora">10:00</div>
         <div class="corpo">
           <div class="nome"><i>🧸</i><a class="vai" href="/evento/2026-12-13-la-casa-di-babbo-natale/">La Casa di Babbo Natale</a></div>
-          <div class="dove"><a href="/2026/12/13-domenica/">domenica 13 dicembre 2026</a> · <a href="/locale/agriturismo-sadira-calusco-d-adda/">Agriturismo Sadira, Calusco d'Adda</a> <span class="zona">Isola</span> </div>
+          <div class="dove"><a href="/2026/12/13-domenica/">domenica 13 dicembre 2026</a> · <a href="/locale/agriturismo-sadira-calusco-d-adda/">Agriturismo Sadira, Calusco d'Adda</a> <span class="zona" data-z="Isola">Isola</span> </div>
           <div class="kw"><span>natale</span><span>bambini</span><span>babbo natale</span></div>
         </div>
         <div class="prezzo nd">n.d.</div>
@@ -286,56 +298,56 @@
         <div class="ora">10:30</div>
         <div class="corpo">
           <div class="nome"><i>🎉</i><a class="vai" href="/evento/2026-12-13-natale-d-incanto/">Natale d'Incanto</a></div>
-          <div class="dove"><a href="/2026/12/13-domenica/">domenica 13 dicembre 2026</a> · Piazza della Libertà, Ponte San Pietro <span class="zona">Isola</span> </div>
+          <div class="dove"><a href="/2026/12/13-domenica/">domenica 13 dicembre 2026</a> · Piazza della Libertà, Ponte San Pietro <span class="zona" data-z="Isola">Isola</span> </div>
         </div>
         <div class="prezzo nd">n.d.</div>
       </li><li data-cat="visita">
         <div class="ora">11:00</div>
         <div class="corpo">
           <div class="nome"><i>🏛️</i><a class="vai" href="/evento/2026-12-13-scopri-il-villaggio-operaio-di-crespi-d-adda/">Scopri il Villaggio Operaio di Crespi d'Adda</a></div>
-          <div class="dove"><a href="/2026/12/13-domenica/">domenica 13 dicembre 2026</a> · Villaggio operaio di Crespi d'Adda, sito UNESCO, Capriate San Gervasio <span class="zona">Isola</span> </div>
+          <div class="dove"><a href="/2026/12/13-domenica/">domenica 13 dicembre 2026</a> · Villaggio operaio di Crespi d'Adda, sito UNESCO, Capriate San Gervasio <span class="zona" data-z="Isola">Isola</span> </div>
         </div>
         <div class="prezzo pay">8€</div>
       </li><li data-cat="mercatino">
         <div class="ora">12:00</div>
         <div class="corpo">
           <div class="nome"><i>🛍️</i><a class="vai" href="/evento/2026-12-13-mercatino-di-natale-chignolo-d-isola/">Mercatino di Natale</a></div>
-          <div class="dove"><a href="/2026/12/13-domenica/">domenica 13 dicembre 2026</a> · Piazza Papa Giovanni XXIII, Chignolo d'Isola <span class="zona">Isola</span> </div>
+          <div class="dove"><a href="/2026/12/13-domenica/">domenica 13 dicembre 2026</a> · Piazza Papa Giovanni XXIII, Chignolo d'Isola <span class="zona" data-z="Isola">Isola</span> </div>
         </div>
         <div class="prezzo nd">n.d.</div>
       </li><li data-cat="teatro">
         <div class="ora">14:30</div>
         <div class="corpo">
           <div class="nome"><i>🎭</i><a class="vai" href="/evento/2026-12-13-il-miste/">Il Miste</a></div>
-          <div class="dove"><a href="/2026/12/13-domenica/">domenica 13 dicembre 2026</a> · <a href="/locale/parco-astronomico-la-torre-del-sole-brembate-di-sopra/">Parco Astronomico La Torre del Sole, Brembate di Sopra</a> <span class="zona">Isola</span> </div>
+          <div class="dove"><a href="/2026/12/13-domenica/">domenica 13 dicembre 2026</a> · <a href="/locale/parco-astronomico-la-torre-del-sole-brembate-di-sopra/">Parco Astronomico La Torre del Sole, Brembate di Sopra</a> <span class="zona" data-z="Isola">Isola</span> </div>
         </div>
         <div class="prezzo pay">15€</div>
       </li><li data-cat="visita">
         <div class="ora">15:45</div>
         <div class="corpo">
           <div class="nome"><i>🏛️</i><a class="vai" href="/evento/2026-12-13-il-sistema-solare-al-planetario/">Il Sistema Solare al Planetario</a></div>
-          <div class="dove"><a href="/2026/12/13-domenica/">domenica 13 dicembre 2026</a> · <a href="/locale/parco-astronomico-la-torre-del-sole-brembate-di-sopra/">Parco Astronomico La Torre del Sole, Brembate di Sopra</a> <span class="zona">Isola</span> </div>
+          <div class="dove"><a href="/2026/12/13-domenica/">domenica 13 dicembre 2026</a> · <a href="/locale/parco-astronomico-la-torre-del-sole-brembate-di-sopra/">Parco Astronomico La Torre del Sole, Brembate di Sopra</a> <span class="zona" data-z="Isola">Isola</span> </div>
         </div>
         <div class="prezzo pay">15€</div>
       </li><li data-cat="teatro">
         <div class="ora">16:30</div>
         <div class="corpo">
           <div class="nome"><i>🎭</i><a class="vai" href="/evento/2026-12-13-il-canto-di-natale/">Il canto di Natale</a></div>
-          <div class="dove"><a href="/2026/12/13-domenica/">domenica 13 dicembre 2026</a> · Teatro Auditorium, Barzana <span class="zona">Isola</span> </div>
+          <div class="dove"><a href="/2026/12/13-domenica/">domenica 13 dicembre 2026</a> · Teatro Auditorium, Barzana <span class="zona" data-z="Isola">Isola</span> </div>
         </div>
         <div class="prezzo nd">n.d.</div>
       </li><li data-cat="visita">
         <div class="ora">17:00</div>
         <div class="corpo">
           <div class="nome"><i>🏛️</i><a class="vai" href="/evento/2026-12-13-occhi-al-cielo/">Occhi al Cielo</a></div>
-          <div class="dove"><a href="/2026/12/13-domenica/">domenica 13 dicembre 2026</a> · <a href="/locale/parco-astronomico-la-torre-del-sole-brembate-di-sopra/">Parco Astronomico La Torre del Sole, Brembate di Sopra</a> <span class="zona">Isola</span> </div>
+          <div class="dove"><a href="/2026/12/13-domenica/">domenica 13 dicembre 2026</a> · <a href="/locale/parco-astronomico-la-torre-del-sole-brembate-di-sopra/">Parco Astronomico La Torre del Sole, Brembate di Sopra</a> <span class="zona" data-z="Isola">Isola</span> </div>
         </div>
         <div class="prezzo pay">0€</div>
       </li><li data-cat="aperitivo">
         <div class="ora">18:00</div>
         <div class="corpo">
           <div class="nome"><i>🍹</i><a class="vai" href="/evento/2026-12-13-karaoke-night/">Karaoke Night</a></div>
-          <div class="dove"><a href="/2026/12/13-domenica/">domenica 13 dicembre 2026</a> · <a href="/locale/eleven-11-bonate-sotto/">Eleven 11, Bonate Sotto</a> <span class="zona">Isola</span> </div>
+          <div class="dove"><a href="/2026/12/13-domenica/">domenica 13 dicembre 2026</a> · <a href="/locale/eleven-11-bonate-sotto/">Eleven 11, Bonate Sotto</a> <span class="zona" data-z="Isola">Isola</span> </div>
           <div class="kw"><span>karaoke</span></div>
         </div>
         <div class="prezzo">gratis</div>
@@ -343,14 +355,14 @@
         <div class="ora">20:30</div>
         <div class="corpo">
           <div class="nome"><i>✨</i><a class="vai" href="/evento/2026-12-13-lentamente-verso-est-un-anno-in-bicicletta-da-bergamo-alla/">LENTAMENTE VERSO EST – Un anno in bicicletta da Bergamo alla</a></div>
-          <div class="dove"><a href="/2026/12/13-domenica/">domenica 13 dicembre 2026</a> · Sala Polifunzionale &quot;Lidya Gelmi Cattaneo&quot;, Presezzo <span class="zona">Isola</span> </div>
+          <div class="dove"><a href="/2026/12/13-domenica/">domenica 13 dicembre 2026</a> · Sala Polifunzionale &quot;Lidya Gelmi Cattaneo&quot;, Presezzo <span class="zona" data-z="Isola">Isola</span> </div>
         </div>
         <div class="prezzo">gratis</div>
       </li><li data-cat="danza">
         <div class="ora">21:30</div>
         <div class="corpo">
           <div class="nome"><i>💃</i><a class="vai" href="/evento/2026-12-13-bachata-sensual-sala-1/">Bachata Sensual - sala 1</a></div>
-          <div class="dove"><a href="/2026/12/13-domenica/">domenica 13 dicembre 2026</a> · <a href="/locale/decibel-club-chignolo-d-isola/">Decibel Club, Chignolo d'Isola</a> <span class="zona">Isola</span> </div>
+          <div class="dove"><a href="/2026/12/13-domenica/">domenica 13 dicembre 2026</a> · <a href="/locale/decibel-club-chignolo-d-isola/">Decibel Club, Chignolo d'Isola</a> <span class="zona" data-z="Isola">Isola</span> </div>
           <div class="kw"><span>bachata</span><span>latino</span></div>
         </div>
         <div class="prezzo pay">10€</div>
@@ -358,7 +370,7 @@
         <div class="ora">21:30</div>
         <div class="corpo">
           <div class="nome"><i>💃</i><a class="vai" href="/evento/2026-12-13-latino-360-sala-2/">Latino 360 - sala 2</a></div>
-          <div class="dove"><a href="/2026/12/13-domenica/">domenica 13 dicembre 2026</a> · <a href="/locale/decibel-club-chignolo-d-isola/">Decibel Club, Chignolo d'Isola</a> <span class="zona">Isola</span> </div>
+          <div class="dove"><a href="/2026/12/13-domenica/">domenica 13 dicembre 2026</a> · <a href="/locale/decibel-club-chignolo-d-isola/">Decibel Club, Chignolo d'Isola</a> <span class="zona" data-z="Isola">Isola</span> </div>
           <div class="kw"><span>latino</span><span>dj set</span></div>
         </div>
         <div class="prezzo pay">10€</div>
@@ -366,14 +378,14 @@
         <div class="ora">—</div>
         <div class="corpo">
           <div class="nome"><i>🎉</i><a class="vai" href="/evento/2026-12-13-bancarelle-di-santa-lucia-a-chignolo-disola/">Bancarelle di Santa Lucia a Chignolo d’Isola</a></div>
-          <div class="dove"><a href="/2026/12/13-domenica/">domenica 13 dicembre 2026</a> · Chignolo d'Isola <span class="zona">Isola</span> </div>
+          <div class="dove"><a href="/2026/12/13-domenica/">domenica 13 dicembre 2026</a> · Chignolo d'Isola <span class="zona" data-z="Isola">Isola</span> </div>
         </div>
         <div class="prezzo nd">n.d.</div>
       </li><li data-cat="famiglia">
         <div class="ora">—</div>
         <div class="corpo">
           <div class="nome"><i>🧸</i><a class="vai" href="/evento/2026-12-13-family-christmas-day-con-bell-atmosfera/">Family Christmas Day con Bell'Atmosfera</a></div>
-          <div class="dove"><a href="/2026/12/13-domenica/">domenica 13 dicembre 2026</a> · Chignolo d'Isola, Chignolo d'Isola <span class="zona">Isola</span> </div>
+          <div class="dove"><a href="/2026/12/13-domenica/">domenica 13 dicembre 2026</a> · Chignolo d'Isola, Chignolo d'Isola <span class="zona" data-z="Isola">Isola</span> </div>
           <div class="kw"><span>natale</span></div>
         </div>
         <div class="prezzo nd">n.d.</div>
@@ -381,28 +393,28 @@
         <div class="ora">20:45</div>
         <div class="corpo">
           <div class="nome"><i>🎉</i><a class="vai" href="/evento/2026-12-18-tombola-letteraria-di-natale/">Tombola letteraria di Natale</a></div>
-          <div class="dove"><a href="/2026/12/18-venerdi/">venerdì 18 dicembre 2026</a> · Biblioteca di Bottanuco, Bottanuco <span class="zona">Isola</span> </div>
+          <div class="dove"><a href="/2026/12/18-venerdi/">venerdì 18 dicembre 2026</a> · Biblioteca di Bottanuco, Bottanuco <span class="zona" data-z="Isola">Isola</span> </div>
         </div>
         <div class="prezzo">gratis</div>
       </li><li data-cat="live">
         <div class="ora">21:00</div>
         <div class="corpo">
           <div class="nome"><i>🎸</i><a class="vai" href="/evento/2026-12-18-natale-1914/">Natale 1914</a></div>
-          <div class="dove"><a href="/2026/12/18-venerdi/">venerdì 18 dicembre 2026</a> · Chiesa San Michele Arcangelo, Mapello <span class="zona">Isola</span> </div>
+          <div class="dove"><a href="/2026/12/18-venerdi/">venerdì 18 dicembre 2026</a> · Chiesa San Michele Arcangelo, Mapello <span class="zona" data-z="Isola">Isola</span> </div>
         </div>
         <div class="prezzo">gratis</div>
       </li><li data-cat="dj">
         <div class="ora">22:00</div>
         <div class="corpo">
           <div class="nome"><i>🎧</i><a class="vai" href="/evento/2026-12-18-latinoamericano-con-dj-richy/">LatinoAmericano con Dj Richy</a></div>
-          <div class="dove"><a href="/2026/12/18-venerdi/">venerdì 18 dicembre 2026</a> · On Off, Calusco d'Adda <span class="zona">Isola</span> </div>
+          <div class="dove"><a href="/2026/12/18-venerdi/">venerdì 18 dicembre 2026</a> · On Off, Calusco d'Adda <span class="zona" data-z="Isola">Isola</span> </div>
         </div>
         <div class="prezzo nd">n.d.</div>
       </li><li data-cat="dj">
         <div class="ora">23:30<small>→ 04:00</small></div>
         <div class="corpo">
           <div class="nome"><i>🎧</i><a class="vai" href="/evento/2026-12-18-hardcore-night-sala-2/">Hardcore Night - sala 2</a></div>
-          <div class="dove"><a href="/2026/12/18-venerdi/">venerdì 18 dicembre 2026</a> · <a href="/locale/sabbie-mobili-chignolo-d-isola/">Sabbie Mobili, Chignolo d'Isola</a> <span class="zona">Isola</span> </div>
+          <div class="dove"><a href="/2026/12/18-venerdi/">venerdì 18 dicembre 2026</a> · <a href="/locale/sabbie-mobili-chignolo-d-isola/">Sabbie Mobili, Chignolo d'Isola</a> <span class="zona" data-z="Isola">Isola</span> </div>
           <div class="kw"><span>hardcore</span></div>
         </div>
         <div class="prezzo nd">n.d.</div>
@@ -410,7 +422,7 @@
         <div class="ora">10:00</div>
         <div class="corpo">
           <div class="nome"><i>🧸</i><a class="vai" href="/evento/2026-12-19-la-casa-di-babbo-natale/">La Casa di Babbo Natale</a></div>
-          <div class="dove"><a href="/2026/12/19-sabato/">sabato 19 dicembre 2026</a> · <a href="/locale/agriturismo-sadira-calusco-d-adda/">Agriturismo Sadira, Calusco d'Adda</a> <span class="zona">Isola</span> </div>
+          <div class="dove"><a href="/2026/12/19-sabato/">sabato 19 dicembre 2026</a> · <a href="/locale/agriturismo-sadira-calusco-d-adda/">Agriturismo Sadira, Calusco d'Adda</a> <span class="zona" data-z="Isola">Isola</span> </div>
           <div class="kw"><span>natale</span><span>bambini</span><span>babbo natale</span></div>
         </div>
         <div class="prezzo nd">n.d.</div>
@@ -418,14 +430,14 @@
         <div class="ora">12:00</div>
         <div class="corpo">
           <div class="nome"><i>✨</i><a class="vai" href="/evento/2026-12-19-presentazione-del-libro/">PRESENTAZIONE DEL LIBRO</a></div>
-          <div class="dove"><a href="/2026/12/19-sabato/">sabato 19 dicembre 2026</a> · Solza <span class="zona">Isola</span> </div>
+          <div class="dove"><a href="/2026/12/19-sabato/">sabato 19 dicembre 2026</a> · Solza <span class="zona" data-z="Isola">Isola</span> </div>
         </div>
         <div class="prezzo nd">n.d.</div>
       </li><li data-cat="famiglia">
         <div class="ora">16:30<small>→ 18:00</small></div>
         <div class="corpo">
           <div class="nome"><i>🧸</i><a class="vai" href="/evento/2026-12-19-crea-il-tuo-babbo-natale/">Crea il tuo Babbo Natale</a></div>
-          <div class="dove"><a href="/2026/12/19-sabato/">sabato 19 dicembre 2026</a> · L'Oasi, Terno d'Isola <span class="zona">Isola</span> </div>
+          <div class="dove"><a href="/2026/12/19-sabato/">sabato 19 dicembre 2026</a> · L'Oasi, Terno d'Isola <span class="zona" data-z="Isola">Isola</span> </div>
           <div class="kw"><span>laboratorio bimbi</span><span>natale</span></div>
         </div>
         <div class="prezzo nd">n.d.</div>
@@ -433,35 +445,35 @@
         <div class="ora">20:45</div>
         <div class="corpo">
           <div class="nome"><i>🎸</i><a class="vai" href="/evento/2026-12-19-henry-s-friends-choir/">Henry's friends choir</a></div>
-          <div class="dove"><a href="/2026/12/19-sabato/">sabato 19 dicembre 2026</a> · Sala della Comunità - Oratorio di Bottanuco, Bottanuco <span class="zona">Isola</span> </div>
+          <div class="dove"><a href="/2026/12/19-sabato/">sabato 19 dicembre 2026</a> · Sala della Comunità - Oratorio di Bottanuco, Bottanuco <span class="zona" data-z="Isola">Isola</span> </div>
         </div>
         <div class="prezzo">gratis</div>
       </li><li data-cat="live">
         <div class="ora">21:30</div>
         <div class="corpo">
           <div class="nome"><i>🎸</i><a class="vai" href="/evento/2026-12-19-teo-e-le-veline-grasse-in-concerto/">Teo e le Veline Grasse in concerto</a></div>
-          <div class="dove"><a href="/2026/12/19-sabato/">sabato 19 dicembre 2026</a> · Bar On Off, Calusco d'Adda <span class="zona">Isola</span> </div>
+          <div class="dove"><a href="/2026/12/19-sabato/">sabato 19 dicembre 2026</a> · Bar On Off, Calusco d'Adda <span class="zona" data-z="Isola">Isola</span> </div>
         </div>
         <div class="prezzo nd">n.d.</div>
       </li><li data-cat="sagra">
         <div class="ora">—</div>
         <div class="corpo">
           <div class="nome"><i>🎉</i><a class="vai" href="/evento/2026-12-19-gala-di-natale-a-capriate-san-gervasio/">“Galà di Natale” a Capriate San Gervasio</a></div>
-          <div class="dove"><a href="/2026/12/19-sabato/">sabato 19 dicembre 2026</a> · Capriate San Gervasio <span class="zona">Isola</span> </div>
+          <div class="dove"><a href="/2026/12/19-sabato/">sabato 19 dicembre 2026</a> · Capriate San Gervasio <span class="zona" data-z="Isola">Isola</span> </div>
         </div>
         <div class="prezzo nd">n.d.</div>
       </li><li data-cat="live">
         <div class="ora">—</div>
         <div class="corpo">
           <div class="nome"><i>🎸</i><a class="vai" href="/evento/2026-12-19-concerto-di-natale-a-grignano/">“Concerto di Natale” a Grignano</a></div>
-          <div class="dove"><a href="/2026/12/19-sabato/">sabato 19 dicembre 2026</a> · Brembate <span class="zona">Isola</span> </div>
+          <div class="dove"><a href="/2026/12/19-sabato/">sabato 19 dicembre 2026</a> · Brembate <span class="zona" data-z="Isola">Isola</span> </div>
         </div>
         <div class="prezzo nd">n.d.</div>
       </li><li data-cat="famiglia">
         <div class="ora">10:00</div>
         <div class="corpo">
           <div class="nome"><i>🧸</i><a class="vai" href="/evento/2026-12-20-la-casa-di-babbo-natale/">La Casa di Babbo Natale</a></div>
-          <div class="dove"><a href="/2026/12/20-domenica/">domenica 20 dicembre 2026</a> · <a href="/locale/agriturismo-sadira-calusco-d-adda/">Agriturismo Sadira, Calusco d'Adda</a> <span class="zona">Isola</span> </div>
+          <div class="dove"><a href="/2026/12/20-domenica/">domenica 20 dicembre 2026</a> · <a href="/locale/agriturismo-sadira-calusco-d-adda/">Agriturismo Sadira, Calusco d'Adda</a> <span class="zona" data-z="Isola">Isola</span> </div>
           <div class="kw"><span>natale</span><span>bambini</span><span>babbo natale</span></div>
         </div>
         <div class="prezzo nd">n.d.</div>
@@ -469,7 +481,7 @@
         <div class="ora">14:30<small>→ 19:00</small></div>
         <div class="corpo">
           <div class="nome"><i>💃</i><a class="vai" href="/evento/2026-12-20-social-salsa-100x100/">Social Salsa 100x100</a></div>
-          <div class="dove"><a href="/2026/12/20-domenica/">domenica 20 dicembre 2026</a> · <a href="/locale/decibel-club-chignolo-d-isola/">Decibel Club, Chignolo d'Isola</a> <span class="zona">Isola</span> </div>
+          <div class="dove"><a href="/2026/12/20-domenica/">domenica 20 dicembre 2026</a> · <a href="/locale/decibel-club-chignolo-d-isola/">Decibel Club, Chignolo d'Isola</a> <span class="zona" data-z="Isola">Isola</span> </div>
           <div class="kw"><span>salsa</span><span>pomeridiano</span></div>
         </div>
         <div class="prezzo pay">10€</div>
@@ -477,28 +489,28 @@
         <div class="ora">15:45</div>
         <div class="corpo">
           <div class="nome"><i>🏛️</i><a class="vai" href="/evento/2026-12-20-visita-guidata-al-monastero-di-pontida/">Visita guidata al Monastero di Pontida</a></div>
-          <div class="dove"><a href="/2026/12/20-domenica/">domenica 20 dicembre 2026</a> · Monastero dell'Abbazia di San Giacomo, Pontida <span class="zona">Isola</span> </div>
+          <div class="dove"><a href="/2026/12/20-domenica/">domenica 20 dicembre 2026</a> · Monastero dell'Abbazia di San Giacomo, Pontida <span class="zona" data-z="Isola">Isola</span> </div>
         </div>
         <div class="prezzo nd">n.d.</div>
       </li><li data-cat="teatro">
         <div class="ora">—</div>
         <div class="corpo">
           <div class="nome"><i>🎭</i><a class="vai" href="/evento/2026-12-20-a-suisio-in-scena-a-christmas-carol/">A Suisio in scena “A Christmas carol”</a></div>
-          <div class="dove"><a href="/2026/12/20-domenica/">domenica 20 dicembre 2026</a> · Suisio <span class="zona">Isola</span> </div>
+          <div class="dove"><a href="/2026/12/20-domenica/">domenica 20 dicembre 2026</a> · Suisio <span class="zona" data-z="Isola">Isola</span> </div>
         </div>
         <div class="prezzo nd">n.d.</div>
       </li><li data-cat="sagra">
         <div class="ora">—</div>
         <div class="corpo">
           <div class="nome"><i>🎉</i><a class="vai" href="/evento/2026-12-20-festa-di-natale-a-sotto-il-monte/">Festa di Natale a Sotto il Monte</a></div>
-          <div class="dove"><a href="/2026/12/20-domenica/">domenica 20 dicembre 2026</a> · Sotto il Monte <span class="zona">Isola</span> </div>
+          <div class="dove"><a href="/2026/12/20-domenica/">domenica 20 dicembre 2026</a> · Sotto il Monte <span class="zona" data-z="Isola">Isola</span> </div>
         </div>
         <div class="prezzo nd">n.d.</div>
       </li><li data-cat="incontro">
         <div class="ora">19:30</div>
         <div class="corpo">
           <div class="nome"><i>📚</i><a class="vai" href="/evento/2026-12-21-alleanza-in-biblioteca/">Alleanza in biblioteca</a></div>
-          <div class="dove"><a href="/2026/12/21-lunedi/">lunedì 21 dicembre 2026</a> · Biblioteca di Bottanuco, Bottanuco <span class="zona">Isola</span> </div>
+          <div class="dove"><a href="/2026/12/21-lunedi/">lunedì 21 dicembre 2026</a> · Biblioteca di Bottanuco, Bottanuco <span class="zona" data-z="Isola">Isola</span> </div>
         </div>
         <div class="prezzo">gratis</div>
       </li></ul></section>
@@ -506,49 +518,49 @@
         <div class="ora">20:30</div>
         <div class="corpo">
           <div class="nome"><i>📚</i><a class="vai" href="/evento/2026-12-09-siamo-sicuri-di-avere-le-idee-chiare/">Siamo sicuri di avere le idee chiare?</a></div>
-          <div class="dove"><a href="/2026/12/09-mercoledi/">mercoledì 9 dicembre 2026</a> · Sala consigliare, Capriate San Gervasio <span class="zona">Isola</span> </div>
+          <div class="dove"><a href="/2026/12/09-mercoledi/">mercoledì 9 dicembre 2026</a> · Sala consigliare, Capriate San Gervasio <span class="zona" data-z="Isola">Isola</span> </div>
         </div>
         <div class="prezzo">gratis</div>
       </li><li data-cat="live">
         <div class="ora">20:30</div>
         <div class="corpo">
           <div class="nome"><i>🎸</i><a class="vai" href="/evento/2026-12-08-cantanti-emergenti-in-concerto/">Cantanti emergenti in concerto</a></div>
-          <div class="dove"><a href="/2026/12/08-martedi/">martedì 8 dicembre 2026</a> · Centro sportivo Sotto il Monte Giovanni XXIII, Sotto il Monte Giovanni XXIII <span class="zona">Isola</span> </div>
+          <div class="dove"><a href="/2026/12/08-martedi/">martedì 8 dicembre 2026</a> · Centro sportivo Sotto il Monte Giovanni XXIII, Sotto il Monte Giovanni XXIII <span class="zona" data-z="Isola">Isola</span> </div>
         </div>
         <div class="prezzo nd">n.d.</div>
       </li><li data-cat="sagra">
         <div class="ora">18:00</div>
         <div class="corpo">
           <div class="nome"><i>🎉</i><a class="vai" href="/evento/2026-12-08-festa-delle-castagne/">Festa delle Castagne</a></div>
-          <div class="dove"><a href="/2026/12/08-martedi/">martedì 8 dicembre 2026</a> · Via Rocca, Presezzo <span class="zona">Isola</span> </div>
+          <div class="dove"><a href="/2026/12/08-martedi/">martedì 8 dicembre 2026</a> · Via Rocca, Presezzo <span class="zona" data-z="Isola">Isola</span> </div>
         </div>
         <div class="prezzo nd">n.d.</div>
       </li><li data-cat="live">
         <div class="ora">17:30</div>
         <div class="corpo">
           <div class="nome"><i>🎸</i><a class="vai" href="/evento/2026-12-08-tributo-abba-abbafever/">Tributo Abba AbbaFever</a></div>
-          <div class="dove"><a href="/2026/12/08-martedi/">martedì 8 dicembre 2026</a> · Comune di Ambivere, Ambivere <span class="zona">Isola</span> </div>
+          <div class="dove"><a href="/2026/12/08-martedi/">martedì 8 dicembre 2026</a> · Comune di Ambivere, Ambivere <span class="zona" data-z="Isola">Isola</span> </div>
         </div>
         <div class="prezzo nd">n.d.</div>
       </li><li data-cat="teatro">
         <div class="ora">16:30</div>
         <div class="corpo">
           <div class="nome"><i>🎭</i><a class="vai" href="/evento/2026-12-08-santa-lucia-e-il-brigadiere-spezzaferro-spettacolo/">Santa Lucia e il Brigadiere Spezzaferro Spettacolo</a></div>
-          <div class="dove"><a href="/2026/12/08-martedi/">martedì 8 dicembre 2026</a> · Sala polofunzionale “Lydia Gelmi Cattaneo”, Presezzo <span class="zona">Isola</span> </div>
+          <div class="dove"><a href="/2026/12/08-martedi/">martedì 8 dicembre 2026</a> · Sala polofunzionale “Lydia Gelmi Cattaneo”, Presezzo <span class="zona" data-z="Isola">Isola</span> </div>
         </div>
         <div class="prezzo pay">5€</div>
       </li><li data-cat="dj">
         <div class="ora">14:00</div>
         <div class="corpo">
           <div class="nome"><i>🎧</i><a class="vai" href="/evento/2026-12-08-musica-con-dj-point-break-vdj/">Musica con Dj Point Break Vdj</a></div>
-          <div class="dove"><a href="/2026/12/08-martedi/">martedì 8 dicembre 2026</a> · Via Alcide De Gasperi, Ambivere <span class="zona">Isola</span> </div>
+          <div class="dove"><a href="/2026/12/08-martedi/">martedì 8 dicembre 2026</a> · Via Alcide De Gasperi, Ambivere <span class="zona" data-z="Isola">Isola</span> </div>
         </div>
         <div class="prezzo nd">n.d.</div>
       </li><li data-cat="famiglia">
         <div class="ora">10:00</div>
         <div class="corpo">
           <div class="nome"><i>🧸</i><a class="vai" href="/evento/2026-12-08-la-casa-di-babbo-natale/">La Casa di Babbo Natale</a></div>
-          <div class="dove"><a href="/2026/12/08-martedi/">martedì 8 dicembre 2026</a> · <a href="/locale/agriturismo-sadira-calusco-d-adda/">Agriturismo Sadira, Calusco d'Adda</a> <span class="zona">Isola</span> </div>
+          <div class="dove"><a href="/2026/12/08-martedi/">martedì 8 dicembre 2026</a> · <a href="/locale/agriturismo-sadira-calusco-d-adda/">Agriturismo Sadira, Calusco d'Adda</a> <span class="zona" data-z="Isola">Isola</span> </div>
           <div class="kw"><span>natale</span><span>bambini</span><span>babbo natale</span></div>
         </div>
         <div class="prezzo nd">n.d.</div>
@@ -556,14 +568,14 @@
         <div class="ora">09:30</div>
         <div class="corpo">
           <div class="nome"><i>🛍️</i><a class="vai" href="/evento/2026-12-08-mercatino-di-natale-ambivere/">Mercatino di Natale</a></div>
-          <div class="dove"><a href="/2026/12/08-martedi/">martedì 8 dicembre 2026</a> · Comune di Ambivere, Ambivere <span class="zona">Isola</span> </div>
+          <div class="dove"><a href="/2026/12/08-martedi/">martedì 8 dicembre 2026</a> · Comune di Ambivere, Ambivere <span class="zona" data-z="Isola">Isola</span> </div>
         </div>
         <div class="prezzo nd">n.d.</div>
       </li><li data-cat="dj">
         <div class="ora">23:00</div>
         <div class="corpo">
           <div class="nome"><i>🎧</i><a class="vai" href="/evento/2026-12-07-afroraduno-con-djs-wips-pier-kuce-alessio-vavi/">AfroRaduno con Dj’s Wips Pier Kucè Alessio Vavi</a></div>
-          <div class="dove"><a href="/2026/12/07-lunedi/">lunedì 7 dicembre 2026</a> · <a href="/locale/sabbie-mobili-chignolo-d-isola/">Sabbie Mobili, Chignolo d'Isola</a> <span class="zona">Isola</span> </div>
+          <div class="dove"><a href="/2026/12/07-lunedi/">lunedì 7 dicembre 2026</a> · <a href="/locale/sabbie-mobili-chignolo-d-isola/">Sabbie Mobili, Chignolo d'Isola</a> <span class="zona" data-z="Isola">Isola</span> </div>
           <div class="kw"><span>afro</span><span>world music</span></div>
         </div>
         <div class="prezzo nd">n.d.</div>
@@ -571,7 +583,7 @@
         <div class="ora">22:00</div>
         <div class="corpo">
           <div class="nome"><i>🍹</i><a class="vai" href="/evento/2026-12-07-karaoke-night/">Karaoke Night</a></div>
-          <div class="dove"><a href="/2026/12/07-lunedi/">lunedì 7 dicembre 2026</a> · Perlage Coffee &amp; Lounge Bar, Bonate Sopra <span class="zona">Isola</span> </div>
+          <div class="dove"><a href="/2026/12/07-lunedi/">lunedì 7 dicembre 2026</a> · Perlage Coffee &amp; Lounge Bar, Bonate Sopra <span class="zona" data-z="Isola">Isola</span> </div>
           <div class="kw"><span>karaoke</span></div>
         </div>
         <div class="prezzo">gratis</div>
@@ -579,7 +591,7 @@
         <div class="ora">22:00</div>
         <div class="corpo">
           <div class="nome"><i>🎧</i><a class="vai" href="/evento/2026-12-07-latin-night-apertura-straordinaria/">Latin Night (apertura straordinaria)</a></div>
-          <div class="dove"><a href="/2026/12/07-lunedi/">lunedì 7 dicembre 2026</a> · <a href="/locale/decibel-club-chignolo-d-isola/">Decibel Club, Chignolo d'Isola</a> <span class="zona">Isola</span> </div>
+          <div class="dove"><a href="/2026/12/07-lunedi/">lunedì 7 dicembre 2026</a> · <a href="/locale/decibel-club-chignolo-d-isola/">Decibel Club, Chignolo d'Isola</a> <span class="zona" data-z="Isola">Isola</span> </div>
           <div class="kw"><span>latino</span></div>
         </div>
         <div class="prezzo pay">13€</div>
@@ -587,21 +599,21 @@
         <div class="ora">21:30</div>
         <div class="corpo">
           <div class="nome"><i>🎸</i><a class="vai" href="/evento/2026-12-07-tributo-achille-lauro-ragazzi-madre/">Tributo Achille Lauro Ragazzi Madre</a></div>
-          <div class="dove"><a href="/2026/12/07-lunedi/">lunedì 7 dicembre 2026</a> · Bar On Off, Calusco d'Adda <span class="zona">Isola</span> </div>
+          <div class="dove"><a href="/2026/12/07-lunedi/">lunedì 7 dicembre 2026</a> · Bar On Off, Calusco d'Adda <span class="zona" data-z="Isola">Isola</span> </div>
         </div>
         <div class="prezzo nd">n.d.</div>
       </li><li data-cat="teatro">
         <div class="ora">19:30</div>
         <div class="corpo">
           <div class="nome"><i>🎭</i><a class="vai" href="/evento/2026-12-07-fuochi-dartificio-spettacolo-pirotecnico/">Fuochi d’Artificio Spettacolo Pirotecnico</a></div>
-          <div class="dove"><a href="/2026/12/07-lunedi/">lunedì 7 dicembre 2026</a> · Brembate di Sopra, Brembate di Sopra <span class="zona">Isola</span> </div>
+          <div class="dove"><a href="/2026/12/07-lunedi/">lunedì 7 dicembre 2026</a> · Brembate di Sopra, Brembate di Sopra <span class="zona" data-z="Isola">Isola</span> </div>
         </div>
         <div class="prezzo nd">n.d.</div>
       </li><li data-cat="aperitivo">
         <div class="ora">18:00</div>
         <div class="corpo">
           <div class="nome"><i>🍹</i><a class="vai" href="/evento/2026-12-07-karaoke-party/">Karaoke Party</a></div>
-          <div class="dove"><a href="/2026/12/07-lunedi/">lunedì 7 dicembre 2026</a> · <a href="/locale/eleven-11-bonate-sotto/">Eleven 11, Bonate Sotto</a> <span class="zona">Isola</span> </div>
+          <div class="dove"><a href="/2026/12/07-lunedi/">lunedì 7 dicembre 2026</a> · <a href="/locale/eleven-11-bonate-sotto/">Eleven 11, Bonate Sotto</a> <span class="zona" data-z="Isola">Isola</span> </div>
           <div class="kw"><span>karaoke</span></div>
         </div>
         <div class="prezzo">gratis</div>
@@ -609,7 +621,7 @@
         <div class="ora">—</div>
         <div class="corpo">
           <div class="nome"><i>🎲</i><a class="vai" href="/evento/2026-12-06-dr-why/">Dr.Why</a></div>
-          <div class="dove"><a href="/2026/12/06-domenica/">domenica 6 dicembre 2026</a> · L'Oasi, Terno d'Isola <span class="zona">Isola</span> </div>
+          <div class="dove"><a href="/2026/12/06-domenica/">domenica 6 dicembre 2026</a> · L'Oasi, Terno d'Isola <span class="zona" data-z="Isola">Isola</span> </div>
           <div class="kw"><span>quiz</span></div>
         </div>
         <div class="prezzo nd">n.d.</div>
@@ -617,7 +629,7 @@
         <div class="ora">22:00</div>
         <div class="corpo">
           <div class="nome"><i>🎧</i><a class="vai" href="/evento/2026-12-06-doppia-serata-latina/">Doppia serata latina</a></div>
-          <div class="dove"><a href="/2026/12/06-domenica/">domenica 6 dicembre 2026</a> · <a href="/locale/decibel-club-chignolo-d-isola/">Decibel Club, Chignolo d'Isola</a> <span class="zona">Isola</span> </div>
+          <div class="dove"><a href="/2026/12/06-domenica/">domenica 6 dicembre 2026</a> · <a href="/locale/decibel-club-chignolo-d-isola/">Decibel Club, Chignolo d'Isola</a> <span class="zona" data-z="Isola">Isola</span> </div>
           <div class="kw"><span>latino</span><span>bachata</span></div>
         </div>
         <div class="prezzo pay">10€</div>
@@ -625,21 +637,21 @@
         <div class="ora">21:00</div>
         <div class="corpo">
           <div class="nome"><i>🎸</i><a class="vai" href="/evento/2026-12-06-gospel-the-golden-guys-in-concerto/">Gospel The Golden Guys in concerto</a></div>
-          <div class="dove"><a href="/2026/12/06-domenica/">domenica 6 dicembre 2026</a> · Via Giuseppe Garibaldi, Bonate Sotto <span class="zona">Isola</span> </div>
+          <div class="dove"><a href="/2026/12/06-domenica/">domenica 6 dicembre 2026</a> · Via Giuseppe Garibaldi, Bonate Sotto <span class="zona" data-z="Isola">Isola</span> </div>
         </div>
         <div class="prezzo nd">n.d.</div>
       </li><li data-cat="aperitivo">
         <div class="ora">21:00</div>
         <div class="corpo">
           <div class="nome"><i>🍹</i><a class="vai" href="/evento/2026-12-06-karaoke-con-marco-buffoni/">Karaoke con Marco Buffoni</a></div>
-          <div class="dove"><a href="/2026/12/06-domenica/">domenica 6 dicembre 2026</a> · <a href="/locale/eleven-11-bonate-sotto/">Eleven 11, Bonate Sotto</a> <span class="zona">Isola</span> </div>
+          <div class="dove"><a href="/2026/12/06-domenica/">domenica 6 dicembre 2026</a> · <a href="/locale/eleven-11-bonate-sotto/">Eleven 11, Bonate Sotto</a> <span class="zona" data-z="Isola">Isola</span> </div>
         </div>
         <div class="prezzo nd">n.d.</div>
       </li><li data-cat="live">
         <div class="ora">18:00</div>
         <div class="corpo">
           <div class="nome"><i>🎸</i><a class="vai" href="/evento/2026-12-06-mega-aperitivo-con-peter-pan-ultimo-tribute-band/">Mega aperitivo con Peter Pan Ultimo Tribute Band</a></div>
-          <div class="dove"><a href="/2026/12/06-domenica/">domenica 6 dicembre 2026</a> · <a href="/locale/le-pupe-bistro-ambivere/">Le Pupe Bistrò, via Marconi 44, Ambivere</a> <span class="zona">Isola</span> </div>
+          <div class="dove"><a href="/2026/12/06-domenica/">domenica 6 dicembre 2026</a> · <a href="/locale/le-pupe-bistro-ambivere/">Le Pupe Bistrò, via Marconi 44, Ambivere</a> <span class="zona" data-z="Isola">Isola</span> </div>
           <div class="kw"><span>tribute band</span><span>ultimo</span></div>
         </div>
         <div class="prezzo pay">25€</div>
@@ -647,28 +659,28 @@
         <div class="ora">17:00</div>
         <div class="corpo">
           <div class="nome"><i>🛠️</i><a class="vai" href="/evento/2026-12-06-amico-telescopio/">Amico Telescopio</a></div>
-          <div class="dove"><a href="/2026/12/06-domenica/">domenica 6 dicembre 2026</a> · <a href="/locale/parco-astronomico-la-torre-del-sole-brembate-di-sopra/">Parco Astronomico La Torre del Sole, Brembate di Sopra</a> <span class="zona">Isola</span> </div>
+          <div class="dove"><a href="/2026/12/06-domenica/">domenica 6 dicembre 2026</a> · <a href="/locale/parco-astronomico-la-torre-del-sole-brembate-di-sopra/">Parco Astronomico La Torre del Sole, Brembate di Sopra</a> <span class="zona" data-z="Isola">Isola</span> </div>
         </div>
         <div class="prezzo pay">15€</div>
       </li><li data-cat="visita">
         <div class="ora">15:45</div>
         <div class="corpo">
           <div class="nome"><i>🏛️</i><a class="vai" href="/evento/2026-12-06-le-stelle-al-planetario/">Le Stelle al Planetario</a></div>
-          <div class="dove"><a href="/2026/12/06-domenica/">domenica 6 dicembre 2026</a> · <a href="/locale/parco-astronomico-la-torre-del-sole-brembate-di-sopra/">Parco Astronomico La Torre del Sole, Brembate di Sopra</a> <span class="zona">Isola</span> </div>
+          <div class="dove"><a href="/2026/12/06-domenica/">domenica 6 dicembre 2026</a> · <a href="/locale/parco-astronomico-la-torre-del-sole-brembate-di-sopra/">Parco Astronomico La Torre del Sole, Brembate di Sopra</a> <span class="zona" data-z="Isola">Isola</span> </div>
         </div>
         <div class="prezzo pay">15€</div>
       </li><li data-cat="teatro">
         <div class="ora">14:30</div>
         <div class="corpo">
           <div class="nome"><i>🎭</i><a class="vai" href="/evento/2026-12-06-favole-e-animali-del-cielo-al-planetario/">Favole e Animali del Cielo al Planetario</a></div>
-          <div class="dove"><a href="/2026/12/06-domenica/">domenica 6 dicembre 2026</a> · <a href="/locale/parco-astronomico-la-torre-del-sole-brembate-di-sopra/">Parco Astronomico La Torre del Sole, Brembate di Sopra</a> <span class="zona">Isola</span> </div>
+          <div class="dove"><a href="/2026/12/06-domenica/">domenica 6 dicembre 2026</a> · <a href="/locale/parco-astronomico-la-torre-del-sole-brembate-di-sopra/">Parco Astronomico La Torre del Sole, Brembate di Sopra</a> <span class="zona" data-z="Isola">Isola</span> </div>
         </div>
         <div class="prezzo pay">15€</div>
       </li><li data-cat="dj">
         <div class="ora">14:30</div>
         <div class="corpo">
           <div class="nome"><i>🎧</i><a class="vai" href="/evento/2026-12-06-latinoamericano-social-salsa/">LatinoAmericano Social Salsa</a></div>
-          <div class="dove"><a href="/2026/12/06-domenica/">domenica 6 dicembre 2026</a> · <a href="/locale/decibel-club-chignolo-d-isola/">Decibel Club, Chignolo D'isola</a> <span class="zona">Isola</span> </div>
+          <div class="dove"><a href="/2026/12/06-domenica/">domenica 6 dicembre 2026</a> · <a href="/locale/decibel-club-chignolo-d-isola/">Decibel Club, Chignolo D'isola</a> <span class="zona" data-z="Isola">Isola</span> </div>
           <div class="kw"><span>salsa</span><span>pomeridiano</span></div>
         </div>
         <div class="prezzo nd">n.d.</div>
@@ -676,21 +688,21 @@
         <div class="ora">11:00</div>
         <div class="corpo">
           <div class="nome"><i>📚</i><a class="vai" href="/evento/2026-12-06-l-elogio-dell-errore/">L'elogio dell'errore</a></div>
-          <div class="dove"><a href="/2026/12/06-domenica/">domenica 6 dicembre 2026</a> · LUnesco Visitor Centre, Crespi d'Adda <span class="zona">Isola</span> </div>
+          <div class="dove"><a href="/2026/12/06-domenica/">domenica 6 dicembre 2026</a> · LUnesco Visitor Centre, Crespi d'Adda <span class="zona" data-z="Isola">Isola</span> </div>
         </div>
         <div class="prezzo">gratis</div>
       </li><li data-cat="visita">
         <div class="ora">11:00</div>
         <div class="corpo">
           <div class="nome"><i>🏛️</i><a class="vai" href="/evento/2026-12-06-scopri-il-villaggio-operaio-di-crespi-d-adda/">Scopri il Villaggio Operaio di Crespi d'Adda</a></div>
-          <div class="dove"><a href="/2026/12/06-domenica/">domenica 6 dicembre 2026</a> · Villaggio operaio di Crespi d'Adda, sito UNESCO, Capriate San Gervasio <span class="zona">Isola</span> </div>
+          <div class="dove"><a href="/2026/12/06-domenica/">domenica 6 dicembre 2026</a> · Villaggio operaio di Crespi d'Adda, sito UNESCO, Capriate San Gervasio <span class="zona" data-z="Isola">Isola</span> </div>
         </div>
         <div class="prezzo pay">8€</div>
       </li><li data-cat="famiglia">
         <div class="ora">10:00</div>
         <div class="corpo">
           <div class="nome"><i>🧸</i><a class="vai" href="/evento/2026-12-06-la-casa-di-babbo-natale/">La Casa di Babbo Natale</a></div>
-          <div class="dove"><a href="/2026/12/06-domenica/">domenica 6 dicembre 2026</a> · <a href="/locale/agriturismo-sadira-calusco-d-adda/">Agriturismo Sadira, Calusco d'Adda</a> <span class="zona">Isola</span> </div>
+          <div class="dove"><a href="/2026/12/06-domenica/">domenica 6 dicembre 2026</a> · <a href="/locale/agriturismo-sadira-calusco-d-adda/">Agriturismo Sadira, Calusco d'Adda</a> <span class="zona" data-z="Isola">Isola</span> </div>
           <div class="kw"><span>natale</span><span>bambini</span><span>babbo natale</span></div>
         </div>
         <div class="prezzo nd">n.d.</div>
@@ -698,28 +710,28 @@
         <div class="ora">10:00</div>
         <div class="corpo">
           <div class="nome"><i>🖼️</i><a class="vai" href="/evento/2026-12-06-la-magia-dell-inverno/">La magia dell'inverno</a></div>
-          <div class="dove"><a href="/2026/12/06-domenica/">domenica 6 dicembre 2026</a> · Sala Cesare Manzoni, Ponte San Pietro <span class="zona">Isola</span> </div>
+          <div class="dove"><a href="/2026/12/06-domenica/">domenica 6 dicembre 2026</a> · Sala Cesare Manzoni, Ponte San Pietro <span class="zona" data-z="Isola">Isola</span> </div>
         </div>
         <div class="prezzo nd">n.d.</div>
       </li><li data-cat="sagra">
         <div class="ora">09:00</div>
         <div class="corpo">
           <div class="nome"><i>🎉</i><a class="vai" href="/evento/2026-12-06-sotto-le-torri-torroni/">Sotto le torri... torroni</a></div>
-          <div class="dove"><a href="/2026/12/06-domenica/">domenica 6 dicembre 2026</a> · Centro paese, Mapello <span class="zona">Isola</span> </div>
+          <div class="dove"><a href="/2026/12/06-domenica/">domenica 6 dicembre 2026</a> · Centro paese, Mapello <span class="zona" data-z="Isola">Isola</span> </div>
         </div>
         <div class="prezzo nd">n.d.</div>
       </li><li data-cat="mercatino">
         <div class="ora">08:00</div>
         <div class="corpo">
           <div class="nome"><i>🛍️</i><a class="vai" href="/evento/2026-12-06-mercatino-antiquariato-e-modernariato/">Mercatino Antiquariato e Modernariato</a></div>
-          <div class="dove"><a href="/2026/12/06-domenica/">domenica 6 dicembre 2026</a> · Piazza Giovanni Paolo II, Sotto il Monte Giovanni XXIII <span class="zona">Isola</span> </div>
+          <div class="dove"><a href="/2026/12/06-domenica/">domenica 6 dicembre 2026</a> · Piazza Giovanni Paolo II, Sotto il Monte Giovanni XXIII <span class="zona" data-z="Isola">Isola</span> </div>
         </div>
         <div class="prezzo nd">n.d.</div>
       </li><li data-cat="altro">
         <div class="ora">23:30<small>→ 04:00</small></div>
         <div class="corpo">
           <div class="nome"><i>✨</i><a class="vai" href="https://www.instagram.com/reel/DgRHWUVKnQs/" target="_blank" rel="noopener nofollow">Sabbie Mobili e gli spiriti del Natale</a></div>
-          <div class="dove"><a href="/2026/12/05-sabato/">sabato 5 dicembre 2026</a> · <a href="/locale/sabbie-mobili-chignolo-d-isola/">Sabbie Mobili, Chignolo d'Isola</a> <span class="zona">Isola</span> <span class="verso">fonte ↗</span></div>
+          <div class="dove"><a href="/2026/12/05-sabato/">sabato 5 dicembre 2026</a> · <a href="/locale/sabbie-mobili-chignolo-d-isola/">Sabbie Mobili, Chignolo d'Isola</a> <span class="zona" data-z="Isola">Isola</span> <span class="verso">fonte ↗</span></div>
           <div class="kw"><span>natale</span></div>
         </div>
         <div class="prezzo nd">n.d.</div>
@@ -727,14 +739,14 @@
         <div class="ora">23:30</div>
         <div class="corpo">
           <div class="nome"><i>🎸</i><a class="vai" href="https://www.instagram.com/p/Dge4AFdiPTJ/" target="_blank" rel="noopener nofollow">Nova</a></div>
-          <div class="dove"><a href="/2026/12/05-sabato/">sabato 5 dicembre 2026</a> · JClub, Ponte San Pietro <span class="zona">Isola</span> <span class="verso">fonte ↗</span></div>
+          <div class="dove"><a href="/2026/12/05-sabato/">sabato 5 dicembre 2026</a> · JClub, Ponte San Pietro <span class="zona" data-z="Isola">Isola</span> <span class="verso">fonte ↗</span></div>
         </div>
         <div class="prezzo nd">n.d.</div>
       </li><li data-cat="dj">
         <div class="ora">23:00</div>
         <div class="corpo">
           <div class="nome"><i>🎧</i><a class="vai" href="https://www.eventi.bergamo.it/evento/%f0%9f%95%ba-latinoamericano-dj-ricky-e-max-ritrovo-brasil-ponte-san-pietro-11/" target="_blank" rel="noopener nofollow">LatinoAmericano Dj Ricky e Max</a></div>
-          <div class="dove"><a href="/2026/12/05-sabato/">sabato 5 dicembre 2026</a> · <a href="/locale/ritrovo-brasil-ponte-san-pietro/">Ritrovo Brasil, Ponte San Pietro</a> <span class="zona">Isola</span> <span class="verso">fonte ↗</span></div>
+          <div class="dove"><a href="/2026/12/05-sabato/">sabato 5 dicembre 2026</a> · <a href="/locale/ritrovo-brasil-ponte-san-pietro/">Ritrovo Brasil, Ponte San Pietro</a> <span class="zona" data-z="Isola">Isola</span> <span class="verso">fonte ↗</span></div>
           <div class="kw"><span>latino</span></div>
         </div>
         <div class="prezzo nd">n.d.</div>
@@ -742,7 +754,7 @@
         <div class="ora">22:00</div>
         <div class="corpo">
           <div class="nome"><i>🎧</i><a class="vai" href="https://www.instagram.com/p/DgdObwtBypu/" target="_blank" rel="noopener nofollow">Boiler Room: Spotify Wrapped Night</a></div>
-          <div class="dove"><a href="/2026/12/05-sabato/">sabato 5 dicembre 2026</a> · Bar Baracù, Bottanuco <span class="zona">Isola</span> <span class="verso">fonte ↗</span></div>
+          <div class="dove"><a href="/2026/12/05-sabato/">sabato 5 dicembre 2026</a> · Bar Baracù, Bottanuco <span class="zona" data-z="Isola">Isola</span> <span class="verso">fonte ↗</span></div>
           <div class="kw"><span>beer pong</span><span>spotify wrapped</span></div>
         </div>
         <div class="prezzo nd">n.d.</div>
@@ -750,14 +762,14 @@
         <div class="ora">22:00</div>
         <div class="corpo">
           <div class="nome"><i>🍹</i><a class="vai" href="https://www.eventi.bergamo.it/evento/%f0%9f%8e%a4-karaoke-con-martina-limbo-brembate-sopra-16/" target="_blank" rel="noopener nofollow">Karaoke con Martina</a></div>
-          <div class="dove"><a href="/2026/12/05-sabato/">sabato 5 dicembre 2026</a> · Limbo Lounge Bar, Brembate di Sopra <span class="zona">Isola</span> <span class="verso">fonte ↗</span></div>
+          <div class="dove"><a href="/2026/12/05-sabato/">sabato 5 dicembre 2026</a> · Limbo Lounge Bar, Brembate di Sopra <span class="zona" data-z="Isola">Isola</span> <span class="verso">fonte ↗</span></div>
         </div>
         <div class="prezzo nd">n.d.</div>
       </li><li data-cat="dj">
         <div class="ora">22:00</div>
         <div class="corpo">
           <div class="nome"><i>🎧</i><a class="vai" href="https://www.instagram.com/p/DgYfaiXiH9m/" target="_blank" rel="noopener nofollow">Latin Night e liscio</a></div>
-          <div class="dove"><a href="/2026/12/05-sabato/">sabato 5 dicembre 2026</a> · <a href="/locale/decibel-club-chignolo-d-isola/">Decibel Club, Chignolo d'Isola</a> <span class="zona">Isola</span> <span class="verso">fonte ↗</span></div>
+          <div class="dove"><a href="/2026/12/05-sabato/">sabato 5 dicembre 2026</a> · <a href="/locale/decibel-club-chignolo-d-isola/">Decibel Club, Chignolo d'Isola</a> <span class="zona" data-z="Isola">Isola</span> <span class="verso">fonte ↗</span></div>
           <div class="kw"><span>latino</span><span>liscio</span></div>
         </div>
         <div class="prezzo pay">13€</div>
@@ -765,42 +777,42 @@
         <div class="ora">21:30</div>
         <div class="corpo">
           <div class="nome"><i>🎸</i><a class="vai" href="https://www.eventi.bergamo.it/evento/%f0%9f%8e%b8-tributo-883-cisco-band-bar-on-off-calusco-dadda-5/" target="_blank" rel="noopener nofollow">Tributo 883 Cisco Band</a></div>
-          <div class="dove"><a href="/2026/12/05-sabato/">sabato 5 dicembre 2026</a> · Bar On Off, Calusco d'Adda <span class="zona">Isola</span> <span class="verso">fonte ↗</span></div>
+          <div class="dove"><a href="/2026/12/05-sabato/">sabato 5 dicembre 2026</a> · Bar On Off, Calusco d'Adda <span class="zona" data-z="Isola">Isola</span> <span class="verso">fonte ↗</span></div>
         </div>
         <div class="prezzo nd">n.d.</div>
       </li><li data-cat="live">
         <div class="ora">21:00</div>
         <div class="corpo">
           <div class="nome"><i>🎸</i><a class="vai" href="https://www.eventi.bergamo.it/evento/%f0%9f%8e%b8-gospel-coro-voising-in-concerto-teatro-san-fedele-calusco-dadda-2/" target="_blank" rel="noopener nofollow">Gospel Coro VoiSing in concerto</a></div>
-          <div class="dove"><a href="/2026/12/05-sabato/">sabato 5 dicembre 2026</a> · Cineteatro San Fedele, Calusco d'Adda <span class="zona">Isola</span> <span class="verso">fonte ↗</span></div>
+          <div class="dove"><a href="/2026/12/05-sabato/">sabato 5 dicembre 2026</a> · Cineteatro San Fedele, Calusco d'Adda <span class="zona" data-z="Isola">Isola</span> <span class="verso">fonte ↗</span></div>
         </div>
         <div class="prezzo nd">n.d.</div>
       </li><li data-cat="altro">
         <div class="ora">21:00</div>
         <div class="corpo">
           <div class="nome"><i>✨</i><a class="vai" href="https://www.instagram.com/p/Dge4AFdiPTJ/" target="_blank" rel="noopener nofollow">Crape De' Legn</a></div>
-          <div class="dove"><a href="/2026/12/05-sabato/">sabato 5 dicembre 2026</a> · Teatro Verdi, Bonate Sopra <span class="zona">Isola</span> <span class="verso">fonte ↗</span></div>
+          <div class="dove"><a href="/2026/12/05-sabato/">sabato 5 dicembre 2026</a> · Teatro Verdi, Bonate Sopra <span class="zona" data-z="Isola">Isola</span> <span class="verso">fonte ↗</span></div>
         </div>
         <div class="prezzo nd">n.d.</div>
       </li><li data-cat="altro">
         <div class="ora">21:00</div>
         <div class="corpo">
           <div class="nome"><i>✨</i><a class="vai" href="https://www.instagram.com/p/DghqyXJiBqK/" target="_blank" rel="noopener nofollow">Winter is Crazy</a></div>
-          <div class="dove"><a href="/2026/12/05-sabato/">sabato 5 dicembre 2026</a> · Caffelatte, Suisio <span class="zona">Isola</span> <span class="verso">fonte ↗</span></div>
+          <div class="dove"><a href="/2026/12/05-sabato/">sabato 5 dicembre 2026</a> · Caffelatte, Suisio <span class="zona" data-z="Isola">Isola</span> <span class="verso">fonte ↗</span></div>
         </div>
         <div class="prezzo">gratis</div>
       </li><li data-cat="visita">
         <div class="ora">20:30</div>
         <div class="corpo">
           <div class="nome"><i>🏛️</i><a class="vai" href="https://www.ecodibergamo.it/eventi/eppen/dettaglio/scienza/brembate-di-sopra/serata-osservativa-saturno-il-signore-degli-anelli_307519/" target="_blank" rel="noopener nofollow">Saturno, il Signore degli Anelli</a></div>
-          <div class="dove"><a href="/2026/12/05-sabato/">sabato 5 dicembre 2026</a> · <a href="/locale/parco-astronomico-la-torre-del-sole-brembate-di-sopra/">Parco Astronomico La Torre del Sole, Brembate di Sopra</a> <span class="zona">Isola</span> <span class="verso">fonte ↗</span></div>
+          <div class="dove"><a href="/2026/12/05-sabato/">sabato 5 dicembre 2026</a> · <a href="/locale/parco-astronomico-la-torre-del-sole-brembate-di-sopra/">Parco Astronomico La Torre del Sole, Brembate di Sopra</a> <span class="zona" data-z="Isola">Isola</span> <span class="verso">fonte ↗</span></div>
         </div>
         <div class="prezzo nd">n.d.</div>
       </li><li data-cat="dj">
         <div class="ora">18:00</div>
         <div class="corpo">
           <div class="nome"><i>🎧</i><a class="vai" href="https://www.instagram.com/p/Dge4AFdiPTJ/" target="_blank" rel="noopener nofollow">Eleven 11: Dj Set</a></div>
-          <div class="dove"><a href="/2026/12/05-sabato/">sabato 5 dicembre 2026</a> · <a href="/locale/eleven-11-bonate-sotto/">Eleven 11, Bonate Sotto</a> <span class="zona">Isola</span> <span class="verso">fonte ↗</span></div>
+          <div class="dove"><a href="/2026/12/05-sabato/">sabato 5 dicembre 2026</a> · <a href="/locale/eleven-11-bonate-sotto/">Eleven 11, Bonate Sotto</a> <span class="zona" data-z="Isola">Isola</span> <span class="verso">fonte ↗</span></div>
           <div class="kw"><span>latino</span><span>trap</span><span>commerciale</span></div>
         </div>
         <div class="prezzo">gratis</div>
@@ -808,28 +820,28 @@
         <div class="ora">17:00</div>
         <div class="corpo">
           <div class="nome"><i>🖼️</i><a class="vai" href="https://www.ecodibergamo.it/eventi/eppen/dettaglio/arte/crespi-dadda/visioni-di-crespi-dadda_306633/" target="_blank" rel="noopener nofollow">Visioni di Crespi d’Adda</a></div>
-          <div class="dove"><a href="/2026/12/05-sabato/">sabato 5 dicembre 2026</a> · LUnesco Visitor Centre, Crespi d'Adda <span class="zona">Isola</span> <span class="verso">fonte ↗</span></div>
+          <div class="dove"><a href="/2026/12/05-sabato/">sabato 5 dicembre 2026</a> · LUnesco Visitor Centre, Crespi d'Adda <span class="zona" data-z="Isola">Isola</span> <span class="verso">fonte ↗</span></div>
         </div>
         <div class="prezzo">gratis</div>
       </li><li data-cat="incontro">
         <div class="ora">15:00</div>
         <div class="corpo">
           <div class="nome"><i>📚</i><a class="vai" href="https://www.ecodibergamo.it/eventi/eppen/dettaglio/incontri/crespi-dadda/elena-cologni-i-panni-sporchi-non-si-lavano-in-casa_306634/" target="_blank" rel="noopener nofollow">Elena Cologni: I panni sporchi (non) si lavano in casa</a></div>
-          <div class="dove"><a href="/2026/12/05-sabato/">sabato 5 dicembre 2026</a> · LUnesco Visitor Centre, Crespi d'Adda <span class="zona">Isola</span> <span class="verso">fonte ↗</span></div>
+          <div class="dove"><a href="/2026/12/05-sabato/">sabato 5 dicembre 2026</a> · LUnesco Visitor Centre, Crespi d'Adda <span class="zona" data-z="Isola">Isola</span> <span class="verso">fonte ↗</span></div>
         </div>
         <div class="prezzo">gratis</div>
       </li><li data-cat="incontro">
         <div class="ora">11:00</div>
         <div class="corpo">
           <div class="nome"><i>📚</i><a class="vai" href="https://www.ecodibergamo.it/eventi/eppen/dettaglio/letteratura/crespi-dadda/le-citta-del-sogno_306635/" target="_blank" rel="noopener nofollow">Le città del sogno</a></div>
-          <div class="dove"><a href="/2026/12/05-sabato/">sabato 5 dicembre 2026</a> · LUnesco Visitor Centre, Crespi d'Adda <span class="zona">Isola</span> <span class="verso">fonte ↗</span></div>
+          <div class="dove"><a href="/2026/12/05-sabato/">sabato 5 dicembre 2026</a> · LUnesco Visitor Centre, Crespi d'Adda <span class="zona" data-z="Isola">Isola</span> <span class="verso">fonte ↗</span></div>
         </div>
         <div class="prezzo">gratis</div>
       </li><li data-cat="famiglia">
         <div class="ora">10:00</div>
         <div class="corpo">
           <div class="nome"><i>🧸</i><a class="vai" href="https://www.instagram.com/p/DfuF1IZEVqX/" target="_blank" rel="noopener nofollow">La Casa di Babbo Natale</a></div>
-          <div class="dove"><a href="/2026/12/05-sabato/">sabato 5 dicembre 2026</a> · <a href="/locale/agriturismo-sadira-calusco-d-adda/">Agriturismo Sadira, Calusco d'Adda</a> <span class="zona">Isola</span> <span class="verso">fonte ↗</span></div>
+          <div class="dove"><a href="/2026/12/05-sabato/">sabato 5 dicembre 2026</a> · <a href="/locale/agriturismo-sadira-calusco-d-adda/">Agriturismo Sadira, Calusco d'Adda</a> <span class="zona" data-z="Isola">Isola</span> <span class="verso">fonte ↗</span></div>
           <div class="kw"><span>natale</span><span>bambini</span><span>babbo natale</span></div>
         </div>
         <div class="prezzo nd">n.d.</div>
@@ -837,14 +849,14 @@
         <div class="ora">08:30</div>
         <div class="corpo">
           <div class="nome"><i>🛍️</i><a class="vai" href="https://www.ecodibergamo.it/eventi/eppen/dettaglio/food/pontida/mercatino-agricolo-in-cantina_302889/" target="_blank" rel="noopener nofollow">Mercatino agricolo in cantina</a></div>
-          <div class="dove"><a href="/2026/12/05-sabato/">sabato 5 dicembre 2026</a> · Cantina Val San Martino, Pontida <span class="zona">Isola</span> <span class="verso">fonte ↗</span></div>
+          <div class="dove"><a href="/2026/12/05-sabato/">sabato 5 dicembre 2026</a> · Cantina Val San Martino, Pontida <span class="zona" data-z="Isola">Isola</span> <span class="verso">fonte ↗</span></div>
         </div>
         <div class="prezzo nd">n.d.</div>
       </li><li data-cat="dj">
         <div class="ora">23:00</div>
         <div class="corpo">
           <div class="nome"><i>🎧</i><a class="vai" href="https://www.eventi.bergamo.it/evento/%f0%9f%95%ba-latinoamericano-dj-mundial-ritrovo-brasil-ponte-san-pietro-26/" target="_blank" rel="noopener nofollow">LatinoAmericano Dj Mundial</a></div>
-          <div class="dove"><a href="/2026/12/04-venerdi/">venerdì 4 dicembre 2026</a> · <a href="/locale/ritrovo-brasil-ponte-san-pietro/">Ritrovo Brasil, Ponte San Pietro</a> <span class="zona">Isola</span> <span class="verso">fonte ↗</span></div>
+          <div class="dove"><a href="/2026/12/04-venerdi/">venerdì 4 dicembre 2026</a> · <a href="/locale/ritrovo-brasil-ponte-san-pietro/">Ritrovo Brasil, Ponte San Pietro</a> <span class="zona" data-z="Isola">Isola</span> <span class="verso">fonte ↗</span></div>
           <div class="kw"><span>latino</span></div>
         </div>
         <div class="prezzo nd">n.d.</div>
@@ -852,7 +864,7 @@
         <div class="ora">23:00</div>
         <div class="corpo">
           <div class="nome"><i>🎧</i><a class="vai" href="https://www.instagram.com/reel/DgcV3o8AY5t/" target="_blank" rel="noopener nofollow">Balkan Party</a></div>
-          <div class="dove"><a href="/2026/12/04-venerdi/">venerdì 4 dicembre 2026</a> · J Club, Ponte San Pietro <span class="zona">Isola</span> <span class="verso">fonte ↗</span></div>
+          <div class="dove"><a href="/2026/12/04-venerdi/">venerdì 4 dicembre 2026</a> · J Club, Ponte San Pietro <span class="zona" data-z="Isola">Isola</span> <span class="verso">fonte ↗</span></div>
           <div class="kw"><span>balkan</span></div>
         </div>
         <div class="prezzo nd">n.d.</div>
@@ -860,14 +872,14 @@
         <div class="ora">22:00</div>
         <div class="corpo">
           <div class="nome"><i>🍹</i><a class="vai" href="https://www.eventi.bergamo.it/evento/%f0%9f%8e%a4-karaoke-con-angy-limbo-brembate-sopra-21/" target="_blank" rel="noopener nofollow">Karaoke con Angy</a></div>
-          <div class="dove"><a href="/2026/12/04-venerdi/">venerdì 4 dicembre 2026</a> · Limbo Lounge Bar, Brembate di Sopra <span class="zona">Isola</span> <span class="verso">fonte ↗</span></div>
+          <div class="dove"><a href="/2026/12/04-venerdi/">venerdì 4 dicembre 2026</a> · Limbo Lounge Bar, Brembate di Sopra <span class="zona" data-z="Isola">Isola</span> <span class="verso">fonte ↗</span></div>
         </div>
         <div class="prezzo nd">n.d.</div>
       </li><li data-cat="dj">
         <div class="ora">22:00</div>
         <div class="corpo">
           <div class="nome"><i>🎧</i><a class="vai" href="https://www.instagram.com/p/DgYf2o_iJ8A/" target="_blank" rel="noopener nofollow">Latin Night</a></div>
-          <div class="dove"><a href="/2026/12/04-venerdi/">venerdì 4 dicembre 2026</a> · <a href="/locale/decibel-club-chignolo-d-isola/">Decibel Club, Chignolo d'Isola</a> <span class="zona">Isola</span> <span class="verso">fonte ↗</span></div>
+          <div class="dove"><a href="/2026/12/04-venerdi/">venerdì 4 dicembre 2026</a> · <a href="/locale/decibel-club-chignolo-d-isola/">Decibel Club, Chignolo d'Isola</a> <span class="zona" data-z="Isola">Isola</span> <span class="verso">fonte ↗</span></div>
           <div class="kw"><span>latino</span><span>balli di gruppo</span></div>
         </div>
         <div class="prezzo pay">13€</div>
@@ -875,28 +887,28 @@
         <div class="ora">20:30</div>
         <div class="corpo">
           <div class="nome"><i>🎸</i><a class="vai" href="https://www.eventi.bergamo.it/evento/%f0%9f%8e%b8-sergio-orlandi-quintet-in-concerto-pinacoteca-ponte-san-pietro/" target="_blank" rel="noopener nofollow">Sergio Orlandi Quintet in concerto</a></div>
-          <div class="dove"><a href="/2026/12/04-venerdi/">venerdì 4 dicembre 2026</a> · Pinacoteca Vanni Rossi, Ponte San Pietro <span class="zona">Isola</span> <span class="verso">fonte ↗</span></div>
+          <div class="dove"><a href="/2026/12/04-venerdi/">venerdì 4 dicembre 2026</a> · Pinacoteca Vanni Rossi, Ponte San Pietro <span class="zona" data-z="Isola">Isola</span> <span class="verso">fonte ↗</span></div>
         </div>
         <div class="prezzo nd">n.d.</div>
       </li><li data-cat="visita">
         <div class="ora">16:00</div>
         <div class="corpo">
           <div class="nome"><i>🏛️</i><a class="vai" href="https://www.eventi.bergamo.it/evento/%f0%9f%93%b7-visita-guidata-museo-dello-smalto-ponte-san-pietro-87/" target="_blank" rel="noopener nofollow">Visita guidata</a></div>
-          <div class="dove"><a href="/2026/12/04-venerdi/">venerdì 4 dicembre 2026</a> · CKI italy ARTChivio Museo dello smalto, Ponte San Pietro <span class="zona">Isola</span> <span class="verso">fonte ↗</span></div>
+          <div class="dove"><a href="/2026/12/04-venerdi/">venerdì 4 dicembre 2026</a> · CKI italy ARTChivio Museo dello smalto, Ponte San Pietro <span class="zona" data-z="Isola">Isola</span> <span class="verso">fonte ↗</span></div>
         </div>
         <div class="prezzo nd">n.d.</div>
       </li><li data-cat="altro">
         <div class="ora">11:00</div>
         <div class="corpo">
           <div class="nome"><i>✨</i><a class="vai" href="https://www.instagram.com/p/Dge34IECDZE/" target="_blank" rel="noopener nofollow">Tempo lib(e)ro in rete</a></div>
-          <div class="dove"><a href="/2026/12/04-venerdi/">venerdì 4 dicembre 2026</a> · La Pulce, Filago <span class="zona">Isola</span> <span class="verso">fonte ↗</span></div>
+          <div class="dove"><a href="/2026/12/04-venerdi/">venerdì 4 dicembre 2026</a> · La Pulce, Filago <span class="zona" data-z="Isola">Isola</span> <span class="verso">fonte ↗</span></div>
         </div>
         <div class="prezzo nd">n.d.</div>
       </li><li data-cat="dj">
         <div class="ora">21:30</div>
         <div class="corpo">
           <div class="nome"><i>🎧</i><a class="vai" href="https://www.eventi.bergamo.it/evento/%f0%9f%95%ba-latinoamericano-con-dj-gio-el-sabroso-oasi-terno-disola-23/" target="_blank" rel="noopener nofollow">LatinoAmericano con Dj Gio El Sabroso</a></div>
-          <div class="dove"><a href="/2026/12/01-martedi/">martedì 1 dicembre 2026</a> · L'Oasi di Terno d'Isola, Terno d'Isola <span class="zona">Isola</span> <span class="verso">fonte ↗</span></div>
+          <div class="dove"><a href="/2026/12/01-martedi/">martedì 1 dicembre 2026</a> · L'Oasi di Terno d'Isola, Terno d'Isola <span class="zona" data-z="Isola">Isola</span> <span class="verso">fonte ↗</span></div>
           <div class="kw"><span>latino</span><span>dj set</span></div>
         </div>
         <div class="prezzo nd">n.d.</div>
@@ -904,7 +916,7 @@
         <div class="ora">21:30</div>
         <div class="corpo">
           <div class="nome"><i>🎧</i><a class="vai" href="https://www.instagram.com/p/DgGgQHvF_Zu/" target="_blank" rel="noopener nofollow">Bachata Sensual</a></div>
-          <div class="dove"><a href="/2026/11/29-domenica/">domenica 29 novembre 2026</a> · <a href="/locale/decibel-club-chignolo-d-isola/">Decibel Club, Chignolo d'Isola</a> <span class="zona">Isola</span> <span class="verso">fonte ↗</span></div>
+          <div class="dove"><a href="/2026/11/29-domenica/">domenica 29 novembre 2026</a> · <a href="/locale/decibel-club-chignolo-d-isola/">Decibel Club, Chignolo d'Isola</a> <span class="zona" data-z="Isola">Isola</span> <span class="verso">fonte ↗</span></div>
           <div class="kw"><span>bachata</span></div>
         </div>
         <div class="prezzo pay">10€</div>
@@ -912,7 +924,7 @@
         <div class="ora">21:30</div>
         <div class="corpo">
           <div class="nome"><i>🎧</i><a class="vai" href="https://www.instagram.com/p/DgGgQHvF_Zu/" target="_blank" rel="noopener nofollow">Latino 360°</a></div>
-          <div class="dove"><a href="/2026/11/29-domenica/">domenica 29 novembre 2026</a> · <a href="/locale/decibel-club-chignolo-d-isola/">Decibel Club, Chignolo d'Isola</a> <span class="zona">Isola</span> <span class="verso">fonte ↗</span></div>
+          <div class="dove"><a href="/2026/11/29-domenica/">domenica 29 novembre 2026</a> · <a href="/locale/decibel-club-chignolo-d-isola/">Decibel Club, Chignolo d'Isola</a> <span class="zona" data-z="Isola">Isola</span> <span class="verso">fonte ↗</span></div>
           <div class="kw"><span>latino</span></div>
         </div>
         <div class="prezzo nd">n.d.</div>
@@ -920,7 +932,7 @@
         <div class="ora">21:00</div>
         <div class="corpo">
           <div class="nome"><i>🍹</i><a class="vai" href="https://www.instagram.com/p/DgKhOb7CJcl/" target="_blank" rel="noopener nofollow">Karaoke</a></div>
-          <div class="dove"><a href="/2026/11/29-domenica/">domenica 29 novembre 2026</a> · <a href="/locale/eleven-11-bonate-sotto/">Eleven 11, Bonate Sotto</a> <span class="zona">Isola</span> <span class="verso">fonte ↗</span></div>
+          <div class="dove"><a href="/2026/11/29-domenica/">domenica 29 novembre 2026</a> · <a href="/locale/eleven-11-bonate-sotto/">Eleven 11, Bonate Sotto</a> <span class="zona" data-z="Isola">Isola</span> <span class="verso">fonte ↗</span></div>
           <div class="kw"><span>karaoke</span></div>
         </div>
         <div class="prezzo">gratis</div>
@@ -928,14 +940,14 @@
         <div class="ora">17:00</div>
         <div class="corpo">
           <div class="nome"><i>🎭</i><a class="vai" href="https://www.instagram.com/p/DgKhOb7CJcl/" target="_blank" rel="noopener nofollow">Ti Amo Da Morire</a></div>
-          <div class="dove"><a href="/2026/11/29-domenica/">domenica 29 novembre 2026</a> · Biblioteca Comunale, Pontida <span class="zona">Isola</span> <span class="verso">fonte ↗</span></div>
+          <div class="dove"><a href="/2026/11/29-domenica/">domenica 29 novembre 2026</a> · Biblioteca Comunale, Pontida <span class="zona" data-z="Isola">Isola</span> <span class="verso">fonte ↗</span></div>
         </div>
         <div class="prezzo">gratis</div>
       </li><li data-cat="famiglia">
         <div class="ora">16:15</div>
         <div class="corpo">
           <div class="nome"><i>🧸</i><a class="vai" href="https://www.ecodibergamo.it/eventi/eppen/dettaglio/scienza/brembate-di-sopra/dalla-rampa-di-lancio-voliamo-nello-spazio-al-planetario_307229/" target="_blank" rel="noopener nofollow">Dalla rampa di lancio: voliamo nello spazio</a></div>
-          <div class="dove"><a href="/2026/11/29-domenica/">domenica 29 novembre 2026</a> · <a href="/locale/parco-astronomico-la-torre-del-sole-brembate-di-sopra/">Parco Astronomico La Torre del Sole, Brembate di Sopra</a> <span class="zona">Isola</span> <span class="verso">fonte ↗</span></div>
+          <div class="dove"><a href="/2026/11/29-domenica/">domenica 29 novembre 2026</a> · <a href="/locale/parco-astronomico-la-torre-del-sole-brembate-di-sopra/">Parco Astronomico La Torre del Sole, Brembate di Sopra</a> <span class="zona" data-z="Isola">Isola</span> <span class="verso">fonte ↗</span></div>
           <div class="kw"><span>planetario</span></div>
         </div>
         <div class="prezzo pay">15€</div>
@@ -943,7 +955,7 @@
         <div class="ora">15:00</div>
         <div class="corpo">
           <div class="nome"><i>💃</i><a class="vai" href="https://www.eventi.bergamo.it/evento/%f0%9f%95%ba-liscio-con-orchestra-mauri-band-discoteca-decibel-chignolo-disola-2/" target="_blank" rel="noopener nofollow">Liscio con la Mauri Band</a></div>
-          <div class="dove"><a href="/2026/11/29-domenica/">domenica 29 novembre 2026</a> · <a href="/locale/decibel-club-chignolo-d-isola/">Decibel Club, Chignolo d'Isola</a> <span class="zona">Isola</span> <span class="verso">fonte ↗</span></div>
+          <div class="dove"><a href="/2026/11/29-domenica/">domenica 29 novembre 2026</a> · <a href="/locale/decibel-club-chignolo-d-isola/">Decibel Club, Chignolo d'Isola</a> <span class="zona" data-z="Isola">Isola</span> <span class="verso">fonte ↗</span></div>
           <div class="kw"><span>liscio</span><span>orchestra</span></div>
         </div>
         <div class="prezzo nd">n.d.</div>
@@ -951,7 +963,7 @@
         <div class="ora">11:00</div>
         <div class="corpo">
           <div class="nome"><i>🏛️</i><a class="vai" href="https://www.ecodibergamo.it/eventi/eppen/dettaglio/visite_guidate/capriate-san-gervasio/scopri-il-villaggio-operaio-di-crespi-dadda_306341/" target="_blank" rel="noopener nofollow">Visita al Villaggio operaio di Crespi d'Adda</a></div>
-          <div class="dove"><a href="/2026/11/29-domenica/">domenica 29 novembre 2026</a> · Crespi d'Adda, Capriate San Gervasio <span class="zona">Isola</span> <span class="verso">fonte ↗</span></div>
+          <div class="dove"><a href="/2026/11/29-domenica/">domenica 29 novembre 2026</a> · Crespi d'Adda, Capriate San Gervasio <span class="zona" data-z="Isola">Isola</span> <span class="verso">fonte ↗</span></div>
           <div class="kw"><span>unesco</span></div>
         </div>
         <div class="prezzo pay">8€</div>
@@ -959,7 +971,7 @@
         <div class="ora">10:00</div>
         <div class="corpo">
           <div class="nome"><i>🧸</i><a class="vai" href="https://www.instagram.com/p/DfuF1IZEVqX/" target="_blank" rel="noopener nofollow">La Casa di Babbo Natale</a></div>
-          <div class="dove"><a href="/2026/11/29-domenica/">domenica 29 novembre 2026</a> · <a href="/locale/agriturismo-sadira-calusco-d-adda/">Agriturismo Sadira, Calusco d'Adda</a> <span class="zona">Isola</span> <span class="verso">fonte ↗</span></div>
+          <div class="dove"><a href="/2026/11/29-domenica/">domenica 29 novembre 2026</a> · <a href="/locale/agriturismo-sadira-calusco-d-adda/">Agriturismo Sadira, Calusco d'Adda</a> <span class="zona" data-z="Isola">Isola</span> <span class="verso">fonte ↗</span></div>
           <div class="kw"><span>natale</span><span>bambini</span><span>babbo natale</span></div>
         </div>
         <div class="prezzo nd">n.d.</div>
@@ -967,7 +979,7 @@
         <div class="ora">—</div>
         <div class="corpo">
           <div class="nome"><i>💃</i><a class="vai" href="https://www.instagram.com/p/DgGhr_6jxOE/" target="_blank" rel="noopener nofollow">Liscio con orchestra</a></div>
-          <div class="dove"><a href="/2026/11/28-sabato/">sabato 28 novembre 2026</a> · <a href="/locale/decibel-club-chignolo-d-isola/">Decibel Club, Chignolo d'Isola</a> <span class="zona">Isola</span> <span class="verso">fonte ↗</span></div>
+          <div class="dove"><a href="/2026/11/28-sabato/">sabato 28 novembre 2026</a> · <a href="/locale/decibel-club-chignolo-d-isola/">Decibel Club, Chignolo d'Isola</a> <span class="zona" data-z="Isola">Isola</span> <span class="verso">fonte ↗</span></div>
           <div class="kw"><span>liscio</span><span>orchestra</span></div>
         </div>
         <div class="prezzo pay">13€</div>
@@ -975,7 +987,7 @@
         <div class="ora">23:30</div>
         <div class="corpo">
           <div class="nome"><i>🎧</i><a class="vai" href="https://www.instagram.com/p/DgDpB_Hq2m4/" target="_blank" rel="noopener nofollow">Fluo Party</a></div>
-          <div class="dove"><a href="/2026/11/28-sabato/">sabato 28 novembre 2026</a> · <a href="/locale/sabbie-mobili-chignolo-d-isola/">Sabbie Mobili, Chignolo d'Isola</a> <span class="zona">Isola</span> <span class="verso">fonte ↗</span></div>
+          <div class="dove"><a href="/2026/11/28-sabato/">sabato 28 novembre 2026</a> · <a href="/locale/sabbie-mobili-chignolo-d-isola/">Sabbie Mobili, Chignolo d'Isola</a> <span class="zona" data-z="Isola">Isola</span> <span class="verso">fonte ↗</span></div>
           <div class="kw"><span>afro</span><span>world music</span><span>fluo</span></div>
         </div>
         <div class="prezzo pay">15€</div>
@@ -983,7 +995,7 @@
         <div class="ora">23:00</div>
         <div class="corpo">
           <div class="nome"><i>💃</i><a class="vai" href="https://www.instagram.com/p/DgKhOb7CJcl/" target="_blank" rel="noopener nofollow">Sabado Latino</a></div>
-          <div class="dove"><a href="/2026/11/28-sabato/">sabato 28 novembre 2026</a> · <a href="/locale/ritrovo-brasil-ponte-san-pietro/">Ritrovo Brasil, Ponte San Pietro</a> <span class="zona">Isola</span> <span class="verso">fonte ↗</span></div>
+          <div class="dove"><a href="/2026/11/28-sabato/">sabato 28 novembre 2026</a> · <a href="/locale/ritrovo-brasil-ponte-san-pietro/">Ritrovo Brasil, Ponte San Pietro</a> <span class="zona" data-z="Isola">Isola</span> <span class="verso">fonte ↗</span></div>
           <div class="kw"><span>latino</span></div>
         </div>
         <div class="prezzo nd">n.d.</div>
@@ -991,7 +1003,7 @@
         <div class="ora">22:00</div>
         <div class="corpo">
           <div class="nome"><i>🎧</i><a class="vai" href="https://www.instagram.com/p/DgGhr_6jxOE/" target="_blank" rel="noopener nofollow">Latin Night</a></div>
-          <div class="dove"><a href="/2026/11/28-sabato/">sabato 28 novembre 2026</a> · <a href="/locale/decibel-club-chignolo-d-isola/">Decibel Club, Chignolo d'Isola</a> <span class="zona">Isola</span> <span class="verso">fonte ↗</span></div>
+          <div class="dove"><a href="/2026/11/28-sabato/">sabato 28 novembre 2026</a> · <a href="/locale/decibel-club-chignolo-d-isola/">Decibel Club, Chignolo d'Isola</a> <span class="zona" data-z="Isola">Isola</span> <span class="verso">fonte ↗</span></div>
           <div class="kw"><span>latino</span></div>
         </div>
         <div class="prezzo pay">13€</div>
@@ -999,14 +1011,14 @@
         <div class="ora">22:00</div>
         <div class="corpo">
           <div class="nome"><i>🎧</i><a class="vai" href="https://www.instagram.com/p/DgKhOb7CJcl/" target="_blank" rel="noopener nofollow">Parasson</a></div>
-          <div class="dove"><a href="/2026/11/28-sabato/">sabato 28 novembre 2026</a> · JClub, Ponte San Pietro <span class="zona">Isola</span> <span class="verso">fonte ↗</span></div>
+          <div class="dove"><a href="/2026/11/28-sabato/">sabato 28 novembre 2026</a> · JClub, Ponte San Pietro <span class="zona" data-z="Isola">Isola</span> <span class="verso">fonte ↗</span></div>
         </div>
         <div class="prezzo pay">15€</div>
       </li><li data-cat="aperitivo">
         <div class="ora">21:30</div>
         <div class="corpo">
           <div class="nome"><i>🍹</i><a class="vai" href="https://www.instagram.com/p/DgKhOb7CJcl/" target="_blank" rel="noopener nofollow">Karaoke night</a></div>
-          <div class="dove"><a href="/2026/11/28-sabato/">sabato 28 novembre 2026</a> · <a href="/locale/eleven-11-bonate-sotto/">Eleven 11, Bonate Sotto</a> <span class="zona">Isola</span> <span class="verso">fonte ↗</span></div>
+          <div class="dove"><a href="/2026/11/28-sabato/">sabato 28 novembre 2026</a> · <a href="/locale/eleven-11-bonate-sotto/">Eleven 11, Bonate Sotto</a> <span class="zona" data-z="Isola">Isola</span> <span class="verso">fonte ↗</span></div>
           <div class="kw"><span>karaoke</span></div>
         </div>
         <div class="prezzo">gratis</div>
@@ -1014,14 +1026,14 @@
         <div class="ora">21:00</div>
         <div class="corpo">
           <div class="nome"><i>🎸</i><a class="vai" href="https://www.instagram.com/p/DgKhOb7CJcl/" target="_blank" rel="noopener nofollow">Terra Di Mezzo - Atalanta</a></div>
-          <div class="dove"><a href="/2026/11/28-sabato/">sabato 28 novembre 2026</a> · Teatro San Fedele, Calusco d'Adda <span class="zona">Isola</span> <span class="verso">fonte ↗</span></div>
+          <div class="dove"><a href="/2026/11/28-sabato/">sabato 28 novembre 2026</a> · Teatro San Fedele, Calusco d'Adda <span class="zona" data-z="Isola">Isola</span> <span class="verso">fonte ↗</span></div>
         </div>
         <div class="prezzo nd">n.d.</div>
       </li><li data-cat="altro">
         <div class="ora">21:00</div>
         <div class="corpo">
           <div class="nome"><i>✨</i><a class="vai" href="https://www.instagram.com/reel/Df2zL_iOYi0/" target="_blank" rel="noopener nofollow">Karaoke 2.0: canta che ti passa</a></div>
-          <div class="dove"><a href="/2026/11/28-sabato/">sabato 28 novembre 2026</a> · Easy Drink &amp; Food, Capriate San Gervasio <span class="zona">Isola</span> <span class="verso">fonte ↗</span></div>
+          <div class="dove"><a href="/2026/11/28-sabato/">sabato 28 novembre 2026</a> · Easy Drink &amp; Food, Capriate San Gervasio <span class="zona" data-z="Isola">Isola</span> <span class="verso">fonte ↗</span></div>
           <div class="kw"><span>karaoke</span></div>
         </div>
         <div class="prezzo">gratis</div>
@@ -1029,7 +1041,7 @@
         <div class="ora">18:00</div>
         <div class="corpo">
           <div class="nome"><i>🍹</i><a class="vai" href="https://www.instagram.com/p/DgJ9X-2tagK/" target="_blank" rel="noopener nofollow">Karaoke con Karaoby</a></div>
-          <div class="dove"><a href="/2026/11/28-sabato/">sabato 28 novembre 2026</a> · <a href="/locale/le-pupe-bistro-ambivere/">Le Pupe Bistrò, via Marconi 44, Ambivere</a> <span class="zona">Isola</span> <span class="verso">fonte ↗</span></div>
+          <div class="dove"><a href="/2026/11/28-sabato/">sabato 28 novembre 2026</a> · <a href="/locale/le-pupe-bistro-ambivere/">Le Pupe Bistrò, via Marconi 44, Ambivere</a> <span class="zona" data-z="Isola">Isola</span> <span class="verso">fonte ↗</span></div>
           <div class="kw"><span>karaoke</span><span>pizza</span></div>
         </div>
         <div class="prezzo pay">20€</div>
@@ -1037,7 +1049,7 @@
         <div class="ora">10:00</div>
         <div class="corpo">
           <div class="nome"><i>🧸</i><a class="vai" href="https://www.instagram.com/p/DfuF1IZEVqX/" target="_blank" rel="noopener nofollow">La Casa di Babbo Natale</a></div>
-          <div class="dove"><a href="/2026/11/28-sabato/">sabato 28 novembre 2026</a> · <a href="/locale/agriturismo-sadira-calusco-d-adda/">Agriturismo Sadira, Calusco d'Adda</a> <span class="zona">Isola</span> <span class="verso">fonte ↗</span></div>
+          <div class="dove"><a href="/2026/11/28-sabato/">sabato 28 novembre 2026</a> · <a href="/locale/agriturismo-sadira-calusco-d-adda/">Agriturismo Sadira, Calusco d'Adda</a> <span class="zona" data-z="Isola">Isola</span> <span class="verso">fonte ↗</span></div>
           <div class="kw"><span>natale</span><span>bambini</span><span>babbo natale</span></div>
         </div>
         <div class="prezzo nd">n.d.</div>
@@ -1045,7 +1057,7 @@
         <div class="ora">23:30</div>
         <div class="corpo">
           <div class="nome"><i>🎧</i><a class="vai" href="https://www.instagram.com/p/DgDf3i9KQjU/" target="_blank" rel="noopener nofollow">Afro Vibes</a></div>
-          <div class="dove"><a href="/2026/11/27-venerdi/">venerdì 27 novembre 2026</a> · <a href="/locale/sabbie-mobili-chignolo-d-isola/">Sabbie Mobili, Chignolo d'Isola</a> <span class="zona">Isola</span> <span class="verso">fonte ↗</span></div>
+          <div class="dove"><a href="/2026/11/27-venerdi/">venerdì 27 novembre 2026</a> · <a href="/locale/sabbie-mobili-chignolo-d-isola/">Sabbie Mobili, Chignolo d'Isola</a> <span class="zona" data-z="Isola">Isola</span> <span class="verso">fonte ↗</span></div>
           <div class="kw"><span>afro</span><span>world music</span></div>
         </div>
         <div class="prezzo pay">10€</div>
@@ -1053,7 +1065,7 @@
         <div class="ora">23:30</div>
         <div class="corpo">
           <div class="nome"><i>🎧</i><a class="vai" href="https://www.instagram.com/p/DgDf3i9KQjU/" target="_blank" rel="noopener nofollow">Novan Time</a></div>
-          <div class="dove"><a href="/2026/11/27-venerdi/">venerdì 27 novembre 2026</a> · <a href="/locale/sabbie-mobili-chignolo-d-isola/">Sabbie Mobili, Chignolo d'Isola</a> <span class="zona">Isola</span> <span class="verso">fonte ↗</span></div>
+          <div class="dove"><a href="/2026/11/27-venerdi/">venerdì 27 novembre 2026</a> · <a href="/locale/sabbie-mobili-chignolo-d-isola/">Sabbie Mobili, Chignolo d'Isola</a> <span class="zona" data-z="Isola">Isola</span> <span class="verso">fonte ↗</span></div>
           <div class="kw"><span>anni 90</span><span>anni 2000</span><span>dance</span></div>
         </div>
         <div class="prezzo nd">n.d.</div>
@@ -1061,7 +1073,7 @@
         <div class="ora">23:00</div>
         <div class="corpo">
           <div class="nome"><i>💃</i><a class="vai" href="https://www.instagram.com/p/DgKhM3biGT_/" target="_blank" rel="noopener nofollow">Friday Latin Party</a></div>
-          <div class="dove"><a href="/2026/11/27-venerdi/">venerdì 27 novembre 2026</a> · <a href="/locale/ritrovo-brasil-ponte-san-pietro/">Ritrovo Brasil, Ponte San Pietro</a> <span class="zona">Isola</span> <span class="verso">fonte ↗</span></div>
+          <div class="dove"><a href="/2026/11/27-venerdi/">venerdì 27 novembre 2026</a> · <a href="/locale/ritrovo-brasil-ponte-san-pietro/">Ritrovo Brasil, Ponte San Pietro</a> <span class="zona" data-z="Isola">Isola</span> <span class="verso">fonte ↗</span></div>
           <div class="kw"><span>latino</span></div>
         </div>
         <div class="prezzo nd">n.d.</div>
@@ -1069,7 +1081,7 @@
         <div class="ora">22:00</div>
         <div class="corpo">
           <div class="nome"><i>🎧</i><a class="vai" href="https://www.instagram.com/p/DgGjZLbEqkK/" target="_blank" rel="noopener nofollow">Latin Night</a></div>
-          <div class="dove"><a href="/2026/11/27-venerdi/">venerdì 27 novembre 2026</a> · <a href="/locale/decibel-club-chignolo-d-isola/">Decibel Club, Chignolo d'Isola</a> <span class="zona">Isola</span> <span class="verso">fonte ↗</span></div>
+          <div class="dove"><a href="/2026/11/27-venerdi/">venerdì 27 novembre 2026</a> · <a href="/locale/decibel-club-chignolo-d-isola/">Decibel Club, Chignolo d'Isola</a> <span class="zona" data-z="Isola">Isola</span> <span class="verso">fonte ↗</span></div>
           <div class="kw"><span>latino</span></div>
         </div>
         <div class="prezzo pay">13€</div>
@@ -1077,7 +1089,7 @@
         <div class="ora">21:00</div>
         <div class="corpo">
           <div class="nome"><i>🍹</i><a class="vai" href="https://www.instagram.com/p/DgKhM3biGT_/" target="_blank" rel="noopener nofollow">Karaoke night</a></div>
-          <div class="dove"><a href="/2026/11/27-venerdi/">venerdì 27 novembre 2026</a> · <a href="/locale/eleven-11-bonate-sotto/">Eleven 11, Bonate Sotto</a> <span class="zona">Isola</span> <span class="verso">fonte ↗</span></div>
+          <div class="dove"><a href="/2026/11/27-venerdi/">venerdì 27 novembre 2026</a> · <a href="/locale/eleven-11-bonate-sotto/">Eleven 11, Bonate Sotto</a> <span class="zona" data-z="Isola">Isola</span> <span class="verso">fonte ↗</span></div>
           <div class="kw"><span>karaoke</span></div>
         </div>
         <div class="prezzo">gratis</div>
@@ -1085,7 +1097,7 @@
         <div class="ora">18:00</div>
         <div class="corpo">
           <div class="nome"><i>✨</i><a class="vai" href="https://www.instagram.com/p/DgD9nW-tG23/" target="_blank" rel="noopener nofollow">Karaoke anni '90 con Kararoby</a></div>
-          <div class="dove"><a href="/2026/11/27-venerdi/">venerdì 27 novembre 2026</a> · <a href="/locale/le-pupe-bistro-ambivere/">Le Pupe Bistrò, Ambivere</a> <span class="zona">Isola</span> <span class="verso">fonte ↗</span></div>
+          <div class="dove"><a href="/2026/11/27-venerdi/">venerdì 27 novembre 2026</a> · <a href="/locale/le-pupe-bistro-ambivere/">Le Pupe Bistrò, Ambivere</a> <span class="zona" data-z="Isola">Isola</span> <span class="verso">fonte ↗</span></div>
           <div class="kw"><span>karaoke</span><span>anni 90</span></div>
         </div>
         <div class="prezzo nd">n.d.</div>
@@ -1093,7 +1105,7 @@
         <div class="ora">21:00</div>
         <div class="corpo">
           <div class="nome"><i>📚</i><a class="vai" href="https://www.ecodibergamo.it/eventi/eppen/dettaglio/scienza/brembate-di-sopra/conferenza-origini-dal-big-bang-a-noi_307087/" target="_blank" rel="noopener nofollow">Origini: dal Big Bang a noi</a></div>
-          <div class="dove"><a href="/2026/11/26-giovedi/">giovedì 26 novembre 2026</a> · Parco Astronomico Torre del Sole, Brembate di Sopra <span class="zona">Isola</span> <span class="verso">fonte ↗</span></div>
+          <div class="dove"><a href="/2026/11/26-giovedi/">giovedì 26 novembre 2026</a> · Parco Astronomico Torre del Sole, Brembate di Sopra <span class="zona" data-z="Isola">Isola</span> <span class="verso">fonte ↗</span></div>
           <div class="kw"><span>astronomia</span><span>conferenza</span></div>
         </div>
         <div class="prezzo nd">n.d.</div>
@@ -1101,7 +1113,7 @@
         <div class="ora">17:00</div>
         <div class="corpo">
           <div class="nome"><i>🧸</i><a class="vai" href="https://www.ecodibergamo.it/eventi/eppen/dettaglio/arte/ponte-san-pietro/thor-e-il-mondo-di-glatar_306167/" target="_blank" rel="noopener nofollow">Thor e il mondo di Glatar</a></div>
-          <div class="dove"><a href="/2026/11/26-giovedi/">giovedì 26 novembre 2026</a> · Sala Fallaci, Ponte San Pietro <span class="zona">Isola</span> <span class="verso">fonte ↗</span></div>
+          <div class="dove"><a href="/2026/11/26-giovedi/">giovedì 26 novembre 2026</a> · Sala Fallaci, Ponte San Pietro <span class="zona" data-z="Isola">Isola</span> <span class="verso">fonte ↗</span></div>
           <div class="kw"><span>bambini</span></div>
         </div>
         <div class="prezzo">gratis</div>
@@ -1109,11 +1121,12 @@
     <footer class="piede">
     <div class="occhiello"><span>Scrivici</span></div>
     <div class="contatti"><a href="https://instagram.com/eventibergamo" rel="noopener">@eventibergamo</a></div>
-    <div class="trame"><a href="/oggi/">Oggi</a><a href="/weekend/">Weekend</a><a href="/santa-lucia-bergamo/">Santa Lucia</a><a href="/mercatini-di-natale-bergamo/">Mercatini di Natale</a><a href="/capodanno-bergamo/">Capodanno</a><a href="/2026/12/">Dicembre 2026</a><a href="/cinema/">Cinema</a><a href="/discoteche/">Discoteche</a><a href="/zona/centro/">Centro</a><a href="/zona/valli/">Valli</a><a href="/zona/bassa/">Bassa</a><a href="/zona/isola/">Isola</a><a href="/categoria/dj/">Dj set / party</a><a href="/categoria/live/">Concerti e live</a><a href="/categoria/incontro/">Incontri e libri</a><a href="/categoria/sagra/">Sagre e feste</a><a href="/categoria/altro/">Altro</a><a href="/categoria/teatro/">Teatro e spettacoli</a><a href="/categoria/mercatino/">Mercatini</a><a href="/categoria/cinema/">Cinema e proiezioni</a><a href="/categoria/visita/">Visite guidate</a><a href="/categoria/famiglia/">Con i bambini</a><a href="/categoria/aperitivo/">Aperitivi e serate</a><a href="/categoria/cena/">Cene e degustazioni</a><a href="/categoria/danza/">Danza</a><a href="/categoria/laboratorio/">Laboratori</a><a href="/categoria/sport/">Sport e outdoor</a><a href="/categoria/mostra/">Mostre e arte</a><a href="/categoria/torneo/">Giochi e tornei</a><a href="/archivio/">Archivio</a></div>
     <p class="minuto">
       Dove c'è scritto <strong>n.d.</strong> il prezzo non è pubblicato dalle fonti: chiedi all'ingresso.
-      Gli orari possono cambiare — verifica sempre sul canale dell'organizzatore.<br>
-      <a href="/">Home</a> · <a href="/archivio/">Archivio</a> · <a href="/privacy/">Privacy e cookie</a> · Bergamo, città e provincia.</p>
+      Gli orari possono cambiare — verifica sempre sul canale dell'organizzatore.</p>
+    <p class="minuto"><a href="/">Home</a> · <a href="/cinema/">Cinema</a> · <a href="/archivio/">Archivio</a> · <a href="/privacy/">Privacy e cookie</a></p>
+    <p class="minuto piede-link"><a href="/stasera/">Stasera</a> · <a href="/gratis/">Gratis</a> · <a href="/concerti/">Concerti</a> · <a href="/bambini/">Con i bambini</a> · <a href="/aperitivi/">Aperitivi</a> · <a href="/serate-fisse/">Serate fisse</a> · <a href="/locandine/">Locandine</a> · <a href="/artisti/">Dj e artisti</a> · <a href="/calendari/">Calendari</a> · <a href="/numeri/">Bergamo in numeri</a> · <a href="/per-i-locali/">Per i locali</a></p>
+    <p class="minuto aspetto">Aspetto: <button type="button" class="link" data-aspetto="g" aria-pressed="false">Testo più grande</button> · <button type="button" class="link" data-aspetto="c" aria-pressed="false">Alto contrasto</button></p>
   </footer>
   </main>
 <script type="application/ld+json">{"@context":"https://schema.org","@type":"ItemList","name":"Isola a Bergamo","itemListElement":[{"@type":"ListItem","position":1,"item":{"@type":"Event","name":"4E_For_Events","startDate":"2026-12-10T21:00:00+01:00","eventStatus":"https://schema.org/EventScheduled","eventAttendanceMode":"https://schema.org/OfflineEventAttendanceMode","location":{"@type":"Place","name":"Birra Miamal","address":{"@type":"PostalAddress","addressRegion":"BG","addressCountry":"IT","addressLocality":"Brembate"}},"url":"https://eventibergamo.it/evento/2026-12-10-4e-for-events/","offers":{"@type":"Offer","priceCurrency":"EUR","availability":"https://schema.org/InStock","price":"0"},"keywords":"musica dal vivo"}},{"@type":"ListItem","position":2,"item":{"@type":"Event","name":"Vai di liscio","startDate":"2026-12-10","eventStatus":"https://schema.org/EventScheduled","eventAttendanceMode":"https://schema.org/OfflineEventAttendanceMode","location":{"@type":"Place","name":"L'Oasi","address":{"@type":"PostalAddress","addressRegion":"BG","addressCountry":"IT","addressLocality":"Terno d'Isola"}},"url":"https://eventibergamo.it/evento/2026-12-10-vai-di-liscio/","keywords":"liscio, serata danzante"}},{"@type":"ListItem","position":3,"item":{"@type":"Event","name":"Aspettando Santa Lucia e il Natale... che magia!","startDate":"2026-12-11T16:00:00+01:00","eventStatus":"https://schema.org/EventScheduled","eventAttendanceMode":"https://schema.org/OfflineEventAttendanceMode","location":{"@type":"Place","name":"Biblioteca di Bottanuco","address":{"@type":"PostalAddress","addressRegion":"BG","addressCountry":"IT","addressLocality":"Bottanuco"}},"url":"https://eventibergamo.it/evento/2026-12-11-aspettando-santa-lucia-e-il-natale-che-magia/","offers":{"@type":"Offer","priceCurrency":"EUR","availability":"https://schema.org/InStock","url":"https://www.ecodibergamo.it/eventi/eppen/dettaglio/bambini/bottanuco/aspettando-santa-lucia-e-il-natale-che-magia_308185/","price":"0"}}},{"@type":"ListItem","position":4,"item":{"@type":"Event","name":"Nunzio & Rosanna Karaoke","startDate":"2026-12-11T18:00:00+01:00","eventStatus":"https://schema.org/EventScheduled","eventAttendanceMode":"https://schema.org/OfflineEventAttendanceMode","location":{"@type":"Place","name":"Eleven 11","address":{"@type":"PostalAddress","addressRegion":"BG","addressCountry":"IT","addressLocality":"Bonate Sotto"}},"url":"https://eventibergamo.it/evento/2026-12-11-nunzio-rosanna-karaoke/","offers":{"@type":"Offer","priceCurrency":"EUR","availability":"https://schema.org/InStock","price":"0"},"keywords":"karaoke"}},{"@type":"ListItem","position":5,"item":{"@type":"Event","name":"In volo con Santa Lucia Spettacolo","startDate":"2026-12-11T18:30:00+01:00","eventStatus":"https://schema.org/EventScheduled","eventAttendanceMode":"https://schema.org/OfflineEventAttendanceMode","location":{"@type":"Place","name":"Piazza Vittorio Veneto","address":{"@type":"PostalAddress","addressRegion":"BG","addressCountry":"IT","addressLocality":"Brembate di Sopra"}},"url":"https://eventibergamo.it/evento/2026-12-11-in-volo-con-santa-lucia-spettacolo/"}},{"@type":"ListItem","position":6,"item":{"@type":"Event","name":"Ciak...si parla!","startDate":"2026-12-11T21:00:00+01:00","eventStatus":"https://schema.org/EventScheduled","eventAttendanceMode":"https://schema.org/OfflineEventAttendanceMode","location":{"@type":"Place","name":"Biblioteca di Bottanuco","address":{"@type":"PostalAddress","addressRegion":"BG","addressCountry":"IT","addressLocality":"Bottanuco"}},"url":"https://eventibergamo.it/evento/2026-12-11-ciak-si-parla/","offers":{"@type":"Offer","priceCurrency":"EUR","availability":"https://schema.org/InStock","url":"https://www.ecodibergamo.it/eventi/eppen/dettaglio/cinema/bottanuco/ciak-si-parla_308250/","price":"0"}}},{"@type":"ListItem","position":7,"item":{"@type":"Event","name":"L’AI è già qui: come restare umani nell’era delle macchine p","startDate":"2026-12-11T21:00:00+01:00","eventStatus":"https://schema.org/EventScheduled","eventAttendanceMode":"https://schema.org/OfflineEventAttendanceMode","location":{"@type":"Place","name":"Parco Astronomico La Torre del Sole","address":{"@type":"PostalAddress","addressRegion":"BG","addressCountry":"IT","addressLocality":"Brembate di Sopra"}},"url":"https://eventibergamo.it/evento/2026-12-11-lai-e-gia-qui-come-restare-umani-nellera-delle-macchine-p/"}},{"@type":"ListItem","position":8,"item":{"@type":"Event","name":"Latin Night","startDate":"2026-12-11T22:00:00+01:00","eventStatus":"https://schema.org/EventScheduled","eventAttendanceMode":"https://schema.org/OfflineEventAttendanceMode","location":{"@type":"Place","name":"Decibel Club","address":{"@type":"PostalAddress","addressRegion":"BG","addressCountry":"IT","addressLocality":"Chignolo d'Isola"}},"url":"https://eventibergamo.it/evento/2026-12-11-latin-night/","offers":{"@type":"Offer","priceCurrency":"EUR","availability":"https://schema.org/InStock","url":"https://www.instagram.com/p/DgtBDSrFF_w/","price":"13"},"keywords":"latino, dj set"}},{"@type":"ListItem","position":9,"item":{"@type":"Event","name":"Perlage Coffee & Lounge Bar","startDate":"2026-12-11T22:00:00+01:00","eventStatus":"https://schema.org/EventScheduled","eventAttendanceMode":"https://schema.org/OfflineEventAttendanceMode","location":{"@type":"Place","name":"Perlage Coffee & Lounge Bar","address":{"@type":"PostalAddress","addressRegion":"BG","addressCountry":"IT","addressLocality":"Bonate Sopra"}},"url":"https://eventibergamo.it/evento/2026-12-11-perlage-coffee-lounge-bar/","offers":{"@type":"Offer","priceCurrency":"EUR","availability":"https://schema.org/InStock","price":"0"}}},{"@type":"ListItem","position":10,"item":{"@type":"Event","name":"Vibes Dell'est Europa","startDate":"2026-12-11T22:00:00+01:00","eventStatus":"https://schema.org/EventScheduled","eventAttendanceMode":"https://schema.org/OfflineEventAttendanceMode","location":{"@type":"Place","name":"J Club","address":{"@type":"PostalAddress","addressRegion":"BG","addressCountry":"IT","addressLocality":"Ponte San Pietro"}},"url":"https://eventibergamo.it/evento/2026-12-11-vibes-dell-est-europa/","offers":{"@type":"Offer","priceCurrency":"EUR","availability":"https://schema.org/InStock","price":"15"}}},{"@type":"ListItem","position":11,"item":{"@type":"Event","name":"Friday Latin Party","startDate":"2026-12-11T23:00:00+01:00","eventStatus":"https://schema.org/EventScheduled","eventAttendanceMode":"https://schema.org/OfflineEventAttendanceMode","location":{"@type":"Place","name":"Ritrovo Brasil","address":{"@type":"PostalAddress","addressRegion":"BG","addressCountry":"IT","addressLocality":"Ponte San Pietro"}},"url":"https://eventibergamo.it/evento/2026-12-11-sempre-latino-al-ritrovo-brasil-di-ponte-san-pietro/","keywords":"latino, reggaeton"}},{"@type":"ListItem","position":12,"item":{"@type":"Event","name":"Doppio Divertimento @ Sabbie Mobili!","startDate":"2026-12-11","eventStatus":"https://schema.org/EventScheduled","eventAttendanceMode":"https://schema.org/OfflineEventAttendanceMode","location":{"@type":"Place","name":"Sabbie Mobili","address":{"@type":"PostalAddress","addressRegion":"BG","addressCountry":"IT","addressLocality":"Chignolo d'Isola"}},"url":"https://eventibergamo.it/evento/2026-12-11-doppio-divertimento-sabbie-mobili/"}},{"@type":"ListItem","position":13,"item":{"@type":"Event","name":"Mercatino dell’Antiquariato","startDate":"2026-12-12T08:00:00+01:00","eventStatus":"https://schema.org/EventScheduled","eventAttendanceMode":"https://schema.org/OfflineEventAttendanceMode","location":{"@type":"Place","name":"Piazza Della Libertà","address":{"@type":"PostalAddress","addressRegion":"BG","addressCountry":"IT","addressLocality":"Ponte San Pietro"}},"url":"https://eventibergamo.it/evento/2026-12-12-mercatino-dellantiquariato/"}},{"@type":"ListItem","position":14,"item":{"@type":"Event","name":"La Casa di Babbo Natale","startDate":"2026-12-12T10:00:00+01:00","eventStatus":"https://schema.org/EventScheduled","eventAttendanceMode":"https://schema.org/OfflineEventAttendanceMode","location":{"@type":"Place","name":"Agriturismo Sadira","address":{"@type":"PostalAddress","addressRegion":"BG","addressCountry":"IT","addressLocality":"Calusco d'Adda"}},"url":"https://eventibergamo.it/evento/2026-12-12-la-casa-di-babbo-natale/","keywords":"natale, bambini, babbo natale"}},{"@type":"ListItem","position":15,"item":{"@type":"Event","name":"Segno e colore","startDate":"2026-12-12T10:00:00+01:00","eventStatus":"https://schema.org/EventScheduled","eventAttendanceMode":"https://schema.org/OfflineEventAttendanceMode","location":{"@type":"Place","name":"Sala Fallaci","address":{"@type":"PostalAddress","addressRegion":"BG","addressCountry":"IT","addressLocality":"Ponte San Pietro"}},"url":"https://eventibergamo.it/evento/2026-12-12-segno-e-colore/"}},{"@type":"ListItem","position":16,"item":{"@type":"Event","name":"Mercatino di Natale","startDate":"2026-12-12T14:00:00+01:00","eventStatus":"https://schema.org/EventScheduled","eventAttendanceMode":"https://schema.org/OfflineEventAttendanceMode","location":{"@type":"Place","name":"Castello Colleoni di Solza","address":{"@type":"PostalAddress","addressRegion":"BG","addressCountry":"IT","addressLocality":"Solza"}},"url":"https://eventibergamo.it/evento/2026-12-12-mercatino-di-natale-solza/"}},{"@type":"ListItem","position":17,"item":{"@type":"Event","name":"Christmas Village","startDate":"2026-12-12T14:00:00+01:00","eventStatus":"https://schema.org/EventScheduled","eventAttendanceMode":"https://schema.org/OfflineEventAttendanceMode","location":{"@type":"Place","name":"Viale Rimembranze","address":{"@type":"PostalAddress","addressRegion":"BG","addressCountry":"IT","addressLocality":"Bonate Sotto"}},"url":"https://eventibergamo.it/evento/2026-12-12-christmas-village/","offers":{"@type":"Offer","priceCurrency":"EUR","availability":"https://schema.org/InStock","url":"https://www.ecodibergamo.it/eventi/eppen/dettaglio/manifestazioni/bonate-sotto/christmas-village-con-age-mercatini-di-natale-e-pista-da-curling_308423/","price":"0"}}},{"@type":"ListItem","position":18,"item":{"@type":"Event","name":"Aspettando Santa Lucia","startDate":"2026-12-12T16:30:00+01:00","eventStatus":"https://schema.org/EventScheduled","eventAttendanceMode":"https://schema.org/OfflineEventAttendanceMode","location":{"@type":"Place","name":"Centro polifunzionale UFO","address":{"@type":"PostalAddress","addressRegion":"BG","addressCountry":"IT","addressLocality":"Ponte San Pietro"}},"url":"https://eventibergamo.it/evento/2026-12-12-aspettando-santa-lucia-ponte-san-pietro/","offers":{"@type":"Offer","priceCurrency":"EUR","availability":"https://schema.org/InStock","url":"https://www.ecodibergamo.it/eventi/eppen/dettaglio/spettacoli/ponte-san-pietro/aspettando-santa-lucia_306284/","price":"0"}}},{"@type":"ListItem","position":19,"item":{"@type":"Event","name":"Saturno e il Cielo d’Inverno","startDate":"2026-12-12T17:30:00+01:00","eventStatus":"https://schema.org/EventScheduled","eventAttendanceMode":"https://schema.org/OfflineEventAttendanceMode","location":{"@type":"Place","name":"Parco Astronomico La Torre del Sole","address":{"@type":"PostalAddress","addressRegion":"BG","addressCountry":"IT","addressLocality":"Brembate di Sopra"}},"url":"https://eventibergamo.it/evento/2026-12-12-saturno-e-il-cielo-dinverno/"}},{"@type":"ListItem","position":20,"item":{"@type":"Event","name":"Cena Cantata e Karaoke","startDate":"2026-12-12T18:00:00+01:00","eventStatus":"https://schema.org/EventScheduled","eventAttendanceMode":"https://schema.org/OfflineEventAttendanceMode","location":{"@type":"Place","name":"Eleven 11","address":{"@type":"PostalAddress","addressRegion":"BG","addressCountry":"IT","addressLocality":"Bonate Sotto"}},"url":"https://eventibergamo.it/evento/2026-12-12-cena-cantata-e-karaoke/","offers":{"@type":"Offer","priceCurrency":"EUR","availability":"https://schema.org/InStock","price":"0"},"keywords":"karaoke, cena cantata"}},{"@type":"ListItem","position":21,"item":{"@type":"Event","name":"Gospel The Golden Guys","startDate":"2026-12-12T21:00:00+01:00","eventStatus":"https://schema.org/EventScheduled","eventAttendanceMode":"https://schema.org/OfflineEventAttendanceMode","location":{"@type":"Place","name":"Piazza Papa Giovanni XXIII","address":{"@type":"PostalAddress","addressRegion":"BG","addressCountry":"IT","addressLocality":"Suisio"}},"url":"https://eventibergamo.it/evento/2026-12-12-gospel-the-golden-guys/"}},{"@type":"ListItem","position":22,"item":{"@type":"Event","name":"Play that Funky Music","startDate":"2026-12-12T21:30:00+01:00","eventStatus":"https://schema.org/EventScheduled","eventAttendanceMode":"https://schema.org/OfflineEventAttendanceMode","location":{"@type":"Place","name":"Easy Drink and Food","address":{"@type":"PostalAddress","addressRegion":"BG","addressCountry":"IT","addressLocality":"Capriate San Gervasio"}},"url":"https://eventibergamo.it/evento/2026-12-12-play-that-funky-music/","offers":{"@type":"Offer","priceCurrency":"EUR","availability":"https://schema.org/InStock","url":"https://www.instagram.com/p/DgkViZFhwI7/","price":"0"},"keywords":"vinili, sax dal vivo"}},{"@type":"ListItem","position":23,"item":{"@type":"Event","name":"Revival con Dj Tragnoz","startDate":"2026-12-12T21:30:00+01:00","eventStatus":"https://schema.org/EventScheduled","eventAttendanceMode":"https://schema.org/OfflineEventAttendanceMode","location":{"@type":"Place","name":"On Off","address":{"@type":"PostalAddress","addressRegion":"BG","addressCountry":"IT","addressLocality":"Calusco d'Adda"}},"url":"https://eventibergamo.it/evento/2026-12-12-revival-con-dj-tragnoz/"}},{"@type":"ListItem","position":24,"item":{"@type":"Event","name":"Latin Night - sala 1","startDate":"2026-12-12T22:00:00+01:00","eventStatus":"https://schema.org/EventScheduled","eventAttendanceMode":"https://schema.org/OfflineEventAttendanceMode","location":{"@type":"Place","name":"Decibel Club","address":{"@type":"PostalAddress","addressRegion":"BG","addressCountry":"IT","addressLocality":"Chignolo d'Isola"}},"url":"https://eventibergamo.it/evento/2026-12-12-latin-night-sala-1/","offers":{"@type":"Offer","priceCurrency":"EUR","availability":"https://schema.org/InStock","url":"https://www.instagram.com/p/DgtAusblGfE/","price":"13"},"keywords":"latino, dj set"}},{"@type":"ListItem","position":25,"item":{"@type":"Event","name":"Liscio con orchestra - sala 2","startDate":"2026-12-12T22:00:00+01:00","eventStatus":"https://schema.org/EventScheduled","eventAttendanceMode":"https://schema.org/OfflineEventAttendanceMode","location":{"@type":"Place","name":"Decibel Club","address":{"@type":"PostalAddress","addressRegion":"BG","addressCountry":"IT","addressLocality":"Chignolo d'Isola"}},"url":"https://eventibergamo.it/evento/2026-12-12-liscio-con-orchestra-sala-2/","offers":{"@type":"Offer","priceCurrency":"EUR","availability":"https://schema.org/InStock","url":"https://www.instagram.com/p/DgtAusblGfE/","price":"13"},"keywords":"liscio, orchestra"}},{"@type":"ListItem","position":26,"item":{"@type":"Event","name":"Sabado Latino","startDate":"2026-12-12T23:00:00+01:00","eventStatus":"https://schema.org/EventScheduled","eventAttendanceMode":"https://schema.org/OfflineEventAttendanceMode","location":{"@type":"Place","name":"Ritrovo Brasil","address":{"@type":"PostalAddress","addressRegion":"BG","addressCountry":"IT","addressLocality":"Ponte San Pietro"}},"url":"https://eventibergamo.it/evento/2026-12-12-sabado-latino/","offers":{"@type":"Offer","priceCurrency":"EUR","availability":"https://schema.org/InStock","url":"https://www.instagram.com/p/Dgs-q3ZFIHV/","price":"0"},"keywords":"latino, salsa, bachata"}},{"@type":"ListItem","position":27,"item":{"@type":"Event","name":"Sabbie Explosión","startDate":"2026-12-12T23:30:00+01:00","eventStatus":"https://schema.org/EventScheduled","eventAttendanceMode":"https://schema.org/OfflineEventAttendanceMode","location":{"@type":"Place","name":"Sabbie Mobili","address":{"@type":"PostalAddress","addressRegion":"BG","addressCountry":"IT","addressLocality":"Chignolo d'Isola"}},"url":"https://eventibergamo.it/evento/2026-12-12-sabbie-on-saturday/","endDate":"2026-12-13T04:00:00+01:00","keywords":"afro, world music"}},{"@type":"ListItem","position":28,"item":{"@type":"Event","name":"ZeroNi': tributo a Renato Zero","startDate":"2026-12-12","eventStatus":"https://schema.org/EventScheduled","eventAttendanceMode":"https://schema.org/OfflineEventAttendanceMode","location":{"@type":"Place","name":"L'Oasi","address":{"@type":"PostalAddress","addressRegion":"BG","addressCountry":"IT","addressLocality":"Terno d'Isola"}},"url":"https://eventibergamo.it/evento/2026-12-12-zeroni-tributo-a-renato-zero/","keywords":"tributo"}},{"@type":"ListItem","position":29,"item":{"@type":"Event","name":"A Solza Natale con le associazioni e i commercianti","startDate":"2026-12-12","eventStatus":"https://schema.org/EventScheduled","eventAttendanceMode":"https://schema.org/OfflineEventAttendanceMode","location":{"@type":"Place","name":"Solza","address":{"@type":"PostalAddress","addressRegion":"BG","addressCountry":"IT","addressLocality":"Solza"}},"url":"https://eventibergamo.it/evento/2026-12-12-a-solza-natale-con-le-associazioni-e-i-commercianti/"}},{"@type":"ListItem","position":30,"item":{"@type":"Event","name":"“Festa di Santa Lucia” a Suisio","startDate":"2026-12-12","eventStatus":"https://schema.org/EventScheduled","eventAttendanceMode":"https://schema.org/OfflineEventAttendanceMode","location":{"@type":"Place","name":"Suisio","address":{"@type":"PostalAddress","addressRegion":"BG","addressCountry":"IT","addressLocality":"Suisio"}},"url":"https://eventibergamo.it/evento/2026-12-12-festa-di-santa-lucia-a-suisio/"}},{"@type":"ListItem","position":31,"item":{"@type":"Event","name":"Mercatino di Natale","startDate":"2026-12-13T09:00:00+01:00","eventStatus":"https://schema.org/EventScheduled","eventAttendanceMode":"https://schema.org/OfflineEventAttendanceMode","location":{"@type":"Place","name":"Piazza Don Todeschini","address":{"@type":"PostalAddress","addressRegion":"BG","addressCountry":"IT","addressLocality":"Brembate"}},"url":"https://eventibergamo.it/evento/2026-12-13-mercatino-di-natale-brembate/"}},{"@type":"ListItem","position":32,"item":{"@type":"Event","name":"Mercatino di Natale","startDate":"2026-12-13T09:00:00+01:00","eventStatus":"https://schema.org/EventScheduled","eventAttendanceMode":"https://schema.org/OfflineEventAttendanceMode","location":{"@type":"Place","name":"Piazza San Giovanni","address":{"@type":"PostalAddress","addressRegion":"BG","addressCountry":"IT","addressLocality":"Madone"}},"url":"https://eventibergamo.it/evento/2026-12-13-mercatino-di-natale-madone/"}},{"@type":"ListItem","position":33,"item":{"@type":"Event","name":"La Casa di Babbo Natale","startDate":"2026-12-13T10:00:00+01:00","eventStatus":"https://schema.org/EventScheduled","eventAttendanceMode":"https://schema.org/OfflineEventAttendanceMode","location":{"@type":"Place","name":"Agriturismo Sadira","address":{"@type":"PostalAddress","addressRegion":"BG","addressCountry":"IT","addressLocality":"Calusco d'Adda"}},"url":"https://eventibergamo.it/evento/2026-12-13-la-casa-di-babbo-natale/","keywords":"natale, bambini, babbo natale"}},{"@type":"ListItem","position":34,"item":{"@type":"Event","name":"Natale d'Incanto","startDate":"2026-12-13T10:30:00+01:00","eventStatus":"https://schema.org/EventScheduled","eventAttendanceMode":"https://schema.org/OfflineEventAttendanceMode","location":{"@type":"Place","name":"Piazza della Libertà","address":{"@type":"PostalAddress","addressRegion":"BG","addressCountry":"IT","addressLocality":"Ponte San Pietro"}},"url":"https://eventibergamo.it/evento/2026-12-13-natale-d-incanto/"}},{"@type":"ListItem","position":35,"item":{"@type":"Event","name":"Scopri il Villaggio Operaio di Crespi d'Adda","startDate":"2026-12-13T11:00:00+01:00","eventStatus":"https://schema.org/EventScheduled","eventAttendanceMode":"https://schema.org/OfflineEventAttendanceMode","location":{"@type":"Place","name":"Villaggio operaio di Crespi d'Adda, sito UNESCO","address":{"@type":"PostalAddress","addressRegion":"BG","addressCountry":"IT","addressLocality":"Capriate San Gervasio"}},"url":"https://eventibergamo.it/evento/2026-12-13-scopri-il-villaggio-operaio-di-crespi-d-adda/","offers":{"@type":"Offer","priceCurrency":"EUR","availability":"https://schema.org/InStock","url":"https://www.ecodibergamo.it/eventi/eppen/dettaglio/visite_guidate/capriate-san-gervasio/scopri-il-villaggio-operaio-di-crespi-dadda_306344/","price":"8"}}},{"@type":"ListItem","position":36,"item":{"@type":"Event","name":"Mercatino di Natale","startDate":"2026-12-13T12:00:00+01:00","eventStatus":"https://schema.org/EventScheduled","eventAttendanceMode":"https://schema.org/OfflineEventAttendanceMode","location":{"@type":"Place","name":"Piazza Papa Giovanni XXIII","address":{"@type":"PostalAddress","addressRegion":"BG","addressCountry":"IT","addressLocality":"Chignolo d'Isola"}},"url":"https://eventibergamo.it/evento/2026-12-13-mercatino-di-natale-chignolo-d-isola/"}},{"@type":"ListItem","position":37,"item":{"@type":"Event","name":"Il Miste","startDate":"2026-12-13T14:30:00+01:00","eventStatus":"https://schema.org/EventScheduled","eventAttendanceMode":"https://schema.org/OfflineEventAttendanceMode","location":{"@type":"Place","name":"Parco Astronomico La Torre del Sole","address":{"@type":"PostalAddress","addressRegion":"BG","addressCountry":"IT","addressLocality":"Brembate di Sopra"}},"url":"https://eventibergamo.it/evento/2026-12-13-il-miste/","offers":{"@type":"Offer","priceCurrency":"EUR","availability":"https://schema.org/InStock","url":"https://www.ecodibergamo.it/eventi/eppen/dettaglio/spettacoli/brembate-di-sopra/il-miste_307556/","price":"15"}}},{"@type":"ListItem","position":38,"item":{"@type":"Event","name":"Il Sistema Solare al Planetario","startDate":"2026-12-13T15:45:00+01:00","eventStatus":"https://schema.org/EventScheduled","eventAttendanceMode":"https://schema.org/OfflineEventAttendanceMode","location":{"@type":"Place","name":"Parco Astronomico La Torre del Sole","address":{"@type":"PostalAddress","addressRegion":"BG","addressCountry":"IT","addressLocality":"Brembate di Sopra"}},"url":"https://eventibergamo.it/evento/2026-12-13-il-sistema-solare-al-planetario/","offers":{"@type":"Offer","priceCurrency":"EUR","availability":"https://schema.org/InStock","url":"https://www.ecodibergamo.it/eventi/eppen/dettaglio/scienza/brembate-di-sopra/il-sistema-solare-al-planetario_307652/","price":"15"}}},{"@type":"ListItem","position":39,"item":{"@type":"Event","name":"Il canto di Natale","startDate":"2026-12-13T16:30:00+01:00","eventStatus":"https://schema.org/EventScheduled","eventAttendanceMode":"https://schema.org/OfflineEventAttendanceMode","location":{"@type":"Place","name":"Teatro Auditorium","address":{"@type":"PostalAddress","addressRegion":"BG","addressCountry":"IT","addressLocality":"Barzana"}},"url":"https://eventibergamo.it/evento/2026-12-13-il-canto-di-natale/"}},{"@type":"ListItem","position":40,"item":{"@type":"Event","name":"Occhi al Cielo","startDate":"2026-12-13T17:00:00+01:00","eventStatus":"https://schema.org/EventScheduled","eventAttendanceMode":"https://schema.org/OfflineEventAttendanceMode","location":{"@type":"Place","name":"Parco Astronomico La Torre del Sole","address":{"@type":"PostalAddress","addressRegion":"BG","addressCountry":"IT","addressLocality":"Brembate di Sopra"}},"url":"https://eventibergamo.it/evento/2026-12-13-occhi-al-cielo/","offers":{"@type":"Offer","priceCurrency":"EUR","availability":"https://schema.org/InStock","url":"https://www.ecodibergamo.it/eventi/eppen/dettaglio/scienza/brembate-di-sopra/occhi-al-cielo-laboratorio-di-osservazione-al-telescopio_307654/","price":"0"}}},{"@type":"ListItem","position":41,"item":{"@type":"Event","name":"Karaoke Night","startDate":"2026-12-13T18:00:00+01:00","eventStatus":"https://schema.org/EventScheduled","eventAttendanceMode":"https://schema.org/OfflineEventAttendanceMode","location":{"@type":"Place","name":"Eleven 11","address":{"@type":"PostalAddress","addressRegion":"BG","addressCountry":"IT","addressLocality":"Bonate Sotto"}},"url":"https://eventibergamo.it/evento/2026-12-13-karaoke-night/","offers":{"@type":"Offer","priceCurrency":"EUR","availability":"https://schema.org/InStock","price":"0"},"keywords":"karaoke"}},{"@type":"ListItem","position":42,"item":{"@type":"Event","name":"LENTAMENTE VERSO EST – Un anno in bicicletta da Bergamo alla","startDate":"2026-12-13T20:30:00+01:00","eventStatus":"https://schema.org/EventScheduled","eventAttendanceMode":"https://schema.org/OfflineEventAttendanceMode","location":{"@type":"Place","name":"Sala Polifunzionale \"Lidya Gelmi Cattaneo\"","address":{"@type":"PostalAddress","addressRegion":"BG","addressCountry":"IT","addressLocality":"Presezzo"}},"url":"https://eventibergamo.it/evento/2026-12-13-lentamente-verso-est-un-anno-in-bicicletta-da-bergamo-alla/","offers":{"@type":"Offer","priceCurrency":"EUR","availability":"https://schema.org/InStock","url":"https://www.comune.presezzo.bg.it/it/eventi/lentamente-verso-est-un-anno-in-bicicletta-da-bergamo-alla-mongolia","price":"0"}}},{"@type":"ListItem","position":43,"item":{"@type":"Event","name":"Bachata Sensual - sala 1","startDate":"2026-12-13T21:30:00+01:00","eventStatus":"https://schema.org/EventScheduled","eventAttendanceMode":"https://schema.org/OfflineEventAttendanceMode","location":{"@type":"Place","name":"Decibel Club","address":{"@type":"PostalAddress","addressRegion":"BG","addressCountry":"IT","addressLocality":"Chignolo d'Isola"}},"url":"https://eventibergamo.it/evento/2026-12-13-bachata-sensual-sala-1/","offers":{"@type":"Offer","priceCurrency":"EUR","availability":"https://schema.org/InStock","url":"https://www.instagram.com/p/Dgs_-W1FAoI/","price":"10"},"keywords":"bachata, latino"}},{"@type":"ListItem","position":44,"item":{"@type":"Event","name":"Latino 360 - sala 2","startDate":"2026-12-13T21:30:00+01:00","eventStatus":"https://schema.org/EventScheduled","eventAttendanceMode":"https://schema.org/OfflineEventAttendanceMode","location":{"@type":"Place","name":"Decibel Club","address":{"@type":"PostalAddress","addressRegion":"BG","addressCountry":"IT","addressLocality":"Chignolo d'Isola"}},"url":"https://eventibergamo.it/evento/2026-12-13-latino-360-sala-2/","offers":{"@type":"Offer","priceCurrency":"EUR","availability":"https://schema.org/InStock","url":"https://www.instagram.com/p/Dgs_-W1FAoI/","price":"10"},"keywords":"latino, dj set"}},{"@type":"ListItem","position":45,"item":{"@type":"Event","name":"Bancarelle di Santa Lucia a Chignolo d’Isola","startDate":"2026-12-13","eventStatus":"https://schema.org/EventScheduled","eventAttendanceMode":"https://schema.org/OfflineEventAttendanceMode","location":{"@type":"Place","name":"Chignolo d'Isola","address":{"@type":"PostalAddress","addressRegion":"BG","addressCountry":"IT","addressLocality":"Chignolo d'Isola"}},"url":"https://eventibergamo.it/evento/2026-12-13-bancarelle-di-santa-lucia-a-chignolo-disola/"}},{"@type":"ListItem","position":46,"item":{"@type":"Event","name":"Family Christmas Day con Bell'Atmosfera","startDate":"2026-12-13","eventStatus":"https://schema.org/EventScheduled","eventAttendanceMode":"https://schema.org/OfflineEventAttendanceMode","location":{"@type":"Place","name":"Chignolo d'Isola","address":{"@type":"PostalAddress","addressRegion":"BG","addressCountry":"IT","addressLocality":"Chignolo d'Isola"}},"url":"https://eventibergamo.it/evento/2026-12-13-family-christmas-day-con-bell-atmosfera/","keywords":"natale"}},{"@type":"ListItem","position":47,"item":{"@type":"Event","name":"Tombola letteraria di Natale","startDate":"2026-12-18T20:45:00+01:00","eventStatus":"https://schema.org/EventScheduled","eventAttendanceMode":"https://schema.org/OfflineEventAttendanceMode","location":{"@type":"Place","name":"Biblioteca di Bottanuco","address":{"@type":"PostalAddress","addressRegion":"BG","addressCountry":"IT","addressLocality":"Bottanuco"}},"url":"https://eventibergamo.it/evento/2026-12-18-tombola-letteraria-di-natale/","offers":{"@type":"Offer","priceCurrency":"EUR","availability":"https://schema.org/InStock","url":"https://www.ecodibergamo.it/eventi/eppen/dettaglio/incontri/bottanuco/tombola-letteraria-di-natale_308242/","price":"0"}}},{"@type":"ListItem","position":48,"item":{"@type":"Event","name":"Natale 1914","startDate":"2026-12-18T21:00:00+01:00","eventStatus":"https://schema.org/EventScheduled","eventAttendanceMode":"https://schema.org/OfflineEventAttendanceMode","location":{"@type":"Place","name":"Chiesa San Michele Arcangelo","address":{"@type":"PostalAddress","addressRegion":"BG","addressCountry":"IT","addressLocality":"Mapello"}},"url":"https://eventibergamo.it/evento/2026-12-18-natale-1914/","offers":{"@type":"Offer","priceCurrency":"EUR","availability":"https://schema.org/InStock","url":"https://www.ecodibergamo.it/eventi/eppen/dettaglio/musica/mapello/natale-1914_307990/","price":"0"}}},{"@type":"ListItem","position":49,"item":{"@type":"Event","name":"LatinoAmericano con Dj Richy","startDate":"2026-12-18T22:00:00+01:00","eventStatus":"https://schema.org/EventScheduled","eventAttendanceMode":"https://schema.org/OfflineEventAttendanceMode","location":{"@type":"Place","name":"On Off","address":{"@type":"PostalAddress","addressRegion":"BG","addressCountry":"IT","addressLocality":"Calusco d'Adda"}},"url":"https://eventibergamo.it/evento/2026-12-18-latinoamericano-con-dj-richy/"}},{"@type":"ListItem","position":50,"item":{"@type":"Event","name":"Hardcore Night - sala 2","startDate":"2026-12-18T23:30:00+01:00","eventStatus":"https://schema.org/EventScheduled","eventAttendanceMode":"https://schema.org/OfflineEventAttendanceMode","location":{"@type":"Place","name":"Sabbie Mobili","address":{"@type":"PostalAddress","addressRegion":"BG","addressCountry":"IT","addressLocality":"Chignolo d'Isola"}},"url":"https://eventibergamo.it/evento/2026-12-18-hardcore-night-sala-2/","endDate":"2026-12-19T04:00:00+01:00","keywords":"hardcore"}},{"@type":"ListItem","position":51,"item":{"@type":"Event","name":"La Casa di Babbo Natale","startDate":"2026-12-19T10:00:00+01:00","eventStatus":"https://schema.org/EventScheduled","eventAttendanceMode":"https://schema.org/OfflineEventAttendanceMode","location":{"@type":"Place","name":"Agriturismo Sadira","address":{"@type":"PostalAddress","addressRegion":"BG","addressCountry":"IT","addressLocality":"Calusco d'Adda"}},"url":"https://eventibergamo.it/evento/2026-12-19-la-casa-di-babbo-natale/","keywords":"natale, bambini, babbo natale"}},{"@type":"ListItem","position":52,"item":{"@type":"Event","name":"PRESENTAZIONE DEL LIBRO","startDate":"2026-12-19T12:00:00+01:00","eventStatus":"https://schema.org/EventScheduled","eventAttendanceMode":"https://schema.org/OfflineEventAttendanceMode","location":{"@type":"Place","name":"Solza","address":{"@type":"PostalAddress","addressRegion":"BG","addressCountry":"IT","addressLocality":"Solza"}},"url":"https://eventibergamo.it/evento/2026-12-19-presentazione-del-libro/"}},{"@type":"ListItem","position":53,"item":{"@type":"Event","name":"Crea il tuo Babbo Natale","startDate":"2026-12-19T16:30:00+01:00","eventStatus":"https://schema.org/EventScheduled","eventAttendanceMode":"https://schema.org/OfflineEventAttendanceMode","location":{"@type":"Place","name":"L'Oasi","address":{"@type":"PostalAddress","addressRegion":"BG","addressCountry":"IT","addressLocality":"Terno d'Isola"}},"url":"https://eventibergamo.it/evento/2026-12-19-crea-il-tuo-babbo-natale/","endDate":"2026-12-19T18:00:00+01:00","keywords":"laboratorio bimbi, natale"}},{"@type":"ListItem","position":54,"item":{"@type":"Event","name":"Henry's friends choir","startDate":"2026-12-19T20:45:00+01:00","eventStatus":"https://schema.org/EventScheduled","eventAttendanceMode":"https://schema.org/OfflineEventAttendanceMode","location":{"@type":"Place","name":"Sala della Comunità - Oratorio di Bottanuco","address":{"@type":"PostalAddress","addressRegion":"BG","addressCountry":"IT","addressLocality":"Bottanuco"}},"url":"https://eventibergamo.it/evento/2026-12-19-henry-s-friends-choir/","offers":{"@type":"Offer","priceCurrency":"EUR","availability":"https://schema.org/InStock","url":"https://www.ecodibergamo.it/eventi/eppen/dettaglio/musica/bottanuco/henrys-friends-choir-concerto-natalizio_308106/","price":"0"}}},{"@type":"ListItem","position":55,"item":{"@type":"Event","name":"Teo e le Veline Grasse in concerto","startDate":"2026-12-19T21:30:00+01:00","eventStatus":"https://schema.org/EventScheduled","eventAttendanceMode":"https://schema.org/OfflineEventAttendanceMode","location":{"@type":"Place","name":"Bar On Off","address":{"@type":"PostalAddress","addressRegion":"BG","addressCountry":"IT","addressLocality":"Calusco d'Adda"}},"url":"https://eventibergamo.it/evento/2026-12-19-teo-e-le-veline-grasse-in-concerto/"}},{"@type":"ListItem","position":56,"item":{"@type":"Event","name":"“Galà di Natale” a Capriate San Gervasio","startDate":"2026-12-19","eventStatus":"https://schema.org/EventScheduled","eventAttendanceMode":"https://schema.org/OfflineEventAttendanceMode","location":{"@type":"Place","name":"Capriate San Gervasio","address":{"@type":"PostalAddress","addressRegion":"BG","addressCountry":"IT","addressLocality":"Capriate San Gervasio"}},"url":"https://eventibergamo.it/evento/2026-12-19-gala-di-natale-a-capriate-san-gervasio/"}},{"@type":"ListItem","position":57,"item":{"@type":"Event","name":"“Concerto di Natale” a Grignano","startDate":"2026-12-19","eventStatus":"https://schema.org/EventScheduled","eventAttendanceMode":"https://schema.org/OfflineEventAttendanceMode","location":{"@type":"Place","name":"Brembate","address":{"@type":"PostalAddress","addressRegion":"BG","addressCountry":"IT","addressLocality":"Brembate"}},"url":"https://eventibergamo.it/evento/2026-12-19-concerto-di-natale-a-grignano/"}},{"@type":"ListItem","position":58,"item":{"@type":"Event","name":"La Casa di Babbo Natale","startDate":"2026-12-20T10:00:00+01:00","eventStatus":"https://schema.org/EventScheduled","eventAttendanceMode":"https://schema.org/OfflineEventAttendanceMode","location":{"@type":"Place","name":"Agriturismo Sadira","address":{"@type":"PostalAddress","addressRegion":"BG","addressCountry":"IT","addressLocality":"Calusco d'Adda"}},"url":"https://eventibergamo.it/evento/2026-12-20-la-casa-di-babbo-natale/","keywords":"natale, bambini, babbo natale"}},{"@type":"ListItem","position":59,"item":{"@type":"Event","name":"Social Salsa 100x100","startDate":"2026-12-20T14:30:00+01:00","eventStatus":"https://schema.org/EventScheduled","eventAttendanceMode":"https://schema.org/OfflineEventAttendanceMode","location":{"@type":"Place","name":"Decibel Club","address":{"@type":"PostalAddress","addressRegion":"BG","addressCountry":"IT","addressLocality":"Chignolo d'Isola"}},"url":"https://eventibergamo.it/evento/2026-12-20-social-salsa-100x100/","endDate":"2026-12-20T19:00:00+01:00","offers":{"@type":"Offer","priceCurrency":"EUR","availability":"https://schema.org/InStock","url":"https://www.instagram.com/p/Dgs_o7HFNjJ/","price":"10"},"keywords":"salsa, pomeridiano"}},{"@type":"ListItem","position":60,"item":{"@type":"Event","name":"Visita guidata al Monastero di Pontida","startDate":"2026-12-20T15:45:00+01:00","eventStatus":"https://schema.org/EventScheduled","eventAttendanceMode":"https://schema.org/OfflineEventAttendanceMode","location":{"@type":"Place","name":"Monastero dell'Abbazia di San Giacomo","address":{"@type":"PostalAddress","addressRegion":"BG","addressCountry":"IT","addressLocality":"Pontida"}},"url":"https://eventibergamo.it/evento/2026-12-20-visita-guidata-al-monastero-di-pontida/"}},{"@type":"ListItem","position":61,"item":{"@type":"Event","name":"A Suisio in scena “A Christmas carol”","startDate":"2026-12-20","eventStatus":"https://schema.org/EventScheduled","eventAttendanceMode":"https://schema.org/OfflineEventAttendanceMode","location":{"@type":"Place","name":"Suisio","address":{"@type":"PostalAddress","addressRegion":"BG","addressCountry":"IT","addressLocality":"Suisio"}},"url":"https://eventibergamo.it/evento/2026-12-20-a-suisio-in-scena-a-christmas-carol/"}},{"@type":"ListItem","position":62,"item":{"@type":"Event","name":"Festa di Natale a Sotto il Monte","startDate":"2026-12-20","eventStatus":"https://schema.org/EventScheduled","eventAttendanceMode":"https://schema.org/OfflineEventAttendanceMode","location":{"@type":"Place","name":"Sotto il Monte","address":{"@type":"PostalAddress","addressRegion":"BG","addressCountry":"IT","addressLocality":"Sotto il Monte"}},"url":"https://eventibergamo.it/evento/2026-12-20-festa-di-natale-a-sotto-il-monte/"}},{"@type":"ListItem","position":63,"item":{"@type":"Event","name":"Alleanza in biblioteca","startDate":"2026-12-21T19:30:00+01:00","eventStatus":"https://schema.org/EventScheduled","eventAttendanceMode":"https://schema.org/OfflineEventAttendanceMode","location":{"@type":"Place","name":"Biblioteca di Bottanuco","address":{"@type":"PostalAddress","addressRegion":"BG","addressCountry":"IT","addressLocality":"Bottanuco"}},"url":"https://eventibergamo.it/evento/2026-12-21-alleanza-in-biblioteca/","offers":{"@type":"Offer","priceCurrency":"EUR","availability":"https://schema.org/InStock","url":"https://www.ecodibergamo.it/eventi/eppen/dettaglio/incontri/bottanuco/dd-ragazzi-alleanza-in-biblioteca_308089/","price":"0"}}}]}</script>

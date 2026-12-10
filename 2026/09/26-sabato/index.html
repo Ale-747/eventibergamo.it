@@ -25,17 +25,30 @@
 <meta name="theme-color" content="#1F1D1B" media="(prefers-color-scheme: dark)">
 <meta name="theme-color" content="#EFE6D6" media="(prefers-color-scheme: light)">
 <link rel="preload" href="/font/archivo-latin-400-normal.woff2" as="font" type="font/woff2" crossorigin>
-<link rel="stylesheet" href="/stile.css?v=f7afceaa23">
+<link rel="stylesheet" href="/stile.css?v=bb45da4b40">
+<script>/* Aspetto: testo più grande e alto contrasto, scelti dal piede (localStorage eb_aspetto, vedi /privacy/) */
+(function(){var h=document.documentElement,K="eb_aspetto",C={g:"testo-grande",c:"contrasto"};h.classList.add("js");
+function leggi(){try{return JSON.parse(localStorage.getItem(K)||"{}")}catch(e){return {}}}
+var a=leggi();for(var k in C)if(a[k])h.classList.add(C[k]);
+function segna(){document.querySelectorAll("[data-aspetto]").forEach(function(b){b.setAttribute("aria-pressed",h.classList.contains(C[b.dataset.aspetto]))})}
+document.addEventListener("DOMContentLoaded",segna);window.ebSegnaAspetto=segna;
+document.addEventListener("click",function(e){var b=e.target.closest&&e.target.closest("[data-aspetto]");if(!b)return;
+var k=b.dataset.aspetto,on=!h.classList.contains(C[k]);h.classList.toggle(C[k],on);var a=leggi();if(on)a[k]=1;else delete a[k];
+try{if(Object.keys(a).length)localStorage.setItem(K,JSON.stringify(a));else localStorage.removeItem(K)}catch(x){}segna();});})();</script>
+<link rel="alternate" hreflang="it" href="https://eventibergamo.it/2026/09/26-sabato/">
+<link rel="alternate" hreflang="en" href="https://eventibergamo.it/en/2026/09/26-sabato/">
+<link rel="alternate" hreflang="x-default" href="https://eventibergamo.it/2026/09/26-sabato/">
 </head>
 <body>
   <main class="guscio" id="app" data-giorno="2026-09-26">
     <header>
-      <div class="marchio"><a href="/"><span class="punto"></span><b>Eventibergamo</b></a></div>
+      <div class="marchio"><a href="/"><span class="punto"></span><b>Eventibergamo</b></a><nav class="lingua" aria-label="Lingua / Language"><a class="lingua-alt sel" href="/2026/09/26-sabato/" hreflang="it" lang="it" aria-current="true">IT</a><a class="lingua-alt" href="/en/2026/09/26-sabato/" hreflang="en" lang="en">EN</a></nav></div>
       <nav class="tabs" aria-label="Giorni vicini"><a class="tab" href="/2026/09/25-venerdi/">← venerdì 25 settembre 2026</a><a class="tab" href="/2026/09/">settembre 2026</a><a class="tab" href="/2026/09/27-domenica/">domenica 27 settembre 2026 →</a></nav>
       
       <div class="occhiello"><span>Eventi a Bergamo</span></div>
       <h1>Sabato 26<em>settembre 2026</em></h1>
       <div class="pillola">16 eventi e 14 film al cinema</div>
+      
       <p class="anticipo" id="passata" hidden>Questa giornata è passata: la trovi qui perché resti consultabile. <a href="/">Vai agli eventi di adesso</a>.</p>
       <p class="anticipo" id="e-oggi" hidden>È oggi.</p>
       <p class="sommario">Concerti, dj set, sagre, mostre e feste a Bergamo città e in provincia
@@ -47,112 +60,112 @@
         <div class="ora">16:30</div>
         <div class="corpo">
           <div class="nome"><i>🎉</i><a class="vai" href="https://primabergamo.it/tempo-libero/sagre-e-feste/feste-e-sagre-gli-appuntamenti-del-weekend-25-27-settembre-nella-bergamasca/" target="_blank" rel="noopener nofollow">Brusa Street Food</a></div>
-          <div class="dove">Via Marche, Brusaporto <span class="zona">Centro</span> <span class="verso">fonte ↗</span></div>
+          <div class="dove">Via Marche, Brusaporto <span class="zona" data-z="Centro">Centro</span> <span class="verso">fonte ↗</span></div>
         </div>
         <div class="prezzo nd">n.d.</div>
       </li><li data-cat="mostra">
         <div class="ora">17:00</div>
         <div class="corpo">
           <div class="nome"><i>🖼️</i><a class="vai" href="https://www.bergamonews.it/evento/art2night-bergamo-si-anima-con-la-notte-bianca-dellarte/" target="_blank" rel="noopener nofollow">Art2Night, notte bianca dell'arte</a></div>
-          <div class="dove">Città Alta e Città Bassa, Bergamo <span class="zona">Centro</span> <span class="verso">fonte ↗</span></div>
+          <div class="dove">Città Alta e Città Bassa, Bergamo <span class="zona" data-z="Centro">Centro</span> <span class="verso">fonte ↗</span></div>
         </div>
         <div class="prezzo">gratis</div>
       </li><li data-cat="live">
         <div class="ora">17:00</div>
         <div class="corpo">
           <div class="nome"><i>🎸</i><a class="vai" href="https://www.eventi.bergamo.it/evento/%f0%9f%8e%b8ensemble-locatelli-in-concerto-teatro-sociale-bergamo-citta-biglietti-https-tidd-ly-3qchprr/" target="_blank" rel="noopener nofollow">Ensemble Locatelli</a></div>
-          <div class="dove">Teatro Sociale, Città Alta, Bergamo <span class="zona">Centro</span> <span class="verso">fonte ↗</span></div>
+          <div class="dove">Teatro Sociale, Città Alta, Bergamo <span class="zona" data-z="Centro">Centro</span> <span class="verso">fonte ↗</span></div>
         </div>
         <div class="prezzo pay">15€</div>
       </li><li data-cat="sagra">
         <div class="ora">17:00</div>
         <div class="corpo">
           <div class="nome"><i>🎉</i><a class="vai" href="https://primabergamo.it/tempo-libero/sagre-e-feste/feste-e-sagre-gli-appuntamenti-del-weekend-25-27-settembre-nella-bergamasca/" target="_blank" rel="noopener nofollow">San Michele in Festa</a></div>
-          <div class="dove">Vie del centro, Almè <span class="zona">Centro</span> <span class="verso">fonte ↗</span></div>
+          <div class="dove">Vie del centro, Almè <span class="zona" data-z="Centro">Centro</span> <span class="verso">fonte ↗</span></div>
         </div>
         <div class="prezzo">gratis</div>
       </li><li data-cat="live">
         <div class="ora">21:00</div>
         <div class="corpo">
           <div class="nome"><i>🎸</i><a class="vai" href="https://www.eventi.bergamo.it/evento/%f0%9f%8e%b8-tributo-vasco-rossi-brivido-khale-music-curno-5/" target="_blank" rel="noopener nofollow">Brivido, tributo Vasco</a></div>
-          <div class="dove">Khalè Music, Curno <span class="zona">Centro</span> <span class="verso">fonte ↗</span></div>
+          <div class="dove">Khalè Music, Curno <span class="zona" data-z="Centro">Centro</span> <span class="verso">fonte ↗</span></div>
         </div>
         <div class="prezzo">gratis</div>
       </li><li data-cat="live">
         <div class="ora">21:00</div>
         <div class="corpo">
           <div class="nome"><i>🎸</i><a class="vai" href="https://www.eventi.bergamo.it/evento/%f0%9f%8e%b8-tributo-de-andre-cuccioli-del-maggio-la-caroscera-casnigo-app-bergamo-it-carosceracasnigo/" target="_blank" rel="noopener nofollow">Cuccioli del Maggio, De André</a></div>
-          <div class="dove">La Caroscéra, Casnigo <span class="zona">Valli</span> <span class="verso">fonte ↗</span></div>
+          <div class="dove">La Caroscéra, Casnigo <span class="zona" data-z="Valli">Valli</span> <span class="verso">fonte ↗</span></div>
         </div>
         <div class="prezzo">gratis</div>
       </li><li data-cat="live">
         <div class="ora">21:00</div>
         <div class="corpo">
           <div class="nome"><i>🎸</i><a class="vai" href="https://www.bergamonews.it/evento/al-castello-di-cavernago-concerto-de-i-luf/" target="_blank" rel="noopener nofollow">I Luf in concerto</a></div>
-          <div class="dove">Castello di Cavernago, Cavernago <span class="zona">Centro</span> <span class="verso">fonte ↗</span></div>
+          <div class="dove">Castello di Cavernago, Cavernago <span class="zona" data-z="Centro">Centro</span> <span class="verso">fonte ↗</span></div>
         </div>
         <div class="prezzo">gratis</div>
       </li><li data-cat="live">
         <div class="ora">21:00</div>
         <div class="corpo">
           <div class="nome"><i>🎸</i><a class="vai" href="https://www.ticketone.it/event/pooh-la-nostra-storia-choruslife-arena-20861375/" target="_blank" rel="noopener nofollow">Pooh, 60 anni: la nostra storia</a></div>
-          <div class="dove"><a href="/locale/choruslife-arena-bergamo/">ChorusLife Arena, Bergamo</a> <span class="zona">Centro</span> <span class="verso">fonte ↗</span></div>
+          <div class="dove"><a href="/locale/choruslife-arena-bergamo/">ChorusLife Arena, Bergamo</a> <span class="zona" data-z="Centro">Centro</span> <span class="verso">fonte ↗</span></div>
         </div>
         <div class="prezzo pay">da 49€</div>
       </li><li data-cat="dj">
         <div class="ora">21:30</div>
         <div class="corpo">
           <div class="nome"><i>🎧</i><a class="vai" href="https://www.eventi.bergamo.it/evento/%f0%9f%95%ba-afro-con-djs-sira-valo-e-vavi-laghetto-pertus-costa-valle-imagna-2/" target="_blank" rel="noopener nofollow">Afro con Dj Sira, Valo e Vavi</a></div>
-          <div class="dove">Laghetto Pertus, Costa Valle Imagna <span class="zona">Valli</span> <span class="verso">fonte ↗</span></div>
+          <div class="dove">Laghetto Pertus, Costa Valle Imagna <span class="zona" data-z="Valli">Valli</span> <span class="verso">fonte ↗</span></div>
         </div>
         <div class="prezzo nd">n.d.</div>
       </li><li data-cat="live">
         <div class="ora">21:30</div>
         <div class="corpo">
           <div class="nome"><i>🎸</i><a class="vai" href="https://www.eventi.bergamo.it/evento/%f0%9f%8e%b8-tributo-883-cisco-band-area-feste-scanzorosciate/" target="_blank" rel="noopener nofollow">Cisco Band, tributo 883</a></div>
-          <div class="dove">Area feste, Scanzorosciate <span class="zona">Centro</span> <span class="verso">fonte ↗</span></div>
+          <div class="dove">Area feste, Scanzorosciate <span class="zona" data-z="Centro">Centro</span> <span class="verso">fonte ↗</span></div>
         </div>
         <div class="prezzo">gratis</div>
       </li><li data-cat="live">
         <div class="ora">21:30</div>
         <div class="corpo">
           <div class="nome"><i>🎸</i><a class="vai" href="https://www.eventi.bergamo.it/evento/%f0%9f%8e%b8-la-malaleche-in-concerto-nxt-piazzale-alpini-bergamo-citta/" target="_blank" rel="noopener nofollow">La Malaleche e Lanto</a></div>
-          <div class="dove"><a href="/locale/nxt-station-bergamo/">NXT, piazzale degli Alpini, Bergamo</a> <span class="zona">Centro</span> <span class="verso">fonte ↗</span></div>
+          <div class="dove"><a href="/locale/nxt-station-bergamo/">NXT, piazzale degli Alpini, Bergamo</a> <span class="zona" data-z="Centro">Centro</span> <span class="verso">fonte ↗</span></div>
         </div>
         <div class="prezzo">gratis</div>
       </li><li data-cat="live">
         <div class="ora">21:30</div>
         <div class="corpo">
           <div class="nome"><i>🎸</i><a class="vai" href="https://www.eventi.bergamo.it/evento/%f0%9f%8e%b8-radio-80-in-concerto-torcios-villa-di-serio-app-bergamo-it-torcios-3/" target="_blank" rel="noopener nofollow">Radio 80 in concerto</a></div>
-          <div class="dove"><a href="/locale/torcio-s-villa-di-serio/">Torcio's, Villa di Serio</a> <span class="zona">Valli</span> <span class="verso">fonte ↗</span></div>
+          <div class="dove"><a href="/locale/torcio-s-villa-di-serio/">Torcio's, Villa di Serio</a> <span class="zona" data-z="Valli">Valli</span> <span class="verso">fonte ↗</span></div>
         </div>
         <div class="prezzo">gratis</div>
       </li><li data-cat="live">
         <div class="ora">21:30</div>
         <div class="corpo">
           <div class="nome"><i>🎸</i><a class="vai" href="https://www.eventi.bergamo.it/evento/%f0%9f%8e%b8-tributo-beatles-revolver-al-pascoletto-mozzo-2/" target="_blank" rel="noopener nofollow">Revolver, tributo Beatles</a></div>
-          <div class="dove">Al Pascoletto, Mozzo <span class="zona">Centro</span> <span class="verso">fonte ↗</span></div>
+          <div class="dove">Al Pascoletto, Mozzo <span class="zona" data-z="Centro">Centro</span> <span class="verso">fonte ↗</span></div>
         </div>
         <div class="prezzo">gratis</div>
       </li><li data-cat="live">
         <div class="ora">22:00</div>
         <div class="corpo">
           <div class="nome"><i>🎸</i><a class="vai" href="https://www.eventi.bergamo.it/evento/%f0%9f%8e%b8-arcade-80-in-concerto-kraken-factory-alzano-lombardo-app-bergamo-it-krakenalzano/" target="_blank" rel="noopener nofollow">Arcade 80 e Ruff Stuff</a></div>
-          <div class="dove"><a href="/locale/kraken-factory-alzano-lombardo/">Kraken Factory, Alzano Lombardo</a> <span class="zona">Valli</span> <span class="verso">fonte ↗</span></div>
+          <div class="dove"><a href="/locale/kraken-factory-alzano-lombardo/">Kraken Factory, Alzano Lombardo</a> <span class="zona" data-z="Valli">Valli</span> <span class="verso">fonte ↗</span></div>
         </div>
         <div class="prezzo">gratis</div>
       </li><li data-cat="dj">
         <div class="ora">23:00</div>
         <div class="corpo">
           <div class="nome"><i>🎧</i><a class="vai" href="https://www.eventi.bergamo.it/evento/%f0%9f%95%ba-party-indie-power-druso-ranica-app-bergamo-it-drusoranica/" target="_blank" rel="noopener nofollow">Party Indie Power</a></div>
-          <div class="dove"><a href="/locale/druso-ranica/">Druso, Ranica</a> <span class="zona">Valli</span> <span class="verso">fonte ↗</span></div>
+          <div class="dove"><a href="/locale/druso-ranica/">Druso, Ranica</a> <span class="zona" data-z="Valli">Valli</span> <span class="verso">fonte ↗</span></div>
         </div>
         <div class="prezzo nd">n.d.</div>
       </li><li data-cat="dj">
         <div class="ora">23:30</div>
         <div class="corpo">
           <div class="nome"><i>🎧</i><a class="vai" href="https://www.bolgia.it/eczodia/" target="_blank" rel="noopener nofollow">Eczodia: Hidden Hell e Nemesys</a></div>
-          <div class="dove"><a href="/locale/bolgia-osio-sopra/">Bolgia, via Vaccarezza, Osio Sopra</a> <span class="zona">Bassa</span> <span class="verso">fonte ↗</span></div>
+          <div class="dove"><a href="/locale/bolgia-osio-sopra/">Bolgia, via Vaccarezza, Osio Sopra</a> <span class="zona" data-z="Bassa">Bassa</span> <span class="verso">fonte ↗</span></div>
         </div>
         <div class="prezzo pay">20€</div>
       </li></ul>
@@ -162,11 +175,12 @@
     <footer class="piede">
     <div class="occhiello"><span>Scrivici</span></div>
     <div class="contatti"><a href="https://instagram.com/eventibergamo" rel="noopener">@eventibergamo</a></div>
-    <div class="trame"><a href="/oggi/">Oggi</a><a href="/weekend/">Weekend</a><a href="/santa-lucia-bergamo/">Santa Lucia</a><a href="/mercatini-di-natale-bergamo/">Mercatini di Natale</a><a href="/capodanno-bergamo/">Capodanno</a><a href="/2026/12/">Dicembre 2026</a><a href="/cinema/">Cinema</a><a href="/discoteche/">Discoteche</a><a href="/zona/centro/">Centro</a><a href="/zona/valli/">Valli</a><a href="/zona/bassa/">Bassa</a><a href="/zona/isola/">Isola</a><a href="/categoria/dj/">Dj set / party</a><a href="/categoria/live/">Concerti e live</a><a href="/categoria/incontro/">Incontri e libri</a><a href="/categoria/sagra/">Sagre e feste</a><a href="/categoria/altro/">Altro</a><a href="/categoria/teatro/">Teatro e spettacoli</a><a href="/categoria/mercatino/">Mercatini</a><a href="/categoria/cinema/">Cinema e proiezioni</a><a href="/categoria/visita/">Visite guidate</a><a href="/categoria/famiglia/">Con i bambini</a><a href="/categoria/aperitivo/">Aperitivi e serate</a><a href="/categoria/cena/">Cene e degustazioni</a><a href="/categoria/danza/">Danza</a><a href="/categoria/laboratorio/">Laboratori</a><a href="/categoria/sport/">Sport e outdoor</a><a href="/categoria/mostra/">Mostre e arte</a><a href="/categoria/torneo/">Giochi e tornei</a><a href="/archivio/">Archivio</a></div>
     <p class="minuto">
       Dove c'è scritto <strong>n.d.</strong> il prezzo non è pubblicato dalle fonti: chiedi all'ingresso.
-      Gli orari possono cambiare — verifica sempre sul canale dell'organizzatore.<br>
-      <a href="/">Home</a> · <a href="/archivio/">Archivio</a> · <a href="/privacy/">Privacy e cookie</a> · Bergamo, città e provincia.</p>
+      Gli orari possono cambiare — verifica sempre sul canale dell'organizzatore.</p>
+    <p class="minuto"><a href="/">Home</a> · <a href="/cinema/">Cinema</a> · <a href="/archivio/">Archivio</a> · <a href="/privacy/">Privacy e cookie</a></p>
+    <p class="minuto piede-link"><a href="/stasera/">Stasera</a> · <a href="/gratis/">Gratis</a> · <a href="/concerti/">Concerti</a> · <a href="/bambini/">Con i bambini</a> · <a href="/aperitivi/">Aperitivi</a> · <a href="/serate-fisse/">Serate fisse</a> · <a href="/locandine/">Locandine</a> · <a href="/artisti/">Dj e artisti</a> · <a href="/calendari/">Calendari</a> · <a href="/numeri/">Bergamo in numeri</a> · <a href="/per-i-locali/">Per i locali</a></p>
+    <p class="minuto aspetto">Aspetto: <button type="button" class="link" data-aspetto="g" aria-pressed="false">Testo più grande</button> · <button type="button" class="link" data-aspetto="c" aria-pressed="false">Alto contrasto</button></p>
   </footer>
   </main>
 <script type="application/ld+json">{"@context":"https://schema.org","@type":"ItemList","name":"Eventi a Bergamo — sabato 26 settembre 2026","itemListElement":[{"@type":"ListItem","position":1,"item":{"@type":"Event","name":"Brusa Street Food","startDate":"2026-09-26T16:30:00+02:00","eventStatus":"https://schema.org/EventScheduled","eventAttendanceMode":"https://schema.org/OfflineEventAttendanceMode","location":{"@type":"Place","name":"Via Marche","address":{"@type":"PostalAddress","addressRegion":"BG","addressCountry":"IT","addressLocality":"Brusaporto"}},"url":"https://eventibergamo.it/2026/09/26-sabato/"}},{"@type":"ListItem","position":2,"item":{"@type":"Event","name":"Art2Night, notte bianca dell'arte","startDate":"2026-09-26T17:00:00+02:00","eventStatus":"https://schema.org/EventScheduled","eventAttendanceMode":"https://schema.org/OfflineEventAttendanceMode","location":{"@type":"Place","name":"Città Alta e Città Bassa","address":{"@type":"PostalAddress","addressRegion":"BG","addressCountry":"IT","addressLocality":"Bergamo"}},"url":"https://eventibergamo.it/2026/09/26-sabato/","offers":{"@type":"Offer","priceCurrency":"EUR","availability":"https://schema.org/InStock","url":"https://www.bergamonews.it/evento/art2night-bergamo-si-anima-con-la-notte-bianca-dellarte/","price":"0"}}},{"@type":"ListItem","position":3,"item":{"@type":"Event","name":"Ensemble Locatelli","startDate":"2026-09-26T17:00:00+02:00","eventStatus":"https://schema.org/EventScheduled","eventAttendanceMode":"https://schema.org/OfflineEventAttendanceMode","location":{"@type":"Place","name":"Teatro Sociale, Città Alta","address":{"@type":"PostalAddress","addressRegion":"BG","addressCountry":"IT","addressLocality":"Bergamo"}},"url":"https://eventibergamo.it/2026/09/26-sabato/","offers":{"@type":"Offer","priceCurrency":"EUR","availability":"https://schema.org/InStock","url":"https://www.eventi.bergamo.it/evento/%f0%9f%8e%b8ensemble-locatelli-in-concerto-teatro-sociale-bergamo-citta-biglietti-https-tidd-ly-3qchprr/","price":"15"}}},{"@type":"ListItem","position":4,"item":{"@type":"Event","name":"San Michele in Festa","startDate":"2026-09-26T17:00:00+02:00","eventStatus":"https://schema.org/EventScheduled","eventAttendanceMode":"https://schema.org/OfflineEventAttendanceMode","location":{"@type":"Place","name":"Vie del centro","address":{"@type":"PostalAddress","addressRegion":"BG","addressCountry":"IT","addressLocality":"Almè"}},"url":"https://eventibergamo.it/2026/09/26-sabato/","offers":{"@type":"Offer","priceCurrency":"EUR","availability":"https://schema.org/InStock","url":"https://primabergamo.it/tempo-libero/sagre-e-feste/feste-e-sagre-gli-appuntamenti-del-weekend-25-27-settembre-nella-bergamasca/","price":"0"}}},{"@type":"ListItem","position":5,"item":{"@type":"Event","name":"Brivido, tributo Vasco","startDate":"2026-09-26T21:00:00+02:00","eventStatus":"https://schema.org/EventScheduled","eventAttendanceMode":"https://schema.org/OfflineEventAttendanceMode","location":{"@type":"Place","name":"Khalè Music","address":{"@type":"PostalAddress","addressRegion":"BG","addressCountry":"IT","addressLocality":"Curno"}},"url":"https://eventibergamo.it/2026/09/26-sabato/","offers":{"@type":"Offer","priceCurrency":"EUR","availability":"https://schema.org/InStock","url":"https://www.eventi.bergamo.it/evento/%f0%9f%8e%b8-tributo-vasco-rossi-brivido-khale-music-curno-5/","price":"0"}}},{"@type":"ListItem","position":6,"item":{"@type":"Event","name":"Cuccioli del Maggio, De André","startDate":"2026-09-26T21:00:00+02:00","eventStatus":"https://schema.org/EventScheduled","eventAttendanceMode":"https://schema.org/OfflineEventAttendanceMode","location":{"@type":"Place","name":"La Caroscéra","address":{"@type":"PostalAddress","addressRegion":"BG","addressCountry":"IT","addressLocality":"Casnigo"}},"url":"https://eventibergamo.it/2026/09/26-sabato/","offers":{"@type":"Offer","priceCurrency":"EUR","availability":"https://schema.org/InStock","url":"https://www.eventi.bergamo.it/evento/%f0%9f%8e%b8-tributo-de-andre-cuccioli-del-maggio-la-caroscera-casnigo-app-bergamo-it-carosceracasnigo/","price":"0"}}},{"@type":"ListItem","position":7,"item":{"@type":"Event","name":"I Luf in concerto","startDate":"2026-09-26T21:00:00+02:00","eventStatus":"https://schema.org/EventScheduled","eventAttendanceMode":"https://schema.org/OfflineEventAttendanceMode","location":{"@type":"Place","name":"Castello di Cavernago","address":{"@type":"PostalAddress","addressRegion":"BG","addressCountry":"IT","addressLocality":"Cavernago"}},"url":"https://eventibergamo.it/2026/09/26-sabato/","offers":{"@type":"Offer","priceCurrency":"EUR","availability":"https://schema.org/InStock","url":"https://www.bergamonews.it/evento/al-castello-di-cavernago-concerto-de-i-luf/","price":"0"}}},{"@type":"ListItem","position":8,"item":{"@type":"Event","name":"Pooh, 60 anni: la nostra storia","startDate":"2026-09-26T21:00:00+02:00","eventStatus":"https://schema.org/EventScheduled","eventAttendanceMode":"https://schema.org/OfflineEventAttendanceMode","location":{"@type":"Place","name":"ChorusLife Arena","address":{"@type":"PostalAddress","addressRegion":"BG","addressCountry":"IT","addressLocality":"Bergamo"}},"url":"https://eventibergamo.it/2026/09/26-sabato/","offers":{"@type":"Offer","priceCurrency":"EUR","availability":"https://schema.org/InStock","url":"https://www.ticketone.it/event/pooh-la-nostra-storia-choruslife-arena-20861375/","priceSpecification":{"@type":"PriceSpecification","minPrice":49,"priceCurrency":"EUR"}}}},{"@type":"ListItem","position":9,"item":{"@type":"Event","name":"Afro con Dj Sira, Valo e Vavi","startDate":"2026-09-26T21:30:00+02:00","eventStatus":"https://schema.org/EventScheduled","eventAttendanceMode":"https://schema.org/OfflineEventAttendanceMode","location":{"@type":"Place","name":"Laghetto Pertus","address":{"@type":"PostalAddress","addressRegion":"BG","addressCountry":"IT","addressLocality":"Costa Valle Imagna"}},"url":"https://eventibergamo.it/2026/09/26-sabato/"}},{"@type":"ListItem","position":10,"item":{"@type":"Event","name":"Cisco Band, tributo 883","startDate":"2026-09-26T21:30:00+02:00","eventStatus":"https://schema.org/EventScheduled","eventAttendanceMode":"https://schema.org/OfflineEventAttendanceMode","location":{"@type":"Place","name":"Area feste","address":{"@type":"PostalAddress","addressRegion":"BG","addressCountry":"IT","addressLocality":"Scanzorosciate"}},"url":"https://eventibergamo.it/2026/09/26-sabato/","offers":{"@type":"Offer","priceCurrency":"EUR","availability":"https://schema.org/InStock","url":"https://www.eventi.bergamo.it/evento/%f0%9f%8e%b8-tributo-883-cisco-band-area-feste-scanzorosciate/","price":"0"}}},{"@type":"ListItem","position":11,"item":{"@type":"Event","name":"La Malaleche e Lanto","startDate":"2026-09-26T21:30:00+02:00","eventStatus":"https://schema.org/EventScheduled","eventAttendanceMode":"https://schema.org/OfflineEventAttendanceMode","location":{"@type":"Place","name":"NXT, piazzale degli Alpini","address":{"@type":"PostalAddress","addressRegion":"BG","addressCountry":"IT","addressLocality":"Bergamo"}},"url":"https://eventibergamo.it/2026/09/26-sabato/","offers":{"@type":"Offer","priceCurrency":"EUR","availability":"https://schema.org/InStock","url":"https://www.eventi.bergamo.it/evento/%f0%9f%8e%b8-la-malaleche-in-concerto-nxt-piazzale-alpini-bergamo-citta/","price":"0"}}},{"@type":"ListItem","position":12,"item":{"@type":"Event","name":"Radio 80 in concerto","startDate":"2026-09-26T21:30:00+02:00","eventStatus":"https://schema.org/EventScheduled","eventAttendanceMode":"https://schema.org/OfflineEventAttendanceMode","location":{"@type":"Place","name":"Torcio's","address":{"@type":"PostalAddress","addressRegion":"BG","addressCountry":"IT","addressLocality":"Villa di Serio"}},"url":"https://eventibergamo.it/2026/09/26-sabato/","offers":{"@type":"Offer","priceCurrency":"EUR","availability":"https://schema.org/InStock","url":"https://www.eventi.bergamo.it/evento/%f0%9f%8e%b8-radio-80-in-concerto-torcios-villa-di-serio-app-bergamo-it-torcios-3/","price":"0"}}},{"@type":"ListItem","position":13,"item":{"@type":"Event","name":"Revolver, tributo Beatles","startDate":"2026-09-26T21:30:00+02:00","eventStatus":"https://schema.org/EventScheduled","eventAttendanceMode":"https://schema.org/OfflineEventAttendanceMode","location":{"@type":"Place","name":"Al Pascoletto","address":{"@type":"PostalAddress","addressRegion":"BG","addressCountry":"IT","addressLocality":"Mozzo"}},"url":"https://eventibergamo.it/2026/09/26-sabato/","offers":{"@type":"Offer","priceCurrency":"EUR","availability":"https://schema.org/InStock","url":"https://www.eventi.bergamo.it/evento/%f0%9f%8e%b8-tributo-beatles-revolver-al-pascoletto-mozzo-2/","price":"0"}}},{"@type":"ListItem","position":14,"item":{"@type":"Event","name":"Arcade 80 e Ruff Stuff","startDate":"2026-09-26T22:00:00+02:00","eventStatus":"https://schema.org/EventScheduled","eventAttendanceMode":"https://schema.org/OfflineEventAttendanceMode","location":{"@type":"Place","name":"Kraken Factory","address":{"@type":"PostalAddress","addressRegion":"BG","addressCountry":"IT","addressLocality":"Alzano Lombardo"}},"url":"https://eventibergamo.it/2026/09/26-sabato/","offers":{"@type":"Offer","priceCurrency":"EUR","availability":"https://schema.org/InStock","url":"https://www.eventi.bergamo.it/evento/%f0%9f%8e%b8-arcade-80-in-concerto-kraken-factory-alzano-lombardo-app-bergamo-it-krakenalzano/","price":"0"}}},{"@type":"ListItem","position":15,"item":{"@type":"Event","name":"Party Indie Power","startDate":"2026-09-26T23:00:00+02:00","eventStatus":"https://schema.org/EventScheduled","eventAttendanceMode":"https://schema.org/OfflineEventAttendanceMode","location":{"@type":"Place","name":"Druso","address":{"@type":"PostalAddress","addressRegion":"BG","addressCountry":"IT","addressLocality":"Ranica"}},"url":"https://eventibergamo.it/2026/09/26-sabato/"}},{"@type":"ListItem","position":16,"item":{"@type":"Event","name":"Eczodia: Hidden Hell e Nemesys","startDate":"2026-09-26T23:30:00+02:00","eventStatus":"https://schema.org/EventScheduled","eventAttendanceMode":"https://schema.org/OfflineEventAttendanceMode","location":{"@type":"Place","name":"Bolgia, via Vaccarezza","address":{"@type":"PostalAddress","addressRegion":"BG","addressCountry":"IT","addressLocality":"Osio Sopra"}},"url":"https://eventibergamo.it/2026/09/26-sabato/","offers":{"@type":"Offer","priceCurrency":"EUR","availability":"https://schema.org/InStock","url":"https://www.bolgia.it/eczodia/","price":"20"}}}]}</script>
@@ -179,7 +193,7 @@ if(v)v.hidden=false;
 if(o===q){var h=document.querySelector(".giorno.corrente");if(h)h.classList.add("oggi");}
 })();
 </script>
-<script src="/app.js?v=a74e2bb2a4"></script>
+<script src="/app.js?v=f527339a58"></script>
 <script>(function(){var r=new URLSearchParams(location.search).get("ref");if(r&&/^[a-z0-9-]{1,30}$/i.test(r))window.goatcounter={referrer:r};})();</script><script data-goatcounter="https://eventibergamo.goatcounter.com/count" async src="/conta.js"></script>
 </body>
 </html>

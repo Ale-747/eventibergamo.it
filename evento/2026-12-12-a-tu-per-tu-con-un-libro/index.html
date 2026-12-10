@@ -27,12 +27,24 @@
 <meta name="theme-color" content="#1F1D1B" media="(prefers-color-scheme: dark)">
 <meta name="theme-color" content="#EFE6D6" media="(prefers-color-scheme: light)">
 <link rel="preload" href="/font/archivo-latin-400-normal.woff2" as="font" type="font/woff2" crossorigin>
-<link rel="stylesheet" href="/stile.css?v=f7afceaa23">
+<link rel="stylesheet" href="/stile.css?v=bb45da4b40">
+<script>/* Aspetto: testo più grande e alto contrasto, scelti dal piede (localStorage eb_aspetto, vedi /privacy/) */
+(function(){var h=document.documentElement,K="eb_aspetto",C={g:"testo-grande",c:"contrasto"};h.classList.add("js");
+function leggi(){try{return JSON.parse(localStorage.getItem(K)||"{}")}catch(e){return {}}}
+var a=leggi();for(var k in C)if(a[k])h.classList.add(C[k]);
+function segna(){document.querySelectorAll("[data-aspetto]").forEach(function(b){b.setAttribute("aria-pressed",h.classList.contains(C[b.dataset.aspetto]))})}
+document.addEventListener("DOMContentLoaded",segna);window.ebSegnaAspetto=segna;
+document.addEventListener("click",function(e){var b=e.target.closest&&e.target.closest("[data-aspetto]");if(!b)return;
+var k=b.dataset.aspetto,on=!h.classList.contains(C[k]);h.classList.toggle(C[k],on);var a=leggi();if(on)a[k]=1;else delete a[k];
+try{if(Object.keys(a).length)localStorage.setItem(K,JSON.stringify(a));else localStorage.removeItem(K)}catch(x){}segna();});})();</script>
+<link rel="alternate" hreflang="it" href="https://eventibergamo.it/evento/2026-12-12-a-tu-per-tu-con-un-libro/">
+<link rel="alternate" hreflang="en" href="https://eventibergamo.it/en/evento/2026-12-12-a-tu-per-tu-con-un-libro/">
+<link rel="alternate" hreflang="x-default" href="https://eventibergamo.it/evento/2026-12-12-a-tu-per-tu-con-un-libro/">
 </head>
 <body>
   <main class="guscio" id="app">
     <header>
-      <div class="marchio"><a href="/"><span class="punto"></span><b>Eventibergamo</b></a></div>
+      <div class="marchio"><a href="/"><span class="punto"></span><b>Eventibergamo</b></a><nav class="lingua" aria-label="Lingua / Language"><a class="lingua-alt sel" href="/evento/2026-12-12-a-tu-per-tu-con-un-libro/" hreflang="it" lang="it" aria-current="true">IT</a><a class="lingua-alt" href="/en/evento/2026-12-12-a-tu-per-tu-con-un-libro/" hreflang="en" lang="en">EN</a></nav></div>
       <nav class="tabs" aria-label="Sezioni"><a class="tab" href="/2026/12/12-sabato/">← Sabato 12</a><a class="tab" href="/">Tutti gli eventi</a></nav>
     </header>
     <article class="scheda">
@@ -42,16 +54,19 @@
       <p class="anticipo" id="e-oggi" hidden>È oggi.</p>
       <dl class="fatti">
         <div><dt>Quando</dt><dd>Sabato 12 dicembre 2026<br>17:00</dd></div>
-        <div><dt>Dove</dt><dd>Biblioteca comunale, Val Brembilla <span class="zona">Valli</span></dd></div>
+        <div><dt>Dove</dt><dd>Biblioteca comunale, Val Brembilla <span class="zona" data-z="Valli">Valli</span></dd></div>
         <div><dt>Prezzo</dt><dd>Ingresso gratis</dd></div>
       </dl>
       <div class="azioni"><a class="bott pieno fonte" href="https://www.comune.valbrembilla.bg.it/it/eventi/giochi-di-ruolo-735703" target="_blank" rel="noopener nofollow">Vai alla fonte ↗</a>
         <button type="button" class="bott" data-azione="condividi" hidden>Condividi</button>
         <button type="button" class="bott" data-azione="calendario" hidden>Calendario</button>
+        <a class="bott portami" href="https://www.google.com/maps/dir/?api=1&amp;destination=Biblioteca%20comunale%2C%20Val%20Brembilla" data-dest="Biblioteca comunale, Val Brembilla" target="_blank" rel="noopener nofollow">Portami lì ↗</a>
       </div>
       
+      <p class="segnala"><a href="mailto:beninialessandro8@gmail.com?subject=Errore%20su%3A%20A%20tu%20per%20tu%20con%20un%20libro%20-%20Diaferon%20Spirel%20%282026-12-12%29&amp;body=Pagina%3A%20https%3A//eventibergamo.it/evento/2026-12-12-a-tu-per-tu-con-un-libro/%0A%0ACosa%20non%20va%20%28orario%2C%20luogo%2C%20prezzo%2C%20annullato%E2%80%A6%29%3A%0A">Qualcosa non torna? Segnala un errore</a></p>
     </article>
     
+    <section class="giorno serata"><h2>Componi la serata</h2><p class="spec-nota">Lo stesso giorno, entro 10 km in linea d'aria.</p><h3>Dopo: musica e serate</h3><ul class="lista"><li><div class="ora">20:30</div><div class="corpo"><div class="nome"><i>🎸</i><a class="vai" href="/evento/2026-12-12-mantra-e-kirtan-cantati/">Mantra e Kirtan cantati</a></div><div class="dove"><span class="km">a 8,9 km</span> Centro Buddhista Tibetano Giang Ciub, Villa d'Almè</div></div><div class="prezzo nd">n.d.</div></li></ul></section>
     <section class="giorno"><h2>Anche sabato 12 dicembre</h2><ul class="lista"><li><div class="ora">14:30</div>
         <div class="corpo"><div class="nome"><i>✨</i><a class="vai" href="/evento/2026-12-12-aspettando-santa-lucia-lenna/">Aspettando Santa Lucia</a></div>
         <div class="dove">Piazza IV Novembre, Lenna</div></div>
@@ -75,6 +90,7 @@
     <p class="minuto">Dove c'è scritto <strong>n.d.</strong> il prezzo non è pubblicato dalle fonti: chiedi all'ingresso.
       Gli orari possono cambiare — verifica sempre sul canale dell'organizzatore.<br>
       <a href="/">Tutti gli eventi</a> · <a href="/oggi/">Oggi</a> · <a href="/weekend/">Weekend</a> · <a href="/cinema/">Cinema</a> · <a href="/archivio/">Archivio</a> · <a href="/privacy/">Privacy e cookie</a></p>
+    <p class="minuto aspetto">Aspetto: <button type="button" class="link" data-aspetto="g" aria-pressed="false">Testo più grande</button> · <button type="button" class="link" data-aspetto="c" aria-pressed="false">Alto contrasto</button></p>
   </footer>
   </main>
 <script type="application/ld+json">{"@type":"Event","name":"A tu per tu con un libro - Diaferon Spirel","startDate":"2026-12-12T17:00:00+01:00","eventStatus":"https://schema.org/EventScheduled","eventAttendanceMode":"https://schema.org/OfflineEventAttendanceMode","location":{"@type":"Place","name":"Biblioteca comunale","address":{"@type":"PostalAddress","addressRegion":"BG","addressCountry":"IT","addressLocality":"Val Brembilla"}},"url":"https://eventibergamo.it/evento/2026-12-12-a-tu-per-tu-con-un-libro/","offers":{"@type":"Offer","priceCurrency":"EUR","availability":"https://schema.org/InStock","url":"https://www.comune.valbrembilla.bg.it/it/eventi/giochi-di-ruolo-735703","price":"0"},"@context":"https://schema.org","description":"Altro: A tu per tu con un libro - Diaferon Spirel. Sabato 12 dicembre alle 17:00 · Biblioteca comunale, Val Brembilla · Ingresso gratis.","image":["https://eventibergamo.it/media/og/evento/2026-12-12-a-tu-per-tu-con-un-libro.png?v=b86276dea3"]}</script>
@@ -88,7 +104,7 @@ if(v)v.hidden=false;
 if(o===q){var h=document.querySelector(".giorno.corrente");if(h)h.classList.add("oggi");}
 })();
 </script>
-<script src="/evento.js?v=bc11105ccc"></script>
+<script src="/evento.js?v=d1943e3950"></script>
 <script>(function(){var r=new URLSearchParams(location.search).get("ref");if(r&&/^[a-z0-9-]{1,30}$/i.test(r))window.goatcounter={referrer:r};})();</script><script data-goatcounter="https://eventibergamo.goatcounter.com/count" async src="/conta.js"></script>
 </body>
 </html>

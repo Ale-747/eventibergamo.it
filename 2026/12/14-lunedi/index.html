@@ -27,17 +27,30 @@
 <meta name="theme-color" content="#1F1D1B" media="(prefers-color-scheme: dark)">
 <meta name="theme-color" content="#EFE6D6" media="(prefers-color-scheme: light)">
 <link rel="preload" href="/font/archivo-latin-400-normal.woff2" as="font" type="font/woff2" crossorigin>
-<link rel="stylesheet" href="/stile.css?v=f7afceaa23">
+<link rel="stylesheet" href="/stile.css?v=bb45da4b40">
+<script>/* Aspetto: testo più grande e alto contrasto, scelti dal piede (localStorage eb_aspetto, vedi /privacy/) */
+(function(){var h=document.documentElement,K="eb_aspetto",C={g:"testo-grande",c:"contrasto"};h.classList.add("js");
+function leggi(){try{return JSON.parse(localStorage.getItem(K)||"{}")}catch(e){return {}}}
+var a=leggi();for(var k in C)if(a[k])h.classList.add(C[k]);
+function segna(){document.querySelectorAll("[data-aspetto]").forEach(function(b){b.setAttribute("aria-pressed",h.classList.contains(C[b.dataset.aspetto]))})}
+document.addEventListener("DOMContentLoaded",segna);window.ebSegnaAspetto=segna;
+document.addEventListener("click",function(e){var b=e.target.closest&&e.target.closest("[data-aspetto]");if(!b)return;
+var k=b.dataset.aspetto,on=!h.classList.contains(C[k]);h.classList.toggle(C[k],on);var a=leggi();if(on)a[k]=1;else delete a[k];
+try{if(Object.keys(a).length)localStorage.setItem(K,JSON.stringify(a));else localStorage.removeItem(K)}catch(x){}segna();});})();</script>
+<link rel="alternate" hreflang="it" href="https://eventibergamo.it/2026/12/14-lunedi/">
+<link rel="alternate" hreflang="en" href="https://eventibergamo.it/en/2026/12/14-lunedi/">
+<link rel="alternate" hreflang="x-default" href="https://eventibergamo.it/2026/12/14-lunedi/">
 </head>
 <body>
   <main class="guscio" id="app" data-giorno="2026-12-14">
     <header>
-      <div class="marchio"><a href="/"><span class="punto"></span><b>Eventibergamo</b></a></div>
+      <div class="marchio"><a href="/"><span class="punto"></span><b>Eventibergamo</b></a><nav class="lingua" aria-label="Lingua / Language"><a class="lingua-alt sel" href="/2026/12/14-lunedi/" hreflang="it" lang="it" aria-current="true">IT</a><a class="lingua-alt" href="/en/2026/12/14-lunedi/" hreflang="en" lang="en">EN</a></nav></div>
       <nav class="tabs" aria-label="Giorni vicini"><a class="tab" href="/2026/12/13-domenica/">← domenica 13 dicembre 2026</a><a class="tab" href="/2026/12/">dicembre 2026</a><a class="tab" href="/2026/12/15-martedi/">martedì 15 dicembre 2026 →</a></nav>
       <nav class="tabs speciali" aria-label="Speciali"><a class="tab" href="/mercatini-di-natale-bergamo/">Mercatini di Natale</a></nav>
       <div class="occhiello"><span>Eventi a Bergamo</span></div>
       <h1>Lunedì 14<em>dicembre 2026</em></h1>
       <div class="pillola">12 eventi e 8 film al cinema</div>
+      <p class="meteo-giorno"><span aria-hidden="true">☁️</span> Meteo a Bergamo: nuvoloso, 0–7° <small>(previsione Open-Meteo)</small></p>
       <p class="anticipo" id="passata" hidden>Questa giornata è passata: la trovi qui perché resti consultabile. <a href="/">Vai agli eventi di adesso</a>.</p>
       <p class="anticipo" id="e-oggi" hidden>È oggi.</p>
       <p class="sommario">Concerti, dj set, sagre, mostre e feste a Bergamo città e in provincia
@@ -49,49 +62,49 @@
         <div class="ora">09:00</div>
         <div class="corpo">
           <div class="nome"><i>🏛️</i><a class="vai" href="/evento/2026-12-14-visita-a-ravasio-caffe-e-al-nuovo-museo-del-caffe/">Visita a Ravasio Caffè e al nuovo Museo del Caffè</a></div>
-          <div class="dove">Caffè Ravasio, Brusaporto <span class="zona">Centro</span> </div>
+          <div class="dove">Caffè Ravasio, Brusaporto <span class="zona" data-z="Centro">Centro</span> </div>
         </div>
         <div class="prezzo">gratis</div>
       </li><li data-cat="mercatino">
         <div class="ora">09:30</div>
         <div class="corpo">
           <div class="nome"><i>🛍️</i><a class="vai" href="/evento/2026-12-14-mercatino-villaggio-di-natale/">Mercatino Villaggio di Natale</a></div>
-          <div class="dove"><a href="/locale/viale-papa-giovanni-xxiii-bergamo/">Viale Papa Giovanni XXIII, Bergamo</a> <span class="zona">Centro</span> </div>
+          <div class="dove"><a href="/locale/viale-papa-giovanni-xxiii-bergamo/">Viale Papa Giovanni XXIII, Bergamo</a> <span class="zona" data-z="Centro">Centro</span> </div>
         </div>
         <div class="prezzo nd">n.d.</div>
       </li><li data-cat="incontro">
         <div class="ora">14:30</div>
         <div class="corpo">
           <div class="nome"><i>📚</i><a class="vai" href="/evento/2026-12-14-il-salotto-della-lingua/">Il salotto della lingua</a></div>
-          <div class="dove"><a href="/locale/biblioteca-tiraboschi-bergamo/">Biblioteca Tiraboschi, Bergamo</a> <span class="zona">Centro</span> </div>
+          <div class="dove"><a href="/locale/biblioteca-tiraboschi-bergamo/">Biblioteca Tiraboschi, Bergamo</a> <span class="zona" data-z="Centro">Centro</span> </div>
         </div>
         <div class="prezzo">gratis</div>
       </li><li data-cat="incontro">
         <div class="ora">16:30</div>
         <div class="corpo">
           <div class="nome"><i>📚</i><a class="vai" href="/evento/2026-12-14-raccontami-una-storia-in-biblioteca/">Raccontami una storia… in biblioteca!</a></div>
-          <div class="dove">Biblioteca civica, Lovere <span class="zona">Valli</span> </div>
+          <div class="dove">Biblioteca civica, Lovere <span class="zona" data-z="Valli">Valli</span> </div>
         </div>
         <div class="prezzo nd">n.d.</div>
       </li><li data-cat="incontro">
         <div class="ora">17:30</div>
         <div class="corpo">
           <div class="nome"><i>📚</i><a class="vai" href="/evento/2026-12-14-gruppo-di-lettura-del-lunedi/">Gruppo di lettura del lunedì</a></div>
-          <div class="dove">Spazio HUB, Treviglio <span class="zona">Bassa</span> </div>
+          <div class="dove">Spazio HUB, Treviglio <span class="zona" data-z="Bassa">Bassa</span> </div>
         </div>
         <div class="prezzo">gratis</div>
       </li><li data-cat="incontro">
         <div class="ora">17:30</div>
         <div class="corpo">
           <div class="nome"><i>📚</i><a class="vai" href="/evento/2026-12-14-vilette/">Vilette</a></div>
-          <div class="dove"><a href="/locale/biblioteca-tiraboschi-bergamo/">Biblioteca Tiraboschi - Sala Mimmo Boninelli, Bergamo</a> <span class="zona">Centro</span> </div>
+          <div class="dove"><a href="/locale/biblioteca-tiraboschi-bergamo/">Biblioteca Tiraboschi - Sala Mimmo Boninelli, Bergamo</a> <span class="zona" data-z="Centro">Centro</span> </div>
         </div>
         <div class="prezzo">gratis</div>
       </li><li data-cat="sport">
         <div class="ora">18:30</div>
         <div class="corpo">
           <div class="nome"><i>🥾</i><a class="vai" href="/evento/2026-12-14-atalanta-genoa-in-diretta-tv/">Atalanta - Genoa in diretta tv</a></div>
-          <div class="dove">Caffetteria Nuova Rotonda, Urgnano <span class="zona">Bassa</span> </div>
+          <div class="dove">Caffetteria Nuova Rotonda, Urgnano <span class="zona" data-z="Bassa">Bassa</span> </div>
           <div class="kw"><span>atalanta</span><span>diretta tv</span></div>
         </div>
         <div class="prezzo nd">n.d.</div>
@@ -99,7 +112,7 @@
         <div class="ora">18:30</div>
         <div class="corpo">
           <div class="nome"><i>📚</i><a class="vai" href="/evento/2026-12-14-luciano-canfora/">Luciano Canfora</a></div>
-          <div class="dove"><a href="/locale/teatro-donizetti-bergamo/">Teatro Donizetti, Bergamo</a> <span class="zona">Centro</span> </div>
+          <div class="dove"><a href="/locale/teatro-donizetti-bergamo/">Teatro Donizetti, Bergamo</a> <span class="zona" data-z="Centro">Centro</span> </div>
           <div class="kw"><span>lezioni di storia</span></div>
         </div>
         <div class="prezzo pay">12€</div>
@@ -107,7 +120,7 @@
         <div class="ora">19:00</div>
         <div class="corpo">
           <div class="nome"><i>🍹</i><a class="vai" href="/evento/2026-12-14-karaoke-nights/">Karaoke Nights</a></div>
-          <div class="dove"><a href="/locale/officina-panarari-treviglio/">Officina Panarari, Treviglio</a> <span class="zona">Bassa</span> </div>
+          <div class="dove"><a href="/locale/officina-panarari-treviglio/">Officina Panarari, Treviglio</a> <span class="zona" data-z="Bassa">Bassa</span> </div>
           <div class="kw"><span>karaoke</span><span>cene aziendali</span></div>
         </div>
         <div class="prezzo nd">n.d.</div>
@@ -115,21 +128,21 @@
         <div class="ora">20:00</div>
         <div class="corpo">
           <div class="nome"><i>🎬</i><a class="vai" href="/evento/2026-12-14-dio-ride/">Dio ride</a></div>
-          <div class="dove">Treviglio Anteo spazioCinema, Treviglio <span class="zona">Bassa</span> </div>
+          <div class="dove">Treviglio Anteo spazioCinema, Treviglio <span class="zona" data-z="Bassa">Bassa</span> </div>
         </div>
         <div class="prezzo pay">3€</div>
       </li><li data-cat="incontro">
         <div class="ora">20:30</div>
         <div class="corpo">
           <div class="nome"><i>📚</i><a class="vai" href="/evento/2026-12-14-gruppo-di-lettura/">Gruppo di lettura</a></div>
-          <div class="dove">Biblioteca di Bolgare, Bolgare <span class="zona">Bassa</span> </div>
+          <div class="dove">Biblioteca di Bolgare, Bolgare <span class="zona" data-z="Bassa">Bassa</span> </div>
         </div>
         <div class="prezzo nd">n.d.</div>
       </li><li data-cat="live">
         <div class="ora">—</div>
         <div class="corpo">
           <div class="nome"><i>🎸</i><a class="vai" href="/evento/2026-12-14-a-santa-caterina-concerto-di-natale-con-lestudiantina/">A Santa Caterina concerto di Natale con l’Estudiantina</a></div>
-          <div class="dove">Bergamo <span class="zona">Centro</span> </div>
+          <div class="dove">Bergamo <span class="zona" data-z="Centro">Centro</span> </div>
         </div>
         <div class="prezzo nd">n.d.</div>
       </li></ul>
@@ -139,11 +152,12 @@
     <footer class="piede">
     <div class="occhiello"><span>Scrivici</span></div>
     <div class="contatti"><a href="https://instagram.com/eventibergamo" rel="noopener">@eventibergamo</a></div>
-    <div class="trame"><a href="/oggi/">Oggi</a><a href="/weekend/">Weekend</a><a href="/santa-lucia-bergamo/">Santa Lucia</a><a href="/mercatini-di-natale-bergamo/">Mercatini di Natale</a><a href="/capodanno-bergamo/">Capodanno</a><a href="/2026/12/">Dicembre 2026</a><a href="/cinema/">Cinema</a><a href="/discoteche/">Discoteche</a><a href="/zona/centro/">Centro</a><a href="/zona/valli/">Valli</a><a href="/zona/bassa/">Bassa</a><a href="/zona/isola/">Isola</a><a href="/categoria/dj/">Dj set / party</a><a href="/categoria/live/">Concerti e live</a><a href="/categoria/incontro/">Incontri e libri</a><a href="/categoria/sagra/">Sagre e feste</a><a href="/categoria/altro/">Altro</a><a href="/categoria/teatro/">Teatro e spettacoli</a><a href="/categoria/mercatino/">Mercatini</a><a href="/categoria/cinema/">Cinema e proiezioni</a><a href="/categoria/visita/">Visite guidate</a><a href="/categoria/famiglia/">Con i bambini</a><a href="/categoria/aperitivo/">Aperitivi e serate</a><a href="/categoria/cena/">Cene e degustazioni</a><a href="/categoria/danza/">Danza</a><a href="/categoria/laboratorio/">Laboratori</a><a href="/categoria/sport/">Sport e outdoor</a><a href="/categoria/mostra/">Mostre e arte</a><a href="/categoria/torneo/">Giochi e tornei</a><a href="/archivio/">Archivio</a></div>
     <p class="minuto">
       Dove c'è scritto <strong>n.d.</strong> il prezzo non è pubblicato dalle fonti: chiedi all'ingresso.
-      Gli orari possono cambiare — verifica sempre sul canale dell'organizzatore.<br>
-      <a href="/">Home</a> · <a href="/archivio/">Archivio</a> · <a href="/privacy/">Privacy e cookie</a> · Bergamo, città e provincia.</p>
+      Gli orari possono cambiare — verifica sempre sul canale dell'organizzatore.</p>
+    <p class="minuto"><a href="/">Home</a> · <a href="/cinema/">Cinema</a> · <a href="/archivio/">Archivio</a> · <a href="/privacy/">Privacy e cookie</a></p>
+    <p class="minuto piede-link"><a href="/stasera/">Stasera</a> · <a href="/gratis/">Gratis</a> · <a href="/concerti/">Concerti</a> · <a href="/bambini/">Con i bambini</a> · <a href="/aperitivi/">Aperitivi</a> · <a href="/serate-fisse/">Serate fisse</a> · <a href="/locandine/">Locandine</a> · <a href="/artisti/">Dj e artisti</a> · <a href="/calendari/">Calendari</a> · <a href="/numeri/">Bergamo in numeri</a> · <a href="/per-i-locali/">Per i locali</a></p>
+    <p class="minuto aspetto">Aspetto: <button type="button" class="link" data-aspetto="g" aria-pressed="false">Testo più grande</button> · <button type="button" class="link" data-aspetto="c" aria-pressed="false">Alto contrasto</button></p>
   </footer>
   </main>
 <script type="application/ld+json">{"@context":"https://schema.org","@type":"ItemList","name":"Eventi a Bergamo — lunedì 14 dicembre 2026","itemListElement":[{"@type":"ListItem","position":1,"item":{"@type":"Event","name":"Visita a Ravasio Caffè e al nuovo Museo del Caffè","startDate":"2026-12-14T09:00:00+01:00","eventStatus":"https://schema.org/EventScheduled","eventAttendanceMode":"https://schema.org/OfflineEventAttendanceMode","location":{"@type":"Place","name":"Caffè Ravasio","address":{"@type":"PostalAddress","addressRegion":"BG","addressCountry":"IT","addressLocality":"Brusaporto"}},"url":"https://eventibergamo.it/evento/2026-12-14-visita-a-ravasio-caffe-e-al-nuovo-museo-del-caffe/","offers":{"@type":"Offer","priceCurrency":"EUR","availability":"https://schema.org/InStock","url":"https://www.ecodibergamo.it/eventi/eppen/dettaglio/visite_guidate/brusaporto/visita-a-ravasio-caffe-e-al-nuovo-museo-del-caffe_307871/","price":"0"}}},{"@type":"ListItem","position":2,"item":{"@type":"Event","name":"Mercatino Villaggio di Natale","startDate":"2026-12-14T09:30:00+01:00","eventStatus":"https://schema.org/EventScheduled","eventAttendanceMode":"https://schema.org/OfflineEventAttendanceMode","location":{"@type":"Place","name":"Viale Papa Giovanni XXIII","address":{"@type":"PostalAddress","addressRegion":"BG","addressCountry":"IT","addressLocality":"Bergamo"}},"url":"https://eventibergamo.it/evento/2026-12-14-mercatino-villaggio-di-natale/"}},{"@type":"ListItem","position":3,"item":{"@type":"Event","name":"Il salotto della lingua","startDate":"2026-12-14T14:30:00+01:00","eventStatus":"https://schema.org/EventScheduled","eventAttendanceMode":"https://schema.org/OfflineEventAttendanceMode","location":{"@type":"Place","name":"Biblioteca Tiraboschi","address":{"@type":"PostalAddress","addressRegion":"BG","addressCountry":"IT","addressLocality":"Bergamo"}},"url":"https://eventibergamo.it/evento/2026-12-14-il-salotto-della-lingua/","offers":{"@type":"Offer","priceCurrency":"EUR","availability":"https://schema.org/InStock","url":"https://www.ecodibergamo.it/eventi/eppen/dettaglio/incontri/bergamo/il-salotto-della-lingua_304217/","price":"0"}}},{"@type":"ListItem","position":4,"item":{"@type":"Event","name":"Raccontami una storia… in biblioteca!","startDate":"2026-12-14T16:30:00+01:00","eventStatus":"https://schema.org/EventScheduled","eventAttendanceMode":"https://schema.org/OfflineEventAttendanceMode","location":{"@type":"Place","name":"Biblioteca civica","address":{"@type":"PostalAddress","addressRegion":"BG","addressCountry":"IT","addressLocality":"Lovere"}},"url":"https://eventibergamo.it/evento/2026-12-14-raccontami-una-storia-in-biblioteca/"}},{"@type":"ListItem","position":5,"item":{"@type":"Event","name":"Gruppo di lettura del lunedì","startDate":"2026-12-14T17:30:00+01:00","eventStatus":"https://schema.org/EventScheduled","eventAttendanceMode":"https://schema.org/OfflineEventAttendanceMode","location":{"@type":"Place","name":"Spazio HUB","address":{"@type":"PostalAddress","addressRegion":"BG","addressCountry":"IT","addressLocality":"Treviglio"}},"url":"https://eventibergamo.it/evento/2026-12-14-gruppo-di-lettura-del-lunedi/","offers":{"@type":"Offer","priceCurrency":"EUR","availability":"https://schema.org/InStock","url":"https://www.ecodibergamo.it/eventi/eppen/dettaglio/letteratura/treviglio/gruppo-di-lettura-del-lunedi_305785/","price":"0"}}},{"@type":"ListItem","position":6,"item":{"@type":"Event","name":"Vilette","startDate":"2026-12-14T17:30:00+01:00","eventStatus":"https://schema.org/EventScheduled","eventAttendanceMode":"https://schema.org/OfflineEventAttendanceMode","location":{"@type":"Place","name":"Biblioteca Tiraboschi - Sala Mimmo Boninelli","address":{"@type":"PostalAddress","addressRegion":"BG","addressCountry":"IT","addressLocality":"Bergamo"}},"url":"https://eventibergamo.it/evento/2026-12-14-vilette/","offers":{"@type":"Offer","priceCurrency":"EUR","availability":"https://schema.org/InStock","url":"https://www.ecodibergamo.it/eventi/eppen/dettaglio/letteratura/bergamo/vilette_304220/","price":"0"}}},{"@type":"ListItem","position":7,"item":{"@type":"Event","name":"Atalanta - Genoa in diretta tv","startDate":"2026-12-14T18:30:00+01:00","eventStatus":"https://schema.org/EventScheduled","eventAttendanceMode":"https://schema.org/OfflineEventAttendanceMode","location":{"@type":"Place","name":"Caffetteria Nuova Rotonda","address":{"@type":"PostalAddress","addressRegion":"BG","addressCountry":"IT","addressLocality":"Urgnano"}},"url":"https://eventibergamo.it/evento/2026-12-14-atalanta-genoa-in-diretta-tv/","keywords":"atalanta, diretta tv"}},{"@type":"ListItem","position":8,"item":{"@type":"Event","name":"Luciano Canfora","startDate":"2026-12-14T18:30:00+01:00","eventStatus":"https://schema.org/EventScheduled","eventAttendanceMode":"https://schema.org/OfflineEventAttendanceMode","location":{"@type":"Place","name":"Teatro Donizetti","address":{"@type":"PostalAddress","addressRegion":"BG","addressCountry":"IT","addressLocality":"Bergamo"}},"url":"https://eventibergamo.it/evento/2026-12-14-luciano-canfora/","offers":{"@type":"Offer","priceCurrency":"EUR","availability":"https://schema.org/InStock","url":"https://www.ecodibergamo.it/eventi/eppen/dettaglio/incontri/bergamo/lezioni-di-storia_306390/","price":"12"},"keywords":"lezioni di storia"}},{"@type":"ListItem","position":9,"item":{"@type":"Event","name":"Karaoke Nights","startDate":"2026-12-14T19:00:00+01:00","eventStatus":"https://schema.org/EventScheduled","eventAttendanceMode":"https://schema.org/OfflineEventAttendanceMode","location":{"@type":"Place","name":"Officina Panarari","address":{"@type":"PostalAddress","addressRegion":"BG","addressCountry":"IT","addressLocality":"Treviglio"}},"url":"https://eventibergamo.it/evento/2026-12-14-karaoke-nights/","keywords":"karaoke, cene aziendali"}},{"@type":"ListItem","position":10,"item":{"@type":"Event","name":"Dio ride","startDate":"2026-12-14T20:00:00+01:00","eventStatus":"https://schema.org/EventScheduled","eventAttendanceMode":"https://schema.org/OfflineEventAttendanceMode","location":{"@type":"Place","name":"Treviglio Anteo spazioCinema","address":{"@type":"PostalAddress","addressRegion":"BG","addressCountry":"IT","addressLocality":"Treviglio"}},"url":"https://eventibergamo.it/evento/2026-12-14-dio-ride/","offers":{"@type":"Offer","priceCurrency":"EUR","availability":"https://schema.org/InStock","url":"https://www.ecodibergamo.it/eventi/eppen/dettaglio/cinema/treviglio/dio-ride_305803/","price":"3"}}},{"@type":"ListItem","position":11,"item":{"@type":"Event","name":"Gruppo di lettura","startDate":"2026-12-14T20:30:00+01:00","eventStatus":"https://schema.org/EventScheduled","eventAttendanceMode":"https://schema.org/OfflineEventAttendanceMode","location":{"@type":"Place","name":"Biblioteca di Bolgare","address":{"@type":"PostalAddress","addressRegion":"BG","addressCountry":"IT","addressLocality":"Bolgare"}},"url":"https://eventibergamo.it/evento/2026-12-14-gruppo-di-lettura/"}},{"@type":"ListItem","position":12,"item":{"@type":"Event","name":"A Santa Caterina concerto di Natale con l’Estudiantina","startDate":"2026-12-14","eventStatus":"https://schema.org/EventScheduled","eventAttendanceMode":"https://schema.org/OfflineEventAttendanceMode","location":{"@type":"Place","name":"Bergamo","address":{"@type":"PostalAddress","addressRegion":"BG","addressCountry":"IT","addressLocality":"Bergamo"}},"url":"https://eventibergamo.it/evento/2026-12-14-a-santa-caterina-concerto-di-natale-con-lestudiantina/"}}]}</script>
@@ -156,7 +170,7 @@ if(v)v.hidden=false;
 if(o===q){var h=document.querySelector(".giorno.corrente");if(h)h.classList.add("oggi");}
 })();
 </script>
-<script src="/app.js?v=a74e2bb2a4"></script>
+<script src="/app.js?v=f527339a58"></script>
 <script>(function(){var r=new URLSearchParams(location.search).get("ref");if(r&&/^[a-z0-9-]{1,30}$/i.test(r))window.goatcounter={referrer:r};})();</script><script data-goatcounter="https://eventibergamo.goatcounter.com/count" async src="/conta.js"></script>
 </body>
 </html>

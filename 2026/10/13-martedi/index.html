@@ -25,17 +25,30 @@
 <meta name="theme-color" content="#1F1D1B" media="(prefers-color-scheme: dark)">
 <meta name="theme-color" content="#EFE6D6" media="(prefers-color-scheme: light)">
 <link rel="preload" href="/font/archivo-latin-400-normal.woff2" as="font" type="font/woff2" crossorigin>
-<link rel="stylesheet" href="/stile.css?v=f7afceaa23">
+<link rel="stylesheet" href="/stile.css?v=bb45da4b40">
+<script>/* Aspetto: testo più grande e alto contrasto, scelti dal piede (localStorage eb_aspetto, vedi /privacy/) */
+(function(){var h=document.documentElement,K="eb_aspetto",C={g:"testo-grande",c:"contrasto"};h.classList.add("js");
+function leggi(){try{return JSON.parse(localStorage.getItem(K)||"{}")}catch(e){return {}}}
+var a=leggi();for(var k in C)if(a[k])h.classList.add(C[k]);
+function segna(){document.querySelectorAll("[data-aspetto]").forEach(function(b){b.setAttribute("aria-pressed",h.classList.contains(C[b.dataset.aspetto]))})}
+document.addEventListener("DOMContentLoaded",segna);window.ebSegnaAspetto=segna;
+document.addEventListener("click",function(e){var b=e.target.closest&&e.target.closest("[data-aspetto]");if(!b)return;
+var k=b.dataset.aspetto,on=!h.classList.contains(C[k]);h.classList.toggle(C[k],on);var a=leggi();if(on)a[k]=1;else delete a[k];
+try{if(Object.keys(a).length)localStorage.setItem(K,JSON.stringify(a));else localStorage.removeItem(K)}catch(x){}segna();});})();</script>
+<link rel="alternate" hreflang="it" href="https://eventibergamo.it/2026/10/13-martedi/">
+<link rel="alternate" hreflang="en" href="https://eventibergamo.it/en/2026/10/13-martedi/">
+<link rel="alternate" hreflang="x-default" href="https://eventibergamo.it/2026/10/13-martedi/">
 </head>
 <body>
   <main class="guscio" id="app" data-giorno="2026-10-13">
     <header>
-      <div class="marchio"><a href="/"><span class="punto"></span><b>Eventibergamo</b></a></div>
+      <div class="marchio"><a href="/"><span class="punto"></span><b>Eventibergamo</b></a><nav class="lingua" aria-label="Lingua / Language"><a class="lingua-alt sel" href="/2026/10/13-martedi/" hreflang="it" lang="it" aria-current="true">IT</a><a class="lingua-alt" href="/en/2026/10/13-martedi/" hreflang="en" lang="en">EN</a></nav></div>
       <nav class="tabs" aria-label="Giorni vicini"><a class="tab" href="/2026/10/11-domenica/">← domenica 11 ottobre 2026</a><a class="tab" href="/2026/10/">ottobre 2026</a><a class="tab" href="/2026/10/14-mercoledi/">mercoledì 14 ottobre 2026 →</a></nav>
       
       <div class="occhiello"><span>Eventi a Bergamo</span></div>
       <h1>Martedì 13<em>ottobre 2026</em></h1>
       <div class="pillola">20 eventi e 11 film al cinema</div>
+      
       <p class="anticipo" id="passata" hidden>Questa giornata è passata: la trovi qui perché resti consultabile. <a href="/">Vai agli eventi di adesso</a>.</p>
       <p class="anticipo" id="e-oggi" hidden>È oggi.</p>
       <p class="sommario">Concerti, dj set, sagre, mostre e feste a Bergamo città e in provincia
@@ -47,7 +60,7 @@
         <div class="ora">16:00</div>
         <div class="corpo">
           <div class="nome"><i>🧸</i><a class="vai" href="https://www.ecodibergamo.it/eventi/eppen/dettaglio/food/albino/castagnata-al-parco_305922/" target="_blank" rel="noopener nofollow">Castagnata al parco</a></div>
-          <div class="dove">Parco Alessandri (PalAlpini), Albino <span class="zona">Valli</span> <span class="verso">fonte ↗</span></div>
+          <div class="dove">Parco Alessandri (PalAlpini), Albino <span class="zona" data-z="Valli">Valli</span> <span class="verso">fonte ↗</span></div>
           <div class="kw"><span>caldarroste</span><span>all'aperto</span></div>
         </div>
         <div class="prezzo">gratis</div>
@@ -55,7 +68,7 @@
         <div class="ora">16:30</div>
         <div class="corpo">
           <div class="nome"><i>🧸</i><a class="vai" href="https://www.ecodibergamo.it/eventi/eppen/dettaglio/bambini/martinengo/piccoli-esploratori_305451/" target="_blank" rel="noopener nofollow">Piccoli Esploratori</a></div>
-          <div class="dove">Filandone, Martinengo <span class="zona">Bassa</span> <span class="verso">fonte ↗</span></div>
+          <div class="dove">Filandone, Martinengo <span class="zona" data-z="Bassa">Bassa</span> <span class="verso">fonte ↗</span></div>
           <div class="kw"><span>7-10 anni</span><span>visita guidata</span><span>su prenotazione</span></div>
         </div>
         <div class="prezzo nd">n.d.</div>
@@ -63,7 +76,7 @@
         <div class="ora">16:45</div>
         <div class="corpo">
           <div class="nome"><i>🧸</i><a class="vai" href="https://biblioteche.comune.bergamo.it/events" target="_blank" rel="noopener nofollow">Ci incontriamo in un libro?</a></div>
-          <div class="dove">Biblioteca Luigi Pelandi, Bergamo <span class="zona">Centro</span> <span class="verso">fonte ↗</span></div>
+          <div class="dove">Biblioteca Luigi Pelandi, Bergamo <span class="zona" data-z="Centro">Centro</span> <span class="verso">fonte ↗</span></div>
           <div class="kw"><span>letture</span><span>3-8 anni</span></div>
         </div>
         <div class="prezzo">gratis</div>
@@ -71,7 +84,7 @@
         <div class="ora">17:00</div>
         <div class="corpo">
           <div class="nome"><i>🛠️</i><a class="vai" href="https://www.ecodibergamo.it/eventi/eppen/dettaglio/musica/bergamo/decodifica-dei-segni-musicali-1-solo-rigo_305754/" target="_blank" rel="noopener nofollow">Decodifica dei segni musicali</a></div>
-          <div class="dove"><a href="/locale/biblioteca-tiraboschi-bergamo/">Biblioteca Tiraboschi, Bergamo</a> <span class="zona">Centro</span> <span class="verso">fonte ↗</span></div>
+          <div class="dove"><a href="/locale/biblioteca-tiraboschi-bergamo/">Biblioteca Tiraboschi, Bergamo</a> <span class="zona" data-z="Centro">Centro</span> <span class="verso">fonte ↗</span></div>
           <div class="kw"><span>teoria musicale</span><span>ciclo di incontri</span></div>
         </div>
         <div class="prezzo nd">n.d.</div>
@@ -79,7 +92,7 @@
         <div class="ora">17:45</div>
         <div class="corpo">
           <div class="nome"><i>📚</i><a class="vai" href="https://www.ecodibergamo.it/eventi/eppen/dettaglio/incontri/treviglio/rotta-verso-il-futuro_306134/" target="_blank" rel="noopener nofollow">Rotta verso il futuro</a></div>
-          <div class="dove">TNT - Teatro Nuovo, Treviglio <span class="zona">Bassa</span> <span class="verso">fonte ↗</span></div>
+          <div class="dove">TNT - Teatro Nuovo, Treviglio <span class="zona" data-z="Bassa">Bassa</span> <span class="verso">fonte ↗</span></div>
           <div class="kw"><span>orientamento scolastico</span><span>scuole medie</span></div>
         </div>
         <div class="prezzo nd">n.d.</div>
@@ -87,7 +100,7 @@
         <div class="ora">18:00</div>
         <div class="corpo">
           <div class="nome"><i>📚</i><a class="vai" href="https://www.ecodibergamo.it/eventi/eppen/dettaglio/letteratura/bergamo/in-caucaso-un-viaggio-tra-georgia-e-armenia_305874/" target="_blank" rel="noopener nofollow">In Caucaso. Tra Georgia e Armenia</a></div>
-          <div class="dove">Libreria Incrocio Quarenghi, Bergamo <span class="zona">Centro</span> <span class="verso">fonte ↗</span></div>
+          <div class="dove">Libreria Incrocio Quarenghi, Bergamo <span class="zona" data-z="Centro">Centro</span> <span class="verso">fonte ↗</span></div>
           <div class="kw"><span>presentazione libro</span><span>viaggi</span></div>
         </div>
         <div class="prezzo nd">n.d.</div>
@@ -95,7 +108,7 @@
         <div class="ora">18:00</div>
         <div class="corpo">
           <div class="nome"><i>📚</i><a class="vai" href="https://www.ecodibergamo.it/eventi/eppen/dettaglio/incontri/pedrengo/libri-a-tavola-libri-farina_302465/" target="_blank" rel="noopener nofollow">Libri a Tavola: Libri &amp; Farina</a></div>
-          <div class="dove">Dolce Pausa, Pedrengo <span class="zona">Centro</span> <span class="verso">fonte ↗</span></div>
+          <div class="dove">Dolce Pausa, Pedrengo <span class="zona" data-z="Centro">Centro</span> <span class="verso">fonte ↗</span></div>
           <div class="kw"><span>lettura</span><span>con aperitivo</span><span>su prenotazione</span></div>
         </div>
         <div class="prezzo nd">n.d.</div>
@@ -103,7 +116,7 @@
         <div class="ora">19:00</div>
         <div class="corpo">
           <div class="nome"><i>🍷</i><a class="vai" href="https://www.ecodibergamo.it/eventi/eppen/dettaglio/food/treviglio/la-magia-del-food-pairing-con-i-formaggi_305434/" target="_blank" rel="noopener nofollow">Food pairing con i formaggi</a></div>
-          <div class="dove">Enoteca La Bidule, Treviglio <span class="zona">Bassa</span> <span class="verso">fonte ↗</span></div>
+          <div class="dove">Enoteca La Bidule, Treviglio <span class="zona" data-z="Bassa">Bassa</span> <span class="verso">fonte ↗</span></div>
           <div class="kw"><span>degustazione</span><span>formaggi</span><span>su prenotazione</span></div>
         </div>
         <div class="prezzo nd">n.d.</div>
@@ -111,7 +124,7 @@
         <div class="ora">20:00</div>
         <div class="corpo">
           <div class="nome"><i>🎸</i><a class="vai" href="https://www.instagram.com/p/DeWLf0lgSMW/" target="_blank" rel="noopener nofollow">Bergamo Hardcore Mob</a></div>
-          <div class="dove"><a href="/locale/ink-club-bergamo/">Ink Club, Bergamo</a> <span class="zona">Centro</span> <span class="verso">fonte ↗</span></div>
+          <div class="dove"><a href="/locale/ink-club-bergamo/">Ink Club, Bergamo</a> <span class="zona" data-z="Centro">Centro</span> <span class="verso">fonte ↗</span></div>
           <div class="kw"><span>hardcore</span><span>metal</span><span>tessera arci</span></div>
         </div>
         <div class="prezzo pay">5€</div>
@@ -119,7 +132,7 @@
         <div class="ora">20:30</div>
         <div class="corpo">
           <div class="nome"><i>📚</i><a class="vai" href="https://www.ecodibergamo.it/eventi/eppen/dettaglio/arte/ranica/val-taleggio-la-terra-di-mezzo_306218/" target="_blank" rel="noopener nofollow">Val Taleggio - La terra di mezzo</a></div>
-          <div class="dove">Centro culturale R. Gritti, Ranica <span class="zona">Valli</span> <span class="verso">fonte ↗</span></div>
+          <div class="dove">Centro culturale R. Gritti, Ranica <span class="zona" data-z="Valli">Valli</span> <span class="verso">fonte ↗</span></div>
           <div class="kw"><span>mostra fotografica</span><span>inaugurazione</span></div>
         </div>
         <div class="prezzo nd">n.d.</div>
@@ -127,7 +140,7 @@
         <div class="ora">20:45</div>
         <div class="corpo">
           <div class="nome"><i>📚</i><a class="vai" href="https://www.ecodibergamo.it/eventi/eppen/dettaglio/incontri/treviglio/gruppi-di-lettura-di-filosofia_306130/" target="_blank" rel="noopener nofollow">Gruppo di lettura di Filosofia</a></div>
-          <div class="dove">Biblioteca Centrale, Treviglio <span class="zona">Bassa</span> <span class="verso">fonte ↗</span></div>
+          <div class="dove">Biblioteca Centrale, Treviglio <span class="zona" data-z="Bassa">Bassa</span> <span class="verso">fonte ↗</span></div>
           <div class="kw"><span>gruppo di lettura</span><span>filosofia</span></div>
         </div>
         <div class="prezzo nd">n.d.</div>
@@ -135,7 +148,7 @@
         <div class="ora">20:45</div>
         <div class="corpo">
           <div class="nome"><i>📚</i><a class="vai" href="https://www.ecodibergamo.it/eventi/eppen/dettaglio/incontri/mozzo/lo-spirito-in-cammino-da-san-francesco-al-monte-athos-sui-cammini-dello-spirit_306282/" target="_blank" rel="noopener nofollow">Lo Spirito in Cammino</a></div>
-          <div class="dove">Sala Civica Mimmo Boninelli, Mozzo <span class="zona">Centro</span> <span class="verso">fonte ↗</span></div>
+          <div class="dove">Sala Civica Mimmo Boninelli, Mozzo <span class="zona" data-z="Centro">Centro</span> <span class="verso">fonte ↗</span></div>
           <div class="kw"><span>cammini</span><span>viaggio lento</span><span>spiritualità</span></div>
         </div>
         <div class="prezzo nd">n.d.</div>
@@ -143,7 +156,7 @@
         <div class="ora">20:45</div>
         <div class="corpo">
           <div class="nome"><i>📚</i><a class="vai" href="https://www.ecodibergamo.it/eventi/eppen/dettaglio/incontri/bergamo/premio-costruttori-di-ponti-2026_303389/" target="_blank" rel="noopener nofollow">Premio Costruttori di Ponti</a></div>
-          <div class="dove">Chiesa di Longuelo, Bergamo <span class="zona">Centro</span> <span class="verso">fonte ↗</span></div>
+          <div class="dove">Chiesa di Longuelo, Bergamo <span class="zona" data-z="Centro">Centro</span> <span class="verso">fonte ↗</span></div>
           <div class="kw"><span>premiazione</span><span>pace</span><span>migranti</span></div>
         </div>
         <div class="prezzo">gratis</div>
@@ -151,7 +164,7 @@
         <div class="ora">21:00</div>
         <div class="corpo">
           <div class="nome"><i>📚</i><a class="vai" href="https://www.ecodibergamo.it/eventi/eppen/dettaglio/incontri/nembro/attivita-e-vite-di-donne-in-alta-montagna_306376/" target="_blank" rel="noopener nofollow">Donne in alta montagna</a></div>
-          <div class="dove">Sede GAN, Nembro <span class="zona">Valli</span> <span class="verso">fonte ↗</span></div>
+          <div class="dove">Sede GAN, Nembro <span class="zona" data-z="Valli">Valli</span> <span class="verso">fonte ↗</span></div>
           <div class="kw"><span>alta montagna</span><span>testimonianze</span></div>
         </div>
         <div class="prezzo nd">n.d.</div>
@@ -159,7 +172,7 @@
         <div class="ora">21:00</div>
         <div class="corpo">
           <div class="nome"><i>🎲</i><a class="vai" href="https://www.instagram.com/reel/Dd_1__lsNX8/" target="_blank" rel="noopener nofollow">Il Cervellone</a></div>
-          <div class="dove"><a href="/locale/daste-bergamo/">Daste, Bergamo</a> <span class="zona">Centro</span> <span class="verso">fonte ↗</span></div>
+          <div class="dove"><a href="/locale/daste-bergamo/">Daste, Bergamo</a> <span class="zona" data-z="Centro">Centro</span> <span class="verso">fonte ↗</span></div>
           <div class="kw"><span>quiz</span><span>ogni martedì</span></div>
         </div>
         <div class="prezzo">gratis</div>
@@ -167,7 +180,7 @@
         <div class="ora">21:00</div>
         <div class="corpo">
           <div class="nome"><i>🎬</i><a class="vai" href="https://www.ecodibergamo.it/eventi/eppen/dettaglio/cinema/albino/film-di-qualita_306079/" target="_blank" rel="noopener nofollow">Lady Nazca</a></div>
-          <div class="dove">Nuovo Cine Teatro, Albino <span class="zona">Valli</span> <span class="verso">fonte ↗</span></div>
+          <div class="dove">Nuovo Cine Teatro, Albino <span class="zona" data-z="Valli">Valli</span> <span class="verso">fonte ↗</span></div>
           <div class="kw"><span>drammatico</span><span>avventura</span></div>
         </div>
         <div class="prezzo nd">n.d.</div>
@@ -175,7 +188,7 @@
         <div class="ora">21:00</div>
         <div class="corpo">
           <div class="nome"><i>🎬</i><a class="vai" href="https://www.lab80.it/programmazione/" target="_blank" rel="noopener nofollow">Naza</a></div>
-          <div class="dove"><a href="/locale/cult-auditorium-bergamo/">CULT! Auditorium, Bergamo</a> <span class="zona">Centro</span> <span class="verso">fonte ↗</span></div>
+          <div class="dove"><a href="/locale/cult-auditorium-bergamo/">CULT! Auditorium, Bergamo</a> <span class="zona" data-z="Centro">Centro</span> <span class="verso">fonte ↗</span></div>
           <div class="kw"><span>versione originale</span><span>prima visione</span><span>gaza</span></div>
         </div>
         <div class="prezzo nd">n.d.</div>
@@ -183,7 +196,7 @@
         <div class="ora">21:00</div>
         <div class="corpo">
           <div class="nome"><i>🎬</i><a class="vai" href="https://www.lab80.it/programmazione/" target="_blank" rel="noopener nofollow">Rider</a></div>
-          <div class="dove"><a href="/locale/lo-schermo-bianco-bergamo/">Lo Schermo Bianco, Bergamo</a> <span class="zona">Centro</span> <span class="verso">fonte ↗</span></div>
+          <div class="dove"><a href="/locale/lo-schermo-bianco-bergamo/">Lo Schermo Bianco, Bergamo</a> <span class="zona" data-z="Centro">Centro</span> <span class="verso">fonte ↗</span></div>
           <div class="kw"><span>film italiano</span></div>
         </div>
         <div class="prezzo nd">n.d.</div>
@@ -191,7 +204,7 @@
         <div class="ora">21:15</div>
         <div class="corpo">
           <div class="nome"><i>🎉</i><a class="vai" href="https://www.eventi.bergamo.it/evento/%f0%9f%8e%aa-fuochi-dartificio-spettacolo-pirotecnico-sagra-raviolo-covo-2/" target="_blank" rel="noopener nofollow">Fuochi d'artificio della Sagra del Raviolo</a></div>
-          <div class="dove">Oratorio San Tarcisio, Covo <span class="zona">Bassa</span> <span class="verso">fonte ↗</span></div>
+          <div class="dove">Oratorio San Tarcisio, Covo <span class="zona" data-z="Bassa">Bassa</span> <span class="verso">fonte ↗</span></div>
           <div class="kw"><span>spettacolo pirotecnico</span><span>sagra del raviolo</span></div>
         </div>
         <div class="prezzo nd">n.d.</div>
@@ -199,7 +212,7 @@
         <div class="ora">—</div>
         <div class="corpo">
           <div class="nome"><i>🖼️</i><a class="vai" href="https://www.ecodibergamo.it/eventi/eppen/dettaglio/arte/bergamo/gianni-grimaldi_305432/" target="_blank" rel="noopener nofollow">Gianni Grimaldi</a></div>
-          <div class="dove">Museo Diocesano Bernareggi, Bergamo <span class="zona">Centro</span> <span class="verso">fonte ↗</span></div>
+          <div class="dove">Museo Diocesano Bernareggi, Bergamo <span class="zona" data-z="Centro">Centro</span> <span class="verso">fonte ↗</span></div>
           <div class="kw"><span>scultura</span><span>arte sacra</span></div>
         </div>
         <div class="prezzo">gratis</div>
@@ -210,11 +223,12 @@
     <footer class="piede">
     <div class="occhiello"><span>Scrivici</span></div>
     <div class="contatti"><a href="https://instagram.com/eventibergamo" rel="noopener">@eventibergamo</a></div>
-    <div class="trame"><a href="/oggi/">Oggi</a><a href="/weekend/">Weekend</a><a href="/santa-lucia-bergamo/">Santa Lucia</a><a href="/mercatini-di-natale-bergamo/">Mercatini di Natale</a><a href="/capodanno-bergamo/">Capodanno</a><a href="/2026/12/">Dicembre 2026</a><a href="/cinema/">Cinema</a><a href="/discoteche/">Discoteche</a><a href="/zona/centro/">Centro</a><a href="/zona/valli/">Valli</a><a href="/zona/bassa/">Bassa</a><a href="/zona/isola/">Isola</a><a href="/categoria/dj/">Dj set / party</a><a href="/categoria/live/">Concerti e live</a><a href="/categoria/incontro/">Incontri e libri</a><a href="/categoria/sagra/">Sagre e feste</a><a href="/categoria/altro/">Altro</a><a href="/categoria/teatro/">Teatro e spettacoli</a><a href="/categoria/mercatino/">Mercatini</a><a href="/categoria/cinema/">Cinema e proiezioni</a><a href="/categoria/visita/">Visite guidate</a><a href="/categoria/famiglia/">Con i bambini</a><a href="/categoria/aperitivo/">Aperitivi e serate</a><a href="/categoria/cena/">Cene e degustazioni</a><a href="/categoria/danza/">Danza</a><a href="/categoria/laboratorio/">Laboratori</a><a href="/categoria/sport/">Sport e outdoor</a><a href="/categoria/mostra/">Mostre e arte</a><a href="/categoria/torneo/">Giochi e tornei</a><a href="/archivio/">Archivio</a></div>
     <p class="minuto">
       Dove c'è scritto <strong>n.d.</strong> il prezzo non è pubblicato dalle fonti: chiedi all'ingresso.
-      Gli orari possono cambiare — verifica sempre sul canale dell'organizzatore.<br>
-      <a href="/">Home</a> · <a href="/archivio/">Archivio</a> · <a href="/privacy/">Privacy e cookie</a> · Bergamo, città e provincia.</p>
+      Gli orari possono cambiare — verifica sempre sul canale dell'organizzatore.</p>
+    <p class="minuto"><a href="/">Home</a> · <a href="/cinema/">Cinema</a> · <a href="/archivio/">Archivio</a> · <a href="/privacy/">Privacy e cookie</a></p>
+    <p class="minuto piede-link"><a href="/stasera/">Stasera</a> · <a href="/gratis/">Gratis</a> · <a href="/concerti/">Concerti</a> · <a href="/bambini/">Con i bambini</a> · <a href="/aperitivi/">Aperitivi</a> · <a href="/serate-fisse/">Serate fisse</a> · <a href="/locandine/">Locandine</a> · <a href="/artisti/">Dj e artisti</a> · <a href="/calendari/">Calendari</a> · <a href="/numeri/">Bergamo in numeri</a> · <a href="/per-i-locali/">Per i locali</a></p>
+    <p class="minuto aspetto">Aspetto: <button type="button" class="link" data-aspetto="g" aria-pressed="false">Testo più grande</button> · <button type="button" class="link" data-aspetto="c" aria-pressed="false">Alto contrasto</button></p>
   </footer>
   </main>
 <script type="application/ld+json">{"@context":"https://schema.org","@type":"ItemList","name":"Eventi a Bergamo — martedì 13 ottobre 2026","itemListElement":[{"@type":"ListItem","position":1,"item":{"@type":"Event","name":"Castagnata al parco","startDate":"2026-10-13T16:00:00+02:00","eventStatus":"https://schema.org/EventScheduled","eventAttendanceMode":"https://schema.org/OfflineEventAttendanceMode","location":{"@type":"Place","name":"Parco Alessandri (PalAlpini)","address":{"@type":"PostalAddress","addressRegion":"BG","addressCountry":"IT","addressLocality":"Albino"}},"url":"https://eventibergamo.it/2026/10/13-martedi/","offers":{"@type":"Offer","priceCurrency":"EUR","availability":"https://schema.org/InStock","url":"https://www.ecodibergamo.it/eventi/eppen/dettaglio/food/albino/castagnata-al-parco_305922/","price":"0"},"keywords":"caldarroste, all'aperto"}},{"@type":"ListItem","position":2,"item":{"@type":"Event","name":"Piccoli Esploratori","startDate":"2026-10-13T16:30:00+02:00","eventStatus":"https://schema.org/EventScheduled","eventAttendanceMode":"https://schema.org/OfflineEventAttendanceMode","location":{"@type":"Place","name":"Filandone","address":{"@type":"PostalAddress","addressRegion":"BG","addressCountry":"IT","addressLocality":"Martinengo"}},"url":"https://eventibergamo.it/2026/10/13-martedi/","keywords":"7-10 anni, visita guidata, su prenotazione"}},{"@type":"ListItem","position":3,"item":{"@type":"Event","name":"Ci incontriamo in un libro?","startDate":"2026-10-13T16:45:00+02:00","eventStatus":"https://schema.org/EventScheduled","eventAttendanceMode":"https://schema.org/OfflineEventAttendanceMode","location":{"@type":"Place","name":"Biblioteca Luigi Pelandi","address":{"@type":"PostalAddress","addressRegion":"BG","addressCountry":"IT","addressLocality":"Bergamo"}},"url":"https://eventibergamo.it/2026/10/13-martedi/","offers":{"@type":"Offer","priceCurrency":"EUR","availability":"https://schema.org/InStock","url":"https://biblioteche.comune.bergamo.it/events","price":"0"},"keywords":"letture, 3-8 anni"}},{"@type":"ListItem","position":4,"item":{"@type":"Event","name":"Decodifica dei segni musicali","startDate":"2026-10-13T17:00:00+02:00","eventStatus":"https://schema.org/EventScheduled","eventAttendanceMode":"https://schema.org/OfflineEventAttendanceMode","location":{"@type":"Place","name":"Biblioteca Tiraboschi","address":{"@type":"PostalAddress","addressRegion":"BG","addressCountry":"IT","addressLocality":"Bergamo"}},"url":"https://eventibergamo.it/2026/10/13-martedi/","keywords":"teoria musicale, ciclo di incontri"}},{"@type":"ListItem","position":5,"item":{"@type":"Event","name":"Rotta verso il futuro","startDate":"2026-10-13T17:45:00+02:00","eventStatus":"https://schema.org/EventScheduled","eventAttendanceMode":"https://schema.org/OfflineEventAttendanceMode","location":{"@type":"Place","name":"TNT - Teatro Nuovo","address":{"@type":"PostalAddress","addressRegion":"BG","addressCountry":"IT","addressLocality":"Treviglio"}},"url":"https://eventibergamo.it/2026/10/13-martedi/","keywords":"orientamento scolastico, scuole medie"}},{"@type":"ListItem","position":6,"item":{"@type":"Event","name":"In Caucaso. Tra Georgia e Armenia","startDate":"2026-10-13T18:00:00+02:00","eventStatus":"https://schema.org/EventScheduled","eventAttendanceMode":"https://schema.org/OfflineEventAttendanceMode","location":{"@type":"Place","name":"Libreria Incrocio Quarenghi","address":{"@type":"PostalAddress","addressRegion":"BG","addressCountry":"IT","addressLocality":"Bergamo"}},"url":"https://eventibergamo.it/2026/10/13-martedi/","keywords":"presentazione libro, viaggi"}},{"@type":"ListItem","position":7,"item":{"@type":"Event","name":"Libri a Tavola: Libri & Farina","startDate":"2026-10-13T18:00:00+02:00","eventStatus":"https://schema.org/EventScheduled","eventAttendanceMode":"https://schema.org/OfflineEventAttendanceMode","location":{"@type":"Place","name":"Dolce Pausa","address":{"@type":"PostalAddress","addressRegion":"BG","addressCountry":"IT","addressLocality":"Pedrengo"}},"url":"https://eventibergamo.it/2026/10/13-martedi/","keywords":"lettura, con aperitivo, su prenotazione"}},{"@type":"ListItem","position":8,"item":{"@type":"Event","name":"Food pairing con i formaggi","startDate":"2026-10-13T19:00:00+02:00","eventStatus":"https://schema.org/EventScheduled","eventAttendanceMode":"https://schema.org/OfflineEventAttendanceMode","location":{"@type":"Place","name":"Enoteca La Bidule","address":{"@type":"PostalAddress","addressRegion":"BG","addressCountry":"IT","addressLocality":"Treviglio"}},"url":"https://eventibergamo.it/2026/10/13-martedi/","keywords":"degustazione, formaggi, su prenotazione"}},{"@type":"ListItem","position":9,"item":{"@type":"Event","name":"Bergamo Hardcore Mob","startDate":"2026-10-13T20:00:00+02:00","eventStatus":"https://schema.org/EventScheduled","eventAttendanceMode":"https://schema.org/OfflineEventAttendanceMode","location":{"@type":"Place","name":"Ink Club","address":{"@type":"PostalAddress","addressRegion":"BG","addressCountry":"IT","addressLocality":"Bergamo"}},"url":"https://eventibergamo.it/2026/10/13-martedi/","offers":{"@type":"Offer","priceCurrency":"EUR","availability":"https://schema.org/InStock","url":"https://www.instagram.com/p/DeWLf0lgSMW/","price":"5"},"keywords":"hardcore, metal, tessera arci"}},{"@type":"ListItem","position":10,"item":{"@type":"Event","name":"Val Taleggio - La terra di mezzo","startDate":"2026-10-13T20:30:00+02:00","eventStatus":"https://schema.org/EventScheduled","eventAttendanceMode":"https://schema.org/OfflineEventAttendanceMode","location":{"@type":"Place","name":"Centro culturale R. Gritti","address":{"@type":"PostalAddress","addressRegion":"BG","addressCountry":"IT","addressLocality":"Ranica"}},"url":"https://eventibergamo.it/2026/10/13-martedi/","keywords":"mostra fotografica, inaugurazione"}},{"@type":"ListItem","position":11,"item":{"@type":"Event","name":"Gruppo di lettura di Filosofia","startDate":"2026-10-13T20:45:00+02:00","eventStatus":"https://schema.org/EventScheduled","eventAttendanceMode":"https://schema.org/OfflineEventAttendanceMode","location":{"@type":"Place","name":"Biblioteca Centrale","address":{"@type":"PostalAddress","addressRegion":"BG","addressCountry":"IT","addressLocality":"Treviglio"}},"url":"https://eventibergamo.it/2026/10/13-martedi/","keywords":"gruppo di lettura, filosofia"}},{"@type":"ListItem","position":12,"item":{"@type":"Event","name":"Lo Spirito in Cammino","startDate":"2026-10-13T20:45:00+02:00","eventStatus":"https://schema.org/EventScheduled","eventAttendanceMode":"https://schema.org/OfflineEventAttendanceMode","location":{"@type":"Place","name":"Sala Civica Mimmo Boninelli","address":{"@type":"PostalAddress","addressRegion":"BG","addressCountry":"IT","addressLocality":"Mozzo"}},"url":"https://eventibergamo.it/2026/10/13-martedi/","keywords":"cammini, viaggio lento, spiritualità"}},{"@type":"ListItem","position":13,"item":{"@type":"Event","name":"Premio Costruttori di Ponti","startDate":"2026-10-13T20:45:00+02:00","eventStatus":"https://schema.org/EventScheduled","eventAttendanceMode":"https://schema.org/OfflineEventAttendanceMode","location":{"@type":"Place","name":"Chiesa di Longuelo","address":{"@type":"PostalAddress","addressRegion":"BG","addressCountry":"IT","addressLocality":"Bergamo"}},"url":"https://eventibergamo.it/2026/10/13-martedi/","offers":{"@type":"Offer","priceCurrency":"EUR","availability":"https://schema.org/InStock","url":"https://www.ecodibergamo.it/eventi/eppen/dettaglio/incontri/bergamo/premio-costruttori-di-ponti-2026_303389/","price":"0"},"keywords":"premiazione, pace, migranti"}},{"@type":"ListItem","position":14,"item":{"@type":"Event","name":"Donne in alta montagna","startDate":"2026-10-13T21:00:00+02:00","eventStatus":"https://schema.org/EventScheduled","eventAttendanceMode":"https://schema.org/OfflineEventAttendanceMode","location":{"@type":"Place","name":"Sede GAN","address":{"@type":"PostalAddress","addressRegion":"BG","addressCountry":"IT","addressLocality":"Nembro"}},"url":"https://eventibergamo.it/2026/10/13-martedi/","keywords":"alta montagna, testimonianze"}},{"@type":"ListItem","position":15,"item":{"@type":"Event","name":"Il Cervellone","startDate":"2026-10-13T21:00:00+02:00","eventStatus":"https://schema.org/EventScheduled","eventAttendanceMode":"https://schema.org/OfflineEventAttendanceMode","location":{"@type":"Place","name":"Daste","address":{"@type":"PostalAddress","addressRegion":"BG","addressCountry":"IT","addressLocality":"Bergamo"}},"url":"https://eventibergamo.it/2026/10/13-martedi/","offers":{"@type":"Offer","priceCurrency":"EUR","availability":"https://schema.org/InStock","url":"https://www.instagram.com/reel/Dd_1__lsNX8/","price":"0"},"keywords":"quiz, ogni martedì"}},{"@type":"ListItem","position":16,"item":{"@type":"Event","name":"Lady Nazca","startDate":"2026-10-13T21:00:00+02:00","eventStatus":"https://schema.org/EventScheduled","eventAttendanceMode":"https://schema.org/OfflineEventAttendanceMode","location":{"@type":"Place","name":"Nuovo Cine Teatro","address":{"@type":"PostalAddress","addressRegion":"BG","addressCountry":"IT","addressLocality":"Albino"}},"url":"https://eventibergamo.it/2026/10/13-martedi/","keywords":"drammatico, avventura"}},{"@type":"ListItem","position":17,"item":{"@type":"Event","name":"Naza","startDate":"2026-10-13T21:00:00+02:00","eventStatus":"https://schema.org/EventScheduled","eventAttendanceMode":"https://schema.org/OfflineEventAttendanceMode","location":{"@type":"Place","name":"CULT! Auditorium","address":{"@type":"PostalAddress","addressRegion":"BG","addressCountry":"IT","addressLocality":"Bergamo"}},"url":"https://eventibergamo.it/2026/10/13-martedi/","keywords":"versione originale, prima visione, gaza"}},{"@type":"ListItem","position":18,"item":{"@type":"Event","name":"Rider","startDate":"2026-10-13T21:00:00+02:00","eventStatus":"https://schema.org/EventScheduled","eventAttendanceMode":"https://schema.org/OfflineEventAttendanceMode","location":{"@type":"Place","name":"Lo Schermo Bianco","address":{"@type":"PostalAddress","addressRegion":"BG","addressCountry":"IT","addressLocality":"Bergamo"}},"url":"https://eventibergamo.it/2026/10/13-martedi/","keywords":"film italiano"}},{"@type":"ListItem","position":19,"item":{"@type":"Event","name":"Fuochi d'artificio della Sagra del Raviolo","startDate":"2026-10-13T21:15:00+02:00","eventStatus":"https://schema.org/EventScheduled","eventAttendanceMode":"https://schema.org/OfflineEventAttendanceMode","location":{"@type":"Place","name":"Oratorio San Tarcisio","address":{"@type":"PostalAddress","addressRegion":"BG","addressCountry":"IT","addressLocality":"Covo"}},"url":"https://eventibergamo.it/2026/10/13-martedi/","keywords":"spettacolo pirotecnico, sagra del raviolo"}},{"@type":"ListItem","position":20,"item":{"@type":"Event","name":"Gianni Grimaldi","startDate":"2026-10-13","eventStatus":"https://schema.org/EventScheduled","eventAttendanceMode":"https://schema.org/OfflineEventAttendanceMode","location":{"@type":"Place","name":"Museo Diocesano Bernareggi","address":{"@type":"PostalAddress","addressRegion":"BG","addressCountry":"IT","addressLocality":"Bergamo"}},"url":"https://eventibergamo.it/2026/10/13-martedi/","offers":{"@type":"Offer","priceCurrency":"EUR","availability":"https://schema.org/InStock","url":"https://www.ecodibergamo.it/eventi/eppen/dettaglio/arte/bergamo/gianni-grimaldi_305432/","price":"0"},"keywords":"scultura, arte sacra"}}]}</script>
@@ -227,7 +241,7 @@ if(v)v.hidden=false;
 if(o===q){var h=document.querySelector(".giorno.corrente");if(h)h.classList.add("oggi");}
 })();
 </script>
-<script src="/app.js?v=a74e2bb2a4"></script>
+<script src="/app.js?v=f527339a58"></script>
 <script>(function(){var r=new URLSearchParams(location.search).get("ref");if(r&&/^[a-z0-9-]{1,30}$/i.test(r))window.goatcounter={referrer:r};})();</script><script data-goatcounter="https://eventibergamo.goatcounter.com/count" async src="/conta.js"></script>
 </body>
 </html>

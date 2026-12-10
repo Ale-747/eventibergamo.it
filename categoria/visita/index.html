@@ -25,317 +25,329 @@
 <meta name="theme-color" content="#1F1D1B" media="(prefers-color-scheme: dark)">
 <meta name="theme-color" content="#EFE6D6" media="(prefers-color-scheme: light)">
 <link rel="preload" href="/font/archivo-latin-400-normal.woff2" as="font" type="font/woff2" crossorigin>
-<link rel="stylesheet" href="/stile.css?v=f7afceaa23">
+<link rel="stylesheet" href="/stile.css?v=bb45da4b40">
+<script>/* Aspetto: testo più grande e alto contrasto, scelti dal piede (localStorage eb_aspetto, vedi /privacy/) */
+(function(){var h=document.documentElement,K="eb_aspetto",C={g:"testo-grande",c:"contrasto"};h.classList.add("js");
+function leggi(){try{return JSON.parse(localStorage.getItem(K)||"{}")}catch(e){return {}}}
+var a=leggi();for(var k in C)if(a[k])h.classList.add(C[k]);
+function segna(){document.querySelectorAll("[data-aspetto]").forEach(function(b){b.setAttribute("aria-pressed",h.classList.contains(C[b.dataset.aspetto]))})}
+document.addEventListener("DOMContentLoaded",segna);window.ebSegnaAspetto=segna;
+document.addEventListener("click",function(e){var b=e.target.closest&&e.target.closest("[data-aspetto]");if(!b)return;
+var k=b.dataset.aspetto,on=!h.classList.contains(C[k]);h.classList.toggle(C[k],on);var a=leggi();if(on)a[k]=1;else delete a[k];
+try{if(Object.keys(a).length)localStorage.setItem(K,JSON.stringify(a));else localStorage.removeItem(K)}catch(x){}segna();});})();</script>
+<link rel="alternate" hreflang="it" href="https://eventibergamo.it/categoria/visita/">
+<link rel="alternate" hreflang="en" href="https://eventibergamo.it/en/categoria/visita/">
+<link rel="alternate" hreflang="x-default" href="https://eventibergamo.it/categoria/visita/">
 </head>
 <body>
   <main class="guscio" id="app">
     <header>
-      <div class="marchio"><a href="/"><span class="punto"></span><b>Eventibergamo</b></a></div>
+      <div class="marchio"><a href="/"><span class="punto"></span><b>Eventibergamo</b></a><nav class="lingua" aria-label="Lingua / Language"><a class="lingua-alt sel" href="/categoria/visita/" hreflang="it" lang="it" aria-current="true">IT</a><a class="lingua-alt" href="/en/categoria/visita/" hreflang="en" lang="en">EN</a></nav></div>
       <div class="occhiello"><span>Categoria</span></div>
       <h1>Visite guidate<em>a Bergamo</em></h1>
       <div class="pillola">43 in arrivo · 145 in tutto</div>
       <p class="sommario">Visite guidate a Bergamo e provincia: tutti gli appuntamenti che abbiamo pubblicato, con orario, luogo, zona e prezzo dove le fonti lo dicono.</p>
     </header>
-    
+    <nav class="tabs" aria-label="Calendario"><a class="tab cal-abbona" href="/calendari/#categoria-visita">Ricevi queste date nel calendario del telefono →</a></nav>
     <section class="giorno" id="arrivo"><h2>In arrivo</h2><ul class="lista"><li data-cat="visita" class="primo">
         <div class="ora">09:30</div>
         <div class="corpo">
           <div class="nome"><i>🏛️</i><a class="vai" href="/evento/2026-12-10-visita-guidata/">Visita Guidata</a></div>
-          <div class="dove"><a href="/2026/12/10-giovedi/">giovedì 10 dicembre 2026</a> · Casinò Municipale di San Pellegrino Terme, San Pellegrino Terme <span class="zona">Valli</span> </div>
+          <div class="dove"><a href="/2026/12/10-giovedi/">giovedì 10 dicembre 2026</a> · Casinò Municipale di San Pellegrino Terme, San Pellegrino Terme <span class="zona" data-z="Valli">Valli</span> </div>
         </div>
         <div class="prezzo nd">n.d.</div>
       </li><li data-cat="visita">
         <div class="ora">20:30</div>
         <div class="corpo">
           <div class="nome"><i>🏛️</i><a class="vai" href="/evento/2026-12-11-bergamo-noir-un-tour-nella-cronaca-nera-del-passato-tra-tor/">Bergamo Noir: un tour nella cronaca nera del passato tra tor</a></div>
-          <div class="dove"><a href="/2026/12/11-venerdi/">venerdì 11 dicembre 2026</a> · Piazza Vecchia, Bergamo <span class="zona">Centro</span> </div>
+          <div class="dove"><a href="/2026/12/11-venerdi/">venerdì 11 dicembre 2026</a> · Piazza Vecchia, Bergamo <span class="zona" data-z="Centro">Centro</span> </div>
         </div>
         <div class="prezzo pay">12€</div>
       </li><li data-cat="visita">
         <div class="ora">21:00</div>
         <div class="corpo">
           <div class="nome"><i>🏛️</i><a class="vai" href="/evento/2026-12-11-osservazione-in-montagna/">Osservazione in Montagna</a></div>
-          <div class="dove"><a href="/2026/12/11-venerdi/">venerdì 11 dicembre 2026</a> · Laghetto del Pertus, Costa Valle Imagna <span class="zona">Valli</span> </div>
+          <div class="dove"><a href="/2026/12/11-venerdi/">venerdì 11 dicembre 2026</a> · Laghetto del Pertus, Costa Valle Imagna <span class="zona" data-z="Valli">Valli</span> </div>
         </div>
         <div class="prezzo nd">n.d.</div>
       </li><li data-cat="visita">
         <div class="ora">21:00</div>
         <div class="corpo">
           <div class="nome"><i>🏛️</i><a class="vai" href="/evento/2026-12-11-lai-e-gia-qui-come-restare-umani-nellera-delle-macchine-p/">L’AI è già qui: come restare umani nell’era delle macchine p</a></div>
-          <div class="dove"><a href="/2026/12/11-venerdi/">venerdì 11 dicembre 2026</a> · <a href="/locale/parco-astronomico-la-torre-del-sole-brembate-di-sopra/">Parco Astronomico La Torre del Sole, Brembate di Sopra</a> <span class="zona">Isola</span> </div>
+          <div class="dove"><a href="/2026/12/11-venerdi/">venerdì 11 dicembre 2026</a> · <a href="/locale/parco-astronomico-la-torre-del-sole-brembate-di-sopra/">Parco Astronomico La Torre del Sole, Brembate di Sopra</a> <span class="zona" data-z="Isola">Isola</span> </div>
         </div>
         <div class="prezzo nd">n.d.</div>
       </li><li data-cat="visita">
         <div class="ora">10:00</div>
         <div class="corpo">
           <div class="nome"><i>🏛️</i><a class="vai" href="/evento/2026-12-12-il-monastero-della-follia-visita-guidata-all-ex-manicomio-d/">Il Monastero della Follia: Visita Guidata all'Ex Manicomio d</a></div>
-          <div class="dove"><a href="/2026/12/12-sabato/">sabato 12 dicembre 2026</a> · Monastero di Astino, Bergamo <span class="zona">Centro</span> </div>
+          <div class="dove"><a href="/2026/12/12-sabato/">sabato 12 dicembre 2026</a> · Monastero di Astino, Bergamo <span class="zona" data-z="Centro">Centro</span> </div>
         </div>
         <div class="prezzo pay">12€</div>
       </li><li data-cat="visita">
         <div class="ora">10:30</div>
         <div class="corpo">
           <div class="nome"><i>🏛️</i><a class="vai" href="/evento/2026-12-12-forme-del-sacro-echi-dell-umano/">Forme del Sacro. Echi dell'umano</a></div>
-          <div class="dove"><a href="/2026/12/12-sabato/">sabato 12 dicembre 2026</a> · <a href="/locale/museo-diocesano-adriano-bernareggi-bergamo/">Museo Diocesano Adriano Bernareggi, Bergamo</a> <span class="zona">Centro</span> </div>
+          <div class="dove"><a href="/2026/12/12-sabato/">sabato 12 dicembre 2026</a> · <a href="/locale/museo-diocesano-adriano-bernareggi-bergamo/">Museo Diocesano Adriano Bernareggi, Bergamo</a> <span class="zona" data-z="Centro">Centro</span> </div>
         </div>
         <div class="prezzo pay">5€</div>
       </li><li data-cat="visita">
         <div class="ora">15:00</div>
         <div class="corpo">
           <div class="nome"><i>🏛️</i><a class="vai" href="/evento/2026-12-12-bergamo-underground/">Bergamo Underground</a></div>
-          <div class="dove"><a href="/2026/12/12-sabato/">sabato 12 dicembre 2026</a> · Piazza Duomo, Bergamo <span class="zona">Centro</span> </div>
+          <div class="dove"><a href="/2026/12/12-sabato/">sabato 12 dicembre 2026</a> · Piazza Duomo, Bergamo <span class="zona" data-z="Centro">Centro</span> </div>
         </div>
         <div class="prezzo pay">12€</div>
       </li><li data-cat="visita">
         <div class="ora">15:00</div>
         <div class="corpo">
           <div class="nome"><i>🏛️</i><a class="vai" href="/evento/2026-12-12-la-sistina-di-lallio/">La Sistina di Lallio</a></div>
-          <div class="dove"><a href="/2026/12/12-sabato/">sabato 12 dicembre 2026</a> · Chiesa di San Bernardino, Lallio <span class="zona">Centro</span> </div>
+          <div class="dove"><a href="/2026/12/12-sabato/">sabato 12 dicembre 2026</a> · Chiesa di San Bernardino, Lallio <span class="zona" data-z="Centro">Centro</span> </div>
         </div>
         <div class="prezzo nd">n.d.</div>
       </li><li data-cat="visita">
         <div class="ora">16:00</div>
         <div class="corpo">
           <div class="nome"><i>🏛️</i><a class="vai" href="/evento/2026-12-12-cavagna-in-out/">Cavagna In&amp;Out</a></div>
-          <div class="dove"><a href="/2026/12/12-sabato/">sabato 12 dicembre 2026</a> · <a href="/locale/museo-diocesano-adriano-bernareggi-bergamo/">Museo Diocesano Adriano Bernareggi, Bergamo</a> <span class="zona">Centro</span> </div>
+          <div class="dove"><a href="/2026/12/12-sabato/">sabato 12 dicembre 2026</a> · <a href="/locale/museo-diocesano-adriano-bernareggi-bergamo/">Museo Diocesano Adriano Bernareggi, Bergamo</a> <span class="zona" data-z="Centro">Centro</span> </div>
         </div>
         <div class="prezzo pay">5€</div>
       </li><li data-cat="visita">
         <div class="ora">17:30</div>
         <div class="corpo">
           <div class="nome"><i>🏛️</i><a class="vai" href="/evento/2026-12-12-saturno-e-il-cielo-dinverno/">Saturno e il Cielo d’Inverno</a></div>
-          <div class="dove"><a href="/2026/12/12-sabato/">sabato 12 dicembre 2026</a> · <a href="/locale/parco-astronomico-la-torre-del-sole-brembate-di-sopra/">Parco Astronomico La Torre del Sole, Brembate di Sopra</a> <span class="zona">Isola</span> </div>
+          <div class="dove"><a href="/2026/12/12-sabato/">sabato 12 dicembre 2026</a> · <a href="/locale/parco-astronomico-la-torre-del-sole-brembate-di-sopra/">Parco Astronomico La Torre del Sole, Brembate di Sopra</a> <span class="zona" data-z="Isola">Isola</span> </div>
         </div>
         <div class="prezzo nd">n.d.</div>
       </li><li data-cat="visita">
         <div class="ora">10:00</div>
         <div class="corpo">
           <div class="nome"><i>🏛️</i><a class="vai" href="/evento/2026-12-13-la-citta-dei-morti-i-segreti-del-cimitero-monumentale-di-be/">La Città dei Morti: i Segreti del Cimitero Monumentale di Be</a></div>
-          <div class="dove"><a href="/2026/12/13-domenica/">domenica 13 dicembre 2026</a> · Bergamo <span class="zona">Centro</span> </div>
+          <div class="dove"><a href="/2026/12/13-domenica/">domenica 13 dicembre 2026</a> · Bergamo <span class="zona" data-z="Centro">Centro</span> </div>
         </div>
         <div class="prezzo pay">12€</div>
       </li><li data-cat="visita">
         <div class="ora">11:00</div>
         <div class="corpo">
           <div class="nome"><i>🏛️</i><a class="vai" href="/evento/2026-12-13-il-museo-dei-tasso-e-della-storia-postale/">Il Museo dei Tasso e della Storia postale</a></div>
-          <div class="dove"><a href="/2026/12/13-domenica/">domenica 13 dicembre 2026</a> · Museo dei Tasso e della Storia postale, Camerata Cornello <span class="zona">Valli</span> </div>
+          <div class="dove"><a href="/2026/12/13-domenica/">domenica 13 dicembre 2026</a> · Museo dei Tasso e della Storia postale, Camerata Cornello <span class="zona" data-z="Valli">Valli</span> </div>
         </div>
         <div class="prezzo">gratis</div>
       </li><li data-cat="visita">
         <div class="ora">11:00</div>
         <div class="corpo">
           <div class="nome"><i>🏛️</i><a class="vai" href="/evento/2026-12-13-scopri-il-villaggio-operaio-di-crespi-d-adda/">Scopri il Villaggio Operaio di Crespi d'Adda</a></div>
-          <div class="dove"><a href="/2026/12/13-domenica/">domenica 13 dicembre 2026</a> · Villaggio operaio di Crespi d'Adda, sito UNESCO, Capriate San Gervasio <span class="zona">Isola</span> </div>
+          <div class="dove"><a href="/2026/12/13-domenica/">domenica 13 dicembre 2026</a> · Villaggio operaio di Crespi d'Adda, sito UNESCO, Capriate San Gervasio <span class="zona" data-z="Isola">Isola</span> </div>
         </div>
         <div class="prezzo pay">8€</div>
       </li><li data-cat="visita">
         <div class="ora">11:00</div>
         <div class="corpo">
           <div class="nome"><i>🏛️</i><a class="vai" href="/evento/2026-12-13-visita-guidata/">Visita guidata</a></div>
-          <div class="dove"><a href="/2026/12/13-domenica/">domenica 13 dicembre 2026</a> · Miniera Gaffione, Schilpario <span class="zona">Valli</span> </div>
+          <div class="dove"><a href="/2026/12/13-domenica/">domenica 13 dicembre 2026</a> · Miniera Gaffione, Schilpario <span class="zona" data-z="Valli">Valli</span> </div>
         </div>
         <div class="prezzo nd">n.d.</div>
       </li><li data-cat="visita">
         <div class="ora">14:30</div>
         <div class="corpo">
           <div class="nome"><i>🏛️</i><a class="vai" href="/evento/2026-12-13-visita-guidata-al-monastero-di-astino-a-bergamo/">Visita guidata al Monastero di Astino a Bergamo</a></div>
-          <div class="dove"><a href="/2026/12/13-domenica/">domenica 13 dicembre 2026</a> · Monastero di Astino, Bergamo <span class="zona">Centro</span> </div>
+          <div class="dove"><a href="/2026/12/13-domenica/">domenica 13 dicembre 2026</a> · Monastero di Astino, Bergamo <span class="zona" data-z="Centro">Centro</span> </div>
         </div>
         <div class="prezzo pay">16€</div>
       </li><li data-cat="visita">
         <div class="ora">14:30</div>
         <div class="corpo">
           <div class="nome"><i>🏛️</i><a class="vai" href="/evento/2026-12-13-visite-guidate-al-santuario-della-santissima-trinita-2026/">Visite guidate al Santuario della Santissima Trinità 2026</a></div>
-          <div class="dove"><a href="/2026/12/13-domenica/">domenica 13 dicembre 2026</a> · Santuario della Santissima Trinità, Casnigo <span class="zona">Valli</span> </div>
+          <div class="dove"><a href="/2026/12/13-domenica/">domenica 13 dicembre 2026</a> · Santuario della Santissima Trinità, Casnigo <span class="zona" data-z="Valli">Valli</span> </div>
         </div>
         <div class="prezzo">gratis</div>
       </li><li data-cat="visita">
         <div class="ora">14:50</div>
         <div class="corpo">
           <div class="nome"><i>🏛️</i><a class="vai" href="/evento/2026-12-13-conoscere-le-miniere-di-gorno/">Conoscere le miniere di Gorno</a></div>
-          <div class="dove"><a href="/2026/12/13-domenica/">domenica 13 dicembre 2026</a> · Piazza dei Bersaglieri, Gorno, Gorno <span class="zona">Valli</span> </div>
+          <div class="dove"><a href="/2026/12/13-domenica/">domenica 13 dicembre 2026</a> · Piazza dei Bersaglieri, Gorno, Gorno <span class="zona" data-z="Valli">Valli</span> </div>
         </div>
         <div class="prezzo pay">15€</div>
       </li><li data-cat="visita">
         <div class="ora">15:00</div>
         <div class="corpo">
           <div class="nome"><i>🏛️</i><a class="vai" href="/evento/2026-12-13-la-sistina-di-lallio/">La Sistina di Lallio</a></div>
-          <div class="dove"><a href="/2026/12/13-domenica/">domenica 13 dicembre 2026</a> · Chiesa di San Bernardino, Lallio <span class="zona">Centro</span> </div>
+          <div class="dove"><a href="/2026/12/13-domenica/">domenica 13 dicembre 2026</a> · Chiesa di San Bernardino, Lallio <span class="zona" data-z="Centro">Centro</span> </div>
         </div>
         <div class="prezzo nd">n.d.</div>
       </li><li data-cat="visita">
         <div class="ora">15:30</div>
         <div class="corpo">
           <div class="nome"><i>🏛️</i><a class="vai" href="/evento/2026-12-13-convento-dei-neveri-visita-guidata/">CONVENTO DEI NEVERI - VISITA GUIDATA</a></div>
-          <div class="dove"><a href="/2026/12/13-domenica/">domenica 13 dicembre 2026</a> · Convento dei Neveri, Bariano <span class="zona">Bassa</span> </div>
+          <div class="dove"><a href="/2026/12/13-domenica/">domenica 13 dicembre 2026</a> · Convento dei Neveri, Bariano <span class="zona" data-z="Bassa">Bassa</span> </div>
         </div>
         <div class="prezzo">gratis</div>
       </li><li data-cat="visita">
         <div class="ora">15:45</div>
         <div class="corpo">
           <div class="nome"><i>🏛️</i><a class="vai" href="/evento/2026-12-13-il-sistema-solare-al-planetario/">Il Sistema Solare al Planetario</a></div>
-          <div class="dove"><a href="/2026/12/13-domenica/">domenica 13 dicembre 2026</a> · <a href="/locale/parco-astronomico-la-torre-del-sole-brembate-di-sopra/">Parco Astronomico La Torre del Sole, Brembate di Sopra</a> <span class="zona">Isola</span> </div>
+          <div class="dove"><a href="/2026/12/13-domenica/">domenica 13 dicembre 2026</a> · <a href="/locale/parco-astronomico-la-torre-del-sole-brembate-di-sopra/">Parco Astronomico La Torre del Sole, Brembate di Sopra</a> <span class="zona" data-z="Isola">Isola</span> </div>
         </div>
         <div class="prezzo pay">15€</div>
       </li><li data-cat="visita">
         <div class="ora">16:00</div>
         <div class="corpo">
           <div class="nome"><i>🏛️</i><a class="vai" href="/evento/2026-12-13-i-capolavori-della-collezione-di-palazzo-moroni/">I capolavori della collezione di Palazzo Moroni</a></div>
-          <div class="dove"><a href="/2026/12/13-domenica/">domenica 13 dicembre 2026</a> · <a href="/locale/palazzo-moroni-bergamo/">Palazzo Moroni, Bergamo</a> <span class="zona">Centro</span> </div>
+          <div class="dove"><a href="/2026/12/13-domenica/">domenica 13 dicembre 2026</a> · <a href="/locale/palazzo-moroni-bergamo/">Palazzo Moroni, Bergamo</a> <span class="zona" data-z="Centro">Centro</span> </div>
         </div>
         <div class="prezzo pay">20€</div>
       </li><li data-cat="visita">
         <div class="ora">16:30</div>
         <div class="corpo">
           <div class="nome"><i>🏛️</i><a class="vai" href="/evento/2026-12-13-venne-ad-abitare-in-mezzo-a-noi/">Venne ad abitare in mezzo a noi</a></div>
-          <div class="dove"><a href="/2026/12/13-domenica/">domenica 13 dicembre 2026</a> · <a href="/locale/museo-diocesano-adriano-bernareggi-bergamo/">Museo Diocesano Adriano Bernareggi, Bergamo</a> <span class="zona">Centro</span> </div>
+          <div class="dove"><a href="/2026/12/13-domenica/">domenica 13 dicembre 2026</a> · <a href="/locale/museo-diocesano-adriano-bernareggi-bergamo/">Museo Diocesano Adriano Bernareggi, Bergamo</a> <span class="zona" data-z="Centro">Centro</span> </div>
         </div>
         <div class="prezzo pay">5€</div>
       </li><li data-cat="visita">
         <div class="ora">17:00</div>
         <div class="corpo">
           <div class="nome"><i>🏛️</i><a class="vai" href="/evento/2026-12-13-occhi-al-cielo/">Occhi al Cielo</a></div>
-          <div class="dove"><a href="/2026/12/13-domenica/">domenica 13 dicembre 2026</a> · <a href="/locale/parco-astronomico-la-torre-del-sole-brembate-di-sopra/">Parco Astronomico La Torre del Sole, Brembate di Sopra</a> <span class="zona">Isola</span> </div>
+          <div class="dove"><a href="/2026/12/13-domenica/">domenica 13 dicembre 2026</a> · <a href="/locale/parco-astronomico-la-torre-del-sole-brembate-di-sopra/">Parco Astronomico La Torre del Sole, Brembate di Sopra</a> <span class="zona" data-z="Isola">Isola</span> </div>
         </div>
         <div class="prezzo pay">0€</div>
       </li><li data-cat="visita">
         <div class="ora">09:00</div>
         <div class="corpo">
           <div class="nome"><i>🏛️</i><a class="vai" href="/evento/2026-12-14-visita-a-ravasio-caffe-e-al-nuovo-museo-del-caffe/">Visita a Ravasio Caffè e al nuovo Museo del Caffè</a></div>
-          <div class="dove"><a href="/2026/12/14-lunedi/">lunedì 14 dicembre 2026</a> · Caffè Ravasio, Brusaporto <span class="zona">Centro</span> </div>
+          <div class="dove"><a href="/2026/12/14-lunedi/">lunedì 14 dicembre 2026</a> · Caffè Ravasio, Brusaporto <span class="zona" data-z="Centro">Centro</span> </div>
         </div>
         <div class="prezzo">gratis</div>
       </li><li data-cat="visita">
         <div class="ora">09:30</div>
         <div class="corpo">
           <div class="nome"><i>🏛️</i><a class="vai" href="/evento/2026-12-15-visita-guidata/">Visita Guidata</a></div>
-          <div class="dove"><a href="/2026/12/15-martedi/">martedì 15 dicembre 2026</a> · Casinò Municipale di San Pellegrino Terme, San Pellegrino Terme <span class="zona">Valli</span> </div>
+          <div class="dove"><a href="/2026/12/15-martedi/">martedì 15 dicembre 2026</a> · Casinò Municipale di San Pellegrino Terme, San Pellegrino Terme <span class="zona" data-z="Valli">Valli</span> </div>
         </div>
         <div class="prezzo nd">n.d.</div>
       </li><li data-cat="visita">
         <div class="ora">17:30</div>
         <div class="corpo">
           <div class="nome"><i>🏛️</i><a class="vai" href="/evento/2026-12-16-capolavori-le-scuole-allievi-di-torino-e-dalmine/">Capolavori. Le scuole allievi di Torino e Dalmine</a></div>
-          <div class="dove"><a href="/2026/12/16-mercoledi/">mercoledì 16 dicembre 2026</a> · Fondazione Dalmine, Dalmine <span class="zona">Bassa</span> </div>
+          <div class="dove"><a href="/2026/12/16-mercoledi/">mercoledì 16 dicembre 2026</a> · Fondazione Dalmine, Dalmine <span class="zona" data-z="Bassa">Bassa</span> </div>
         </div>
         <div class="prezzo">gratis</div>
       </li><li data-cat="visita">
         <div class="ora">09:30</div>
         <div class="corpo">
           <div class="nome"><i>🏛️</i><a class="vai" href="/evento/2026-12-17-visita-guidata/">Visita Guidata</a></div>
-          <div class="dove"><a href="/2026/12/17-giovedi/">giovedì 17 dicembre 2026</a> · Casinò Municipale di San Pellegrino Terme, San Pellegrino Terme <span class="zona">Valli</span> </div>
+          <div class="dove"><a href="/2026/12/17-giovedi/">giovedì 17 dicembre 2026</a> · Casinò Municipale di San Pellegrino Terme, San Pellegrino Terme <span class="zona" data-z="Valli">Valli</span> </div>
         </div>
         <div class="prezzo nd">n.d.</div>
       </li><li data-cat="visita">
         <div class="ora">15:00</div>
         <div class="corpo">
           <div class="nome"><i>🏛️</i><a class="vai" href="/evento/2026-12-18-valori-tattili-laccamina-carrara-raccontata-da-persone-cie/">Valori Tattili: l’Accamina Carrara raccontata da persone cie</a></div>
-          <div class="dove"><a href="/2026/12/18-venerdi/">venerdì 18 dicembre 2026</a> · <a href="/locale/accademia-carrara-bergamo/">Accademia Carrara, Bergamo</a> <span class="zona">Centro</span> </div>
+          <div class="dove"><a href="/2026/12/18-venerdi/">venerdì 18 dicembre 2026</a> · <a href="/locale/accademia-carrara-bergamo/">Accademia Carrara, Bergamo</a> <span class="zona" data-z="Centro">Centro</span> </div>
         </div>
         <div class="prezzo">gratis</div>
       </li><li data-cat="visita">
         <div class="ora">17:30</div>
         <div class="corpo">
           <div class="nome"><i>🏛️</i><a class="vai" href="/evento/2026-12-18-visita-guidata-serale-con-aperitivo/">Visita guidata serale con aperitivo</a></div>
-          <div class="dove"><a href="/2026/12/18-venerdi/">venerdì 18 dicembre 2026</a> · <a href="/locale/palazzo-moroni-bergamo/">Palazzo Moroni, Bergamo</a> <span class="zona">Centro</span> </div>
+          <div class="dove"><a href="/2026/12/18-venerdi/">venerdì 18 dicembre 2026</a> · <a href="/locale/palazzo-moroni-bergamo/">Palazzo Moroni, Bergamo</a> <span class="zona" data-z="Centro">Centro</span> </div>
         </div>
         <div class="prezzo pay">40€</div>
       </li><li data-cat="visita">
         <div class="ora">11:00</div>
         <div class="corpo">
           <div class="nome"><i>🏛️</i><a class="vai" href="/evento/2026-12-19-federico-zeri-un-diario-personale/">Federico Zeri. Un diario personale</a></div>
-          <div class="dove"><a href="/2026/12/19-sabato/">sabato 19 dicembre 2026</a> · <a href="/locale/accademia-carrara-bergamo/">Accademia Carrara, Bergamo</a> <span class="zona">Centro</span> </div>
+          <div class="dove"><a href="/2026/12/19-sabato/">sabato 19 dicembre 2026</a> · <a href="/locale/accademia-carrara-bergamo/">Accademia Carrara, Bergamo</a> <span class="zona" data-z="Centro">Centro</span> </div>
         </div>
         <div class="prezzo">gratis</div>
       </li><li data-cat="visita">
         <div class="ora">15:00</div>
         <div class="corpo">
           <div class="nome"><i>🏛️</i><a class="vai" href="/evento/2026-12-19-la-sistina-di-lallio/">La Sistina di Lallio</a></div>
-          <div class="dove"><a href="/2026/12/19-sabato/">sabato 19 dicembre 2026</a> · Chiesa di San Bernardino, Lallio <span class="zona">Centro</span> </div>
+          <div class="dove"><a href="/2026/12/19-sabato/">sabato 19 dicembre 2026</a> · Chiesa di San Bernardino, Lallio <span class="zona" data-z="Centro">Centro</span> </div>
         </div>
         <div class="prezzo nd">n.d.</div>
       </li><li data-cat="visita">
         <div class="ora">15:30</div>
         <div class="corpo">
           <div class="nome"><i>🏛️</i><a class="vai" href="/evento/2026-12-19-salmeggia-e-cavagna-pittori-rivali/">Salmeggia e Cavagna, pittori rivali</a></div>
-          <div class="dove"><a href="/2026/12/19-sabato/">sabato 19 dicembre 2026</a> · <a href="/locale/museo-diocesano-adriano-bernareggi-bergamo/">Museo Diocesano Adriano Bernareggi, Bergamo</a> <span class="zona">Centro</span> </div>
+          <div class="dove"><a href="/2026/12/19-sabato/">sabato 19 dicembre 2026</a> · <a href="/locale/museo-diocesano-adriano-bernareggi-bergamo/">Museo Diocesano Adriano Bernareggi, Bergamo</a> <span class="zona" data-z="Centro">Centro</span> </div>
         </div>
         <div class="prezzo pay">5€</div>
       </li><li data-cat="visita">
         <div class="ora">15:30</div>
         <div class="corpo">
           <div class="nome"><i>🏛️</i><a class="vai" href="/evento/2026-12-19-la-basilica-di-santa-maria-maggiore/">La Basilica di Santa Maria Maggiore</a></div>
-          <div class="dove"><a href="/2026/12/19-sabato/">sabato 19 dicembre 2026</a> · Ritrovo Piazza Vecchia di Bergamo, Bergamo <span class="zona">Centro</span> </div>
+          <div class="dove"><a href="/2026/12/19-sabato/">sabato 19 dicembre 2026</a> · Ritrovo Piazza Vecchia di Bergamo, Bergamo <span class="zona" data-z="Centro">Centro</span> </div>
         </div>
         <div class="prezzo pay">10€</div>
       </li><li data-cat="visita">
         <div class="ora">15:30</div>
         <div class="corpo">
           <div class="nome"><i>🏛️</i><a class="vai" href="/evento/2026-12-19-riscopri-ardesio-visita-guidata-al-meta/">Riscopri Ardesio – Visita guidata al MEtA</a></div>
-          <div class="dove"><a href="/2026/12/19-sabato/">sabato 19 dicembre 2026</a> · Piazza Monte Grappa, Ardesio, Ardesio <span class="zona">Valli</span> </div>
+          <div class="dove"><a href="/2026/12/19-sabato/">sabato 19 dicembre 2026</a> · Piazza Monte Grappa, Ardesio, Ardesio <span class="zona" data-z="Valli">Valli</span> </div>
         </div>
         <div class="prezzo nd">n.d.</div>
       </li><li data-cat="visita">
         <div class="ora">16:00</div>
         <div class="corpo">
           <div class="nome"><i>🏛️</i><a class="vai" href="/evento/2026-12-19-visite-al-museo-moto-e-motori-dicembre-3-appuntamento/">Visite al Museo Moto e Motori – dicembre 3° appuntamento</a></div>
-          <div class="dove"><a href="/2026/12/19-sabato/">sabato 19 dicembre 2026</a> · Clusone <span class="zona">Valli</span> </div>
+          <div class="dove"><a href="/2026/12/19-sabato/">sabato 19 dicembre 2026</a> · Clusone <span class="zona" data-z="Valli">Valli</span> </div>
         </div>
         <div class="prezzo nd">n.d.</div>
       </li><li data-cat="visita">
         <div class="ora">17:00</div>
         <div class="corpo">
           <div class="nome"><i>🏛️</i><a class="vai" href="/evento/2026-12-19-musei-che-brillano/">Musei che brillano</a></div>
-          <div class="dove"><a href="/2026/12/19-sabato/">sabato 19 dicembre 2026</a> · Promoserio - INFOPOINT Valseriana e Val di Scalve, Via Europa, Ponte Nossa, BG, Italia, Ponte Nossa <span class="zona">Valli</span> </div>
+          <div class="dove"><a href="/2026/12/19-sabato/">sabato 19 dicembre 2026</a> · Promoserio - INFOPOINT Valseriana e Val di Scalve, Via Europa, Ponte Nossa, BG, Italia, Ponte Nossa <span class="zona" data-z="Valli">Valli</span> </div>
         </div>
         <div class="prezzo nd">n.d.</div>
       </li><li data-cat="visita">
         <div class="ora">10:30</div>
         <div class="corpo">
           <div class="nome"><i>🏛️</i><a class="vai" href="/evento/2026-12-20-visita-guidata-di-bergamo-alta-con-tosca/">Visita guidata di Bergamo Alta con Tosca</a></div>
-          <div class="dove"><a href="/2026/12/20-domenica/">domenica 20 dicembre 2026</a> · Bergamo, Città Alta, Bergamo <span class="zona">Centro</span> </div>
+          <div class="dove"><a href="/2026/12/20-domenica/">domenica 20 dicembre 2026</a> · Bergamo, Città Alta, Bergamo <span class="zona" data-z="Centro">Centro</span> </div>
         </div>
         <div class="prezzo pay">15€</div>
       </li><li data-cat="visita">
         <div class="ora">11:00</div>
         <div class="corpo">
           <div class="nome"><i>🏛️</i><a class="vai" href="/evento/2026-12-20-visita-guidata/">Visita guidata</a></div>
-          <div class="dove"><a href="/2026/12/20-domenica/">domenica 20 dicembre 2026</a> · Miniera Gaffione, Schilpario <span class="zona">Valli</span> </div>
+          <div class="dove"><a href="/2026/12/20-domenica/">domenica 20 dicembre 2026</a> · Miniera Gaffione, Schilpario <span class="zona" data-z="Valli">Valli</span> </div>
         </div>
         <div class="prezzo nd">n.d.</div>
       </li><li data-cat="visita">
         <div class="ora">15:30</div>
         <div class="corpo">
           <div class="nome"><i>🏛️</i><a class="vai" href="/evento/2026-12-20-la-sistina-di-lallio/">La Sistina di Lallio</a></div>
-          <div class="dove"><a href="/2026/12/20-domenica/">domenica 20 dicembre 2026</a> · Chiesa di San Bernardino, Lallio <span class="zona">Centro</span> </div>
+          <div class="dove"><a href="/2026/12/20-domenica/">domenica 20 dicembre 2026</a> · Chiesa di San Bernardino, Lallio <span class="zona" data-z="Centro">Centro</span> </div>
         </div>
         <div class="prezzo nd">n.d.</div>
       </li><li data-cat="visita">
         <div class="ora">15:45</div>
         <div class="corpo">
           <div class="nome"><i>🏛️</i><a class="vai" href="/evento/2026-12-20-visita-guidata-al-monastero-di-pontida/">Visita guidata al Monastero di Pontida</a></div>
-          <div class="dove"><a href="/2026/12/20-domenica/">domenica 20 dicembre 2026</a> · Monastero dell'Abbazia di San Giacomo, Pontida <span class="zona">Isola</span> </div>
+          <div class="dove"><a href="/2026/12/20-domenica/">domenica 20 dicembre 2026</a> · Monastero dell'Abbazia di San Giacomo, Pontida <span class="zona" data-z="Isola">Isola</span> </div>
         </div>
         <div class="prezzo nd">n.d.</div>
       </li><li data-cat="visita">
         <div class="ora">16:00</div>
         <div class="corpo">
           <div class="nome"><i>🏛️</i><a class="vai" href="/evento/2026-12-20-i-capolavori-della-collezione-di-palazzo-moroni/">I capolavori della collezione di Palazzo Moroni</a></div>
-          <div class="dove"><a href="/2026/12/20-domenica/">domenica 20 dicembre 2026</a> · <a href="/locale/palazzo-moroni-bergamo/">Palazzo Moroni, Bergamo</a> <span class="zona">Centro</span> </div>
+          <div class="dove"><a href="/2026/12/20-domenica/">domenica 20 dicembre 2026</a> · <a href="/locale/palazzo-moroni-bergamo/">Palazzo Moroni, Bergamo</a> <span class="zona" data-z="Centro">Centro</span> </div>
         </div>
         <div class="prezzo pay">20€</div>
       </li><li data-cat="visita">
         <div class="ora">16:30</div>
         <div class="corpo">
           <div class="nome"><i>🏛️</i><a class="vai" href="/evento/2026-12-20-venne-ad-abitare-in-mezzo-a-noi/">Venne ad abitare in mezzo a noi</a></div>
-          <div class="dove"><a href="/2026/12/20-domenica/">domenica 20 dicembre 2026</a> · <a href="/locale/museo-diocesano-adriano-bernareggi-bergamo/">Museo Diocesano Adriano Bernareggi, Bergamo</a> <span class="zona">Centro</span> </div>
+          <div class="dove"><a href="/2026/12/20-domenica/">domenica 20 dicembre 2026</a> · <a href="/locale/museo-diocesano-adriano-bernareggi-bergamo/">Museo Diocesano Adriano Bernareggi, Bergamo</a> <span class="zona" data-z="Centro">Centro</span> </div>
         </div>
         <div class="prezzo pay">5€</div>
       </li><li data-cat="visita">
         <div class="ora">15:30</div>
         <div class="corpo">
           <div class="nome"><i>🏛️</i><a class="vai" href="/evento/2026-12-21-la-pienezza-del-tempo/">La pienezza del tempo</a></div>
-          <div class="dove"><a href="/2026/12/21-lunedi/">lunedì 21 dicembre 2026</a> · <a href="/locale/museo-diocesano-adriano-bernareggi-bergamo/">Museo Diocesano Adriano Bernareggi, Bergamo</a> <span class="zona">Centro</span> </div>
+          <div class="dove"><a href="/2026/12/21-lunedi/">lunedì 21 dicembre 2026</a> · <a href="/locale/museo-diocesano-adriano-bernareggi-bergamo/">Museo Diocesano Adriano Bernareggi, Bergamo</a> <span class="zona" data-z="Centro">Centro</span> </div>
         </div>
         <div class="prezzo pay">5€</div>
       </li></ul></section>
@@ -343,238 +355,238 @@
         <div class="ora">17:30</div>
         <div class="corpo">
           <div class="nome"><i>🏛️</i><a class="vai" href="/evento/2026-12-09-capolavori-le-scuole-allievi-di-torino-e-dalmine/">Capolavori. Le scuole allievi di Torino e Dalmine</a></div>
-          <div class="dove"><a href="/2026/12/09-mercoledi/">mercoledì 9 dicembre 2026</a> · Fondazione Dalmine, Dalmine <span class="zona">Bassa</span> </div>
+          <div class="dove"><a href="/2026/12/09-mercoledi/">mercoledì 9 dicembre 2026</a> · Fondazione Dalmine, Dalmine <span class="zona" data-z="Bassa">Bassa</span> </div>
         </div>
         <div class="prezzo">gratis</div>
       </li><li data-cat="visita">
         <div class="ora">17:00</div>
         <div class="corpo">
           <div class="nome"><i>🏛️</i><a class="vai" href="/evento/2026-12-09-apertura-straordinaria-del-mast-museo-archeologico-storico/">Apertura straordinaria del MAST – Museo Archeologico Storico</a></div>
-          <div class="dove"><a href="/2026/12/09-mercoledi/">mercoledì 9 dicembre 2026</a> · Museo Archeologico e Storico Treviglio - MAST, Treviglio <span class="zona">Bassa</span> </div>
+          <div class="dove"><a href="/2026/12/09-mercoledi/">mercoledì 9 dicembre 2026</a> · Museo Archeologico e Storico Treviglio - MAST, Treviglio <span class="zona" data-z="Bassa">Bassa</span> </div>
         </div>
         <div class="prezzo nd">n.d.</div>
       </li><li data-cat="visita">
         <div class="ora">15:00</div>
         <div class="corpo">
           <div class="nome"><i>🏛️</i><a class="vai" href="/evento/2026-12-09-visita-guidata/">Visita guidata</a></div>
-          <div class="dove"><a href="/2026/12/09-mercoledi/">mercoledì 9 dicembre 2026</a> · MAST Museo Archeologico Storico Treviglio, Treviglio <span class="zona">Bassa</span> </div>
+          <div class="dove"><a href="/2026/12/09-mercoledi/">mercoledì 9 dicembre 2026</a> · MAST Museo Archeologico Storico Treviglio, Treviglio <span class="zona" data-z="Bassa">Bassa</span> </div>
         </div>
         <div class="prezzo nd">n.d.</div>
       </li><li data-cat="visita">
         <div class="ora">15:30</div>
         <div class="corpo">
           <div class="nome"><i>🏛️</i><a class="vai" href="/evento/2026-12-08-la-sistina-di-lallio/">La Sistina di Lallio</a></div>
-          <div class="dove"><a href="/2026/12/08-martedi/">martedì 8 dicembre 2026</a> · Chiesa di San Bernardino, Lallio <span class="zona">Centro</span> </div>
+          <div class="dove"><a href="/2026/12/08-martedi/">martedì 8 dicembre 2026</a> · Chiesa di San Bernardino, Lallio <span class="zona" data-z="Centro">Centro</span> </div>
         </div>
         <div class="prezzo nd">n.d.</div>
       </li><li data-cat="visita">
         <div class="ora">14:30</div>
         <div class="corpo">
           <div class="nome"><i>🏛️</i><a class="vai" href="/evento/2026-12-08-i-capolavori-della-collezione-di-palazzo-moroni/">I capolavori della collezione di Palazzo Moroni</a></div>
-          <div class="dove"><a href="/2026/12/08-martedi/">martedì 8 dicembre 2026</a> · <a href="/locale/palazzo-moroni-bergamo/">Palazzo Moroni, Bergamo</a> <span class="zona">Centro</span> </div>
+          <div class="dove"><a href="/2026/12/08-martedi/">martedì 8 dicembre 2026</a> · <a href="/locale/palazzo-moroni-bergamo/">Palazzo Moroni, Bergamo</a> <span class="zona" data-z="Centro">Centro</span> </div>
         </div>
         <div class="prezzo pay">20€</div>
       </li><li data-cat="visita">
         <div class="ora">11:00</div>
         <div class="corpo">
           <div class="nome"><i>🏛️</i><a class="vai" href="/evento/2026-12-08-visita-guidata-schilpario/">Visita guidata</a></div>
-          <div class="dove"><a href="/2026/12/08-martedi/">martedì 8 dicembre 2026</a> · Miniera Gaffione, Schilpario <span class="zona">Valli</span> </div>
+          <div class="dove"><a href="/2026/12/08-martedi/">martedì 8 dicembre 2026</a> · Miniera Gaffione, Schilpario <span class="zona" data-z="Valli">Valli</span> </div>
         </div>
         <div class="prezzo nd">n.d.</div>
       </li><li data-cat="visita">
         <div class="ora">09:30</div>
         <div class="corpo">
           <div class="nome"><i>🏛️</i><a class="vai" href="/evento/2026-12-08-visita-guidata/">Visita Guidata</a></div>
-          <div class="dove"><a href="/2026/12/08-martedi/">martedì 8 dicembre 2026</a> · Casinò Municipale di San Pellegrino Terme, San Pellegrino Terme <span class="zona">Valli</span> </div>
+          <div class="dove"><a href="/2026/12/08-martedi/">martedì 8 dicembre 2026</a> · Casinò Municipale di San Pellegrino Terme, San Pellegrino Terme <span class="zona" data-z="Valli">Valli</span> </div>
         </div>
         <div class="prezzo nd">n.d.</div>
       </li><li data-cat="visita">
         <div class="ora">14:30</div>
         <div class="corpo">
           <div class="nome"><i>🏛️</i><a class="vai" href="/evento/2026-12-07-tour-liberty-di-san-pellegrino-terme/">Tour Liberty di San Pellegrino Terme</a></div>
-          <div class="dove"><a href="/2026/12/07-lunedi/">lunedì 7 dicembre 2026</a> · Viale Papa Giovanni XXIII, San Pellegrino Terme <span class="zona">Valli</span> </div>
+          <div class="dove"><a href="/2026/12/07-lunedi/">lunedì 7 dicembre 2026</a> · Viale Papa Giovanni XXIII, San Pellegrino Terme <span class="zona" data-z="Valli">Valli</span> </div>
         </div>
         <div class="prezzo pay">15€</div>
       </li><li data-cat="visita">
         <div class="ora">11:00</div>
         <div class="corpo">
           <div class="nome"><i>🏛️</i><a class="vai" href="/evento/2026-12-07-visita-guidata/">Visita guidata</a></div>
-          <div class="dove"><a href="/2026/12/07-lunedi/">lunedì 7 dicembre 2026</a> · Miniera Gaffione, Schilpario <span class="zona">Valli</span> </div>
+          <div class="dove"><a href="/2026/12/07-lunedi/">lunedì 7 dicembre 2026</a> · Miniera Gaffione, Schilpario <span class="zona" data-z="Valli">Valli</span> </div>
         </div>
         <div class="prezzo nd">n.d.</div>
       </li><li data-cat="visita">
         <div class="ora">10:30</div>
         <div class="corpo">
           <div class="nome"><i>🏛️</i><a class="vai" href="/evento/2026-12-07-visita-guidata-di-bergamo-alta-con-tosca/">Visita guidata di Bergamo Alta con Tosca</a></div>
-          <div class="dove"><a href="/2026/12/07-lunedi/">lunedì 7 dicembre 2026</a> · Bergamo, Città Alta, Bergamo <span class="zona">Centro</span> </div>
+          <div class="dove"><a href="/2026/12/07-lunedi/">lunedì 7 dicembre 2026</a> · Bergamo, Città Alta, Bergamo <span class="zona" data-z="Centro">Centro</span> </div>
         </div>
         <div class="prezzo pay">15€</div>
       </li><li data-cat="visita">
         <div class="ora">17:00</div>
         <div class="corpo">
           <div class="nome"><i>🏛️</i><a class="vai" href="/evento/2026-12-06-la-piu-bella-e-piu-magnifica-nella-citta/">La più bella e più magnifica nella città</a></div>
-          <div class="dove"><a href="/2026/12/06-domenica/">domenica 6 dicembre 2026</a> · <a href="/locale/museo-diocesano-adriano-bernareggi-bergamo/">Museo Diocesano Adriano Bernareggi, Bergamo</a> <span class="zona">Centro</span> </div>
+          <div class="dove"><a href="/2026/12/06-domenica/">domenica 6 dicembre 2026</a> · <a href="/locale/museo-diocesano-adriano-bernareggi-bergamo/">Museo Diocesano Adriano Bernareggi, Bergamo</a> <span class="zona" data-z="Centro">Centro</span> </div>
         </div>
         <div class="prezzo pay">5€</div>
       </li><li data-cat="visita">
         <div class="ora">16:00</div>
         <div class="corpo">
           <div class="nome"><i>🏛️</i><a class="vai" href="/evento/2026-12-06-i-capolavori-della-collezione-di-palazzo-moroni/">I capolavori della collezione di Palazzo Moroni</a></div>
-          <div class="dove"><a href="/2026/12/06-domenica/">domenica 6 dicembre 2026</a> · <a href="/locale/palazzo-moroni-bergamo/">Palazzo Moroni, Bergamo</a> <span class="zona">Centro</span> </div>
+          <div class="dove"><a href="/2026/12/06-domenica/">domenica 6 dicembre 2026</a> · <a href="/locale/palazzo-moroni-bergamo/">Palazzo Moroni, Bergamo</a> <span class="zona" data-z="Centro">Centro</span> </div>
         </div>
         <div class="prezzo pay">20€</div>
       </li><li data-cat="visita">
         <div class="ora">15:45</div>
         <div class="corpo">
           <div class="nome"><i>🏛️</i><a class="vai" href="/evento/2026-12-06-le-stelle-al-planetario/">Le Stelle al Planetario</a></div>
-          <div class="dove"><a href="/2026/12/06-domenica/">domenica 6 dicembre 2026</a> · <a href="/locale/parco-astronomico-la-torre-del-sole-brembate-di-sopra/">Parco Astronomico La Torre del Sole, Brembate di Sopra</a> <span class="zona">Isola</span> </div>
+          <div class="dove"><a href="/2026/12/06-domenica/">domenica 6 dicembre 2026</a> · <a href="/locale/parco-astronomico-la-torre-del-sole-brembate-di-sopra/">Parco Astronomico La Torre del Sole, Brembate di Sopra</a> <span class="zona" data-z="Isola">Isola</span> </div>
         </div>
         <div class="prezzo pay">15€</div>
       </li><li data-cat="visita">
         <div class="ora">15:30</div>
         <div class="corpo">
           <div class="nome"><i>🏛️</i><a class="vai" href="/evento/2026-12-06-la-sistina-di-lallio/">La Sistina di Lallio</a></div>
-          <div class="dove"><a href="/2026/12/06-domenica/">domenica 6 dicembre 2026</a> · Chiesa di San Bernardino, Lallio <span class="zona">Centro</span> </div>
+          <div class="dove"><a href="/2026/12/06-domenica/">domenica 6 dicembre 2026</a> · Chiesa di San Bernardino, Lallio <span class="zona" data-z="Centro">Centro</span> </div>
         </div>
         <div class="prezzo nd">n.d.</div>
       </li><li data-cat="visita">
         <div class="ora">15:30</div>
         <div class="corpo">
           <div class="nome"><i>🏛️</i><a class="vai" href="/evento/2026-12-06-visita-guidata-alla-chiesa-e-al-monastero-dell-incoronata-di/">Visita guidata alla chiesa e al Monastero dell'Incoronata di</a></div>
-          <div class="dove"><a href="/2026/12/06-domenica/">domenica 6 dicembre 2026</a> · Convento dell'Incoronata di Martinengo, Martinengo <span class="zona">Bassa</span> </div>
+          <div class="dove"><a href="/2026/12/06-domenica/">domenica 6 dicembre 2026</a> · Convento dell'Incoronata di Martinengo, Martinengo <span class="zona" data-z="Bassa">Bassa</span> </div>
         </div>
         <div class="prezzo pay">14€</div>
       </li><li data-cat="visita">
         <div class="ora">15:00</div>
         <div class="corpo">
           <div class="nome"><i>🏛️</i><a class="vai" href="/evento/2026-12-06-la-meraviglia-del-barocca-di-alzano-lombardo/">La meraviglia del Barocca di Alzano Lombardo</a></div>
-          <div class="dove"><a href="/2026/12/06-domenica/">domenica 6 dicembre 2026</a> · Basilica di San Martino Vescovo, Alzano Lombardo <span class="zona">Valli</span> </div>
+          <div class="dove"><a href="/2026/12/06-domenica/">domenica 6 dicembre 2026</a> · Basilica di San Martino Vescovo, Alzano Lombardo <span class="zona" data-z="Valli">Valli</span> </div>
         </div>
         <div class="prezzo pay">16€</div>
       </li><li data-cat="visita">
         <div class="ora">15:00</div>
         <div class="corpo">
           <div class="nome"><i>🏛️</i><a class="vai" href="/evento/2026-12-06-visita-guidata-di-palazzo-terzi/">Visita guidata di Palazzo Terzi</a></div>
-          <div class="dove"><a href="/2026/12/06-domenica/">domenica 6 dicembre 2026</a> · Palazzo Terzi, Bergamo <span class="zona">Centro</span> </div>
+          <div class="dove"><a href="/2026/12/06-domenica/">domenica 6 dicembre 2026</a> · Palazzo Terzi, Bergamo <span class="zona" data-z="Centro">Centro</span> </div>
         </div>
         <div class="prezzo pay">20€</div>
       </li><li data-cat="visita">
         <div class="ora">14:45</div>
         <div class="corpo">
           <div class="nome"><i>🏛️</i><a class="vai" href="/evento/2026-12-06-un-pomeriggio-da-turisti-a-bergamo-alla-riscoperta-di-citta/">Un pomeriggio da turisti a Bergamo: alla riscoperta di Città</a></div>
-          <div class="dove"><a href="/2026/12/06-domenica/">domenica 6 dicembre 2026</a> · Piazza Mercato delle scarpe, Bergamo <span class="zona">Centro</span> </div>
+          <div class="dove"><a href="/2026/12/06-domenica/">domenica 6 dicembre 2026</a> · Piazza Mercato delle scarpe, Bergamo <span class="zona" data-z="Centro">Centro</span> </div>
         </div>
         <div class="prezzo pay">10€</div>
       </li><li data-cat="visita">
         <div class="ora">11:00</div>
         <div class="corpo">
           <div class="nome"><i>🏛️</i><a class="vai" href="/evento/2026-12-06-scopri-il-villaggio-operaio-di-crespi-d-adda/">Scopri il Villaggio Operaio di Crespi d'Adda</a></div>
-          <div class="dove"><a href="/2026/12/06-domenica/">domenica 6 dicembre 2026</a> · Villaggio operaio di Crespi d'Adda, sito UNESCO, Capriate San Gervasio <span class="zona">Isola</span> </div>
+          <div class="dove"><a href="/2026/12/06-domenica/">domenica 6 dicembre 2026</a> · Villaggio operaio di Crespi d'Adda, sito UNESCO, Capriate San Gervasio <span class="zona" data-z="Isola">Isola</span> </div>
         </div>
         <div class="prezzo pay">8€</div>
       </li><li data-cat="visita">
         <div class="ora">10:30</div>
         <div class="corpo">
           <div class="nome"><i>🏛️</i><a class="vai" href="/evento/2026-12-06-santa-grata-arte-e-preghiera/">Santa Grata: arte e preghiera</a></div>
-          <div class="dove"><a href="/2026/12/06-domenica/">domenica 6 dicembre 2026</a> · <a href="/locale/museo-diocesano-adriano-bernareggi-bergamo/">Museo Diocesano Adriano Bernareggi, Bergamo</a> <span class="zona">Centro</span> </div>
+          <div class="dove"><a href="/2026/12/06-domenica/">domenica 6 dicembre 2026</a> · <a href="/locale/museo-diocesano-adriano-bernareggi-bergamo/">Museo Diocesano Adriano Bernareggi, Bergamo</a> <span class="zona" data-z="Centro">Centro</span> </div>
         </div>
         <div class="prezzo pay">5€</div>
       </li><li data-cat="visita">
         <div class="ora">—</div>
         <div class="corpo">
           <div class="nome"><i>🏛️</i><a class="vai" href="https://www.bergamonews.it/evento/visita-alla-frazione-di-zanetti-ad-ardesio/" target="_blank" rel="noopener nofollow">Visita alla frazione di Zanetti ad Ardesio</a></div>
-          <div class="dove"><a href="/2026/12/05-sabato/">sabato 5 dicembre 2026</a> · Ardesio <span class="zona">Valli</span> <span class="verso">fonte ↗</span></div>
+          <div class="dove"><a href="/2026/12/05-sabato/">sabato 5 dicembre 2026</a> · Ardesio <span class="zona" data-z="Valli">Valli</span> <span class="verso">fonte ↗</span></div>
         </div>
         <div class="prezzo nd">n.d.</div>
       </li><li data-cat="visita">
         <div class="ora">20:30</div>
         <div class="corpo">
           <div class="nome"><i>🏛️</i><a class="vai" href="https://www.ecodibergamo.it/eventi/eppen/dettaglio/scienza/brembate-di-sopra/serata-osservativa-saturno-il-signore-degli-anelli_307519/" target="_blank" rel="noopener nofollow">Saturno, il Signore degli Anelli</a></div>
-          <div class="dove"><a href="/2026/12/05-sabato/">sabato 5 dicembre 2026</a> · <a href="/locale/parco-astronomico-la-torre-del-sole-brembate-di-sopra/">Parco Astronomico La Torre del Sole, Brembate di Sopra</a> <span class="zona">Isola</span> <span class="verso">fonte ↗</span></div>
+          <div class="dove"><a href="/2026/12/05-sabato/">sabato 5 dicembre 2026</a> · <a href="/locale/parco-astronomico-la-torre-del-sole-brembate-di-sopra/">Parco Astronomico La Torre del Sole, Brembate di Sopra</a> <span class="zona" data-z="Isola">Isola</span> <span class="verso">fonte ↗</span></div>
         </div>
         <div class="prezzo nd">n.d.</div>
       </li><li data-cat="visita">
         <div class="ora">16:15</div>
         <div class="corpo">
           <div class="nome"><i>🏛️</i><a class="vai" href="https://www.ecodibergamo.it/eventi/eppen/dettaglio/visite_guidate/bergamo/dentro-il-monastero-di-santa-grata_306921/" target="_blank" rel="noopener nofollow">Dentro il Monastero di Santa Grata</a></div>
-          <div class="dove"><a href="/2026/12/05-sabato/">sabato 5 dicembre 2026</a> · Chiesa del Monastero di Santa Grata, Bergamo <span class="zona">Centro</span> <span class="verso">fonte ↗</span></div>
+          <div class="dove"><a href="/2026/12/05-sabato/">sabato 5 dicembre 2026</a> · Chiesa del Monastero di Santa Grata, Bergamo <span class="zona" data-z="Centro">Centro</span> <span class="verso">fonte ↗</span></div>
         </div>
         <div class="prezzo pay">20€</div>
       </li><li data-cat="visita">
         <div class="ora">16:00</div>
         <div class="corpo">
           <div class="nome"><i>🏛️</i><a class="vai" href="https://www.ecodibergamo.it/eventi/eppen/dettaglio/visite_guidate/clusone/visite-al-museo-moto-e-motori-dicembre-1-appuntamento_308245/" target="_blank" rel="noopener nofollow">Visite al Museo Moto e Motori - dicembre 1° appuntamento</a></div>
-          <div class="dove"><a href="/2026/12/05-sabato/">sabato 5 dicembre 2026</a> · Museo Moto e Motori, Clusone <span class="zona">Valli</span> <span class="verso">fonte ↗</span></div>
+          <div class="dove"><a href="/2026/12/05-sabato/">sabato 5 dicembre 2026</a> · Museo Moto e Motori, Clusone <span class="zona" data-z="Valli">Valli</span> <span class="verso">fonte ↗</span></div>
         </div>
         <div class="prezzo">gratis</div>
       </li><li data-cat="visita">
         <div class="ora">15:30</div>
         <div class="corpo">
           <div class="nome"><i>🏛️</i><a class="vai" href="https://www.ecodibergamo.it/eventi/eppen/dettaglio/visite_guidate/bergamo/visita-a-palazzo-moroni-con-interpretariato-lis_306843/" target="_blank" rel="noopener nofollow">Visita  a Palazzo Moroni con interpretariato LIS</a></div>
-          <div class="dove"><a href="/2026/12/05-sabato/">sabato 5 dicembre 2026</a> · <a href="/locale/palazzo-moroni-bergamo/">Palazzo Moroni, Bergamo</a> <span class="zona">Centro</span> <span class="verso">fonte ↗</span></div>
+          <div class="dove"><a href="/2026/12/05-sabato/">sabato 5 dicembre 2026</a> · <a href="/locale/palazzo-moroni-bergamo/">Palazzo Moroni, Bergamo</a> <span class="zona" data-z="Centro">Centro</span> <span class="verso">fonte ↗</span></div>
         </div>
         <div class="prezzo pay">8€</div>
       </li><li data-cat="visita">
         <div class="ora">15:00</div>
         <div class="corpo">
           <div class="nome"><i>🏛️</i><a class="vai" href="https://www.ecodibergamo.it/eventi/eppen/dettaglio/visite_guidate/lallio/la-chiesa-di-san-bernardino-il-programma-per-la-festa-del-volontariato_308091/" target="_blank" rel="noopener nofollow">La chiesa di San Bernardino</a></div>
-          <div class="dove"><a href="/2026/12/05-sabato/">sabato 5 dicembre 2026</a> · Chiesa di San Bernardino, Lallio <span class="zona">Centro</span> <span class="verso">fonte ↗</span></div>
+          <div class="dove"><a href="/2026/12/05-sabato/">sabato 5 dicembre 2026</a> · Chiesa di San Bernardino, Lallio <span class="zona" data-z="Centro">Centro</span> <span class="verso">fonte ↗</span></div>
         </div>
         <div class="prezzo nd">n.d.</div>
       </li><li data-cat="visita">
         <div class="ora">15:00</div>
         <div class="corpo">
           <div class="nome"><i>🏛️</i><a class="vai" href="https://www.eventi.bergamo.it/evento/%f0%9f%93%b7-visita-guidata-grotte-del-sogno-san-pellegrino-terme-39/" target="_blank" rel="noopener nofollow">Visita guidata</a></div>
-          <div class="dove"><a href="/2026/12/05-sabato/">sabato 5 dicembre 2026</a> · Grotte Del Sogno, San Pellegrino Terme <span class="zona">Valli</span> <span class="verso">fonte ↗</span></div>
+          <div class="dove"><a href="/2026/12/05-sabato/">sabato 5 dicembre 2026</a> · Grotte Del Sogno, San Pellegrino Terme <span class="zona" data-z="Valli">Valli</span> <span class="verso">fonte ↗</span></div>
         </div>
         <div class="prezzo nd">n.d.</div>
       </li><li data-cat="visita">
         <div class="ora">14:45</div>
         <div class="corpo">
           <div class="nome"><i>🏛️</i><a class="vai" href="https://www.ecodibergamo.it/eventi/eppen/dettaglio/visite_guidate/cerete/visita-guidata-a-cerete-basso-viaggio-tra-mulini-antichi-arte-e-tradizioni-viv_308217/" target="_blank" rel="noopener nofollow">Visita guidata a Cerete Basso</a></div>
-          <div class="dove"><a href="/2026/12/05-sabato/">sabato 5 dicembre 2026</a> · Borgo di Cerete Basso, Cerete <span class="zona">Valli</span> <span class="verso">fonte ↗</span></div>
+          <div class="dove"><a href="/2026/12/05-sabato/">sabato 5 dicembre 2026</a> · Borgo di Cerete Basso, Cerete <span class="zona" data-z="Valli">Valli</span> <span class="verso">fonte ↗</span></div>
         </div>
         <div class="prezzo pay">16€</div>
       </li><li data-cat="visita">
         <div class="ora">09:45</div>
         <div class="corpo">
           <div class="nome"><i>🏛️</i><a class="vai" href="https://www.ecodibergamo.it/eventi/eppen/dettaglio/visite_guidate/grumello-del-monte/visita-guidata-al-castello-di-grumello_308216/" target="_blank" rel="noopener nofollow">Visita guidata al Castello di Grumello</a></div>
-          <div class="dove"><a href="/2026/12/05-sabato/">sabato 5 dicembre 2026</a> · Castello di Grumello, Grumello del Monte <span class="zona">Bassa</span> <span class="verso">fonte ↗</span></div>
+          <div class="dove"><a href="/2026/12/05-sabato/">sabato 5 dicembre 2026</a> · Castello di Grumello, Grumello del Monte <span class="zona" data-z="Bassa">Bassa</span> <span class="verso">fonte ↗</span></div>
         </div>
         <div class="prezzo pay">20€</div>
       </li><li data-cat="visita">
         <div class="ora">09:30</div>
         <div class="corpo">
           <div class="nome"><i>🏛️</i><a class="vai" href="https://www.ecodibergamo.it/eventi/eppen/dettaglio/visite_guidate/bariano/visita-guidata_307374/" target="_blank" rel="noopener nofollow">Convento dei Neveri e Complesso di San Bernardino</a></div>
-          <div class="dove"><a href="/2026/12/05-sabato/">sabato 5 dicembre 2026</a> · Convento dei Neveri, Bariano <span class="zona">Bassa</span> <span class="verso">fonte ↗</span></div>
+          <div class="dove"><a href="/2026/12/05-sabato/">sabato 5 dicembre 2026</a> · Convento dei Neveri, Bariano <span class="zona" data-z="Bassa">Bassa</span> <span class="verso">fonte ↗</span></div>
         </div>
         <div class="prezzo nd">n.d.</div>
       </li><li data-cat="visita">
         <div class="ora">21:00</div>
         <div class="corpo">
           <div class="nome"><i>🏛️</i><a class="vai" href="https://www.ecodibergamo.it/eventi/eppen/dettaglio/scienza/cusio/serata-osservativa-in-alta-montagna_307653/" target="_blank" rel="noopener nofollow">Serata Osservativa in Alta Montagna</a></div>
-          <div class="dove"><a href="/2026/12/04-venerdi/">venerdì 4 dicembre 2026</a> · Piani dell'Avaro, Cusio <span class="zona">Valli</span> <span class="verso">fonte ↗</span></div>
+          <div class="dove"><a href="/2026/12/04-venerdi/">venerdì 4 dicembre 2026</a> · Piani dell'Avaro, Cusio <span class="zona" data-z="Valli">Valli</span> <span class="verso">fonte ↗</span></div>
         </div>
         <div class="prezzo nd">n.d.</div>
       </li><li data-cat="visita">
         <div class="ora">16:00</div>
         <div class="corpo">
           <div class="nome"><i>🏛️</i><a class="vai" href="https://www.eventi.bergamo.it/evento/%f0%9f%93%b7-visita-guidata-museo-dello-smalto-ponte-san-pietro-87/" target="_blank" rel="noopener nofollow">Visita guidata</a></div>
-          <div class="dove"><a href="/2026/12/04-venerdi/">venerdì 4 dicembre 2026</a> · CKI italy ARTChivio Museo dello smalto, Ponte San Pietro <span class="zona">Isola</span> <span class="verso">fonte ↗</span></div>
+          <div class="dove"><a href="/2026/12/04-venerdi/">venerdì 4 dicembre 2026</a> · CKI italy ARTChivio Museo dello smalto, Ponte San Pietro <span class="zona" data-z="Isola">Isola</span> <span class="verso">fonte ↗</span></div>
         </div>
         <div class="prezzo nd">n.d.</div>
       </li><li data-cat="visita">
         <div class="ora">09:30</div>
         <div class="corpo">
           <div class="nome"><i>🏛️</i><a class="vai" href="https://www.eventi.bergamo.it/evento/%f0%9f%93%b7-visita-guidata-casino-san-pellegrino-terme-77/" target="_blank" rel="noopener nofollow">Visita Guidata</a></div>
-          <div class="dove"><a href="/2026/12/03-giovedi/">giovedì 3 dicembre 2026</a> · Casinò Municipale di San Pellegrino Terme, San Pellegrino Terme <span class="zona">Valli</span> <span class="verso">fonte ↗</span></div>
+          <div class="dove"><a href="/2026/12/03-giovedi/">giovedì 3 dicembre 2026</a> · Casinò Municipale di San Pellegrino Terme, San Pellegrino Terme <span class="zona" data-z="Valli">Valli</span> <span class="verso">fonte ↗</span></div>
         </div>
         <div class="prezzo pay">7€</div>
       </li><li data-cat="visita">
         <div class="ora">11:00</div>
         <div class="corpo">
           <div class="nome"><i>🏛️</i><a class="vai" href="https://www.ecodibergamo.it/eventi/eppen/dettaglio/visite_guidate/capriate-san-gervasio/scopri-il-villaggio-operaio-di-crespi-dadda_306341/" target="_blank" rel="noopener nofollow">Visita al Villaggio operaio di Crespi d'Adda</a></div>
-          <div class="dove"><a href="/2026/11/29-domenica/">domenica 29 novembre 2026</a> · Crespi d'Adda, Capriate San Gervasio <span class="zona">Isola</span> <span class="verso">fonte ↗</span></div>
+          <div class="dove"><a href="/2026/11/29-domenica/">domenica 29 novembre 2026</a> · Crespi d'Adda, Capriate San Gervasio <span class="zona" data-z="Isola">Isola</span> <span class="verso">fonte ↗</span></div>
           <div class="kw"><span>unesco</span></div>
         </div>
         <div class="prezzo pay">8€</div>
@@ -582,7 +594,7 @@
         <div class="ora">15:00</div>
         <div class="corpo">
           <div class="nome"><i>🏛️</i><a class="vai" href="https://www.eventi.bergamo.it/evento/%f0%9f%93%b7-visita-guidata-museo-del-tessile-leffe-66/" target="_blank" rel="noopener nofollow">Visita guidata Museo del Tessile</a></div>
-          <div class="dove"><a href="/2026/11/16-lunedi/">lunedì 16 novembre 2026</a> · Museo del Tessile, Leffe <span class="zona">Valli</span> <span class="verso">fonte ↗</span></div>
+          <div class="dove"><a href="/2026/11/16-lunedi/">lunedì 16 novembre 2026</a> · Museo del Tessile, Leffe <span class="zona" data-z="Valli">Valli</span> <span class="verso">fonte ↗</span></div>
           <div class="kw"><span>ogni lunedì</span></div>
         </div>
         <div class="prezzo nd">n.d.</div>
@@ -590,7 +602,7 @@
         <div class="ora">14:45</div>
         <div class="corpo">
           <div class="nome"><i>🏛️</i><a class="vai" href="https://www.ecodibergamo.it/eventi/eppen/dettaglio/visite_guidate/bergamo/federico-zeri-un-diario-personale_307404/" target="_blank" rel="noopener nofollow">Federico Zeri, un diario personale</a></div>
-          <div class="dove"><a href="/2026/11/15-domenica/">domenica 15 novembre 2026</a> · <a href="/locale/accademia-carrara-bergamo/">Accademia Carrara, Bergamo</a> <span class="zona">Centro</span> <span class="verso">fonte ↗</span></div>
+          <div class="dove"><a href="/2026/11/15-domenica/">domenica 15 novembre 2026</a> · <a href="/locale/accademia-carrara-bergamo/">Accademia Carrara, Bergamo</a> <span class="zona" data-z="Centro">Centro</span> <span class="verso">fonte ↗</span></div>
           <div class="kw"><span>arte</span></div>
         </div>
         <div class="prezzo pay">21€</div>
@@ -598,7 +610,7 @@
         <div class="ora">14:30</div>
         <div class="corpo">
           <div class="nome"><i>🏛️</i><a class="vai" href="https://www.ecodibergamo.it/eventi/eppen/dettaglio/visite_guidate/bergamo/visita-guidata-al-monastero-di-astino-a-bergamo_307241/" target="_blank" rel="noopener nofollow">Visita al Monastero di Astino</a></div>
-          <div class="dove"><a href="/2026/11/15-domenica/">domenica 15 novembre 2026</a> · Monastero di Astino, Bergamo <span class="zona">Centro</span> <span class="verso">fonte ↗</span></div>
+          <div class="dove"><a href="/2026/11/15-domenica/">domenica 15 novembre 2026</a> · Monastero di Astino, Bergamo <span class="zona" data-z="Centro">Centro</span> <span class="verso">fonte ↗</span></div>
           <div class="kw"><span>storia</span></div>
         </div>
         <div class="prezzo pay">17€</div>
@@ -606,7 +618,7 @@
         <div class="ora">10:00</div>
         <div class="corpo">
           <div class="nome"><i>🏛️</i><a class="vai" href="https://www.ecodibergamo.it/eventi/eppen/dettaglio/visite_guidate/capriate-san-gervasio/tour-guidato-la-crespi-dadda-di-emilia-a-crespi-dadda_306580/" target="_blank" rel="noopener nofollow">La Crespi d'Adda di Emilia</a></div>
-          <div class="dove"><a href="/2026/11/15-domenica/">domenica 15 novembre 2026</a> · Villaggio operaio, Capriate San Gervasio <span class="zona">Isola</span> <span class="verso">fonte ↗</span></div>
+          <div class="dove"><a href="/2026/11/15-domenica/">domenica 15 novembre 2026</a> · Villaggio operaio, Capriate San Gervasio <span class="zona" data-z="Isola">Isola</span> <span class="verso">fonte ↗</span></div>
           <div class="kw"><span>unesco</span><span>storia</span></div>
         </div>
         <div class="prezzo pay">12€</div>
@@ -614,7 +626,7 @@
         <div class="ora">21:00</div>
         <div class="corpo">
           <div class="nome"><i>🏛️</i><a class="vai" href="https://www.ecodibergamo.it/eventi/eppen/dettaglio/incontri/urgnano/la-rocca-del-mistero_306782/" target="_blank" rel="noopener nofollow">La Rocca del Mistero</a></div>
-          <div class="dove"><a href="/2026/11/14-sabato/">sabato 14 novembre 2026</a> · Rocca Albani, Urgnano <span class="zona">Bassa</span> <span class="verso">fonte ↗</span></div>
+          <div class="dove"><a href="/2026/11/14-sabato/">sabato 14 novembre 2026</a> · Rocca Albani, Urgnano <span class="zona" data-z="Bassa">Bassa</span> <span class="verso">fonte ↗</span></div>
           <div class="kw"><span>thriller</span><span>il nome della rosa</span></div>
         </div>
         <div class="prezzo pay">12€</div>
@@ -622,7 +634,7 @@
         <div class="ora">21:00</div>
         <div class="corpo">
           <div class="nome"><i>🏛️</i><a class="vai" href="https://www.ecodibergamo.it/eventi/eppen/dettaglio/incontri/urgnano/la-rocca-del-mistero_306782/" target="_blank" rel="noopener nofollow">La Rocca del Mistero</a></div>
-          <div class="dove"><a href="/2026/11/13-venerdi/">venerdì 13 novembre 2026</a> · Rocca Albani, Urgnano <span class="zona">Bassa</span> <span class="verso">fonte ↗</span></div>
+          <div class="dove"><a href="/2026/11/13-venerdi/">venerdì 13 novembre 2026</a> · Rocca Albani, Urgnano <span class="zona" data-z="Bassa">Bassa</span> <span class="verso">fonte ↗</span></div>
           <div class="kw"><span>thriller</span><span>il nome della rosa</span></div>
         </div>
         <div class="prezzo pay">12€</div>
@@ -630,7 +642,7 @@
         <div class="ora">09:30</div>
         <div class="corpo">
           <div class="nome"><i>🏛️</i><a class="vai" href="https://www.eventi.bergamo.it/evento/%f0%9f%93%b7-visita-guidata-casino-san-pellegrino-terme-70/" target="_blank" rel="noopener nofollow">Visita guidata al Casinò</a></div>
-          <div class="dove"><a href="/2026/11/10-martedi/">martedì 10 novembre 2026</a> · Casinò Municipale, San Pellegrino Terme <span class="zona">Valli</span> <span class="verso">fonte ↗</span></div>
+          <div class="dove"><a href="/2026/11/10-martedi/">martedì 10 novembre 2026</a> · Casinò Municipale, San Pellegrino Terme <span class="zona" data-z="Valli">Valli</span> <span class="verso">fonte ↗</span></div>
           <div class="kw"><span>edificio liberty</span><span>martedì e giovedì</span></div>
         </div>
         <div class="prezzo nd">n.d.</div>
@@ -638,7 +650,7 @@
         <div class="ora">16:00</div>
         <div class="corpo">
           <div class="nome"><i>🏛️</i><a class="vai" href="https://www.ecodibergamo.it/eventi/eppen/dettaglio/visite_guidate/bergamo/inside-out-le-mura-di-bergamo_298145/" target="_blank" rel="noopener nofollow">Inside out: le Mura di Bergamo</a></div>
-          <div class="dove"><a href="/2026/11/08-domenica/">domenica 8 novembre 2026</a> · Mura di Città Alta, Bergamo <span class="zona">Centro</span> <span class="verso">fonte ↗</span></div>
+          <div class="dove"><a href="/2026/11/08-domenica/">domenica 8 novembre 2026</a> · Mura di Città Alta, Bergamo <span class="zona" data-z="Centro">Centro</span> <span class="verso">fonte ↗</span></div>
           <div class="kw"><span>mura venete</span></div>
         </div>
         <div class="prezzo pay">10€</div>
@@ -646,14 +658,14 @@
         <div class="ora">14:30</div>
         <div class="corpo">
           <div class="nome"><i>🏛️</i><a class="vai" href="https://www.ecodibergamo.it/eventi/eppen/dettaglio/visite_guidate/bergamo/il-cimitero-monumentale-di-bergamo_304684/" target="_blank" rel="noopener nofollow">Visita al Cimitero Monumentale</a></div>
-          <div class="dove"><a href="/2026/11/08-domenica/">domenica 8 novembre 2026</a> · Cimitero Monumentale, Bergamo <span class="zona">Centro</span> <span class="verso">fonte ↗</span></div>
+          <div class="dove"><a href="/2026/11/08-domenica/">domenica 8 novembre 2026</a> · Cimitero Monumentale, Bergamo <span class="zona" data-z="Centro">Centro</span> <span class="verso">fonte ↗</span></div>
         </div>
         <div class="prezzo pay">15€</div>
       </li><li data-cat="visita">
         <div class="ora">15:30</div>
         <div class="corpo">
           <div class="nome"><i>🏛️</i><a class="vai" href="https://www.ecodibergamo.it/eventi/eppen/dettaglio/visite_guidate/capriate-san-gervasio/crespi-dadda-visita-guidata-al-villaggio-patrimonio-dellunesco_307236/" target="_blank" rel="noopener nofollow">Crespi d'Adda: visita al villaggio</a></div>
-          <div class="dove"><a href="/2026/11/07-sabato/">sabato 7 novembre 2026</a> · Villaggio operaio di Crespi, Capriate San Gervasio <span class="zona">Isola</span> <span class="verso">fonte ↗</span></div>
+          <div class="dove"><a href="/2026/11/07-sabato/">sabato 7 novembre 2026</a> · Villaggio operaio di Crespi, Capriate San Gervasio <span class="zona" data-z="Isola">Isola</span> <span class="verso">fonte ↗</span></div>
           <div class="kw"><span>unesco</span></div>
         </div>
         <div class="prezzo pay">14€</div>
@@ -661,7 +673,7 @@
         <div class="ora">09:30</div>
         <div class="corpo">
           <div class="nome"><i>🏛️</i><a class="vai" href="https://www.eventi.bergamo.it/evento/%f0%9f%93%b7-visita-guidata-casino-san-pellegrino-terme-69/" target="_blank" rel="noopener nofollow">Visita guidata al Casinò</a></div>
-          <div class="dove"><a href="/2026/11/05-giovedi/">giovedì 5 novembre 2026</a> · Casinò Municipale, San Pellegrino Terme <span class="zona">Valli</span> <span class="verso">fonte ↗</span></div>
+          <div class="dove"><a href="/2026/11/05-giovedi/">giovedì 5 novembre 2026</a> · Casinò Municipale, San Pellegrino Terme <span class="zona" data-z="Valli">Valli</span> <span class="verso">fonte ↗</span></div>
           <div class="kw"><span>liberty</span></div>
         </div>
         <div class="prezzo pay">7€</div>
@@ -669,7 +681,7 @@
         <div class="ora">14:00</div>
         <div class="corpo">
           <div class="nome"><i>🏛️</i><a class="vai" href="https://www.ecodibergamo.it/eventi/eppen/dettaglio/visite_guidate/bergamo/quattro-novembre-alla-rocca_306583/" target="_blank" rel="noopener nofollow">Quattro novembre alla Rocca</a></div>
-          <div class="dove"><a href="/2026/11/04-mercoledi/">mercoledì 4 novembre 2026</a> · Rocca di Città Alta, Bergamo <span class="zona">Centro</span> <span class="verso">fonte ↗</span></div>
+          <div class="dove"><a href="/2026/11/04-mercoledi/">mercoledì 4 novembre 2026</a> · Rocca di Città Alta, Bergamo <span class="zona" data-z="Centro">Centro</span> <span class="verso">fonte ↗</span></div>
           <div class="kw"><span>parco delle rimembranze</span><span>su prenotazione</span></div>
         </div>
         <div class="prezzo">gratis</div>
@@ -677,14 +689,14 @@
         <div class="ora">18:00</div>
         <div class="corpo">
           <div class="nome"><i>🏛️</i><a class="vai" href="https://www.ecodibergamo.it/eventi/eppen/dettaglio/visite_guidate/bergamo/le-3-chiese-sconsacrate-di-bergamo-bassa-versante-occidentale_305772/" target="_blank" rel="noopener nofollow">Tre chiese sconsacrate</a></div>
-          <div class="dove"><a href="/2026/11/01-domenica/">domenica 1 novembre 2026</a> · Via Sant'Alessandro, Bergamo <span class="zona">Centro</span> <span class="verso">fonte ↗</span></div>
+          <div class="dove"><a href="/2026/11/01-domenica/">domenica 1 novembre 2026</a> · Via Sant'Alessandro, Bergamo <span class="zona" data-z="Centro">Centro</span> <span class="verso">fonte ↗</span></div>
         </div>
         <div class="prezzo pay">20€</div>
       </li><li data-cat="visita">
         <div class="ora">21:00</div>
         <div class="corpo">
           <div class="nome"><i>🏛️</i><a class="vai" href="https://www.ecodibergamo.it/eventi/eppen/dettaglio/visite_guidate/capriate-san-gervasio/crespi-noir-tour-notturno-a-crespi-dadda-speciale-halloween-2026_306569/" target="_blank" rel="noopener nofollow">Crespi Noir, tour notturno</a></div>
-          <div class="dove"><a href="/2026/10/31-sabato/">sabato 31 ottobre 2026</a> · Crespi d'Adda, Capriate San Gervasio <span class="zona">Isola</span> <span class="verso">fonte ↗</span></div>
+          <div class="dove"><a href="/2026/10/31-sabato/">sabato 31 ottobre 2026</a> · Crespi d'Adda, Capriate San Gervasio <span class="zona" data-z="Isola">Isola</span> <span class="verso">fonte ↗</span></div>
           <div class="kw"><span>delitto irrisolto</span></div>
         </div>
         <div class="prezzo pay">13€</div>
@@ -692,7 +704,7 @@
         <div class="ora">19:00</div>
         <div class="corpo">
           <div class="nome"><i>🏛️</i><a class="vai" href="https://www.weroad.it/wemeet/eventi/bergamo/halloween-a-bergamo-tour-speciale-di-racconti-segreti-1b8c2706-8392-4575-8fc5-86fe1533fbe3" target="_blank" rel="noopener nofollow">Tour dei racconti segreti di Halloween</a></div>
-          <div class="dove"><a href="/2026/10/31-sabato/">sabato 31 ottobre 2026</a> · ritrovo ex chiesa di Sant'Agostino, Bergamo <span class="zona">Centro</span> <span class="verso">fonte ↗</span></div>
+          <div class="dove"><a href="/2026/10/31-sabato/">sabato 31 ottobre 2026</a> · ritrovo ex chiesa di Sant'Agostino, Bergamo <span class="zona" data-z="Centro">Centro</span> <span class="verso">fonte ↗</span></div>
           <div class="kw"><span>a piedi</span></div>
         </div>
         <div class="prezzo pay">16€</div>
@@ -700,7 +712,7 @@
         <div class="ora">21:00</div>
         <div class="corpo">
           <div class="nome"><i>🏛️</i><a class="vai" href="https://www.ecodibergamo.it/eventi/eppen/dettaglio/visite_guidate/bergamo/storie-di-omicidi-tour-notturno-a-bergamo-alta-halloween-2026_306566/" target="_blank" rel="noopener nofollow">Storie di omicidi sulle Mura</a></div>
-          <div class="dove"><a href="/2026/10/30-venerdi/">venerdì 30 ottobre 2026</a> · ritrovo Porta San Lorenzo, Bergamo <span class="zona">Centro</span> <span class="verso">fonte ↗</span></div>
+          <div class="dove"><a href="/2026/10/30-venerdi/">venerdì 30 ottobre 2026</a> · ritrovo Porta San Lorenzo, Bergamo <span class="zona" data-z="Centro">Centro</span> <span class="verso">fonte ↗</span></div>
           <div class="kw"><span>tour notturno</span></div>
         </div>
         <div class="prezzo pay">12€</div>
@@ -708,7 +720,7 @@
         <div class="ora">20:30</div>
         <div class="corpo">
           <div class="nome"><i>🏛️</i><a class="vai" href="https://www.ecodibergamo.it/eventi/eppen/dettaglio/manifestazioni/bergamo/halloween-a-bergamo-un-tour-nella-cronaca-nera-del-passato-tra-torture-e-condan_306743/" target="_blank" rel="noopener nofollow">Tour nella cronaca nera</a></div>
-          <div class="dove"><a href="/2026/10/30-venerdi/">venerdì 30 ottobre 2026</a> · Fontana Contarini, piazza Vecchia, Bergamo <span class="zona">Centro</span> <span class="verso">fonte ↗</span></div>
+          <div class="dove"><a href="/2026/10/30-venerdi/">venerdì 30 ottobre 2026</a> · Fontana Contarini, piazza Vecchia, Bergamo <span class="zona" data-z="Centro">Centro</span> <span class="verso">fonte ↗</span></div>
           <div class="kw"><span>città alta</span></div>
         </div>
         <div class="prezzo pay">12€</div>
@@ -716,7 +728,7 @@
         <div class="ora">10:00</div>
         <div class="corpo">
           <div class="nome"><i>🏛️</i><a class="vai" href="https://www.ecodibergamo.it/eventi/eppen/dettaglio/visite_guidate/dalmine/tour-guidato-nei-bunker-dalmine_306573/" target="_blank" rel="noopener nofollow">Tour guidato nei Bunker</a></div>
-          <div class="dove"><a href="/2026/10/28-mercoledi/">mercoledì 28 ottobre 2026</a> · Bunker Dalmine, Dalmine <span class="zona">Bassa</span> <span class="verso">fonte ↗</span></div>
+          <div class="dove"><a href="/2026/10/28-mercoledi/">mercoledì 28 ottobre 2026</a> · Bunker Dalmine, Dalmine <span class="zona" data-z="Bassa">Bassa</span> <span class="verso">fonte ↗</span></div>
           <div class="kw"><span>su prenotazione</span></div>
         </div>
         <div class="prezzo pay">8€</div>
@@ -724,7 +736,7 @@
         <div class="ora">09:00</div>
         <div class="corpo">
           <div class="nome"><i>🏛️</i><a class="vai" href="https://www.ecodibergamo.it/eventi/eppen/dettaglio/visite_guidate/brusaporto/visita-guidata-a-ravasio-caffe-e-al-nuovo-museo-del-caffe_306036/" target="_blank" rel="noopener nofollow">Visita a Ravasio Caffè e al Museo del Caffè</a></div>
-          <div class="dove"><a href="/2026/10/26-lunedi/">lunedì 26 ottobre 2026</a> · Caffè Ravasio, Brusaporto <span class="zona">Centro</span> <span class="verso">fonte ↗</span></div>
+          <div class="dove"><a href="/2026/10/26-lunedi/">lunedì 26 ottobre 2026</a> · Caffè Ravasio, Brusaporto <span class="zona" data-z="Centro">Centro</span> <span class="verso">fonte ↗</span></div>
           <div class="kw"><span>caffè</span><span>su prenotazione</span></div>
         </div>
         <div class="prezzo">gratis</div>
@@ -732,7 +744,7 @@
         <div class="ora">17:00</div>
         <div class="corpo">
           <div class="nome"><i>🏛️</i><a class="vai" href="https://www.ecodibergamo.it/eventi/eppen/dettaglio/visite_guidate/gandino/artsharing-arte-territorio-e-sapori_306063/" target="_blank" rel="noopener nofollow">ARTsharing: Abbazia di Pontida</a></div>
-          <div class="dove"><a href="/2026/10/22-giovedi/">giovedì 22 ottobre 2026</a> · Parcheggio della scuola materna, Gandino <span class="zona">Valli</span> <span class="verso">fonte ↗</span></div>
+          <div class="dove"><a href="/2026/10/22-giovedi/">giovedì 22 ottobre 2026</a> · Parcheggio della scuola materna, Gandino <span class="zona" data-z="Valli">Valli</span> <span class="verso">fonte ↗</span></div>
           <div class="kw"><span>visita guidata</span><span>cena</span></div>
         </div>
         <div class="prezzo nd">n.d.</div>
@@ -740,21 +752,21 @@
         <div class="ora">16:00</div>
         <div class="corpo">
           <div class="nome"><i>🏛️</i><a class="vai" href="https://www.ecodibergamo.it/eventi/eppen/dettaglio/visite_guidate/costa-di-mezzate/castello-camozzi-vertova_299414/" target="_blank" rel="noopener nofollow">Castello Camozzi Vertova</a></div>
-          <div class="dove"><a href="/2026/10/18-domenica/">domenica 18 ottobre 2026</a> · Castello Camozzi Vertova, Costa di Mezzate <span class="zona">Centro</span> <span class="verso">fonte ↗</span></div>
+          <div class="dove"><a href="/2026/10/18-domenica/">domenica 18 ottobre 2026</a> · Castello Camozzi Vertova, Costa di Mezzate <span class="zona" data-z="Centro">Centro</span> <span class="verso">fonte ↗</span></div>
         </div>
         <div class="prezzo nd">n.d.</div>
       </li><li data-cat="visita">
         <div class="ora">15:00</div>
         <div class="corpo">
           <div class="nome"><i>🏛️</i><a class="vai" href="https://www.ecodibergamo.it/eventi/eppen/dettaglio/visite_guidate/bergamo/il-cimitero-monumentale-di-bergamo_304682/" target="_blank" rel="noopener nofollow">Cimitero Monumentale</a></div>
-          <div class="dove"><a href="/2026/10/18-domenica/">domenica 18 ottobre 2026</a> · Cimitero Monumentale, Bergamo <span class="zona">Centro</span> <span class="verso">fonte ↗</span></div>
+          <div class="dove"><a href="/2026/10/18-domenica/">domenica 18 ottobre 2026</a> · Cimitero Monumentale, Bergamo <span class="zona" data-z="Centro">Centro</span> <span class="verso">fonte ↗</span></div>
         </div>
         <div class="prezzo nd">n.d.</div>
       </li><li data-cat="visita">
         <div class="ora">15:00</div>
         <div class="corpo">
           <div class="nome"><i>🏛️</i><a class="vai" href="https://www.ecodibergamo.it/eventi/eppen/dettaglio/visite_guidate/pumenengo/apertura-straordinaria-con-visita-guidata-del-castello-di-pumenengo-un-tuffo-ne_304681/" target="_blank" rel="noopener nofollow">Castello di Pumenengo</a></div>
-          <div class="dove"><a href="/2026/10/18-domenica/">domenica 18 ottobre 2026</a> · Castello di Pumenengo, Pumenengo <span class="zona">Bassa</span> <span class="verso">fonte ↗</span></div>
+          <div class="dove"><a href="/2026/10/18-domenica/">domenica 18 ottobre 2026</a> · Castello di Pumenengo, Pumenengo <span class="zona" data-z="Bassa">Bassa</span> <span class="verso">fonte ↗</span></div>
           <div class="kw"><span>apertura straordinaria</span></div>
         </div>
         <div class="prezzo nd">n.d.</div>
@@ -762,28 +774,28 @@
         <div class="ora">14:30</div>
         <div class="corpo">
           <div class="nome"><i>🏛️</i><a class="vai" href="https://www.ecodibergamo.it/eventi/eppen/dettaglio/visite_guidate/bergamo/palazzo-agliardi_299412/" target="_blank" rel="noopener nofollow">Palazzo Agliardi</a></div>
-          <div class="dove"><a href="/2026/10/18-domenica/">domenica 18 ottobre 2026</a> · Palazzo Agliardi, Bergamo <span class="zona">Centro</span> <span class="verso">fonte ↗</span></div>
+          <div class="dove"><a href="/2026/10/18-domenica/">domenica 18 ottobre 2026</a> · Palazzo Agliardi, Bergamo <span class="zona" data-z="Centro">Centro</span> <span class="verso">fonte ↗</span></div>
         </div>
         <div class="prezzo nd">n.d.</div>
       </li><li data-cat="visita">
         <div class="ora">14:30</div>
         <div class="corpo">
           <div class="nome"><i>🏛️</i><a class="vai" href="https://www.ecodibergamo.it/eventi/eppen/dettaglio/visite_guidate/bergamo/villa-dei-tasso_299413/" target="_blank" rel="noopener nofollow">Villa dei Tasso</a></div>
-          <div class="dove"><a href="/2026/10/18-domenica/">domenica 18 ottobre 2026</a> · Villa dei Tasso, Celadina, Bergamo <span class="zona">Centro</span> <span class="verso">fonte ↗</span></div>
+          <div class="dove"><a href="/2026/10/18-domenica/">domenica 18 ottobre 2026</a> · Villa dei Tasso, Celadina, Bergamo <span class="zona" data-z="Centro">Centro</span> <span class="verso">fonte ↗</span></div>
         </div>
         <div class="prezzo nd">n.d.</div>
       </li><li data-cat="visita">
         <div class="ora">10:30</div>
         <div class="corpo">
           <div class="nome"><i>🏛️</i><a class="vai" href="https://www.ecodibergamo.it/eventi/eppen/dettaglio/visite_guidate/bergamo/palazzo-terzi_299411/" target="_blank" rel="noopener nofollow">Palazzo Terzi</a></div>
-          <div class="dove"><a href="/2026/10/18-domenica/">domenica 18 ottobre 2026</a> · Palazzo Terzi, Bergamo <span class="zona">Centro</span> <span class="verso">fonte ↗</span></div>
+          <div class="dove"><a href="/2026/10/18-domenica/">domenica 18 ottobre 2026</a> · Palazzo Terzi, Bergamo <span class="zona" data-z="Centro">Centro</span> <span class="verso">fonte ↗</span></div>
         </div>
         <div class="prezzo nd">n.d.</div>
       </li><li data-cat="visita">
         <div class="ora">10:00</div>
         <div class="corpo">
           <div class="nome"><i>🏛️</i><a class="vai" href="https://www.ecodibergamo.it/eventi/eppen/dettaglio/visite_guidate/dalmine/tour-nella-citta-operaia-e-nei-bunker-di-dalmine_306540/" target="_blank" rel="noopener nofollow">Bunker e città operaia di Dalmine</a></div>
-          <div class="dove"><a href="/2026/10/18-domenica/">domenica 18 ottobre 2026</a> · Bunker Dalmine, Dalmine <span class="zona">Bassa</span> <span class="verso">fonte ↗</span></div>
+          <div class="dove"><a href="/2026/10/18-domenica/">domenica 18 ottobre 2026</a> · Bunker Dalmine, Dalmine <span class="zona" data-z="Bassa">Bassa</span> <span class="verso">fonte ↗</span></div>
           <div class="kw"><span>rifugi antiaerei</span></div>
         </div>
         <div class="prezzo nd">n.d.</div>
@@ -791,7 +803,7 @@
         <div class="ora">09:00</div>
         <div class="corpo">
           <div class="nome"><i>🏛️</i><a class="vai" href="https://www.ecodibergamo.it/eventi/eppen/dettaglio/manifestazioni/filago/open-day-al-castello-di-marne_306150/" target="_blank" rel="noopener nofollow">Open day al Castello di Marne</a></div>
-          <div class="dove"><a href="/2026/10/18-domenica/">domenica 18 ottobre 2026</a> · Castello di Marne, Filago <span class="zona">Isola</span> <span class="verso">fonte ↗</span></div>
+          <div class="dove"><a href="/2026/10/18-domenica/">domenica 18 ottobre 2026</a> · Castello di Marne, Filago <span class="zona" data-z="Isola">Isola</span> <span class="verso">fonte ↗</span></div>
           <div class="kw"><span>musica dal vivo</span><span>assaggi</span></div>
         </div>
         <div class="prezzo nd">n.d.</div>
@@ -799,14 +811,14 @@
         <div class="ora">18:00</div>
         <div class="corpo">
           <div class="nome"><i>🏛️</i><a class="vai" href="https://www.ecodibergamo.it/eventi/eppen/dettaglio/visite_guidate/bergamo/le-3-chiese-sconsacrate-di-bergamo-bassa-versante-orientale_305773/" target="_blank" rel="noopener nofollow">Le 3 chiese sconsacrate di Bergamo bassa</a></div>
-          <div class="dove"><a href="/2026/10/17-sabato/">sabato 17 ottobre 2026</a> · Via Camozzi / Borgo Palazzo, Bergamo <span class="zona">Centro</span> <span class="verso">fonte ↗</span></div>
+          <div class="dove"><a href="/2026/10/17-sabato/">sabato 17 ottobre 2026</a> · Via Camozzi / Borgo Palazzo, Bergamo <span class="zona" data-z="Centro">Centro</span> <span class="verso">fonte ↗</span></div>
         </div>
         <div class="prezzo nd">n.d.</div>
       </li><li data-cat="visita">
         <div class="ora">16:00</div>
         <div class="corpo">
           <div class="nome"><i>🏛️</i><a class="vai" href="https://www.ecodibergamo.it/eventi/eppen/dettaglio/visite_guidate/capriate-san-gervasio/crespi-dadda-sotto-le-stelle_304647/" target="_blank" rel="noopener nofollow">Crespi d'Adda sotto le stelle</a></div>
-          <div class="dove"><a href="/2026/10/17-sabato/">sabato 17 ottobre 2026</a> · Villaggio operaio, Capriate San Gervasio <span class="zona">Isola</span> <span class="verso">fonte ↗</span></div>
+          <div class="dove"><a href="/2026/10/17-sabato/">sabato 17 ottobre 2026</a> · Villaggio operaio, Capriate San Gervasio <span class="zona" data-z="Isola">Isola</span> <span class="verso">fonte ↗</span></div>
           <div class="kw"><span>unesco</span></div>
         </div>
         <div class="prezzo nd">n.d.</div>
@@ -814,7 +826,7 @@
         <div class="ora">15:00</div>
         <div class="corpo">
           <div class="nome"><i>🏛️</i><a class="vai" href="https://www.ecodibergamo.it/eventi/eppen/dettaglio/food/scanzorosciate/sorsi-morsi-degustazione-in-cantina_306369/" target="_blank" rel="noopener nofollow">Sorsi &amp; Morsi in cantina</a></div>
-          <div class="dove"><a href="/2026/10/17-sabato/">sabato 17 ottobre 2026</a> · Az. Agricola Martinì, Scanzorosciate <span class="zona">Centro</span> <span class="verso">fonte ↗</span></div>
+          <div class="dove"><a href="/2026/10/17-sabato/">sabato 17 ottobre 2026</a> · Az. Agricola Martinì, Scanzorosciate <span class="zona" data-z="Centro">Centro</span> <span class="verso">fonte ↗</span></div>
           <div class="kw"><span>degustazione</span><span>vino</span></div>
         </div>
         <div class="prezzo nd">n.d.</div>
@@ -822,7 +834,7 @@
         <div class="ora">20:30</div>
         <div class="corpo">
           <div class="nome"><i>🏛️</i><a class="vai" href="https://www.ecodibergamo.it/eventi/eppen/dettaglio/visite_guidate/bergamo/bergamo-noir-un-tour-nella-cronaca-nera-del-passato-tra-torture-e-condanne_305878/" target="_blank" rel="noopener nofollow">Bergamo Noir</a></div>
-          <div class="dove"><a href="/2026/10/16-venerdi/">venerdì 16 ottobre 2026</a> · Piazza Vecchia, Bergamo <span class="zona">Centro</span> <span class="verso">fonte ↗</span></div>
+          <div class="dove"><a href="/2026/10/16-venerdi/">venerdì 16 ottobre 2026</a> · Piazza Vecchia, Bergamo <span class="zona" data-z="Centro">Centro</span> <span class="verso">fonte ↗</span></div>
           <div class="kw"><span>cronaca nera</span><span>serale</span></div>
         </div>
         <div class="prezzo nd">n.d.</div>
@@ -830,7 +842,7 @@
         <div class="ora">15:00</div>
         <div class="corpo">
           <div class="nome"><i>🏛️</i><a class="vai" href="https://www.ecodibergamo.it/eventi/eppen/dettaglio/visite_guidate/bergamo/valori-tattili-laccademia-carrara-raccontata-da-persone-cieche_306174/" target="_blank" rel="noopener nofollow">Valori Tattili all'Accademia Carrara</a></div>
-          <div class="dove"><a href="/2026/10/16-venerdi/">venerdì 16 ottobre 2026</a> · <a href="/locale/accademia-carrara-bergamo/">Accademia Carrara, Bergamo</a> <span class="zona">Centro</span> <span class="verso">fonte ↗</span></div>
+          <div class="dove"><a href="/2026/10/16-venerdi/">venerdì 16 ottobre 2026</a> · <a href="/locale/accademia-carrara-bergamo/">Accademia Carrara, Bergamo</a> <span class="zona" data-z="Centro">Centro</span> <span class="verso">fonte ↗</span></div>
           <div class="kw"><span>accessibile</span></div>
         </div>
         <div class="prezzo nd">n.d.</div>
@@ -838,102 +850,103 @@
         <div class="ora">16:00</div>
         <div class="corpo">
           <div class="nome"><i>🏛️</i><a class="vai" href="https://www.ecodibergamo.it/eventi/eppen/data/2026/10/11" target="_blank" rel="noopener nofollow">Castello Camozzi Vertova</a></div>
-          <div class="dove"><a href="/2026/10/11-domenica/">domenica 11 ottobre 2026</a> · Castello Camozzi Vertova, Costa di Mezzate <span class="zona">Centro</span> <span class="verso">fonte ↗</span></div>
+          <div class="dove"><a href="/2026/10/11-domenica/">domenica 11 ottobre 2026</a> · Castello Camozzi Vertova, Costa di Mezzate <span class="zona" data-z="Centro">Centro</span> <span class="verso">fonte ↗</span></div>
         </div>
         <div class="prezzo nd">n.d.</div>
       </li><li data-cat="visita">
         <div class="ora">15:00</div>
         <div class="corpo">
           <div class="nome"><i>🏛️</i><a class="vai" href="https://www.ecodibergamo.it/eventi/eppen/data/2026/10/11" target="_blank" rel="noopener nofollow">Conoscere le miniere di Gorno</a></div>
-          <div class="dove"><a href="/2026/10/11-domenica/">domenica 11 ottobre 2026</a> · Museo minerario, Gorno <span class="zona">Valli</span> <span class="verso">fonte ↗</span></div>
+          <div class="dove"><a href="/2026/10/11-domenica/">domenica 11 ottobre 2026</a> · Museo minerario, Gorno <span class="zona" data-z="Valli">Valli</span> <span class="verso">fonte ↗</span></div>
         </div>
         <div class="prezzo nd">n.d.</div>
       </li><li data-cat="visita">
         <div class="ora">14:45</div>
         <div class="corpo">
           <div class="nome"><i>🏛️</i><a class="vai" href="https://www.ecodibergamo.it/eventi/eppen/data/2026/10/11" target="_blank" rel="noopener nofollow">Alla scoperta di Oneta</a></div>
-          <div class="dove"><a href="/2026/10/11-domenica/">domenica 11 ottobre 2026</a> · Vie del paese, Oneta <span class="zona">Valli</span> <span class="verso">fonte ↗</span></div>
+          <div class="dove"><a href="/2026/10/11-domenica/">domenica 11 ottobre 2026</a> · Vie del paese, Oneta <span class="zona" data-z="Valli">Valli</span> <span class="verso">fonte ↗</span></div>
         </div>
         <div class="prezzo nd">n.d.</div>
       </li><li data-cat="visita">
         <div class="ora">14:30</div>
         <div class="corpo">
           <div class="nome"><i>🏛️</i><a class="vai" href="https://www.ecodibergamo.it/eventi/eppen/data/2026/10/11" target="_blank" rel="noopener nofollow">Luogo Pio Colleoni e Cappella Colleoni</a></div>
-          <div class="dove"><a href="/2026/10/11-domenica/">domenica 11 ottobre 2026</a> · Luogo Pio della Pieta, Bergamo <span class="zona">Centro</span> <span class="verso">fonte ↗</span></div>
+          <div class="dove"><a href="/2026/10/11-domenica/">domenica 11 ottobre 2026</a> · Luogo Pio della Pieta, Bergamo <span class="zona" data-z="Centro">Centro</span> <span class="verso">fonte ↗</span></div>
         </div>
         <div class="prezzo nd">n.d.</div>
       </li><li data-cat="visita">
         <div class="ora">14:30</div>
         <div class="corpo">
           <div class="nome"><i>🏛️</i><a class="vai" href="https://www.ecodibergamo.it/eventi/eppen/data/2026/10/11" target="_blank" rel="noopener nofollow">Visite al Santuario della SS. Trinita</a></div>
-          <div class="dove"><a href="/2026/10/11-domenica/">domenica 11 ottobre 2026</a> · Santuario della SS. Trinita, Casnigo <span class="zona">Valli</span> <span class="verso">fonte ↗</span></div>
+          <div class="dove"><a href="/2026/10/11-domenica/">domenica 11 ottobre 2026</a> · Santuario della SS. Trinita, Casnigo <span class="zona" data-z="Valli">Valli</span> <span class="verso">fonte ↗</span></div>
         </div>
         <div class="prezzo nd">n.d.</div>
       </li><li data-cat="visita">
         <div class="ora">14:30</div>
         <div class="corpo">
           <div class="nome"><i>🏛️</i><a class="vai" href="https://www.ecodibergamo.it/eventi/eppen/data/2026/10/11" target="_blank" rel="noopener nofollow">Apertura del castello di Urgnano</a></div>
-          <div class="dove"><a href="/2026/10/11-domenica/">domenica 11 ottobre 2026</a> · Castello di Urgnano, Urgnano <span class="zona">Bassa</span> <span class="verso">fonte ↗</span></div>
+          <div class="dove"><a href="/2026/10/11-domenica/">domenica 11 ottobre 2026</a> · Castello di Urgnano, Urgnano <span class="zona" data-z="Bassa">Bassa</span> <span class="verso">fonte ↗</span></div>
         </div>
         <div class="prezzo nd">n.d.</div>
       </li><li data-cat="visita">
         <div class="ora">11:00</div>
         <div class="corpo">
           <div class="nome"><i>🏛️</i><a class="vai" href="https://www.ecodibergamo.it/eventi/eppen/data/2026/10/11" target="_blank" rel="noopener nofollow">Moroni e dintorni</a></div>
-          <div class="dove"><a href="/2026/10/11-domenica/">domenica 11 ottobre 2026</a> · <a href="/locale/palazzo-moroni-bergamo/">Palazzo Moroni, Bergamo</a> <span class="zona">Centro</span> <span class="verso">fonte ↗</span></div>
+          <div class="dove"><a href="/2026/10/11-domenica/">domenica 11 ottobre 2026</a> · <a href="/locale/palazzo-moroni-bergamo/">Palazzo Moroni, Bergamo</a> <span class="zona" data-z="Centro">Centro</span> <span class="verso">fonte ↗</span></div>
         </div>
         <div class="prezzo nd">n.d.</div>
       </li><li data-cat="visita">
         <div class="ora">11:00</div>
         <div class="corpo">
           <div class="nome"><i>🏛️</i><a class="vai" href="https://www.ecodibergamo.it/eventi/eppen/data/2026/10/11" target="_blank" rel="noopener nofollow">Villa Pagnoncelli Folcieri</a></div>
-          <div class="dove"><a href="/2026/10/11-domenica/">domenica 11 ottobre 2026</a> · Villa Pagnoncelli Folcieri, Scanzorosciate <span class="zona">Centro</span> <span class="verso">fonte ↗</span></div>
+          <div class="dove"><a href="/2026/10/11-domenica/">domenica 11 ottobre 2026</a> · Villa Pagnoncelli Folcieri, Scanzorosciate <span class="zona" data-z="Centro">Centro</span> <span class="verso">fonte ↗</span></div>
         </div>
         <div class="prezzo nd">n.d.</div>
       </li><li data-cat="visita">
         <div class="ora">10:30</div>
         <div class="corpo">
           <div class="nome"><i>🏛️</i><a class="vai" href="https://www.ecodibergamo.it/eventi/eppen/data/2026/10/11" target="_blank" rel="noopener nofollow">Visita al Convento dei Neveri</a></div>
-          <div class="dove"><a href="/2026/10/11-domenica/">domenica 11 ottobre 2026</a> · Convento dei Neveri, Bariano <span class="zona">Bassa</span> <span class="verso">fonte ↗</span></div>
+          <div class="dove"><a href="/2026/10/11-domenica/">domenica 11 ottobre 2026</a> · Convento dei Neveri, Bariano <span class="zona" data-z="Bassa">Bassa</span> <span class="verso">fonte ↗</span></div>
         </div>
         <div class="prezzo nd">n.d.</div>
       </li><li data-cat="visita">
         <div class="ora">10:30</div>
         <div class="corpo">
           <div class="nome"><i>🏛️</i><a class="vai" href="https://www.ecodibergamo.it/eventi/eppen/data/2026/10/11" target="_blank" rel="noopener nofollow">Visita all'ex monastero di Astino</a></div>
-          <div class="dove"><a href="/2026/10/11-domenica/">domenica 11 ottobre 2026</a> · Monastero di Astino, Bergamo <span class="zona">Centro</span> <span class="verso">fonte ↗</span></div>
+          <div class="dove"><a href="/2026/10/11-domenica/">domenica 11 ottobre 2026</a> · Monastero di Astino, Bergamo <span class="zona" data-z="Centro">Centro</span> <span class="verso">fonte ↗</span></div>
         </div>
         <div class="prezzo nd">n.d.</div>
       </li><li data-cat="visita">
         <div class="ora">10:30</div>
         <div class="corpo">
           <div class="nome"><i>🏛️</i><a class="vai" href="https://www.ecodibergamo.it/eventi/eppen/data/2026/10/11" target="_blank" rel="noopener nofollow">Cavellas experience</a></div>
-          <div class="dove"><a href="/2026/10/11-domenica/">domenica 11 ottobre 2026</a> · Area archeologica di Cavellas, Casazza <span class="zona">Valli</span> <span class="verso">fonte ↗</span></div>
+          <div class="dove"><a href="/2026/10/11-domenica/">domenica 11 ottobre 2026</a> · Area archeologica di Cavellas, Casazza <span class="zona" data-z="Valli">Valli</span> <span class="verso">fonte ↗</span></div>
         </div>
         <div class="prezzo nd">n.d.</div>
       </li><li data-cat="visita">
         <div class="ora">10:30</div>
         <div class="corpo">
           <div class="nome"><i>🏛️</i><a class="vai" href="https://www.ecodibergamo.it/eventi/eppen/data/2026/10/11" target="_blank" rel="noopener nofollow">Visita guidata a Gromo</a></div>
-          <div class="dove"><a href="/2026/10/11-domenica/">domenica 11 ottobre 2026</a> · Parcheggio Strada Provinciale, Gromo <span class="zona">Valli</span> <span class="verso">fonte ↗</span></div>
+          <div class="dove"><a href="/2026/10/11-domenica/">domenica 11 ottobre 2026</a> · Parcheggio Strada Provinciale, Gromo <span class="zona" data-z="Valli">Valli</span> <span class="verso">fonte ↗</span></div>
         </div>
         <div class="prezzo nd">n.d.</div>
       </li><li data-cat="visita">
         <div class="ora">10:00</div>
         <div class="corpo">
           <div class="nome"><i>🏛️</i><a class="vai" href="https://www.ecodibergamo.it/eventi/eppen/data/2026/10/11" target="_blank" rel="noopener nofollow">Il Castello di Valverde</a></div>
-          <div class="dove"><a href="/2026/10/11-domenica/">domenica 11 ottobre 2026</a> · Castello di Valverde, Bergamo <span class="zona">Centro</span> <span class="verso">fonte ↗</span></div>
+          <div class="dove"><a href="/2026/10/11-domenica/">domenica 11 ottobre 2026</a> · Castello di Valverde, Bergamo <span class="zona" data-z="Centro">Centro</span> <span class="verso">fonte ↗</span></div>
         </div>
         <div class="prezzo nd">n.d.</div>
       </li></ul></section>
     <footer class="piede">
     <div class="occhiello"><span>Scrivici</span></div>
     <div class="contatti"><a href="https://instagram.com/eventibergamo" rel="noopener">@eventibergamo</a></div>
-    <div class="trame"><a href="/oggi/">Oggi</a><a href="/weekend/">Weekend</a><a href="/santa-lucia-bergamo/">Santa Lucia</a><a href="/mercatini-di-natale-bergamo/">Mercatini di Natale</a><a href="/capodanno-bergamo/">Capodanno</a><a href="/2026/12/">Dicembre 2026</a><a href="/cinema/">Cinema</a><a href="/discoteche/">Discoteche</a><a href="/zona/centro/">Centro</a><a href="/zona/valli/">Valli</a><a href="/zona/bassa/">Bassa</a><a href="/zona/isola/">Isola</a><a href="/categoria/dj/">Dj set / party</a><a href="/categoria/live/">Concerti e live</a><a href="/categoria/incontro/">Incontri e libri</a><a href="/categoria/sagra/">Sagre e feste</a><a href="/categoria/altro/">Altro</a><a href="/categoria/teatro/">Teatro e spettacoli</a><a href="/categoria/mercatino/">Mercatini</a><a href="/categoria/cinema/">Cinema e proiezioni</a><a href="/categoria/visita/">Visite guidate</a><a href="/categoria/famiglia/">Con i bambini</a><a href="/categoria/aperitivo/">Aperitivi e serate</a><a href="/categoria/cena/">Cene e degustazioni</a><a href="/categoria/danza/">Danza</a><a href="/categoria/laboratorio/">Laboratori</a><a href="/categoria/sport/">Sport e outdoor</a><a href="/categoria/mostra/">Mostre e arte</a><a href="/categoria/torneo/">Giochi e tornei</a><a href="/archivio/">Archivio</a></div>
     <p class="minuto">
       Dove c'è scritto <strong>n.d.</strong> il prezzo non è pubblicato dalle fonti: chiedi all'ingresso.
-      Gli orari possono cambiare — verifica sempre sul canale dell'organizzatore.<br>
-      <a href="/">Home</a> · <a href="/archivio/">Archivio</a> · <a href="/privacy/">Privacy e cookie</a> · Bergamo, città e provincia.</p>
+      Gli orari possono cambiare — verifica sempre sul canale dell'organizzatore.</p>
+    <p class="minuto"><a href="/">Home</a> · <a href="/cinema/">Cinema</a> · <a href="/archivio/">Archivio</a> · <a href="/privacy/">Privacy e cookie</a></p>
+    <p class="minuto piede-link"><a href="/stasera/">Stasera</a> · <a href="/gratis/">Gratis</a> · <a href="/concerti/">Concerti</a> · <a href="/bambini/">Con i bambini</a> · <a href="/aperitivi/">Aperitivi</a> · <a href="/serate-fisse/">Serate fisse</a> · <a href="/locandine/">Locandine</a> · <a href="/artisti/">Dj e artisti</a> · <a href="/calendari/">Calendari</a> · <a href="/numeri/">Bergamo in numeri</a> · <a href="/per-i-locali/">Per i locali</a></p>
+    <p class="minuto aspetto">Aspetto: <button type="button" class="link" data-aspetto="g" aria-pressed="false">Testo più grande</button> · <button type="button" class="link" data-aspetto="c" aria-pressed="false">Alto contrasto</button></p>
   </footer>
   </main>
 <script type="application/ld+json">{"@context":"https://schema.org","@type":"ItemList","name":"Visite guidate a Bergamo","itemListElement":[{"@type":"ListItem","position":1,"item":{"@type":"Event","name":"Visita Guidata","startDate":"2026-12-10T09:30:00+01:00","eventStatus":"https://schema.org/EventScheduled","eventAttendanceMode":"https://schema.org/OfflineEventAttendanceMode","location":{"@type":"Place","name":"Casinò Municipale di San Pellegrino Terme","address":{"@type":"PostalAddress","addressRegion":"BG","addressCountry":"IT","addressLocality":"San Pellegrino Terme"}},"url":"https://eventibergamo.it/evento/2026-12-10-visita-guidata/"}},{"@type":"ListItem","position":2,"item":{"@type":"Event","name":"Bergamo Noir: un tour nella cronaca nera del passato tra tor","startDate":"2026-12-11T20:30:00+01:00","eventStatus":"https://schema.org/EventScheduled","eventAttendanceMode":"https://schema.org/OfflineEventAttendanceMode","location":{"@type":"Place","name":"Piazza Vecchia","address":{"@type":"PostalAddress","addressRegion":"BG","addressCountry":"IT","addressLocality":"Bergamo"}},"url":"https://eventibergamo.it/evento/2026-12-11-bergamo-noir-un-tour-nella-cronaca-nera-del-passato-tra-tor/","offers":{"@type":"Offer","priceCurrency":"EUR","availability":"https://schema.org/InStock","url":"https://www.ecodibergamo.it/eventi/eppen/dettaglio/visite_guidate/bergamo/bergamo-noir-un-tour-nella-cronaca-nera-del-passato-tra-torture-e-condanne_308243/","price":"12"}}},{"@type":"ListItem","position":3,"item":{"@type":"Event","name":"Osservazione in Montagna","startDate":"2026-12-11T21:00:00+01:00","eventStatus":"https://schema.org/EventScheduled","eventAttendanceMode":"https://schema.org/OfflineEventAttendanceMode","location":{"@type":"Place","name":"Laghetto del Pertus","address":{"@type":"PostalAddress","addressRegion":"BG","addressCountry":"IT","addressLocality":"Costa Valle Imagna"}},"url":"https://eventibergamo.it/evento/2026-12-11-osservazione-in-montagna/"}},{"@type":"ListItem","position":4,"item":{"@type":"Event","name":"L’AI è già qui: come restare umani nell’era delle macchine p","startDate":"2026-12-11T21:00:00+01:00","eventStatus":"https://schema.org/EventScheduled","eventAttendanceMode":"https://schema.org/OfflineEventAttendanceMode","location":{"@type":"Place","name":"Parco Astronomico La Torre del Sole","address":{"@type":"PostalAddress","addressRegion":"BG","addressCountry":"IT","addressLocality":"Brembate di Sopra"}},"url":"https://eventibergamo.it/evento/2026-12-11-lai-e-gia-qui-come-restare-umani-nellera-delle-macchine-p/"}},{"@type":"ListItem","position":5,"item":{"@type":"Event","name":"Il Monastero della Follia: Visita Guidata all'Ex Manicomio d","startDate":"2026-12-12T10:00:00+01:00","eventStatus":"https://schema.org/EventScheduled","eventAttendanceMode":"https://schema.org/OfflineEventAttendanceMode","location":{"@type":"Place","name":"Monastero di Astino","address":{"@type":"PostalAddress","addressRegion":"BG","addressCountry":"IT","addressLocality":"Bergamo"}},"url":"https://eventibergamo.it/evento/2026-12-12-il-monastero-della-follia-visita-guidata-all-ex-manicomio-d/","offers":{"@type":"Offer","priceCurrency":"EUR","availability":"https://schema.org/InStock","url":"https://www.ecodibergamo.it/eventi/eppen/dettaglio/visite_guidate/bergamo/il-monastero-della-follia-visita-guidata-allex-manicomio-di-astino_308244/","price":"12"}}},{"@type":"ListItem","position":6,"item":{"@type":"Event","name":"Forme del Sacro. Echi dell'umano","startDate":"2026-12-12T10:30:00+01:00","eventStatus":"https://schema.org/EventScheduled","eventAttendanceMode":"https://schema.org/OfflineEventAttendanceMode","location":{"@type":"Place","name":"Museo Diocesano Adriano Bernareggi","address":{"@type":"PostalAddress","addressRegion":"BG","addressCountry":"IT","addressLocality":"Bergamo"}},"url":"https://eventibergamo.it/evento/2026-12-12-forme-del-sacro-echi-dell-umano/","offers":{"@type":"Offer","priceCurrency":"EUR","availability":"https://schema.org/InStock","url":"https://www.ecodibergamo.it/eventi/eppen/dettaglio/visite_guidate/bergamo/forme-del-sacroechi-dellumano-visita-guidata_308298/","price":"5"}}},{"@type":"ListItem","position":7,"item":{"@type":"Event","name":"Bergamo Underground","startDate":"2026-12-12T15:00:00+01:00","eventStatus":"https://schema.org/EventScheduled","eventAttendanceMode":"https://schema.org/OfflineEventAttendanceMode","location":{"@type":"Place","name":"Piazza Duomo","address":{"@type":"PostalAddress","addressRegion":"BG","addressCountry":"IT","addressLocality":"Bergamo"}},"url":"https://eventibergamo.it/evento/2026-12-12-bergamo-underground/","offers":{"@type":"Offer","priceCurrency":"EUR","availability":"https://schema.org/InStock","url":"https://www.ecodibergamo.it/eventi/eppen/dettaglio/visite_guidate/bergamo/bergamo-underground-i-segreti-sotterranei-della-citta-dei-morti-tra-necropoli-e_308246/","price":"12"}}},{"@type":"ListItem","position":8,"item":{"@type":"Event","name":"La Sistina di Lallio","startDate":"2026-12-12T15:00:00+01:00","eventStatus":"https://schema.org/EventScheduled","eventAttendanceMode":"https://schema.org/OfflineEventAttendanceMode","location":{"@type":"Place","name":"Chiesa di San Bernardino","address":{"@type":"PostalAddress","addressRegion":"BG","addressCountry":"IT","addressLocality":"Lallio"}},"url":"https://eventibergamo.it/evento/2026-12-12-la-sistina-di-lallio/"}},{"@type":"ListItem","position":9,"item":{"@type":"Event","name":"Cavagna In&Out","startDate":"2026-12-12T16:00:00+01:00","eventStatus":"https://schema.org/EventScheduled","eventAttendanceMode":"https://schema.org/OfflineEventAttendanceMode","location":{"@type":"Place","name":"Museo Diocesano Adriano Bernareggi","address":{"@type":"PostalAddress","addressRegion":"BG","addressCountry":"IT","addressLocality":"Bergamo"}},"url":"https://eventibergamo.it/evento/2026-12-12-cavagna-in-out/","offers":{"@type":"Offer","priceCurrency":"EUR","availability":"https://schema.org/InStock","url":"https://www.ecodibergamo.it/eventi/eppen/dettaglio/visite_guidate/bergamo/cavagna-inout-visita-guidata-itinerante_308299/","price":"5"}}},{"@type":"ListItem","position":10,"item":{"@type":"Event","name":"Saturno e il Cielo d’Inverno","startDate":"2026-12-12T17:30:00+01:00","eventStatus":"https://schema.org/EventScheduled","eventAttendanceMode":"https://schema.org/OfflineEventAttendanceMode","location":{"@type":"Place","name":"Parco Astronomico La Torre del Sole","address":{"@type":"PostalAddress","addressRegion":"BG","addressCountry":"IT","addressLocality":"Brembate di Sopra"}},"url":"https://eventibergamo.it/evento/2026-12-12-saturno-e-il-cielo-dinverno/"}},{"@type":"ListItem","position":11,"item":{"@type":"Event","name":"La Città dei Morti: i Segreti del Cimitero Monumentale di Be","startDate":"2026-12-13T10:00:00+01:00","eventStatus":"https://schema.org/EventScheduled","eventAttendanceMode":"https://schema.org/OfflineEventAttendanceMode","location":{"@type":"Place","name":"Bergamo","address":{"@type":"PostalAddress","addressRegion":"BG","addressCountry":"IT","addressLocality":"Bergamo"}},"url":"https://eventibergamo.it/evento/2026-12-13-la-citta-dei-morti-i-segreti-del-cimitero-monumentale-di-be/","offers":{"@type":"Offer","priceCurrency":"EUR","availability":"https://schema.org/InStock","url":"https://www.ecodibergamo.it/eventi/eppen/dettaglio/visite_guidate/bergamo/la-citta-dei-morti-i-segreti-del-cimitero-monumentale-di-bergamo_308247/","price":"12"}}},{"@type":"ListItem","position":12,"item":{"@type":"Event","name":"Il Museo dei Tasso e della Storia postale","startDate":"2026-12-13T11:00:00+01:00","eventStatus":"https://schema.org/EventScheduled","eventAttendanceMode":"https://schema.org/OfflineEventAttendanceMode","location":{"@type":"Place","name":"Museo dei Tasso e della Storia postale","address":{"@type":"PostalAddress","addressRegion":"BG","addressCountry":"IT","addressLocality":"Camerata Cornello"}},"url":"https://eventibergamo.it/evento/2026-12-13-il-museo-dei-tasso-e-della-storia-postale/","offers":{"@type":"Offer","priceCurrency":"EUR","availability":"https://schema.org/InStock","url":"https://www.ecodibergamo.it/eventi/eppen/dettaglio/visite_guidate/camerata-cornello/il-museo-dei-tasso-e-della-storia-postale_304843/","price":"0"}}},{"@type":"ListItem","position":13,"item":{"@type":"Event","name":"Scopri il Villaggio Operaio di Crespi d'Adda","startDate":"2026-12-13T11:00:00+01:00","eventStatus":"https://schema.org/EventScheduled","eventAttendanceMode":"https://schema.org/OfflineEventAttendanceMode","location":{"@type":"Place","name":"Villaggio operaio di Crespi d'Adda, sito UNESCO","address":{"@type":"PostalAddress","addressRegion":"BG","addressCountry":"IT","addressLocality":"Capriate San Gervasio"}},"url":"https://eventibergamo.it/evento/2026-12-13-scopri-il-villaggio-operaio-di-crespi-d-adda/","offers":{"@type":"Offer","priceCurrency":"EUR","availability":"https://schema.org/InStock","url":"https://www.ecodibergamo.it/eventi/eppen/dettaglio/visite_guidate/capriate-san-gervasio/scopri-il-villaggio-operaio-di-crespi-dadda_306344/","price":"8"}}},{"@type":"ListItem","position":14,"item":{"@type":"Event","name":"Visita guidata","startDate":"2026-12-13T11:00:00+01:00","eventStatus":"https://schema.org/EventScheduled","eventAttendanceMode":"https://schema.org/OfflineEventAttendanceMode","location":{"@type":"Place","name":"Miniera Gaffione","address":{"@type":"PostalAddress","addressRegion":"BG","addressCountry":"IT","addressLocality":"Schilpario"}},"url":"https://eventibergamo.it/evento/2026-12-13-visita-guidata/"}},{"@type":"ListItem","position":15,"item":{"@type":"Event","name":"Visita guidata al Monastero di Astino a Bergamo","startDate":"2026-12-13T14:30:00+01:00","eventStatus":"https://schema.org/EventScheduled","eventAttendanceMode":"https://schema.org/OfflineEventAttendanceMode","location":{"@type":"Place","name":"Monastero di Astino","address":{"@type":"PostalAddress","addressRegion":"BG","addressCountry":"IT","addressLocality":"Bergamo"}},"url":"https://eventibergamo.it/evento/2026-12-13-visita-guidata-al-monastero-di-astino-a-bergamo/","offers":{"@type":"Offer","priceCurrency":"EUR","availability":"https://schema.org/InStock","url":"https://www.ecodibergamo.it/eventi/eppen/dettaglio/visite_guidate/bergamo/visita-guidata-al-monastero-di-astino-a-bergamo_308222/","price":"16"}}},{"@type":"ListItem","position":16,"item":{"@type":"Event","name":"Visite guidate al Santuario della Santissima Trinità 2026","startDate":"2026-12-13T14:30:00+01:00","eventStatus":"https://schema.org/EventScheduled","eventAttendanceMode":"https://schema.org/OfflineEventAttendanceMode","location":{"@type":"Place","name":"Santuario della Santissima Trinità","address":{"@type":"PostalAddress","addressRegion":"BG","addressCountry":"IT","addressLocality":"Casnigo"}},"url":"https://eventibergamo.it/evento/2026-12-13-visite-guidate-al-santuario-della-santissima-trinita-2026/","offers":{"@type":"Offer","priceCurrency":"EUR","availability":"https://schema.org/InStock","url":"https://www.ecodibergamo.it/eventi/eppen/dettaglio/visite_guidate/casnigo/visite-guidate-al-santuario-della-santissima-trinita-2026_298148/","price":"0"}}},{"@type":"ListItem","position":17,"item":{"@type":"Event","name":"Conoscere le miniere di Gorno","startDate":"2026-12-13T14:50:00+01:00","eventStatus":"https://schema.org/EventScheduled","eventAttendanceMode":"https://schema.org/OfflineEventAttendanceMode","location":{"@type":"Place","name":"Piazza dei Bersaglieri, Gorno","address":{"@type":"PostalAddress","addressRegion":"BG","addressCountry":"IT","addressLocality":"Gorno"}},"url":"https://eventibergamo.it/evento/2026-12-13-conoscere-le-miniere-di-gorno/","offers":{"@type":"Offer","priceCurrency":"EUR","availability":"https://schema.org/InStock","url":"https://www.valseriana.eu/eventi/conoscere-le-miniere-di-gorno/","price":"15"}}},{"@type":"ListItem","position":18,"item":{"@type":"Event","name":"La Sistina di Lallio","startDate":"2026-12-13T15:00:00+01:00","eventStatus":"https://schema.org/EventScheduled","eventAttendanceMode":"https://schema.org/OfflineEventAttendanceMode","location":{"@type":"Place","name":"Chiesa di San Bernardino","address":{"@type":"PostalAddress","addressRegion":"BG","addressCountry":"IT","addressLocality":"Lallio"}},"url":"https://eventibergamo.it/evento/2026-12-13-la-sistina-di-lallio/"}},{"@type":"ListItem","position":19,"item":{"@type":"Event","name":"CONVENTO DEI NEVERI - VISITA GUIDATA","startDate":"2026-12-13T15:30:00+01:00","eventStatus":"https://schema.org/EventScheduled","eventAttendanceMode":"https://schema.org/OfflineEventAttendanceMode","location":{"@type":"Place","name":"Convento dei Neveri","address":{"@type":"PostalAddress","addressRegion":"BG","addressCountry":"IT","addressLocality":"Bariano"}},"url":"https://eventibergamo.it/evento/2026-12-13-convento-dei-neveri-visita-guidata/","offers":{"@type":"Offer","priceCurrency":"EUR","availability":"https://schema.org/InStock","url":"https://www.pianuradascoprire.com/events/convento-dei-neveri-visita-guidata-3/?occurrence=2026-12-13","price":"0"}}},{"@type":"ListItem","position":20,"item":{"@type":"Event","name":"Il Sistema Solare al Planetario","startDate":"2026-12-13T15:45:00+01:00","eventStatus":"https://schema.org/EventScheduled","eventAttendanceMode":"https://schema.org/OfflineEventAttendanceMode","location":{"@type":"Place","name":"Parco Astronomico La Torre del Sole","address":{"@type":"PostalAddress","addressRegion":"BG","addressCountry":"IT","addressLocality":"Brembate di Sopra"}},"url":"https://eventibergamo.it/evento/2026-12-13-il-sistema-solare-al-planetario/","offers":{"@type":"Offer","priceCurrency":"EUR","availability":"https://schema.org/InStock","url":"https://www.ecodibergamo.it/eventi/eppen/dettaglio/scienza/brembate-di-sopra/il-sistema-solare-al-planetario_307652/","price":"15"}}},{"@type":"ListItem","position":21,"item":{"@type":"Event","name":"I capolavori della collezione di Palazzo Moroni","startDate":"2026-12-13T16:00:00+01:00","eventStatus":"https://schema.org/EventScheduled","eventAttendanceMode":"https://schema.org/OfflineEventAttendanceMode","location":{"@type":"Place","name":"Palazzo Moroni","address":{"@type":"PostalAddress","addressRegion":"BG","addressCountry":"IT","addressLocality":"Bergamo"}},"url":"https://eventibergamo.it/evento/2026-12-13-i-capolavori-della-collezione-di-palazzo-moroni/","offers":{"@type":"Offer","priceCurrency":"EUR","availability":"https://schema.org/InStock","url":"https://www.ecodibergamo.it/eventi/eppen/dettaglio/visite_guidate/bergamo/i-capolavori-della-collezione-di-palazzo-moroni_308095/","price":"20"}}},{"@type":"ListItem","position":22,"item":{"@type":"Event","name":"Venne ad abitare in mezzo a noi","startDate":"2026-12-13T16:30:00+01:00","eventStatus":"https://schema.org/EventScheduled","eventAttendanceMode":"https://schema.org/OfflineEventAttendanceMode","location":{"@type":"Place","name":"Museo Diocesano Adriano Bernareggi","address":{"@type":"PostalAddress","addressRegion":"BG","addressCountry":"IT","addressLocality":"Bergamo"}},"url":"https://eventibergamo.it/evento/2026-12-13-venne-ad-abitare-in-mezzo-a-noi/","offers":{"@type":"Offer","priceCurrency":"EUR","availability":"https://schema.org/InStock","url":"https://www.ecodibergamo.it/eventi/eppen/dettaglio/visite_guidate/bergamo/venne-ad-abitare-in-mezzo-a-noi-visita-guidata_308300/","price":"5"}}},{"@type":"ListItem","position":23,"item":{"@type":"Event","name":"Occhi al Cielo","startDate":"2026-12-13T17:00:00+01:00","eventStatus":"https://schema.org/EventScheduled","eventAttendanceMode":"https://schema.org/OfflineEventAttendanceMode","location":{"@type":"Place","name":"Parco Astronomico La Torre del Sole","address":{"@type":"PostalAddress","addressRegion":"BG","addressCountry":"IT","addressLocality":"Brembate di Sopra"}},"url":"https://eventibergamo.it/evento/2026-12-13-occhi-al-cielo/","offers":{"@type":"Offer","priceCurrency":"EUR","availability":"https://schema.org/InStock","url":"https://www.ecodibergamo.it/eventi/eppen/dettaglio/scienza/brembate-di-sopra/occhi-al-cielo-laboratorio-di-osservazione-al-telescopio_307654/","price":"0"}}},{"@type":"ListItem","position":24,"item":{"@type":"Event","name":"Visita a Ravasio Caffè e al nuovo Museo del Caffè","startDate":"2026-12-14T09:00:00+01:00","eventStatus":"https://schema.org/EventScheduled","eventAttendanceMode":"https://schema.org/OfflineEventAttendanceMode","location":{"@type":"Place","name":"Caffè Ravasio","address":{"@type":"PostalAddress","addressRegion":"BG","addressCountry":"IT","addressLocality":"Brusaporto"}},"url":"https://eventibergamo.it/evento/2026-12-14-visita-a-ravasio-caffe-e-al-nuovo-museo-del-caffe/","offers":{"@type":"Offer","priceCurrency":"EUR","availability":"https://schema.org/InStock","url":"https://www.ecodibergamo.it/eventi/eppen/dettaglio/visite_guidate/brusaporto/visita-a-ravasio-caffe-e-al-nuovo-museo-del-caffe_307871/","price":"0"}}},{"@type":"ListItem","position":25,"item":{"@type":"Event","name":"Visita Guidata","startDate":"2026-12-15T09:30:00+01:00","eventStatus":"https://schema.org/EventScheduled","eventAttendanceMode":"https://schema.org/OfflineEventAttendanceMode","location":{"@type":"Place","name":"Casinò Municipale di San Pellegrino Terme","address":{"@type":"PostalAddress","addressRegion":"BG","addressCountry":"IT","addressLocality":"San Pellegrino Terme"}},"url":"https://eventibergamo.it/evento/2026-12-15-visita-guidata/"}},{"@type":"ListItem","position":26,"item":{"@type":"Event","name":"Capolavori. Le scuole allievi di Torino e Dalmine","startDate":"2026-12-16T17:30:00+01:00","eventStatus":"https://schema.org/EventScheduled","eventAttendanceMode":"https://schema.org/OfflineEventAttendanceMode","location":{"@type":"Place","name":"Fondazione Dalmine","address":{"@type":"PostalAddress","addressRegion":"BG","addressCountry":"IT","addressLocality":"Dalmine"}},"url":"https://eventibergamo.it/evento/2026-12-16-capolavori-le-scuole-allievi-di-torino-e-dalmine/","offers":{"@type":"Offer","priceCurrency":"EUR","availability":"https://schema.org/InStock","url":"https://www.ecodibergamo.it/eventi/eppen/dettaglio/visite_guidate/dalmine/capolavori-le-scuole-allievi-di-torino-e-dalmine_308008/","price":"0"}}},{"@type":"ListItem","position":27,"item":{"@type":"Event","name":"Visita Guidata","startDate":"2026-12-17T09:30:00+01:00","eventStatus":"https://schema.org/EventScheduled","eventAttendanceMode":"https://schema.org/OfflineEventAttendanceMode","location":{"@type":"Place","name":"Casinò Municipale di San Pellegrino Terme","address":{"@type":"PostalAddress","addressRegion":"BG","addressCountry":"IT","addressLocality":"San Pellegrino Terme"}},"url":"https://eventibergamo.it/evento/2026-12-17-visita-guidata/"}},{"@type":"ListItem","position":28,"item":{"@type":"Event","name":"Valori Tattili: l’Accamina Carrara raccontata da persone cie","startDate":"2026-12-18T15:00:00+01:00","eventStatus":"https://schema.org/EventScheduled","eventAttendanceMode":"https://schema.org/OfflineEventAttendanceMode","location":{"@type":"Place","name":"Accademia Carrara","address":{"@type":"PostalAddress","addressRegion":"BG","addressCountry":"IT","addressLocality":"Bergamo"}},"url":"https://eventibergamo.it/evento/2026-12-18-valori-tattili-laccamina-carrara-raccontata-da-persone-cie/","offers":{"@type":"Offer","priceCurrency":"EUR","availability":"https://schema.org/InStock","url":"https://www.ecodibergamo.it/eventi/eppen/dettaglio/visite_guidate/bergamo/valori-tattili-laccamina-carrara-raccontata-da-persone-cieche_306172/","price":"0"}}},{"@type":"ListItem","position":29,"item":{"@type":"Event","name":"Visita guidata serale con aperitivo","startDate":"2026-12-18T17:30:00+01:00","eventStatus":"https://schema.org/EventScheduled","eventAttendanceMode":"https://schema.org/OfflineEventAttendanceMode","location":{"@type":"Place","name":"Palazzo Moroni","address":{"@type":"PostalAddress","addressRegion":"BG","addressCountry":"IT","addressLocality":"Bergamo"}},"url":"https://eventibergamo.it/evento/2026-12-18-visita-guidata-serale-con-aperitivo/","offers":{"@type":"Offer","priceCurrency":"EUR","availability":"https://schema.org/InStock","url":"https://www.ecodibergamo.it/eventi/eppen/dettaglio/food/bergamo/visita-guidata-serale-con-aperitivo_307987/","price":"40"}}},{"@type":"ListItem","position":30,"item":{"@type":"Event","name":"Federico Zeri. Un diario personale","startDate":"2026-12-19T11:00:00+01:00","eventStatus":"https://schema.org/EventScheduled","eventAttendanceMode":"https://schema.org/OfflineEventAttendanceMode","location":{"@type":"Place","name":"Accademia Carrara","address":{"@type":"PostalAddress","addressRegion":"BG","addressCountry":"IT","addressLocality":"Bergamo"}},"url":"https://eventibergamo.it/evento/2026-12-19-federico-zeri-un-diario-personale/","offers":{"@type":"Offer","priceCurrency":"EUR","availability":"https://schema.org/InStock","url":"https://www.ecodibergamo.it/eventi/eppen/dettaglio/visite_guidate/bergamo/federico-zeri-un-diario-personale_307275/","price":"0"}}},{"@type":"ListItem","position":31,"item":{"@type":"Event","name":"La Sistina di Lallio","startDate":"2026-12-19T15:00:00+01:00","eventStatus":"https://schema.org/EventScheduled","eventAttendanceMode":"https://schema.org/OfflineEventAttendanceMode","location":{"@type":"Place","name":"Chiesa di San Bernardino","address":{"@type":"PostalAddress","addressRegion":"BG","addressCountry":"IT","addressLocality":"Lallio"}},"url":"https://eventibergamo.it/evento/2026-12-19-la-sistina-di-lallio/"}},{"@type":"ListItem","position":32,"item":{"@type":"Event","name":"Salmeggia e Cavagna, pittori rivali","startDate":"2026-12-19T15:30:00+01:00","eventStatus":"https://schema.org/EventScheduled","eventAttendanceMode":"https://schema.org/OfflineEventAttendanceMode","location":{"@type":"Place","name":"Museo Diocesano Adriano Bernareggi","address":{"@type":"PostalAddress","addressRegion":"BG","addressCountry":"IT","addressLocality":"Bergamo"}},"url":"https://eventibergamo.it/evento/2026-12-19-salmeggia-e-cavagna-pittori-rivali/","offers":{"@type":"Offer","priceCurrency":"EUR","availability":"https://schema.org/InStock","url":"https://www.ecodibergamo.it/eventi/eppen/dettaglio/visite_guidate/bergamo/salmeggia-e-cavagna-pittori-rivali-visita-guidata-itinerante_308303/","price":"5"}}},{"@type":"ListItem","position":33,"item":{"@type":"Event","name":"La Basilica di Santa Maria Maggiore","startDate":"2026-12-19T15:30:00+01:00","eventStatus":"https://schema.org/EventScheduled","eventAttendanceMode":"https://schema.org/OfflineEventAttendanceMode","location":{"@type":"Place","name":"Ritrovo Piazza Vecchia di Bergamo","address":{"@type":"PostalAddress","addressRegion":"BG","addressCountry":"IT","addressLocality":"Bergamo"}},"url":"https://eventibergamo.it/evento/2026-12-19-la-basilica-di-santa-maria-maggiore/","offers":{"@type":"Offer","priceCurrency":"EUR","availability":"https://schema.org/InStock","url":"https://www.ecodibergamo.it/eventi/eppen/dettaglio/visite_guidate/bergamo/la-basilica-di-santa-maria-maggiore-come-non-lavete-mai-vista_308439/","price":"10"}}},{"@type":"ListItem","position":34,"item":{"@type":"Event","name":"Riscopri Ardesio – Visita guidata al MEtA","startDate":"2026-12-19T15:30:00+01:00","eventStatus":"https://schema.org/EventScheduled","eventAttendanceMode":"https://schema.org/OfflineEventAttendanceMode","location":{"@type":"Place","name":"Piazza Monte Grappa, Ardesio","address":{"@type":"PostalAddress","addressRegion":"BG","addressCountry":"IT","addressLocality":"Ardesio"}},"url":"https://eventibergamo.it/evento/2026-12-19-riscopri-ardesio-visita-guidata-al-meta/"}},{"@type":"ListItem","position":35,"item":{"@type":"Event","name":"Visite al Museo Moto e Motori – dicembre 3° appuntamento","startDate":"2026-12-19T16:00:00+01:00","eventStatus":"https://schema.org/EventScheduled","eventAttendanceMode":"https://schema.org/OfflineEventAttendanceMode","location":{"@type":"Place","name":"Clusone","address":{"@type":"PostalAddress","addressRegion":"BG","addressCountry":"IT","addressLocality":"Clusone"}},"url":"https://eventibergamo.it/evento/2026-12-19-visite-al-museo-moto-e-motori-dicembre-3-appuntamento/"}},{"@type":"ListItem","position":36,"item":{"@type":"Event","name":"Musei che brillano","startDate":"2026-12-19T17:00:00+01:00","eventStatus":"https://schema.org/EventScheduled","eventAttendanceMode":"https://schema.org/OfflineEventAttendanceMode","location":{"@type":"Place","name":"Promoserio - INFOPOINT Valseriana e Val di Scalve, Via Europa, Ponte Nossa, BG, Italia","address":{"@type":"PostalAddress","addressRegion":"BG","addressCountry":"IT","addressLocality":"Ponte Nossa"}},"url":"https://eventibergamo.it/evento/2026-12-19-musei-che-brillano/"}},{"@type":"ListItem","position":37,"item":{"@type":"Event","name":"Visita guidata di Bergamo Alta con Tosca","startDate":"2026-12-20T10:30:00+01:00","eventStatus":"https://schema.org/EventScheduled","eventAttendanceMode":"https://schema.org/OfflineEventAttendanceMode","location":{"@type":"Place","name":"Bergamo, Città Alta","address":{"@type":"PostalAddress","addressRegion":"BG","addressCountry":"IT","addressLocality":"Bergamo"}},"url":"https://eventibergamo.it/evento/2026-12-20-visita-guidata-di-bergamo-alta-con-tosca/","offers":{"@type":"Offer","priceCurrency":"EUR","availability":"https://schema.org/InStock","url":"https://www.ecodibergamo.it/eventi/eppen/dettaglio/visite_guidate/bergamo/visita-guidata-di-bergamo-alta-con-tosca-tedesco_308254/","price":"15"}}},{"@type":"ListItem","position":38,"item":{"@type":"Event","name":"Visita guidata","startDate":"2026-12-20T11:00:00+01:00","eventStatus":"https://schema.org/EventScheduled","eventAttendanceMode":"https://schema.org/OfflineEventAttendanceMode","location":{"@type":"Place","name":"Miniera Gaffione","address":{"@type":"PostalAddress","addressRegion":"BG","addressCountry":"IT","addressLocality":"Schilpario"}},"url":"https://eventibergamo.it/evento/2026-12-20-visita-guidata/"}},{"@type":"ListItem","position":39,"item":{"@type":"Event","name":"La Sistina di Lallio","startDate":"2026-12-20T15:30:00+01:00","eventStatus":"https://schema.org/EventScheduled","eventAttendanceMode":"https://schema.org/OfflineEventAttendanceMode","location":{"@type":"Place","name":"Chiesa di San Bernardino","address":{"@type":"PostalAddress","addressRegion":"BG","addressCountry":"IT","addressLocality":"Lallio"}},"url":"https://eventibergamo.it/evento/2026-12-20-la-sistina-di-lallio/"}},{"@type":"ListItem","position":40,"item":{"@type":"Event","name":"Visita guidata al Monastero di Pontida","startDate":"2026-12-20T15:45:00+01:00","eventStatus":"https://schema.org/EventScheduled","eventAttendanceMode":"https://schema.org/OfflineEventAttendanceMode","location":{"@type":"Place","name":"Monastero dell'Abbazia di San Giacomo","address":{"@type":"PostalAddress","addressRegion":"BG","addressCountry":"IT","addressLocality":"Pontida"}},"url":"https://eventibergamo.it/evento/2026-12-20-visita-guidata-al-monastero-di-pontida/"}},{"@type":"ListItem","position":41,"item":{"@type":"Event","name":"I capolavori della collezione di Palazzo Moroni","startDate":"2026-12-20T16:00:00+01:00","eventStatus":"https://schema.org/EventScheduled","eventAttendanceMode":"https://schema.org/OfflineEventAttendanceMode","location":{"@type":"Place","name":"Palazzo Moroni","address":{"@type":"PostalAddress","addressRegion":"BG","addressCountry":"IT","addressLocality":"Bergamo"}},"url":"https://eventibergamo.it/evento/2026-12-20-i-capolavori-della-collezione-di-palazzo-moroni/","offers":{"@type":"Offer","priceCurrency":"EUR","availability":"https://schema.org/InStock","url":"https://www.ecodibergamo.it/eventi/eppen/dettaglio/visite_guidate/bergamo/i-capolavori-della-collezione-di-palazzo-moroni_308096/","price":"20"}}},{"@type":"ListItem","position":42,"item":{"@type":"Event","name":"Venne ad abitare in mezzo a noi","startDate":"2026-12-20T16:30:00+01:00","eventStatus":"https://schema.org/EventScheduled","eventAttendanceMode":"https://schema.org/OfflineEventAttendanceMode","location":{"@type":"Place","name":"Museo Diocesano Adriano Bernareggi","address":{"@type":"PostalAddress","addressRegion":"BG","addressCountry":"IT","addressLocality":"Bergamo"}},"url":"https://eventibergamo.it/evento/2026-12-20-venne-ad-abitare-in-mezzo-a-noi/","offers":{"@type":"Offer","priceCurrency":"EUR","availability":"https://schema.org/InStock","url":"https://www.ecodibergamo.it/eventi/eppen/dettaglio/visite_guidate/bergamo/venne-ad-abitare-in-mezzo-a-noi-visita-guidata_308304/","price":"5"}}},{"@type":"ListItem","position":43,"item":{"@type":"Event","name":"La pienezza del tempo","startDate":"2026-12-21T15:30:00+01:00","eventStatus":"https://schema.org/EventScheduled","eventAttendanceMode":"https://schema.org/OfflineEventAttendanceMode","location":{"@type":"Place","name":"Museo Diocesano Adriano Bernareggi","address":{"@type":"PostalAddress","addressRegion":"BG","addressCountry":"IT","addressLocality":"Bergamo"}},"url":"https://eventibergamo.it/evento/2026-12-21-la-pienezza-del-tempo/","offers":{"@type":"Offer","priceCurrency":"EUR","availability":"https://schema.org/InStock","url":"https://www.ecodibergamo.it/eventi/eppen/dettaglio/visite_guidate/bergamo/la-pienezza-del-tempo-visita-guidata_308305/","price":"5"}}}]}</script>

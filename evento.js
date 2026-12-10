@@ -65,9 +65,16 @@
     const torna = document.createElement("a");
     torna.className = "tab torna";
     torna.href = document.referrer;
-    torna.textContent = new URL(document.referrer).pathname.startsWith("/evento/") ? "← Indietro" : "← Torna alla lista";
+    torna.textContent = /^(\/en)?\/evento\//.test(new URL(document.referrer).pathname) ? "← Indietro" : "← Torna alla lista";
     torna.addEventListener("click", (ev) => { ev.preventDefault(); history.back(); });
     nav.prepend(torna);
+  }
+
+  // «Portami lì»: su iPhone e iPad apre Apple Mappe, altrove Google Maps (app o sito). È un link:
+  // finché non lo tocchi non parte niente.
+  const portami = document.querySelector(".portami");
+  if (portami && /iphone|ipad|ipod/i.test(navigator.userAgent + (navigator.maxTouchPoints > 1 && /mac/i.test(navigator.platform) ? " ipad" : ""))) {
+    portami.href = "https://maps.apple.com/?daddr=" + encodeURIComponent(portami.dataset.dest);
   }
 
   for (const b of document.querySelectorAll("[data-azione]")) {

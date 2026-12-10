@@ -25,17 +25,30 @@
 <meta name="theme-color" content="#1F1D1B" media="(prefers-color-scheme: dark)">
 <meta name="theme-color" content="#EFE6D6" media="(prefers-color-scheme: light)">
 <link rel="preload" href="/font/archivo-latin-400-normal.woff2" as="font" type="font/woff2" crossorigin>
-<link rel="stylesheet" href="/stile.css?v=f7afceaa23">
+<link rel="stylesheet" href="/stile.css?v=bb45da4b40">
+<script>/* Aspetto: testo più grande e alto contrasto, scelti dal piede (localStorage eb_aspetto, vedi /privacy/) */
+(function(){var h=document.documentElement,K="eb_aspetto",C={g:"testo-grande",c:"contrasto"};h.classList.add("js");
+function leggi(){try{return JSON.parse(localStorage.getItem(K)||"{}")}catch(e){return {}}}
+var a=leggi();for(var k in C)if(a[k])h.classList.add(C[k]);
+function segna(){document.querySelectorAll("[data-aspetto]").forEach(function(b){b.setAttribute("aria-pressed",h.classList.contains(C[b.dataset.aspetto]))})}
+document.addEventListener("DOMContentLoaded",segna);window.ebSegnaAspetto=segna;
+document.addEventListener("click",function(e){var b=e.target.closest&&e.target.closest("[data-aspetto]");if(!b)return;
+var k=b.dataset.aspetto,on=!h.classList.contains(C[k]);h.classList.toggle(C[k],on);var a=leggi();if(on)a[k]=1;else delete a[k];
+try{if(Object.keys(a).length)localStorage.setItem(K,JSON.stringify(a));else localStorage.removeItem(K)}catch(x){}segna();});})();</script>
+<link rel="alternate" hreflang="it" href="https://eventibergamo.it/2026/10/17-sabato/">
+<link rel="alternate" hreflang="en" href="https://eventibergamo.it/en/2026/10/17-sabato/">
+<link rel="alternate" hreflang="x-default" href="https://eventibergamo.it/2026/10/17-sabato/">
 </head>
 <body>
   <main class="guscio" id="app" data-giorno="2026-10-17">
     <header>
-      <div class="marchio"><a href="/"><span class="punto"></span><b>Eventibergamo</b></a></div>
+      <div class="marchio"><a href="/"><span class="punto"></span><b>Eventibergamo</b></a><nav class="lingua" aria-label="Lingua / Language"><a class="lingua-alt sel" href="/2026/10/17-sabato/" hreflang="it" lang="it" aria-current="true">IT</a><a class="lingua-alt" href="/en/2026/10/17-sabato/" hreflang="en" lang="en">EN</a></nav></div>
       <nav class="tabs" aria-label="Giorni vicini"><a class="tab" href="/2026/10/16-venerdi/">← venerdì 16 ottobre 2026</a><a class="tab" href="/2026/10/">ottobre 2026</a><a class="tab" href="/2026/10/18-domenica/">domenica 18 ottobre 2026 →</a></nav>
       
       <div class="occhiello"><span>Eventi a Bergamo</span></div>
       <h1>Sabato 17<em>ottobre 2026</em></h1>
       <div class="pillola">59 eventi e 14 film al cinema</div>
+      
       <p class="anticipo" id="passata" hidden>Questa giornata è passata: la trovi qui perché resti consultabile. <a href="/">Vai agli eventi di adesso</a>.</p>
       <p class="anticipo" id="e-oggi" hidden>È oggi.</p>
       <p class="sommario">Concerti, dj set, sagre, mostre e feste a Bergamo città e in provincia
@@ -47,14 +60,14 @@
         <div class="ora">00:00</div>
         <div class="corpo">
           <div class="nome"><i>🎧</i><a class="vai" href="https://www.instagram.com/p/DeZneULoWvm/" target="_blank" rel="noopener nofollow">Lova</a></div>
-          <div class="dove"><a href="/locale/hype-club-cortenuova/">Hype Club, Cortenuova</a> <span class="zona">Bassa</span> <span class="verso">fonte ↗</span></div>
+          <div class="dove"><a href="/locale/hype-club-cortenuova/">Hype Club, Cortenuova</a> <span class="zona" data-z="Bassa">Bassa</span> <span class="verso">fonte ↗</span></div>
         </div>
         <div class="prezzo nd">n.d.</div>
       </li><li data-cat="mercatino">
         <div class="ora">08:00</div>
         <div class="corpo">
           <div class="nome"><i>🛍️</i><a class="vai" href="https://www.ecodibergamo.it/eventi/eppen/dettaglio/manifestazioni/clusone/mercatino-delle-pulci-ottobre_306338/" target="_blank" rel="noopener nofollow">Mercatino delle pulci</a></div>
-          <div class="dove">Piazza Manzù, Clusone <span class="zona">Valli</span> <span class="verso">fonte ↗</span></div>
+          <div class="dove">Piazza Manzù, Clusone <span class="zona" data-z="Valli">Valli</span> <span class="verso">fonte ↗</span></div>
           <div class="kw"><span>vintage</span></div>
         </div>
         <div class="prezzo nd">n.d.</div>
@@ -62,7 +75,7 @@
         <div class="ora">10:00</div>
         <div class="corpo">
           <div class="nome"><i>🖼️</i><a class="vai" href="https://www.ecodibergamo.it/eventi/eppen/dettaglio/arte/bergamo/fotografica-coraggiosi-si-diventa_305713/" target="_blank" rel="noopener nofollow">Aspettando Fotografica</a></div>
-          <div class="dove">Monastero del Carmine, Bergamo <span class="zona">Centro</span> <span class="verso">fonte ↗</span></div>
+          <div class="dove">Monastero del Carmine, Bergamo <span class="zona" data-z="Centro">Centro</span> <span class="verso">fonte ↗</span></div>
           <div class="kw"><span>fotografia</span></div>
         </div>
         <div class="prezzo nd">n.d.</div>
@@ -70,7 +83,7 @@
         <div class="ora">10:00</div>
         <div class="corpo">
           <div class="nome"><i>🎉</i><a class="vai" href="https://www.eventi.bergamo.it/evento/%f0%9f%a5%b3-festa-della-mela-piazza-moio-de-calvi-3/" target="_blank" rel="noopener nofollow">Festa della Mela</a></div>
-          <div class="dove">Piazza IV Novembre, Moio de' Calvi <span class="zona">Valli</span> <span class="verso">fonte ↗</span></div>
+          <div class="dove">Piazza IV Novembre, Moio de' Calvi <span class="zona" data-z="Valli">Valli</span> <span class="verso">fonte ↗</span></div>
           <div class="kw"><span>mele</span><span>degustazione</span></div>
         </div>
         <div class="prezzo nd">n.d.</div>
@@ -78,7 +91,7 @@
         <div class="ora">10:00</div>
         <div class="corpo">
           <div class="nome"><i>🧸</i><a class="vai" href="https://www.ecodibergamo.it/eventi/eppen/dettaglio/bambini/treviglio/halloween-in-fattoria_306261/" target="_blank" rel="noopener nofollow">Halloween in fattoria</a></div>
-          <div class="dove">Cascina Pezzoli, Treviglio <span class="zona">Bassa</span> <span class="verso">fonte ↗</span></div>
+          <div class="dove">Cascina Pezzoli, Treviglio <span class="zona" data-z="Bassa">Bassa</span> <span class="verso">fonte ↗</span></div>
           <div class="kw"><span>laboratori</span></div>
         </div>
         <div class="prezzo nd">n.d.</div>
@@ -86,7 +99,7 @@
         <div class="ora">14:00</div>
         <div class="corpo">
           <div class="nome"><i>🧸</i><a class="vai" href="https://www.ecodibergamo.it/eventi/eppen/dettaglio/manifestazioni/bergamo/bergamo-brick-city_304823/" target="_blank" rel="noopener nofollow">Bergamo Brick City</a></div>
-          <div class="dove">Cittadella dello Sport, Bergamo <span class="zona">Centro</span> <span class="verso">fonte ↗</span></div>
+          <div class="dove">Cittadella dello Sport, Bergamo <span class="zona" data-z="Centro">Centro</span> <span class="verso">fonte ↗</span></div>
           <div class="kw"><span>lego</span></div>
         </div>
         <div class="prezzo nd">n.d.</div>
@@ -94,7 +107,7 @@
         <div class="ora">14:00</div>
         <div class="corpo">
           <div class="nome"><i>🎉</i><a class="vai" href="https://primabergamo.it/tempo-libero/sagre-e-feste/feste-e-sagre-gli-appuntamenti-del-weekend-16-18-ottobre-nella-bergamasca/" target="_blank" rel="noopener nofollow">Festa della castagna</a></div>
-          <div class="dove">Piazza della Chiesa, Selvino <span class="zona">Valli</span> <span class="verso">fonte ↗</span></div>
+          <div class="dove">Piazza della Chiesa, Selvino <span class="zona" data-z="Valli">Valli</span> <span class="verso">fonte ↗</span></div>
           <div class="kw"><span>castagne</span><span>folk</span></div>
         </div>
         <div class="prezzo nd">n.d.</div>
@@ -102,14 +115,14 @@
         <div class="ora">14:30</div>
         <div class="corpo">
           <div class="nome"><i>🧸</i><a class="vai" href="https://www.ecodibergamo.it/eventi/eppen/dettaglio/bambini/bergamo/safari-urbano-di-bergamo-alta_304802/" target="_blank" rel="noopener nofollow">Safari urbano in Città Alta</a></div>
-          <div class="dove">Bergamo Alta, Bergamo <span class="zona">Centro</span> <span class="verso">fonte ↗</span></div>
+          <div class="dove">Bergamo Alta, Bergamo <span class="zona" data-z="Centro">Centro</span> <span class="verso">fonte ↗</span></div>
         </div>
         <div class="prezzo nd">n.d.</div>
       </li><li data-cat="sagra">
         <div class="ora">15:00</div>
         <div class="corpo">
           <div class="nome"><i>🎉</i><a class="vai" href="https://www.eventi.bergamo.it/evento/%f0%9f%a5%b3-festa-delle-castagne-via-iv-novembre-paladina/" target="_blank" rel="noopener nofollow">Caldarroste solidali degli Alpini</a></div>
-          <div class="dove">Via IV Novembre, Paladina <span class="zona">Centro</span> <span class="verso">fonte ↗</span></div>
+          <div class="dove">Via IV Novembre, Paladina <span class="zona" data-z="Centro">Centro</span> <span class="verso">fonte ↗</span></div>
           <div class="kw"><span>castagne</span><span>solidale</span></div>
         </div>
         <div class="prezzo nd">n.d.</div>
@@ -117,7 +130,7 @@
         <div class="ora">15:00</div>
         <div class="corpo">
           <div class="nome"><i>🎉</i><a class="vai" href="https://www.bergamonews.it/2026/10/01/pizzoccheri-ravioli-taragna-castagne-e-birra-le-sagre-di-ottobre-in-bergamasca/923197/" target="_blank" rel="noopener nofollow">Castanea 2026</a></div>
-          <div class="dove">Varie sedi, Pradalunga <span class="zona">Valli</span> <span class="verso">fonte ↗</span></div>
+          <div class="dove">Varie sedi, Pradalunga <span class="zona" data-z="Valli">Valli</span> <span class="verso">fonte ↗</span></div>
           <div class="kw"><span>castagne</span></div>
         </div>
         <div class="prezzo nd">n.d.</div>
@@ -125,7 +138,7 @@
         <div class="ora">15:00</div>
         <div class="corpo">
           <div class="nome"><i>📚</i><a class="vai" href="https://www.ecodibergamo.it/eventi/eppen/dettaglio/incontri/villa-di-serio/emozioni-di-valcalepio_305829/" target="_blank" rel="noopener nofollow">Emozioni di Valcalepio</a></div>
-          <div class="dove">Villa Carrara, Villa di Serio <span class="zona">Valli</span> <span class="verso">fonte ↗</span></div>
+          <div class="dove">Villa Carrara, Villa di Serio <span class="zona" data-z="Valli">Valli</span> <span class="verso">fonte ↗</span></div>
           <div class="kw"><span>vino</span><span>degustazione</span></div>
         </div>
         <div class="prezzo nd">n.d.</div>
@@ -133,7 +146,7 @@
         <div class="ora">15:00</div>
         <div class="corpo">
           <div class="nome"><i>🖼️</i><a class="vai" href="https://www.ecodibergamo.it/eventi/eppen/dettaglio/manifestazioni/lovere/loverearts-colori-nel-borgo_305959/" target="_blank" rel="noopener nofollow">LovereArts: sospesi tra acqua e vento</a></div>
-          <div class="dove">Centro storico, Lovere <span class="zona">Valli</span> <span class="verso">fonte ↗</span></div>
+          <div class="dove">Centro storico, Lovere <span class="zona" data-z="Valli">Valli</span> <span class="verso">fonte ↗</span></div>
           <div class="kw"><span>arte</span><span>musica</span></div>
         </div>
         <div class="prezzo nd">n.d.</div>
@@ -141,7 +154,7 @@
         <div class="ora">15:00</div>
         <div class="corpo">
           <div class="nome"><i>🏛️</i><a class="vai" href="https://www.ecodibergamo.it/eventi/eppen/dettaglio/food/scanzorosciate/sorsi-morsi-degustazione-in-cantina_306369/" target="_blank" rel="noopener nofollow">Sorsi &amp; Morsi in cantina</a></div>
-          <div class="dove">Az. Agricola Martinì, Scanzorosciate <span class="zona">Centro</span> <span class="verso">fonte ↗</span></div>
+          <div class="dove">Az. Agricola Martinì, Scanzorosciate <span class="zona" data-z="Centro">Centro</span> <span class="verso">fonte ↗</span></div>
           <div class="kw"><span>degustazione</span><span>vino</span></div>
         </div>
         <div class="prezzo nd">n.d.</div>
@@ -149,7 +162,7 @@
         <div class="ora">16:00</div>
         <div class="corpo">
           <div class="nome"><i>🏛️</i><a class="vai" href="https://www.ecodibergamo.it/eventi/eppen/dettaglio/visite_guidate/capriate-san-gervasio/crespi-dadda-sotto-le-stelle_304647/" target="_blank" rel="noopener nofollow">Crespi d'Adda sotto le stelle</a></div>
-          <div class="dove">Villaggio operaio, Capriate San Gervasio <span class="zona">Isola</span> <span class="verso">fonte ↗</span></div>
+          <div class="dove">Villaggio operaio, Capriate San Gervasio <span class="zona" data-z="Isola">Isola</span> <span class="verso">fonte ↗</span></div>
           <div class="kw"><span>unesco</span></div>
         </div>
         <div class="prezzo nd">n.d.</div>
@@ -157,7 +170,7 @@
         <div class="ora">16:00</div>
         <div class="corpo">
           <div class="nome"><i>🎉</i><a class="vai" href="https://www.bergamonews.it/2026/10/01/pizzoccheri-ravioli-taragna-castagne-e-birra-le-sagre-di-ottobre-in-bergamasca/923197/" target="_blank" rel="noopener nofollow">Festa delle castagne</a></div>
-          <div class="dove">Paese, Branzi <span class="zona">Valli</span> <span class="verso">fonte ↗</span></div>
+          <div class="dove">Paese, Branzi <span class="zona" data-z="Valli">Valli</span> <span class="verso">fonte ↗</span></div>
           <div class="kw"><span>castagne</span><span>toro meccanico</span></div>
         </div>
         <div class="prezzo nd">n.d.</div>
@@ -165,7 +178,7 @@
         <div class="ora">16:30</div>
         <div class="corpo">
           <div class="nome"><i>🎸</i><a class="vai" href="https://www.ecodibergamo.it/eventi/eppen/dettaglio/musica/bergamo/liriche-dal-mondo-un-ponte-sonoro-tra-culture-con-denia-mazzola-gavazzeni_306546/" target="_blank" rel="noopener nofollow">Liriche dal mondo</a></div>
-          <div class="dove">Sala Alfredo Piatti, Bergamo <span class="zona">Centro</span> <span class="verso">fonte ↗</span></div>
+          <div class="dove">Sala Alfredo Piatti, Bergamo <span class="zona" data-z="Centro">Centro</span> <span class="verso">fonte ↗</span></div>
           <div class="kw"><span>lirica</span></div>
         </div>
         <div class="prezzo nd">n.d.</div>
@@ -173,21 +186,21 @@
         <div class="ora">17:00</div>
         <div class="corpo">
           <div class="nome"><i>🎸</i><a class="vai" href="https://www.ecodibergamo.it/eventi/eppen/dettaglio/musica/ranica/eclissi-fest_306589/" target="_blank" rel="noopener nofollow">Eclissi Fest</a></div>
-          <div class="dove"><a href="/locale/druso-ranica/">Druso, Ranica</a> <span class="zona">Valli</span> <span class="verso">fonte ↗</span></div>
+          <div class="dove"><a href="/locale/druso-ranica/">Druso, Ranica</a> <span class="zona" data-z="Valli">Valli</span> <span class="verso">fonte ↗</span></div>
         </div>
         <div class="prezzo nd">n.d.</div>
       </li><li data-cat="visita">
         <div class="ora">18:00</div>
         <div class="corpo">
           <div class="nome"><i>🏛️</i><a class="vai" href="https://www.ecodibergamo.it/eventi/eppen/dettaglio/visite_guidate/bergamo/le-3-chiese-sconsacrate-di-bergamo-bassa-versante-orientale_305773/" target="_blank" rel="noopener nofollow">Le 3 chiese sconsacrate di Bergamo bassa</a></div>
-          <div class="dove">Via Camozzi / Borgo Palazzo, Bergamo <span class="zona">Centro</span> <span class="verso">fonte ↗</span></div>
+          <div class="dove">Via Camozzi / Borgo Palazzo, Bergamo <span class="zona" data-z="Centro">Centro</span> <span class="verso">fonte ↗</span></div>
         </div>
         <div class="prezzo nd">n.d.</div>
       </li><li data-cat="dj">
         <div class="ora">18:00</div>
         <div class="corpo">
           <div class="nome"><i>🎧</i><a class="vai" href="https://www.instagram.com/p/DeY-Cm7H4FP/" target="_blank" rel="noopener nofollow">Toilet Camp</a></div>
-          <div class="dove"><a href="/locale/ninfea-social-club-sorisole/">Ninfea Social Club, Sorisole</a> <span class="zona">Centro</span> <span class="verso">fonte ↗</span></div>
+          <div class="dove"><a href="/locale/ninfea-social-club-sorisole/">Ninfea Social Club, Sorisole</a> <span class="zona" data-z="Centro">Centro</span> <span class="verso">fonte ↗</span></div>
           <div class="kw"><span>queer</span><span>pop</span><span>anni 2000</span></div>
         </div>
         <div class="prezzo nd">n.d.</div>
@@ -195,7 +208,7 @@
         <div class="ora">18:30</div>
         <div class="corpo">
           <div class="nome"><i>🎧</i><a class="vai" href="https://www.instagram.com/p/DeZ2U8Ys-30/" target="_blank" rel="noopener nofollow">Night of Eagles</a></div>
-          <div class="dove"><a href="/locale/majorelle-lounge-bergamo/">Majorelle Lounge, Bergamo</a> <span class="zona">Centro</span> <span class="verso">fonte ↗</span></div>
+          <div class="dove"><a href="/locale/majorelle-lounge-bergamo/">Majorelle Lounge, Bergamo</a> <span class="zona" data-z="Centro">Centro</span> <span class="verso">fonte ↗</span></div>
           <div class="kw"><span>albanese</span></div>
         </div>
         <div class="prezzo nd">n.d.</div>
@@ -203,7 +216,7 @@
         <div class="ora">19:30</div>
         <div class="corpo">
           <div class="nome"><i>🎉</i><a class="vai" href="https://www.instagram.com/reel/DeWj-FXRZaq/" target="_blank" rel="noopener nofollow">Caioktoberfest</a></div>
-          <div class="dove">Bar da Caio, Osio Sotto <span class="zona">Bassa</span> <span class="verso">fonte ↗</span></div>
+          <div class="dove">Bar da Caio, Osio Sotto <span class="zona" data-z="Bassa">Bassa</span> <span class="verso">fonte ↗</span></div>
           <div class="kw"><span>birra</span><span>cucina bavarese</span></div>
         </div>
         <div class="prezzo nd">n.d.</div>
@@ -211,7 +224,7 @@
         <div class="ora">20:30</div>
         <div class="corpo">
           <div class="nome"><i>🎸</i><a class="vai" href="https://www.ecodibergamo.it/eventi/eppen/dettaglio/musica/almenno-san-bartolomeo/barocco-senza-tempo_305741/" target="_blank" rel="noopener nofollow">Barocco senza tempo</a></div>
-          <div class="dove">Chiesa di San Bartolomeo, Almenno San Bartolomeo <span class="zona">Valli</span> <span class="verso">fonte ↗</span></div>
+          <div class="dove">Chiesa di San Bartolomeo, Almenno San Bartolomeo <span class="zona" data-z="Valli">Valli</span> <span class="verso">fonte ↗</span></div>
           <div class="kw"><span>barocco</span></div>
         </div>
         <div class="prezzo nd">n.d.</div>
@@ -219,7 +232,7 @@
         <div class="ora">20:30</div>
         <div class="corpo">
           <div class="nome"><i>🎭</i><a class="vai" href="https://www.ecodibergamo.it/eventi/eppen/dettaglio/spettacoli/bergamo/illusion_305686/" target="_blank" rel="noopener nofollow">Illusion</a></div>
-          <div class="dove">Auditorium del Seminario, Bergamo <span class="zona">Centro</span> <span class="verso">fonte ↗</span></div>
+          <div class="dove">Auditorium del Seminario, Bergamo <span class="zona" data-z="Centro">Centro</span> <span class="verso">fonte ↗</span></div>
           <div class="kw"><span>magia</span></div>
         </div>
         <div class="prezzo nd">n.d.</div>
@@ -227,7 +240,7 @@
         <div class="ora">20:30</div>
         <div class="corpo">
           <div class="nome"><i>🎸</i><a class="vai" href="https://www.ecodibergamo.it/eventi/eppen/dettaglio/musica/bergamo/one-shot-rock-band_306185/" target="_blank" rel="noopener nofollow">One Shot Rock Band</a></div>
-          <div class="dove">Fondaco del Sale, Bergamo <span class="zona">Centro</span> <span class="verso">fonte ↗</span></div>
+          <div class="dove">Fondaco del Sale, Bergamo <span class="zona" data-z="Centro">Centro</span> <span class="verso">fonte ↗</span></div>
           <div class="kw"><span>rock</span><span>anni '70</span><span>anni '80</span></div>
         </div>
         <div class="prezzo nd">n.d.</div>
@@ -235,7 +248,7 @@
         <div class="ora">20:30</div>
         <div class="corpo">
           <div class="nome"><i>🧸</i><a class="vai" href="https://www.ecodibergamo.it/eventi/eppen/dettaglio/scienza/brembate-di-sopra/serata-osservativa-saturno-e-il-cielo-dautunno_306201/" target="_blank" rel="noopener nofollow">Saturno e il cielo d'autunno</a></div>
-          <div class="dove">Torre del Sole, Brembate di Sopra <span class="zona">Isola</span> <span class="verso">fonte ↗</span></div>
+          <div class="dove">Torre del Sole, Brembate di Sopra <span class="zona" data-z="Isola">Isola</span> <span class="verso">fonte ↗</span></div>
           <div class="kw"><span>telescopio</span></div>
         </div>
         <div class="prezzo nd">n.d.</div>
@@ -243,7 +256,7 @@
         <div class="ora">20:45</div>
         <div class="corpo">
           <div class="nome"><i>🎭</i><a class="vai" href="https://www.ecodibergamo.it/eventi/eppen/dettaglio/spettacoli/bergamo/il-diritto-di-vivere-in-pace_306043/" target="_blank" rel="noopener nofollow">Il diritto di vivere in pace</a></div>
-          <div class="dove">Teatro alle Grazie, Bergamo <span class="zona">Centro</span> <span class="verso">fonte ↗</span></div>
+          <div class="dove">Teatro alle Grazie, Bergamo <span class="zona" data-z="Centro">Centro</span> <span class="verso">fonte ↗</span></div>
           <div class="kw"><span>musica</span><span>illustrazione</span></div>
         </div>
         <div class="prezzo nd">n.d.</div>
@@ -251,7 +264,7 @@
         <div class="ora">20:45</div>
         <div class="corpo">
           <div class="nome"><i>🎸</i><a class="vai" href="https://www.ecodibergamo.it/eventi/eppen/dettaglio/musica/clusone/musica-mirabilis-acclamazioni-devote_303478/" target="_blank" rel="noopener nofollow">Musica Mirabilis: Legrenzi</a></div>
-          <div class="dove">Chiesa San Defendente, Clusone <span class="zona">Valli</span> <span class="verso">fonte ↗</span></div>
+          <div class="dove">Chiesa San Defendente, Clusone <span class="zona" data-z="Valli">Valli</span> <span class="verso">fonte ↗</span></div>
           <div class="kw"><span>barocco</span></div>
         </div>
         <div class="prezzo nd">n.d.</div>
@@ -259,7 +272,7 @@
         <div class="ora">21:00</div>
         <div class="corpo">
           <div class="nome"><i>🎸</i><a class="vai" href="https://www.ecodibergamo.it/eventi/eppen/dettaglio/musica/sotto-il-monte-giovanni-xxiii/concerto-organistico-john-challenger-allorgano-lewis_303243/" target="_blank" rel="noopener nofollow">Concerto d'organo: John Challenger</a></div>
-          <div class="dove">PIME, Sotto il Monte <span class="zona">Isola</span> <span class="verso">fonte ↗</span></div>
+          <div class="dove">PIME, Sotto il Monte <span class="zona" data-z="Isola">Isola</span> <span class="verso">fonte ↗</span></div>
           <div class="kw"><span>organo</span></div>
         </div>
         <div class="prezzo nd">n.d.</div>
@@ -267,7 +280,7 @@
         <div class="ora">21:00</div>
         <div class="corpo">
           <div class="nome"><i>🎸</i><a class="vai" href="https://www.eventi.bergamo.it/evento/%f0%9f%8e%b8-cori-alpa-cai-e-vocilassu-in-concerto-chiesa-san-fermo-e-rustico-caravaggio/" target="_blank" rel="noopener nofollow">Cori Alpa Cai e Vocilassù</a></div>
-          <div class="dove">Chiesa dei Santi Fermo e Rustico, Caravaggio <span class="zona">Bassa</span> <span class="verso">fonte ↗</span></div>
+          <div class="dove">Chiesa dei Santi Fermo e Rustico, Caravaggio <span class="zona" data-z="Bassa">Bassa</span> <span class="verso">fonte ↗</span></div>
           <div class="kw"><span>coro</span></div>
         </div>
         <div class="prezzo nd">n.d.</div>
@@ -275,14 +288,14 @@
         <div class="ora">21:00</div>
         <div class="corpo">
           <div class="nome"><i>🎧</i><a class="vai" href="https://www.instagram.com/p/DeY-FqACqvk/" target="_blank" rel="noopener nofollow">Francesco Zazza dj set</a></div>
-          <div class="dove"><a href="/locale/mint-lounge-chiuduno/">Mint Lounge Bar, Chiuduno</a> <span class="zona">Bassa</span> <span class="verso">fonte ↗</span></div>
+          <div class="dove"><a href="/locale/mint-lounge-chiuduno/">Mint Lounge Bar, Chiuduno</a> <span class="zona" data-z="Bassa">Bassa</span> <span class="verso">fonte ↗</span></div>
         </div>
         <div class="prezzo nd">n.d.</div>
       </li><li data-cat="dj">
         <div class="ora">21:00</div>
         <div class="corpo">
           <div class="nome"><i>🎧</i><a class="vai" href="https://www.instagram.com/reel/DeMQaFwM2J_/" target="_blank" rel="noopener nofollow">House night in veranda</a></div>
-          <div class="dove">Ducoli Cafè, Costa Volpino <span class="zona">Valli</span> <span class="verso">fonte ↗</span></div>
+          <div class="dove">Ducoli Cafè, Costa Volpino <span class="zona" data-z="Valli">Valli</span> <span class="verso">fonte ↗</span></div>
           <div class="kw"><span>house</span></div>
         </div>
         <div class="prezzo nd">n.d.</div>
@@ -290,7 +303,7 @@
         <div class="ora">21:00</div>
         <div class="corpo">
           <div class="nome"><i>🎭</i><a class="vai" href="https://www.ecodibergamo.it/eventi/eppen/dettaglio/incontri/treviglio/i-miracoi-del-fra-sircot_306528/" target="_blank" rel="noopener nofollow">I Miràcoi del frà</a></div>
-          <div class="dove"><a href="/locale/teatro-filodrammatici-treviglio/">Teatro Filodrammatici, Treviglio</a> <span class="zona">Bassa</span> <span class="verso">fonte ↗</span></div>
+          <div class="dove"><a href="/locale/teatro-filodrammatici-treviglio/">Teatro Filodrammatici, Treviglio</a> <span class="zona" data-z="Bassa">Bassa</span> <span class="verso">fonte ↗</span></div>
           <div class="kw"><span>dialetto</span><span>commedia</span></div>
         </div>
         <div class="prezzo nd">n.d.</div>
@@ -298,7 +311,7 @@
         <div class="ora">21:00</div>
         <div class="corpo">
           <div class="nome"><i>🎭</i><a class="vai" href="https://www.ecodibergamo.it/eventi/eppen/dettaglio/letteratura/torre-de-roveri/il-profumo-torre-de-roveri_304715/" target="_blank" rel="noopener nofollow">Il profumo</a></div>
-          <div class="dove">Meccanotecnica, Torre de' Roveri <span class="zona">Centro</span> <span class="verso">fonte ↗</span></div>
+          <div class="dove">Meccanotecnica, Torre de' Roveri <span class="zona" data-z="Centro">Centro</span> <span class="verso">fonte ↗</span></div>
           <div class="kw"><span>teatrolettura</span><span>elettronica</span></div>
         </div>
         <div class="prezzo nd">n.d.</div>
@@ -306,7 +319,7 @@
         <div class="ora">21:00</div>
         <div class="corpo">
           <div class="nome"><i>🎸</i><a class="vai" href="https://www.ecodibergamo.it/eventi/eppen/dettaglio/musica/predore/notte-della-cultura-sul-lago-diseo-corpo-musicale-religio-et-patria_305590/" target="_blank" rel="noopener nofollow">Notte della Cultura sul lago</a></div>
-          <div class="dove">Auditorium Civico, Predore <span class="zona">Valli</span> <span class="verso">fonte ↗</span></div>
+          <div class="dove">Auditorium Civico, Predore <span class="zona" data-z="Valli">Valli</span> <span class="verso">fonte ↗</span></div>
           <div class="kw"><span>banda</span></div>
         </div>
         <div class="prezzo nd">n.d.</div>
@@ -314,14 +327,14 @@
         <div class="ora">21:00</div>
         <div class="corpo">
           <div class="nome"><i>🎭</i><a class="vai" href="https://www.ecodibergamo.it/eventi/eppen/dettaglio/spettacoli/bonate-sopra/un-tuffo-allinsu_305034/" target="_blank" rel="noopener nofollow">Un tuffo all'insù</a></div>
-          <div class="dove">Cineteatro Verdi, Bonate Sopra <span class="zona">Isola</span> <span class="verso">fonte ↗</span></div>
+          <div class="dove">Cineteatro Verdi, Bonate Sopra <span class="zona" data-z="Isola">Isola</span> <span class="verso">fonte ↗</span></div>
         </div>
         <div class="prezzo nd">n.d.</div>
       </li><li data-cat="dj">
         <div class="ora">21:30</div>
         <div class="corpo">
           <div class="nome"><i>🎧</i><a class="vai" href="https://www.eventi.bergamo.it/evento/%f0%9f%95%ba-afro-con-djs-pedros-e-pier-kuce-macao-clubbing-mozzo/" target="_blank" rel="noopener nofollow">Afro con Pedros e Pier Kuce</a></div>
-          <div class="dove">Macao Clubbing, Mozzo <span class="zona">Centro</span> <span class="verso">fonte ↗</span></div>
+          <div class="dove">Macao Clubbing, Mozzo <span class="zona" data-z="Centro">Centro</span> <span class="verso">fonte ↗</span></div>
           <div class="kw"><span>afro</span></div>
         </div>
         <div class="prezzo nd">n.d.</div>
@@ -329,28 +342,28 @@
         <div class="ora">21:30</div>
         <div class="corpo">
           <div class="nome"><i>🎸</i><a class="vai" href="https://www.ecodibergamo.it/eventi/eppen/dettaglio/musica/casnigo/ararat-ensemble-orchestra-live_306060/" target="_blank" rel="noopener nofollow">Ararat Ensemble Orchestra</a></div>
-          <div class="dove">Circolo Fratellanza, Casnigo <span class="zona">Valli</span> <span class="verso">fonte ↗</span></div>
+          <div class="dove">Circolo Fratellanza, Casnigo <span class="zona" data-z="Valli">Valli</span> <span class="verso">fonte ↗</span></div>
         </div>
         <div class="prezzo nd">n.d.</div>
       </li><li data-cat="live">
         <div class="ora">21:30</div>
         <div class="corpo">
           <div class="nome"><i>🎸</i><a class="vai" href="https://www.eventi.bergamo.it/evento/%f0%9f%8e%b8-dr-faust-the-coffee-house-in-concerto-dieci-10-grassobbio-app-bergamo-it-dieci10grassobbio/" target="_blank" rel="noopener nofollow">Dr Faust &amp; The Coffee House</a></div>
-          <div class="dove">Dieci 10, Grassobbio <span class="zona">Centro</span> <span class="verso">fonte ↗</span></div>
+          <div class="dove">Dieci 10, Grassobbio <span class="zona" data-z="Centro">Centro</span> <span class="verso">fonte ↗</span></div>
         </div>
         <div class="prezzo nd">n.d.</div>
       </li><li data-cat="sagra">
         <div class="ora">21:30</div>
         <div class="corpo">
           <div class="nome"><i>🎉</i><a class="vai" href="https://www.eventi.bergamo.it/evento/%f0%9f%95%ba-musica-con-dj-prisly-festa-dei-mortini-carobbio-degli-angeli/" target="_blank" rel="noopener nofollow">Festa dei Mortini: dj Prisly</a></div>
-          <div class="dove">Via Mortini, Carobbio degli Angeli <span class="zona">Bassa</span> <span class="verso">fonte ↗</span></div>
+          <div class="dove">Via Mortini, Carobbio degli Angeli <span class="zona" data-z="Bassa">Bassa</span> <span class="verso">fonte ↗</span></div>
         </div>
         <div class="prezzo nd">n.d.</div>
       </li><li data-cat="live">
         <div class="ora">21:30</div>
         <div class="corpo">
           <div class="nome"><i>🎸</i><a class="vai" href="https://www.instagram.com/p/DegseDJCVtq/" target="_blank" rel="noopener nofollow">Mr. Feedback plays Led Zeppelin</a></div>
-          <div class="dove"><a href="/locale/nxt-station-bergamo/">NXT Station, Bergamo</a> <span class="zona">Centro</span> <span class="verso">fonte ↗</span></div>
+          <div class="dove"><a href="/locale/nxt-station-bergamo/">NXT Station, Bergamo</a> <span class="zona" data-z="Centro">Centro</span> <span class="verso">fonte ↗</span></div>
           <div class="kw"><span>tributo</span><span>classic rock</span></div>
         </div>
         <div class="prezzo">gratis</div>
@@ -358,7 +371,7 @@
         <div class="ora">21:30</div>
         <div class="corpo">
           <div class="nome"><i>🎸</i><a class="vai" href="https://www.instagram.com/p/DeUjeAaG_gL/" target="_blank" rel="noopener nofollow">Raffa Band Tribute</a></div>
-          <div class="dove"><a href="/locale/torcio-s-villa-di-serio/">Torcio's, Villa di Serio</a> <span class="zona">Valli</span> <span class="verso">fonte ↗</span></div>
+          <div class="dove"><a href="/locale/torcio-s-villa-di-serio/">Torcio's, Villa di Serio</a> <span class="zona" data-z="Valli">Valli</span> <span class="verso">fonte ↗</span></div>
           <div class="kw"><span>tributo</span></div>
         </div>
         <div class="prezzo nd">n.d.</div>
@@ -366,7 +379,7 @@
         <div class="ora">21:30</div>
         <div class="corpo">
           <div class="nome"><i>🎸</i><a class="vai" href="https://www.eventi.bergamo.it/evento/%f0%9f%8e%b8-tributo-renato-zero-zeroni-al-pascoletto-mozzo/" target="_blank" rel="noopener nofollow">Zeroni: tributo Renato Zero</a></div>
-          <div class="dove">Al Pascoletto, Mozzo <span class="zona">Centro</span> <span class="verso">fonte ↗</span></div>
+          <div class="dove">Al Pascoletto, Mozzo <span class="zona" data-z="Centro">Centro</span> <span class="verso">fonte ↗</span></div>
           <div class="kw"><span>tributo</span></div>
         </div>
         <div class="prezzo nd">n.d.</div>
@@ -374,7 +387,7 @@
         <div class="ora">22:00</div>
         <div class="corpo">
           <div class="nome"><i>🎧</i><a class="vai" href="https://www.instagram.com/p/DeaXNOxKpg7/" target="_blank" rel="noopener nofollow">Birthday Alfred</a></div>
-          <div class="dove">J Club, Ponte San Pietro <span class="zona">Isola</span> <span class="verso">fonte ↗</span></div>
+          <div class="dove">J Club, Ponte San Pietro <span class="zona" data-z="Isola">Isola</span> <span class="verso">fonte ↗</span></div>
           <div class="kw"><span>reggaeton</span><span>dembow</span><span>cumbia</span></div>
         </div>
         <div class="prezzo nd">n.d.</div>
@@ -382,7 +395,7 @@
         <div class="ora">22:00</div>
         <div class="corpo">
           <div class="nome"><i>🎸</i><a class="vai" href="https://www.instagram.com/p/DeXJT7fDYfT/" target="_blank" rel="noopener nofollow">Bucolic Party</a></div>
-          <div class="dove"><a href="/locale/ink-club-bergamo/">Ink Club, Bergamo</a> <span class="zona">Centro</span> <span class="verso">fonte ↗</span></div>
+          <div class="dove"><a href="/locale/ink-club-bergamo/">Ink Club, Bergamo</a> <span class="zona" data-z="Centro">Centro</span> <span class="verso">fonte ↗</span></div>
           <div class="kw"><span>elettronica</span><span>funk</span><span>techno</span></div>
         </div>
         <div class="prezzo nd">n.d.</div>
@@ -390,21 +403,21 @@
         <div class="ora">22:00</div>
         <div class="corpo">
           <div class="nome"><i>🎧</i><a class="vai" href="https://www.instagram.com/reel/DecEn2qDX3e/" target="_blank" rel="noopener nofollow">Chéri x Jolie</a></div>
-          <div class="dove">Caffè Latte, Suisio <span class="zona">Isola</span> <span class="verso">fonte ↗</span></div>
+          <div class="dove">Caffè Latte, Suisio <span class="zona" data-z="Isola">Isola</span> <span class="verso">fonte ↗</span></div>
         </div>
         <div class="prezzo">gratis</div>
       </li><li data-cat="dj">
         <div class="ora">22:00</div>
         <div class="corpo">
           <div class="nome"><i>🎧</i><a class="vai" href="https://www.instagram.com/p/Ded6yF9gr0Q/" target="_blank" rel="noopener nofollow">Dj Andy</a></div>
-          <div class="dove"><a href="/locale/officina-del-luppolo-dalmine/">Officina del Luppolo, Dalmine</a> <span class="zona">Bassa</span> <span class="verso">fonte ↗</span></div>
+          <div class="dove"><a href="/locale/officina-del-luppolo-dalmine/">Officina del Luppolo, Dalmine</a> <span class="zona" data-z="Bassa">Bassa</span> <span class="verso">fonte ↗</span></div>
         </div>
         <div class="prezzo nd">n.d.</div>
       </li><li data-cat="danza">
         <div class="ora">22:00</div>
         <div class="corpo">
           <div class="nome"><i>💃</i><a class="vai" href="https://www.instagram.com/p/DeaLi7PjS9X/" target="_blank" rel="noopener nofollow">Latin night + liscio</a></div>
-          <div class="dove"><a href="/locale/decibel-club-chignolo-d-isola/">Decibel Club, Chignolo d'Isola</a> <span class="zona">Isola</span> <span class="verso">fonte ↗</span></div>
+          <div class="dove"><a href="/locale/decibel-club-chignolo-d-isola/">Decibel Club, Chignolo d'Isola</a> <span class="zona" data-z="Isola">Isola</span> <span class="verso">fonte ↗</span></div>
           <div class="kw"><span>latino</span><span>liscio</span><span>stage gratuito</span></div>
         </div>
         <div class="prezzo pay">13€</div>
@@ -412,7 +425,7 @@
         <div class="ora">22:00</div>
         <div class="corpo">
           <div class="nome"><i>💃</i><a class="vai" href="https://www.instagram.com/p/Deby16GABtV/" target="_blank" rel="noopener nofollow">Ritmo Latino Black &amp; White</a></div>
-          <div class="dove"><a href="/locale/amadeus-dancing-urgnano/">Amadeus Dancing, Urgnano</a> <span class="zona">Bassa</span> <span class="verso">fonte ↗</span></div>
+          <div class="dove"><a href="/locale/amadeus-dancing-urgnano/">Amadeus Dancing, Urgnano</a> <span class="zona" data-z="Bassa">Bassa</span> <span class="verso">fonte ↗</span></div>
           <div class="kw"><span>latino</span><span>dress code</span></div>
         </div>
         <div class="prezzo pay">13€</div>
@@ -420,7 +433,7 @@
         <div class="ora">22:30</div>
         <div class="corpo">
           <div class="nome"><i>🎧</i><a class="vai" href="https://www.instagram.com/reel/DeaBB8gtG8s/" target="_blank" rel="noopener nofollow">Chewing Gum</a></div>
-          <div class="dove"><a href="/locale/queen-club-seriate/">Queen Club, Seriate</a> <span class="zona">Centro</span> <span class="verso">fonte ↗</span></div>
+          <div class="dove"><a href="/locale/queen-club-seriate/">Queen Club, Seriate</a> <span class="zona" data-z="Centro">Centro</span> <span class="verso">fonte ↗</span></div>
           <div class="kw"><span>anni '90</span><span>anni 2000</span></div>
         </div>
         <div class="prezzo pay">da 13€</div>
@@ -428,21 +441,21 @@
         <div class="ora">22:30</div>
         <div class="corpo">
           <div class="nome"><i>🎸</i><a class="vai" href="https://www.eventi.bergamo.it/evento/%f0%9f%8e%b8-tht-in-concerto-joe-koala-osio-sopra/" target="_blank" rel="noopener nofollow">THT in concerto</a></div>
-          <div class="dove">Joe Koala, Osio Sopra <span class="zona">Bassa</span> <span class="verso">fonte ↗</span></div>
+          <div class="dove">Joe Koala, Osio Sopra <span class="zona" data-z="Bassa">Bassa</span> <span class="verso">fonte ↗</span></div>
         </div>
         <div class="prezzo nd">n.d.</div>
       </li><li data-cat="dj">
         <div class="ora">23:00</div>
         <div class="corpo">
           <div class="nome"><i>🎧</i><a class="vai" href="https://www.eventi.bergamo.it/evento/%f0%9f%95%ba-musica-con-dj-bova-e-mp-voice-like-it-cenate-sotto-app-bergamo-it-likeitcenatesotto/" target="_blank" rel="noopener nofollow">Dj Bova e Mp Voice</a></div>
-          <div class="dove"><a href="/locale/like-it-cenate-sotto/">Like It, Cenate Sotto</a> <span class="zona">Valli</span> <span class="verso">fonte ↗</span></div>
+          <div class="dove"><a href="/locale/like-it-cenate-sotto/">Like It, Cenate Sotto</a> <span class="zona" data-z="Valli">Valli</span> <span class="verso">fonte ↗</span></div>
         </div>
         <div class="prezzo nd">n.d.</div>
       </li><li data-cat="dj">
         <div class="ora">23:00</div>
         <div class="corpo">
           <div class="nome"><i>🎧</i><a class="vai" href="https://www.instagram.com/p/DeZJ9DKqNvq/" target="_blank" rel="noopener nofollow">Oktober Fest afro</a></div>
-          <div class="dove"><a href="/locale/sabbie-mobili-chignolo-d-isola/">Sabbie Mobili, Chignolo d'Isola</a> <span class="zona">Isola</span> <span class="verso">fonte ↗</span></div>
+          <div class="dove"><a href="/locale/sabbie-mobili-chignolo-d-isola/">Sabbie Mobili, Chignolo d'Isola</a> <span class="zona" data-z="Isola">Isola</span> <span class="verso">fonte ↗</span></div>
           <div class="kw"><span>afro</span><span>world music</span></div>
         </div>
         <div class="prezzo pay">15€</div>
@@ -450,7 +463,7 @@
         <div class="ora">23:00</div>
         <div class="corpo">
           <div class="nome"><i>🎧</i><a class="vai" href="https://www.eventi.bergamo.it/evento/%f0%9f%95%ba-revival-con-dj-castagna-e-miki-mous-dieci-10-grassobbio-app-bergamo-it-dieci10grassobbio/" target="_blank" rel="noopener nofollow">Revival con Castagna e Miki Mous</a></div>
-          <div class="dove">Dieci 10, Grassobbio <span class="zona">Centro</span> <span class="verso">fonte ↗</span></div>
+          <div class="dove">Dieci 10, Grassobbio <span class="zona" data-z="Centro">Centro</span> <span class="verso">fonte ↗</span></div>
           <div class="kw"><span>revival</span></div>
         </div>
         <div class="prezzo nd">n.d.</div>
@@ -458,7 +471,7 @@
         <div class="ora">23:30</div>
         <div class="corpo">
           <div class="nome"><i>🎧</i><a class="vai" href="https://www.instagram.com/reel/Dd3xGHEid6G/" target="_blank" rel="noopener nofollow">Bolgia 24th Birthday: Joseph Capriati</a></div>
-          <div class="dove"><a href="/locale/bolgia-osio-sopra/">Bolgia, Osio Sopra</a> <span class="zona">Bassa</span> <span class="verso">fonte ↗</span></div>
+          <div class="dove"><a href="/locale/bolgia-osio-sopra/">Bolgia, Osio Sopra</a> <span class="zona" data-z="Bassa">Bassa</span> <span class="verso">fonte ↗</span></div>
           <div class="kw"><span>techno</span><span>compleanno</span></div>
         </div>
         <div class="prezzo pay">25€</div>
@@ -466,14 +479,14 @@
         <div class="ora">—</div>
         <div class="corpo">
           <div class="nome"><i>🎧</i><a class="vai" href="https://www.instagram.com/reel/DeTlEffApFh/" target="_blank" rel="noopener nofollow">Bù 11th Birthday Party</a></div>
-          <div class="dove">Bù Cheese Bar, Bergamo <span class="zona">Centro</span> <span class="verso">fonte ↗</span></div>
+          <div class="dove">Bù Cheese Bar, Bergamo <span class="zona" data-z="Centro">Centro</span> <span class="verso">fonte ↗</span></div>
         </div>
         <div class="prezzo nd">n.d.</div>
       </li><li data-cat="altro">
         <div class="ora">—</div>
         <div class="corpo">
           <div class="nome"><i>✨</i><a class="vai" href="https://www.instagram.com/p/DeBX397CZAR/" target="_blank" rel="noopener nofollow">Karaoke con Tania</a></div>
-          <div class="dove">Badaboom, Verdellino <span class="zona">Bassa</span> <span class="verso">fonte ↗</span></div>
+          <div class="dove">Badaboom, Verdellino <span class="zona" data-z="Bassa">Bassa</span> <span class="verso">fonte ↗</span></div>
           <div class="kw"><span>karaoke</span></div>
         </div>
         <div class="prezzo nd">n.d.</div>
@@ -481,14 +494,14 @@
         <div class="ora">—</div>
         <div class="corpo">
           <div class="nome"><i>🎧</i><a class="vai" href="https://www.instagram.com/reel/DeeOBSUFDfz/" target="_blank" rel="noopener nofollow">Kawabonga Party</a></div>
-          <div class="dove"><a href="/locale/thanka-seriate/">Thanka, Seriate</a> <span class="zona">Centro</span> <span class="verso">fonte ↗</span></div>
+          <div class="dove"><a href="/locale/thanka-seriate/">Thanka, Seriate</a> <span class="zona" data-z="Centro">Centro</span> <span class="verso">fonte ↗</span></div>
         </div>
         <div class="prezzo nd">n.d.</div>
       </li><li data-cat="sagra">
         <div class="ora">—</div>
         <div class="corpo">
           <div class="nome"><i>🎉</i><a class="vai" href="https://www.instagram.com/p/DeSQGp6iBLL/" target="_blank" rel="noopener nofollow">Oktotemfest</a></div>
-          <div class="dove"><a href="/locale/totem-brewing-scanzorosciate/">Totem Brewing, Scanzorosciate</a> <span class="zona">Centro</span> <span class="verso">fonte ↗</span></div>
+          <div class="dove"><a href="/locale/totem-brewing-scanzorosciate/">Totem Brewing, Scanzorosciate</a> <span class="zona" data-z="Centro">Centro</span> <span class="verso">fonte ↗</span></div>
           <div class="kw"><span>birra</span><span>cucina bavarese</span></div>
         </div>
         <div class="prezzo nd">n.d.</div>
@@ -496,7 +509,7 @@
         <div class="ora">—</div>
         <div class="corpo">
           <div class="nome"><i>🎧</i><a class="vai" href="https://www.instagram.com/p/DeXIkfiDtpD/" target="_blank" rel="noopener nofollow">Pleasure + Sommet Night</a></div>
-          <div class="dove"><a href="/locale/vibe-club-treviolo/">Vibe Club, Treviolo</a> <span class="zona">Centro</span> <span class="verso">fonte ↗</span></div>
+          <div class="dove"><a href="/locale/vibe-club-treviolo/">Vibe Club, Treviolo</a> <span class="zona" data-z="Centro">Centro</span> <span class="verso">fonte ↗</span></div>
         </div>
         <div class="prezzo nd">n.d.</div>
       </li></ul>
@@ -506,11 +519,12 @@
     <footer class="piede">
     <div class="occhiello"><span>Scrivici</span></div>
     <div class="contatti"><a href="https://instagram.com/eventibergamo" rel="noopener">@eventibergamo</a></div>
-    <div class="trame"><a href="/oggi/">Oggi</a><a href="/weekend/">Weekend</a><a href="/santa-lucia-bergamo/">Santa Lucia</a><a href="/mercatini-di-natale-bergamo/">Mercatini di Natale</a><a href="/capodanno-bergamo/">Capodanno</a><a href="/2026/12/">Dicembre 2026</a><a href="/cinema/">Cinema</a><a href="/discoteche/">Discoteche</a><a href="/zona/centro/">Centro</a><a href="/zona/valli/">Valli</a><a href="/zona/bassa/">Bassa</a><a href="/zona/isola/">Isola</a><a href="/categoria/dj/">Dj set / party</a><a href="/categoria/live/">Concerti e live</a><a href="/categoria/incontro/">Incontri e libri</a><a href="/categoria/sagra/">Sagre e feste</a><a href="/categoria/altro/">Altro</a><a href="/categoria/teatro/">Teatro e spettacoli</a><a href="/categoria/mercatino/">Mercatini</a><a href="/categoria/cinema/">Cinema e proiezioni</a><a href="/categoria/visita/">Visite guidate</a><a href="/categoria/famiglia/">Con i bambini</a><a href="/categoria/aperitivo/">Aperitivi e serate</a><a href="/categoria/cena/">Cene e degustazioni</a><a href="/categoria/danza/">Danza</a><a href="/categoria/laboratorio/">Laboratori</a><a href="/categoria/sport/">Sport e outdoor</a><a href="/categoria/mostra/">Mostre e arte</a><a href="/categoria/torneo/">Giochi e tornei</a><a href="/archivio/">Archivio</a></div>
     <p class="minuto">
       Dove c'è scritto <strong>n.d.</strong> il prezzo non è pubblicato dalle fonti: chiedi all'ingresso.
-      Gli orari possono cambiare — verifica sempre sul canale dell'organizzatore.<br>
-      <a href="/">Home</a> · <a href="/archivio/">Archivio</a> · <a href="/privacy/">Privacy e cookie</a> · Bergamo, città e provincia.</p>
+      Gli orari possono cambiare — verifica sempre sul canale dell'organizzatore.</p>
+    <p class="minuto"><a href="/">Home</a> · <a href="/cinema/">Cinema</a> · <a href="/archivio/">Archivio</a> · <a href="/privacy/">Privacy e cookie</a></p>
+    <p class="minuto piede-link"><a href="/stasera/">Stasera</a> · <a href="/gratis/">Gratis</a> · <a href="/concerti/">Concerti</a> · <a href="/bambini/">Con i bambini</a> · <a href="/aperitivi/">Aperitivi</a> · <a href="/serate-fisse/">Serate fisse</a> · <a href="/locandine/">Locandine</a> · <a href="/artisti/">Dj e artisti</a> · <a href="/calendari/">Calendari</a> · <a href="/numeri/">Bergamo in numeri</a> · <a href="/per-i-locali/">Per i locali</a></p>
+    <p class="minuto aspetto">Aspetto: <button type="button" class="link" data-aspetto="g" aria-pressed="false">Testo più grande</button> · <button type="button" class="link" data-aspetto="c" aria-pressed="false">Alto contrasto</button></p>
   </footer>
   </main>
 <script type="application/ld+json">{"@context":"https://schema.org","@type":"ItemList","name":"Eventi a Bergamo — sabato 17 ottobre 2026","itemListElement":[{"@type":"ListItem","position":1,"item":{"@type":"Event","name":"Lova","startDate":"2026-10-17T00:00:00+02:00","eventStatus":"https://schema.org/EventScheduled","eventAttendanceMode":"https://schema.org/OfflineEventAttendanceMode","location":{"@type":"Place","name":"Hype Club","address":{"@type":"PostalAddress","addressRegion":"BG","addressCountry":"IT","addressLocality":"Cortenuova"}},"url":"https://eventibergamo.it/2026/10/17-sabato/"}},{"@type":"ListItem","position":2,"item":{"@type":"Event","name":"Mercatino delle pulci","startDate":"2026-10-17T08:00:00+02:00","eventStatus":"https://schema.org/EventScheduled","eventAttendanceMode":"https://schema.org/OfflineEventAttendanceMode","location":{"@type":"Place","name":"Piazza Manzù","address":{"@type":"PostalAddress","addressRegion":"BG","addressCountry":"IT","addressLocality":"Clusone"}},"url":"https://eventibergamo.it/2026/10/17-sabato/","keywords":"vintage"}},{"@type":"ListItem","position":3,"item":{"@type":"Event","name":"Aspettando Fotografica","startDate":"2026-10-17T10:00:00+02:00","eventStatus":"https://schema.org/EventScheduled","eventAttendanceMode":"https://schema.org/OfflineEventAttendanceMode","location":{"@type":"Place","name":"Monastero del Carmine","address":{"@type":"PostalAddress","addressRegion":"BG","addressCountry":"IT","addressLocality":"Bergamo"}},"url":"https://eventibergamo.it/2026/10/17-sabato/","keywords":"fotografia"}},{"@type":"ListItem","position":4,"item":{"@type":"Event","name":"Festa della Mela","startDate":"2026-10-17T10:00:00+02:00","eventStatus":"https://schema.org/EventScheduled","eventAttendanceMode":"https://schema.org/OfflineEventAttendanceMode","location":{"@type":"Place","name":"Piazza IV Novembre","address":{"@type":"PostalAddress","addressRegion":"BG","addressCountry":"IT","addressLocality":"Moio de' Calvi"}},"url":"https://eventibergamo.it/2026/10/17-sabato/","keywords":"mele, degustazione"}},{"@type":"ListItem","position":5,"item":{"@type":"Event","name":"Halloween in fattoria","startDate":"2026-10-17T10:00:00+02:00","eventStatus":"https://schema.org/EventScheduled","eventAttendanceMode":"https://schema.org/OfflineEventAttendanceMode","location":{"@type":"Place","name":"Cascina Pezzoli","address":{"@type":"PostalAddress","addressRegion":"BG","addressCountry":"IT","addressLocality":"Treviglio"}},"url":"https://eventibergamo.it/2026/10/17-sabato/","keywords":"laboratori"}},{"@type":"ListItem","position":6,"item":{"@type":"Event","name":"Bergamo Brick City","startDate":"2026-10-17T14:00:00+02:00","eventStatus":"https://schema.org/EventScheduled","eventAttendanceMode":"https://schema.org/OfflineEventAttendanceMode","location":{"@type":"Place","name":"Cittadella dello Sport","address":{"@type":"PostalAddress","addressRegion":"BG","addressCountry":"IT","addressLocality":"Bergamo"}},"url":"https://eventibergamo.it/2026/10/17-sabato/","keywords":"lego"}},{"@type":"ListItem","position":7,"item":{"@type":"Event","name":"Festa della castagna","startDate":"2026-10-17T14:00:00+02:00","eventStatus":"https://schema.org/EventScheduled","eventAttendanceMode":"https://schema.org/OfflineEventAttendanceMode","location":{"@type":"Place","name":"Piazza della Chiesa","address":{"@type":"PostalAddress","addressRegion":"BG","addressCountry":"IT","addressLocality":"Selvino"}},"url":"https://eventibergamo.it/2026/10/17-sabato/","keywords":"castagne, folk"}},{"@type":"ListItem","position":8,"item":{"@type":"Event","name":"Safari urbano in Città Alta","startDate":"2026-10-17T14:30:00+02:00","eventStatus":"https://schema.org/EventScheduled","eventAttendanceMode":"https://schema.org/OfflineEventAttendanceMode","location":{"@type":"Place","name":"Bergamo Alta","address":{"@type":"PostalAddress","addressRegion":"BG","addressCountry":"IT","addressLocality":"Bergamo"}},"url":"https://eventibergamo.it/2026/10/17-sabato/"}},{"@type":"ListItem","position":9,"item":{"@type":"Event","name":"Caldarroste solidali degli Alpini","startDate":"2026-10-17T15:00:00+02:00","eventStatus":"https://schema.org/EventScheduled","eventAttendanceMode":"https://schema.org/OfflineEventAttendanceMode","location":{"@type":"Place","name":"Via IV Novembre","address":{"@type":"PostalAddress","addressRegion":"BG","addressCountry":"IT","addressLocality":"Paladina"}},"url":"https://eventibergamo.it/2026/10/17-sabato/","keywords":"castagne, solidale"}},{"@type":"ListItem","position":10,"item":{"@type":"Event","name":"Castanea 2026","startDate":"2026-10-17T15:00:00+02:00","eventStatus":"https://schema.org/EventScheduled","eventAttendanceMode":"https://schema.org/OfflineEventAttendanceMode","location":{"@type":"Place","name":"Varie sedi","address":{"@type":"PostalAddress","addressRegion":"BG","addressCountry":"IT","addressLocality":"Pradalunga"}},"url":"https://eventibergamo.it/2026/10/17-sabato/","keywords":"castagne"}},{"@type":"ListItem","position":11,"item":{"@type":"Event","name":"Emozioni di Valcalepio","startDate":"2026-10-17T15:00:00+02:00","eventStatus":"https://schema.org/EventScheduled","eventAttendanceMode":"https://schema.org/OfflineEventAttendanceMode","location":{"@type":"Place","name":"Villa Carrara","address":{"@type":"PostalAddress","addressRegion":"BG","addressCountry":"IT","addressLocality":"Villa di Serio"}},"url":"https://eventibergamo.it/2026/10/17-sabato/","keywords":"vino, degustazione"}},{"@type":"ListItem","position":12,"item":{"@type":"Event","name":"LovereArts: sospesi tra acqua e vento","startDate":"2026-10-17T15:00:00+02:00","eventStatus":"https://schema.org/EventScheduled","eventAttendanceMode":"https://schema.org/OfflineEventAttendanceMode","location":{"@type":"Place","name":"Centro storico","address":{"@type":"PostalAddress","addressRegion":"BG","addressCountry":"IT","addressLocality":"Lovere"}},"url":"https://eventibergamo.it/2026/10/17-sabato/","keywords":"arte, musica"}},{"@type":"ListItem","position":13,"item":{"@type":"Event","name":"Sorsi & Morsi in cantina","startDate":"2026-10-17T15:00:00+02:00","eventStatus":"https://schema.org/EventScheduled","eventAttendanceMode":"https://schema.org/OfflineEventAttendanceMode","location":{"@type":"Place","name":"Az. Agricola Martinì","address":{"@type":"PostalAddress","addressRegion":"BG","addressCountry":"IT","addressLocality":"Scanzorosciate"}},"url":"https://eventibergamo.it/2026/10/17-sabato/","keywords":"degustazione, vino"}},{"@type":"ListItem","position":14,"item":{"@type":"Event","name":"Crespi d'Adda sotto le stelle","startDate":"2026-10-17T16:00:00+02:00","eventStatus":"https://schema.org/EventScheduled","eventAttendanceMode":"https://schema.org/OfflineEventAttendanceMode","location":{"@type":"Place","name":"Villaggio operaio","address":{"@type":"PostalAddress","addressRegion":"BG","addressCountry":"IT","addressLocality":"Capriate San Gervasio"}},"url":"https://eventibergamo.it/2026/10/17-sabato/","keywords":"unesco"}},{"@type":"ListItem","position":15,"item":{"@type":"Event","name":"Festa delle castagne","startDate":"2026-10-17T16:00:00+02:00","eventStatus":"https://schema.org/EventScheduled","eventAttendanceMode":"https://schema.org/OfflineEventAttendanceMode","location":{"@type":"Place","name":"Paese","address":{"@type":"PostalAddress","addressRegion":"BG","addressCountry":"IT","addressLocality":"Branzi"}},"url":"https://eventibergamo.it/2026/10/17-sabato/","keywords":"castagne, toro meccanico"}},{"@type":"ListItem","position":16,"item":{"@type":"Event","name":"Liriche dal mondo","startDate":"2026-10-17T16:30:00+02:00","eventStatus":"https://schema.org/EventScheduled","eventAttendanceMode":"https://schema.org/OfflineEventAttendanceMode","location":{"@type":"Place","name":"Sala Alfredo Piatti","address":{"@type":"PostalAddress","addressRegion":"BG","addressCountry":"IT","addressLocality":"Bergamo"}},"url":"https://eventibergamo.it/2026/10/17-sabato/","keywords":"lirica"}},{"@type":"ListItem","position":17,"item":{"@type":"Event","name":"Eclissi Fest","startDate":"2026-10-17T17:00:00+02:00","eventStatus":"https://schema.org/EventScheduled","eventAttendanceMode":"https://schema.org/OfflineEventAttendanceMode","location":{"@type":"Place","name":"Druso","address":{"@type":"PostalAddress","addressRegion":"BG","addressCountry":"IT","addressLocality":"Ranica"}},"url":"https://eventibergamo.it/2026/10/17-sabato/"}},{"@type":"ListItem","position":18,"item":{"@type":"Event","name":"Le 3 chiese sconsacrate di Bergamo bassa","startDate":"2026-10-17T18:00:00+02:00","eventStatus":"https://schema.org/EventScheduled","eventAttendanceMode":"https://schema.org/OfflineEventAttendanceMode","location":{"@type":"Place","name":"Via Camozzi / Borgo Palazzo","address":{"@type":"PostalAddress","addressRegion":"BG","addressCountry":"IT","addressLocality":"Bergamo"}},"url":"https://eventibergamo.it/2026/10/17-sabato/"}},{"@type":"ListItem","position":19,"item":{"@type":"Event","name":"Toilet Camp","startDate":"2026-10-17T18:00:00+02:00","eventStatus":"https://schema.org/EventScheduled","eventAttendanceMode":"https://schema.org/OfflineEventAttendanceMode","location":{"@type":"Place","name":"Ninfea Social Club","address":{"@type":"PostalAddress","addressRegion":"BG","addressCountry":"IT","addressLocality":"Sorisole"}},"url":"https://eventibergamo.it/2026/10/17-sabato/","keywords":"queer, pop, anni 2000"}},{"@type":"ListItem","position":20,"item":{"@type":"Event","name":"Night of Eagles","startDate":"2026-10-17T18:30:00+02:00","eventStatus":"https://schema.org/EventScheduled","eventAttendanceMode":"https://schema.org/OfflineEventAttendanceMode","location":{"@type":"Place","name":"Majorelle Lounge","address":{"@type":"PostalAddress","addressRegion":"BG","addressCountry":"IT","addressLocality":"Bergamo"}},"url":"https://eventibergamo.it/2026/10/17-sabato/","keywords":"albanese"}},{"@type":"ListItem","position":21,"item":{"@type":"Event","name":"Caioktoberfest","startDate":"2026-10-17T19:30:00+02:00","eventStatus":"https://schema.org/EventScheduled","eventAttendanceMode":"https://schema.org/OfflineEventAttendanceMode","location":{"@type":"Place","name":"Bar da Caio","address":{"@type":"PostalAddress","addressRegion":"BG","addressCountry":"IT","addressLocality":"Osio Sotto"}},"url":"https://eventibergamo.it/2026/10/17-sabato/","keywords":"birra, cucina bavarese"}},{"@type":"ListItem","position":22,"item":{"@type":"Event","name":"Barocco senza tempo","startDate":"2026-10-17T20:30:00+02:00","eventStatus":"https://schema.org/EventScheduled","eventAttendanceMode":"https://schema.org/OfflineEventAttendanceMode","location":{"@type":"Place","name":"Chiesa di San Bartolomeo","address":{"@type":"PostalAddress","addressRegion":"BG","addressCountry":"IT","addressLocality":"Almenno San Bartolomeo"}},"url":"https://eventibergamo.it/2026/10/17-sabato/","keywords":"barocco"}},{"@type":"ListItem","position":23,"item":{"@type":"Event","name":"Illusion","startDate":"2026-10-17T20:30:00+02:00","eventStatus":"https://schema.org/EventScheduled","eventAttendanceMode":"https://schema.org/OfflineEventAttendanceMode","location":{"@type":"Place","name":"Auditorium del Seminario","address":{"@type":"PostalAddress","addressRegion":"BG","addressCountry":"IT","addressLocality":"Bergamo"}},"url":"https://eventibergamo.it/2026/10/17-sabato/","keywords":"magia"}},{"@type":"ListItem","position":24,"item":{"@type":"Event","name":"One Shot Rock Band","startDate":"2026-10-17T20:30:00+02:00","eventStatus":"https://schema.org/EventScheduled","eventAttendanceMode":"https://schema.org/OfflineEventAttendanceMode","location":{"@type":"Place","name":"Fondaco del Sale","address":{"@type":"PostalAddress","addressRegion":"BG","addressCountry":"IT","addressLocality":"Bergamo"}},"url":"https://eventibergamo.it/2026/10/17-sabato/","keywords":"rock, anni '70, anni '80"}},{"@type":"ListItem","position":25,"item":{"@type":"Event","name":"Saturno e il cielo d'autunno","startDate":"2026-10-17T20:30:00+02:00","eventStatus":"https://schema.org/EventScheduled","eventAttendanceMode":"https://schema.org/OfflineEventAttendanceMode","location":{"@type":"Place","name":"Torre del Sole","address":{"@type":"PostalAddress","addressRegion":"BG","addressCountry":"IT","addressLocality":"Brembate di Sopra"}},"url":"https://eventibergamo.it/2026/10/17-sabato/","keywords":"telescopio"}},{"@type":"ListItem","position":26,"item":{"@type":"Event","name":"Il diritto di vivere in pace","startDate":"2026-10-17T20:45:00+02:00","eventStatus":"https://schema.org/EventScheduled","eventAttendanceMode":"https://schema.org/OfflineEventAttendanceMode","location":{"@type":"Place","name":"Teatro alle Grazie","address":{"@type":"PostalAddress","addressRegion":"BG","addressCountry":"IT","addressLocality":"Bergamo"}},"url":"https://eventibergamo.it/2026/10/17-sabato/","keywords":"musica, illustrazione"}},{"@type":"ListItem","position":27,"item":{"@type":"Event","name":"Musica Mirabilis: Legrenzi","startDate":"2026-10-17T20:45:00+02:00","eventStatus":"https://schema.org/EventScheduled","eventAttendanceMode":"https://schema.org/OfflineEventAttendanceMode","location":{"@type":"Place","name":"Chiesa San Defendente","address":{"@type":"PostalAddress","addressRegion":"BG","addressCountry":"IT","addressLocality":"Clusone"}},"url":"https://eventibergamo.it/2026/10/17-sabato/","keywords":"barocco"}},{"@type":"ListItem","position":28,"item":{"@type":"Event","name":"Concerto d'organo: John Challenger","startDate":"2026-10-17T21:00:00+02:00","eventStatus":"https://schema.org/EventScheduled","eventAttendanceMode":"https://schema.org/OfflineEventAttendanceMode","location":{"@type":"Place","name":"PIME","address":{"@type":"PostalAddress","addressRegion":"BG","addressCountry":"IT","addressLocality":"Sotto il Monte"}},"url":"https://eventibergamo.it/2026/10/17-sabato/","keywords":"organo"}},{"@type":"ListItem","position":29,"item":{"@type":"Event","name":"Cori Alpa Cai e Vocilassù","startDate":"2026-10-17T21:00:00+02:00","eventStatus":"https://schema.org/EventScheduled","eventAttendanceMode":"https://schema.org/OfflineEventAttendanceMode","location":{"@type":"Place","name":"Chiesa dei Santi Fermo e Rustico","address":{"@type":"PostalAddress","addressRegion":"BG","addressCountry":"IT","addressLocality":"Caravaggio"}},"url":"https://eventibergamo.it/2026/10/17-sabato/","keywords":"coro"}},{"@type":"ListItem","position":30,"item":{"@type":"Event","name":"Francesco Zazza dj set","startDate":"2026-10-17T21:00:00+02:00","eventStatus":"https://schema.org/EventScheduled","eventAttendanceMode":"https://schema.org/OfflineEventAttendanceMode","location":{"@type":"Place","name":"Mint Lounge Bar","address":{"@type":"PostalAddress","addressRegion":"BG","addressCountry":"IT","addressLocality":"Chiuduno"}},"url":"https://eventibergamo.it/2026/10/17-sabato/"}},{"@type":"ListItem","position":31,"item":{"@type":"Event","name":"House night in veranda","startDate":"2026-10-17T21:00:00+02:00","eventStatus":"https://schema.org/EventScheduled","eventAttendanceMode":"https://schema.org/OfflineEventAttendanceMode","location":{"@type":"Place","name":"Ducoli Cafè","address":{"@type":"PostalAddress","addressRegion":"BG","addressCountry":"IT","addressLocality":"Costa Volpino"}},"url":"https://eventibergamo.it/2026/10/17-sabato/","keywords":"house"}},{"@type":"ListItem","position":32,"item":{"@type":"Event","name":"I Miràcoi del frà","startDate":"2026-10-17T21:00:00+02:00","eventStatus":"https://schema.org/EventScheduled","eventAttendanceMode":"https://schema.org/OfflineEventAttendanceMode","location":{"@type":"Place","name":"Teatro Filodrammatici","address":{"@type":"PostalAddress","addressRegion":"BG","addressCountry":"IT","addressLocality":"Treviglio"}},"url":"https://eventibergamo.it/2026/10/17-sabato/","keywords":"dialetto, commedia"}},{"@type":"ListItem","position":33,"item":{"@type":"Event","name":"Il profumo","startDate":"2026-10-17T21:00:00+02:00","eventStatus":"https://schema.org/EventScheduled","eventAttendanceMode":"https://schema.org/OfflineEventAttendanceMode","location":{"@type":"Place","name":"Meccanotecnica","address":{"@type":"PostalAddress","addressRegion":"BG","addressCountry":"IT","addressLocality":"Torre de' Roveri"}},"url":"https://eventibergamo.it/2026/10/17-sabato/","keywords":"teatrolettura, elettronica"}},{"@type":"ListItem","position":34,"item":{"@type":"Event","name":"Notte della Cultura sul lago","startDate":"2026-10-17T21:00:00+02:00","eventStatus":"https://schema.org/EventScheduled","eventAttendanceMode":"https://schema.org/OfflineEventAttendanceMode","location":{"@type":"Place","name":"Auditorium Civico","address":{"@type":"PostalAddress","addressRegion":"BG","addressCountry":"IT","addressLocality":"Predore"}},"url":"https://eventibergamo.it/2026/10/17-sabato/","keywords":"banda"}},{"@type":"ListItem","position":35,"item":{"@type":"Event","name":"Un tuffo all'insù","startDate":"2026-10-17T21:00:00+02:00","eventStatus":"https://schema.org/EventScheduled","eventAttendanceMode":"https://schema.org/OfflineEventAttendanceMode","location":{"@type":"Place","name":"Cineteatro Verdi","address":{"@type":"PostalAddress","addressRegion":"BG","addressCountry":"IT","addressLocality":"Bonate Sopra"}},"url":"https://eventibergamo.it/2026/10/17-sabato/"}},{"@type":"ListItem","position":36,"item":{"@type":"Event","name":"Afro con Pedros e Pier Kuce","startDate":"2026-10-17T21:30:00+02:00","eventStatus":"https://schema.org/EventScheduled","eventAttendanceMode":"https://schema.org/OfflineEventAttendanceMode","location":{"@type":"Place","name":"Macao Clubbing","address":{"@type":"PostalAddress","addressRegion":"BG","addressCountry":"IT","addressLocality":"Mozzo"}},"url":"https://eventibergamo.it/2026/10/17-sabato/","keywords":"afro"}},{"@type":"ListItem","position":37,"item":{"@type":"Event","name":"Ararat Ensemble Orchestra","startDate":"2026-10-17T21:30:00+02:00","eventStatus":"https://schema.org/EventScheduled","eventAttendanceMode":"https://schema.org/OfflineEventAttendanceMode","location":{"@type":"Place","name":"Circolo Fratellanza","address":{"@type":"PostalAddress","addressRegion":"BG","addressCountry":"IT","addressLocality":"Casnigo"}},"url":"https://eventibergamo.it/2026/10/17-sabato/"}},{"@type":"ListItem","position":38,"item":{"@type":"Event","name":"Dr Faust & The Coffee House","startDate":"2026-10-17T21:30:00+02:00","eventStatus":"https://schema.org/EventScheduled","eventAttendanceMode":"https://schema.org/OfflineEventAttendanceMode","location":{"@type":"Place","name":"Dieci 10","address":{"@type":"PostalAddress","addressRegion":"BG","addressCountry":"IT","addressLocality":"Grassobbio"}},"url":"https://eventibergamo.it/2026/10/17-sabato/"}},{"@type":"ListItem","position":39,"item":{"@type":"Event","name":"Festa dei Mortini: dj Prisly","startDate":"2026-10-17T21:30:00+02:00","eventStatus":"https://schema.org/EventScheduled","eventAttendanceMode":"https://schema.org/OfflineEventAttendanceMode","location":{"@type":"Place","name":"Via Mortini","address":{"@type":"PostalAddress","addressRegion":"BG","addressCountry":"IT","addressLocality":"Carobbio degli Angeli"}},"url":"https://eventibergamo.it/2026/10/17-sabato/"}},{"@type":"ListItem","position":40,"item":{"@type":"Event","name":"Mr. Feedback plays Led Zeppelin","startDate":"2026-10-17T21:30:00+02:00","eventStatus":"https://schema.org/EventScheduled","eventAttendanceMode":"https://schema.org/OfflineEventAttendanceMode","location":{"@type":"Place","name":"NXT Station","address":{"@type":"PostalAddress","addressRegion":"BG","addressCountry":"IT","addressLocality":"Bergamo"}},"url":"https://eventibergamo.it/2026/10/17-sabato/","offers":{"@type":"Offer","priceCurrency":"EUR","availability":"https://schema.org/InStock","url":"https://www.instagram.com/p/DegseDJCVtq/","price":"0"},"keywords":"tributo, classic rock"}},{"@type":"ListItem","position":41,"item":{"@type":"Event","name":"Raffa Band Tribute","startDate":"2026-10-17T21:30:00+02:00","eventStatus":"https://schema.org/EventScheduled","eventAttendanceMode":"https://schema.org/OfflineEventAttendanceMode","location":{"@type":"Place","name":"Torcio's","address":{"@type":"PostalAddress","addressRegion":"BG","addressCountry":"IT","addressLocality":"Villa di Serio"}},"url":"https://eventibergamo.it/2026/10/17-sabato/","keywords":"tributo"}},{"@type":"ListItem","position":42,"item":{"@type":"Event","name":"Zeroni: tributo Renato Zero","startDate":"2026-10-17T21:30:00+02:00","eventStatus":"https://schema.org/EventScheduled","eventAttendanceMode":"https://schema.org/OfflineEventAttendanceMode","location":{"@type":"Place","name":"Al Pascoletto","address":{"@type":"PostalAddress","addressRegion":"BG","addressCountry":"IT","addressLocality":"Mozzo"}},"url":"https://eventibergamo.it/2026/10/17-sabato/","keywords":"tributo"}},{"@type":"ListItem","position":43,"item":{"@type":"Event","name":"Birthday Alfred","startDate":"2026-10-17T22:00:00+02:00","eventStatus":"https://schema.org/EventScheduled","eventAttendanceMode":"https://schema.org/OfflineEventAttendanceMode","location":{"@type":"Place","name":"J Club","address":{"@type":"PostalAddress","addressRegion":"BG","addressCountry":"IT","addressLocality":"Ponte San Pietro"}},"url":"https://eventibergamo.it/2026/10/17-sabato/","keywords":"reggaeton, dembow, cumbia"}},{"@type":"ListItem","position":44,"item":{"@type":"Event","name":"Bucolic Party","startDate":"2026-10-17T22:00:00+02:00","eventStatus":"https://schema.org/EventScheduled","eventAttendanceMode":"https://schema.org/OfflineEventAttendanceMode","location":{"@type":"Place","name":"Ink Club","address":{"@type":"PostalAddress","addressRegion":"BG","addressCountry":"IT","addressLocality":"Bergamo"}},"url":"https://eventibergamo.it/2026/10/17-sabato/","keywords":"elettronica, funk, techno"}},{"@type":"ListItem","position":45,"item":{"@type":"Event","name":"Chéri x Jolie","startDate":"2026-10-17T22:00:00+02:00","eventStatus":"https://schema.org/EventScheduled","eventAttendanceMode":"https://schema.org/OfflineEventAttendanceMode","location":{"@type":"Place","name":"Caffè Latte","address":{"@type":"PostalAddress","addressRegion":"BG","addressCountry":"IT","addressLocality":"Suisio"}},"url":"https://eventibergamo.it/2026/10/17-sabato/","offers":{"@type":"Offer","priceCurrency":"EUR","availability":"https://schema.org/InStock","url":"https://www.instagram.com/reel/DecEn2qDX3e/","price":"0"}}},{"@type":"ListItem","position":46,"item":{"@type":"Event","name":"Dj Andy","startDate":"2026-10-17T22:00:00+02:00","eventStatus":"https://schema.org/EventScheduled","eventAttendanceMode":"https://schema.org/OfflineEventAttendanceMode","location":{"@type":"Place","name":"Officina del Luppolo","address":{"@type":"PostalAddress","addressRegion":"BG","addressCountry":"IT","addressLocality":"Dalmine"}},"url":"https://eventibergamo.it/2026/10/17-sabato/"}},{"@type":"ListItem","position":47,"item":{"@type":"Event","name":"Latin night + liscio","startDate":"2026-10-17T22:00:00+02:00","eventStatus":"https://schema.org/EventScheduled","eventAttendanceMode":"https://schema.org/OfflineEventAttendanceMode","location":{"@type":"Place","name":"Decibel Club","address":{"@type":"PostalAddress","addressRegion":"BG","addressCountry":"IT","addressLocality":"Chignolo d'Isola"}},"url":"https://eventibergamo.it/2026/10/17-sabato/","offers":{"@type":"Offer","priceCurrency":"EUR","availability":"https://schema.org/InStock","url":"https://www.instagram.com/p/DeaLi7PjS9X/","price":"13"},"keywords":"latino, liscio, stage gratuito"}},{"@type":"ListItem","position":48,"item":{"@type":"Event","name":"Ritmo Latino Black & White","startDate":"2026-10-17T22:00:00+02:00","eventStatus":"https://schema.org/EventScheduled","eventAttendanceMode":"https://schema.org/OfflineEventAttendanceMode","location":{"@type":"Place","name":"Amadeus Dancing","address":{"@type":"PostalAddress","addressRegion":"BG","addressCountry":"IT","addressLocality":"Urgnano"}},"url":"https://eventibergamo.it/2026/10/17-sabato/","offers":{"@type":"Offer","priceCurrency":"EUR","availability":"https://schema.org/InStock","url":"https://www.instagram.com/p/Deby16GABtV/","price":"13"},"keywords":"latino, dress code"}},{"@type":"ListItem","position":49,"item":{"@type":"Event","name":"Chewing Gum","startDate":"2026-10-17T22:30:00+02:00","eventStatus":"https://schema.org/EventScheduled","eventAttendanceMode":"https://schema.org/OfflineEventAttendanceMode","location":{"@type":"Place","name":"Queen Club","address":{"@type":"PostalAddress","addressRegion":"BG","addressCountry":"IT","addressLocality":"Seriate"}},"url":"https://eventibergamo.it/2026/10/17-sabato/","offers":{"@type":"Offer","priceCurrency":"EUR","availability":"https://schema.org/InStock","url":"https://www.instagram.com/reel/DeaBB8gtG8s/","priceSpecification":{"@type":"PriceSpecification","minPrice":13,"priceCurrency":"EUR"}},"keywords":"anni '90, anni 2000"}},{"@type":"ListItem","position":50,"item":{"@type":"Event","name":"THT in concerto","startDate":"2026-10-17T22:30:00+02:00","eventStatus":"https://schema.org/EventScheduled","eventAttendanceMode":"https://schema.org/OfflineEventAttendanceMode","location":{"@type":"Place","name":"Joe Koala","address":{"@type":"PostalAddress","addressRegion":"BG","addressCountry":"IT","addressLocality":"Osio Sopra"}},"url":"https://eventibergamo.it/2026/10/17-sabato/"}},{"@type":"ListItem","position":51,"item":{"@type":"Event","name":"Dj Bova e Mp Voice","startDate":"2026-10-17T23:00:00+02:00","eventStatus":"https://schema.org/EventScheduled","eventAttendanceMode":"https://schema.org/OfflineEventAttendanceMode","location":{"@type":"Place","name":"Like It","address":{"@type":"PostalAddress","addressRegion":"BG","addressCountry":"IT","addressLocality":"Cenate Sotto"}},"url":"https://eventibergamo.it/2026/10/17-sabato/"}},{"@type":"ListItem","position":52,"item":{"@type":"Event","name":"Oktober Fest afro","startDate":"2026-10-17T23:00:00+02:00","eventStatus":"https://schema.org/EventScheduled","eventAttendanceMode":"https://schema.org/OfflineEventAttendanceMode","location":{"@type":"Place","name":"Sabbie Mobili","address":{"@type":"PostalAddress","addressRegion":"BG","addressCountry":"IT","addressLocality":"Chignolo d'Isola"}},"url":"https://eventibergamo.it/2026/10/17-sabato/","offers":{"@type":"Offer","priceCurrency":"EUR","availability":"https://schema.org/InStock","url":"https://www.instagram.com/p/DeZJ9DKqNvq/","price":"15"},"keywords":"afro, world music"}},{"@type":"ListItem","position":53,"item":{"@type":"Event","name":"Revival con Castagna e Miki Mous","startDate":"2026-10-17T23:00:00+02:00","eventStatus":"https://schema.org/EventScheduled","eventAttendanceMode":"https://schema.org/OfflineEventAttendanceMode","location":{"@type":"Place","name":"Dieci 10","address":{"@type":"PostalAddress","addressRegion":"BG","addressCountry":"IT","addressLocality":"Grassobbio"}},"url":"https://eventibergamo.it/2026/10/17-sabato/","keywords":"revival"}},{"@type":"ListItem","position":54,"item":{"@type":"Event","name":"Bolgia 24th Birthday: Joseph Capriati","startDate":"2026-10-17T23:30:00+02:00","eventStatus":"https://schema.org/EventScheduled","eventAttendanceMode":"https://schema.org/OfflineEventAttendanceMode","location":{"@type":"Place","name":"Bolgia","address":{"@type":"PostalAddress","addressRegion":"BG","addressCountry":"IT","addressLocality":"Osio Sopra"}},"url":"https://eventibergamo.it/2026/10/17-sabato/","offers":{"@type":"Offer","priceCurrency":"EUR","availability":"https://schema.org/InStock","url":"https://www.instagram.com/reel/Dd3xGHEid6G/","price":"25"},"keywords":"techno, compleanno"}},{"@type":"ListItem","position":55,"item":{"@type":"Event","name":"Bù 11th Birthday Party","startDate":"2026-10-17","eventStatus":"https://schema.org/EventScheduled","eventAttendanceMode":"https://schema.org/OfflineEventAttendanceMode","location":{"@type":"Place","name":"Bù Cheese Bar","address":{"@type":"PostalAddress","addressRegion":"BG","addressCountry":"IT","addressLocality":"Bergamo"}},"url":"https://eventibergamo.it/2026/10/17-sabato/"}},{"@type":"ListItem","position":56,"item":{"@type":"Event","name":"Karaoke con Tania","startDate":"2026-10-17","eventStatus":"https://schema.org/EventScheduled","eventAttendanceMode":"https://schema.org/OfflineEventAttendanceMode","location":{"@type":"Place","name":"Badaboom","address":{"@type":"PostalAddress","addressRegion":"BG","addressCountry":"IT","addressLocality":"Verdellino"}},"url":"https://eventibergamo.it/2026/10/17-sabato/","keywords":"karaoke"}},{"@type":"ListItem","position":57,"item":{"@type":"Event","name":"Kawabonga Party","startDate":"2026-10-17","eventStatus":"https://schema.org/EventScheduled","eventAttendanceMode":"https://schema.org/OfflineEventAttendanceMode","location":{"@type":"Place","name":"Thanka","address":{"@type":"PostalAddress","addressRegion":"BG","addressCountry":"IT","addressLocality":"Seriate"}},"url":"https://eventibergamo.it/2026/10/17-sabato/"}},{"@type":"ListItem","position":58,"item":{"@type":"Event","name":"Oktotemfest","startDate":"2026-10-17","eventStatus":"https://schema.org/EventScheduled","eventAttendanceMode":"https://schema.org/OfflineEventAttendanceMode","location":{"@type":"Place","name":"Totem Brewing","address":{"@type":"PostalAddress","addressRegion":"BG","addressCountry":"IT","addressLocality":"Scanzorosciate"}},"url":"https://eventibergamo.it/2026/10/17-sabato/","keywords":"birra, cucina bavarese"}},{"@type":"ListItem","position":59,"item":{"@type":"Event","name":"Pleasure + Sommet Night","startDate":"2026-10-17","eventStatus":"https://schema.org/EventScheduled","eventAttendanceMode":"https://schema.org/OfflineEventAttendanceMode","location":{"@type":"Place","name":"Vibe Club","address":{"@type":"PostalAddress","addressRegion":"BG","addressCountry":"IT","addressLocality":"Treviolo"}},"url":"https://eventibergamo.it/2026/10/17-sabato/"}}]}</script>
@@ -523,7 +537,7 @@ if(v)v.hidden=false;
 if(o===q){var h=document.querySelector(".giorno.corrente");if(h)h.classList.add("oggi");}
 })();
 </script>
-<script src="/app.js?v=a74e2bb2a4"></script>
+<script src="/app.js?v=f527339a58"></script>
 <script>(function(){var r=new URLSearchParams(location.search).get("ref");if(r&&/^[a-z0-9-]{1,30}$/i.test(r))window.goatcounter={referrer:r};})();</script><script data-goatcounter="https://eventibergamo.goatcounter.com/count" async src="/conta.js"></script>
 </body>
 </html>

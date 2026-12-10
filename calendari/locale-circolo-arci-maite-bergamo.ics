@@ -1,0 +1,54 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//eventibergamo.it//calendari//IT
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+X-WR-CALNAME:Circolo Arci Maite\, Bergamo · Eventibergamo
+X-WR-TIMEZONE:Europe/Rome
+REFRESH-INTERVAL;VALUE=DURATION:PT12H
+X-PUBLISHED-TTL:PT12H
+BEGIN:VEVENT
+UID:2026-12-10-fallito@eventibergamo.it
+DTSTAMP:20261210T121400Z
+DTSTART:20261210T200000Z
+DTEND:20261210T220000Z
+SUMMARY:Fallito
+LOCATION:Circolo Arci Maite\, Bergamo
+DESCRIPTION:10€. Orari e fonte: https://eventibergamo.it/evento/2026-12-
+ 10-fallito/
+URL:https://eventibergamo.it/evento/2026-12-10-fallito/
+END:VEVENT
+BEGIN:VEVENT
+UID:2026-12-12-giovanni-artegiani@eventibergamo.it
+DTSTAMP:20261210T121400Z
+DTSTART:20261212T200000Z
+DTEND:20261212T220000Z
+SUMMARY:Giovanni Artegiani
+LOCATION:Circolo Arci Maite\, Bergamo
+DESCRIPTION:Prezzo n.d.. Orari e fonte: https://eventibergamo.it/evento/20
+ 26-12-12-giovanni-artegiani/
+URL:https://eventibergamo.it/evento/2026-12-12-giovanni-artegiani/
+END:VEVENT
+BEGIN:VEVENT
+UID:2026-12-17-secret-show@eventibergamo.it
+DTSTAMP:20261210T121400Z
+DTSTART:20261217T200000Z
+DTEND:20261217T220000Z
+SUMMARY:Secret show
+LOCATION:Circolo Arci Maite\, Bergamo
+DESCRIPTION:10€. Orari e fonte: https://eventibergamo.it/evento/2026-12-
+ 17-secret-show/
+URL:https://eventibergamo.it/evento/2026-12-17-secret-show/
+END:VEVENT
+BEGIN:VEVENT
+UID:2026-12-18-philosophical-performance@eventibergamo.it
+DTSTAMP:20261210T121400Z
+DTSTART:20261218T200000Z
+DTEND:20261218T220000Z
+SUMMARY:Philosophical performance
+LOCATION:Circolo Arci Maite\, Bergamo
+DESCRIPTION:Prezzo n.d.. Orari e fonte: https://eventibergamo.it/evento/20
+ 26-12-18-philosophical-performance/
+URL:https://eventibergamo.it/evento/2026-12-18-philosophical-performance/
+END:VEVENT
+END:VCALENDAR
