@@ -638,16 +638,14 @@ def pagina_numeri(tutti, giorni, dati, cat_tutte, base, oggi):
       {_classifica(top_locali)}
     </section>
 
-    <p class="minuto">Aggiornato a ogni giro del sito. Il file con tutti gli eventi è
-      <a href="/dati/archivio.json">/dati/archivio.json</a>.</p>
+    <p class="minuto">Aggiornato a ogni giro del sito.</p>
     {S.piede_statico(dati)}
   </main>'''
     data_ld = {"@context": "https://schema.org", "@type": "Dataset",
                "name": "Eventi a Bergamo e provincia pubblicati da Eventibergamo",
                "description": f"{len(passati)} eventi a Bergamo e provincia dal {dal} al {oggi}: data, ora, luogo, comune, zona, categoria, prezzo, fonte.",
                "url": base + "/numeri/", "spatialCoverage": "Provincia di Bergamo", "temporalCoverage": f"{dal}/{oggi}",
-               "isAccessibleForFree": True,
-               "distribution": {"@type": "DataDownload", "encodingFormat": "application/json", "contentUrl": base + "/dati/archivio.json"}}
+               "isAccessibleForFree": True}
     return S.pagina("Bergamo in numeri: quando, dove e quanto costano gli eventi | Eventibergamo",
                     S.taglia(f"{len(passati)} eventi a Bergamo e provincia dal {S.data_corta(dal)}: giorno per giorno, a che ora "
                              "cominciano, le categorie, la mappa dei locali, quanti sono gratis."),
