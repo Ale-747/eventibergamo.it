@@ -1321,11 +1321,15 @@ function caricaMappa() {
       import(MAPPA + "maplibre-gl.mjs"),
       caricaScript(MAPPA + "pmtiles.js"),
       caricaScript(MAPPA + "basemaps.js"),
+      // I caratteri delle scritte (numeri dei gruppi, nomi dei paesi) partono insieme al resto:
+      // la mappa li chiederebbe solo dopo le tessere, e su una rete lenta arrivavano ultimi.
+      ...CARATTERI_MAPPA.map((c) => fetch(MAPPA + "font/" + encodeURIComponent(c) + "/0-255.pbf").catch(() => null)),
       fetch("/dati/luoghi.json", { cache: "no-cache" }).then((r) => {
         if (!r.ok) throw new Error("luoghi.json " + r.status);   // senza luoghi la mappa sarebbe vuota
         return r.json();
       }),
-    ].map((p) => p.then(arrivato))).then(([ml, , , luoghi]) => {
+    ].map((p) => p.then(arrivato))).then(([ml, , , ...resto]) => {
+      const luoghi = resto[resto.length - 1];
       ml.addProtocol("pmtiles", new window.pmtiles.Protocol().tile);
       STATO.luoghi = luoghi;
       return ml;
@@ -1340,6 +1344,9 @@ function colore(nome) {
   return getComputedStyle(document.documentElement).getPropertyValue(nome).trim();
 }
 
+// Due caratteri soli: lo sfondo scrive tutto in Regular (prima anche Medium e Italic, tre file da
+// ~80 KB), i nostri numeri in Medium.
+const CARATTERI_MAPPA = ["Noto Sans Regular", "Noto Sans Medium"];
 function stileMappa() {
   const tema = chiaro() ? "light" : "dark";
   const base = location.origin + MAPPA;
@@ -1355,7 +1362,8 @@ function stileMappa() {
           + ' · <a href="https://protomaps.com" rel="noopener">Protomaps</a>',
       },
     },
-    layers: window.basemaps.layers("protomaps", window.basemaps.namedFlavor(tema), { lang: "it" }),
+    layers: window.basemaps.layers("protomaps", window.basemaps.namedFlavor(tema), { lang: "it" }).map((l) =>
+      l.layout?.["text-font"] ? { ...l, layout: { ...l.layout, "text-font": [CARATTERI_MAPPA[0]] } } : l),
   };
 }
 
@@ -1635,9 +1643,26 @@ async function apriMappa() {
   m.once("styledata", () => car.passo(60, 66));
   m.on("dataloading", (e) => { if (e.tile) { chieste += 1; tessere(); } });
   m.on("data", (e) => { if (e.tile) { arrivate = Math.min(arrivate + 1, chieste); tessere(); } });
-  m.once("load", () => car.fine());
+  // Il velo va via appena c'è qualcosa da guardare: lo stile e i nostri punti (subito), più il primo
+  // pezzo di sfondo o al massimo 3 secondi. Il resto dello sfondo arriva sotto gli occhi: su una
+  // rete lenta aspettare tutte le tessere voleva dire mezzo minuto di barra ferma.
+  let velo = false;
+  const togliVelo = () => { if (!velo) { velo = true; car.fine(); } };
+  m.once("load", togliVelo);
+  let punti = false;
+  // «style.load», non isStyleLoaded(): quella resta falsa finché non sono arrivate tutte le tessere.
+  const conPunti = () => {
+    if (punti) return;
+    punti = true;
+    mettiPunti();
+    setTimeout(togliVelo, 3000);
+    m.on("data", (e) => { if (e.tile && e.sourceId === "protomaps") togliVelo(); });
+  };
+  m.once("style.load", conPunti);
+  m.once("load", conPunti);
+  STATO.veloMappa = () => velo;
 
-  m.on("load", () => {
+  const mettiPunti = () => {
     const acc = colore("--acc") || "#D8FA3C";
     const fondo = colore("--bg") || "#141110";
     const testo = colore("--on-acc") || fondo;
@@ -1712,7 +1737,7 @@ async function apriMappa() {
       const punto = fs.find((f) => f.properties.ids === v.punto);
       if (punto) apriScheda(punto);
     }
-  });
+  };
 
   m.on("click", async (ev) => {
     const g = m.queryRenderedFeatures(ev.point, { layers: ["gruppi"] })[0];
@@ -1739,8 +1764,8 @@ async function apriMappa() {
      ResizeObserver e due resize ai frame dopo, così la tela prende la misura vera;
    - il telefono butta via la grafica (WebGL) quando la pagina va in secondo piano o è a corto di
      memoria, soprattutto su iPhone: se non torna da sola in un attimo, la mappa si rifà;
-   - le tessere non arrivano e la mappa non finisce mai di caricarsi: dopo 12 secondi si dice, con
-     un bottone per riprovare. */
+   - le tessere non arrivano e non si vede niente: dopo 20 secondi si dice, con un bottone per
+     riprovare (se i punti si vedono già non si dice: lo sfondo arriva da sé). */
 function rifaiMappa() {
   if (STATO.mappa) { try { STATO.mappa.remove(); } catch { /* già andata */ } STATO.mappa = null; }
   if (STATO.mappaAperta) apriMappa();
@@ -1753,11 +1778,12 @@ function salvagenteMappa(m, box, car) {
   let persa = null;
   m.on("webglcontextlost", () => { persa = setTimeout(() => { if (STATO.mappa === m) rifaiMappa(); }, 800); });
   m.on("webglcontextrestored", () => { clearTimeout(persa); persa = null; });
-  // Dopo 12 secondi senza mappa la schermata lo dice, e la barra resta dov'è.
+  // Dopo 20 secondi senza niente da vedere la schermata lo dice, e la barra resta dov'è. Se la
+  // mappa si vede già (il velo è andato), lo sfondo che finisce di arrivare non è un intoppo.
   const guardia = setTimeout(() => {
-    if (STATO.mappa !== m || m.loaded()) return;
+    if (STATO.mappa !== m || m.loaded() || STATO.veloMappa?.()) return;
     car.intoppo("La mappa ci mette più del solito: la connessione è lenta.", rifaiMappa);
-  }, 12000);
+  }, 20000);
   m.on("load", () => clearTimeout(guardia));
 }
 // Tornando alla pagina (app riaperta, schermo sbloccato) con la mappa aperta: se la grafica è

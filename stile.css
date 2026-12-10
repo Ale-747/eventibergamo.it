@@ -1652,3 +1652,16 @@ html.js main#app:not(.disegnato) > .caricamento {
 @media (max-width: 640px) { html.js main#app:not(.disegnato) > .caricamento { left: 18px; right: 18px; } }
 .car-barra { overflow: hidden; }
 @media (prefers-reduced-motion: reduce) { .car-punto, .car-barra i, .car-titolo, .car-scheda * { animation: none !important; } }
+
+/* ── Riga del marchio sui telefoni stretti (sotto i 420 px): EVENTIBERGAMO + Profilo + lingua non ci
+   stavano e la pagina si allargava oltre lo schermo (fino a 387 px su un 320/360/375), sballando
+   mappa e Scorri. Il marchio si stringe con lo schermo e, al limite, si accorcia; il resto non esce. ── */
+@media (max-width: 420px) {
+  .marchio > a { min-width: 0; flex: 0 1 auto; }
+  .marchio b { font-size: clamp(15px, calc(15px + (100vw - 320px) * .07), 20px);
+    letter-spacing: clamp(1px, calc((100vw - 320px) * .07), 6px); white-space: nowrap; overflow: hidden; min-width: 0; }
+  .marchio .apri-profilo, .marchio .lingua { flex: none; }
+}
+/* Rete di sicurezza: niente allarga la pagina oltre lo schermo (clip non crea uno scorrimento, quindi
+   gli elementi «sticky» restano sticky). */
+html, body { overflow-x: clip; }
