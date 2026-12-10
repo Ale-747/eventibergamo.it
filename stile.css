@@ -610,6 +610,32 @@ ul.sale .orari {
 .mappa-errore { padding: 20px; }
 .mappa .maplibregl-ctrl-attrib { font-size: 11px; }
 
+/* La schermata di caricamento della mappa (app.js, caricatore): copre la mappa finché non è
+   disegnata, con la barra di avanzamento. Sparisce in dissolvenza. */
+.mappa { position: relative; }
+.mappa-carica {
+  position: absolute; inset: 0; z-index: 5; display: grid; place-items: center;
+  background: var(--bg); color: var(--fg); transition: opacity .35s ease;
+}
+.mappa-carica.via { opacity: 0; pointer-events: none; }
+.mappa-carica-dentro { width: min(78%, 320px); text-align: center; }
+.mappa-carica-dentro::before {
+  content: "⌖"; display: block; font-size: 34px; line-height: 1; color: var(--acc); margin-bottom: 10px;
+  animation: mappa-pulsa 1.4s ease-in-out infinite;
+}
+.mappa-carica-testo { font: 600 15px/1.3 'Archivo', system-ui, sans-serif; margin: 0 0 12px; }
+.mappa-barra { height: 8px; border-radius: 999px; background: var(--line); overflow: hidden; }
+.mappa-barra i { display: block; height: 100%; background: var(--acc); transform: scaleX(0);
+  transform-origin: left; transition: transform .2s linear; }
+.mappa-carica-azione { margin: 14px 0 0; }
+.mappa-carica.fallita .mappa-barra { display: none; }
+.mappa-carica.fallita .mappa-carica-dentro::before { animation: none; }
+@keyframes mappa-pulsa { 50% { opacity: .35; transform: scale(.9); } }
+@media (prefers-reduced-motion: reduce) {
+  .mappa-carica-dentro::before { animation: none; }
+  .mappa-barra i { transition: none; }
+}
+
 /* La scheda di un punto: ferma in fondo alla mappa, a tutta larghezza (app.js, apriScheda). */
 .mappa-cornice { position: relative; }
 .mappa-scheda {

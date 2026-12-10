@@ -406,8 +406,25 @@ function linkSpeciali(dati, oggi) {
     voci.map((s) => `<a class="tab" href="${esc(s.url)}">${esc(s.nome)}</a>`).join("")}</nav>`;
 }
 
+/* Le file che scorrono di lato (giorni, categorie, #tag, locandine): ridisegnata la pagina
+   ripartivano dall'inizio, e un giorno in fondo alla riga, toccato, spariva dalla vista. */
+const FILE_LATERALI = ["#app .quando-riga", "#app .mappa-quando", "#app .tessere", "#app .tag", "#app .vscorri"];
+function ricordaScorrimento() {
+  return FILE_LATERALI.map((sel) => [...document.querySelectorAll(sel)].map((el) => el.scrollLeft));
+}
+function rimettiScorrimento(prima) {
+  FILE_LATERALI.forEach((sel, i) => document.querySelectorAll(sel).forEach((el, j) => {
+    if (prima[i]?.[j]) el.scrollLeft = prima[i][j];
+  }));
+}
+
 function render() {
-  if (STATO.mappa) { STATO.mappa.remove(); STATO.mappa = null; }   // il suo contenitore sta per sparire
+  // La mappa non si rifà a ogni filtro: la sua cornice passa così com'è nella pagina nuova
+  // (prima la si buttava e ricaricava tutta, a ogni giorno scelto).
+  chiudiScheda();
+  const cornice = STATO.mappa ? document.querySelector("#mappa-blocco .mappa-cornice") : null;
+  if (cornice) STATO.reinquadra = true;
+  const scorrimento = ricordaScorrimento();
   STATO.puntoSel = null;
   const { dati, oggi, f, giorno } = STATO;
   const disponibili = dati.giorni.map((g) => g.data).filter((d) => d >= oggi);
@@ -552,8 +569,10 @@ function render() {
     ${STATO.piede ?? piede(dati)}
   `;
 
+  if (cornice) document.querySelector("#mappa-blocco .mappa-cornice").replaceWith(cornice);
   collega();
   applicaFiltri();
+  rimettiScorrimento(scorrimento);
   if (STATO.mappaAperta) apriMappa();
 }
 
@@ -1173,6 +1192,9 @@ function segnaVista() {
 }
 
 let CARICAMENTO_MAPPA = null;
+// Quanti dei quattro file della mappa sono arrivati, e a chi dirlo (la schermata di caricamento).
+let FILE_MAPPA = 0;
+let SU_FILE_MAPPA = null;
 
 function caricaScript(src) {
   return new Promise((ok, ko) => {
@@ -1190,17 +1212,24 @@ function caricaMappa() {
     css.rel = "stylesheet";
     css.href = MAPPA + "maplibre-gl.css";
     document.head.append(css);
+    FILE_MAPPA = 0;
+    // Un file arrivato dopo che un altro è fallito non conta più (si riparte da capo).
+    let fallito = false;
+    const arrivato = (x) => { if (!fallito) { FILE_MAPPA += 1; SU_FILE_MAPPA?.(FILE_MAPPA); } return x; };
     CARICAMENTO_MAPPA = Promise.all([
       import(MAPPA + "maplibre-gl.mjs"),
       caricaScript(MAPPA + "pmtiles.js"),
       caricaScript(MAPPA + "basemaps.js"),
-      fetch("/dati/luoghi.json", { cache: "no-cache" }).then((r) => (r.ok ? r.json() : {})),
-    ]).then(([ml, , , luoghi]) => {
+      fetch("/dati/luoghi.json", { cache: "no-cache" }).then((r) => {
+        if (!r.ok) throw new Error("luoghi.json " + r.status);   // senza luoghi la mappa sarebbe vuota
+        return r.json();
+      }),
+    ].map((p) => p.then(arrivato))).then(([ml, , , luoghi]) => {
       ml.addProtocol("pmtiles", new window.pmtiles.Protocol().tile);
       STATO.luoghi = luoghi;
       return ml;
     });
-    CARICAMENTO_MAPPA.catch(() => { CARICAMENTO_MAPPA = null; });
+    CARICAMENTO_MAPPA.catch(() => { fallito = true; CARICAMENTO_MAPPA = null; });
   }
   return CARICAMENTO_MAPPA;
 }
@@ -1376,6 +1405,67 @@ window.addEventListener("popstate", () => {
   }
 });
 
+/* La schermata di caricamento: copre la mappa finché non è disegnata, con una barra.
+   La barra segue cose vere: i quattro file della mappa (metà della barra), poi lo stile, poi
+   le tessere chieste e arrivate. Fra un passo e l'altro avanza piano da sola, senza mai
+   arrivare al passo dopo: ferma vorrebbe dire che si è bloccata. */
+function caricatore(box) {
+  box.insertAdjacentHTML("beforeend", `<div class="mappa-carica">
+      <div class="mappa-carica-dentro">
+        <p class="mappa-carica-testo" aria-live="polite">Carico la mappa…</p>
+        <div class="mappa-barra" role="progressbar" aria-label="Caricamento della mappa"
+          aria-valuemin="0" aria-valuemax="100" aria-valuenow="0"><i></i></div>
+        <p class="mappa-carica-azione" hidden></p>
+      </div>
+    </div>`);
+  const velo = box.lastElementChild;
+  const barra = velo.querySelector(".mappa-barra");
+  const testo = velo.querySelector(".mappa-carica-testo");
+  let val = 0, tetto = 12, bloccata = false;
+  const disegna = () => {
+    barra.firstElementChild.style.transform = `scaleX(${val / 100})`;
+    barra.setAttribute("aria-valuenow", Math.round(val));
+  };
+  const timer = setInterval(() => { val += (tetto - val) * 0.05; disegna(); }, 150);
+  return {
+    velo,
+    passo(da, fino, scritta) {
+      val = Math.max(val, da);
+      tetto = Math.max(tetto, fino);
+      if (scritta && !bloccata && testo.textContent !== scritta) testo.textContent = scritta;
+      disegna();
+    },
+    // Un intoppo: la scritta cambia e compare «Riprova» (che rifà la mappa da capo).
+    intoppo(scritta, riprova, fallita = false) {
+      bloccata = true;                  // da qui la scritta resta questa
+      velo.classList.toggle("fallita", fallita);   // non carica più niente: via barra e pulsazione
+      testo.textContent = scritta;
+      const az = velo.querySelector(".mappa-carica-azione");
+      az.innerHTML = '<button type="button" class="bott">Riprova</button>';
+      az.hidden = false;
+      az.firstElementChild.addEventListener("click", riprova);
+    },
+    fine() {
+      clearInterval(timer);
+      val = 100;
+      disegna();
+      velo.classList.add("via");
+      setTimeout(() => velo.remove(), 400);
+    },
+    ferma() { clearInterval(timer); velo.remove(); },
+  };
+}
+
+/* Inquadra gli eventi a vista (a ogni giorno scelto cambia dove sono). */
+function inquadra(m, durata = 0) {
+  const fs = puntiMappa().geo.features;
+  if (!fs.length) return fs;
+  const xs = fs.map((f) => f.geometry.coordinates[0]), ys = fs.map((f) => f.geometry.coordinates[1]);
+  m.fitBounds([[Math.min(...xs), Math.min(...ys)], [Math.max(...xs), Math.max(...ys)]],
+    { padding: 50, maxZoom: 13, duration: durata });
+  return fs;
+}
+
 async function apriMappa() {
   const box = $("#mappa");
   if (!box) return;
@@ -1386,17 +1476,32 @@ async function apriMappa() {
     centraGiorno();
   }
   segnaVista();
-  if (STATO.mappa) { STATO.mappa.resize(); aggiornaMappa(); return; }
+  if (STATO.mappa) {
+    const m = STATO.mappa;
+    m.resize();
+    aggiornaMappa();
+    if (STATO.reinquadra && m.getSource("eventi")) { STATO.reinquadra = false; inquadra(m, 400); }
+    return;
+  }
 
+  box.replaceChildren();
+  const car = caricatore(box);
+  const sulFile = (n) => car.passo(n * 12, (n + 1) * 12, n < 4 ? "Carico la mappa…" : "Preparo la mappa…");
+  SU_FILE_MAPPA = sulFile;
+  sulFile(FILE_MAPPA);
   let ml;
   try {
     ml = await caricaMappa();
   } catch {
-    box.innerHTML = '<p class="mappa-errore">La mappa non si è caricata. Riprova tra poco.</p>';
+    if (SU_FILE_MAPPA === sulFile) SU_FILE_MAPPA = null;
+    if ($("#mappa") === box && !STATO.mappa) {
+      car.intoppo("La mappa non si è caricata: forse manca la connessione.", () => { car.ferma(); apriMappa(); }, true);
+    } else car.ferma();
     return;
   }
-  if (!STATO.mappaAperta || STATO.mappa || $("#mappa") !== box) return;
-  box.innerHTML = "";
+  if (SU_FILE_MAPPA === sulFile) SU_FILE_MAPPA = null;
+  if (!STATO.mappaAperta || STATO.mappa || $("#mappa") !== box) { car.ferma(); return; }
+  car.passo(50, 60, "Disegno la mappa…");
 
   const m = new ml.Map({
     container: box,
@@ -1418,8 +1523,18 @@ async function apriMappa() {
     },
   });
   STATO.mappa = m;
+  STATO.reinquadra = false;
   m.addControl(new ml.NavigationControl({ showCompass: false }), "top-right");
-  salvagenteMappa(m, box);
+  salvagenteMappa(m, box, car);
+  m.on("remove", () => car.ferma());
+
+  // Lo stile (60%), poi le tessere: la barra va con quelle arrivate su quelle chieste.
+  let chieste = 0, arrivate = 0;
+  const tessere = () => car.passo(62 + 36 * (arrivate / Math.max(chieste, 1)), 98, "Disegno la mappa…");
+  m.once("styledata", () => car.passo(60, 66));
+  m.on("dataloading", (e) => { if (e.tile) { chieste += 1; tessere(); } });
+  m.on("data", (e) => { if (e.tile) { arrivate = Math.min(arrivate + 1, chieste); tessere(); } });
+  m.once("load", () => car.fine());
 
   m.on("load", () => {
     const acc = colore("--acc") || "#D8FA3C";
@@ -1487,12 +1602,7 @@ async function apriMappa() {
       paint: { "text-color": testo, "text-translate": [13, -13] },
     });
     aggiornaMappa();
-    const fs = puntiMappa().geo.features;
-    if (fs.length) {
-      const b = new ml.LngLatBounds();
-      fs.forEach((f) => b.extend(f.geometry.coordinates));
-      m.fitBounds(b, { padding: 50, maxZoom: 13, duration: 0 });
-    }
+    const fs = inquadra(m);
     // Si torna da una pagina evento: stessa inquadratura e stessa scheda aperta.
     const v = STATO.vistaMappa;
     if (v?.centro) {
@@ -1534,7 +1644,7 @@ function rifaiMappa() {
   if (STATO.mappa) { try { STATO.mappa.remove(); } catch { /* già andata */ } STATO.mappa = null; }
   if (STATO.mappaAperta) apriMappa();
 }
-function salvagenteMappa(m, box) {
+function salvagenteMappa(m, box, car) {
   const ro = new ResizeObserver(() => { if (STATO.mappa === m && box.offsetWidth && box.offsetHeight) m.resize(); });
   ro.observe(box);
   m.on("remove", () => ro.disconnect());
@@ -1542,11 +1652,10 @@ function salvagenteMappa(m, box) {
   let persa = null;
   m.on("webglcontextlost", () => { persa = setTimeout(() => { if (STATO.mappa === m) rifaiMappa(); }, 800); });
   m.on("webglcontextrestored", () => { clearTimeout(persa); persa = null; });
+  // Dopo 12 secondi senza mappa la schermata lo dice, e la barra resta dov'è.
   const guardia = setTimeout(() => {
-    if (STATO.mappa !== m || m.loaded() || m.isStyleLoaded()) return;
-    box.insertAdjacentHTML("beforeend", '<p class="mappa-errore">La mappa ci mette troppo a caricarsi. '
-      + '<button type="button" class="bott" data-azione="riprova-mappa">Riprova</button></p>');
-    box.querySelector('[data-azione="riprova-mappa"]').addEventListener("click", rifaiMappa);
+    if (STATO.mappa !== m || m.loaded()) return;
+    car.intoppo("La mappa ci mette più del solito: la connessione è lenta.", rifaiMappa);
   }, 12000);
   m.on("load", () => clearTimeout(guardia));
 }
@@ -1601,7 +1710,7 @@ const TOUR = [
     testo: "«Filtri» apre il pannello con zona e orario (anche più d'uno), «Gratis / n.d.» (gratis, o prezzo non pubblicato dalle fonti) e le parole chiave (puoi accenderne più d'una: basta che l'evento ne abbia una). Il numero dice quanti ne hai accesi; «Azzera i filtri» rimette tutto." },
   { cerca: [".vista"],
     titolo: "Lista o mappa",
-    testo: "«Mappa» mostra dove sono gli eventi a vista, e segue i filtri. Da lontano i posti vicini si raggruppano in un cerchio col numero degli eventi: toccalo per avvicinarti. Ogni punto ha l'icona della categoria; toccalo: si accende e in fondo alla mappa appare la scheda con cosa c'è lì, e da lì tocchi un evento per aprirne la pagina. Bordo tratteggiato = sappiamo solo il comune, non il posto esatto. «Lista» la richiude. Sul telefono la mappa si apre a tutto schermo, con giorni e filtri in alto: «×» o il tasto indietro la chiudono." },
+    testo: "«Mappa» mostra dove sono gli eventi a vista, e segue i filtri. Da lontano i posti vicini si raggruppano in un cerchio col numero degli eventi: toccalo per avvicinarti. Ogni punto ha l'icona della categoria; toccalo: si accende e in fondo alla mappa appare la scheda con cosa c'è lì, e da lì tocchi un evento per aprirne la pagina. Bordo tratteggiato = sappiamo solo il comune, non il posto esatto. «Lista» la richiude. La prima volta ci mette qualche secondo: una barra mostra a che punto è, e se non arriva c'è «Riprova». Sul telefono la mappa si apre a tutto schermo, con giorni e filtri in alto: «×» o il tasto indietro la chiudono." },
   { cerca: [".giorno li[data-i]"], facoltativo: true,
     titolo: "Come si legge un evento",
     testo: "Ora d'inizio (e di fine, se la sappiamo), nome, luogo e zona, prezzo: «n.d.» vuol dire che le fonti non lo pubblicano. Tocca l'evento per aprire la sua pagina: lì il bottone «Vai alla fonte» porta al post o al sito del locale o dell'organizzatore, a un portale, o al post di una pagina che raccoglie eventi quando è l'unica fonte. Tornando indietro ritrovi la lista com'era." },
