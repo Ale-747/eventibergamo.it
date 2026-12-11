@@ -442,6 +442,8 @@ function giornoPerOrari() {
   const disp = STATO.dati.giorni.map((g) => g.data).filter((d) => d >= STATO.oggi);
   const primo = giorniScelti(f, STATO.oggi, disp).giorni.find((d) => disp.includes(d)) ?? disp[0];
   if (primo) f.quando = primo === STATO.oggi ? "oggi" : primo;
+  // Il giorno l'ha scelto la vista, non chi visita: non è un filtro da contare (contaFiltri).
+  if (primo) FILTRI_CONTATI.add(`quando/${/^\d{4}-/.test(f.quando) ? "giorno" : sigla(f.quando)}`);
 }
 
 /* Con la mappa (o gli orari) aperta, cambiare un filtro non deve spostare la pagina: sopra possono
@@ -656,6 +658,7 @@ function collega() {
   document.querySelectorAll("#app [data-vista]").forEach((b) => b.addEventListener("click", () => {
     if (b.dataset.vista === "orari") {
       STATO.griglia = !STATO.griglia;
+      if (STATO.griglia) conta("vista/orari");
       if (STATO.mappaAperta) chiudiMappa();
       render();
       if (STATO.griglia) $("#griglia").scrollIntoView({ block: "start" });
@@ -663,6 +666,7 @@ function collega() {
     }
     if (STATO.griglia) { STATO.griglia = false; aggiornaGriglia(); aggiornaAdesso(); segnaVista(); }
     if (b.dataset.vista === "mappa") {
+      if (!STATO.mappaAperta) conta("vista/mappa");
       apriMappa();
       if (!TELEFONO()) $("#mappa-blocco").scrollIntoView({ block: "start" });
     } else {
