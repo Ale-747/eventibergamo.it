@@ -8,28 +8,6 @@ X-WR-TIMEZONE:Europe/Rome
 REFRESH-INTERVAL;VALUE=DURATION:PT12H
 X-PUBLISHED-TTL:PT12H
 BEGIN:VEVENT
-UID:2026-11-11-ceramiche-daste-lab@eventibergamo.it
-DTSTAMP:20261111T000000Z
-DTSTART:20261111T183000Z
-DTEND:20261111T203000Z
-SUMMARY:Ceramiche\, Daste Lab
-LOCATION:Daste\, Bergamo
-DESCRIPTION:35€. Orari e fonte: https://eventibergamo.it/2026/11/11-merc
- oledi/
-URL:https://eventibergamo.it/2026/11/11-mercoledi/
-END:VEVENT
-BEGIN:VEVENT
-UID:2026-11-11-emozioni-in-fiore-centrotavola@eventibergamo.it
-DTSTAMP:20261111T000000Z
-DTSTART:20261111T183000Z
-DTEND:20261111T203000Z
-SUMMARY:Emozioni in fiore\, centrotavola
-LOCATION:Ninfea Social Club\, Sorisole
-DESCRIPTION:45€. Orari e fonte: https://eventibergamo.it/2026/11/11-merc
- oledi/
-URL:https://eventibergamo.it/2026/11/11-mercoledi/
-END:VEVENT
-BEGIN:VEVENT
 UID:2026-11-17-sicuri-in-sala@eventibergamo.it
 DTSTAMP:20261117T000000Z
 DTSTART:20261117T160000Z
@@ -506,6 +484,18 @@ LOCATION:Biblioteca Tiraboschi\, Bergamo
 DESCRIPTION:Ingresso gratis. Orari e fonte: https://eventibergamo.it/event
  o/2026-12-19-gomitoli-di-parole/
 URL:https://eventibergamo.it/evento/2026-12-19-gomitoli-di-parole/
+END:VEVENT
+BEGIN:VEVENT
+UID:2026-12-19-io-sono-casa-mia-laboratorio-di-movimento@eventibergamo.it
+DTSTAMP:20261212T002500Z
+DTSTART:20261219T140000Z
+DTEND:20261219T170000Z
+SUMMARY:Io sono casa mia - Laboratorio di movimento
+LOCATION:ABQ - Abitare Quarenghi\, Bergamo
+DESCRIPTION:Prezzo n.d.. Orari e fonte: https://eventibergamo.it/evento/20
+ 26-12-19-io-sono-casa-mia-laboratorio-di-movimento/
+URL:https://eventibergamo.it/evento/2026-12-19-io-sono-casa-mia-laboratori
+ o-di-movimento/
 END:VEVENT
 BEGIN:VEVENT
 UID:2026-12-19-workshop-natalizio@eventibergamo.it

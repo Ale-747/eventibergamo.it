@@ -8,17 +8,6 @@ X-WR-TIMEZONE:Europe/Rome
 REFRESH-INTERVAL;VALUE=DURATION:PT12H
 X-PUBLISHED-TTL:PT12H
 BEGIN:VEVENT
-UID:2026-11-11-please-night@eventibergamo.it
-DTSTAMP:20261111T000000Z
-DTSTART;VALUE=DATE:20261111
-DTEND;VALUE=DATE:20261112
-SUMMARY:Please Night
-LOCATION:Zero Club\, Bergamo
-DESCRIPTION:Prezzo n.d.. Orari e fonte: https://eventibergamo.it/2026/11/1
- 1-mercoledi/
-URL:https://eventibergamo.it/2026/11/11-mercoledi/
-END:VEVENT
-BEGIN:VEVENT
 UID:2026-11-13-hiddenhell-techno@eventibergamo.it
 DTSTAMP:20261113T000000Z
 DTSTART;VALUE=DATE:20261113
@@ -249,5 +238,16 @@ LOCATION:Zero Club\, Bergamo
 DESCRIPTION:Ingresso gratis. Orari e fonte: https://eventibergamo.it/event
  o/2026-12-24-please/
 URL:https://eventibergamo.it/evento/2026-12-24-please/
+END:VEVENT
+BEGIN:VEVENT
+UID:2026-12-25-hidden-hell@eventibergamo.it
+DTSTAMP:20261211T160700Z
+DTSTART;VALUE=DATE:20261225
+DTEND;VALUE=DATE:20261226
+SUMMARY:Hidden Hell
+LOCATION:Zero Club\, Bergamo
+DESCRIPTION:Prezzo n.d.. Orari e fonte: https://eventibergamo.it/evento/20
+ 26-12-25-hidden-hell/
+URL:https://eventibergamo.it/evento/2026-12-25-hidden-hell/
 END:VEVENT
 END:VCALENDAR

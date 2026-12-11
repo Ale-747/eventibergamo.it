@@ -8,17 +8,6 @@ X-WR-TIMEZONE:Europe/Rome
 REFRESH-INTERVAL;VALUE=DURATION:PT12H
 X-PUBLISHED-TTL:PT12H
 BEGIN:VEVENT
-UID:2026-11-11-queen-latin-night@eventibergamo.it
-DTSTAMP:20261111T000000Z
-DTSTART;VALUE=DATE:20261111
-DTEND;VALUE=DATE:20261112
-SUMMARY:Queen Latin Night
-LOCATION:Queen Club\, Seriate
-DESCRIPTION:Ingresso gratis. Orari e fonte: https://eventibergamo.it/2026/
- 11/11-mercoledi/
-URL:https://eventibergamo.it/2026/11/11-mercoledi/
-END:VEVENT
-BEGIN:VEVENT
 UID:2026-11-12-studio-visit-yuliya-vladkovska@eventibergamo.it
 DTSTAMP:20261112T000000Z
 DTSTART:20261112T090000Z
@@ -4629,8 +4618,8 @@ UID:2026-12-12-mai-dire-90@eventibergamo.it
 DTSTAMP:20261207T161500Z
 DTSTART:20261212T200000Z
 DTEND:20261212T223000Z
-SUMMARY:Mai dire 90
-LOCATION:NXT Station\, Bergamo
+SUMMARY:Mai Dire 90
+LOCATION:NXT Bergamo\, Piazzale degli Alpini\, Bergamo
 DESCRIPTION:Ingresso gratis. Orari e fonte: https://eventibergamo.it/event
  o/2026-12-12-mai-dire-90/
 URL:https://eventibergamo.it/evento/2026-12-12-mai-dire-90/
@@ -4696,8 +4685,8 @@ UID:2026-12-12-tindergarten-in-concerto@eventibergamo.it
 DTSTAMP:20261207T161500Z
 DTSTART:20261212T203000Z
 DTEND:20261212T225900Z
-SUMMARY:TinderGarten in concerto
-LOCATION:Torcio’S Pizza DRINK&FOOD\, Villa di Serio
+SUMMARY:Tindergarten - Boom Boomers band
+LOCATION:Torcio's Live\, Villa di Serio
 DESCRIPTION:Ingresso gratis. Orari e fonte: https://eventibergamo.it/event
  o/2026-12-12-tindergarten-in-concerto/
 URL:https://eventibergamo.it/evento/2026-12-12-tindergarten-in-concerto/
@@ -4863,7 +4852,7 @@ UID:2026-12-12-sabado-latino@eventibergamo.it
 DTSTAMP:20261209T120700Z
 DTSTART:20261212T220000Z
 DTEND:20261212T225900Z
-SUMMARY:LatinoAmericano Dj Ricky e Max
+SUMMARY:Sabado Latino
 LOCATION:Ritrovo Brasil\, Ponte San Pietro
 DESCRIPTION:Ingresso gratis. Orari e fonte: https://eventibergamo.it/event
  o/2026-12-12-sabado-latino/
@@ -5575,8 +5564,8 @@ UID:2026-12-17-sagra-polenta-brasato-e-stracotto@eventibergamo.it
 DTSTAMP:20261207T161500Z
 DTSTART:20261217T170000Z
 DTEND:20261217T190000Z
-SUMMARY:Sagra Polenta\, Brasato e Stracotto
-LOCATION:NXT Station\, Bergamo
+SUMMARY:Sagra polenta\, brasato e stracotto
+LOCATION:NXT Bergamo\, Bergamo
 DESCRIPTION:Ingresso gratis. Orari e fonte: https://eventibergamo.it/event
  o/2026-12-17-sagra-polenta-brasato-e-stracotto/
 URL:https://eventibergamo.it/evento/2026-12-17-sagra-polenta-brasato-e-str
@@ -5592,6 +5581,18 @@ LOCATION:Circolino della Malpensata\, Bergamo
 DESCRIPTION:Ingresso gratis. Orari e fonte: https://eventibergamo.it/event
  o/2026-12-17-incontro-con-massimo-russo/
 URL:https://eventibergamo.it/evento/2026-12-17-incontro-con-massimo-russo/
+END:VEVENT
+BEGIN:VEVENT
+UID:2026-12-17-intorno-a-rosencrantz-e-guildenstern@eventibergamo.it
+DTSTAMP:20261207T161500Z
+DTSTART:20261217T170000Z
+DTEND:20261217T190000Z
+SUMMARY:Intorno a Rosencrantz e Guildenstern
+LOCATION:Sala Musica M. Tremaglia\, Teatro Donizetti\, Bergamo
+DESCRIPTION:Ingresso gratis. Orari e fonte: https://eventibergamo.it/event
+ o/2026-12-17-intorno-a-rosencrantz-e-guildenstern/
+URL:https://eventibergamo.it/evento/2026-12-17-intorno-a-rosencrantz-e-gui
+ ldenstern/
 END:VEVENT
 BEGIN:VEVENT
 UID:2026-12-17-stanchi-di-guerra@eventibergamo.it
@@ -5734,7 +5735,7 @@ BEGIN:VEVENT
 UID:2026-12-18-rudolph-la-renna-raccontastorie@eventibergamo.it
 DTSTAMP:20261210T121400Z
 DTSTART:20261218T153000Z
-DTEND:20261218T173000Z
+DTEND:20261218T163000Z
 SUMMARY:RUDOLPH - LA RENNA RACCONTASTORIE
 LOCATION:Palazzo comunale\, Treviglio
 DESCRIPTION:Ingresso gratis. Orari e fonte: https://eventibergamo.it/event
@@ -6312,7 +6313,7 @@ UID:2026-12-20-musica-26-sapori@eventibergamo.it
 DTSTAMP:20261211T121000Z
 DTSTART:20261220T160000Z
 DTEND:20261220T180000Z
-SUMMARY:MUSICA & SAPORI
+SUMMARY:MUSICA %26 SAPORI
 LOCATION:Piazza Garibaldi\, Caravaggio
 DESCRIPTION:Ingresso gratis. Orari e fonte: https://eventibergamo.it/event
  o/2026-12-20-musica-26-sapori/
@@ -6495,5 +6496,29 @@ DESCRIPTION:Ingresso gratis. Orari e fonte: https://eventibergamo.it/event
  o/2026-12-24-la-banda-dei-babbi-natale-2-0/
 URL:https://eventibergamo.it/evento/2026-12-24-la-banda-dei-babbi-natale-2
  -0/
+END:VEVENT
+BEGIN:VEVENT
+UID:2026-12-25-djset-by-dj-pazzini-con-andre-scrooge-natale@eventibergamo.
+ it
+DTSTAMP:20261211T160700Z
+DTSTART;VALUE=DATE:20261225
+DTEND;VALUE=DATE:20261226
+SUMMARY:Djset by Dj Pazzini con Andre Scrooge (Natale)
+LOCATION:Jam Live Studio\, Nembro
+DESCRIPTION:Ingresso gratis. Orari e fonte: https://eventibergamo.it/event
+ o/2026-12-25-djset-by-dj-pazzini-con-andre-scrooge-natale/
+URL:https://eventibergamo.it/evento/2026-12-25-djset-by-dj-pazzini-con-and
+ re-scrooge-natale/
+END:VEVENT
+BEGIN:VEVENT
+UID:2026-12-25-jam-session-di-natale@eventibergamo.it
+DTSTAMP:20261211T160700Z
+DTSTART:20261225T190000Z
+DTEND:20261225T210000Z
+SUMMARY:Jam session di Natale
+LOCATION:Druso\, Ranica
+DESCRIPTION:Ingresso gratis. Orari e fonte: https://eventibergamo.it/event
+ o/2026-12-25-jam-session-di-natale/
+URL:https://eventibergamo.it/evento/2026-12-25-jam-session-di-natale/
 END:VEVENT
 END:VCALENDAR
