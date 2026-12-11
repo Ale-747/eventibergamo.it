@@ -90473,7 +90473,7 @@
       },
       "titolo": "18 film e dove li danno",
       "sottotitolo": "Da giovedì 10 a giovedì 17 dicembre: multisala, sale d'essai e sale della comunità.",
-      "hook": "18 film in 30 sale e 23 comuni, da Clusone a Treviglio, con gli orari sala per sala.",
+      "hook": "18 film in 31 sale e 23 comuni, da Clusone a Treviglio, con gli orari sala per sala.",
       "film": [
         {
           "titolo": "La notte delle fragole",
@@ -92146,6 +92146,53 @@
                   "ora": "22:15"
                 }
               ]
+            },
+            {
+              "id": "conca-verde",
+              "nome": "Conca Verde",
+              "comune": "Bergamo",
+              "zona": "Centro",
+              "tipo": "dessai",
+              "quando": "ven 11 → mer 16, no 15",
+              "prezzo": null,
+              "spettacoli": [
+                {
+                  "data": "2026-12-11",
+                  "ora": "20:30"
+                },
+                {
+                  "data": "2026-12-12",
+                  "ora": "16:00"
+                },
+                {
+                  "data": "2026-12-12",
+                  "ora": "18:15"
+                },
+                {
+                  "data": "2026-12-12",
+                  "ora": "20:30"
+                },
+                {
+                  "data": "2026-12-13",
+                  "ora": "15:00"
+                },
+                {
+                  "data": "2026-12-13",
+                  "ora": "18:00"
+                },
+                {
+                  "data": "2026-12-13",
+                  "ora": "20:30"
+                },
+                {
+                  "data": "2026-12-14",
+                  "ora": "20:30"
+                },
+                {
+                  "data": "2026-12-16",
+                  "ora": "17:45"
+                }
+              ]
             }
           ]
         },
@@ -92689,9 +92736,17 @@
               "comune": "Bergamo",
               "zona": "Centro",
               "tipo": "dessai",
-              "quando": "mer 16, 17:00",
+              "quando": "dom 13 · mer 16",
               "prezzo": null,
               "spettacoli": [
+                {
+                  "data": "2026-12-13",
+                  "ora": "18:00"
+                },
+                {
+                  "data": "2026-12-13",
+                  "ora": "20:30"
+                },
                 {
                   "data": "2026-12-16",
                   "ora": "17:00"
@@ -93115,6 +93170,21 @@
                   "ora": "15:00"
                 }
               ]
+            },
+            {
+              "id": "sala-orologio",
+              "nome": "Sala dell'Orologio",
+              "comune": "Bergamo",
+              "zona": "Centro",
+              "tipo": "dessai",
+              "quando": "dom 13, 16:00",
+              "prezzo": null,
+              "spettacoli": [
+                {
+                  "data": "2026-12-13",
+                  "ora": "16:00"
+                }
+              ]
             }
           ]
         },
@@ -93150,56 +93220,82 @@
           ]
         },
         {
-          "titolo": "Carol",
-          "regia": "Todd Haynes",
-          "durata": "118'",
+          "titolo": "Fjord",
+          "regia": "Cristian Mungiu",
+          "durata": null,
           "genere": "drammatico",
-          "versione": [
-            "d'essai"
-          ],
+          "versione": [],
           "nota": null,
           "rilevanza": 1,
-          "fonte": "https://auditorium.lab80.18tickets.it/film/225500",
+          "fonte": "https://concaverde.sas.bg.it/film/217052",
           "sale": [
             {
-              "id": "auditorium-liberta",
-              "nome": "Auditorium di Piazza Libertà",
+              "id": "conca-verde",
+              "nome": "Conca Verde",
               "comune": "Bergamo",
               "zona": "Centro",
               "tipo": "dessai",
-              "quando": "mar 15, 21:00",
+              "quando": "ven 11 → lun 14",
               "prezzo": null,
               "spettacoli": [
                 {
-                  "data": "2026-12-15",
-                  "ora": "21:00"
+                  "data": "2026-12-11",
+                  "ora": "17:45"
+                },
+                {
+                  "data": "2026-12-12",
+                  "ora": "17:45"
+                },
+                {
+                  "data": "2026-12-12",
+                  "ora": "20:45"
+                },
+                {
+                  "data": "2026-12-13",
+                  "ora": "15:15"
+                },
+                {
+                  "data": "2026-12-13",
+                  "ora": "17:30"
+                },
+                {
+                  "data": "2026-12-14",
+                  "ora": "20:15"
                 }
               ]
             }
           ]
         },
         {
-          "titolo": "A qualcuno piace caldo",
-          "regia": "Billy Wilder",
-          "durata": "126'",
-          "genere": "commedia",
+          "titolo": "Storie parallele",
+          "regia": "Asghar Farhadi",
+          "durata": null,
+          "genere": "drammatico",
           "versione": [],
           "nota": null,
           "rilevanza": 1,
-          "fonte": "https://trescore.18tickets.it/film/217523",
+          "fonte": "https://borgopalazzo.sas.bg.it/film/228999",
           "sale": [
             {
-              "id": "nuovo-trescore",
-              "nome": "Cinema Teatro Nuovo",
-              "comune": "Trescore Balneario",
-              "zona": "Valli",
+              "id": "del-borgo",
+              "nome": "Cinema Teatro del Borgo",
+              "comune": "Bergamo",
+              "zona": "Centro",
               "tipo": "comunita",
-              "quando": "mer 16, 21:00",
+              "quando": "sab 12 · dom 13",
               "prezzo": null,
               "spettacoli": [
                 {
-                  "data": "2026-12-16",
+                  "data": "2026-12-12",
                   "ora": "21:00"
+                },
+                {
+                  "data": "2026-12-13",
+                  "ora": "15:00"
+                },
+                {
+                  "data": "2026-12-13",
+                  "ora": "20:15"
                 }
               ]
             }
@@ -93450,6 +93546,18 @@
           "note": "Circuito ACEC/SAS. Il cinema dell'alta Valle Seriana."
         },
         {
+          "id": "conca-verde",
+          "nome": "Conca Verde",
+          "comune": "Bergamo",
+          "zona": "Centro",
+          "tipo": "dessai",
+          "indirizzo": "Via Guglielmo Mattioli 65",
+          "url": "https://www.sas.bg.it/cinema-conca-verde/programmazione-e-news",
+          "gestore": "SAS Bergamo",
+          "schermi": 4,
+          "note": "Programmazione aggiornata ogni martedì e valida fino al mercoledì successivo: è la fonte più affidabile per il giovedì. Il 2026-09-04 l'URL SAS rispondeva 404 da qui: vedi fonti_morte, ripiegare su MYmovies."
+        },
+        {
           "id": "aurora-grumello",
           "nome": "Cinema Aurora",
           "comune": "Grumello del Monte",
@@ -93604,6 +93712,18 @@
           "gestore": null,
           "schermi": 1,
           "note": null
+        },
+        {
+          "id": "del-borgo",
+          "nome": "Cinema Teatro del Borgo",
+          "comune": "Bergamo",
+          "zona": "Centro",
+          "tipo": "comunita",
+          "indirizzo": "Piazza Sant'Anna 51",
+          "url": "https://www.sas.bg.it/cinema-teatro-del-borgo/programmazione-e-news",
+          "gestore": "SAS Bergamo",
+          "schermi": 1,
+          "note": "Come Conca Verde: programma aggiornato il martedì. Il 2026-09-04 l'URL SAS rispondeva 404 da qui: vedi fonti_morte, ripiegare su MYmovies."
         }
       ]
     }
