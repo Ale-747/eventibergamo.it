@@ -401,7 +401,7 @@ function chip(attr, val, testo, on, icona = "") {
     icona ? `<i>${esc(icona)}</i>` : ""}${testo}</button>`;
 }
 
-/* Le pagine di stagione (Santa Lucia, mercatini, Capodanno): una fila di link sotto il titolo,
+/* Le pagine di stagione (Santa Lucia, mercatini, Natale, Capodanno, Befana): una fila di link sotto il titolo,
    finché la data di `fino` non è passata. Stesso markup di link_stagione() in statico.py. */
 /* Bergamo in numeri: una porta sotto il titolo (stesse di porte_pagine() in statico.py). */
 const ICONA_NUM = '<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><path d="M4 20V10M10 20V4M16 20v-7M22 20H2"/></svg>';
@@ -1834,8 +1834,8 @@ const TOUR = [
   { titolo: "Benvenuto su Eventibergamo",
     testo: "Tutti gli eventi di Bergamo e provincia delle prossime due settimane, più i film in sala, in una pagina sola. Ti mostriamo come usarla: trenta secondi." },
   { cerca: [".testata .speciali"], facoltativo: true,
-    titolo: "Santa Lucia, mercatini, Capodanno",
-    testo: "Sotto il titolo, le pagine delle feste: bancarelle e letterine di Santa Lucia, i mercatini di Natale paese per paese, cenoni e serate di Capodanno. Si aggiornano con il resto del sito." },
+    titolo: "Le pagine delle feste",
+    testo: "Sotto il titolo, le pagine delle feste: Santa Lucia, i mercatini paese per paese, Natale con presepi e concerti, Capodanno e la Befana. Si aggiornano con il resto del sito." },
   { cerca: ["#adesso"], facoltativo: true,
     titolo: "Adesso e tra poco",
     testo: "In cima, quello che è in corso e quello che comincia nelle prossime tre ore, con «tra 40 min» o «fino alle 4». Si aggiorna da solo ogni minuto; con ricerca o filtri accesi si nasconde." },
