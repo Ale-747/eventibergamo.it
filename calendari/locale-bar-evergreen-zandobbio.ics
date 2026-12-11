@@ -91,7 +91,7 @@ BEGIN:VEVENT
 UID:2026-12-11-karaoke-con-francy@eventibergamo.it
 DTSTAMP:20261210T121400Z
 DTSTART:20261211T203000Z
-DTEND:20261211T223000Z
+DTEND:20261211T225900Z
 SUMMARY:Karaoke con Francy
 LOCATION:Bar Evergreen\, Zandobbio
 DESCRIPTION:Prezzo n.d.. Orari e fonte: https://eventibergamo.it/evento/20
@@ -114,12 +114,24 @@ BEGIN:VEVENT
 UID:2026-12-19-carne-alla-brace-con-karaoke-by-francy-dj@eventibergamo.it
 DTSTAMP:20261207T161500Z
 DTSTART:20261219T203000Z
-DTEND:20261219T223000Z
+DTEND:20261219T225900Z
 SUMMARY:Karaoke con Francy
 LOCATION:Bar Evergreen\, Zandobbio
 DESCRIPTION:Prezzo n.d.. Orari e fonte: https://eventibergamo.it/evento/20
  26-12-19-carne-alla-brace-con-karaoke-by-francy-dj/
 URL:https://eventibergamo.it/evento/2026-12-19-carne-alla-brace-con-karaok
  e-by-francy-dj/
+END:VEVENT
+BEGIN:VEVENT
+UID:2026-12-24-vigilia-di-natale-brace-auguri-e-karaoke@eventibergamo.it
+DTSTAMP:20261211T121000Z
+DTSTART;VALUE=DATE:20261224
+DTEND;VALUE=DATE:20261225
+SUMMARY:Vigilia di Natale: brace\, auguri e karaoke
+LOCATION:Bar Evergreen\, Zandobbio
+DESCRIPTION:Prezzo n.d.. Orari e fonte: https://eventibergamo.it/evento/20
+ 26-12-24-vigilia-di-natale-brace-auguri-e-karaoke/
+URL:https://eventibergamo.it/evento/2026-12-24-vigilia-di-natale-brace-aug
+ uri-e-karaoke/
 END:VEVENT
 END:VCALENDAR

@@ -1665,3 +1665,10 @@ html.js main#app:not(.disegnato) > .caricamento {
 /* Rete di sicurezza: niente allarga la pagina oltre lo schermo (clip non crea uno scorrimento, quindi
    gli elementi «sticky» restano sticky). */
 html, body { overflow-x: clip; }
+
+/* Lo sfondo della mappa che sta ancora arrivando (app.js, togliVelo): un'etichetta in basso a sinistra. */
+.mappa-sfondo { position: absolute; left: 10px; bottom: 34px; z-index: 3; margin: 0; display: flex; align-items: center; gap: 8px;
+  padding: 7px 12px; border-radius: 999px; background: var(--carta, #2B2825); color: var(--fg); font-size: 13px;
+  box-shadow: 0 4px 14px rgba(0,0,0,.25); pointer-events: none; }
+.mappa-sfondo span { width: 9px; height: 9px; border-radius: 50%; background: var(--acc); animation: car-pulsa 1s ease-in-out infinite; }
+@media (prefers-reduced-motion: reduce) { .mappa-sfondo span { animation: none; } }

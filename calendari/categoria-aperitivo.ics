@@ -806,17 +806,6 @@ DESCRIPTION:Ingresso gratis. Orari e fonte: https://eventibergamo.it/event
 URL:https://eventibergamo.it/evento/2026-12-11-karaoke/
 END:VEVENT
 BEGIN:VEVENT
-UID:2026-12-11-nunzio-rosanna-karaoke@eventibergamo.it
-DTSTAMP:20261210T123300Z
-DTSTART:20261211T170000Z
-DTEND:20261211T190000Z
-SUMMARY:Nunzio & Rosanna Karaoke
-LOCATION:Eleven 11\, Bonate Sotto
-DESCRIPTION:Ingresso gratis. Orari e fonte: https://eventibergamo.it/event
- o/2026-12-11-nunzio-rosanna-karaoke/
-URL:https://eventibergamo.it/evento/2026-12-11-nunzio-rosanna-karaoke/
-END:VEVENT
-BEGIN:VEVENT
 UID:2026-12-11-cus-bg-party@eventibergamo.it
 DTSTAMP:20261210T123300Z
 DTSTART:20261211T190000Z
@@ -839,10 +828,21 @@ DESCRIPTION:Ingresso gratis. Orari e fonte: https://eventibergamo.it/event
 URL:https://eventibergamo.it/evento/2026-12-11-drag-queen/
 END:VEVENT
 BEGIN:VEVENT
+UID:2026-12-11-nunzio-rosanna-karaoke@eventibergamo.it
+DTSTAMP:20261210T123300Z
+DTSTART:20261211T200000Z
+DTEND:20261211T225900Z
+SUMMARY:Karaoke con Nunzio e Rosanna
+LOCATION:Eleven 11\, Bonate Sotto
+DESCRIPTION:Ingresso gratis. Orari e fonte: https://eventibergamo.it/event
+ o/2026-12-11-nunzio-rosanna-karaoke/
+URL:https://eventibergamo.it/evento/2026-12-11-nunzio-rosanna-karaoke/
+END:VEVENT
+BEGIN:VEVENT
 UID:2026-12-11-karaoke-con-davide@eventibergamo.it
 DTSTAMP:20261207T161500Z
 DTSTART:20261211T200000Z
-DTEND:20261211T220000Z
+DTEND:20261211T225900Z
 SUMMARY:Karaoke con Davide
 LOCATION:Via Giovanni Carnovali\, Bergamo
 DESCRIPTION:Prezzo n.d.. Orari e fonte: https://eventibergamo.it/evento/20
@@ -853,7 +853,7 @@ BEGIN:VEVENT
 UID:2026-12-11-karaoke-con-stefania-e-luca@eventibergamo.it
 DTSTAMP:20261207T161500Z
 DTSTART:20261211T200000Z
-DTEND:20261211T220000Z
+DTEND:20261211T225900Z
 SUMMARY:Karaoke con Stefania e Luca
 LOCATION:Il Pirata\, Lurano
 DESCRIPTION:Prezzo n.d.. Orari e fonte: https://eventibergamo.it/evento/20
@@ -862,15 +862,38 @@ URL:https://eventibergamo.it/evento/2026-12-11-karaoke-con-stefania-e-luca
  /
 END:VEVENT
 BEGIN:VEVENT
+UID:2026-12-11-cena-cantata-con-alfonso@eventibergamo.it
+DTSTAMP:20261211T121000Z
+DTSTART:20261211T200000Z
+DTEND:20261211T225900Z
+SUMMARY:Cena Cantata con Alfonso
+LOCATION:Pizza Leggera Calusco\, Calusco d'Adda
+DESCRIPTION:Prezzo n.d.. Orari e fonte: https://eventibergamo.it/evento/20
+ 26-12-11-cena-cantata-con-alfonso/
+URL:https://eventibergamo.it/evento/2026-12-11-cena-cantata-con-alfonso/
+END:VEVENT
+BEGIN:VEVENT
 UID:2026-12-11-karaoke-con-francy@eventibergamo.it
 DTSTAMP:20261210T121400Z
 DTSTART:20261211T203000Z
-DTEND:20261211T223000Z
+DTEND:20261211T225900Z
 SUMMARY:Karaoke con Francy
 LOCATION:Bar Evergreen\, Zandobbio
 DESCRIPTION:Prezzo n.d.. Orari e fonte: https://eventibergamo.it/evento/20
  26-12-11-karaoke-con-francy/
 URL:https://eventibergamo.it/evento/2026-12-11-karaoke-con-francy/
+END:VEVENT
+BEGIN:VEVENT
+UID:2026-12-11-karaoke-con-fausto-locatelli@eventibergamo.it
+DTSTAMP:20261211T121000Z
+DTSTART:20261211T203000Z
+DTEND:20261211T225900Z
+SUMMARY:Karaoke con Fausto Locatelli
+LOCATION:Bar Ponte\, Gorle
+DESCRIPTION:Prezzo n.d.. Orari e fonte: https://eventibergamo.it/evento/20
+ 26-12-11-karaoke-con-fausto-locatelli/
+URL:https://eventibergamo.it/evento/2026-12-11-karaoke-con-fausto-locatell
+ i/
 END:VEVENT
 BEGIN:VEVENT
 UID:2026-12-12-noche-mexicana@eventibergamo.it
@@ -887,7 +910,7 @@ BEGIN:VEVENT
 UID:2026-12-12-karaoke-con-alfonso@eventibergamo.it
 DTSTAMP:20261207T161500Z
 DTSTART:20261212T200000Z
-DTEND:20261212T220000Z
+DTEND:20261212T225900Z
 SUMMARY:Karaoke con Alfonso
 LOCATION:Via Giovanni Carnovali\, Bergamo
 DESCRIPTION:Prezzo n.d.. Orari e fonte: https://eventibergamo.it/evento/20
@@ -898,12 +921,56 @@ BEGIN:VEVENT
 UID:2026-12-12-karaoke-con-silvia@eventibergamo.it
 DTSTAMP:20261207T161500Z
 DTSTART:20261212T200000Z
-DTEND:20261212T220000Z
+DTEND:20261212T225900Z
 SUMMARY:Karaoke con Silvia
 LOCATION:Il Pirata\, Lurano
 DESCRIPTION:Prezzo n.d.. Orari e fonte: https://eventibergamo.it/evento/20
  26-12-12-karaoke-con-silvia/
 URL:https://eventibergamo.it/evento/2026-12-12-karaoke-con-silvia/
+END:VEVENT
+BEGIN:VEVENT
+UID:2026-12-12-dream-up@eventibergamo.it
+DTSTAMP:20261210T123300Z
+DTSTART:20261212T200000Z
+DTEND:20261212T225900Z
+SUMMARY:Karaoke con Fausto & Mary
+LOCATION:Dream Bar\, Cazzano Sant'Andrea
+DESCRIPTION:Ingresso gratis. Orari e fonte: https://eventibergamo.it/event
+ o/2026-12-12-dream-up/
+URL:https://eventibergamo.it/evento/2026-12-12-dream-up/
+END:VEVENT
+BEGIN:VEVENT
+UID:2026-12-12-karaoke-con-angy@eventibergamo.it
+DTSTAMP:20261211T121000Z
+DTSTART:20261212T200000Z
+DTEND:20261212T225900Z
+SUMMARY:Karaoke con Angy
+LOCATION:Eleven 11\, Bonate Sotto
+DESCRIPTION:Prezzo n.d.. Orari e fonte: https://eventibergamo.it/evento/20
+ 26-12-12-karaoke-con-angy/
+URL:https://eventibergamo.it/evento/2026-12-12-karaoke-con-angy/
+END:VEVENT
+BEGIN:VEVENT
+UID:2026-12-12-karaoke-con-luisa-e-mauro@eventibergamo.it
+DTSTAMP:20261211T121000Z
+DTSTART:20261212T200000Z
+DTEND:20261212T225900Z
+SUMMARY:Karaoke con Luisa e Mauro
+LOCATION:Via Giuseppe Verdi\, Zandobbio
+DESCRIPTION:Prezzo n.d.. Orari e fonte: https://eventibergamo.it/evento/20
+ 26-12-12-karaoke-con-luisa-e-mauro/
+URL:https://eventibergamo.it/evento/2026-12-12-karaoke-con-luisa-e-mauro/
+END:VEVENT
+BEGIN:VEVENT
+UID:2026-12-12-karaoke-con-roby-e-dan@eventibergamo.it
+DTSTAMP:20261211T121000Z
+DTSTART:20261212T200000Z
+DTEND:20261212T225900Z
+SUMMARY:Karaoke con Roby e Dan
+LOCATION:Tyme Cafè di Villa Giulia\, Casirate d'Adda
+DESCRIPTION:Prezzo n.d.. Orari e fonte: https://eventibergamo.it/evento/20
+ 26-12-12-karaoke-con-roby-e-dan/
+URL:https://eventibergamo.it/evento/2026-12-12-karaoke-con-roby-e-dan/
 END:VEVENT
 BEGIN:VEVENT
 UID:2026-12-12-karaoke-con-francy@eventibergamo.it
@@ -915,6 +982,29 @@ LOCATION:Via Francesca\, Verdello
 DESCRIPTION:Prezzo n.d.. Orari e fonte: https://eventibergamo.it/evento/20
  26-12-12-karaoke-con-francy/
 URL:https://eventibergamo.it/evento/2026-12-12-karaoke-con-francy/
+END:VEVENT
+BEGIN:VEVENT
+UID:2026-12-12-bazzooka@eventibergamo.it
+DTSTAMP:20261210T123300Z
+DTSTART:20261212T203000Z
+DTEND:20261212T225900Z
+SUMMARY:Cena Cantata con Bazzooka
+LOCATION:Bar Pizzeria Oasi Fiorita\, Villongo
+DESCRIPTION:Prezzo n.d.. Orari e fonte: https://eventibergamo.it/evento/20
+ 26-12-12-bazzooka/
+URL:https://eventibergamo.it/evento/2026-12-12-bazzooka/
+END:VEVENT
+BEGIN:VEVENT
+UID:2026-12-12-karaoke-con-sergio-e-gianfranco@eventibergamo.it
+DTSTAMP:20261211T121000Z
+DTSTART:20261212T203000Z
+DTEND:20261212T225900Z
+SUMMARY:Karaoke con Sergio e Gianfranco
+LOCATION:Ristorante Bar Derby\, Songavazzo
+DESCRIPTION:Prezzo n.d.. Orari e fonte: https://eventibergamo.it/evento/20
+ 26-12-12-karaoke-con-sergio-e-gianfranco/
+URL:https://eventibergamo.it/evento/2026-12-12-karaoke-con-sergio-e-gianfr
+ anco/
 END:VEVENT
 BEGIN:VEVENT
 UID:2026-12-13-karaoke-night@eventibergamo.it
@@ -931,7 +1021,7 @@ BEGIN:VEVENT
 UID:2026-12-13-aperitivo-martini-della-domenica@eventibergamo.it
 DTSTAMP:20261208T120500Z
 DTSTART:20261213T180000Z
-DTEND:20261213T200000Z
+DTEND:20261214T000000Z
 SUMMARY:Aperitivo Martini della domenica
 LOCATION:Bobadilla\, Dalmine
 DESCRIPTION:Da 17€. Orari e fonte: https://eventibergamo.it/evento/2026-
@@ -943,7 +1033,7 @@ BEGIN:VEVENT
 UID:2026-12-13-karaoke-con-francy@eventibergamo.it
 DTSTAMP:20261207T161500Z
 DTSTART:20261213T200000Z
-DTEND:20261213T220000Z
+DTEND:20261213T225900Z
 SUMMARY:Karaoke con Francy
 LOCATION:MOVIDA BAR MUSIC\, Chiuduno
 DESCRIPTION:Ingresso gratis. Orari e fonte: https://eventibergamo.it/event
@@ -954,7 +1044,7 @@ BEGIN:VEVENT
 UID:2026-12-13-karaoke-con-steven@eventibergamo.it
 DTSTAMP:20261207T161500Z
 DTSTART:20261213T200000Z
-DTEND:20261213T220000Z
+DTEND:20261213T225900Z
 SUMMARY:Karaoke con Steven
 LOCATION:Il Pirata\, Lurano
 DESCRIPTION:Prezzo n.d.. Orari e fonte: https://eventibergamo.it/evento/20
@@ -1009,7 +1099,7 @@ BEGIN:VEVENT
 UID:2026-12-17-animazione-e-karaoke-con-alex-pinna@eventibergamo.it
 DTSTAMP:20261207T161500Z
 DTSTART:20261217T203000Z
-DTEND:20261217T223000Z
+DTEND:20261217T225900Z
 SUMMARY:Animazione e Karaoke con Alex Pinna
 LOCATION:Cascina Del Sole\, Carobbio degli Angeli
 DESCRIPTION:Prezzo n.d.. Orari e fonte: https://eventibergamo.it/evento/20
@@ -1021,7 +1111,7 @@ BEGIN:VEVENT
 UID:2026-12-18-cena-cantata-con-umberto-e-rudy-smaila@eventibergamo.it
 DTSTAMP:20261207T161500Z
 DTSTART:20261218T200000Z
-DTEND:20261218T220000Z
+DTEND:20261218T225900Z
 SUMMARY:Cena cantata con Umberto e Rudy Smaila
 LOCATION:Brò\, Bergamo
 DESCRIPTION:Prezzo n.d.. Orari e fonte: https://eventibergamo.it/evento/20
@@ -1033,7 +1123,7 @@ BEGIN:VEVENT
 UID:2026-12-18-karaoke-con-seba@eventibergamo.it
 DTSTAMP:20261207T161500Z
 DTSTART:20261218T200000Z
-DTEND:20261218T220000Z
+DTEND:20261218T225900Z
 SUMMARY:Karaoke con Seba
 LOCATION:Via Giovanni Carnovali\, Bergamo
 DESCRIPTION:Prezzo n.d.. Orari e fonte: https://eventibergamo.it/evento/20
@@ -1044,7 +1134,7 @@ BEGIN:VEVENT
 UID:2026-12-18-karaoke-con-silvia@eventibergamo.it
 DTSTAMP:20261207T161500Z
 DTSTART:20261218T200000Z
-DTEND:20261218T220000Z
+DTEND:20261218T225900Z
 SUMMARY:Karaoke con Silvia
 LOCATION:Il Pirata\, Lurano
 DESCRIPTION:Prezzo n.d.. Orari e fonte: https://eventibergamo.it/evento/20
@@ -1055,7 +1145,7 @@ BEGIN:VEVENT
 UID:2026-12-18-karaoke-con-francesco@eventibergamo.it
 DTSTAMP:20261207T161500Z
 DTSTART:20261218T203000Z
-DTEND:20261218T223000Z
+DTEND:20261218T225900Z
 SUMMARY:Karaoke con Francesco
 LOCATION:Via Ranica\, Premolo
 DESCRIPTION:Prezzo n.d.. Orari e fonte: https://eventibergamo.it/evento/20
@@ -1077,7 +1167,7 @@ BEGIN:VEVENT
 UID:2026-12-19-cena-cantata-con-bellatmosfera@eventibergamo.it
 DTSTAMP:20261207T161500Z
 DTSTART:20261219T193000Z
-DTEND:20261219T213000Z
+DTEND:20261219T220000Z
 SUMMARY:Cena Cantata con Bell’Atmosfera
 LOCATION:Via Don Luigi Sturzo\, Cenate Sotto
 DESCRIPTION:Prezzo n.d.. Orari e fonte: https://eventibergamo.it/evento/20
@@ -1089,7 +1179,7 @@ BEGIN:VEVENT
 UID:2026-12-19-karaoke-con-luisa-e-mauro@eventibergamo.it
 DTSTAMP:20261207T161500Z
 DTSTART:20261219T200000Z
-DTEND:20261219T220000Z
+DTEND:20261219T225900Z
 SUMMARY:Karaoke con Luisa e Mauro
 LOCATION:Il Pirata\, Lurano
 DESCRIPTION:Prezzo n.d.. Orari e fonte: https://eventibergamo.it/evento/20
@@ -1100,7 +1190,7 @@ BEGIN:VEVENT
 UID:2026-12-19-karaoke-con-massimo-aletti@eventibergamo.it
 DTSTAMP:20261207T161500Z
 DTSTART:20261219T200000Z
-DTEND:20261219T220000Z
+DTEND:20261219T225900Z
 SUMMARY:Karaoke con Massimo Aletti
 LOCATION:Via Giovanni Carnovali\, Bergamo
 DESCRIPTION:Prezzo n.d.. Orari e fonte: https://eventibergamo.it/evento/20
@@ -1111,7 +1201,7 @@ BEGIN:VEVENT
 UID:2026-12-19-cena-cantata-con-angy@eventibergamo.it
 DTSTAMP:20261207T161500Z
 DTSTART:20261219T203000Z
-DTEND:20261219T223000Z
+DTEND:20261219T225900Z
 SUMMARY:Cena cantata con Angy
 LOCATION:OFFICINA DEL LUPPOLO Dalmine\, Dalmine
 DESCRIPTION:Prezzo n.d.. Orari e fonte: https://eventibergamo.it/evento/20
@@ -1122,7 +1212,7 @@ BEGIN:VEVENT
 UID:2026-12-19-carne-alla-brace-con-karaoke-by-francy-dj@eventibergamo.it
 DTSTAMP:20261207T161500Z
 DTSTART:20261219T203000Z
-DTEND:20261219T223000Z
+DTEND:20261219T225900Z
 SUMMARY:Karaoke con Francy
 LOCATION:Bar Evergreen\, Zandobbio
 DESCRIPTION:Prezzo n.d.. Orari e fonte: https://eventibergamo.it/evento/20
@@ -1145,7 +1235,7 @@ BEGIN:VEVENT
 UID:2026-12-20-karaoke-con-francy@eventibergamo.it
 DTSTAMP:20261207T161500Z
 DTSTART:20261220T200000Z
-DTEND:20261220T220000Z
+DTEND:20261220T225900Z
 SUMMARY:Karaoke con Francy
 LOCATION:MOVIDA BAR MUSIC\, Chiuduno
 DESCRIPTION:Prezzo n.d.. Orari e fonte: https://eventibergamo.it/evento/20
@@ -1156,7 +1246,7 @@ BEGIN:VEVENT
 UID:2026-12-20-karaoke-con-marilu@eventibergamo.it
 DTSTAMP:20261207T161500Z
 DTSTART:20261220T200000Z
-DTEND:20261220T220000Z
+DTEND:20261220T225900Z
 SUMMARY:Karaoke con Marilù
 LOCATION:Il Pirata\, Lurano
 DESCRIPTION:Prezzo n.d.. Orari e fonte: https://eventibergamo.it/evento/20
@@ -1178,7 +1268,7 @@ BEGIN:VEVENT
 UID:2026-12-22-animazione-e-karaoke-con-alex-pinna@eventibergamo.it
 DTSTAMP:20261209T120700Z
 DTSTART:20261222T203000Z
-DTEND:20261222T223000Z
+DTEND:20261222T225900Z
 SUMMARY:Animazione e Karaoke con Alex Pinna
 LOCATION:Cascina Del Sole\, Carobbio degli Angeli
 DESCRIPTION:Prezzo n.d.. Orari e fonte: https://eventibergamo.it/evento/20
@@ -1190,7 +1280,7 @@ BEGIN:VEVENT
 UID:2026-12-23-animazione-e-karaoke-con-alex-pinna@eventibergamo.it
 DTSTAMP:20261210T121400Z
 DTSTART:20261223T203000Z
-DTEND:20261223T223000Z
+DTEND:20261223T225900Z
 SUMMARY:Animazione e Karaoke con Alex Pinna
 LOCATION:Cascina Del Sole\, Carobbio degli Angeli
 DESCRIPTION:Prezzo n.d.. Orari e fonte: https://eventibergamo.it/evento/20
@@ -1202,11 +1292,34 @@ BEGIN:VEVENT
 UID:2026-12-23-cena-cantata-con-angy@eventibergamo.it
 DTSTAMP:20261210T121400Z
 DTSTART:20261223T203000Z
-DTEND:20261223T223000Z
+DTEND:20261223T225900Z
 SUMMARY:Cena cantata con Angy
 LOCATION:OFFICINA DEL LUPPOLO Dalmine\, Dalmine
 DESCRIPTION:Prezzo n.d.. Orari e fonte: https://eventibergamo.it/evento/20
  26-12-23-cena-cantata-con-angy/
 URL:https://eventibergamo.it/evento/2026-12-23-cena-cantata-con-angy/
+END:VEVENT
+BEGIN:VEVENT
+UID:2026-12-24-vigilia-soft-club@eventibergamo.it
+DTSTAMP:20261211T121000Z
+DTSTART:20261224T170000Z
+DTEND:20261224T190000Z
+SUMMARY:Vigilia Soft Club
+LOCATION:Sorsi & Bocconi\, Albino
+DESCRIPTION:Prezzo n.d.. Orari e fonte: https://eventibergamo.it/evento/20
+ 26-12-24-vigilia-soft-club/
+URL:https://eventibergamo.it/evento/2026-12-24-vigilia-soft-club/
+END:VEVENT
+BEGIN:VEVENT
+UID:2026-12-24-karaoke-con-stefania-e-luca@eventibergamo.it
+DTSTAMP:20261211T121000Z
+DTSTART:20261224T200000Z
+DTEND:20261224T225900Z
+SUMMARY:Karaoke con Stefania e Luca
+LOCATION:Il Pirata\, Lurano
+DESCRIPTION:Prezzo n.d.. Orari e fonte: https://eventibergamo.it/evento/20
+ 26-12-24-karaoke-con-stefania-e-luca/
+URL:https://eventibergamo.it/evento/2026-12-24-karaoke-con-stefania-e-luca
+ /
 END:VEVENT
 END:VCALENDAR

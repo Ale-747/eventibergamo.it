@@ -8,17 +8,6 @@ X-WR-TIMEZONE:Europe/Rome
 REFRESH-INTERVAL;VALUE=DURATION:PT12H
 X-PUBLISHED-TTL:PT12H
 BEGIN:VEVENT
-UID:2026-11-10-le-grandi-espressioni-del-nebbiolo@eventibergamo.it
-DTSTAMP:20261110T000000Z
-DTSTART:20261110T180000Z
-DTEND:20261110T200000Z
-SUMMARY:Le grandi espressioni del Nebbiolo
-LOCATION:Enoteca La Bidule\, Treviglio
-DESCRIPTION:40€. Orari e fonte: https://eventibergamo.it/2026/11/10-mart
- edi/
-URL:https://eventibergamo.it/2026/11/10-martedi/
-END:VEVENT
-BEGIN:VEVENT
 UID:2026-11-11-cena-con-delitto-girolamo-tiraboschi@eventibergamo.it
 DTSTAMP:20261111T000000Z
 DTSTART:20261111T193000Z
@@ -858,7 +847,7 @@ BEGIN:VEVENT
 UID:2026-12-15-serata-dei-bolliti@eventibergamo.it
 DTSTAMP:20261207T161500Z
 DTSTART:20261215T180000Z
-DTEND:20261215T200000Z
+DTEND:20261215T220000Z
 SUMMARY:Serata dei bolliti
 LOCATION:Ristorante Al Portichetto\, Gandino
 DESCRIPTION:25€. Orari e fonte: https://eventibergamo.it/evento/2026-12-
@@ -869,7 +858,7 @@ BEGIN:VEVENT
 UID:2026-12-15-vini-dolci-rari@eventibergamo.it
 DTSTAMP:20261207T161500Z
 DTSTART:20261215T180000Z
-DTEND:20261215T200000Z
+DTEND:20261215T203000Z
 SUMMARY:Vini dolci rari
 LOCATION:Enoteca La Bidule\, Treviglio
 DESCRIPTION:35€. Orari e fonte: https://eventibergamo.it/evento/2026-12-
@@ -892,7 +881,7 @@ BEGIN:VEVENT
 UID:2026-12-16-il-doge-che-tradi-venezia@eventibergamo.it
 DTSTAMP:20261210T121400Z
 DTSTART:20261216T193000Z
-DTEND:20261216T213000Z
+DTEND:20261216T210000Z
 SUMMARY:Il Doge che tradì Venezia
 LOCATION:Enoteca numero 14\, Pedrengo
 DESCRIPTION:20€. Orari e fonte: https://eventibergamo.it/evento/2026-12-
@@ -1002,5 +991,28 @@ LOCATION:Daste\, Bergamo
 DESCRIPTION:Prezzo n.d.. Orari e fonte: https://eventibergamo.it/evento/20
  26-12-23-per-favore-buffet/
 URL:https://eventibergamo.it/evento/2026-12-23-per-favore-buffet/
+END:VEVENT
+BEGIN:VEVENT
+UID:2026-12-24-vigilia-con-cena-e-karaoke@eventibergamo.it
+DTSTAMP:20261211T121000Z
+DTSTART;VALUE=DATE:20261224
+DTEND;VALUE=DATE:20261225
+SUMMARY:Vigilia con cena e karaoke
+LOCATION:Be Up\, Albino
+DESCRIPTION:Prezzo n.d.. Orari e fonte: https://eventibergamo.it/evento/20
+ 26-12-24-vigilia-con-cena-e-karaoke/
+URL:https://eventibergamo.it/evento/2026-12-24-vigilia-con-cena-e-karaoke/
+END:VEVENT
+BEGIN:VEVENT
+UID:2026-12-24-vigilia-di-natale-brace-auguri-e-karaoke@eventibergamo.it
+DTSTAMP:20261211T121000Z
+DTSTART;VALUE=DATE:20261224
+DTEND;VALUE=DATE:20261225
+SUMMARY:Vigilia di Natale: brace\, auguri e karaoke
+LOCATION:Bar Evergreen\, Zandobbio
+DESCRIPTION:Prezzo n.d.. Orari e fonte: https://eventibergamo.it/evento/20
+ 26-12-24-vigilia-di-natale-brace-auguri-e-karaoke/
+URL:https://eventibergamo.it/evento/2026-12-24-vigilia-di-natale-brace-aug
+ uri-e-karaoke/
 END:VEVENT
 END:VCALENDAR

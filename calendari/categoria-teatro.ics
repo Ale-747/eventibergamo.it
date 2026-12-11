@@ -8,28 +8,6 @@ X-WR-TIMEZONE:Europe/Rome
 REFRESH-INTERVAL;VALUE=DURATION:PT12H
 X-PUBLISHED-TTL:PT12H
 BEGIN:VEVENT
-UID:2026-11-10-oh-theo@eventibergamo.it
-DTSTAMP:20261110T000000Z
-DTSTART:20261110T194500Z
-DTEND:20261110T214500Z
-SUMMARY:Oh... Theo!
-LOCATION:Sala Arhat Teatro\, Pontirolo Nuovo
-DESCRIPTION:15€. Orari e fonte: https://eventibergamo.it/2026/11/10-mart
- edi/
-URL:https://eventibergamo.it/2026/11/10-martedi/
-END:VEVENT
-BEGIN:VEVENT
-UID:2026-11-10-il-paese-dove-non-si-muore-mai@eventibergamo.it
-DTSTAMP:20261110T000000Z
-DTSTART:20261110T200000Z
-DTEND:20261110T220000Z
-SUMMARY:Il paese dove non si muore mai
-LOCATION:Cineteatro Qoelet\, Bergamo
-DESCRIPTION:Ingresso gratis. Orari e fonte: https://eventibergamo.it/2026/
- 11/10-martedi/
-URL:https://eventibergamo.it/2026/11/10-martedi/
-END:VEVENT
-BEGIN:VEVENT
 UID:2026-11-11-alahor-in-granata@eventibergamo.it
 DTSTAMP:20261111T000000Z
 DTSTART:20261111T160000Z
@@ -993,6 +971,17 @@ DESCRIPTION:10€. Orari e fonte: https://eventibergamo.it/evento/2026-12-
 URL:https://eventibergamo.it/evento/2026-12-10-fallito/
 END:VEVENT
 BEGIN:VEVENT
+UID:2026-12-11-burattini-di-bonacina@eventibergamo.it
+DTSTAMP:20261211T121000Z
+DTSTART:20261211T160000Z
+DTEND:20261211T180000Z
+SUMMARY:Burattini di Bonacina
+LOCATION:Oratorio “San Tarcisio”\, Covo
+DESCRIPTION:Prezzo n.d.. Orari e fonte: https://eventibergamo.it/evento/20
+ 26-12-11-burattini-di-bonacina/
+URL:https://eventibergamo.it/evento/2026-12-11-burattini-di-bonacina/
+END:VEVENT
+BEGIN:VEVENT
 UID:2026-12-11-in-volo-con-santa-lucia-spettacolo@eventibergamo.it
 DTSTAMP:20261207T161500Z
 DTSTART:20261211T173000Z
@@ -1008,7 +997,7 @@ BEGIN:VEVENT
 UID:2026-12-11-country-dance@eventibergamo.it
 DTSTAMP:20261207T161500Z
 DTSTART:20261211T190000Z
-DTEND:20261211T210000Z
+DTEND:20261211T220000Z
 SUMMARY:The Hazzard Country Dance
 LOCATION:NXT Station\, Bergamo
 DESCRIPTION:Ingresso gratis. Orari e fonte: https://eventibergamo.it/event
@@ -1019,12 +1008,35 @@ BEGIN:VEVENT
 UID:2026-12-11-masters-of-magic@eventibergamo.it
 DTSTAMP:20261207T161500Z
 DTSTART:20261211T200000Z
-DTEND:20261211T220000Z
+DTEND:20261212T170000Z
 SUMMARY:Masters of Magic
 LOCATION:ChorusLife\, Bergamo
 DESCRIPTION:Da 40€. Orari e fonte: https://eventibergamo.it/evento/2026-
  12-11-masters-of-magic/
 URL:https://eventibergamo.it/evento/2026-12-11-masters-of-magic/
+END:VEVENT
+BEGIN:VEVENT
+UID:2026-12-11-quiz-il-cervellone@eventibergamo.it
+DTSTAMP:20261211T121000Z
+DTSTART:20261211T200000Z
+DTEND:20261211T225900Z
+SUMMARY:Quiz Il Cervellone
+LOCATION:ALT Stazione del Gusto\, Bergamo
+DESCRIPTION:Prezzo n.d.. Orari e fonte: https://eventibergamo.it/evento/20
+ 26-12-11-quiz-il-cervellone/
+URL:https://eventibergamo.it/evento/2026-12-11-quiz-il-cervellone/
+END:VEVENT
+BEGIN:VEVENT
+UID:2026-12-11-quiz-il-cervellone-verdello@eventibergamo.it
+DTSTAMP:20261211T121000Z
+DTSTART:20261211T203000Z
+DTEND:20261211T223000Z
+SUMMARY:Quiz Il Cervellone
+LOCATION:Via Francesca\, Verdello
+DESCRIPTION:Prezzo n.d.. Orari e fonte: https://eventibergamo.it/evento/20
+ 26-12-11-quiz-il-cervellone-verdello/
+URL:https://eventibergamo.it/evento/2026-12-11-quiz-il-cervellone-verdello
+ /
 END:VEVENT
 BEGIN:VEVENT
 UID:2026-12-12-gran-gala-dei-bambini@eventibergamo.it
@@ -1082,6 +1094,29 @@ DESCRIPTION:Prezzo n.d.. Orari e fonte: https://eventibergamo.it/evento/20
 URL:https://eventibergamo.it/evento/2026-12-12-tradimenti-treviglio-3/
 END:VEVENT
 BEGIN:VEVENT
+UID:2026-12-12-rosencrantz-e-guildenstern-sono-morti@eventibergamo.it
+DTSTAMP:20261211T121000Z
+DTSTART;VALUE=DATE:20261212
+DTEND;VALUE=DATE:20261213
+SUMMARY:Rosencrantz e Guildenstern sono morti
+LOCATION:Bergamo
+DESCRIPTION:Prezzo n.d.. Orari e fonte: https://eventibergamo.it/evento/20
+ 26-12-12-rosencrantz-e-guildenstern-sono-morti/
+URL:https://eventibergamo.it/evento/2026-12-12-rosencrantz-e-guildenstern-
+ sono-morti/
+END:VEVENT
+BEGIN:VEVENT
+UID:2026-12-12-tradimenti-treviglio-4@eventibergamo.it
+DTSTAMP:20261211T121000Z
+DTSTART;VALUE=DATE:20261212
+DTEND;VALUE=DATE:20261213
+SUMMARY:Tradimenti
+LOCATION:Treviglio
+DESCRIPTION:Prezzo n.d.. Orari e fonte: https://eventibergamo.it/evento/20
+ 26-12-12-tradimenti-treviglio-4/
+URL:https://eventibergamo.it/evento/2026-12-12-tradimenti-treviglio-4/
+END:VEVENT
+BEGIN:VEVENT
 UID:2026-12-12-dance-well@eventibergamo.it
 DTSTAMP:20261207T161500Z
 DTSTART:20261212T093000Z
@@ -1096,7 +1131,7 @@ BEGIN:VEVENT
 UID:2026-12-12-la-casa-bergamasca-di-babbo-natale@eventibergamo.it
 DTSTAMP:20261207T161500Z
 DTSTART:20261212T130000Z
-DTEND:20261212T150000Z
+DTEND:20261212T170000Z
 SUMMARY:La Casa Bergamasca di Babbo Natale
 LOCATION:Piazza dell’Orologio\, Clusone
 DESCRIPTION:Prezzo n.d.. Orari e fonte: https://eventibergamo.it/evento/20
@@ -1108,7 +1143,7 @@ BEGIN:VEVENT
 UID:2026-12-12-casa-babbo-natale@eventibergamo.it
 DTSTAMP:20261210T121400Z
 DTSTART:20261212T130000Z
-DTEND:20261212T150000Z
+DTEND:20261212T160000Z
 SUMMARY:Casa Babbo Natale
 LOCATION:Visita guidata\, Berbenno
 DESCRIPTION:Prezzo n.d.. Orari e fonte: https://eventibergamo.it/evento/20
@@ -1119,7 +1154,7 @@ BEGIN:VEVENT
 UID:2026-12-12-babbo-natale-va-in-vacanza@eventibergamo.it
 DTSTAMP:20261207T161500Z
 DTSTART:20261212T150000Z
-DTEND:20261212T170000Z
+DTEND:20261212T160000Z
 SUMMARY:Babbo Natale va in vacanza
 LOCATION:Biblioteca\, Foresto Sparso
 DESCRIPTION:Prezzo n.d.. Orari e fonte: https://eventibergamo.it/evento/20
@@ -1166,7 +1201,7 @@ BEGIN:VEVENT
 UID:2026-12-12-storie-con-i-fiocchi@eventibergamo.it
 DTSTAMP:20261207T161500Z
 DTSTART:20261212T153000Z
-DTEND:20261212T173000Z
+DTEND:20261212T164500Z
 SUMMARY:Storie con i fiocchi
 LOCATION:Gres art 671\, Bergamo
 DESCRIPTION:8€. Orari e fonte: https://eventibergamo.it/evento/2026-12-1
@@ -1177,7 +1212,7 @@ BEGIN:VEVENT
 UID:2026-12-12-aspettando-santa-lucia-ponte-san-pietro@eventibergamo.it
 DTSTAMP:20261208T151700Z
 DTSTART:20261212T153000Z
-DTEND:20261212T173000Z
+DTEND:20261212T170000Z
 SUMMARY:Aspettando Santa Lucia
 LOCATION:Centro polifunzionale UFO\, Ponte San Pietro
 DESCRIPTION:Ingresso gratis. Orari e fonte: https://eventibergamo.it/event
@@ -1186,10 +1221,33 @@ URL:https://eventibergamo.it/evento/2026-12-12-aspettando-santa-lucia-pont
  e-san-pietro/
 END:VEVENT
 BEGIN:VEVENT
-UID:2026-12-12-ricami-di-concertate-pezzette@eventibergamo.it
+UID:2026-12-12-aspettiamo-santa-lucia-spettacolo@eventibergamo.it
+DTSTAMP:20261211T121000Z
+DTSTART:20261212T153000Z
+DTEND:20261212T170000Z
+SUMMARY:Aspettiamo Santa Lucia Spettacolo
+LOCATION:Centro Polivalente\, Brusaporto
+DESCRIPTION:Prezzo n.d.. Orari e fonte: https://eventibergamo.it/evento/20
+ 26-12-12-aspettiamo-santa-lucia-spettacolo/
+URL:https://eventibergamo.it/evento/2026-12-12-aspettiamo-santa-lucia-spet
+ tacolo/
+END:VEVENT
+BEGIN:VEVENT
+UID:2026-12-12-boudchart-in-bergamo@eventibergamo.it
 DTSTAMP:20261207T161500Z
 DTSTART:20261212T160000Z
 DTEND:20261212T180000Z
+SUMMARY:Boudchart Bergamo Spettacolo
+LOCATION:Teatro Sociale\, Bergamo
+DESCRIPTION:Prezzo n.d.. Orari e fonte: https://eventibergamo.it/evento/20
+ 26-12-12-boudchart-in-bergamo/
+URL:https://eventibergamo.it/evento/2026-12-12-boudchart-in-bergamo/
+END:VEVENT
+BEGIN:VEVENT
+UID:2026-12-12-ricami-di-concertate-pezzette@eventibergamo.it
+DTSTAMP:20261207T161500Z
+DTSTART:20261212T160000Z
+DTEND:20261212T170000Z
 SUMMARY:Ricami di concertate pezzette
 LOCATION:Circolino di Città Alta\, Bergamo
 DESCRIPTION:Ingresso gratis. Orari e fonte: https://eventibergamo.it/event
@@ -1202,7 +1260,7 @@ UID:2026-12-12-rosencratz-e-guildenstern-sono-morti@eventibergamo.it
 DTSTAMP:20261207T161500Z
 DTSTART:20261212T193000Z
 DTEND:20261212T213000Z
-SUMMARY:Rosencratz e Guildenstern sono morti
+SUMMARY:La stagione di Prosa
 LOCATION:Teatro Donizetti\, Bergamo
 DESCRIPTION:45€. Orari e fonte: https://eventibergamo.it/evento/2026-12-
  12-rosencratz-e-guildenstern-sono-morti/
@@ -1227,23 +1285,32 @@ DTSTART:20261212T200000Z
 DTEND:20261212T220000Z
 SUMMARY:Match di improvvisazione teatrale
 LOCATION:Cineteatro Agorà\, Mozzo
-DESCRIPTION:50€. Orari e fonte: https://eventibergamo.it/evento/2026-12-
- 12-match-di-improvvisazione-teatrale/
+DESCRIPTION:15\,5€. Orari e fonte: https://eventibergamo.it/evento/2026-
+ 12-12-match-di-improvvisazione-teatrale/
 URL:https://eventibergamo.it/evento/2026-12-12-match-di-improvvisazione-te
  atrale/
 END:VEVENT
 BEGIN:VEVENT
-UID:2026-12-13-abio-compie-trentanni-pomeriggio-speciale-al-papa-giovanni@
- eventibergamo.it
-DTSTAMP:20261208T151700Z
-DTSTART;VALUE=DATE:20261213
-DTEND;VALUE=DATE:20261214
-SUMMARY:Abio compie trent’anni: pomeriggio speciale al Papa Giovanni
-LOCATION:Bergamo
+UID:2026-12-12-quiz-il-cervellone@eventibergamo.it
+DTSTAMP:20261211T121000Z
+DTSTART:20261212T203000Z
+DTEND:20261212T225900Z
+SUMMARY:Quiz Il Cervellone
+LOCATION:Via Roma\, Val Brembilla
 DESCRIPTION:Prezzo n.d.. Orari e fonte: https://eventibergamo.it/evento/20
- 26-12-13-abio-compie-trentanni-pomeriggio-speciale-al-papa-giovanni/
-URL:https://eventibergamo.it/evento/2026-12-13-abio-compie-trentanni-pomer
- iggio-speciale-al-papa-giovanni/
+ 26-12-12-quiz-il-cervellone/
+URL:https://eventibergamo.it/evento/2026-12-12-quiz-il-cervellone/
+END:VEVENT
+BEGIN:VEVENT
+UID:2026-12-12-quiz-il-cervellone-albino@eventibergamo.it
+DTSTAMP:20261211T121000Z
+DTSTART:20261212T203000Z
+DTEND:20261212T225900Z
+SUMMARY:Quiz Il Cervellone
+LOCATION:Pancafè\, Albino
+DESCRIPTION:Prezzo n.d.. Orari e fonte: https://eventibergamo.it/evento/20
+ 26-12-12-quiz-il-cervellone-albino/
+URL:https://eventibergamo.it/evento/2026-12-12-quiz-il-cervellone-albino/
 END:VEVENT
 BEGIN:VEVENT
 UID:2026-12-13-la-casa-bergamasca-di-babbo-natale@eventibergamo.it
@@ -1261,7 +1328,7 @@ BEGIN:VEVENT
 UID:2026-12-13-casa-babbo-natale@eventibergamo.it
 DTSTAMP:20261210T121400Z
 DTSTART:20261213T130000Z
-DTEND:20261213T150000Z
+DTEND:20261213T160000Z
 SUMMARY:Casa Babbo Natale
 LOCATION:Visita guidata\, Berbenno
 DESCRIPTION:Prezzo n.d.. Orari e fonte: https://eventibergamo.it/evento/20
@@ -1272,12 +1339,25 @@ BEGIN:VEVENT
 UID:2026-12-13-il-miste@eventibergamo.it
 DTSTAMP:20261207T161500Z
 DTSTART:20261213T133000Z
-DTEND:20261213T153000Z
+DTEND:20261213T142500Z
 SUMMARY:Il Miste
 LOCATION:Parco Astronomico La Torre del Sole\, Brembate di Sopra
 DESCRIPTION:15€. Orari e fonte: https://eventibergamo.it/evento/2026-12-
  13-il-miste/
 URL:https://eventibergamo.it/evento/2026-12-13-il-miste/
+END:VEVENT
+BEGIN:VEVENT
+UID:2026-12-13-rosencrantz-e-guildenstern-sono-morti-spettacolo@eventiberg
+ amo.it
+DTSTAMP:20261211T121000Z
+DTSTART:20261213T143000Z
+DTEND:20261213T163000Z
+SUMMARY:Rosencrantz e Guildenstern sono morti Spettacolo
+LOCATION:Teatro Gaetano Donizetti\, Bergamo
+DESCRIPTION:Prezzo n.d.. Orari e fonte: https://eventibergamo.it/evento/20
+ 26-12-13-rosencrantz-e-guildenstern-sono-morti-spettacolo/
+URL:https://eventibergamo.it/evento/2026-12-13-rosencrantz-e-guildenstern-
+ sono-morti-spettacolo/
 END:VEVENT
 BEGIN:VEVENT
 UID:2026-12-13-a-christmas-carol@eventibergamo.it
@@ -1291,10 +1371,22 @@ DESCRIPTION:10€. Orari e fonte: https://eventibergamo.it/evento/2026-12-
 URL:https://eventibergamo.it/evento/2026-12-13-a-christmas-carol/
 END:VEVENT
 BEGIN:VEVENT
+UID:2026-12-13-abio-bergamo-festeggia-30-anni@eventibergamo.it
+DTSTAMP:20261211T121000Z
+DTSTART:20261213T150000Z
+DTEND:20261213T173000Z
+SUMMARY:ABIO Bergamo festeggia 30 anni!
+LOCATION:Auditorium Parenzan Ospedale Papa Giovanni XXIII\, Bergamo
+DESCRIPTION:Ingresso gratis. Orari e fonte: https://eventibergamo.it/event
+ o/2026-12-13-abio-bergamo-festeggia-30-anni/
+URL:https://eventibergamo.it/evento/2026-12-13-abio-bergamo-festeggia-30-a
+ nni/
+END:VEVENT
+BEGIN:VEVENT
 UID:2026-12-13-il-baule-di-natale@eventibergamo.it
 DTSTAMP:20261207T161500Z
 DTSTART:20261213T153000Z
-DTEND:20261213T173000Z
+DTEND:20261213T163000Z
 SUMMARY:Il baule di Natale
 LOCATION:Teatro degli Storti\, Alzano Lombardo
 DESCRIPTION:7€. Orari e fonte: https://eventibergamo.it/evento/2026-12-1
@@ -1305,7 +1397,7 @@ BEGIN:VEVENT
 UID:2026-12-13-il-canto-di-natale@eventibergamo.it
 DTSTAMP:20261207T161500Z
 DTSTART:20261213T153000Z
-DTEND:20261213T173000Z
+DTEND:20261213T170000Z
 SUMMARY:Il canto di Natale
 LOCATION:Teatro Auditorium\, Barzana
 DESCRIPTION:Prezzo n.d.. Orari e fonte: https://eventibergamo.it/evento/20
@@ -1316,7 +1408,7 @@ BEGIN:VEVENT
 UID:2026-12-13-la-lanterna-di-santa-lucia@eventibergamo.it
 DTSTAMP:20261207T161500Z
 DTSTART:20261213T153000Z
-DTEND:20261213T173000Z
+DTEND:20261213T170000Z
 SUMMARY:La lanterna di Santa Lucia
 LOCATION:Teatro Prova\, Bergamo
 DESCRIPTION:7€. Orari e fonte: https://eventibergamo.it/evento/2026-12-1
@@ -1327,7 +1419,7 @@ BEGIN:VEVENT
 UID:2026-12-13-una-domenica-da-fiaba@eventibergamo.it
 DTSTAMP:20261207T161500Z
 DTSTART:20261213T153000Z
-DTEND:20261213T173000Z
+DTEND:20261213T163000Z
 SUMMARY:Una Domenica da fiaba
 LOCATION:Spazio Caverna\, Bergamo
 DESCRIPTION:2€. Orari e fonte: https://eventibergamo.it/evento/2026-12-1
@@ -1335,11 +1427,22 @@ DESCRIPTION:2€. Orari e fonte: https://eventibergamo.it/evento/2026-12-1
 URL:https://eventibergamo.it/evento/2026-12-13-una-domenica-da-fiaba/
 END:VEVENT
 BEGIN:VEVENT
+UID:2026-12-13-a-christmas-carol-musical@eventibergamo.it
+DTSTAMP:20261211T121000Z
+DTSTART:20261213T153000Z
+DTEND:20261213T173000Z
+SUMMARY:A Christmas Carol Musical
+LOCATION:Cepino\, Cepino
+DESCRIPTION:Prezzo n.d.. Orari e fonte: https://eventibergamo.it/evento/20
+ 26-12-13-a-christmas-carol-musical/
+URL:https://eventibergamo.it/evento/2026-12-13-a-christmas-carol-musical/
+END:VEVENT
+BEGIN:VEVENT
 UID:2026-12-13-le-medichesse-sempre-cercando-di-essere-la-dove-il-mondo-si
  @eventibergamo.it
 DTSTAMP:20261210T121400Z
 DTSTART:20261213T160000Z
-DTEND:20261213T180000Z
+DTEND:20261213T190000Z
 SUMMARY:Le Medichesse\, sempre cercando di essere là dove il mondo si
 LOCATION:Sala Greppi\, Bergamo
 DESCRIPTION:15€. Orari e fonte: https://eventibergamo.it/evento/2026-12-
@@ -1351,7 +1454,7 @@ BEGIN:VEVENT
 UID:2026-12-13-ricami-di-concertate-pezzette@eventibergamo.it
 DTSTAMP:20261210T121400Z
 DTSTART:20261213T160000Z
-DTEND:20261213T180000Z
+DTEND:20261213T170000Z
 SUMMARY:Ricami di concertate pezzette
 LOCATION:Circolino di Città Alta\, Bergamo
 DESCRIPTION:Ingresso gratis. Orari e fonte: https://eventibergamo.it/event
@@ -1360,12 +1463,25 @@ URL:https://eventibergamo.it/evento/2026-12-13-ricami-di-concertate-pezzet
  te/
 END:VEVENT
 BEGIN:VEVENT
+UID:2026-12-15-rosencrantz-e-guildenstern-sono-morti-spettacolo@eventiberg
+ amo.it
+DTSTAMP:20261211T121000Z
+DTSTART:20261215T193000Z
+DTEND:20261215T213000Z
+SUMMARY:Rosencrantz e Guildenstern sono morti Spettacolo
+LOCATION:Teatro Gaetano Donizetti\, Bergamo
+DESCRIPTION:Prezzo n.d.. Orari e fonte: https://eventibergamo.it/evento/20
+ 26-12-15-rosencrantz-e-guildenstern-sono-morti-spettacolo/
+URL:https://eventibergamo.it/evento/2026-12-15-rosencrantz-e-guildenstern-
+ sono-morti-spettacolo/
+END:VEVENT
+BEGIN:VEVENT
 UID:2026-12-16-rosencratz-e-guildenstern-sono-morti@eventibergamo.it
 DTSTAMP:20261207T161500Z
 DTSTART:20261216T193000Z
 DTEND:20261216T213000Z
-SUMMARY:Rosencratz e Guildenstern sono morti
-LOCATION:Teatro Donizetti\, Bergamo
+SUMMARY:Rosencrantz e Guildenstern sono morti Spettacolo
+LOCATION:Teatro Gaetano Donizetti\, Bergamo
 DESCRIPTION:45€. Orari e fonte: https://eventibergamo.it/evento/2026-12-
  16-rosencratz-e-guildenstern-sono-morti/
 URL:https://eventibergamo.it/evento/2026-12-16-rosencratz-e-guildenstern-s
@@ -1410,7 +1526,7 @@ BEGIN:VEVENT
 UID:2026-12-17-stanchi-di-guerra-spettacolo@eventibergamo.it
 DTSTAMP:20261207T161500Z
 DTSTART:20261217T193000Z
-DTEND:20261217T213000Z
+DTEND:20261217T220000Z
 SUMMARY:Stanchi di Guerra Spettacolo
 LOCATION:Comune di Azzano San Paolo\, Azzano San Paolo
 DESCRIPTION:Prezzo n.d.. Orari e fonte: https://eventibergamo.it/evento/20
@@ -1433,7 +1549,7 @@ BEGIN:VEVENT
 UID:2026-12-17-quiz-game-bingo@eventibergamo.it
 DTSTAMP:20261207T161500Z
 DTSTART:20261217T203000Z
-DTEND:20261217T223000Z
+DTEND:20261217T225900Z
 SUMMARY:Quiz Game Bingo
 LOCATION:OFFICINA DEL LUPPOLO SERIATE (EX BISBOCCIA)\, Seriate
 DESCRIPTION:Prezzo n.d.. Orari e fonte: https://eventibergamo.it/evento/20
@@ -1445,12 +1561,24 @@ UID:2026-12-18-rosencratz-e-guildenstern-sono-morti@eventibergamo.it
 DTSTAMP:20261207T161500Z
 DTSTART:20261218T193000Z
 DTEND:20261218T213000Z
-SUMMARY:Rosencratz e Guildenstern sono morti
-LOCATION:Teatro Donizetti\, Bergamo
+SUMMARY:Rosencrantz e Guildenstern sono morti Spettacolo
+LOCATION:Teatro Gaetano Donizetti\, Bergamo
 DESCRIPTION:45€. Orari e fonte: https://eventibergamo.it/evento/2026-12-
  18-rosencratz-e-guildenstern-sono-morti/
 URL:https://eventibergamo.it/evento/2026-12-18-rosencratz-e-guildenstern-s
  ono-morti/
+END:VEVENT
+BEGIN:VEVENT
+UID:2026-12-18-il-filo-segreto-di-pinocchio@eventibergamo.it
+DTSTAMP:20261211T121000Z
+DTSTART:20261218T200000Z
+DTEND:20261218T213000Z
+SUMMARY:Il Filo Segreto di Pinocchio
+LOCATION:sala convegni Bcc Bergamasca e Orobica\, Zanica
+DESCRIPTION:Ingresso gratis. Orari e fonte: https://eventibergamo.it/event
+ o/2026-12-18-il-filo-segreto-di-pinocchio/
+URL:https://eventibergamo.it/evento/2026-12-18-il-filo-segreto-di-pinocchi
+ o/
 END:VEVENT
 BEGIN:VEVENT
 UID:2026-12-19-il-disordine-della-fenice@eventibergamo.it
@@ -1478,7 +1606,7 @@ BEGIN:VEVENT
 UID:2026-12-19-la-casa-bergamasca-di-babbo-natale@eventibergamo.it
 DTSTAMP:20261207T161500Z
 DTSTART:20261219T130000Z
-DTEND:20261219T150000Z
+DTEND:20261219T170000Z
 SUMMARY:La Casa Bergamasca di Babbo Natale
 LOCATION:Piazza dell’Orologio\, Clusone
 DESCRIPTION:Prezzo n.d.. Orari e fonte: https://eventibergamo.it/evento/20
@@ -1490,7 +1618,7 @@ BEGIN:VEVENT
 UID:2026-12-19-casa-babbo-natale@eventibergamo.it
 DTSTAMP:20261210T121400Z
 DTSTART:20261219T130000Z
-DTEND:20261219T150000Z
+DTEND:20261219T160000Z
 SUMMARY:Casa Babbo Natale
 LOCATION:Visita guidata\, Berbenno
 DESCRIPTION:Prezzo n.d.. Orari e fonte: https://eventibergamo.it/evento/20
@@ -1501,7 +1629,7 @@ BEGIN:VEVENT
 UID:2026-12-19-natale-a-casa-zuccalunga@eventibergamo.it
 DTSTAMP:20261207T161500Z
 DTSTART:20261219T153000Z
-DTEND:20261219T173000Z
+DTEND:20261219T164500Z
 SUMMARY:Natale a Casa Zuccalunga
 LOCATION:Gres art 671\, Bergamo
 DESCRIPTION:8€. Orari e fonte: https://eventibergamo.it/evento/2026-12-1
@@ -1512,7 +1640,7 @@ BEGIN:VEVENT
 UID:2026-12-19-laqua@eventibergamo.it
 DTSTAMP:20261210T121400Z
 DTSTART:20261219T160000Z
-DTEND:20261219T180000Z
+DTEND:20261219T170000Z
 SUMMARY:LàQua
 LOCATION:Teatro Renzo Vescovi\, Bergamo
 DESCRIPTION:Ingresso gratis. Orari e fonte: https://eventibergamo.it/event
@@ -1520,12 +1648,23 @@ DESCRIPTION:Ingresso gratis. Orari e fonte: https://eventibergamo.it/event
 URL:https://eventibergamo.it/evento/2026-12-19-laqua/
 END:VEVENT
 BEGIN:VEVENT
+UID:2026-12-19-aperitivo-con-delitto@eventibergamo.it
+DTSTAMP:20261211T121000Z
+DTSTART:20261219T173000Z
+DTEND:20261219T190000Z
+SUMMARY:Aperitivo con delitto
+LOCATION:Biblioteca Gambirasio\, Seriate
+DESCRIPTION:Prezzo n.d.. Orari e fonte: https://eventibergamo.it/evento/20
+ 26-12-19-aperitivo-con-delitto/
+URL:https://eventibergamo.it/evento/2026-12-19-aperitivo-con-delitto/
+END:VEVENT
+BEGIN:VEVENT
 UID:2026-12-19-rosencratz-e-guildenstern-sono-morti@eventibergamo.it
 DTSTAMP:20261207T161500Z
 DTSTART:20261219T193000Z
 DTEND:20261219T213000Z
-SUMMARY:Rosencratz e Guildenstern sono morti
-LOCATION:Teatro Donizetti\, Bergamo
+SUMMARY:Rosencrantz e Guildenstern sono morti Spettacolo
+LOCATION:Teatro Gaetano Donizetti\, Bergamo
 DESCRIPTION:45€. Orari e fonte: https://eventibergamo.it/evento/2026-12-
  19-rosencratz-e-guildenstern-sono-morti/
 URL:https://eventibergamo.it/evento/2026-12-19-rosencratz-e-guildenstern-s
@@ -1567,6 +1706,17 @@ DESCRIPTION:Prezzo n.d.. Orari e fonte: https://eventibergamo.it/evento/20
  26-12-19-la-tregua-di-natale-spettacolo/
 URL:https://eventibergamo.it/evento/2026-12-19-la-tregua-di-natale-spettac
  olo/
+END:VEVENT
+BEGIN:VEVENT
+UID:2026-12-19-ostinata-con-brio@eventibergamo.it
+DTSTAMP:20261211T121000Z
+DTSTART:20261219T200000Z
+DTEND:20261219T220000Z
+SUMMARY:Ostinata\, con Brio!
+LOCATION:Auditorium comunale Roberto Gritti\, Ranica
+DESCRIPTION:11€. Orari e fonte: https://eventibergamo.it/evento/2026-12-
+ 19-ostinata-con-brio/
+URL:https://eventibergamo.it/evento/2026-12-19-ostinata-con-brio/
 END:VEVENT
 BEGIN:VEVENT
 UID:2026-12-20-a-suisio-in-scena-a-christmas-carol@eventibergamo.it
@@ -1633,7 +1783,7 @@ BEGIN:VEVENT
 UID:2026-12-20-arabesque-esibizione-danza-spettacolo@eventibergamo.it
 DTSTAMP:20261207T161500Z
 DTSTART:20261220T100000Z
-DTEND:20261220T120000Z
+DTEND:20261220T110000Z
 SUMMARY:Arabesque Esibizione Danza Spettacolo
 LOCATION:Comune Di Peia\, Peia
 DESCRIPTION:Prezzo n.d.. Orari e fonte: https://eventibergamo.it/evento/20
@@ -1645,7 +1795,7 @@ BEGIN:VEVENT
 UID:2026-12-20-casa-babbo-natale@eventibergamo.it
 DTSTAMP:20261210T121400Z
 DTSTART:20261220T130000Z
-DTEND:20261220T150000Z
+DTEND:20261220T160000Z
 SUMMARY:Casa Babbo Natale
 LOCATION:Visita guidata\, Berbenno
 DESCRIPTION:Prezzo n.d.. Orari e fonte: https://eventibergamo.it/evento/20
@@ -1657,8 +1807,8 @@ UID:2026-12-20-rosencratz-e-guildenstern-sono-morti@eventibergamo.it
 DTSTAMP:20261207T161500Z
 DTSTART:20261220T143000Z
 DTEND:20261220T163000Z
-SUMMARY:Rosencratz e Guildenstern sono morti
-LOCATION:Teatro Donizetti\, Bergamo
+SUMMARY:Rosencrantz e Guildenstern sono morti Spettacolo
+LOCATION:Teatro Gaetano Donizetti\, Bergamo
 DESCRIPTION:45€. Orari e fonte: https://eventibergamo.it/evento/2026-12-
  20-rosencratz-e-guildenstern-sono-morti/
 URL:https://eventibergamo.it/evento/2026-12-20-rosencratz-e-guildenstern-s
@@ -1668,7 +1818,7 @@ BEGIN:VEVENT
 UID:2026-12-20-canto-di-natale@eventibergamo.it
 DTSTAMP:20261207T161500Z
 DTSTART:20261220T153000Z
-DTEND:20261220T173000Z
+DTEND:20261220T163000Z
 SUMMARY:Canto di Natale
 LOCATION:Teatro degli Storti\, Alzano Lombardo
 DESCRIPTION:7€. Orari e fonte: https://eventibergamo.it/evento/2026-12-2
@@ -1679,7 +1829,7 @@ BEGIN:VEVENT
 UID:2026-12-20-laqua@eventibergamo.it
 DTSTAMP:20261210T121400Z
 DTSTART:20261220T160000Z
-DTEND:20261220T180000Z
+DTEND:20261220T170000Z
 SUMMARY:LàQua
 LOCATION:Teatro Renzo Vescovi\, Bergamo
 DESCRIPTION:Ingresso gratis. Orari e fonte: https://eventibergamo.it/event
@@ -1690,11 +1840,34 @@ BEGIN:VEVENT
 UID:2026-12-22-quiz-game-bingo@eventibergamo.it
 DTSTAMP:20261209T120700Z
 DTSTART:20261222T210000Z
-DTEND:20261222T230000Z
+DTEND:20261222T225900Z
 SUMMARY:Quiz Game Bingo
 LOCATION:Keller Factory\, Curno
 DESCRIPTION:Prezzo n.d.. Orari e fonte: https://eventibergamo.it/evento/20
  26-12-22-quiz-game-bingo/
 URL:https://eventibergamo.it/evento/2026-12-22-quiz-game-bingo/
+END:VEVENT
+BEGIN:VEVENT
+UID:2026-12-24-amico-advent-calendar@eventibergamo.it
+DTSTAMP:20261211T121000Z
+DTSTART;VALUE=DATE:20261224
+DTEND;VALUE=DATE:20261225
+SUMMARY:Amico Advent Calendar
+LOCATION:Piazza del Santuario 6\, Albino\, Albino
+DESCRIPTION:Prezzo n.d.. Orari e fonte: https://eventibergamo.it/evento/20
+ 26-12-24-amico-advent-calendar/
+URL:https://eventibergamo.it/evento/2026-12-24-amico-advent-calendar/
+END:VEVENT
+BEGIN:VEVENT
+UID:2026-12-24-la-casa-bergamasca-di-babbo-natale@eventibergamo.it
+DTSTAMP:20261211T121000Z
+DTSTART:20261224T130000Z
+DTEND:20261224T170000Z
+SUMMARY:La Casa Bergamasca di Babbo Natale
+LOCATION:Piazza dell’Orologio\, Clusone
+DESCRIPTION:Prezzo n.d.. Orari e fonte: https://eventibergamo.it/evento/20
+ 26-12-24-la-casa-bergamasca-di-babbo-natale/
+URL:https://eventibergamo.it/evento/2026-12-24-la-casa-bergamasca-di-babbo
+ -natale/
 END:VEVENT
 END:VCALENDAR

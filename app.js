@@ -1647,7 +1647,20 @@ async function apriMappa() {
   // pezzo di sfondo o al massimo 3 secondi. Il resto dello sfondo arriva sotto gli occhi: su una
   // rete lenta aspettare tutte le tessere voleva dire mezzo minuto di barra ferma.
   let velo = false;
-  const togliVelo = () => { if (!velo) { velo = true; car.fine(); } };
+  // Tolto il velo, se lo sfondo sta ancora arrivando lo dice un'etichetta in basso (su una rete
+  // lenta i punti si vedevano su un fondo grigio e sembrava una mappa rotta).
+  const sfondoPronto = () => { try { return m.isSourceLoaded("protomaps"); } catch { return false; } };
+  const togliVelo = () => {
+    if (velo) return;
+    velo = true;
+    car.fine();
+    if (sfondoPronto()) return;
+    box.insertAdjacentHTML("beforeend", '<p class="mappa-sfondo" role="status"><span></span>Carico lo sfondo della mappa…</p>');
+    const et = box.lastElementChild;
+    const via = () => { if (sfondoPronto() || m.loaded()) { et.remove(); m.off("sourcedata", via); m.off("idle", via); } };
+    m.on("sourcedata", via);
+    m.on("idle", via);
+  };
   m.once("load", togliVelo);
   let punti = false;
   // «style.load», non isStyleLoaded(): quella resta falsa finché non sono arrivate tutte le tessere.

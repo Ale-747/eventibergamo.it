@@ -80,7 +80,7 @@ BEGIN:VEVENT
 UID:2026-12-12-mercatino-di-natale-clusone@eventibergamo.it
 DTSTAMP:20261208T151700Z
 DTSTART:20261212T090000Z
-DTEND:20261212T110000Z
+DTEND:20261212T180000Z
 SUMMARY:Mercatino di Natale
 LOCATION:Piazza dell’Orologio\, Clusone
 DESCRIPTION:Prezzo n.d.. Orari e fonte: https://eventibergamo.it/evento/20
@@ -92,7 +92,7 @@ BEGIN:VEVENT
 UID:2026-12-12-la-casa-bergamasca-di-babbo-natale@eventibergamo.it
 DTSTAMP:20261207T161500Z
 DTSTART:20261212T130000Z
-DTEND:20261212T150000Z
+DTEND:20261212T170000Z
 SUMMARY:La Casa Bergamasca di Babbo Natale
 LOCATION:Piazza dell’Orologio\, Clusone
 DESCRIPTION:Prezzo n.d.. Orari e fonte: https://eventibergamo.it/evento/20
@@ -127,7 +127,7 @@ BEGIN:VEVENT
 UID:2026-12-13-mercatino-di-natale-clusone@eventibergamo.it
 DTSTAMP:20261208T151700Z
 DTSTART:20261213T090000Z
-DTEND:20261213T110000Z
+DTEND:20261213T180000Z
 SUMMARY:Mercatino di Natale
 LOCATION:Piazza dell’Orologio\, Clusone
 DESCRIPTION:Prezzo n.d.. Orari e fonte: https://eventibergamo.it/evento/20
@@ -139,7 +139,7 @@ BEGIN:VEVENT
 UID:2026-12-19-mercatino-di-natale-clusone@eventibergamo.it
 DTSTAMP:20261208T151700Z
 DTSTART:20261219T090000Z
-DTEND:20261219T110000Z
+DTEND:20261219T180000Z
 SUMMARY:Mercatino di Natale
 LOCATION:Piazza dell’Orologio\, Clusone
 DESCRIPTION:Prezzo n.d.. Orari e fonte: https://eventibergamo.it/evento/20
@@ -151,7 +151,7 @@ BEGIN:VEVENT
 UID:2026-12-19-la-casa-bergamasca-di-babbo-natale@eventibergamo.it
 DTSTAMP:20261207T161500Z
 DTSTART:20261219T130000Z
-DTEND:20261219T150000Z
+DTEND:20261219T170000Z
 SUMMARY:La Casa Bergamasca di Babbo Natale
 LOCATION:Piazza dell’Orologio\, Clusone
 DESCRIPTION:Prezzo n.d.. Orari e fonte: https://eventibergamo.it/evento/20
@@ -175,7 +175,7 @@ BEGIN:VEVENT
 UID:2026-12-20-mercatino-di-natale-clusone@eventibergamo.it
 DTSTAMP:20261208T151700Z
 DTSTART:20261220T090000Z
-DTEND:20261220T110000Z
+DTEND:20261220T180000Z
 SUMMARY:Mercatino di Natale
 LOCATION:Piazza dell’Orologio\, Clusone
 DESCRIPTION:Prezzo n.d.. Orari e fonte: https://eventibergamo.it/evento/20
@@ -198,7 +198,7 @@ BEGIN:VEVENT
 UID:2026-12-21-mercatino-di-natale@eventibergamo.it
 DTSTAMP:20261208T120500Z
 DTSTART:20261221T090000Z
-DTEND:20261221T110000Z
+DTEND:20261221T180000Z
 SUMMARY:Mercatino di Natale
 LOCATION:Piazza dell’Orologio\, Clusone
 DESCRIPTION:Prezzo n.d.. Orari e fonte: https://eventibergamo.it/evento/20
@@ -215,5 +215,17 @@ LOCATION:Piazza dell’Orologio\, Clusone
 DESCRIPTION:Prezzo n.d.. Orari e fonte: https://eventibergamo.it/evento/20
  26-12-22-mercatino-di-natale/
 URL:https://eventibergamo.it/evento/2026-12-22-mercatino-di-natale/
+END:VEVENT
+BEGIN:VEVENT
+UID:2026-12-24-la-casa-bergamasca-di-babbo-natale@eventibergamo.it
+DTSTAMP:20261211T121000Z
+DTSTART:20261224T130000Z
+DTEND:20261224T170000Z
+SUMMARY:La Casa Bergamasca di Babbo Natale
+LOCATION:Piazza dell’Orologio\, Clusone
+DESCRIPTION:Prezzo n.d.. Orari e fonte: https://eventibergamo.it/evento/20
+ 26-12-24-la-casa-bergamasca-di-babbo-natale/
+URL:https://eventibergamo.it/evento/2026-12-24-la-casa-bergamasca-di-babbo
+ -natale/
 END:VEVENT
 END:VCALENDAR

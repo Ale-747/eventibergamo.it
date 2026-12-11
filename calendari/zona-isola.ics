@@ -8,17 +8,6 @@ X-WR-TIMEZONE:Europe/Rome
 REFRESH-INTERVAL;VALUE=DURATION:PT12H
 X-PUBLISHED-TTL:PT12H
 BEGIN:VEVENT
-UID:2026-11-10-matteo-angioletti-in-concerto@eventibergamo.it
-DTSTAMP:20261110T000000Z
-DTSTART:20261110T194500Z
-DTEND:20261110T214500Z
-SUMMARY:Matteo Angioletti in concerto
-LOCATION:Chiesa Parrocchiale\, Carvico
-DESCRIPTION:Prezzo n.d.. Orari e fonte: https://eventibergamo.it/2026/11/1
- 0-martedi/
-URL:https://eventibergamo.it/2026/11/10-martedi/
-END:VEVENT
-BEGIN:VEVENT
 UID:2026-11-13-pizzoccherata-e-karaoke-con-kararoby@eventibergamo.it
 DTSTAMP:20261113T000000Z
 DTSTART;VALUE=DATE:20261113
@@ -1299,7 +1288,7 @@ UID:2026-12-11-aspettando-santa-lucia-e-il-natale-che-magia@eventibergamo.
  it
 DTSTAMP:20261207T161500Z
 DTSTART:20261211T150000Z
-DTEND:20261211T170000Z
+DTEND:20261211T161500Z
 SUMMARY:Aspettando Santa Lucia e il Natale... che magia!
 LOCATION:Biblioteca di Bottanuco\, Bottanuco
 DESCRIPTION:Ingresso gratis. Orari e fonte: https://eventibergamo.it/event
@@ -1308,15 +1297,15 @@ URL:https://eventibergamo.it/evento/2026-12-11-aspettando-santa-lucia-e-il
  -natale-che-magia/
 END:VEVENT
 BEGIN:VEVENT
-UID:2026-12-11-nunzio-rosanna-karaoke@eventibergamo.it
-DTSTAMP:20261210T123300Z
-DTSTART:20261211T170000Z
-DTEND:20261211T190000Z
-SUMMARY:Nunzio & Rosanna Karaoke
-LOCATION:Eleven 11\, Bonate Sotto
-DESCRIPTION:Ingresso gratis. Orari e fonte: https://eventibergamo.it/event
- o/2026-12-11-nunzio-rosanna-karaoke/
-URL:https://eventibergamo.it/evento/2026-12-11-nunzio-rosanna-karaoke/
+UID:2026-12-11-visita-guidata@eventibergamo.it
+DTSTAMP:20261211T121000Z
+DTSTART:20261211T150000Z
+DTEND:20261211T170000Z
+SUMMARY:Visita guidata
+LOCATION:CKI italy ARTChivio Museo dello smalto\, Ponte San Pietro
+DESCRIPTION:Prezzo n.d.. Orari e fonte: https://eventibergamo.it/evento/20
+ 26-12-11-visita-guidata/
+URL:https://eventibergamo.it/evento/2026-12-11-visita-guidata/
 END:VEVENT
 BEGIN:VEVENT
 UID:2026-12-11-in-volo-con-santa-lucia-spettacolo@eventibergamo.it
@@ -1331,10 +1320,21 @@ URL:https://eventibergamo.it/evento/2026-12-11-in-volo-con-santa-lucia-spe
  ttacolo/
 END:VEVENT
 BEGIN:VEVENT
+UID:2026-12-11-nunzio-rosanna-karaoke@eventibergamo.it
+DTSTAMP:20261210T123300Z
+DTSTART:20261211T200000Z
+DTEND:20261211T225900Z
+SUMMARY:Karaoke con Nunzio e Rosanna
+LOCATION:Eleven 11\, Bonate Sotto
+DESCRIPTION:Ingresso gratis. Orari e fonte: https://eventibergamo.it/event
+ o/2026-12-11-nunzio-rosanna-karaoke/
+URL:https://eventibergamo.it/evento/2026-12-11-nunzio-rosanna-karaoke/
+END:VEVENT
+BEGIN:VEVENT
 UID:2026-12-11-ciak-si-parla@eventibergamo.it
 DTSTAMP:20261207T161500Z
 DTSTART:20261211T200000Z
-DTEND:20261211T220000Z
+DTEND:20261211T213000Z
 SUMMARY:Ciak...si parla!
 LOCATION:Biblioteca di Bottanuco\, Bottanuco
 DESCRIPTION:Ingresso gratis. Orari e fonte: https://eventibergamo.it/event
@@ -1355,12 +1355,23 @@ URL:https://eventibergamo.it/evento/2026-12-11-lai-e-gia-qui-come-restare-
  umani-nellera-delle-macchine-p/
 END:VEVENT
 BEGIN:VEVENT
+UID:2026-12-11-cena-cantata-con-alfonso@eventibergamo.it
+DTSTAMP:20261211T121000Z
+DTSTART:20261211T200000Z
+DTEND:20261211T225900Z
+SUMMARY:Cena Cantata con Alfonso
+LOCATION:Pizza Leggera Calusco\, Calusco d'Adda
+DESCRIPTION:Prezzo n.d.. Orari e fonte: https://eventibergamo.it/evento/20
+ 26-12-11-cena-cantata-con-alfonso/
+URL:https://eventibergamo.it/evento/2026-12-11-cena-cantata-con-alfonso/
+END:VEVENT
+BEGIN:VEVENT
 UID:2026-12-11-latin-night@eventibergamo.it
 DTSTAMP:20261209T120700Z
 DTSTART:20261211T210000Z
-DTEND:20261211T230000Z
-SUMMARY:Latin Night
-LOCATION:Decibel Club\, Chignolo d'Isola
+DTEND:20261211T225900Z
+SUMMARY:LatinoAmericano con Dj Valerio El Director
+LOCATION:Decibel Club\, Chignolo D'isola
 DESCRIPTION:13€. Orari e fonte: https://eventibergamo.it/evento/2026-12-
  11-latin-night/
 URL:https://eventibergamo.it/evento/2026-12-11-latin-night/
@@ -1392,8 +1403,8 @@ UID:2026-12-11-sempre-latino-al-ritrovo-brasil-di-ponte-san-pietro@eventib
  ergamo.it
 DTSTAMP:20261207T161500Z
 DTSTART:20261211T220000Z
-DTEND:20261212T020000Z
-SUMMARY:Friday Latin Party
+DTEND:20261211T225900Z
+SUMMARY:LatinoAmericano Dj Mundial
 LOCATION:Ritrovo Brasil\, Ponte San Pietro
 DESCRIPTION:Prezzo n.d.. Orari e fonte: https://eventibergamo.it/evento/20
  26-12-11-sempre-latino-al-ritrovo-brasil-di-ponte-san-pietro/
@@ -1438,10 +1449,22 @@ URL:https://eventibergamo.it/evento/2026-12-12-festa-di-santa-lucia-a-suis
  io/
 END:VEVENT
 BEGIN:VEVENT
+UID:2026-12-12-mercatino-dei-libri-a-bonate-sopra@eventibergamo.it
+DTSTAMP:20261211T121000Z
+DTSTART;VALUE=DATE:20261212
+DTEND;VALUE=DATE:20261213
+SUMMARY:Mercatino dei libri a Bonate Sopra
+LOCATION:Bonate Sopra
+DESCRIPTION:Prezzo n.d.. Orari e fonte: https://eventibergamo.it/evento/20
+ 26-12-12-mercatino-dei-libri-a-bonate-sopra/
+URL:https://eventibergamo.it/evento/2026-12-12-mercatino-dei-libri-a-bonat
+ e-sopra/
+END:VEVENT
+BEGIN:VEVENT
 UID:2026-12-12-mercatino-dellantiquariato@eventibergamo.it
 DTSTAMP:20261207T161500Z
 DTSTART:20261212T070000Z
-DTEND:20261212T090000Z
+DTEND:20261212T130000Z
 SUMMARY:Mercatino dell’Antiquariato
 LOCATION:Piazza Della Libertà\, Ponte San Pietro
 DESCRIPTION:Prezzo n.d.. Orari e fonte: https://eventibergamo.it/evento/20
@@ -1474,7 +1497,7 @@ BEGIN:VEVENT
 UID:2026-12-12-mercatino-di-natale-solza@eventibergamo.it
 DTSTAMP:20261207T161500Z
 DTSTART:20261212T130000Z
-DTEND:20261212T150000Z
+DTEND:20261212T170000Z
 SUMMARY:Mercatino di Natale
 LOCATION:Castello Colleoni di Solza\, Solza
 DESCRIPTION:Prezzo n.d.. Orari e fonte: https://eventibergamo.it/evento/20
@@ -1485,7 +1508,7 @@ BEGIN:VEVENT
 UID:2026-12-12-christmas-village@eventibergamo.it
 DTSTAMP:20261210T121400Z
 DTSTART:20261212T130000Z
-DTEND:20261212T150000Z
+DTEND:20261212T173000Z
 SUMMARY:Christmas Village
 LOCATION:Viale Rimembranze\, Bonate Sotto
 DESCRIPTION:Ingresso gratis. Orari e fonte: https://eventibergamo.it/event
@@ -1493,10 +1516,22 @@ DESCRIPTION:Ingresso gratis. Orari e fonte: https://eventibergamo.it/event
 URL:https://eventibergamo.it/evento/2026-12-12-christmas-village/
 END:VEVENT
 BEGIN:VEVENT
+UID:2026-12-12-visita-guidata-ponte-san-pietro@eventibergamo.it
+DTSTAMP:20261211T121000Z
+DTSTART:20261212T150000Z
+DTEND:20261212T170000Z
+SUMMARY:Visita guidata
+LOCATION:CKI italy ARTChivio Museo dello smalto\, Ponte San Pietro
+DESCRIPTION:Prezzo n.d.. Orari e fonte: https://eventibergamo.it/evento/20
+ 26-12-12-visita-guidata-ponte-san-pietro/
+URL:https://eventibergamo.it/evento/2026-12-12-visita-guidata-ponte-san-pi
+ etro/
+END:VEVENT
+BEGIN:VEVENT
 UID:2026-12-12-aspettando-santa-lucia-ponte-san-pietro@eventibergamo.it
 DTSTAMP:20261208T151700Z
 DTSTART:20261212T153000Z
-DTEND:20261212T173000Z
+DTEND:20261212T170000Z
 SUMMARY:Aspettando Santa Lucia
 LOCATION:Centro polifunzionale UFO\, Ponte San Pietro
 DESCRIPTION:Ingresso gratis. Orari e fonte: https://eventibergamo.it/event
@@ -1508,7 +1543,7 @@ BEGIN:VEVENT
 UID:2026-12-12-saturno-e-il-cielo-dinverno@eventibergamo.it
 DTSTAMP:20261207T161500Z
 DTSTART:20261212T163000Z
-DTEND:20261212T183000Z
+DTEND:20261212T190000Z
 SUMMARY:Saturno e il Cielo d’Inverno
 LOCATION:Parco Astronomico La Torre del Sole\, Brembate di Sopra
 DESCRIPTION:Prezzo n.d.. Orari e fonte: https://eventibergamo.it/evento/20
@@ -1539,6 +1574,28 @@ DESCRIPTION:Prezzo n.d.. Orari e fonte: https://eventibergamo.it/evento/20
 URL:https://eventibergamo.it/evento/2026-12-12-gospel-the-golden-guys/
 END:VEVENT
 BEGIN:VEVENT
+UID:2026-12-12-caffelatte@eventibergamo.it
+DTSTAMP:20261211T121000Z
+DTSTART:20261212T200000Z
+DTEND:20261213T000000Z
+SUMMARY:Caffelatte
+LOCATION:Suisio
+DESCRIPTION:Prezzo n.d.. Orari e fonte: https://eventibergamo.it/evento/20
+ 26-12-12-caffelatte/
+URL:https://eventibergamo.it/evento/2026-12-12-caffelatte/
+END:VEVENT
+BEGIN:VEVENT
+UID:2026-12-12-karaoke-con-angy@eventibergamo.it
+DTSTAMP:20261211T121000Z
+DTSTART:20261212T200000Z
+DTEND:20261212T225900Z
+SUMMARY:Karaoke con Angy
+LOCATION:Eleven 11\, Bonate Sotto
+DESCRIPTION:Prezzo n.d.. Orari e fonte: https://eventibergamo.it/evento/20
+ 26-12-12-karaoke-con-angy/
+URL:https://eventibergamo.it/evento/2026-12-12-karaoke-con-angy/
+END:VEVENT
+BEGIN:VEVENT
 UID:2026-12-12-play-that-funky-music@eventibergamo.it
 DTSTAMP:20261207T161500Z
 DTSTART:20261212T203000Z
@@ -1553,7 +1610,7 @@ BEGIN:VEVENT
 UID:2026-12-12-revival-con-dj-tragnoz@eventibergamo.it
 DTSTAMP:20261207T161500Z
 DTSTART:20261212T203000Z
-DTEND:20261213T003000Z
+DTEND:20261212T225900Z
 SUMMARY:Revival con Dj Tragnoz
 LOCATION:On Off\, Calusco d'Adda
 DESCRIPTION:Prezzo n.d.. Orari e fonte: https://eventibergamo.it/evento/20
@@ -1561,21 +1618,10 @@ DESCRIPTION:Prezzo n.d.. Orari e fonte: https://eventibergamo.it/evento/20
 URL:https://eventibergamo.it/evento/2026-12-12-revival-con-dj-tragnoz/
 END:VEVENT
 BEGIN:VEVENT
-UID:2026-12-12-latin-night-sala-1@eventibergamo.it
-DTSTAMP:20261209T120700Z
-DTSTART:20261212T210000Z
-DTEND:20261212T230000Z
-SUMMARY:Latin Night - sala 1
-LOCATION:Decibel Club\, Chignolo d'Isola
-DESCRIPTION:13€. Orari e fonte: https://eventibergamo.it/evento/2026-12-
- 12-latin-night-sala-1/
-URL:https://eventibergamo.it/evento/2026-12-12-latin-night-sala-1/
-END:VEVENT
-BEGIN:VEVENT
 UID:2026-12-12-liscio-con-orchestra-sala-2@eventibergamo.it
 DTSTAMP:20261209T120700Z
 DTSTART:20261212T210000Z
-DTEND:20261212T230000Z
+DTEND:20261212T225900Z
 SUMMARY:Liscio con orchestra - sala 2
 LOCATION:Decibel Club\, Chignolo d'Isola
 DESCRIPTION:13€. Orari e fonte: https://eventibergamo.it/evento/2026-12-
@@ -1584,11 +1630,24 @@ URL:https://eventibergamo.it/evento/2026-12-12-liscio-con-orchestra-sala-2
  /
 END:VEVENT
 BEGIN:VEVENT
+UID:2026-12-12-liscio-con-orchestra-sala-2-chignolo-d-isola@eventibergamo.
+ it
+DTSTAMP:20261211T121000Z
+DTSTART:20261212T210000Z
+DTEND:20261212T230000Z
+SUMMARY:Liscio con orchestra - sala 2
+LOCATION:Decibel Club\, Chignolo d'Isola
+DESCRIPTION:13€. Orari e fonte: https://eventibergamo.it/evento/2026-12-
+ 12-liscio-con-orchestra-sala-2-chignolo-d-isola/
+URL:https://eventibergamo.it/evento/2026-12-12-liscio-con-orchestra-sala-2
+ -chignolo-d-isola/
+END:VEVENT
+BEGIN:VEVENT
 UID:2026-12-12-sabado-latino@eventibergamo.it
 DTSTAMP:20261209T120700Z
 DTSTART:20261212T220000Z
-DTEND:20261213T020000Z
-SUMMARY:Sabado Latino
+DTEND:20261212T225900Z
+SUMMARY:LatinoAmericano Dj Ricky e Max
 LOCATION:Ritrovo Brasil\, Ponte San Pietro
 DESCRIPTION:Ingresso gratis. Orari e fonte: https://eventibergamo.it/event
  o/2026-12-12-sabado-latino/
@@ -1634,7 +1693,7 @@ BEGIN:VEVENT
 UID:2026-12-13-mercatino-di-natale-brembate@eventibergamo.it
 DTSTAMP:20261207T161500Z
 DTSTART:20261213T080000Z
-DTEND:20261213T100000Z
+DTEND:20261213T170000Z
 SUMMARY:Mercatino di Natale
 LOCATION:Piazza Don Todeschini\, Brembate
 DESCRIPTION:Prezzo n.d.. Orari e fonte: https://eventibergamo.it/evento/20
@@ -1646,7 +1705,7 @@ BEGIN:VEVENT
 UID:2026-12-13-mercatino-di-natale-madone@eventibergamo.it
 DTSTAMP:20261208T151700Z
 DTSTART:20261213T080000Z
-DTEND:20261213T100000Z
+DTEND:20261213T170000Z
 SUMMARY:Mercatino di Natale
 LOCATION:Piazza San Giovanni\, Madone
 DESCRIPTION:Prezzo n.d.. Orari e fonte: https://eventibergamo.it/evento/20
@@ -1668,7 +1727,7 @@ BEGIN:VEVENT
 UID:2026-12-13-natale-d-incanto@eventibergamo.it
 DTSTAMP:20261207T161500Z
 DTSTART:20261213T093000Z
-DTEND:20261213T113000Z
+DTEND:20261213T170000Z
 SUMMARY:Natale d'Incanto
 LOCATION:Piazza della Libertà\, Ponte San Pietro
 DESCRIPTION:Prezzo n.d.. Orari e fonte: https://eventibergamo.it/evento/20
@@ -1680,7 +1739,7 @@ UID:2026-12-13-scopri-il-villaggio-operaio-di-crespi-d-adda@eventibergamo.
  it
 DTSTAMP:20261207T161500Z
 DTSTART:20261213T100000Z
-DTEND:20261213T120000Z
+DTEND:20261213T173000Z
 SUMMARY:Scopri il Villaggio Operaio di Crespi d'Adda
 LOCATION:Villaggio operaio di Crespi d'Adda\, sito UNESCO\, Capriate San G
  ervasio
@@ -1693,7 +1752,7 @@ BEGIN:VEVENT
 UID:2026-12-13-mercatino-di-natale-chignolo-d-isola@eventibergamo.it
 DTSTAMP:20261210T121400Z
 DTSTART:20261213T110000Z
-DTEND:20261213T130000Z
+DTEND:20261213T180000Z
 SUMMARY:Mercatino di Natale
 LOCATION:Piazza Papa Giovanni XXIII\, Chignolo d'Isola
 DESCRIPTION:Prezzo n.d.. Orari e fonte: https://eventibergamo.it/evento/20
@@ -1705,7 +1764,7 @@ BEGIN:VEVENT
 UID:2026-12-13-il-miste@eventibergamo.it
 DTSTAMP:20261207T161500Z
 DTSTART:20261213T133000Z
-DTEND:20261213T153000Z
+DTEND:20261213T142500Z
 SUMMARY:Il Miste
 LOCATION:Parco Astronomico La Torre del Sole\, Brembate di Sopra
 DESCRIPTION:15€. Orari e fonte: https://eventibergamo.it/evento/2026-12-
@@ -1716,7 +1775,7 @@ BEGIN:VEVENT
 UID:2026-12-13-il-sistema-solare-al-planetario@eventibergamo.it
 DTSTAMP:20261207T161500Z
 DTSTART:20261213T144500Z
-DTEND:20261213T164500Z
+DTEND:20261213T154000Z
 SUMMARY:Il Sistema Solare al Planetario
 LOCATION:Parco Astronomico La Torre del Sole\, Brembate di Sopra
 DESCRIPTION:15€. Orari e fonte: https://eventibergamo.it/evento/2026-12-
@@ -1728,7 +1787,7 @@ BEGIN:VEVENT
 UID:2026-12-13-il-canto-di-natale@eventibergamo.it
 DTSTAMP:20261207T161500Z
 DTSTART:20261213T153000Z
-DTEND:20261213T173000Z
+DTEND:20261213T170000Z
 SUMMARY:Il canto di Natale
 LOCATION:Teatro Auditorium\, Barzana
 DESCRIPTION:Prezzo n.d.. Orari e fonte: https://eventibergamo.it/evento/20
@@ -1739,11 +1798,11 @@ BEGIN:VEVENT
 UID:2026-12-13-occhi-al-cielo@eventibergamo.it
 DTSTAMP:20261207T161500Z
 DTSTART:20261213T160000Z
-DTEND:20261213T180000Z
+DTEND:20261213T173000Z
 SUMMARY:Occhi al Cielo
 LOCATION:Parco Astronomico La Torre del Sole\, Brembate di Sopra
-DESCRIPTION:0€. Orari e fonte: https://eventibergamo.it/evento/2026-12-1
- 3-occhi-al-cielo/
+DESCRIPTION:15€. Orari e fonte: https://eventibergamo.it/evento/2026-12-
+ 13-occhi-al-cielo/
 URL:https://eventibergamo.it/evento/2026-12-13-occhi-al-cielo/
 END:VEVENT
 BEGIN:VEVENT
@@ -1771,17 +1830,6 @@ URL:https://eventibergamo.it/evento/2026-12-13-lentamente-verso-est-un-ann
  o-in-bicicletta-da-bergamo-alla/
 END:VEVENT
 BEGIN:VEVENT
-UID:2026-12-13-bachata-sensual-sala-1@eventibergamo.it
-DTSTAMP:20261209T120700Z
-DTSTART:20261213T203000Z
-DTEND:20261213T223000Z
-SUMMARY:Bachata Sensual - sala 1
-LOCATION:Decibel Club\, Chignolo d'Isola
-DESCRIPTION:10€. Orari e fonte: https://eventibergamo.it/evento/2026-12-
- 13-bachata-sensual-sala-1/
-URL:https://eventibergamo.it/evento/2026-12-13-bachata-sensual-sala-1/
-END:VEVENT
-BEGIN:VEVENT
 UID:2026-12-13-latino-360-sala-2@eventibergamo.it
 DTSTAMP:20261209T120700Z
 DTSTART:20261213T203000Z
@@ -1793,10 +1841,21 @@ DESCRIPTION:10€. Orari e fonte: https://eventibergamo.it/evento/2026-12-
 URL:https://eventibergamo.it/evento/2026-12-13-latino-360-sala-2/
 END:VEVENT
 BEGIN:VEVENT
+UID:2026-12-13-bachata-sensual-sala-1@eventibergamo.it
+DTSTAMP:20261209T120700Z
+DTSTART:20261213T210000Z
+DTEND:20261213T225900Z
+SUMMARY:LatinoAmericano con Dj Valerio El Director
+LOCATION:Decibel Club\, Chignolo D'isola
+DESCRIPTION:10€. Orari e fonte: https://eventibergamo.it/evento/2026-12-
+ 13-bachata-sensual-sala-1/
+URL:https://eventibergamo.it/evento/2026-12-13-bachata-sensual-sala-1/
+END:VEVENT
+BEGIN:VEVENT
 UID:2026-12-18-tombola-letteraria-di-natale@eventibergamo.it
 DTSTAMP:20261207T161500Z
 DTSTART:20261218T194500Z
-DTEND:20261218T214500Z
+DTEND:20261218T213000Z
 SUMMARY:Tombola letteraria di Natale
 LOCATION:Biblioteca di Bottanuco\, Bottanuco
 DESCRIPTION:Ingresso gratis. Orari e fonte: https://eventibergamo.it/event
@@ -1808,7 +1867,7 @@ BEGIN:VEVENT
 UID:2026-12-18-natale-1914@eventibergamo.it
 DTSTAMP:20261207T161500Z
 DTSTART:20261218T200000Z
-DTEND:20261218T220000Z
+DTEND:20261218T213000Z
 SUMMARY:Natale 1914
 LOCATION:Chiesa San Michele Arcangelo\, Mapello
 DESCRIPTION:Ingresso gratis. Orari e fonte: https://eventibergamo.it/event
@@ -1816,10 +1875,21 @@ DESCRIPTION:Ingresso gratis. Orari e fonte: https://eventibergamo.it/event
 URL:https://eventibergamo.it/evento/2026-12-18-natale-1914/
 END:VEVENT
 BEGIN:VEVENT
+UID:2026-12-18-concerto-di-natale@eventibergamo.it
+DTSTAMP:20261211T121000Z
+DTSTART:20261218T200000Z
+DTEND:20261218T220000Z
+SUMMARY:Concerto di Natale
+LOCATION:Sala Polifunzionale "Lidya Gelmi Cattaneo"\, Presezzo
+DESCRIPTION:Ingresso gratis. Orari e fonte: https://eventibergamo.it/event
+ o/2026-12-18-concerto-di-natale/
+URL:https://eventibergamo.it/evento/2026-12-18-concerto-di-natale/
+END:VEVENT
+BEGIN:VEVENT
 UID:2026-12-18-latinoamericano-con-dj-richy@eventibergamo.it
 DTSTAMP:20261207T161500Z
 DTSTART:20261218T210000Z
-DTEND:20261219T010000Z
+DTEND:20261218T225900Z
 SUMMARY:LatinoAmericano con Dj Richy
 LOCATION:On Off\, Calusco d'Adda
 DESCRIPTION:Prezzo n.d.. Orari e fonte: https://eventibergamo.it/evento/20
@@ -1874,6 +1944,19 @@ DESCRIPTION:Prezzo n.d.. Orari e fonte: https://eventibergamo.it/evento/20
 URL:https://eventibergamo.it/evento/2026-12-19-la-casa-di-babbo-natale/
 END:VEVENT
 BEGIN:VEVENT
+UID:2026-12-19-una-casa-in-forma-di-castello-la-dimora-dei-colleoni-a-solz
+ @eventibergamo.it
+DTSTAMP:20261211T121000Z
+DTSTART:20261219T100000Z
+DTEND:20261219T120000Z
+SUMMARY:Una casa in forma di castello. La dimora dei Colleoni a Solz
+LOCATION:Castello di Solza\, Solza
+DESCRIPTION:Prezzo n.d.. Orari e fonte: https://eventibergamo.it/evento/20
+ 26-12-19-una-casa-in-forma-di-castello-la-dimora-dei-colleoni-a-solz/
+URL:https://eventibergamo.it/evento/2026-12-19-una-casa-in-forma-di-castel
+ lo-la-dimora-dei-colleoni-a-solz/
+END:VEVENT
+BEGIN:VEVENT
 UID:2026-12-19-presentazione-del-libro@eventibergamo.it
 DTSTAMP:20261210T123300Z
 DTSTART:20261219T110000Z
@@ -1899,7 +1982,7 @@ BEGIN:VEVENT
 UID:2026-12-19-henry-s-friends-choir@eventibergamo.it
 DTSTAMP:20261207T161500Z
 DTSTART:20261219T194500Z
-DTEND:20261219T214500Z
+DTEND:20261219T220000Z
 SUMMARY:Henry's friends choir
 LOCATION:Sala della Comunità - Oratorio di Bottanuco\, Bottanuco
 DESCRIPTION:Ingresso gratis. Orari e fonte: https://eventibergamo.it/event
@@ -1910,7 +1993,7 @@ BEGIN:VEVENT
 UID:2026-12-19-teo-e-le-veline-grasse-in-concerto@eventibergamo.it
 DTSTAMP:20261207T161500Z
 DTSTART:20261219T203000Z
-DTEND:20261219T223000Z
+DTEND:20261219T225900Z
 SUMMARY:Teo e le Veline Grasse in concerto
 LOCATION:Bar On Off\, Calusco d'Adda
 DESCRIPTION:Prezzo n.d.. Orari e fonte: https://eventibergamo.it/evento/20
@@ -1958,8 +2041,8 @@ UID:2026-12-20-social-salsa-100x100@eventibergamo.it
 DTSTAMP:20261209T120700Z
 DTSTART:20261220T133000Z
 DTEND:20261220T180000Z
-SUMMARY:Social Salsa 100x100
-LOCATION:Decibel Club\, Chignolo d'Isola
+SUMMARY:LatinoAmericano con Dj Andry J
+LOCATION:Decibel Club\, Chignolo D'isola
 DESCRIPTION:10€. Orari e fonte: https://eventibergamo.it/evento/2026-12-
  20-social-salsa-100x100/
 URL:https://eventibergamo.it/evento/2026-12-20-social-salsa-100x100/
@@ -1968,7 +2051,7 @@ BEGIN:VEVENT
 UID:2026-12-20-visita-guidata-al-monastero-di-pontida@eventibergamo.it
 DTSTAMP:20261210T121400Z
 DTSTART:20261220T144500Z
-DTEND:20261220T164500Z
+DTEND:20261220T161500Z
 SUMMARY:Visita guidata al Monastero di Pontida
 LOCATION:Monastero dell'Abbazia di San Giacomo\, Pontida
 DESCRIPTION:Prezzo n.d.. Orari e fonte: https://eventibergamo.it/evento/20
@@ -1980,11 +2063,33 @@ BEGIN:VEVENT
 UID:2026-12-21-alleanza-in-biblioteca@eventibergamo.it
 DTSTAMP:20261208T120500Z
 DTSTART:20261221T183000Z
-DTEND:20261221T203000Z
+DTEND:20261221T190000Z
 SUMMARY:Alleanza in biblioteca
 LOCATION:Biblioteca di Bottanuco\, Bottanuco
 DESCRIPTION:Ingresso gratis. Orari e fonte: https://eventibergamo.it/event
  o/2026-12-21-alleanza-in-biblioteca/
 URL:https://eventibergamo.it/evento/2026-12-21-alleanza-in-biblioteca/
+END:VEVENT
+BEGIN:VEVENT
+UID:2026-12-24-tombolata-di-natale@eventibergamo.it
+DTSTAMP:20261211T121000Z
+DTSTART;VALUE=DATE:20261224
+DTEND;VALUE=DATE:20261225
+SUMMARY:Tombolata di Natale
+LOCATION:Easy Drink and Food\, Capriate San Gervasio
+DESCRIPTION:Prezzo n.d.. Orari e fonte: https://eventibergamo.it/evento/20
+ 26-12-24-tombolata-di-natale/
+URL:https://eventibergamo.it/evento/2026-12-24-tombolata-di-natale/
+END:VEVENT
+BEGIN:VEVENT
+UID:2026-12-24-musica-con-dj-kevin-krest@eventibergamo.it
+DTSTAMP:20261211T121000Z
+DTSTART:20261224T210000Z
+DTEND:20261224T225900Z
+SUMMARY:Musica con Dj Kevin Krest
+LOCATION:Strabar\, Terno D'isola
+DESCRIPTION:Prezzo n.d.. Orari e fonte: https://eventibergamo.it/evento/20
+ 26-12-24-musica-con-dj-kevin-krest/
+URL:https://eventibergamo.it/evento/2026-12-24-musica-con-dj-kevin-krest/
 END:VEVENT
 END:VCALENDAR

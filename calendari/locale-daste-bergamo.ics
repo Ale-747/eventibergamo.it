@@ -287,7 +287,7 @@ BEGIN:VEVENT
 UID:2026-12-13-the-box-techno-toast@eventibergamo.it
 DTSTAMP:20261207T161500Z
 DTSTART:20261213T110000Z
-DTEND:20261213T150000Z
+DTEND:20261213T170000Z
 SUMMARY:The Box: Techno Toast
 LOCATION:Daste\, Bergamo
 DESCRIPTION:Prezzo n.d.. Orari e fonte: https://eventibergamo.it/evento/20
@@ -331,11 +331,11 @@ BEGIN:VEVENT
 UID:2026-12-19-il-mercatino-vintage-di-baroneostu@eventibergamo.it
 DTSTAMP:20261207T161500Z
 DTSTART:20261219T130000Z
-DTEND:20261219T150000Z
+DTEND:20261219T180000Z
 SUMMARY:Il mercatino vintage di Baroneostu
 LOCATION:Daste\, Bergamo
-DESCRIPTION:Prezzo n.d.. Orari e fonte: https://eventibergamo.it/evento/20
- 26-12-19-il-mercatino-vintage-di-baroneostu/
+DESCRIPTION:Ingresso gratis. Orari e fonte: https://eventibergamo.it/event
+ o/2026-12-19-il-mercatino-vintage-di-baroneostu/
 URL:https://eventibergamo.it/evento/2026-12-19-il-mercatino-vintage-di-bar
  oneostu/
 END:VEVENT
@@ -383,5 +383,16 @@ LOCATION:Daste\, Bergamo
 DESCRIPTION:Prezzo n.d.. Orari e fonte: https://eventibergamo.it/evento/20
  26-12-23-per-favore-buffet/
 URL:https://eventibergamo.it/evento/2026-12-23-per-favore-buffet/
+END:VEVENT
+BEGIN:VEVENT
+UID:2026-12-24-canta-indie-xmas-party@eventibergamo.it
+DTSTAMP:20261211T121000Z
+DTSTART:20261224T200000Z
+DTEND:20261225T000000Z
+SUMMARY:Canta indie Xmas party
+LOCATION:Daste\, Bergamo
+DESCRIPTION:Prezzo n.d.. Orari e fonte: https://eventibergamo.it/evento/20
+ 26-12-24-canta-indie-xmas-party/
+URL:https://eventibergamo.it/evento/2026-12-24-canta-indie-xmas-party/
 END:VEVENT
 END:VCALENDAR

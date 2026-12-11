@@ -8,17 +8,6 @@ X-WR-TIMEZONE:Europe/Rome
 REFRESH-INTERVAL;VALUE=DURATION:PT12H
 X-PUBLISHED-TTL:PT12H
 BEGIN:VEVENT
-UID:2026-11-10-visita-guidata-al-casino@eventibergamo.it
-DTSTAMP:20261110T000000Z
-DTSTART:20261110T083000Z
-DTEND:20261110T103000Z
-SUMMARY:Visita guidata al Casinò
-LOCATION:Casinò Municipale\, San Pellegrino Terme
-DESCRIPTION:Prezzo n.d.. Orari e fonte: https://eventibergamo.it/2026/11/1
- 0-martedi/
-URL:https://eventibergamo.it/2026/11/10-martedi/
-END:VEVENT
-BEGIN:VEVENT
 UID:2026-11-13-la-rocca-del-mistero@eventibergamo.it
 DTSTAMP:20261113T000000Z
 DTSTART:20261113T200000Z
@@ -492,11 +481,22 @@ DESCRIPTION:Prezzo n.d.. Orari e fonte: https://eventibergamo.it/evento/20
 URL:https://eventibergamo.it/evento/2026-12-10-visita-guidata/
 END:VEVENT
 BEGIN:VEVENT
+UID:2026-12-11-visita-guidata@eventibergamo.it
+DTSTAMP:20261211T121000Z
+DTSTART:20261211T150000Z
+DTEND:20261211T170000Z
+SUMMARY:Visita guidata
+LOCATION:CKI italy ARTChivio Museo dello smalto\, Ponte San Pietro
+DESCRIPTION:Prezzo n.d.. Orari e fonte: https://eventibergamo.it/evento/20
+ 26-12-11-visita-guidata/
+URL:https://eventibergamo.it/evento/2026-12-11-visita-guidata/
+END:VEVENT
+BEGIN:VEVENT
 UID:2026-12-11-bergamo-noir-un-tour-nella-cronaca-nera-del-passato-tra-tor
  @eventibergamo.it
 DTSTAMP:20261207T161500Z
 DTSTART:20261211T193000Z
-DTEND:20261211T213000Z
+DTEND:20261211T210000Z
 SUMMARY:Bergamo Noir: un tour nella cronaca nera del passato tra tor
 LOCATION:Piazza Vecchia\, Bergamo
 DESCRIPTION:12€. Orari e fonte: https://eventibergamo.it/evento/2026-12-
@@ -508,7 +508,7 @@ BEGIN:VEVENT
 UID:2026-12-11-osservazione-in-montagna@eventibergamo.it
 DTSTAMP:20261207T161500Z
 DTSTART:20261211T200000Z
-DTEND:20261211T220000Z
+DTEND:20261211T223000Z
 SUMMARY:Osservazione in Montagna
 LOCATION:Laghetto del Pertus\, Costa Valle Imagna
 DESCRIPTION:Prezzo n.d.. Orari e fonte: https://eventibergamo.it/evento/20
@@ -533,7 +533,7 @@ UID:2026-12-12-il-monastero-della-follia-visita-guidata-all-ex-manicomio-d
  @eventibergamo.it
 DTSTAMP:20261207T161500Z
 DTSTART:20261212T090000Z
-DTEND:20261212T110000Z
+DTEND:20261212T103000Z
 SUMMARY:Il Monastero della Follia: Visita Guidata all'Ex Manicomio d
 LOCATION:Monastero di Astino\, Bergamo
 DESCRIPTION:12€. Orari e fonte: https://eventibergamo.it/evento/2026-12-
@@ -552,6 +552,30 @@ DESCRIPTION:5€. Orari e fonte: https://eventibergamo.it/evento/2026-12-1
  2-forme-del-sacro-echi-dell-umano/
 URL:https://eventibergamo.it/evento/2026-12-12-forme-del-sacro-echi-dell-u
  mano/
+END:VEVENT
+BEGIN:VEVENT
+UID:2026-12-12-visita-guidata@eventibergamo.it
+DTSTAMP:20261211T121000Z
+DTSTART:20261212T130000Z
+DTEND:20261212T180000Z
+SUMMARY:Visita guidata
+LOCATION:Museo Basilica di Gandino\, Gandino
+DESCRIPTION:Prezzo n.d.. Orari e fonte: https://eventibergamo.it/evento/20
+ 26-12-12-visita-guidata/
+URL:https://eventibergamo.it/evento/2026-12-12-visita-guidata/
+END:VEVENT
+BEGIN:VEVENT
+UID:2026-12-12-i-pittori-santacroce-e-la-pala-dell-annunciazione@eventiber
+ gamo.it
+DTSTAMP:20261211T121000Z
+DTSTART:20261212T133000Z
+DTEND:20261212T153000Z
+SUMMARY:I pittori «Santacroce» e la pala dell'Annunciazione
+LOCATION:Convento di San Nicola\, Almenno San Salvatore
+DESCRIPTION:13€. Orari e fonte: https://eventibergamo.it/evento/2026-12-
+ 12-i-pittori-santacroce-e-la-pala-dell-annunciazione/
+URL:https://eventibergamo.it/evento/2026-12-12-i-pittori-santacroce-e-la-p
+ ala-dell-annunciazione/
 END:VEVENT
 BEGIN:VEVENT
 UID:2026-12-12-bergamo-underground@eventibergamo.it
@@ -579,7 +603,7 @@ BEGIN:VEVENT
 UID:2026-12-12-cavagna-in-out@eventibergamo.it
 DTSTAMP:20261209T120700Z
 DTSTART:20261212T150000Z
-DTEND:20261212T170000Z
+DTEND:20261212T163000Z
 SUMMARY:Cavagna In&Out
 LOCATION:Museo Diocesano Adriano Bernareggi\, Bergamo
 DESCRIPTION:5€. Orari e fonte: https://eventibergamo.it/evento/2026-12-1
@@ -587,10 +611,22 @@ DESCRIPTION:5€. Orari e fonte: https://eventibergamo.it/evento/2026-12-1
 URL:https://eventibergamo.it/evento/2026-12-12-cavagna-in-out/
 END:VEVENT
 BEGIN:VEVENT
+UID:2026-12-12-visita-guidata-ponte-san-pietro@eventibergamo.it
+DTSTAMP:20261211T121000Z
+DTSTART:20261212T150000Z
+DTEND:20261212T170000Z
+SUMMARY:Visita guidata
+LOCATION:CKI italy ARTChivio Museo dello smalto\, Ponte San Pietro
+DESCRIPTION:Prezzo n.d.. Orari e fonte: https://eventibergamo.it/evento/20
+ 26-12-12-visita-guidata-ponte-san-pietro/
+URL:https://eventibergamo.it/evento/2026-12-12-visita-guidata-ponte-san-pi
+ etro/
+END:VEVENT
+BEGIN:VEVENT
 UID:2026-12-12-saturno-e-il-cielo-dinverno@eventibergamo.it
 DTSTAMP:20261207T161500Z
 DTSTART:20261212T163000Z
-DTEND:20261212T183000Z
+DTEND:20261212T190000Z
 SUMMARY:Saturno e il Cielo d’Inverno
 LOCATION:Parco Astronomico La Torre del Sole\, Brembate di Sopra
 DESCRIPTION:Prezzo n.d.. Orari e fonte: https://eventibergamo.it/evento/20
@@ -603,7 +639,7 @@ UID:2026-12-13-la-citta-dei-morti-i-segreti-del-cimitero-monumentale-di-be
  @eventibergamo.it
 DTSTAMP:20261210T121400Z
 DTSTART:20261213T090000Z
-DTEND:20261213T110000Z
+DTEND:20261213T103000Z
 SUMMARY:La Città dei Morti: i Segreti del Cimitero Monumentale di Be
 LOCATION:Bergamo
 DESCRIPTION:12€. Orari e fonte: https://eventibergamo.it/evento/2026-12-
@@ -615,7 +651,7 @@ BEGIN:VEVENT
 UID:2026-12-13-il-museo-dei-tasso-e-della-storia-postale@eventibergamo.it
 DTSTAMP:20261207T161500Z
 DTSTART:20261213T100000Z
-DTEND:20261213T120000Z
+DTEND:20261213T110000Z
 SUMMARY:Il Museo dei Tasso e della Storia postale
 LOCATION:Museo dei Tasso e della Storia postale\, Camerata Cornello
 DESCRIPTION:Ingresso gratis. Orari e fonte: https://eventibergamo.it/event
@@ -628,7 +664,7 @@ UID:2026-12-13-scopri-il-villaggio-operaio-di-crespi-d-adda@eventibergamo.
  it
 DTSTAMP:20261207T161500Z
 DTSTART:20261213T100000Z
-DTEND:20261213T120000Z
+DTEND:20261213T173000Z
 SUMMARY:Scopri il Villaggio Operaio di Crespi d'Adda
 LOCATION:Villaggio operaio di Crespi d'Adda\, sito UNESCO\, Capriate San G
  ervasio
@@ -641,7 +677,7 @@ BEGIN:VEVENT
 UID:2026-12-13-visita-guidata@eventibergamo.it
 DTSTAMP:20261207T161500Z
 DTSTART:20261213T100000Z
-DTEND:20261213T120000Z
+DTEND:20261213T130000Z
 SUMMARY:Visita guidata
 LOCATION:Miniera Gaffione\, Schilpario
 DESCRIPTION:Prezzo n.d.. Orari e fonte: https://eventibergamo.it/evento/20
@@ -649,11 +685,22 @@ DESCRIPTION:Prezzo n.d.. Orari e fonte: https://eventibergamo.it/evento/20
 URL:https://eventibergamo.it/evento/2026-12-13-visita-guidata/
 END:VEVENT
 BEGIN:VEVENT
+UID:2026-12-13-visita-guidata-gandino@eventibergamo.it
+DTSTAMP:20261211T121000Z
+DTSTART:20261213T130000Z
+DTEND:20261213T180000Z
+SUMMARY:Visita guidata
+LOCATION:Museo Basilica di Gandino\, Gandino
+DESCRIPTION:Prezzo n.d.. Orari e fonte: https://eventibergamo.it/evento/20
+ 26-12-13-visita-guidata-gandino/
+URL:https://eventibergamo.it/evento/2026-12-13-visita-guidata-gandino/
+END:VEVENT
+BEGIN:VEVENT
 UID:2026-12-13-visita-guidata-al-monastero-di-astino-a-bergamo@eventiberga
  mo.it
 DTSTAMP:20261207T161500Z
 DTSTART:20261213T133000Z
-DTEND:20261213T153000Z
+DTEND:20261213T144500Z
 SUMMARY:Visita guidata al Monastero di Astino a Bergamo
 LOCATION:Monastero di Astino\, Bergamo
 DESCRIPTION:16€. Orari e fonte: https://eventibergamo.it/evento/2026-12-
@@ -666,7 +713,7 @@ UID:2026-12-13-visite-guidate-al-santuario-della-santissima-trinita-2026@e
  ventibergamo.it
 DTSTAMP:20261207T161500Z
 DTSTART:20261213T133000Z
-DTEND:20261213T153000Z
+DTEND:20261213T170000Z
 SUMMARY:Visite guidate al Santuario della Santissima Trinità 2026
 LOCATION:Santuario della Santissima Trinità\, Casnigo
 DESCRIPTION:Ingresso gratis. Orari e fonte: https://eventibergamo.it/event
@@ -713,7 +760,7 @@ BEGIN:VEVENT
 UID:2026-12-13-il-sistema-solare-al-planetario@eventibergamo.it
 DTSTAMP:20261207T161500Z
 DTSTART:20261213T144500Z
-DTEND:20261213T164500Z
+DTEND:20261213T154000Z
 SUMMARY:Il Sistema Solare al Planetario
 LOCATION:Parco Astronomico La Torre del Sole\, Brembate di Sopra
 DESCRIPTION:15€. Orari e fonte: https://eventibergamo.it/evento/2026-12-
@@ -726,7 +773,7 @@ UID:2026-12-13-i-capolavori-della-collezione-di-palazzo-moroni@eventiberga
  mo.it
 DTSTAMP:20261207T161500Z
 DTSTART:20261213T150000Z
-DTEND:20261213T170000Z
+DTEND:20261213T160000Z
 SUMMARY:I capolavori della collezione di Palazzo Moroni
 LOCATION:Palazzo Moroni\, Bergamo
 DESCRIPTION:20€. Orari e fonte: https://eventibergamo.it/evento/2026-12-
@@ -738,7 +785,7 @@ BEGIN:VEVENT
 UID:2026-12-13-venne-ad-abitare-in-mezzo-a-noi@eventibergamo.it
 DTSTAMP:20261209T120700Z
 DTSTART:20261213T153000Z
-DTEND:20261213T173000Z
+DTEND:20261213T163000Z
 SUMMARY:Venne ad abitare in mezzo a noi
 LOCATION:Museo Diocesano Adriano Bernareggi\, Bergamo
 DESCRIPTION:5€. Orari e fonte: https://eventibergamo.it/evento/2026-12-1
@@ -750,11 +797,11 @@ BEGIN:VEVENT
 UID:2026-12-13-occhi-al-cielo@eventibergamo.it
 DTSTAMP:20261207T161500Z
 DTSTART:20261213T160000Z
-DTEND:20261213T180000Z
+DTEND:20261213T173000Z
 SUMMARY:Occhi al Cielo
 LOCATION:Parco Astronomico La Torre del Sole\, Brembate di Sopra
-DESCRIPTION:0€. Orari e fonte: https://eventibergamo.it/evento/2026-12-1
- 3-occhi-al-cielo/
+DESCRIPTION:15€. Orari e fonte: https://eventibergamo.it/evento/2026-12-
+ 13-occhi-al-cielo/
 URL:https://eventibergamo.it/evento/2026-12-13-occhi-al-cielo/
 END:VEVENT
 BEGIN:VEVENT
@@ -762,7 +809,7 @@ UID:2026-12-14-visita-a-ravasio-caffe-e-al-nuovo-museo-del-caffe@eventiber
  gamo.it
 DTSTAMP:20261207T161500Z
 DTSTART:20261214T080000Z
-DTEND:20261214T100000Z
+DTEND:20261214T093000Z
 SUMMARY:Visita a Ravasio Caffè e al nuovo Museo del Caffè
 LOCATION:Caffè Ravasio\, Brusaporto
 DESCRIPTION:Ingresso gratis. Orari e fonte: https://eventibergamo.it/event
@@ -774,7 +821,7 @@ BEGIN:VEVENT
 UID:2026-12-15-visita-guidata@eventibergamo.it
 DTSTAMP:20261207T161500Z
 DTSTART:20261215T083000Z
-DTEND:20261215T103000Z
+DTEND:20261215T100000Z
 SUMMARY:Visita Guidata
 LOCATION:Casinò Municipale di San Pellegrino Terme\, San Pellegrino Terme
 DESCRIPTION:Prezzo n.d.. Orari e fonte: https://eventibergamo.it/evento/20
@@ -786,7 +833,7 @@ UID:2026-12-16-capolavori-le-scuole-allievi-di-torino-e-dalmine@eventiberg
  amo.it
 DTSTAMP:20261207T161500Z
 DTSTART:20261216T163000Z
-DTEND:20261216T183000Z
+DTEND:20261216T180000Z
 SUMMARY:Capolavori. Le scuole allievi di Torino e Dalmine
 LOCATION:Fondazione Dalmine\, Dalmine
 DESCRIPTION:Ingresso gratis. Orari e fonte: https://eventibergamo.it/event
@@ -798,12 +845,25 @@ BEGIN:VEVENT
 UID:2026-12-17-visita-guidata@eventibergamo.it
 DTSTAMP:20261207T161500Z
 DTSTART:20261217T083000Z
-DTEND:20261217T103000Z
+DTEND:20261217T100000Z
 SUMMARY:Visita Guidata
 LOCATION:Casinò Municipale di San Pellegrino Terme\, San Pellegrino Terme
 DESCRIPTION:Prezzo n.d.. Orari e fonte: https://eventibergamo.it/evento/20
  26-12-17-visita-guidata/
 URL:https://eventibergamo.it/evento/2026-12-17-visita-guidata/
+END:VEVENT
+BEGIN:VEVENT
+UID:2026-12-18-visite-al-museo-same-viaggio-fra-memoria-e-innovazione@even
+ tibergamo.it
+DTSTAMP:20261211T121000Z
+DTSTART:20261218T120000Z
+DTEND:20261218T170000Z
+SUMMARY:Visite al Museo SAME: viaggio fra memoria e innovazione
+LOCATION:S.D.F archivio storico e museo SAME\, Treviglio
+DESCRIPTION:Ingresso gratis. Orari e fonte: https://eventibergamo.it/event
+ o/2026-12-18-visite-al-museo-same-viaggio-fra-memoria-e-innovazione/
+URL:https://eventibergamo.it/evento/2026-12-18-visite-al-museo-same-viaggi
+ o-fra-memoria-e-innovazione/
 END:VEVENT
 BEGIN:VEVENT
 UID:2026-12-18-valori-tattili-laccamina-carrara-raccontata-da-persone-cie@
@@ -813,8 +873,8 @@ DTSTART:20261218T140000Z
 DTEND:20261218T160000Z
 SUMMARY:Valori Tattili: l’Accamina Carrara raccontata da persone cie
 LOCATION:Accademia Carrara\, Bergamo
-DESCRIPTION:Ingresso gratis. Orari e fonte: https://eventibergamo.it/event
- o/2026-12-18-valori-tattili-laccamina-carrara-raccontata-da-persone-cie/
+DESCRIPTION:7€. Orari e fonte: https://eventibergamo.it/evento/2026-12-1
+ 8-valori-tattili-laccamina-carrara-raccontata-da-persone-cie/
 URL:https://eventibergamo.it/evento/2026-12-18-valori-tattili-laccamina-ca
  rrara-raccontata-da-persone-cie/
 END:VEVENT
@@ -822,7 +882,7 @@ BEGIN:VEVENT
 UID:2026-12-18-visita-guidata-serale-con-aperitivo@eventibergamo.it
 DTSTAMP:20261207T161500Z
 DTSTART:20261218T163000Z
-DTEND:20261218T183000Z
+DTEND:20261218T193000Z
 SUMMARY:Visita guidata serale con aperitivo
 LOCATION:Palazzo Moroni\, Bergamo
 DESCRIPTION:40€. Orari e fonte: https://eventibergamo.it/evento/2026-12-
@@ -831,16 +891,38 @@ URL:https://eventibergamo.it/evento/2026-12-18-visita-guidata-serale-con-a
  peritivo/
 END:VEVENT
 BEGIN:VEVENT
+UID:2026-12-19-luoghi-storie@eventibergamo.it
+DTSTAMP:20261211T121000Z
+DTSTART:20261219T090000Z
+DTEND:20261219T120000Z
+SUMMARY:Luoghi & Storie
+LOCATION:Piazza Vittorio Veneto\, Gandino
+DESCRIPTION:25€. Orari e fonte: https://eventibergamo.it/evento/2026-12-
+ 19-luoghi-storie/
+URL:https://eventibergamo.it/evento/2026-12-19-luoghi-storie/
+END:VEVENT
+BEGIN:VEVENT
 UID:2026-12-19-federico-zeri-un-diario-personale@eventibergamo.it
 DTSTAMP:20261207T161500Z
 DTSTART:20261219T100000Z
-DTEND:20261219T120000Z
+DTEND:20261219T110000Z
 SUMMARY:Federico Zeri. Un diario personale
 LOCATION:Accademia Carrara\, Bergamo
-DESCRIPTION:Ingresso gratis. Orari e fonte: https://eventibergamo.it/event
- o/2026-12-19-federico-zeri-un-diario-personale/
+DESCRIPTION:7€. Orari e fonte: https://eventibergamo.it/evento/2026-12-1
+ 9-federico-zeri-un-diario-personale/
 URL:https://eventibergamo.it/evento/2026-12-19-federico-zeri-un-diario-per
  sonale/
+END:VEVENT
+BEGIN:VEVENT
+UID:2026-12-19-visita-guidata@eventibergamo.it
+DTSTAMP:20261211T121000Z
+DTSTART:20261219T130000Z
+DTEND:20261219T180000Z
+SUMMARY:Visita guidata
+LOCATION:Museo Basilica di Gandino\, Gandino
+DESCRIPTION:Prezzo n.d.. Orari e fonte: https://eventibergamo.it/evento/20
+ 26-12-19-visita-guidata/
+URL:https://eventibergamo.it/evento/2026-12-19-visita-guidata/
 END:VEVENT
 BEGIN:VEVENT
 UID:2026-12-19-la-sistina-di-lallio@eventibergamo.it
@@ -857,7 +939,7 @@ BEGIN:VEVENT
 UID:2026-12-19-salmeggia-e-cavagna-pittori-rivali@eventibergamo.it
 DTSTAMP:20261209T120700Z
 DTSTART:20261219T143000Z
-DTEND:20261219T163000Z
+DTEND:20261219T160000Z
 SUMMARY:Salmeggia e Cavagna\, pittori rivali
 LOCATION:Museo Diocesano Adriano Bernareggi\, Bergamo
 DESCRIPTION:5€. Orari e fonte: https://eventibergamo.it/evento/2026-12-1
@@ -869,7 +951,7 @@ BEGIN:VEVENT
 UID:2026-12-19-la-basilica-di-santa-maria-maggiore@eventibergamo.it
 DTSTAMP:20261210T121400Z
 DTSTART:20261219T143000Z
-DTEND:20261219T163000Z
+DTEND:20261219T160000Z
 SUMMARY:La Basilica di Santa Maria Maggiore
 LOCATION:Ritrovo Piazza Vecchia di Bergamo\, Bergamo
 DESCRIPTION:10€. Orari e fonte: https://eventibergamo.it/evento/2026-12-
@@ -882,8 +964,8 @@ UID:2026-12-19-riscopri-ardesio-visita-guidata-al-meta@eventibergamo.it
 DTSTAMP:20261210T121400Z
 DTSTART:20261219T143000Z
 DTEND:20261219T163000Z
-SUMMARY:Riscopri Ardesio – Visita guidata al MEtA
-LOCATION:Piazza Monte Grappa\, Ardesio\, Ardesio
+SUMMARY:Riscopri Ardesio
+LOCATION:Museo Etnografico dell'Alta Valle Seriana\, Ardesio
 DESCRIPTION:Prezzo n.d.. Orari e fonte: https://eventibergamo.it/evento/20
  26-12-19-riscopri-ardesio-visita-guidata-al-meta/
 URL:https://eventibergamo.it/evento/2026-12-19-riscopri-ardesio-visita-gui
@@ -930,7 +1012,7 @@ BEGIN:VEVENT
 UID:2026-12-20-visita-guidata@eventibergamo.it
 DTSTAMP:20261207T161500Z
 DTSTART:20261220T100000Z
-DTEND:20261220T120000Z
+DTEND:20261220T130000Z
 SUMMARY:Visita guidata
 LOCATION:Miniera Gaffione\, Schilpario
 DESCRIPTION:Prezzo n.d.. Orari e fonte: https://eventibergamo.it/evento/20
@@ -938,10 +1020,21 @@ DESCRIPTION:Prezzo n.d.. Orari e fonte: https://eventibergamo.it/evento/20
 URL:https://eventibergamo.it/evento/2026-12-20-visita-guidata/
 END:VEVENT
 BEGIN:VEVENT
+UID:2026-12-20-visita-guidata-gandino@eventibergamo.it
+DTSTAMP:20261211T121000Z
+DTSTART:20261220T130000Z
+DTEND:20261220T180000Z
+SUMMARY:Visita guidata
+LOCATION:Museo Basilica di Gandino\, Gandino
+DESCRIPTION:Prezzo n.d.. Orari e fonte: https://eventibergamo.it/evento/20
+ 26-12-20-visita-guidata-gandino/
+URL:https://eventibergamo.it/evento/2026-12-20-visita-guidata-gandino/
+END:VEVENT
+BEGIN:VEVENT
 UID:2026-12-20-la-sistina-di-lallio@eventibergamo.it
 DTSTAMP:20261207T161500Z
 DTSTART:20261220T143000Z
-DTEND:20261220T163000Z
+DTEND:20261220T160000Z
 SUMMARY:La Sistina di Lallio
 LOCATION:Chiesa di San Bernardino\, Lallio
 DESCRIPTION:Prezzo n.d.. Orari e fonte: https://eventibergamo.it/evento/20
@@ -952,7 +1045,7 @@ BEGIN:VEVENT
 UID:2026-12-20-visita-guidata-al-monastero-di-pontida@eventibergamo.it
 DTSTAMP:20261210T121400Z
 DTSTART:20261220T144500Z
-DTEND:20261220T164500Z
+DTEND:20261220T161500Z
 SUMMARY:Visita guidata al Monastero di Pontida
 LOCATION:Monastero dell'Abbazia di San Giacomo\, Pontida
 DESCRIPTION:Prezzo n.d.. Orari e fonte: https://eventibergamo.it/evento/20
@@ -965,7 +1058,7 @@ UID:2026-12-20-i-capolavori-della-collezione-di-palazzo-moroni@eventiberga
  mo.it
 DTSTAMP:20261207T161500Z
 DTSTART:20261220T150000Z
-DTEND:20261220T170000Z
+DTEND:20261220T160000Z
 SUMMARY:I capolavori della collezione di Palazzo Moroni
 LOCATION:Palazzo Moroni\, Bergamo
 DESCRIPTION:20€. Orari e fonte: https://eventibergamo.it/evento/2026-12-
@@ -974,10 +1067,21 @@ URL:https://eventibergamo.it/evento/2026-12-20-i-capolavori-della-collezio
  ne-di-palazzo-moroni/
 END:VEVENT
 BEGIN:VEVENT
+UID:2026-12-20-i-tarocchi-colleoni@eventibergamo.it
+DTSTAMP:20261211T121000Z
+DTSTART:20261220T150000Z
+DTEND:20261220T190000Z
+SUMMARY:I Tarocchi Colleoni
+LOCATION:Accademia Carrara\, Bergamo
+DESCRIPTION:7€. Orari e fonte: https://eventibergamo.it/evento/2026-12-2
+ 0-i-tarocchi-colleoni/
+URL:https://eventibergamo.it/evento/2026-12-20-i-tarocchi-colleoni/
+END:VEVENT
+BEGIN:VEVENT
 UID:2026-12-20-venne-ad-abitare-in-mezzo-a-noi@eventibergamo.it
 DTSTAMP:20261209T120700Z
 DTSTART:20261220T153000Z
-DTEND:20261220T173000Z
+DTEND:20261220T163000Z
 SUMMARY:Venne ad abitare in mezzo a noi
 LOCATION:Museo Diocesano Adriano Bernareggi\, Bergamo
 DESCRIPTION:5€. Orari e fonte: https://eventibergamo.it/evento/2026-12-2
@@ -989,11 +1093,37 @@ BEGIN:VEVENT
 UID:2026-12-21-la-pienezza-del-tempo@eventibergamo.it
 DTSTAMP:20261209T120700Z
 DTSTART:20261221T143000Z
-DTEND:20261221T163000Z
+DTEND:20261221T160000Z
 SUMMARY:La pienezza del tempo
 LOCATION:Museo Diocesano Adriano Bernareggi\, Bergamo
 DESCRIPTION:5€. Orari e fonte: https://eventibergamo.it/evento/2026-12-2
  1-la-pienezza-del-tempo/
 URL:https://eventibergamo.it/evento/2026-12-21-la-pienezza-del-tempo/
+END:VEVENT
+BEGIN:VEVENT
+UID:2026-12-24-vista-da-vicino-madonna-col-bambino-e-san-giovannino@eventi
+ bergamo.it
+DTSTAMP:20261211T121000Z
+DTSTART:20261224T100000Z
+DTEND:20261224T120000Z
+SUMMARY:Vista da vicino – Madonna col Bambino e San Giovannino
+LOCATION:Accademia Carrara\, Bergamo
+DESCRIPTION:Ingresso gratis. Orari e fonte: https://eventibergamo.it/event
+ o/2026-12-24-vista-da-vicino-madonna-col-bambino-e-san-giovannino/
+URL:https://eventibergamo.it/evento/2026-12-24-vista-da-vicino-madonna-col
+ -bambino-e-san-giovannino/
+END:VEVENT
+BEGIN:VEVENT
+UID:2026-12-24-visite-al-museo-moto-e-motori-dicembre-4-appuntamento@event
+ ibergamo.it
+DTSTAMP:20261211T121000Z
+DTSTART:20261224T150000Z
+DTEND:20261224T170000Z
+SUMMARY:Visite al Museo Moto e Motori – dicembre 4° appuntamento
+LOCATION:Clusone
+DESCRIPTION:Prezzo n.d.. Orari e fonte: https://eventibergamo.it/evento/20
+ 26-12-24-visite-al-museo-moto-e-motori-dicembre-4-appuntamento/
+URL:https://eventibergamo.it/evento/2026-12-24-visite-al-museo-moto-e-moto
+ ri-dicembre-4-appuntamento/
 END:VEVENT
 END:VCALENDAR

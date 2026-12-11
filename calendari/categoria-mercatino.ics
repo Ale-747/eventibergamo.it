@@ -864,7 +864,7 @@ BEGIN:VEVENT
 UID:2026-12-11-mercatino-villaggio-di-natale@eventibergamo.it
 DTSTAMP:20261207T161500Z
 DTSTART:20261211T083000Z
-DTEND:20261211T103000Z
+DTEND:20261211T190000Z
 SUMMARY:Mercatino Villaggio di Natale
 LOCATION:Viale Papa Giovanni XXIII\, Bergamo
 DESCRIPTION:Prezzo n.d.. Orari e fonte: https://eventibergamo.it/evento/20
@@ -876,7 +876,7 @@ BEGIN:VEVENT
 UID:2026-12-11-mercatino-di-natale@eventibergamo.it
 DTSTAMP:20261207T161500Z
 DTSTART:20261211T090000Z
-DTEND:20261211T110000Z
+DTEND:20261211T180000Z
 SUMMARY:Mercatino di Natale
 LOCATION:Lungolago Sarnico\, Sarnico
 DESCRIPTION:Prezzo n.d.. Orari e fonte: https://eventibergamo.it/evento/20
@@ -895,10 +895,22 @@ DESCRIPTION:Prezzo n.d.. Orari e fonte: https://eventibergamo.it/evento/20
 URL:https://eventibergamo.it/evento/2026-12-12-factory-market/
 END:VEVENT
 BEGIN:VEVENT
+UID:2026-12-12-mercatino-dei-libri-a-bonate-sopra@eventibergamo.it
+DTSTAMP:20261211T121000Z
+DTSTART;VALUE=DATE:20261212
+DTEND;VALUE=DATE:20261213
+SUMMARY:Mercatino dei libri a Bonate Sopra
+LOCATION:Bonate Sopra
+DESCRIPTION:Prezzo n.d.. Orari e fonte: https://eventibergamo.it/evento/20
+ 26-12-12-mercatino-dei-libri-a-bonate-sopra/
+URL:https://eventibergamo.it/evento/2026-12-12-mercatino-dei-libri-a-bonat
+ e-sopra/
+END:VEVENT
+BEGIN:VEVENT
 UID:2026-12-12-mercatino-dellantiquariato@eventibergamo.it
 DTSTAMP:20261207T161500Z
 DTSTART:20261212T070000Z
-DTEND:20261212T090000Z
+DTEND:20261212T130000Z
 SUMMARY:Mercatino dell’Antiquariato
 LOCATION:Piazza Della Libertà\, Ponte San Pietro
 DESCRIPTION:Prezzo n.d.. Orari e fonte: https://eventibergamo.it/evento/20
@@ -922,7 +934,7 @@ BEGIN:VEVENT
 UID:2026-12-12-mercatino-dellantiquariato-torre-boldone@eventibergamo.it
 DTSTAMP:20261207T161500Z
 DTSTART:20261212T080000Z
-DTEND:20261212T100000Z
+DTEND:20261212T170000Z
 SUMMARY:Mercatino dell’Antiquariato
 LOCATION:Piazza del Bersagliere\, Torre Boldone
 DESCRIPTION:Prezzo n.d.. Orari e fonte: https://eventibergamo.it/evento/20
@@ -934,7 +946,7 @@ BEGIN:VEVENT
 UID:2026-12-12-mercatino-villaggio-di-natale@eventibergamo.it
 DTSTAMP:20261207T161500Z
 DTSTART:20261212T083000Z
-DTEND:20261212T103000Z
+DTEND:20261212T190000Z
 SUMMARY:Mercatino Villaggio di Natale
 LOCATION:Viale Papa Giovanni XXIII\, Bergamo
 DESCRIPTION:Prezzo n.d.. Orari e fonte: https://eventibergamo.it/evento/20
@@ -946,7 +958,7 @@ BEGIN:VEVENT
 UID:2026-12-12-mercatino-di-natale@eventibergamo.it
 DTSTAMP:20261207T161500Z
 DTSTART:20261212T090000Z
-DTEND:20261212T110000Z
+DTEND:20261212T180000Z
 SUMMARY:Mercatino di Natale
 LOCATION:Via Gaetano Donizetti\, Castione della Presolana
 DESCRIPTION:Prezzo n.d.. Orari e fonte: https://eventibergamo.it/evento/20
@@ -957,7 +969,7 @@ BEGIN:VEVENT
 UID:2026-12-12-mercatino-di-natale-selvino@eventibergamo.it
 DTSTAMP:20261207T161500Z
 DTSTART:20261212T090000Z
-DTEND:20261212T110000Z
+DTEND:20261212T170000Z
 SUMMARY:Mercatino di Natale
 LOCATION:Comune di Selvino\, Selvino
 DESCRIPTION:Prezzo n.d.. Orari e fonte: https://eventibergamo.it/evento/20
@@ -969,7 +981,7 @@ BEGIN:VEVENT
 UID:2026-12-12-mercatino-di-natale-sarnico@eventibergamo.it
 DTSTAMP:20261207T161500Z
 DTSTART:20261212T090000Z
-DTEND:20261212T110000Z
+DTEND:20261212T180000Z
 SUMMARY:Mercatino di Natale
 LOCATION:Lungolago Sarnico\, Sarnico
 DESCRIPTION:Prezzo n.d.. Orari e fonte: https://eventibergamo.it/evento/20
@@ -981,7 +993,7 @@ BEGIN:VEVENT
 UID:2026-12-12-mercatino-di-natale-clusone@eventibergamo.it
 DTSTAMP:20261208T151700Z
 DTSTART:20261212T090000Z
-DTEND:20261212T110000Z
+DTEND:20261212T180000Z
 SUMMARY:Mercatino di Natale
 LOCATION:Piazza dell’Orologio\, Clusone
 DESCRIPTION:Prezzo n.d.. Orari e fonte: https://eventibergamo.it/evento/20
@@ -990,10 +1002,21 @@ URL:https://eventibergamo.it/evento/2026-12-12-mercatino-di-natale-clusone
  /
 END:VEVENT
 BEGIN:VEVENT
+UID:2026-12-12-mercatino-dellusato@eventibergamo.it
+DTSTAMP:20261211T121000Z
+DTSTART:20261212T090000Z
+DTEND:20261212T180000Z
+SUMMARY:Mercatino dell’Usato
+LOCATION:Piazza Papa Giovanni XXIII\, Zanica
+DESCRIPTION:Prezzo n.d.. Orari e fonte: https://eventibergamo.it/evento/20
+ 26-12-12-mercatino-dellusato/
+URL:https://eventibergamo.it/evento/2026-12-12-mercatino-dellusato/
+END:VEVENT
+BEGIN:VEVENT
 UID:2026-12-12-mercatino-di-natale-solza@eventibergamo.it
 DTSTAMP:20261207T161500Z
 DTSTART:20261212T130000Z
-DTEND:20261212T150000Z
+DTEND:20261212T170000Z
 SUMMARY:Mercatino di Natale
 LOCATION:Castello Colleoni di Solza\, Solza
 DESCRIPTION:Prezzo n.d.. Orari e fonte: https://eventibergamo.it/evento/20
@@ -1004,7 +1027,7 @@ BEGIN:VEVENT
 UID:2026-12-12-mercatino-di-natale-zogno@eventibergamo.it
 DTSTAMP:20261207T161500Z
 DTSTART:20261212T133000Z
-DTEND:20261212T153000Z
+DTEND:20261212T190000Z
 SUMMARY:Mercatino di Natale
 LOCATION:Piazza Genieri d’ Italia\, Zogno
 DESCRIPTION:Prezzo n.d.. Orari e fonte: https://eventibergamo.it/evento/20
@@ -1026,7 +1049,7 @@ BEGIN:VEVENT
 UID:2026-12-13-mercatino-hobbisti-e-riciclo@eventibergamo.it
 DTSTAMP:20261207T161500Z
 DTSTART:20261213T070000Z
-DTEND:20261213T090000Z
+DTEND:20261213T150000Z
 SUMMARY:Mercatino Hobbisti e Riciclo
 LOCATION:Mercato Gazzaniga\, Gazzaniga
 DESCRIPTION:Prezzo n.d.. Orari e fonte: https://eventibergamo.it/evento/20
@@ -1038,7 +1061,7 @@ BEGIN:VEVENT
 UID:2026-12-13-mercatino-di-natale@eventibergamo.it
 DTSTAMP:20261207T161500Z
 DTSTART:20261213T070000Z
-DTEND:20261213T090000Z
+DTEND:20261213T170000Z
 SUMMARY:Mercatino di Natale
 LOCATION:Comune Di Montello\, Montello
 DESCRIPTION:Prezzo n.d.. Orari e fonte: https://eventibergamo.it/evento/20
@@ -1049,7 +1072,7 @@ BEGIN:VEVENT
 UID:2026-12-13-mercatino-di-natale-scanzorosciate@eventibergamo.it
 DTSTAMP:20261207T161500Z
 DTSTART:20261213T080000Z
-DTEND:20261213T100000Z
+DTEND:20261213T170000Z
 SUMMARY:Mercatino di Natale
 LOCATION:Comune di Scanzorosciate\, Scanzorosciate
 DESCRIPTION:Prezzo n.d.. Orari e fonte: https://eventibergamo.it/evento/20
@@ -1061,7 +1084,7 @@ BEGIN:VEVENT
 UID:2026-12-13-mercatino-di-natale-brembate@eventibergamo.it
 DTSTAMP:20261207T161500Z
 DTSTART:20261213T080000Z
-DTEND:20261213T100000Z
+DTEND:20261213T170000Z
 SUMMARY:Mercatino di Natale
 LOCATION:Piazza Don Todeschini\, Brembate
 DESCRIPTION:Prezzo n.d.. Orari e fonte: https://eventibergamo.it/evento/20
@@ -1073,7 +1096,7 @@ BEGIN:VEVENT
 UID:2026-12-13-mercatino-di-natale-osio-sotto@eventibergamo.it
 DTSTAMP:20261207T161500Z
 DTSTART:20261213T080000Z
-DTEND:20261213T100000Z
+DTEND:20261213T170000Z
 SUMMARY:Mercatino di Natale
 LOCATION:Corso Vittorio Veneto\, Osio Sotto
 DESCRIPTION:Prezzo n.d.. Orari e fonte: https://eventibergamo.it/evento/20
@@ -1085,7 +1108,7 @@ BEGIN:VEVENT
 UID:2026-12-13-mercatino-di-natale-madone@eventibergamo.it
 DTSTAMP:20261208T151700Z
 DTSTART:20261213T080000Z
-DTEND:20261213T100000Z
+DTEND:20261213T170000Z
 SUMMARY:Mercatino di Natale
 LOCATION:Piazza San Giovanni\, Madone
 DESCRIPTION:Prezzo n.d.. Orari e fonte: https://eventibergamo.it/evento/20
@@ -1096,7 +1119,7 @@ BEGIN:VEVENT
 UID:2026-12-13-mercatini-di-natale@eventibergamo.it
 DTSTAMP:20261207T161500Z
 DTSTART:20261213T083000Z
-DTEND:20261213T103000Z
+DTEND:20261213T163000Z
 SUMMARY:Mercatini di Natale
 LOCATION:Via Campolungo\, Carobbio degli Angeli
 DESCRIPTION:Prezzo n.d.. Orari e fonte: https://eventibergamo.it/evento/20
@@ -1107,7 +1130,7 @@ BEGIN:VEVENT
 UID:2026-12-13-mercatino-villaggio-di-natale@eventibergamo.it
 DTSTAMP:20261207T161500Z
 DTSTART:20261213T083000Z
-DTEND:20261213T103000Z
+DTEND:20261213T190000Z
 SUMMARY:Mercatino Villaggio di Natale
 LOCATION:Viale Papa Giovanni XXIII\, Bergamo
 DESCRIPTION:Prezzo n.d.. Orari e fonte: https://eventibergamo.it/evento/20
@@ -1119,7 +1142,7 @@ BEGIN:VEVENT
 UID:2026-12-13-mercatino-di-natale-tavernola-bergamasca@eventibergamo.it
 DTSTAMP:20261207T161500Z
 DTSTART:20261213T083000Z
-DTEND:20261213T103000Z
+DTEND:20261213T170000Z
 SUMMARY:Mercatino di Natale
 LOCATION:Via Cambianica\, Tavernola Bergamasca
 DESCRIPTION:Prezzo n.d.. Orari e fonte: https://eventibergamo.it/evento/20
@@ -1131,7 +1154,7 @@ BEGIN:VEVENT
 UID:2026-12-13-mercato-campagna-amica@eventibergamo.it
 DTSTAMP:20261207T161500Z
 DTSTART:20261213T083000Z
-DTEND:20261213T103000Z
+DTEND:20261213T163000Z
 SUMMARY:Mercato «Campagna Amica»
 LOCATION:Piazza Tredici Martiri\, Lovere
 DESCRIPTION:Prezzo n.d.. Orari e fonte: https://eventibergamo.it/evento/20
@@ -1142,7 +1165,7 @@ BEGIN:VEVENT
 UID:2026-12-13-mercatino-di-natale-zogno@eventibergamo.it
 DTSTAMP:20261207T161500Z
 DTSTART:20261213T090000Z
-DTEND:20261213T110000Z
+DTEND:20261213T173000Z
 SUMMARY:Mercatino di Natale
 LOCATION:Piazza Genieri d’ Italia\, Zogno
 DESCRIPTION:Prezzo n.d.. Orari e fonte: https://eventibergamo.it/evento/20
@@ -1154,7 +1177,7 @@ UID:2026-12-13-mercatino-di-natale-castione-della-presolana@eventibergamo.
  it
 DTSTAMP:20261207T161500Z
 DTSTART:20261213T090000Z
-DTEND:20261213T110000Z
+DTEND:20261213T180000Z
 SUMMARY:Mercatino di Natale
 LOCATION:Via Gaetano Donizetti\, Castione della Presolana
 DESCRIPTION:Prezzo n.d.. Orari e fonte: https://eventibergamo.it/evento/20
@@ -1166,7 +1189,7 @@ BEGIN:VEVENT
 UID:2026-12-13-mercatino-di-natale-sarnico@eventibergamo.it
 DTSTAMP:20261207T161500Z
 DTSTART:20261213T090000Z
-DTEND:20261213T110000Z
+DTEND:20261213T180000Z
 SUMMARY:Mercatino di Natale
 LOCATION:Lungolago Sarnico\, Sarnico
 DESCRIPTION:Prezzo n.d.. Orari e fonte: https://eventibergamo.it/evento/20
@@ -1178,8 +1201,8 @@ BEGIN:VEVENT
 UID:2026-12-13-mercatino-di-natale-casazza@eventibergamo.it
 DTSTAMP:20261207T161500Z
 DTSTART:20261213T090000Z
-DTEND:20261213T110000Z
-SUMMARY:Mercatino di Natale
+DTEND:20261213T160000Z
+SUMMARY:Mercatino invernale a Casazza
 LOCATION:Piazza della Pieve\, Casazza
 DESCRIPTION:Prezzo n.d.. Orari e fonte: https://eventibergamo.it/evento/20
  26-12-13-mercatino-di-natale-casazza/
@@ -1190,7 +1213,7 @@ BEGIN:VEVENT
 UID:2026-12-13-mercatino-di-natale-selvino@eventibergamo.it
 DTSTAMP:20261208T151700Z
 DTSTART:20261213T090000Z
-DTEND:20261213T110000Z
+DTEND:20261213T170000Z
 SUMMARY:Mercatino di Natale
 LOCATION:Comune di Selvino\, Selvino
 DESCRIPTION:Prezzo n.d.. Orari e fonte: https://eventibergamo.it/evento/20
@@ -1202,7 +1225,7 @@ BEGIN:VEVENT
 UID:2026-12-13-mercatino-di-natale-clusone@eventibergamo.it
 DTSTAMP:20261208T151700Z
 DTSTART:20261213T090000Z
-DTEND:20261213T110000Z
+DTEND:20261213T180000Z
 SUMMARY:Mercatino di Natale
 LOCATION:Piazza dell’Orologio\, Clusone
 DESCRIPTION:Prezzo n.d.. Orari e fonte: https://eventibergamo.it/evento/20
@@ -1214,7 +1237,7 @@ BEGIN:VEVENT
 UID:2026-12-13-mercatino-di-natale-leffe@eventibergamo.it
 DTSTAMP:20261208T151700Z
 DTSTART:20261213T090000Z
-DTEND:20261213T110000Z
+DTEND:20261213T173000Z
 SUMMARY:Mercatino di Natale
 LOCATION:Comune di Leffe\, Leffe
 DESCRIPTION:Prezzo n.d.. Orari e fonte: https://eventibergamo.it/evento/20
@@ -1222,10 +1245,21 @@ DESCRIPTION:Prezzo n.d.. Orari e fonte: https://eventibergamo.it/evento/20
 URL:https://eventibergamo.it/evento/2026-12-13-mercatino-di-natale-leffe/
 END:VEVENT
 BEGIN:VEVENT
+UID:2026-12-13-auguri-in-piazza@eventibergamo.it
+DTSTAMP:20261211T121000Z
+DTSTART:20261213T090000Z
+DTEND:20261213T110000Z
+SUMMARY:Auguri in piazza
+LOCATION:lungo la via Roma\, Sedrina
+DESCRIPTION:Prezzo n.d.. Orari e fonte: https://eventibergamo.it/evento/20
+ 26-12-13-auguri-in-piazza/
+URL:https://eventibergamo.it/evento/2026-12-13-auguri-in-piazza/
+END:VEVENT
+BEGIN:VEVENT
 UID:2026-12-13-mercatino-di-natale-chignolo-d-isola@eventibergamo.it
 DTSTAMP:20261210T121400Z
 DTSTART:20261213T110000Z
-DTEND:20261213T130000Z
+DTEND:20261213T180000Z
 SUMMARY:Mercatino di Natale
 LOCATION:Piazza Papa Giovanni XXIII\, Chignolo d'Isola
 DESCRIPTION:Prezzo n.d.. Orari e fonte: https://eventibergamo.it/evento/20
@@ -1237,7 +1271,7 @@ BEGIN:VEVENT
 UID:2026-12-13-mercatino-di-natale-corna-imagna@eventibergamo.it
 DTSTAMP:20261207T161500Z
 DTSTART:20261213T140000Z
-DTEND:20261213T160000Z
+DTEND:20261213T180000Z
 SUMMARY:Mercatino di Natale
 LOCATION:Piazza della Rinascita\, Corna Imagna
 DESCRIPTION:Prezzo n.d.. Orari e fonte: https://eventibergamo.it/evento/20
@@ -1249,7 +1283,7 @@ BEGIN:VEVENT
 UID:2026-12-14-mercatino-villaggio-di-natale@eventibergamo.it
 DTSTAMP:20261207T161500Z
 DTSTART:20261214T083000Z
-DTEND:20261214T103000Z
+DTEND:20261214T190000Z
 SUMMARY:Mercatino Villaggio di Natale
 LOCATION:Viale Papa Giovanni XXIII\, Bergamo
 DESCRIPTION:Prezzo n.d.. Orari e fonte: https://eventibergamo.it/evento/20
@@ -1261,7 +1295,7 @@ BEGIN:VEVENT
 UID:2026-12-15-mercato-agricolo-di-gandino@eventibergamo.it
 DTSTAMP:20261207T161500Z
 DTSTART:20261215T080000Z
-DTEND:20261215T100000Z
+DTEND:20261215T110000Z
 SUMMARY:Mercato Agricolo di Gandino
 LOCATION:Piazza Vittorio Veneto\, Gandino
 DESCRIPTION:Prezzo n.d.. Orari e fonte: https://eventibergamo.it/evento/20
@@ -1273,7 +1307,7 @@ BEGIN:VEVENT
 UID:2026-12-17-mercatino-di-natale@eventibergamo.it
 DTSTAMP:20261207T161500Z
 DTSTART:20261217T090000Z
-DTEND:20261217T110000Z
+DTEND:20261217T180000Z
 SUMMARY:Mercatino di Natale
 LOCATION:Lungolago Sarnico\, Sarnico
 DESCRIPTION:Prezzo n.d.. Orari e fonte: https://eventibergamo.it/evento/20
@@ -1284,7 +1318,7 @@ BEGIN:VEVENT
 UID:2026-12-18-mercatino-villaggio-di-natale@eventibergamo.it
 DTSTAMP:20261207T161500Z
 DTSTART:20261218T083000Z
-DTEND:20261218T103000Z
+DTEND:20261218T190000Z
 SUMMARY:Mercatino Villaggio di Natale
 LOCATION:Viale Papa Giovanni XXIII\, Bergamo
 DESCRIPTION:Prezzo n.d.. Orari e fonte: https://eventibergamo.it/evento/20
@@ -1296,7 +1330,7 @@ BEGIN:VEVENT
 UID:2026-12-18-mercatino-di-natale@eventibergamo.it
 DTSTAMP:20261207T161500Z
 DTSTART:20261218T090000Z
-DTEND:20261218T110000Z
+DTEND:20261218T180000Z
 SUMMARY:Mercatino di Natale
 LOCATION:Lungolago Sarnico\, Sarnico
 DESCRIPTION:Prezzo n.d.. Orari e fonte: https://eventibergamo.it/evento/20
@@ -1307,7 +1341,7 @@ BEGIN:VEVENT
 UID:2026-12-19-mercatino-dellusato@eventibergamo.it
 DTSTAMP:20261207T161500Z
 DTSTART:20261219T070000Z
-DTEND:20261219T090000Z
+DTEND:20261219T170000Z
 SUMMARY:Mercatino dell’usato
 LOCATION:Piazza Giacomo Manzù\, Clusone
 DESCRIPTION:Prezzo n.d.. Orari e fonte: https://eventibergamo.it/evento/20
@@ -1318,7 +1352,7 @@ BEGIN:VEVENT
 UID:2026-12-19-mercatino-agricolo-km0@eventibergamo.it
 DTSTAMP:20261207T161500Z
 DTSTART:20261219T073000Z
-DTEND:20261219T093000Z
+DTEND:20261219T130000Z
 SUMMARY:Mercatino Agricolo Km0
 LOCATION:Via Municipio\, Treviglio
 DESCRIPTION:Prezzo n.d.. Orari e fonte: https://eventibergamo.it/evento/20
@@ -1329,7 +1363,7 @@ BEGIN:VEVENT
 UID:2026-12-19-mercatino-agricolo-km-0@eventibergamo.it
 DTSTAMP:20261210T121400Z
 DTSTART:20261219T073000Z
-DTEND:20261219T093000Z
+DTEND:20261219T113000Z
 SUMMARY:Mercatino Agricolo Km 0
 LOCATION:Leffe\, Leffe
 DESCRIPTION:Prezzo n.d.. Orari e fonte: https://eventibergamo.it/evento/20
@@ -1365,7 +1399,7 @@ BEGIN:VEVENT
 UID:2026-12-19-mercatini-in-riva-al-lago@eventibergamo.it
 DTSTAMP:20261207T161500Z
 DTSTART:20261219T080000Z
-DTEND:20261219T100000Z
+DTEND:20261219T170000Z
 SUMMARY:Mercatini in riva al lago
 LOCATION:Piazza Tredici Martiri\, Lovere
 DESCRIPTION:Prezzo n.d.. Orari e fonte: https://eventibergamo.it/evento/20
@@ -1376,7 +1410,7 @@ BEGIN:VEVENT
 UID:2026-12-19-mercatino-di-natale-curno@eventibergamo.it
 DTSTAMP:20261208T151700Z
 DTSTART:20261219T080000Z
-DTEND:20261219T100000Z
+DTEND:20261219T180000Z
 SUMMARY:Mercatino di Natale
 LOCATION:Piazza Papa Giovanni XXIII\, Curno
 DESCRIPTION:Prezzo n.d.. Orari e fonte: https://eventibergamo.it/evento/20
@@ -1399,7 +1433,7 @@ BEGIN:VEVENT
 UID:2026-12-19-mercatino-villaggio-di-natale@eventibergamo.it
 DTSTAMP:20261207T161500Z
 DTSTART:20261219T083000Z
-DTEND:20261219T103000Z
+DTEND:20261219T190000Z
 SUMMARY:Mercatino Villaggio di Natale
 LOCATION:Viale Papa Giovanni XXIII\, Bergamo
 DESCRIPTION:Prezzo n.d.. Orari e fonte: https://eventibergamo.it/evento/20
@@ -1411,7 +1445,7 @@ BEGIN:VEVENT
 UID:2026-12-19-mercatino-hobbisti-vintage@eventibergamo.it
 DTSTAMP:20261207T161500Z
 DTSTART:20261219T090000Z
-DTEND:20261219T110000Z
+DTEND:20261219T170000Z
 SUMMARY:Mercatino Hobbisti Vintage
 LOCATION:Piazza Caduti di Nassiriya\, Alzano Lombardo
 DESCRIPTION:Prezzo n.d.. Orari e fonte: https://eventibergamo.it/evento/20
@@ -1422,7 +1456,7 @@ BEGIN:VEVENT
 UID:2026-12-19-mercatino-di-natale@eventibergamo.it
 DTSTAMP:20261207T161500Z
 DTSTART:20261219T090000Z
-DTEND:20261219T110000Z
+DTEND:20261219T173000Z
 SUMMARY:Mercatino di Natale
 LOCATION:Piazza Genieri d’ Italia\, Zogno
 DESCRIPTION:Prezzo n.d.. Orari e fonte: https://eventibergamo.it/evento/20
@@ -1434,7 +1468,7 @@ UID:2026-12-19-mercatino-di-natale-castione-della-presolana@eventibergamo.
  it
 DTSTAMP:20261207T161500Z
 DTSTART:20261219T090000Z
-DTEND:20261219T110000Z
+DTEND:20261219T180000Z
 SUMMARY:Mercatino di Natale
 LOCATION:Via Gaetano Donizetti\, Castione della Presolana
 DESCRIPTION:Prezzo n.d.. Orari e fonte: https://eventibergamo.it/evento/20
@@ -1446,7 +1480,7 @@ BEGIN:VEVENT
 UID:2026-12-19-mercatino-di-natale-selvino@eventibergamo.it
 DTSTAMP:20261207T161500Z
 DTSTART:20261219T090000Z
-DTEND:20261219T110000Z
+DTEND:20261219T170000Z
 SUMMARY:Mercatino di Natale
 LOCATION:Comune di Selvino\, Selvino
 DESCRIPTION:Prezzo n.d.. Orari e fonte: https://eventibergamo.it/evento/20
@@ -1458,7 +1492,7 @@ BEGIN:VEVENT
 UID:2026-12-19-mercatino-di-natale-sarnico@eventibergamo.it
 DTSTAMP:20261207T161500Z
 DTSTART:20261219T090000Z
-DTEND:20261219T110000Z
+DTEND:20261219T180000Z
 SUMMARY:Mercatino di Natale
 LOCATION:Lungolago Sarnico\, Sarnico
 DESCRIPTION:Prezzo n.d.. Orari e fonte: https://eventibergamo.it/evento/20
@@ -1471,9 +1505,9 @@ UID:2026-12-19-mercatino-di-natale-abbazia-san-paolo-dargon@eventibergamo.
  it
 DTSTAMP:20261207T161500Z
 DTSTART:20261219T090000Z
-DTEND:20261219T110000Z
+DTEND:20261219T170000Z
 SUMMARY:Mercatino di Natale
-LOCATION:Abbazia benedettina di San Paolo d'Argon\, San Paolo d'Argon
+LOCATION:Via dei Benedettini\, San Paolo d'Argon
 DESCRIPTION:Prezzo n.d.. Orari e fonte: https://eventibergamo.it/evento/20
  26-12-19-mercatino-di-natale-abbazia-san-paolo-dargon/
 URL:https://eventibergamo.it/evento/2026-12-19-mercatino-di-natale-abbazia
@@ -1483,7 +1517,7 @@ BEGIN:VEVENT
 UID:2026-12-19-mercatino-di-natale-clusone@eventibergamo.it
 DTSTAMP:20261208T151700Z
 DTSTART:20261219T090000Z
-DTEND:20261219T110000Z
+DTEND:20261219T180000Z
 SUMMARY:Mercatino di Natale
 LOCATION:Piazza dell’Orologio\, Clusone
 DESCRIPTION:Prezzo n.d.. Orari e fonte: https://eventibergamo.it/evento/20
@@ -1495,11 +1529,11 @@ BEGIN:VEVENT
 UID:2026-12-19-il-mercatino-vintage-di-baroneostu@eventibergamo.it
 DTSTAMP:20261207T161500Z
 DTSTART:20261219T130000Z
-DTEND:20261219T150000Z
+DTEND:20261219T180000Z
 SUMMARY:Il mercatino vintage di Baroneostu
 LOCATION:Daste\, Bergamo
-DESCRIPTION:Prezzo n.d.. Orari e fonte: https://eventibergamo.it/evento/20
- 26-12-19-il-mercatino-vintage-di-baroneostu/
+DESCRIPTION:Ingresso gratis. Orari e fonte: https://eventibergamo.it/event
+ o/2026-12-19-il-mercatino-vintage-di-baroneostu/
 URL:https://eventibergamo.it/evento/2026-12-19-il-mercatino-vintage-di-bar
  oneostu/
 END:VEVENT
@@ -1519,7 +1553,7 @@ BEGIN:VEVENT
 UID:2026-12-20-mercatino-agricolo-km0@eventibergamo.it
 DTSTAMP:20261207T161500Z
 DTSTART:20261220T073000Z
-DTEND:20261220T093000Z
+DTEND:20261220T113000Z
 SUMMARY:Mercatino Agricolo Km0
 LOCATION:Comune di Rota d’Imagna\, Rota d'Imagna
 DESCRIPTION:Prezzo n.d.. Orari e fonte: https://eventibergamo.it/evento/20
@@ -1530,7 +1564,7 @@ BEGIN:VEVENT
 UID:2026-12-20-mercatino-antico-in-via@eventibergamo.it
 DTSTAMP:20261207T161500Z
 DTSTART:20261220T073000Z
-DTEND:20261220T093000Z
+DTEND:20261220T130000Z
 SUMMARY:Mercatino Antico in Via
 LOCATION:Via Municipio\, Treviglio
 DESCRIPTION:Prezzo n.d.. Orari e fonte: https://eventibergamo.it/evento/20
@@ -1541,7 +1575,7 @@ BEGIN:VEVENT
 UID:2026-12-20-mercatino-di-natale@eventibergamo.it
 DTSTAMP:20261207T161500Z
 DTSTART:20261220T080000Z
-DTEND:20261220T100000Z
+DTEND:20261220T170000Z
 SUMMARY:Mercatino di Natale
 LOCATION:Comune di Scanzorosciate\, Scanzorosciate
 DESCRIPTION:Prezzo n.d.. Orari e fonte: https://eventibergamo.it/evento/20
@@ -1574,7 +1608,7 @@ BEGIN:VEVENT
 UID:2026-12-20-mercatino-villaggio-di-natale@eventibergamo.it
 DTSTAMP:20261207T161500Z
 DTSTART:20261220T083000Z
-DTEND:20261220T103000Z
+DTEND:20261220T190000Z
 SUMMARY:Mercatino Villaggio di Natale
 LOCATION:Viale Papa Giovanni XXIII\, Bergamo
 DESCRIPTION:Prezzo n.d.. Orari e fonte: https://eventibergamo.it/evento/20
@@ -1586,24 +1620,13 @@ BEGIN:VEVENT
 UID:2026-12-20-mercatino-di-natale-tavernola-bergamasca@eventibergamo.it
 DTSTAMP:20261207T161500Z
 DTSTART:20261220T083000Z
-DTEND:20261220T103000Z
+DTEND:20261220T170000Z
 SUMMARY:Mercatino di Natale
 LOCATION:Via Cambianica\, Tavernola Bergamasca
 DESCRIPTION:Prezzo n.d.. Orari e fonte: https://eventibergamo.it/evento/20
  26-12-20-mercatino-di-natale-tavernola-bergamasca/
 URL:https://eventibergamo.it/evento/2026-12-20-mercatino-di-natale-taverno
  la-bergamasca/
-END:VEVENT
-BEGIN:VEVENT
-UID:2026-12-20-villaggio-di-natale@eventibergamo.it
-DTSTAMP:20261207T161500Z
-DTSTART:20261220T083000Z
-DTEND:20261220T103000Z
-SUMMARY:Villaggio di Natale
-LOCATION:Comune Di Peia\, Peia
-DESCRIPTION:Prezzo n.d.. Orari e fonte: https://eventibergamo.it/evento/20
- 26-12-20-villaggio-di-natale/
-URL:https://eventibergamo.it/evento/2026-12-20-villaggio-di-natale/
 END:VEVENT
 BEGIN:VEVENT
 UID:2026-12-20-col-cavolo-il-vegan-che-non-ti-aspetti@eventibergamo.it
@@ -1621,7 +1644,7 @@ BEGIN:VEVENT
 UID:2026-12-20-mercatino-di-natale-zogno@eventibergamo.it
 DTSTAMP:20261207T161500Z
 DTSTART:20261220T090000Z
-DTEND:20261220T110000Z
+DTEND:20261220T173000Z
 SUMMARY:Mercatino di Natale
 LOCATION:Piazza Genieri d’ Italia\, Zogno
 DESCRIPTION:Prezzo n.d.. Orari e fonte: https://eventibergamo.it/evento/20
@@ -1633,7 +1656,7 @@ UID:2026-12-20-mercatino-di-natale-castione-della-presolana@eventibergamo.
  it
 DTSTAMP:20261207T161500Z
 DTSTART:20261220T090000Z
-DTEND:20261220T110000Z
+DTEND:20261220T180000Z
 SUMMARY:Mercatino di Natale
 LOCATION:Via Gaetano Donizetti\, Castione della Presolana
 DESCRIPTION:Prezzo n.d.. Orari e fonte: https://eventibergamo.it/evento/20
@@ -1645,7 +1668,7 @@ BEGIN:VEVENT
 UID:2026-12-20-mercatino-di-natale-sarnico@eventibergamo.it
 DTSTAMP:20261207T161500Z
 DTSTART:20261220T090000Z
-DTEND:20261220T110000Z
+DTEND:20261220T180000Z
 SUMMARY:Mercatino di Natale
 LOCATION:Lungolago Sarnico\, Sarnico
 DESCRIPTION:Prezzo n.d.. Orari e fonte: https://eventibergamo.it/evento/20
@@ -1657,7 +1680,7 @@ BEGIN:VEVENT
 UID:2026-12-20-mercatino-di-natale-selvino@eventibergamo.it
 DTSTAMP:20261208T151700Z
 DTSTART:20261220T090000Z
-DTEND:20261220T110000Z
+DTEND:20261220T170000Z
 SUMMARY:Mercatino di Natale
 LOCATION:Comune di Selvino\, Selvino
 DESCRIPTION:Prezzo n.d.. Orari e fonte: https://eventibergamo.it/evento/20
@@ -1669,7 +1692,7 @@ BEGIN:VEVENT
 UID:2026-12-20-mercatino-di-natale-clusone@eventibergamo.it
 DTSTAMP:20261208T151700Z
 DTSTART:20261220T090000Z
-DTEND:20261220T110000Z
+DTEND:20261220T180000Z
 SUMMARY:Mercatino di Natale
 LOCATION:Piazza dell’Orologio\, Clusone
 DESCRIPTION:Prezzo n.d.. Orari e fonte: https://eventibergamo.it/evento/20
@@ -1678,10 +1701,33 @@ URL:https://eventibergamo.it/evento/2026-12-20-mercatino-di-natale-clusone
  /
 END:VEVENT
 BEGIN:VEVENT
+UID:2026-12-20-mercatino-hobbisti@eventibergamo.it
+DTSTAMP:20261211T121000Z
+DTSTART:20261220T090000Z
+DTEND:20261220T170000Z
+SUMMARY:Mercatino Hobbisti
+LOCATION:Castello Visconteo di Pagazzano\, Pagazzano
+DESCRIPTION:Prezzo n.d.. Orari e fonte: https://eventibergamo.it/evento/20
+ 26-12-20-mercatino-hobbisti/
+URL:https://eventibergamo.it/evento/2026-12-20-mercatino-hobbisti/
+END:VEVENT
+BEGIN:VEVENT
+UID:2026-12-20-mercatino-di-natale-san-paolo-d-argon@eventibergamo.it
+DTSTAMP:20261211T121000Z
+DTSTART:20261220T090000Z
+DTEND:20261220T170000Z
+SUMMARY:Mercatino di Natale
+LOCATION:Via dei Benedettini\, San Paolo d'Argon
+DESCRIPTION:Prezzo n.d.. Orari e fonte: https://eventibergamo.it/evento/20
+ 26-12-20-mercatino-di-natale-san-paolo-d-argon/
+URL:https://eventibergamo.it/evento/2026-12-20-mercatino-di-natale-san-pao
+ lo-d-argon/
+END:VEVENT
+BEGIN:VEVENT
 UID:2026-12-20-mercatino-di-natale-colzate@eventibergamo.it
 DTSTAMP:20261210T121400Z
 DTSTART:20261220T130000Z
-DTEND:20261220T150000Z
+DTEND:20261220T170000Z
 SUMMARY:Mercatino di Natale
 LOCATION:Palestra Centro Sociale – Colzate\, Colzate
 DESCRIPTION:Prezzo n.d.. Orari e fonte: https://eventibergamo.it/evento/20
@@ -1693,7 +1739,7 @@ BEGIN:VEVENT
 UID:2026-12-21-mercatino-villaggio-di-natale@eventibergamo.it
 DTSTAMP:20261208T120500Z
 DTSTART:20261221T083000Z
-DTEND:20261221T103000Z
+DTEND:20261221T190000Z
 SUMMARY:Mercatino Villaggio di Natale
 LOCATION:Viale Papa Giovanni XXIII\, Bergamo
 DESCRIPTION:Prezzo n.d.. Orari e fonte: https://eventibergamo.it/evento/20
@@ -1705,7 +1751,7 @@ BEGIN:VEVENT
 UID:2026-12-21-mercatino-di-natale@eventibergamo.it
 DTSTAMP:20261208T120500Z
 DTSTART:20261221T090000Z
-DTEND:20261221T110000Z
+DTEND:20261221T180000Z
 SUMMARY:Mercatino di Natale
 LOCATION:Piazza dell’Orologio\, Clusone
 DESCRIPTION:Prezzo n.d.. Orari e fonte: https://eventibergamo.it/evento/20
@@ -1734,5 +1780,28 @@ LOCATION:Piazza dell’Orologio\, Clusone
 DESCRIPTION:Prezzo n.d.. Orari e fonte: https://eventibergamo.it/evento/20
  26-12-22-mercatino-di-natale/
 URL:https://eventibergamo.it/evento/2026-12-22-mercatino-di-natale/
+END:VEVENT
+BEGIN:VEVENT
+UID:2026-12-24-mercatino-di-natale@eventibergamo.it
+DTSTAMP:20261211T121000Z
+DTSTART:20261224T090000Z
+DTEND:20261224T180000Z
+SUMMARY:Mercatino di Natale
+LOCATION:Lungolago Sarnico\, Sarnico
+DESCRIPTION:Prezzo n.d.. Orari e fonte: https://eventibergamo.it/evento/20
+ 26-12-24-mercatino-di-natale/
+URL:https://eventibergamo.it/evento/2026-12-24-mercatino-di-natale/
+END:VEVENT
+BEGIN:VEVENT
+UID:2026-12-24-mercatino-di-natale-treviglio@eventibergamo.it
+DTSTAMP:20261211T121000Z
+DTSTART:20261224T090000Z
+DTEND:20261224T170000Z
+SUMMARY:Mercatino di Natale
+LOCATION:Via Municipio\, Treviglio
+DESCRIPTION:Prezzo n.d.. Orari e fonte: https://eventibergamo.it/evento/20
+ 26-12-24-mercatino-di-natale-treviglio/
+URL:https://eventibergamo.it/evento/2026-12-24-mercatino-di-natale-trevigl
+ io/
 END:VEVENT
 END:VCALENDAR

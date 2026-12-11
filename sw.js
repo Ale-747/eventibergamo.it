@@ -9,19 +9,26 @@
    - File con la firma (stile.css?v=…, app.js?v=…): non cambiano mai a parità di indirizzo,
      quindi si prendono dalla copia.
    - Font, icone, librerie della mappa: dalla copia, e intanto si riscaricano.
-   - Niente cache per: altri siti (GoatCounter compreso), la mappa .pmtiles (grande e letta a
-     pezzi), le immagini di /media/, le richieste che non sono GET.
+   - La mappa (.pmtiles, 55 MB letti a pezzi): dal 10/12/2026 si tengono i pezzi già scaricati
+     (al massimo MAX_TESSERE, ~200 KB l'uno), in una copia a parte. Su una rete lenta lo sfondo
+     della provincia (~1 MB) arrivava in mezzo minuto a ogni apertura; ora solo la prima volta.
+     Se la mappa sul server cambia, pmtiles.js se ne accorge (ETag) e richiede con cache "reload":
+     allora si va al server e la copia si aggiorna.
+   - Niente cache per: altri siti (GoatCounter compreso), le immagini di /media/, le richieste
+     che non sono GET.
    Nessun dato personale: solo file pubblici del sito. Si cancella con i dati del sito nel
    browser o dal pulsante della pagina privacy. Cambia VERSIONE per buttare le copie vecchie. */
 
-const VERSIONE = "eb-2";
+const VERSIONE = "eb-3";
 const MAX_VOCI = 120;
+const TESSERE = "eb-tessere-1";
+const MAX_TESSERE = 90;
 
 self.addEventListener("install", () => self.skipWaiting());
 
 self.addEventListener("activate", (e) => {
   e.waitUntil((async () => {
-    for (const k of await caches.keys()) if (k !== VERSIONE) await caches.delete(k);
+    for (const k of await caches.keys()) if (k !== VERSIONE && k !== TESSERE) await caches.delete(k);
     await self.clients.claim();
   })());
 });
@@ -65,12 +72,53 @@ async function primaLaCopia(e, aggiorna) {
   return rete;
 }
 
+// Un pezzo della mappa: la Cache API non tiene le risposte 206, quindi si salva il corpo come 200
+// sotto un indirizzo che contiene il pezzo chiesto, e si rifà la 206 quando serve.
+async function pezzoMappa(e) {
+  const req = e.request;
+  const range = req.headers.get("range");
+  const u = new URL(req.url);
+  const chiave = `${u.origin}${u.pathname}?pezzo=${encodeURIComponent(range)}`;
+  const c = await caches.open(TESSERE);
+  if (req.cache !== "reload" && req.cache !== "no-store") {
+    const copia = await c.match(chiave);
+    if (copia) {
+      const corpo = await copia.arrayBuffer();
+      return new Response(corpo, { status: 206, headers: {
+        "Content-Type": copia.headers.get("Content-Type") || "application/octet-stream",
+        "Content-Range": copia.headers.get("X-Content-Range"),
+        "Content-Length": String(corpo.byteLength),
+        ...(copia.headers.get("ETag") ? { ETag: copia.headers.get("ETag") } : {}),
+      } });
+    }
+  }
+  const r = await fetch(req);
+  if (r.status === 206 && r.headers.get("Content-Range")) {
+    e.waitUntil((async () => {
+      const corpo = await r.clone().arrayBuffer();
+      await c.put(chiave, new Response(corpo, { headers: {
+        "Content-Type": r.headers.get("Content-Type") || "application/octet-stream",
+        "X-Content-Range": r.headers.get("Content-Range"),
+        ...(r.headers.get("ETag") ? { ETag: r.headers.get("ETag") } : {}),
+      } }));
+      const chiavi = await c.keys();
+      for (const k of chiavi.slice(0, Math.max(0, chiavi.length - MAX_TESSERE))) await c.delete(k);
+    })().catch(() => {}));
+  }
+  return r;
+}
+
 self.addEventListener("fetch", (e) => {
   const req = e.request;
-  if (req.method !== "GET" || req.headers.has("range")) return;
+  if (req.method !== "GET") return;
   const u = new URL(req.url);
   if (u.origin !== self.location.origin) return;
-  if (u.pathname.endsWith(".pmtiles") || u.pathname.startsWith("/media/") || u.pathname === "/sw.js") return;
+  if (u.pathname.endsWith(".pmtiles")) {
+    if (req.headers.has("range")) e.respondWith(pezzoMappa(e));
+    return;
+  }
+  if (req.headers.has("range")) return;
+  if (u.pathname.startsWith("/media/") || u.pathname === "/sw.js") return;
 
   if (req.mode === "navigate" || u.pathname.startsWith("/dati/") || u.pathname.endsWith(".html")) {
     e.respondWith(primaLaRete(e));

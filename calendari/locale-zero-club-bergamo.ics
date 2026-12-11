@@ -177,7 +177,7 @@ BEGIN:VEVENT
 UID:2026-12-12-nid-step-up@eventibergamo.it
 DTSTAMP:20261207T161500Z
 DTSTART:20261212T223000Z
-DTEND:20261213T023000Z
+DTEND:20261213T040000Z
 SUMMARY:NØID + Step Up
 LOCATION:Zero Club\, Bergamo
 DESCRIPTION:15€. Orari e fonte: https://eventibergamo.it/evento/2026-12-
@@ -238,5 +238,16 @@ LOCATION:Zero Club\, Bergamo
 DESCRIPTION:Prezzo n.d.. Orari e fonte: https://eventibergamo.it/evento/20
  26-12-23-iconic/
 URL:https://eventibergamo.it/evento/2026-12-23-iconic/
+END:VEVENT
+BEGIN:VEVENT
+UID:2026-12-24-please@eventibergamo.it
+DTSTAMP:20261211T121000Z
+DTSTART;VALUE=DATE:20261224
+DTEND;VALUE=DATE:20261225
+SUMMARY:Please
+LOCATION:Zero Club\, Bergamo
+DESCRIPTION:Ingresso gratis. Orari e fonte: https://eventibergamo.it/event
+ o/2026-12-24-please/
+URL:https://eventibergamo.it/evento/2026-12-24-please/
 END:VEVENT
 END:VCALENDAR

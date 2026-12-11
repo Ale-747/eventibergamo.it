@@ -8,17 +8,6 @@ X-WR-TIMEZONE:Europe/Rome
 REFRESH-INTERVAL;VALUE=DURATION:PT12H
 X-PUBLISHED-TTL:PT12H
 BEGIN:VEVENT
-UID:2026-11-10-matteo-angioletti-in-concerto@eventibergamo.it
-DTSTAMP:20261110T000000Z
-DTSTART:20261110T194500Z
-DTEND:20261110T214500Z
-SUMMARY:Matteo Angioletti in concerto
-LOCATION:Chiesa Parrocchiale\, Carvico
-DESCRIPTION:Prezzo n.d.. Orari e fonte: https://eventibergamo.it/2026/11/1
- 0-martedi/
-URL:https://eventibergamo.it/2026/11/10-martedi/
-END:VEVENT
-BEGIN:VEVENT
 UID:2026-11-12-fermenti-sonori-african-market@eventibergamo.it
 DTSTAMP:20261112T000000Z
 DTSTART;VALUE=DATE:20261112
@@ -2072,6 +2061,18 @@ URL:https://eventibergamo.it/evento/2026-12-10-greta-caserta-michele-genti
  lini/
 END:VEVENT
 BEGIN:VEVENT
+UID:2026-12-11-gospel-academy-gospel-ensemble@eventibergamo.it
+DTSTAMP:20261211T121000Z
+DTSTART:20261211T170000Z
+DTEND:20261211T190000Z
+SUMMARY:Gospel Academy Gospel Ensemble
+LOCATION:Biblioteca Civica Angelo Mai\, Bergamo
+DESCRIPTION:Prezzo n.d.. Orari e fonte: https://eventibergamo.it/evento/20
+ 26-12-11-gospel-academy-gospel-ensemble/
+URL:https://eventibergamo.it/evento/2026-12-11-gospel-academy-gospel-ensem
+ ble/
+END:VEVENT
+BEGIN:VEVENT
 UID:2026-12-11-tributo-band-dj-set@eventibergamo.it
 DTSTAMP:20261210T123300Z
 DTSTART:20261211T180000Z
@@ -2083,6 +2084,18 @@ DESCRIPTION:Ingresso gratis. Orari e fonte: https://eventibergamo.it/event
 URL:https://eventibergamo.it/evento/2026-12-11-tributo-band-dj-set/
 END:VEVENT
 BEGIN:VEVENT
+UID:2026-12-11-gospel-coro-incontrocanto-e-khora-quartet@eventibergamo.it
+DTSTAMP:20261211T121000Z
+DTSTART:20261211T193000Z
+DTEND:20261211T213000Z
+SUMMARY:Gospel Coro InControCanto e Khora Quartet
+LOCATION:Parrocchia San Giovanni Battista In Telgate\, Telgate
+DESCRIPTION:Prezzo n.d.. Orari e fonte: https://eventibergamo.it/evento/20
+ 26-12-11-gospel-coro-incontrocanto-e-khora-quartet/
+URL:https://eventibergamo.it/evento/2026-12-11-gospel-coro-incontrocanto-e
+ -khora-quartet/
+END:VEVENT
+BEGIN:VEVENT
 UID:2026-12-11-folklan@eventibergamo.it
 DTSTAMP:20261208T120500Z
 DTSTART:20261211T200000Z
@@ -2092,6 +2105,18 @@ LOCATION:Circolo Al Bafo\, Seriate
 DESCRIPTION:Prezzo n.d.. Orari e fonte: https://eventibergamo.it/evento/20
  26-12-11-folklan/
 URL:https://eventibergamo.it/evento/2026-12-11-folklan/
+END:VEVENT
+BEGIN:VEVENT
+UID:2026-12-11-coro-liberanimae-in-concerto@eventibergamo.it
+DTSTAMP:20261211T121000Z
+DTSTART:20261211T200000Z
+DTEND:20261211T220000Z
+SUMMARY:Coro LiberAnimae in concerto
+LOCATION:Parrocchia di San Giovanni Battista in Stezzano\, Stezzano
+DESCRIPTION:Prezzo n.d.. Orari e fonte: https://eventibergamo.it/evento/20
+ 26-12-11-coro-liberanimae-in-concerto/
+URL:https://eventibergamo.it/evento/2026-12-11-coro-liberanimae-in-concert
+ o/
 END:VEVENT
 BEGIN:VEVENT
 UID:2026-12-11-medicina-crow@eventibergamo.it
@@ -2108,9 +2133,9 @@ BEGIN:VEVENT
 UID:2026-12-11-raffaband-tributo-a-raffaella-carra@eventibergamo.it
 DTSTAMP:20261207T161500Z
 DTSTART:20261211T203000Z
-DTEND:20261211T223000Z
-SUMMARY:Raffaband - tributo a Raffaella Carrà
-LOCATION:Torcio's Live\, Villa di Serio
+DTEND:20261211T225900Z
+SUMMARY:Tributo Raffaella Carrà RaffaBand
+LOCATION:Torcio’S Pizza DRINK&FOOD\, Villa di Serio
 DESCRIPTION:Ingresso gratis. Orari e fonte: https://eventibergamo.it/event
  o/2026-12-11-raffaband-tributo-a-raffaella-carra/
 URL:https://eventibergamo.it/evento/2026-12-11-raffaband-tributo-a-raffael
@@ -2120,7 +2145,7 @@ BEGIN:VEVENT
 UID:2026-12-11-the-argan-group-in-concerto@eventibergamo.it
 DTSTAMP:20261207T161500Z
 DTSTART:20261211T203000Z
-DTEND:20261211T223000Z
+DTEND:20261211T225900Z
 SUMMARY:The Argan Group in concerto
 LOCATION:OFFICINA DEL LUPPOLO Dalmine\, Dalmine
 DESCRIPTION:Ingresso gratis. Orari e fonte: https://eventibergamo.it/event
@@ -2132,7 +2157,7 @@ BEGIN:VEVENT
 UID:2026-12-11-tributo-achille-lauro-ragazzi-madre@eventibergamo.it
 DTSTAMP:20261207T161500Z
 DTSTART:20261211T203000Z
-DTEND:20261211T223000Z
+DTEND:20261211T225900Z
 SUMMARY:Tributo Achille Lauro Ragazzi Madre
 LOCATION:OFFICINA DEL LUPPOLO SERIATE (EX BISBOCCIA)\, Seriate
 DESCRIPTION:Ingresso gratis. Orari e fonte: https://eventibergamo.it/event
@@ -2144,7 +2169,7 @@ BEGIN:VEVENT
 UID:2026-12-11-tributo-boney-m-must-dance@eventibergamo.it
 DTSTAMP:20261207T161500Z
 DTSTART:20261211T203000Z
-DTEND:20261211T223000Z
+DTEND:20261211T225900Z
 SUMMARY:Tributo Boney M Must Dance\,
 LOCATION:Keller Factory\, Curno
 DESCRIPTION:Prezzo n.d.. Orari e fonte: https://eventibergamo.it/evento/20
@@ -2155,7 +2180,7 @@ BEGIN:VEVENT
 UID:2026-12-11-tributo-vasco-rossi-blascover@eventibergamo.it
 DTSTAMP:20261207T161500Z
 DTSTART:20261211T203000Z
-DTEND:20261211T223000Z
+DTEND:20261211T220000Z
 SUMMARY:Tributo Vasco Rossi Blascover
 LOCATION:Via Don Luigi Sturzo\, Cenate Sotto
 DESCRIPTION:Prezzo n.d.. Orari e fonte: https://eventibergamo.it/evento/20
@@ -2178,12 +2203,23 @@ BEGIN:VEVENT
 UID:2026-12-11-tonino-carotone@eventibergamo.it
 DTSTAMP:20261207T161500Z
 DTSTART:20261211T210000Z
-DTEND:20261211T230000Z
-SUMMARY:Tonino Carotone
+DTEND:20261211T225900Z
+SUMMARY:Tonino Carotone e Giulio Wilson in concerto
 LOCATION:Druso\, Ranica
 DESCRIPTION:15€. Orari e fonte: https://eventibergamo.it/evento/2026-12-
  11-tonino-carotone/
 URL:https://eventibergamo.it/evento/2026-12-11-tonino-carotone/
+END:VEVENT
+BEGIN:VEVENT
+UID:2026-12-11-ferdy-live-in-concerto@eventibergamo.it
+DTSTAMP:20261211T121000Z
+DTSTART:20261211T210000Z
+DTEND:20261211T225900Z
+SUMMARY:Ferdy Live in concerto
+LOCATION:Khalé Music Bistrot Curno\, Curno
+DESCRIPTION:Prezzo n.d.. Orari e fonte: https://eventibergamo.it/evento/20
+ 26-12-11-ferdy-live-in-concerto/
+URL:https://eventibergamo.it/evento/2026-12-11-ferdy-live-in-concerto/
 END:VEVENT
 BEGIN:VEVENT
 UID:2026-12-12-zeroni-tributo-a-renato-zero@eventibergamo.it
@@ -2252,7 +2288,7 @@ BEGIN:VEVENT
 UID:2026-12-12-morricone-for-christmas@eventibergamo.it
 DTSTAMP:20261207T161500Z
 DTSTART:20261212T143000Z
-DTEND:20261212T163000Z
+DTEND:20261212T153000Z
 SUMMARY:Morricone for Christmas
 LOCATION:Piazza Umberto I\, Sarnico
 DESCRIPTION:Prezzo n.d.. Orari e fonte: https://eventibergamo.it/evento/20
@@ -2282,17 +2318,6 @@ LOCATION:ChorusLife Bergamo\, Bergamo
 DESCRIPTION:Prezzo n.d.. Orari e fonte: https://eventibergamo.it/evento/20
  26-12-12-masters-of-magic/
 URL:https://eventibergamo.it/evento/2026-12-12-masters-of-magic/
-END:VEVENT
-BEGIN:VEVENT
-UID:2026-12-12-boudchart-in-bergamo@eventibergamo.it
-DTSTAMP:20261207T161500Z
-DTSTART:20261212T160000Z
-DTEND:20261212T180000Z
-SUMMARY:Boudchart
-LOCATION:Teatro Sociale\, Città Alta\, Bergamo
-DESCRIPTION:Prezzo n.d.. Orari e fonte: https://eventibergamo.it/evento/20
- 26-12-12-boudchart-in-bergamo/
-URL:https://eventibergamo.it/evento/2026-12-12-boudchart-in-bergamo/
 END:VEVENT
 BEGIN:VEVENT
 UID:2026-12-12-corale-3corincanto-in-concerto@eventibergamo.it
@@ -2336,7 +2361,7 @@ BEGIN:VEVENT
 UID:2026-12-12-gospel-time-choir-in-concerto@eventibergamo.it
 DTSTAMP:20261207T161500Z
 DTSTART:20261212T193000Z
-DTEND:20261212T213000Z
+DTEND:20261212T223000Z
 SUMMARY:Gospel Time Choir in concerto
 LOCATION:Cinema Teatro Nuovo\, Trescore Balneario
 DESCRIPTION:Prezzo n.d.. Orari e fonte: https://eventibergamo.it/evento/20
@@ -2348,7 +2373,7 @@ BEGIN:VEVENT
 UID:2026-12-12-mantra-e-kirtan-cantati@eventibergamo.it
 DTSTAMP:20261207T161500Z
 DTSTART:20261212T193000Z
-DTEND:20261212T213000Z
+DTEND:20261212T210000Z
 SUMMARY:Mantra e Kirtan cantati
 LOCATION:Centro Buddhista Tibetano Giang Ciub\, Villa d'Almè
 DESCRIPTION:Prezzo n.d.. Orari e fonte: https://eventibergamo.it/evento/20
@@ -2371,7 +2396,7 @@ BEGIN:VEVENT
 UID:2026-12-12-concerto-di-natale@eventibergamo.it
 DTSTAMP:20261208T151700Z
 DTSTART:20261212T194500Z
-DTEND:20261212T214500Z
+DTEND:20261212T220000Z
 SUMMARY:Concerto di Natale
 LOCATION:Basilica Santa Maria Assunta\, Gandino
 DESCRIPTION:Prezzo n.d.. Orari e fonte: https://eventibergamo.it/evento/20
@@ -2382,7 +2407,7 @@ BEGIN:VEVENT
 UID:2026-12-12-coro-calyacnthus-in-concerto@eventibergamo.it
 DTSTAMP:20261207T161500Z
 DTSTART:20261212T200000Z
-DTEND:20261212T220000Z
+DTEND:20261212T213000Z
 SUMMARY:Concerto in omaggio alle Forze dell'Ordine
 LOCATION:Basilica di S. Martino e S. Maria Assunta\, Treviglio
 DESCRIPTION:Ingresso gratis. Orari e fonte: https://eventibergamo.it/event
@@ -2394,7 +2419,7 @@ BEGIN:VEVENT
 UID:2026-12-12-gospel-coro-hope-singer@eventibergamo.it
 DTSTAMP:20261207T161500Z
 DTSTART:20261212T200000Z
-DTEND:20261212T220000Z
+DTEND:20261212T222900Z
 SUMMARY:Gospel Coro Hope Singer
 LOCATION:Via Don Giulio Carminati\, Boltiere
 DESCRIPTION:Prezzo n.d.. Orari e fonte: https://eventibergamo.it/evento/20
@@ -2462,8 +2487,8 @@ UID:2026-12-12-concerto-natale@eventibergamo.it
 DTSTAMP:20261208T151700Z
 DTSTART:20261212T200000Z
 DTEND:20261212T220000Z
-SUMMARY:Concerto Natale
-LOCATION:Chiesa della Beata Vergine del Paradiso - Clusone\, Clusone
+SUMMARY:Coro Idica in concerto
+LOCATION:Chiesa della Beata Vergine del Paradiso\, Clusone
 DESCRIPTION:Prezzo n.d.. Orari e fonte: https://eventibergamo.it/evento/20
  26-12-12-concerto-natale/
 URL:https://eventibergamo.it/evento/2026-12-12-concerto-natale/
@@ -2472,7 +2497,7 @@ BEGIN:VEVENT
 UID:2026-12-12-mai-dire-90@eventibergamo.it
 DTSTAMP:20261207T161500Z
 DTSTART:20261212T200000Z
-DTEND:20261212T220000Z
+DTEND:20261212T223000Z
 SUMMARY:Mai dire 90
 LOCATION:NXT Station\, Bergamo
 DESCRIPTION:Ingresso gratis. Orari e fonte: https://eventibergamo.it/event
@@ -2502,10 +2527,33 @@ DESCRIPTION:Ingresso gratis. Orari e fonte: https://eventibergamo.it/event
 URL:https://eventibergamo.it/evento/2026-12-12-ottocento-in-concerto/
 END:VEVENT
 BEGIN:VEVENT
+UID:2026-12-12-coro-angelo-in-concerto@eventibergamo.it
+DTSTAMP:20261211T121000Z
+DTSTART:20261212T200000Z
+DTEND:20261212T220000Z
+SUMMARY:Coro Angelo in concerto
+LOCATION:Parrocchia di San Filastro\, Villongo
+DESCRIPTION:Prezzo n.d.. Orari e fonte: https://eventibergamo.it/evento/20
+ 26-12-12-coro-angelo-in-concerto/
+URL:https://eventibergamo.it/evento/2026-12-12-coro-angelo-in-concerto/
+END:VEVENT
+BEGIN:VEVENT
+UID:2026-12-12-il-ferrando-in-concerto@eventibergamo.it
+DTSTAMP:20261211T121000Z
+DTSTART:20261212T200000Z
+DTEND:20261212T220000Z
+SUMMARY:Il Ferrando in concerto
+LOCATION:Chiesa Arcipresbiterale Plebana del Sacro Cuore di Gesù e di San
+  Giovanni Battista\, Predore
+DESCRIPTION:Prezzo n.d.. Orari e fonte: https://eventibergamo.it/evento/20
+ 26-12-12-il-ferrando-in-concerto/
+URL:https://eventibergamo.it/evento/2026-12-12-il-ferrando-in-concerto/
+END:VEVENT
+BEGIN:VEVENT
 UID:2026-12-12-jam-band-in-concerto@eventibergamo.it
 DTSTAMP:20261207T161500Z
 DTSTART:20261212T203000Z
-DTEND:20261212T223000Z
+DTEND:20261212T225900Z
 SUMMARY:Jam Band in concerto
 LOCATION:Via Don Luigi Sturzo\, Cenate Sotto
 DESCRIPTION:Prezzo n.d.. Orari e fonte: https://eventibergamo.it/evento/20
@@ -2516,7 +2564,7 @@ BEGIN:VEVENT
 UID:2026-12-12-tindergarten-in-concerto@eventibergamo.it
 DTSTAMP:20261207T161500Z
 DTSTART:20261212T203000Z
-DTEND:20261212T223000Z
+DTEND:20261212T225900Z
 SUMMARY:TinderGarten in concerto
 LOCATION:Torcio’S Pizza DRINK&FOOD\, Villa di Serio
 DESCRIPTION:Ingresso gratis. Orari e fonte: https://eventibergamo.it/event
@@ -2527,7 +2575,7 @@ BEGIN:VEVENT
 UID:2026-12-12-tributo-ligabue-ligastory@eventibergamo.it
 DTSTAMP:20261207T161500Z
 DTSTART:20261212T203000Z
-DTEND:20261212T223000Z
+DTEND:20261212T225900Z
 SUMMARY:Tributo Ligabue LigaStory
 LOCATION:OFFICINA DEL LUPPOLO Dalmine\, Dalmine
 DESCRIPTION:Ingresso gratis. Orari e fonte: https://eventibergamo.it/event
@@ -2538,7 +2586,7 @@ BEGIN:VEVENT
 UID:2026-12-12-tributo-lucio-battisti-due-mondi@eventibergamo.it
 DTSTAMP:20261207T161500Z
 DTSTART:20261212T203000Z
-DTEND:20261212T223000Z
+DTEND:20261212T225900Z
 SUMMARY:Tributo Lucio Battisti Due Mondi
 LOCATION:Posto Fisso Lounge & Cocktail Bar\, Palosco
 DESCRIPTION:Prezzo n.d.. Orari e fonte: https://eventibergamo.it/evento/20
@@ -2563,11 +2611,45 @@ UID:2026-12-12-lp-project@eventibergamo.it
 DTSTAMP:20261210T123300Z
 DTSTART:20261212T203000Z
 DTEND:20261212T223000Z
-SUMMARY:LP Project
-LOCATION:Dieci10\, Bergamo
+SUMMARY:Tributo Lucio Battisti Hoopera3
+LOCATION:Dieci10 Grassobbio\, Grassobbio
 DESCRIPTION:Ingresso gratis. Orari e fonte: https://eventibergamo.it/event
  o/2026-12-12-lp-project/
 URL:https://eventibergamo.it/evento/2026-12-12-lp-project/
+END:VEVENT
+BEGIN:VEVENT
+UID:2026-12-12-keller-factory-curno@eventibergamo.it
+DTSTAMP:20261207T161500Z
+DTSTART:20261212T203000Z
+DTEND:20261212T225900Z
+SUMMARY:Rhandom Rock Band in concerto
+LOCATION:Keller Factory\, Curno
+DESCRIPTION:Ingresso gratis. Orari e fonte: https://eventibergamo.it/event
+ o/2026-12-12-keller-factory-curno/
+URL:https://eventibergamo.it/evento/2026-12-12-keller-factory-curno/
+END:VEVENT
+BEGIN:VEVENT
+UID:2026-12-12-tributo-queen-princes-of-the-universe@eventibergamo.it
+DTSTAMP:20261211T121000Z
+DTSTART:20261212T203000Z
+DTEND:20261212T225900Z
+SUMMARY:Tributo Queen Princes of the Universe
+LOCATION:Kraken Factory\, Alzano lombardo
+DESCRIPTION:Prezzo n.d.. Orari e fonte: https://eventibergamo.it/evento/20
+ 26-12-12-tributo-queen-princes-of-the-universe/
+URL:https://eventibergamo.it/evento/2026-12-12-tributo-queen-princes-of-th
+ e-universe/
+END:VEVENT
+BEGIN:VEVENT
+UID:2026-12-12-be-stupid@eventibergamo.it
+DTSTAMP:20261207T161500Z
+DTSTART:20261212T220000Z
+DTEND:20261212T223000Z
+SUMMARY:Be Stupid
+LOCATION:Druso\, Ranica
+DESCRIPTION:10€. Orari e fonte: https://eventibergamo.it/evento/2026-12-
+ 12-be-stupid/
+URL:https://eventibergamo.it/evento/2026-12-12-be-stupid/
 END:VEVENT
 BEGIN:VEVENT
 UID:2026-12-13-a-lallio-concerto-del-coro-gospel-santantonio-davids-singe@
@@ -2622,7 +2704,7 @@ BEGIN:VEVENT
 UID:2026-12-13-coro-canti-natalizi-gina-aresi-in-concerto@eventibergamo.it
 DTSTAMP:20261207T161500Z
 DTSTART:20261213T130000Z
-DTEND:20261213T150000Z
+DTEND:20261213T190000Z
 SUMMARY:Coro Canti Natalizi Gina Aresi in concerto
 LOCATION:Piazza Garibaldi\, Treviglio
 DESCRIPTION:Prezzo n.d.. Orari e fonte: https://eventibergamo.it/evento/20
@@ -2645,7 +2727,7 @@ BEGIN:VEVENT
 UID:2026-12-13-concerto-joy-to-the-world@eventibergamo.it
 DTSTAMP:20261207T161500Z
 DTSTART:20261213T150000Z
-DTEND:20261213T170000Z
+DTEND:20261213T160000Z
 SUMMARY:Concerto Joy to the World -
 LOCATION:Piazza Umberto I\, Sarnico
 DESCRIPTION:Prezzo n.d.. Orari e fonte: https://eventibergamo.it/evento/20
@@ -2657,7 +2739,7 @@ UID:2026-12-13-concerto-di-natale-con-il-quintetto-frescobaldi@eventiberga
  mo.it
 DTSTAMP:20261207T161500Z
 DTSTART:20261213T150000Z
-DTEND:20261213T170000Z
+DTEND:20261213T163000Z
 SUMMARY:Concerto di Natale con il Quintetto Frescobaldi
 LOCATION:Chiesetta delle Clarisse\, Lovere
 DESCRIPTION:Prezzo n.d.. Orari e fonte: https://eventibergamo.it/evento/20
@@ -2693,18 +2775,18 @@ BEGIN:VEVENT
 UID:2026-12-13-attacchi-di-swing@eventibergamo.it
 DTSTAMP:20261207T161500Z
 DTSTART:20261213T153000Z
-DTEND:20261213T173000Z
+DTEND:20261213T170000Z
 SUMMARY:Attacchi di swing – Uno spettacolo di musica e comicità
 LOCATION:TAE Teatro\, Treviglio
-DESCRIPTION:Ingresso gratis. Orari e fonte: https://eventibergamo.it/event
- o/2026-12-13-attacchi-di-swing/
+DESCRIPTION:8€. Orari e fonte: https://eventibergamo.it/evento/2026-12-1
+ 3-attacchi-di-swing/
 URL:https://eventibergamo.it/evento/2026-12-13-attacchi-di-swing/
 END:VEVENT
 BEGIN:VEVENT
 UID:2026-12-13-un-dono-per-lucia-spettacolo@eventibergamo.it
 DTSTAMP:20261207T161500Z
 DTSTART:20261213T153000Z
-DTEND:20261213T173000Z
+DTEND:20261213T170000Z
 SUMMARY:Un Dono per Lucia Spettacolo
 LOCATION:Teatro di Loreto\, Bergamo
 DESCRIPTION:7€. Orari e fonte: https://eventibergamo.it/evento/2026-12-1
@@ -2725,6 +2807,18 @@ URL:https://eventibergamo.it/evento/2026-12-13-concerto-di-santa-lucia-osi
  o-sotto/
 END:VEVENT
 BEGIN:VEVENT
+UID:2026-12-13-concerto-di-natale-christmas-n-roll@eventibergamo.it
+DTSTAMP:20261211T121000Z
+DTSTART:20261213T153000Z
+DTEND:20261213T170000Z
+SUMMARY:Concerto di Natale – Christmas 'n' Roll
+LOCATION:Oratorio di Casnigo\, Casnigo
+DESCRIPTION:Prezzo n.d.. Orari e fonte: https://eventibergamo.it/evento/20
+ 26-12-13-concerto-di-natale-christmas-n-roll/
+URL:https://eventibergamo.it/evento/2026-12-13-concerto-di-natale-christma
+ s-n-roll/
+END:VEVENT
+BEGIN:VEVENT
 UID:2026-12-13-santa-lucia-con-pietro-ghiselli-in-acustico@eventibergamo.i
  t
 DTSTAMP:20261210T121400Z
@@ -2738,10 +2832,21 @@ URL:https://eventibergamo.it/evento/2026-12-13-santa-lucia-con-pietro-ghis
  elli-in-acustico/
 END:VEVENT
 BEGIN:VEVENT
+UID:2026-12-13-organista-marco-cortinovis@eventibergamo.it
+DTSTAMP:20261211T121000Z
+DTSTART:20261213T160000Z
+DTEND:20261213T173000Z
+SUMMARY:Organista Marco Cortinovis
+LOCATION:Chiesa dei Santi Bartolomeo e Stefano\, Bergamo
+DESCRIPTION:Prezzo n.d.. Orari e fonte: https://eventibergamo.it/evento/20
+ 26-12-13-organista-marco-cortinovis/
+URL:https://eventibergamo.it/evento/2026-12-13-organista-marco-cortinovis/
+END:VEVENT
+BEGIN:VEVENT
 UID:2026-12-13-coro-la-combricola-in-concerto@eventibergamo.it
 DTSTAMP:20261208T120500Z
 DTSTART:20261213T163000Z
-DTEND:20261213T183000Z
+DTEND:20261213T180000Z
 SUMMARY:Coro La Combricola in concerto
 LOCATION:Casa Parrocchiale\, Corna Imagna
 DESCRIPTION:Prezzo n.d.. Orari e fonte: https://eventibergamo.it/evento/20
@@ -2767,7 +2872,7 @@ UID:2026-12-13-fabio-bussola-e-irene-sacchetti-in-concerto@eventibergamo.i
  t
 DTSTAMP:20261207T161500Z
 DTSTART:20261213T193000Z
-DTEND:20261213T213000Z
+DTEND:20261213T220000Z
 SUMMARY:Fabio Bussola e Irene Sacchetti in concerto
 LOCATION:Via Piave\, Gorle
 DESCRIPTION:Prezzo n.d.. Orari e fonte: https://eventibergamo.it/evento/20
@@ -2792,12 +2897,35 @@ BEGIN:VEVENT
 UID:2026-12-13-note-di-luce@eventibergamo.it
 DTSTAMP:20261207T161500Z
 DTSTART:20261213T194500Z
-DTEND:20261213T214500Z
+DTEND:20261213T220000Z
 SUMMARY:Note di Luce
 LOCATION:Chiesa parrocchiale di Sant'Anna\, Bergamo
 DESCRIPTION:Prezzo n.d.. Orari e fonte: https://eventibergamo.it/evento/20
  26-12-13-note-di-luce/
 URL:https://eventibergamo.it/evento/2026-12-13-note-di-luce/
+END:VEVENT
+BEGIN:VEVENT
+UID:2026-12-13-gospel-coro-santantonio-davids-singers@eventibergamo.it
+DTSTAMP:20261211T121000Z
+DTSTART:20261213T194500Z
+DTEND:20261213T214500Z
+SUMMARY:Gospel Coro Sant’Antonio David’s Singers
+LOCATION:Oratorio di Lallio\, Lallio
+DESCRIPTION:Prezzo n.d.. Orari e fonte: https://eventibergamo.it/evento/20
+ 26-12-13-gospel-coro-santantonio-davids-singers/
+URL:https://eventibergamo.it/evento/2026-12-13-gospel-coro-santantonio-dav
+ ids-singers/
+END:VEVENT
+BEGIN:VEVENT
+UID:2026-12-13-quiz-il-cervellone@eventibergamo.it
+DTSTAMP:20261211T121000Z
+DTSTART:20261213T203000Z
+DTEND:20261213T225900Z
+SUMMARY:Quiz Il Cervellone
+LOCATION:OFFICINA DEL LUPPOLO Dalmine\, Dalmine
+DESCRIPTION:Prezzo n.d.. Orari e fonte: https://eventibergamo.it/evento/20
+ 26-12-13-quiz-il-cervellone/
+URL:https://eventibergamo.it/evento/2026-12-13-quiz-il-cervellone/
 END:VEVENT
 BEGIN:VEVENT
 UID:2026-12-14-a-santa-caterina-concerto-di-natale-con-lestudiantina@event
@@ -2816,7 +2944,7 @@ BEGIN:VEVENT
 UID:2026-12-16-emozioni-e-sogni-con-lo-schiaccianoci@eventibergamo.it
 DTSTAMP:20261207T161500Z
 DTSTART:20261216T140000Z
-DTEND:20261216T160000Z
+DTEND:20261216T154500Z
 SUMMARY:Emozioni e sogni con lo Schiaccianoci
 LOCATION:Centro Salesiano don Bosco\, sala Mons. Rainoni\, Treviglio
 DESCRIPTION:Prezzo n.d.. Orari e fonte: https://eventibergamo.it/evento/20
@@ -2829,7 +2957,7 @@ UID:2026-12-16-irene-sacchetti-e-fabio-bussola-in-concerto@eventibergamo.i
  t
 DTSTAMP:20261207T161500Z
 DTSTART:20261216T160000Z
-DTEND:20261216T180000Z
+DTEND:20261216T173000Z
 SUMMARY:Irene Sacchetti e Fabio Bussola in concerto
 LOCATION:Via Don A. Bigoni\, Azzano San Paolo
 DESCRIPTION:Prezzo n.d.. Orari e fonte: https://eventibergamo.it/evento/20
@@ -2849,10 +2977,21 @@ DESCRIPTION:Prezzo n.d.. Orari e fonte: https://eventibergamo.it/evento/20
 URL:https://eventibergamo.it/evento/2026-12-16-jam-musicale-aperta/
 END:VEVENT
 BEGIN:VEVENT
+UID:2026-12-16-milleeunanota-in-concerto@eventibergamo.it
+DTSTAMP:20261211T121000Z
+DTSTART:20261216T190000Z
+DTEND:20261216T213000Z
+SUMMARY:Milleeunanota in concerto
+LOCATION:Largo Francesco de Sanctis\, Calcinate
+DESCRIPTION:Prezzo n.d.. Orari e fonte: https://eventibergamo.it/evento/20
+ 26-12-16-milleeunanota-in-concerto/
+URL:https://eventibergamo.it/evento/2026-12-16-milleeunanota-in-concerto/
+END:VEVENT
+BEGIN:VEVENT
 UID:2026-12-16-natale-1914@eventibergamo.it
 DTSTAMP:20261207T161500Z
 DTSTART:20261216T194500Z
-DTEND:20261216T214500Z
+DTEND:20261216T213000Z
 SUMMARY:Natale 1914
 LOCATION:Auditorium F. De André\, Curno
 DESCRIPTION:Ingresso gratis. Orari e fonte: https://eventibergamo.it/event
@@ -2874,7 +3013,7 @@ BEGIN:VEVENT
 UID:2026-12-17-harlem-gospel-choir-in-concerto@eventibergamo.it
 DTSTAMP:20261207T161500Z
 DTSTART:20261217T200000Z
-DTEND:20261217T220000Z
+DTEND:20261217T223000Z
 SUMMARY:Harlem Gospel Choir in concerto
 LOCATION:ChorusLife Bergamo\, Bergamo
 DESCRIPTION:Da 23€. Orari e fonte: https://eventibergamo.it/evento/2026-
@@ -2886,7 +3025,7 @@ BEGIN:VEVENT
 UID:2026-12-17-110-e-note@eventibergamo.it
 DTSTAMP:20261210T121400Z
 DTSTART:20261217T200000Z
-DTEND:20261217T220000Z
+DTEND:20261217T213000Z
 SUMMARY:110 e note
 LOCATION:Basilica di San Martino\, Treviglio
 DESCRIPTION:Ingresso gratis. Orari e fonte: https://eventibergamo.it/event
@@ -2904,6 +3043,17 @@ DESCRIPTION:40€. Orari e fonte: https://eventibergamo.it/evento/2026-12-
  17-billy-cobham-the-italian-trio/
 URL:https://eventibergamo.it/evento/2026-12-17-billy-cobham-the-italian-tr
  io/
+END:VEVENT
+BEGIN:VEVENT
+UID:2026-12-17-concerto-di-natale@eventibergamo.it
+DTSTAMP:20261211T121000Z
+DTSTART:20261217T210000Z
+DTEND:20261217T230000Z
+SUMMARY:CONCERTO DI NATALE
+LOCATION:Treviglio
+DESCRIPTION:Prezzo n.d.. Orari e fonte: https://eventibergamo.it/evento/20
+ 26-12-17-concerto-di-natale/
+URL:https://eventibergamo.it/evento/2026-12-17-concerto-di-natale/
 END:VEVENT
 BEGIN:VEVENT
 UID:2026-12-18-open-jam-session@eventibergamo.it
@@ -2931,7 +3081,7 @@ BEGIN:VEVENT
 UID:2026-12-18-accademia-musicale-treviglio-in-concerto@eventibergamo.it
 DTSTAMP:20261207T161500Z
 DTSTART:20261218T200000Z
-DTEND:20261218T220000Z
+DTEND:20261218T223000Z
 SUMMARY:Accademia Musicale Treviglio in concerto
 LOCATION:Santuario Madonna delle Lacrime\, Treviglio
 DESCRIPTION:Ingresso gratis. Orari e fonte: https://eventibergamo.it/event
@@ -2954,7 +3104,7 @@ BEGIN:VEVENT
 UID:2026-12-18-dr-faust-e-simone-pirola-in-concerto@eventibergamo.it
 DTSTAMP:20261207T161500Z
 DTSTART:20261218T200000Z
-DTEND:20261218T220000Z
+DTEND:20261218T223000Z
 SUMMARY:Dr Faust e Simone Pirola in concerto
 LOCATION:Drink Responsibly Club\, Spinone al Lago
 DESCRIPTION:Prezzo n.d.. Orari e fonte: https://eventibergamo.it/evento/20
@@ -2966,7 +3116,7 @@ BEGIN:VEVENT
 UID:2026-12-18-natale-1914@eventibergamo.it
 DTSTAMP:20261207T161500Z
 DTSTART:20261218T200000Z
-DTEND:20261218T220000Z
+DTEND:20261218T213000Z
 SUMMARY:Natale 1914
 LOCATION:Chiesa San Michele Arcangelo\, Mapello
 DESCRIPTION:Ingresso gratis. Orari e fonte: https://eventibergamo.it/event
@@ -3010,10 +3160,34 @@ DESCRIPTION:Prezzo n.d.. Orari e fonte: https://eventibergamo.it/evento/20
 URL:https://eventibergamo.it/evento/2026-12-18-philosophical-performance/
 END:VEVENT
 BEGIN:VEVENT
+UID:2026-12-18-concerto-di-natale@eventibergamo.it
+DTSTAMP:20261211T121000Z
+DTSTART:20261218T200000Z
+DTEND:20261218T220000Z
+SUMMARY:Concerto di Natale
+LOCATION:Sala Polifunzionale "Lidya Gelmi Cattaneo"\, Presezzo
+DESCRIPTION:Ingresso gratis. Orari e fonte: https://eventibergamo.it/event
+ o/2026-12-18-concerto-di-natale/
+URL:https://eventibergamo.it/evento/2026-12-18-concerto-di-natale/
+END:VEVENT
+BEGIN:VEVENT
+UID:2026-12-18-note-di-bellezza-la-dolce-vita-ensemble-in-concerto@eventib
+ ergamo.it
+DTSTAMP:20261211T121000Z
+DTSTART:20261218T200000Z
+DTEND:20261218T220000Z
+SUMMARY:Note di bellezza - La Dolce Vita Ensemble in concerto
+LOCATION:Auditorium SAME\, Treviglio
+DESCRIPTION:Da 3€. Orari e fonte: https://eventibergamo.it/evento/2026-1
+ 2-18-note-di-bellezza-la-dolce-vita-ensemble-in-concerto/
+URL:https://eventibergamo.it/evento/2026-12-18-note-di-bellezza-la-dolce-v
+ ita-ensemble-in-concerto/
+END:VEVENT
+BEGIN:VEVENT
 UID:2026-12-18-bardomagno@eventibergamo.it
 DTSTAMP:20261207T161500Z
 DTSTART:20261218T203000Z
-DTEND:20261218T223000Z
+DTEND:20261218T225900Z
 SUMMARY:BardoMagno
 LOCATION:Druso\, Ranica
 DESCRIPTION:26€. Orari e fonte: https://eventibergamo.it/evento/2026-12-
@@ -3024,7 +3198,7 @@ BEGIN:VEVENT
 UID:2026-12-18-numax-sax-beats-in-concerto@eventibergamo.it
 DTSTAMP:20261207T161500Z
 DTSTART:20261218T203000Z
-DTEND:20261218T223000Z
+DTEND:20261218T225900Z
 SUMMARY:Numax Sax & Beats in concerto
 LOCATION:Batik\, Orio al Serio
 DESCRIPTION:Prezzo n.d.. Orari e fonte: https://eventibergamo.it/evento/20
@@ -3036,7 +3210,7 @@ BEGIN:VEVENT
 UID:2026-12-18-ondaradio-due-in-concerto@eventibergamo.it
 DTSTAMP:20261207T161500Z
 DTSTART:20261218T203000Z
-DTEND:20261218T223000Z
+DTEND:20261218T225900Z
 SUMMARY:Ondaradio Due in concerto
 LOCATION:OFFICINA DEL LUPPOLO Dalmine\, Dalmine
 DESCRIPTION:Prezzo n.d.. Orari e fonte: https://eventibergamo.it/evento/20
@@ -3047,7 +3221,7 @@ BEGIN:VEVENT
 UID:2026-12-18-tributo-moda-senzazione-moda@eventibergamo.it
 DTSTAMP:20261207T161500Z
 DTSTART:20261218T203000Z
-DTEND:20261218T223000Z
+DTEND:20261218T225900Z
 SUMMARY:Tributo Modà Senzazione Modà
 LOCATION:Torcio’S Pizza DRINK&FOOD\, Villa di Serio
 DESCRIPTION:Prezzo n.d.. Orari e fonte: https://eventibergamo.it/evento/20
@@ -3059,7 +3233,7 @@ BEGIN:VEVENT
 UID:2026-12-18-tributo-olly-zona-olly@eventibergamo.it
 DTSTAMP:20261207T161500Z
 DTSTART:20261218T203000Z
-DTEND:20261218T223000Z
+DTEND:20261218T225900Z
 SUMMARY:Tributo Olly Zona Olly
 LOCATION:OFFICINA DEL LUPPOLO SERIATE (EX BISBOCCIA)\, Seriate
 DESCRIPTION:Prezzo n.d.. Orari e fonte: https://eventibergamo.it/evento/20
@@ -3070,7 +3244,7 @@ BEGIN:VEVENT
 UID:2026-12-18-wow-band-in-concerto@eventibergamo.it
 DTSTAMP:20261207T161500Z
 DTSTART:20261218T203000Z
-DTEND:20261218T223000Z
+DTEND:20261218T225900Z
 SUMMARY:Wow Band in concerto
 LOCATION:Via Don Luigi Sturzo\, Cenate Sotto
 DESCRIPTION:Prezzo n.d.. Orari e fonte: https://eventibergamo.it/evento/20
@@ -3078,10 +3252,22 @@ DESCRIPTION:Prezzo n.d.. Orari e fonte: https://eventibergamo.it/evento/20
 URL:https://eventibergamo.it/evento/2026-12-18-wow-band-in-concerto/
 END:VEVENT
 BEGIN:VEVENT
+UID:2026-12-18-note-dauguri-concerto-per-il-s-natale@eventibergamo.it
+DTSTAMP:20261211T121000Z
+DTSTART:20261218T204500Z
+DTEND:20261218T224500Z
+SUMMARY:NOTE D’AUGURI - CONCERTO PER IL S. NATALE
+LOCATION:Treviglio
+DESCRIPTION:Prezzo n.d.. Orari e fonte: https://eventibergamo.it/evento/20
+ 26-12-18-note-dauguri-concerto-per-il-s-natale/
+URL:https://eventibergamo.it/evento/2026-12-18-note-dauguri-concerto-per-i
+ l-s-natale/
+END:VEVENT
+BEGIN:VEVENT
 UID:2026-12-18-tributo-lucio-battisti-due-mondi@eventibergamo.it
 DTSTAMP:20261207T161500Z
 DTSTART:20261218T210000Z
-DTEND:20261218T230000Z
+DTEND:20261218T225900Z
 SUMMARY:Tributo Lucio Battisti Due Mondi
 LOCATION:Keller Factory\, Curno
 DESCRIPTION:Prezzo n.d.. Orari e fonte: https://eventibergamo.it/evento/20
@@ -3093,26 +3279,13 @@ BEGIN:VEVENT
 UID:2026-12-18-berghem-irish-brigade-in-concerto@eventibergamo.it
 DTSTAMP:20261207T161500Z
 DTSTART:20261218T213000Z
-DTEND:20261218T233000Z
+DTEND:20261218T225900Z
 SUMMARY:Berghem Irish Brigade in concerto
 LOCATION:Monangi Brew Pub\, Dalmine
 DESCRIPTION:Prezzo n.d.. Orari e fonte: https://eventibergamo.it/evento/20
  26-12-18-berghem-irish-brigade-in-concerto/
 URL:https://eventibergamo.it/evento/2026-12-18-berghem-irish-brigade-in-co
  ncerto/
-END:VEVENT
-BEGIN:VEVENT
-UID:2026-12-19-a-dalmine-concerto-gospel-del-coro-santantonio-davids-sing@
- eventibergamo.it
-DTSTAMP:20261207T161500Z
-DTSTART;VALUE=DATE:20261219
-DTEND;VALUE=DATE:20261220
-SUMMARY:A Dalmine concerto gospel del coro Sant’Antonio David’s Sing
-LOCATION:Dalmine
-DESCRIPTION:Prezzo n.d.. Orari e fonte: https://eventibergamo.it/evento/20
- 26-12-19-a-dalmine-concerto-gospel-del-coro-santantonio-davids-sing/
-URL:https://eventibergamo.it/evento/2026-12-19-a-dalmine-concerto-gospel-d
- el-coro-santantonio-davids-sing/
 END:VEVENT
 BEGIN:VEVENT
 UID:2026-12-19-concerto-di-natale-a-grignano@eventibergamo.it
@@ -3150,6 +3323,18 @@ URL:https://eventibergamo.it/evento/2026-12-19-concerto-di-natale-a-brusap
  orto/
 END:VEVENT
 BEGIN:VEVENT
+UID:2026-12-19-premiato-corpo-musicale-in-concerto@eventibergamo.it
+DTSTAMP:20261211T121000Z
+DTSTART:20261219T140000Z
+DTEND:20261219T160000Z
+SUMMARY:Premiato Corpo Musicale in concerto
+LOCATION:Casa Serena Leffe – Fondazione ONLUS\, Leffe
+DESCRIPTION:Prezzo n.d.. Orari e fonte: https://eventibergamo.it/evento/20
+ 26-12-19-premiato-corpo-musicale-in-concerto/
+URL:https://eventibergamo.it/evento/2026-12-19-premiato-corpo-musicale-in-
+ concerto/
+END:VEVENT
+BEGIN:VEVENT
 UID:2026-12-19-gospel-koine-gospel-project@eventibergamo.it
 DTSTAMP:20261207T161500Z
 DTSTART:20261219T150000Z
@@ -3164,9 +3349,9 @@ END:VEVENT
 BEGIN:VEVENT
 UID:2026-12-19-concerto-gospel-natalizio@eventibergamo.it
 DTSTAMP:20261210T121400Z
-DTSTART:20261219T150000Z
-DTEND:20261219T170000Z
-SUMMARY:Concerto gospel natalizio
+DTSTART:20261219T160000Z
+DTEND:20261219T180000Z
+SUMMARY:CONCERTO GOSPEL NATALIZIO
 LOCATION:Piazza Manara\, Treviglio
 DESCRIPTION:Ingresso gratis. Orari e fonte: https://eventibergamo.it/event
  o/2026-12-19-concerto-gospel-natalizio/
@@ -3200,7 +3385,7 @@ BEGIN:VEVENT
 UID:2026-12-19-concerto-di-natale@eventibergamo.it
 DTSTAMP:20261207T161500Z
 DTSTART:20261219T193000Z
-DTEND:20261219T213000Z
+DTEND:20261219T210000Z
 SUMMARY:Concerto di Natale
 LOCATION:Chiesa parrocchiale\, Spinone al Lago
 DESCRIPTION:Prezzo n.d.. Orari e fonte: https://eventibergamo.it/evento/20
@@ -3280,7 +3465,7 @@ BEGIN:VEVENT
 UID:2026-12-19-henry-s-friends-choir@eventibergamo.it
 DTSTAMP:20261207T161500Z
 DTSTART:20261219T194500Z
-DTEND:20261219T214500Z
+DTEND:20261219T220000Z
 SUMMARY:Henry's friends choir
 LOCATION:Sala della Comunità - Oratorio di Bottanuco\, Bottanuco
 DESCRIPTION:Ingresso gratis. Orari e fonte: https://eventibergamo.it/event
@@ -3300,10 +3485,22 @@ URL:https://eventibergamo.it/evento/2026-12-19-concerto-di-natale-caravagg
  io/
 END:VEVENT
 BEGIN:VEVENT
+UID:2026-12-19-concerto-di-natale-endine-gaiano@eventibergamo.it
+DTSTAMP:20261211T121000Z
+DTSTART:20261219T194500Z
+DTEND:20261219T214500Z
+SUMMARY:Concerto di Natale
+LOCATION:Valmaggiore (Endine Gaiano)\, Endine Gaiano
+DESCRIPTION:Prezzo n.d.. Orari e fonte: https://eventibergamo.it/evento/20
+ 26-12-19-concerto-di-natale-endine-gaiano/
+URL:https://eventibergamo.it/evento/2026-12-19-concerto-di-natale-endine-g
+ aiano/
+END:VEVENT
+BEGIN:VEVENT
 UID:2026-12-19-fashion-victims-spettacolo@eventibergamo.it
 DTSTAMP:20261207T161500Z
 DTSTART:20261219T200000Z
-DTEND:20261219T220000Z
+DTEND:20261219T213000Z
 SUMMARY:Fashion Victims Spettacolo
 LOCATION:Teatro di Loreto\, Bergamo
 DESCRIPTION:Prezzo n.d.. Orari e fonte: https://eventibergamo.it/evento/20
@@ -3314,7 +3511,7 @@ BEGIN:VEVENT
 UID:2026-12-19-wind-queentet-quintetto-di-fiati@eventibergamo.it
 DTSTAMP:20261210T121400Z
 DTSTART:20261219T200000Z
-DTEND:20261219T220000Z
+DTEND:20261219T213000Z
 SUMMARY:"Wind Queentet" Quintetto di Fiati
 LOCATION:Chiesa Antica di Scanzo\, Scanzorosciate
 DESCRIPTION:Ingresso gratis. Orari e fonte: https://eventibergamo.it/event
@@ -3358,10 +3555,22 @@ URL:https://eventibergamo.it/evento/2026-12-19-concerto-di-natale-osio-sot
  to/
 END:VEVENT
 BEGIN:VEVENT
+UID:2026-12-19-gospel-coro-santantonio-davids-singers@eventibergamo.it
+DTSTAMP:20261211T121000Z
+DTSTART:20261219T200000Z
+DTEND:20261219T220000Z
+SUMMARY:Gospel Coro Sant’Antonio David’s Singers
+LOCATION:Viale Natale Betelli\, Dalmine
+DESCRIPTION:Prezzo n.d.. Orari e fonte: https://eventibergamo.it/evento/20
+ 26-12-19-gospel-coro-santantonio-davids-singers/
+URL:https://eventibergamo.it/evento/2026-12-19-gospel-coro-santantonio-dav
+ ids-singers/
+END:VEVENT
+BEGIN:VEVENT
 UID:2026-12-19-teo-e-le-veline-grasse-in-concerto@eventibergamo.it
 DTSTAMP:20261207T161500Z
 DTSTART:20261219T203000Z
-DTEND:20261219T223000Z
+DTEND:20261219T225900Z
 SUMMARY:Teo e le Veline Grasse in concerto
 LOCATION:Bar On Off\, Calusco d'Adda
 DESCRIPTION:Prezzo n.d.. Orari e fonte: https://eventibergamo.it/evento/20
@@ -3373,7 +3582,7 @@ BEGIN:VEVENT
 UID:2026-12-19-tributo-ligabue-ligastory@eventibergamo.it
 DTSTAMP:20261207T161500Z
 DTSTART:20261219T203000Z
-DTEND:20261219T223000Z
+DTEND:20261219T225900Z
 SUMMARY:Tributo Ligabue LigaStory
 LOCATION:Torcio’S Pizza DRINK&FOOD\, Villa di Serio
 DESCRIPTION:Prezzo n.d.. Orari e fonte: https://eventibergamo.it/evento/20
@@ -3381,10 +3590,22 @@ DESCRIPTION:Prezzo n.d.. Orari e fonte: https://eventibergamo.it/evento/20
 URL:https://eventibergamo.it/evento/2026-12-19-tributo-ligabue-ligastory/
 END:VEVENT
 BEGIN:VEVENT
+UID:2026-12-19-concerto-daniele-mammarella@eventibergamo.it
+DTSTAMP:20261211T121000Z
+DTSTART:20261219T204500Z
+DTEND:20261219T224500Z
+SUMMARY:CONCERTO DANIELE MAMMARELLA
+LOCATION:Romano di Lombardia
+DESCRIPTION:Prezzo n.d.. Orari e fonte: https://eventibergamo.it/evento/20
+ 26-12-19-concerto-daniele-mammarella/
+URL:https://eventibergamo.it/evento/2026-12-19-concerto-daniele-mammarella
+ /
+END:VEVENT
+BEGIN:VEVENT
 UID:2026-12-19-cuori-infranti-in-concerto@eventibergamo.it
 DTSTAMP:20261207T161500Z
 DTSTART:20261219T210000Z
-DTEND:20261219T230000Z
+DTEND:20261219T223000Z
 SUMMARY:Cuori Infranti in concerto
 LOCATION:Keller Factory\, Curno
 DESCRIPTION:Prezzo n.d.. Orari e fonte: https://eventibergamo.it/evento/20
@@ -3396,7 +3617,7 @@ UID:2026-12-20-concerto-del-corpo-musicale-elia-astori-di-nese@eventiberga
  mo.it
 DTSTAMP:20261207T161500Z
 DTSTART:20261220T093000Z
-DTEND:20261220T113000Z
+DTEND:20261220T140000Z
 SUMMARY:Concerto del Corpo Musicale Elia Astori di Nese
 LOCATION:ChorusLife\, Bergamo
 DESCRIPTION:Prezzo n.d.. Orari e fonte: https://eventibergamo.it/evento/20
@@ -3416,10 +3637,22 @@ DESCRIPTION:Prezzo n.d.. Orari e fonte: https://eventibergamo.it/evento/20
 URL:https://eventibergamo.it/evento/2026-12-20-totem-happy-b-day/
 END:VEVENT
 BEGIN:VEVENT
+UID:2026-12-20-il-villaggio-di-natale-di-cirano@eventibergamo.it
+DTSTAMP:20261211T121000Z
+DTSTART:20261220T130000Z
+DTEND:20261220T170000Z
+SUMMARY:Il Villaggio di Natale di Cirano
+LOCATION:Cirano\, Gandino\, BG\, Italia\, Gandino
+DESCRIPTION:Prezzo n.d.. Orari e fonte: https://eventibergamo.it/evento/20
+ 26-12-20-il-villaggio-di-natale-di-cirano/
+URL:https://eventibergamo.it/evento/2026-12-20-il-villaggio-di-natale-di-c
+ irano/
+END:VEVENT
+BEGIN:VEVENT
 UID:2026-12-20-cornamuse-orobiche-in-concerto@eventibergamo.it
 DTSTAMP:20261207T161500Z
 DTSTART:20261220T133000Z
-DTEND:20261220T153000Z
+DTEND:20261220T143000Z
 SUMMARY:Cornamuse Orobiche in concerto
 LOCATION:Comune Di Peia\, Peia
 DESCRIPTION:Prezzo n.d.. Orari e fonte: https://eventibergamo.it/evento/20
@@ -3443,7 +3676,7 @@ BEGIN:VEVENT
 UID:2026-12-20-concerto-gospel@eventibergamo.it
 DTSTAMP:20261207T161500Z
 DTSTART:20261220T143000Z
-DTEND:20261220T163000Z
+DTEND:20261220T170000Z
 SUMMARY:Concerto Gospel
 LOCATION:Piazza Umberto I\, Sarnico
 DESCRIPTION:Prezzo n.d.. Orari e fonte: https://eventibergamo.it/evento/20
@@ -3475,6 +3708,30 @@ URL:https://eventibergamo.it/evento/2026-12-20-corpo-musicale-san-giorgio-
  in-concerto/
 END:VEVENT
 BEGIN:VEVENT
+UID:2026-12-20-cornamuse-celtiche-in-concerto@eventibergamo.it
+DTSTAMP:20261211T121000Z
+DTSTART:20261220T150000Z
+DTEND:20261220T170000Z
+SUMMARY:Cornamuse Celtiche in concerto
+LOCATION:Sala Comunale Polifunzionale\, Grassobbio
+DESCRIPTION:Prezzo n.d.. Orari e fonte: https://eventibergamo.it/evento/20
+ 26-12-20-cornamuse-celtiche-in-concerto/
+URL:https://eventibergamo.it/evento/2026-12-20-cornamuse-celtiche-in-conce
+ rto/
+END:VEVENT
+BEGIN:VEVENT
+UID:2026-12-20-corpo-musicale-villongo-in-concerto@eventibergamo.it
+DTSTAMP:20261211T121000Z
+DTSTART:20261220T150000Z
+DTEND:20261220T172900Z
+SUMMARY:Corpo Musicale Villongo in concerto
+LOCATION:Palazzetto – Villongo\, Villongo
+DESCRIPTION:Prezzo n.d.. Orari e fonte: https://eventibergamo.it/evento/20
+ 26-12-20-corpo-musicale-villongo-in-concerto/
+URL:https://eventibergamo.it/evento/2026-12-20-corpo-musicale-villongo-in-
+ concerto/
+END:VEVENT
+BEGIN:VEVENT
 UID:2026-12-20-corpo-musicale-sennhauser-in-concerto@eventibergamo.it
 DTSTAMP:20261207T161500Z
 DTSTART:20261220T153000Z
@@ -3490,13 +3747,25 @@ BEGIN:VEVENT
 UID:2026-12-20-i-segreti-di-babbo-natale-spettacolo@eventibergamo.it
 DTSTAMP:20261207T161500Z
 DTSTART:20261220T153000Z
-DTEND:20261220T173000Z
+DTEND:20261220T170000Z
 SUMMARY:I Segreti di Babbo Natale Spettacolo
 LOCATION:Teatro di Loreto\, Bergamo
 DESCRIPTION:7€. Orari e fonte: https://eventibergamo.it/evento/2026-12-2
  0-i-segreti-di-babbo-natale-spettacolo/
 URL:https://eventibergamo.it/evento/2026-12-20-i-segreti-di-babbo-natale-s
  pettacolo/
+END:VEVENT
+BEGIN:VEVENT
+UID:2026-12-20-corale-madonna-derbia-in-concerto@eventibergamo.it
+DTSTAMP:20261211T121000Z
+DTSTART:20261220T160000Z
+DTEND:20261220T173000Z
+SUMMARY:Corale Madonna d’Erbia in concerto
+LOCATION:Piazza S. Giovanni Battista\, Casnigo
+DESCRIPTION:Prezzo n.d.. Orari e fonte: https://eventibergamo.it/evento/20
+ 26-12-20-corale-madonna-derbia-in-concerto/
+URL:https://eventibergamo.it/evento/2026-12-20-corale-madonna-derbia-in-co
+ ncerto/
 END:VEVENT
 BEGIN:VEVENT
 UID:2026-12-20-i-piccoli-musici-in-concerto@eventibergamo.it
@@ -3525,7 +3794,7 @@ BEGIN:VEVENT
 UID:2026-12-20-tributo-abba-abbaclub@eventibergamo.it
 DTSTAMP:20261207T161500Z
 DTSTART:20261220T203000Z
-DTEND:20261220T223000Z
+DTEND:20261220T225900Z
 SUMMARY:Tributo Abba AbbaClub
 LOCATION:Torcio’S Pizza DRINK&FOOD\, Villa di Serio
 DESCRIPTION:Prezzo n.d.. Orari e fonte: https://eventibergamo.it/evento/20
@@ -3547,13 +3816,25 @@ BEGIN:VEVENT
 UID:2026-12-21-elevazione-musicale-natalizia@eventibergamo.it
 DTSTAMP:20261208T120500Z
 DTSTART:20261221T193000Z
-DTEND:20261221T213000Z
+DTEND:20261221T220000Z
 SUMMARY:Elevazione musicale natalizia
 LOCATION:Chiesa parrocchiale di San Nicola e San Lorenzo\, Gandino
 DESCRIPTION:Ingresso gratis. Orari e fonte: https://eventibergamo.it/event
  o/2026-12-21-elevazione-musicale-natalizia/
 URL:https://eventibergamo.it/evento/2026-12-21-elevazione-musicale-nataliz
  ia/
+END:VEVENT
+BEGIN:VEVENT
+UID:2026-12-21-greta-caserta-quintet-brass-mousike@eventibergamo.it
+DTSTAMP:20261211T121000Z
+DTSTART:20261221T193000Z
+DTEND:20261221T213000Z
+SUMMARY:Greta Caserta & Quintet Brass Mousike
+LOCATION:Barzizza\, Gandino
+DESCRIPTION:Prezzo n.d.. Orari e fonte: https://eventibergamo.it/evento/20
+ 26-12-21-greta-caserta-quintet-brass-mousike/
+URL:https://eventibergamo.it/evento/2026-12-21-greta-caserta-quintet-brass
+ -mousike/
 END:VEVENT
 BEGIN:VEVENT
 UID:2026-12-21-charleston-gospel-choir@eventibergamo.it
@@ -3565,6 +3846,17 @@ LOCATION:Teatro Donizetti\, Bergamo
 DESCRIPTION:Prezzo n.d.. Orari e fonte: https://eventibergamo.it/evento/20
  26-12-21-charleston-gospel-choir/
 URL:https://eventibergamo.it/evento/2026-12-21-charleston-gospel-choir/
+END:VEVENT
+BEGIN:VEVENT
+UID:2026-12-22-coro-effata-in-concerto@eventibergamo.it
+DTSTAMP:20261211T121000Z
+DTSTART:20261222T193000Z
+DTEND:20261222T213000Z
+SUMMARY:Coro Effatà in concerto
+LOCATION:Fondazione Angelo Custode Onlus\, Predore
+DESCRIPTION:Prezzo n.d.. Orari e fonte: https://eventibergamo.it/evento/20
+ 26-12-22-coro-effata-in-concerto/
+URL:https://eventibergamo.it/evento/2026-12-22-coro-effata-in-concerto/
 END:VEVENT
 BEGIN:VEVENT
 UID:2026-12-23-american-christmas-rock-party@eventibergamo.it
@@ -3582,11 +3874,59 @@ BEGIN:VEVENT
 UID:2026-12-23-concerto-banda-di-ardesio@eventibergamo.it
 DTSTAMP:20261210T121400Z
 DTSTART:20261223T193000Z
-DTEND:20261223T213000Z
+DTEND:20261223T220000Z
 SUMMARY:Concerto Banda di Ardesio
 LOCATION:Chiesa di San Giorgio\, Ardesio\, Ardesio
 DESCRIPTION:Prezzo n.d.. Orari e fonte: https://eventibergamo.it/evento/20
  26-12-23-concerto-banda-di-ardesio/
 URL:https://eventibergamo.it/evento/2026-12-23-concerto-banda-di-ardesio/
+END:VEVENT
+BEGIN:VEVENT
+UID:2026-12-23-corpo-musicale-castelfranco-in-concerto@eventibergamo.it
+DTSTAMP:20261211T121000Z
+DTSTART:20261223T194500Z
+DTEND:20261223T221500Z
+SUMMARY:Corpo Musicale Castelfranco in concerto
+LOCATION:Teatro Crystal\, Lovere
+DESCRIPTION:Prezzo n.d.. Orari e fonte: https://eventibergamo.it/evento/20
+ 26-12-23-corpo-musicale-castelfranco-in-concerto/
+URL:https://eventibergamo.it/evento/2026-12-23-corpo-musicale-castelfranco
+ -in-concerto/
+END:VEVENT
+BEGIN:VEVENT
+UID:2026-12-23-corpo-musicale-castelfranco-in-concerto-rogno@eventibergamo
+ .it
+DTSTAMP:20261211T121000Z
+DTSTART:20261223T194500Z
+DTEND:20261223T214500Z
+SUMMARY:Corpo Musicale Castelfranco in concerto
+LOCATION:Palazzetto dello Sport\, Rogno
+DESCRIPTION:Prezzo n.d.. Orari e fonte: https://eventibergamo.it/evento/20
+ 26-12-23-corpo-musicale-castelfranco-in-concerto-rogno/
+URL:https://eventibergamo.it/evento/2026-12-23-corpo-musicale-castelfranco
+ -in-concerto-rogno/
+END:VEVENT
+BEGIN:VEVENT
+UID:2026-12-24-la-pastorela-in-concerto@eventibergamo.it
+DTSTAMP:20261211T121000Z
+DTSTART:20261224T201500Z
+DTEND:20261224T214500Z
+SUMMARY:La Pastorela in concerto
+LOCATION:Via Dante\, Gandino
+DESCRIPTION:Prezzo n.d.. Orari e fonte: https://eventibergamo.it/evento/20
+ 26-12-24-la-pastorela-in-concerto/
+URL:https://eventibergamo.it/evento/2026-12-24-la-pastorela-in-concerto/
+END:VEVENT
+BEGIN:VEVENT
+UID:2026-12-24-tributo-mina-michela-borgia@eventibergamo.it
+DTSTAMP:20261211T121000Z
+DTSTART:20261224T203000Z
+DTEND:20261224T222900Z
+SUMMARY:Tributo Mina Michela Borgia
+LOCATION:Keller Factory\, Curno
+DESCRIPTION:Prezzo n.d.. Orari e fonte: https://eventibergamo.it/evento/20
+ 26-12-24-tributo-mina-michela-borgia/
+URL:https://eventibergamo.it/evento/2026-12-24-tributo-mina-michela-borgia
+ /
 END:VEVENT
 END:VCALENDAR

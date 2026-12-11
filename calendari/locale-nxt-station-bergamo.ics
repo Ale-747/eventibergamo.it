@@ -288,7 +288,7 @@ BEGIN:VEVENT
 UID:2026-12-11-country-dance@eventibergamo.it
 DTSTAMP:20261207T161500Z
 DTSTART:20261211T190000Z
-DTEND:20261211T210000Z
+DTEND:20261211T220000Z
 SUMMARY:The Hazzard Country Dance
 LOCATION:NXT Station\, Bergamo
 DESCRIPTION:Ingresso gratis. Orari e fonte: https://eventibergamo.it/event
@@ -311,7 +311,7 @@ BEGIN:VEVENT
 UID:2026-12-12-mai-dire-90@eventibergamo.it
 DTSTAMP:20261207T161500Z
 DTSTART:20261212T200000Z
-DTEND:20261212T220000Z
+DTEND:20261212T223000Z
 SUMMARY:Mai dire 90
 LOCATION:NXT Station\, Bergamo
 DESCRIPTION:Ingresso gratis. Orari e fonte: https://eventibergamo.it/event
@@ -329,6 +329,17 @@ DESCRIPTION:Ingresso gratis. Orari e fonte: https://eventibergamo.it/event
  o/2026-12-13-sagra-polenta-brasato-e-stracotto/
 URL:https://eventibergamo.it/evento/2026-12-13-sagra-polenta-brasato-e-str
  acotto/
+END:VEVENT
+BEGIN:VEVENT
+UID:2026-12-13-apres-ski-rooftop-party@eventibergamo.it
+DTSTAMP:20261211T121000Z
+DTSTART:20261213T153000Z
+DTEND:20261213T183000Z
+SUMMARY:Après-Ski Rooftop Party
+LOCATION:NXT Bergamo\, Bergamo
+DESCRIPTION:Prezzo n.d.. Orari e fonte: https://eventibergamo.it/evento/20
+ 26-12-13-apres-ski-rooftop-party/
+URL:https://eventibergamo.it/evento/2026-12-13-apres-ski-rooftop-party/
 END:VEVENT
 BEGIN:VEVENT
 UID:2026-12-16-serata-tango@eventibergamo.it
@@ -410,5 +421,17 @@ DESCRIPTION:Ingresso gratis. Orari e fonte: https://eventibergamo.it/event
  o/2026-12-20-sagra-polenta-brasato-e-stracotto/
 URL:https://eventibergamo.it/evento/2026-12-20-sagra-polenta-brasato-e-str
  acotto/
+END:VEVENT
+BEGIN:VEVENT
+UID:2026-12-24-la-stupidera-maglioni-brutti-edition@eventibergamo.it
+DTSTAMP:20261211T121000Z
+DTSTART:20261224T200000Z
+DTEND:20261225T000000Z
+SUMMARY:La Stupidera: Maglioni Brutti Edition
+LOCATION:NXT Bergamo\, Bergamo
+DESCRIPTION:Ingresso gratis. Orari e fonte: https://eventibergamo.it/event
+ o/2026-12-24-la-stupidera-maglioni-brutti-edition/
+URL:https://eventibergamo.it/evento/2026-12-24-la-stupidera-maglioni-brutt
+ i-edition/
 END:VEVENT
 END:VCALENDAR

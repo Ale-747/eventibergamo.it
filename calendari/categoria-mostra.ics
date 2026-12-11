@@ -220,7 +220,7 @@ BEGIN:VEVENT
 UID:2026-12-11-l-altro-leonardo@eventibergamo.it
 DTSTAMP:20261207T161500Z
 DTSTART:20261211T153000Z
-DTEND:20261211T173000Z
+DTEND:20261211T164500Z
 SUMMARY:L'altro Leonardo
 LOCATION:Sala Convegni Auser\, Treviglio
 DESCRIPTION:Ingresso gratis. Orari e fonte: https://eventibergamo.it/event
@@ -231,7 +231,7 @@ BEGIN:VEVENT
 UID:2026-12-12-natale-a-palazzo-moroni@eventibergamo.it
 DTSTAMP:20261207T161500Z
 DTSTART:20261212T090000Z
-DTEND:20261212T110000Z
+DTEND:20261212T170000Z
 SUMMARY:Natale a Palazzo Moroni
 LOCATION:Palazzo Moroni\, Bergamo
 DESCRIPTION:Prezzo n.d.. Orari e fonte: https://eventibergamo.it/evento/20
@@ -248,6 +248,18 @@ LOCATION:Sala Fallaci\, Ponte San Pietro
 DESCRIPTION:Prezzo n.d.. Orari e fonte: https://eventibergamo.it/evento/20
  26-12-12-segno-e-colore/
 URL:https://eventibergamo.it/evento/2026-12-12-segno-e-colore/
+END:VEVENT
+BEGIN:VEVENT
+UID:2026-12-12-simeone-tra-la-culla-e-la-croce@eventibergamo.it
+DTSTAMP:20261211T121000Z
+DTSTART:20261212T130000Z
+DTEND:20261212T150000Z
+SUMMARY:Simeone tra la culla e la croce
+LOCATION:Museo dei Presepi\, Gandino
+DESCRIPTION:Prezzo n.d.. Orari e fonte: https://eventibergamo.it/evento/20
+ 26-12-12-simeone-tra-la-culla-e-la-croce/
+URL:https://eventibergamo.it/evento/2026-12-12-simeone-tra-la-culla-e-la-c
+ roce/
 END:VEVENT
 BEGIN:VEVENT
 UID:2026-12-12-abitare-linverno@eventibergamo.it
@@ -297,10 +309,43 @@ URL:https://eventibergamo.it/evento/2026-12-13-enea-salmeggia-la-naturalez
  za-dei-miracoli/
 END:VEVENT
 BEGIN:VEVENT
+UID:2026-12-18-mostra-calendario-d-arte@eventibergamo.it
+DTSTAMP:20261211T121000Z
+DTSTART:20261218T080000Z
+DTEND:20261218T100000Z
+SUMMARY:Mostra Calendario d' Arte
+LOCATION:Palazzo Gallavresi\, Caravaggio
+DESCRIPTION:Ingresso gratis. Orari e fonte: https://eventibergamo.it/event
+ o/2026-12-18-mostra-calendario-d-arte/
+URL:https://eventibergamo.it/evento/2026-12-18-mostra-calendario-d-arte/
+END:VEVENT
+BEGIN:VEVENT
+UID:2026-12-18-tarocchi-days@eventibergamo.it
+DTSTAMP:20261211T121000Z
+DTSTART:20261218T163000Z
+DTEND:20261218T183000Z
+SUMMARY:Tarocchi Days
+LOCATION:Accademia Carrara\, Bergamo
+DESCRIPTION:5€. Orari e fonte: https://eventibergamo.it/evento/2026-12-1
+ 8-tarocchi-days/
+URL:https://eventibergamo.it/evento/2026-12-18-tarocchi-days/
+END:VEVENT
+BEGIN:VEVENT
+UID:2026-12-18-tarot-speed-date@eventibergamo.it
+DTSTAMP:20261211T121000Z
+DTSTART:20261218T190000Z
+DTEND:20261218T220000Z
+SUMMARY:Tarot Speed Date
+LOCATION:Accademia Carrara\, Bergamo
+DESCRIPTION:12€. Orari e fonte: https://eventibergamo.it/evento/2026-12-
+ 18-tarot-speed-date/
+URL:https://eventibergamo.it/evento/2026-12-18-tarot-speed-date/
+END:VEVENT
+BEGIN:VEVENT
 UID:2026-12-19-natale-a-palazzo-moroni@eventibergamo.it
 DTSTAMP:20261207T161500Z
 DTSTART:20261219T090000Z
-DTEND:20261219T110000Z
+DTEND:20261219T170000Z
 SUMMARY:Natale a Palazzo Moroni
 LOCATION:Palazzo Moroni\, Bergamo
 DESCRIPTION:Prezzo n.d.. Orari e fonte: https://eventibergamo.it/evento/20
