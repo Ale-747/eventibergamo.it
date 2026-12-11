@@ -41,6 +41,12 @@ function norm(s) {
    zona), mai quello che scrivi nella ricerca né dove sei. Vedi /privacy/. */
 function conta(p, t) { try { window.conta?.(p, t); } catch { /* il contatore non deve rompere niente */ } }
 const sigla = (s) => norm(s).replace(/ /g, "-").slice(0, 40) || "senza-luogo";
+// Un'azione su un evento: nel percorso l'indirizzo fisso della sua pagina (/evento/<chiave>/, mai
+// cancellato: il cruscotto lo ricollega a nome, data e locale con dati/eventi.json); senza pagina, il locale.
+function contaEvento(azione, e, da) {
+  const k = e.pagina?.match(/\/evento\/([^/]+)/)?.[1];
+  conta(k ? `${azione}/${k}` : `${azione}/locale/${sigla(e.luogo)}`, `${e.nome} · ${e.luogo ?? ""} · da ${da}`);
+}
 
 function badgePrezzo(p) {
   const tipo = p?.tipo ?? "nd";
@@ -847,17 +853,17 @@ document.addEventListener("click", (ev) => {
   if (!r) return;
   const k = li.dataset.k;
   if (b.dataset.gesto === "salva") {
-    if (SALVATI.has(k)) SALVATI.delete(k); else { SALVATI.add(k); conta("salva/lista", r.e.nome); }
+    if (SALVATI.has(k)) SALVATI.delete(k); else { SALVATI.add(k); contaEvento("salva", r.e, "lista"); }
     scriviSalvati();
     const on = SALVATI.has(k);
     b.setAttribute("aria-pressed", on);
     b.textContent = on ? "★ Salvato" : "☆ Salva";
     if (STATO.f.salvati) applicaFiltri(); else aggiornaSalvati();
   } else if (b.dataset.gesto === "calendario") {
-    conta("calendario/lista", r.e.nome);
+    contaEvento("calendario", r.e, "lista");
     fileCalendario(r.e, r.data);
   } else if (b.dataset.gesto === "condividi") {
-    conta("condividi/lista", r.e.nome);
+    contaEvento("condividi", r.e, "lista");
     condividi(r.e, r.data, b);
   }
 });
@@ -866,7 +872,7 @@ document.addEventListener("click", (ev) => {
 document.addEventListener("click", (ev) => {
   const a = ev.target.closest?.('li[data-i] a[target="_blank"].vai');
   const r = a && STATO?.righe[+a.closest("li[data-i]").dataset.i];
-  if (r) conta(`fonte/${sigla(r.e.luogo)}`, `${r.e.nome} · ${r.e.luogo ?? ""}`);
+  if (r) contaEvento("fonte", r.e, "lista");
 });
 
 /* I filtri scelti, una volta per filtro per pagina vista: quanti scelgono «Valli», «dj», «Gratis».

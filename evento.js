@@ -7,12 +7,15 @@
   const url = location.origin + e.pagina;
 
   // Il contatore delle azioni (window.conta, da statico.py): eventi GoatCounter senza cookie, col
-  // nome del luogo dai dati della pagina. Mai la posizione di chi visita. Vedi /privacy/.
-  const conta = (p) => { try { window.conta?.(p, `${e.nome} · ${e.luogo ?? ""}`); } catch { /* niente */ } };
-  const sigla = String(e.luogo ?? "").normalize("NFD").replace(/[\u0300-\u036f]/g, "").toLowerCase()
-    .replace(/[^a-z0-9]+/g, "-").replace(/^-+|-+$/g, "").slice(0, 40) || "senza-luogo";
-  document.querySelector("a.fonte")?.addEventListener("click", () => conta(`fonte/${sigla}`));
-  document.querySelector(".portami")?.addEventListener("click", () => conta(`portami/${sigla}`));
+  // nome dell'evento e del luogo dai dati della pagina. Mai la posizione di chi visita. Vedi /privacy/.
+  // Nel percorso l'indirizzo fisso della pagina (/evento/<chiave>/), che il cruscotto ricollega a
+  // nome, data e locale con dati/eventi.json.
+  const chiave = (e.pagina.match(/\/evento\/([^/]+)/) || [])[1] || "senza-pagina";
+  const conta = (azione) => {
+    try { window.conta?.(`${azione}/${chiave}`, `${e.nome} · ${e.luogo ?? ""} · da pagina evento`); } catch { /* niente */ }
+  };
+  document.querySelector("a.fonte")?.addEventListener("click", () => conta("fonte"));
+  document.querySelector(".portami")?.addEventListener("click", () => conta("portami"));
 
   // L'ora di Bergamo in UTC, qualunque sia il fuso del telefono (stesso conto di app.js).
   function romaUTC(data, ora) {
@@ -88,7 +91,7 @@
   for (const b of document.querySelectorAll("[data-azione]")) {
     b.hidden = false;
     b.addEventListener("click", () => {
-      conta(`${b.dataset.azione}/evento`);
+      conta(b.dataset.azione);
       return b.dataset.azione === "condividi" ? condividi(b) : calendario();
     });
   }
