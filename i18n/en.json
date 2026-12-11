@@ -680,9 +680,13 @@
   "Carico gli eventi…": "Loading events…",
   "Aggiornato a ogni giro del sito.": "Updated every time the site is refreshed.",
   "Carico lo sfondo della mappa…": "Loading the map background…",
+  "Questa settimana non abbiamo trovato spettacoli per questa sala. Per gli orari conviene sentire la sala.": "This week we found no screenings for this venue. For times, best ask the venue.",
+  "Questa settimana non abbiamo trovato spettacoli per questa sala. Gli orari aggiornati sono sul": "This week we found no screenings for this venue. Up-to-date times are on the",
+  "sito della sala": "cinema website",
   "Con lo stesso contatore e le stesse regole contiamo anche alcune azioni: quando tocchi «Vai alla fonte», «Portami lì», «Salva», «Calendario» o «Condividi» (insieme all'indirizzo della pagina dell'evento, al suo nome e al locale), quando apri «Mappa» o «Orari» e quando scegli un filtro, per esempio una categoria, una zona o «Gratis». Della ricerca contiamo solo che l'hai usata, mai cosa hai scritto; di «Vicino a me» solo che l'hai acceso, mai dove sei. Non c'è niente che leghi un'azione a un'altra o a te: anche queste le vediamo solo come totali.": "With the same counter and the same rules we also count a few actions: when you tap «Go to the source», «Take me there», «Save», «Calendar» or «Share» (together with the address of the event's page, its name and its venue), when you open «Map» or «Times» and when you pick a filter, for example a category, an area or «Free». Of the search we only count that you used it, never what you typed; of «Near me» only that you turned it on, never where you are. Nothing links one action to another or to you: we only see these as totals too."
  },
  "schemi": [
+  ["(.*)Programmazione controllata (\\S+ \\d+ \\S+); la ricontrolliamo ogni mercoledì\\.", "$1Schedule checked on $2; we check it again every Wednesday."],
   ["Dall'(\\d+) (\\S+) al (\\d+ \\S+)", "From $1 $2 to $3"],
   ["Dal (\\d+ \\S+) all'(\\d+ \\S+)", "From $1 to $2"],
   ["Anche: (.+)", "Also: $1"],
