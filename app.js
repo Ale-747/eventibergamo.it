@@ -36,6 +36,12 @@ function norm(s) {
     .toLowerCase().replace(/[^a-z0-9]+/g, " ").trim();
 }
 
+/* Il contatore delle azioni (11/12/2026): window.conta la mette statico.py (CONTATORE), manda a
+   GoatCounter un evento senza cookie. Si contano solo nomi fissi o presi dai dati (luogo, categoria,
+   zona), mai quello che scrivi nella ricerca né dove sei. Vedi /privacy/. */
+function conta(p, t) { try { window.conta?.(p, t); } catch { /* il contatore non deve rompere niente */ } }
+const sigla = (s) => norm(s).replace(/ /g, "-").slice(0, 40) || "senza-luogo";
+
 function badgePrezzo(p) {
   const tipo = p?.tipo ?? "nd";
   if (tipo === "nd") return { testo: "n.d.", cls: "prezzo nd" };
@@ -837,18 +843,48 @@ document.addEventListener("click", (ev) => {
   if (!r) return;
   const k = li.dataset.k;
   if (b.dataset.gesto === "salva") {
-    if (SALVATI.has(k)) SALVATI.delete(k); else SALVATI.add(k);
+    if (SALVATI.has(k)) SALVATI.delete(k); else { SALVATI.add(k); conta("salva/lista", r.e.nome); }
     scriviSalvati();
     const on = SALVATI.has(k);
     b.setAttribute("aria-pressed", on);
     b.textContent = on ? "★ Salvato" : "☆ Salva";
     if (STATO.f.salvati) applicaFiltri(); else aggiornaSalvati();
   } else if (b.dataset.gesto === "calendario") {
+    conta("calendario/lista", r.e.nome);
     fileCalendario(r.e, r.data);
   } else if (b.dataset.gesto === "condividi") {
+    conta("condividi/lista", r.e.nome);
     condividi(r.e, r.data, b);
   }
 });
+
+// Un evento senza pagina porta dritto alla fonte (versoEvento): anche quello è un «Vai alla fonte».
+document.addEventListener("click", (ev) => {
+  const a = ev.target.closest?.('li[data-i] a[target="_blank"].vai');
+  const r = a && STATO?.righe[+a.closest("li[data-i]").dataset.i];
+  if (r) conta(`fonte/${sigla(r.e.luogo)}`, `${r.e.nome} · ${r.e.luogo ?? ""}`);
+});
+
+/* I filtri scelti, una volta per filtro per pagina vista: quanti scelgono «Valli», «dj», «Gratis».
+   Quelli già accesi all'arrivo (dall'indirizzo, dal profilo, tornando indietro) non contano. Della
+   ricerca si conta solo che è stata usata, non cosa hai scritto. */
+const FILTRI_CONTATI = new Set();
+let filtriPrimaVolta = true;
+function contaFiltri(f) {
+  const quando = /^\d{4}-/.test(f.quando ?? "") ? "giorno" : f.quando;
+  const accesi = [
+    ...[...f.cat].map((x) => `cat/${sigla(x)}`), ...[...f.zona].map((x) => `zona/${sigla(x)}`),
+    ...[...f.fascia].map((x) => `fascia/${sigla(x)}`), ...[...f.kw].map((x) => `kw/${sigla(x)}`),
+    f.gratis && "gratis", f.salvati && "salvati", f.vicino && "vicino", f.nuovi && "nuovi",
+    f.q?.trim() && "cerca", quando && quando !== STATO.quandoPagina && `quando/${sigla(quando)}`,
+  ].filter(Boolean);
+  for (const x of accesi) {
+    if (FILTRI_CONTATI.has(x)) continue;
+    FILTRI_CONTATI.add(x);
+    if (!filtriPrimaVolta) conta(`filtro/${x}`);
+  }
+  filtriPrimaVolta = false;
+}
 
 /* ------------------------------------------------------------------ vicino a me
 
@@ -927,6 +963,7 @@ function applicaFiltri() {
 }
 function applicaFiltriDentro() {
   const { f, oggi } = STATO;
+  contaFiltri(f);
   if (f.vicino && STATO.posizione) ordinaVicino();
   $("#vicino")?.classList.toggle("acceso", !!f.vicino);
   $("#vicino")?.setAttribute("aria-pressed", !!f.vicino);
