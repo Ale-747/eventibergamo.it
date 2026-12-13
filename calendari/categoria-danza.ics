@@ -641,17 +641,6 @@ DESCRIPTION:Prezzo n.d.. Orari e fonte: https://eventibergamo.it/evento/20
 URL:https://eventibergamo.it/evento/2026-12-13-serata-latina/
 END:VEVENT
 BEGIN:VEVENT
-UID:2026-12-13-latino-360-sala-2@eventibergamo.it
-DTSTAMP:20261209T120700Z
-DTSTART:20261213T203000Z
-DTEND:20261213T223000Z
-SUMMARY:Latino 360 - sala 2
-LOCATION:Decibel Club\, Chignolo d'Isola
-DESCRIPTION:10€. Orari e fonte: https://eventibergamo.it/evento/2026-12-
- 13-latino-360-sala-2/
-URL:https://eventibergamo.it/evento/2026-12-13-latino-360-sala-2/
-END:VEVENT
-BEGIN:VEVENT
 UID:2026-12-16-queen-latin-night@eventibergamo.it
 DTSTAMP:20261211T121000Z
 DTSTART;VALUE=DATE:20261216
@@ -707,5 +696,17 @@ DESCRIPTION:Prezzo n.d.. Orari e fonte: https://eventibergamo.it/evento/20
  26-12-19-orchestra-darchi-dalmine-in-concerto/
 URL:https://eventibergamo.it/evento/2026-12-19-orchestra-darchi-dalmine-in
  -concerto/
+END:VEVENT
+BEGIN:VEVENT
+UID:2026-12-26-orchestra-musicalmenno-in-concerto@eventibergamo.it
+DTSTAMP:20261213T120700Z
+DTSTART:20261226T193000Z
+DTEND:20261226T225900Z
+SUMMARY:Orchestra MusicAlmenno in concerto
+LOCATION:Chiesa Parrocchiale di San Bartolomeo\, Almenno San Bartolomeo
+DESCRIPTION:Prezzo n.d.. Orari e fonte: https://eventibergamo.it/evento/20
+ 26-12-26-orchestra-musicalmenno-in-concerto/
+URL:https://eventibergamo.it/evento/2026-12-26-orchestra-musicalmenno-in-c
+ oncerto/
 END:VEVENT
 END:VCALENDAR

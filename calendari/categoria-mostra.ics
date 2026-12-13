@@ -8,39 +8,6 @@ X-WR-TIMEZONE:Europe/Rome
 REFRESH-INTERVAL;VALUE=DURATION:PT12H
 X-PUBLISHED-TTL:PT12H
 BEGIN:VEVENT
-UID:2026-11-12-artdate-inaugurazione-sun-and-shadow@eventibergamo.it
-DTSTAMP:20261112T000000Z
-DTSTART;VALUE=DATE:20261112
-DTEND;VALUE=DATE:20261113
-SUMMARY:ArtDate\, inaugurazione Sun and Shadow
-LOCATION:Palazzo della Ragione\, Bergamo
-DESCRIPTION:Prezzo n.d.. Orari e fonte: https://eventibergamo.it/2026/11/1
- 2-giovedi/
-URL:https://eventibergamo.it/2026/11/12-giovedi/
-END:VEVENT
-BEGIN:VEVENT
-UID:2026-11-12-studio-visit-yuliya-vladkovska@eventibergamo.it
-DTSTAMP:20261112T000000Z
-DTSTART:20261112T090000Z
-DTEND:20261112T110000Z
-SUMMARY:Studio visit\, Yuliya Vladkovska
-LOCATION:VYNST Institute\, Bergamo
-DESCRIPTION:Ingresso gratis. Orari e fonte: https://eventibergamo.it/2026/
- 11/12-giovedi/
-URL:https://eventibergamo.it/2026/11/12-giovedi/
-END:VEVENT
-BEGIN:VEVENT
-UID:2026-11-12-zeri-day@eventibergamo.it
-DTSTAMP:20261112T000000Z
-DTSTART:20261112T133000Z
-DTEND:20261112T153000Z
-SUMMARY:Zeri Day
-LOCATION:Accademia Carrara\, Bergamo
-DESCRIPTION:Ingresso gratis. Orari e fonte: https://eventibergamo.it/2026/
- 11/12-giovedi/
-URL:https://eventibergamo.it/2026/11/12-giovedi/
-END:VEVENT
-BEGIN:VEVENT
 UID:2026-11-16-1945-1948-bergamo-nella-ricostruzione@eventibergamo.it
 DTSTAMP:20261116T000000Z
 DTSTART;VALUE=DATE:20261116
@@ -396,5 +363,18 @@ DESCRIPTION:Prezzo n.d.. Orari e fonte: https://eventibergamo.it/evento/20
  26-12-20-mostra-i-baschenis-de-averaria/
 URL:https://eventibergamo.it/evento/2026-12-20-mostra-i-baschenis-de-avera
  ria/
+END:VEVENT
+BEGIN:VEVENT
+UID:2026-12-26-tour-dei-presepi-in-valseriana@eventibergamo.it
+DTSTAMP:20261211T160700Z
+DTSTART:20261226T140000Z
+DTEND:20261226T180000Z
+SUMMARY:Tour dei Presepi in ValSeriana
+LOCATION:Comune di Villa Di Serio\, Via Papa Giovanni XXIII\, Villa di Ser
+ io\, BG\, Italia\, Villa di Serio
+DESCRIPTION:Prezzo n.d.. Orari e fonte: https://eventibergamo.it/evento/20
+ 26-12-26-tour-dei-presepi-in-valseriana/
+URL:https://eventibergamo.it/evento/2026-12-26-tour-dei-presepi-in-valseri
+ ana/
 END:VEVENT
 END:VCALENDAR

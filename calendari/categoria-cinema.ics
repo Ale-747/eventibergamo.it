@@ -8,28 +8,6 @@ X-WR-TIMEZONE:Europe/Rome
 REFRESH-INTERVAL;VALUE=DURATION:PT12H
 X-PUBLISHED-TTL:PT12H
 BEGIN:VEVENT
-UID:2026-11-12-il-canto-della-foresta@eventibergamo.it
-DTSTAMP:20261112T000000Z
-DTSTART:20261112T200000Z
-DTEND:20261112T220000Z
-SUMMARY:Il canto della foresta
-LOCATION:CULT! Auditorium\, Bergamo
-DESCRIPTION:Prezzo n.d.. Orari e fonte: https://eventibergamo.it/2026/11/1
- 2-giovedi/
-URL:https://eventibergamo.it/2026/11/12-giovedi/
-END:VEVENT
-BEGIN:VEVENT
-UID:2026-11-12-santiago-un-cammino-per-ricominciare@eventibergamo.it
-DTSTAMP:20261112T000000Z
-DTSTART:20261112T200000Z
-DTEND:20261112T220000Z
-SUMMARY:Santiago\, un cammino per ricominciare
-LOCATION:Cinema Garden\, Clusone
-DESCRIPTION:6€. Orari e fonte: https://eventibergamo.it/2026/11/12-giove
- di/
-URL:https://eventibergamo.it/2026/11/12-giovedi/
-END:VEVENT
-BEGIN:VEVENT
 UID:2026-11-16-digger@eventibergamo.it
 DTSTAMP:20261116T000000Z
 DTSTART:20261116T190000Z
@@ -670,5 +648,17 @@ LOCATION:Treviglio Anteo spazioCinema\, Treviglio
 DESCRIPTION:3€. Orari e fonte: https://eventibergamo.it/evento/2026-12-2
  1-storie-parallele/
 URL:https://eventibergamo.it/evento/2026-12-21-storie-parallele/
+END:VEVENT
+BEGIN:VEVENT
+UID:2026-12-26-hexe-il-regno-delle-streghe@eventibergamo.it
+DTSTAMP:20261211T160700Z
+DTSTART:20261226T194500Z
+DTEND:20261226T220000Z
+SUMMARY:Hexe: il regno delle streghe
+LOCATION:Auditorium San Zeno\, Osio Sopra
+DESCRIPTION:Prezzo n.d.. Orari e fonte: https://eventibergamo.it/evento/20
+ 26-12-26-hexe-il-regno-delle-streghe/
+URL:https://eventibergamo.it/evento/2026-12-26-hexe-il-regno-delle-streghe
+ /
 END:VEVENT
 END:VCALENDAR

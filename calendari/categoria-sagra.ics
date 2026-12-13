@@ -8,17 +8,6 @@ X-WR-TIMEZONE:Europe/Rome
 REFRESH-INTERVAL;VALUE=DURATION:PT12H
 X-PUBLISHED-TTL:PT12H
 BEGIN:VEVENT
-UID:2026-11-12-sagra-alpina-novembrina@eventibergamo.it
-DTSTAMP:20261112T000000Z
-DTSTART:20261112T183000Z
-DTEND:20261112T203000Z
-SUMMARY:Sagra Alpina Novembrina
-LOCATION:Ex Bocciofila\, Lallio
-DESCRIPTION:Prezzo n.d.. Orari e fonte: https://eventibergamo.it/2026/11/1
- 2-giovedi/
-URL:https://eventibergamo.it/2026/11/12-giovedi/
-END:VEVENT
-BEGIN:VEVENT
 UID:2026-11-15-castagnata-in-piazzale-dei-caduti@eventibergamo.it
 DTSTAMP:20261115T000000Z
 DTSTART:20261115T133000Z
@@ -1652,17 +1641,6 @@ DESCRIPTION:Prezzo n.d.. Orari e fonte: https://eventibergamo.it/evento/20
 URL:https://eventibergamo.it/evento/2026-12-20-atelier-di-pizzica-a-gorle/
 END:VEVENT
 BEGIN:VEVENT
-UID:2026-12-20-villaggio-di-natale@eventibergamo.it
-DTSTAMP:20261207T161500Z
-DTSTART:20261220T083000Z
-DTEND:20261220T170000Z
-SUMMARY:Il villaggio di Natale di Peia
-LOCATION:Centro paese\, Peia
-DESCRIPTION:Prezzo n.d.. Orari e fonte: https://eventibergamo.it/evento/20
- 26-12-20-villaggio-di-natale/
-URL:https://eventibergamo.it/evento/2026-12-20-villaggio-di-natale/
-END:VEVENT
-BEGIN:VEVENT
 UID:2026-12-20-busker-artisti-di-strada@eventibergamo.it
 DTSTAMP:20261210T121400Z
 DTSTART:20261220T090000Z
@@ -1751,5 +1729,16 @@ DESCRIPTION:Prezzo n.d.. Orari e fonte: https://eventibergamo.it/evento/20
  26-12-24-presepe-a-comenduno-di-albino/
 URL:https://eventibergamo.it/evento/2026-12-24-presepe-a-comenduno-di-albi
  no/
+END:VEVENT
+BEGIN:VEVENT
+UID:2026-12-26-il-bello-il-buono-e-il-bio@eventibergamo.it
+DTSTAMP:20261211T160700Z
+DTSTART:20261226T080000Z
+DTEND:20261226T160000Z
+SUMMARY:Il Bello\, Il Buono\, Il Bio
+LOCATION:Viale Papa Giovanni XXIII\, San Pellegrino Terme
+DESCRIPTION:Ingresso gratis. Orari e fonte: https://eventibergamo.it/event
+ o/2026-12-26-il-bello-il-buono-e-il-bio/
+URL:https://eventibergamo.it/evento/2026-12-26-il-bello-il-buono-e-il-bio/
 END:VEVENT
 END:VCALENDAR

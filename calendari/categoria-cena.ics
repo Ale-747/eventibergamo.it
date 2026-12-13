@@ -8,17 +8,6 @@ X-WR-TIMEZONE:Europe/Rome
 REFRESH-INTERVAL;VALUE=DURATION:PT12H
 X-PUBLISHED-TTL:PT12H
 BEGIN:VEVENT
-UID:2026-11-12-cena-degustazione-piemontese@eventibergamo.it
-DTSTAMP:20261112T000000Z
-DTSTART;VALUE=DATE:20261112
-DTEND;VALUE=DATE:20261113
-SUMMARY:Cena degustazione piemontese
-LOCATION:Retrobottega\, Curno
-DESCRIPTION:60€. Orari e fonte: https://eventibergamo.it/2026/11/12-giov
- edi/
-URL:https://eventibergamo.it/2026/11/12-giovedi/
-END:VEVENT
-BEGIN:VEVENT
 UID:2026-11-13-pizzoccherata-e-karaoke-con-kararoby@eventibergamo.it
 DTSTAMP:20261113T000000Z
 DTSTART;VALUE=DATE:20261113
@@ -1058,5 +1047,51 @@ LOCATION:CSA Pacì Paciana\, Bergamo
 DESCRIPTION:Prezzo n.d.. Orari e fonte: https://eventibergamo.it/evento/20
  26-12-25-la-cena-degli-avanzi/
 URL:https://eventibergamo.it/evento/2026-12-25-la-cena-degli-avanzi/
+END:VEVENT
+BEGIN:VEVENT
+UID:2026-12-26-pranzo-di-santo-stefano@eventibergamo.it
+DTSTAMP:20261211T160700Z
+DTSTART;VALUE=DATE:20261226
+DTEND;VALUE=DATE:20261227
+SUMMARY:Pranzo di Santo Stefano
+LOCATION:Bar Evergreen\, Zandobbio
+DESCRIPTION:Prezzo n.d.. Orari e fonte: https://eventibergamo.it/evento/20
+ 26-12-26-pranzo-di-santo-stefano/
+URL:https://eventibergamo.it/evento/2026-12-26-pranzo-di-santo-stefano/
+END:VEVENT
+BEGIN:VEVENT
+UID:2026-12-26-pranzo-di-santo-stefano-treviglio@eventibergamo.it
+DTSTAMP:20261211T160700Z
+DTSTART;VALUE=DATE:20261226
+DTEND;VALUE=DATE:20261227
+SUMMARY:Pranzo di Santo Stefano
+LOCATION:Officina Panarari\, Treviglio
+DESCRIPTION:Prezzo n.d.. Orari e fonte: https://eventibergamo.it/evento/20
+ 26-12-26-pranzo-di-santo-stefano-treviglio/
+URL:https://eventibergamo.it/evento/2026-12-26-pranzo-di-santo-stefano-tre
+ viglio/
+END:VEVENT
+BEGIN:VEVENT
+UID:2026-12-26-serata-con-carne-alla-brace@eventibergamo.it
+DTSTAMP:20261211T160700Z
+DTSTART;VALUE=DATE:20261226
+DTEND;VALUE=DATE:20261227
+SUMMARY:Serata con carne alla brace
+LOCATION:Bar Evergreen\, Zandobbio
+DESCRIPTION:Prezzo n.d.. Orari e fonte: https://eventibergamo.it/evento/20
+ 26-12-26-serata-con-carne-alla-brace/
+URL:https://eventibergamo.it/evento/2026-12-26-serata-con-carne-alla-brace
+ /
+END:VEVENT
+BEGIN:VEVENT
+UID:2026-12-26-santo-stefano-alla-cascina@eventibergamo.it
+DTSTAMP:20261211T160700Z
+DTSTART:20261226T191500Z
+DTEND:20261226T225900Z
+SUMMARY:Santo Stefano alla Cascina
+LOCATION:Cascina del Sole\, Carobbio degli Angeli
+DESCRIPTION:Prezzo n.d.. Orari e fonte: https://eventibergamo.it/evento/20
+ 26-12-26-santo-stefano-alla-cascina/
+URL:https://eventibergamo.it/evento/2026-12-26-santo-stefano-alla-cascina/
 END:VEVENT
 END:VCALENDAR

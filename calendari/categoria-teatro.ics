@@ -8,17 +8,6 @@ X-WR-TIMEZONE:Europe/Rome
 REFRESH-INTERVAL;VALUE=DURATION:PT12H
 X-PUBLISHED-TTL:PT12H
 BEGIN:VEVENT
-UID:2026-11-12-una-donna-piena-di-cielo@eventibergamo.it
-DTSTAMP:20261112T000000Z
-DTSTART:20261112T194500Z
-DTEND:20261112T214500Z
-SUMMARY:Una donna piena di cielo
-LOCATION:Auditorium Roberto Gritti\, Ranica
-DESCRIPTION:12€. Orari e fonte: https://eventibergamo.it/2026/11/12-giov
- edi/
-URL:https://eventibergamo.it/2026/11/12-giovedi/
-END:VEVENT
-BEGIN:VEVENT
 UID:2026-11-13-donizetti-opera-l-esule-di-roma@eventibergamo.it
 DTSTAMP:20261113T000000Z
 DTSTART:20261113T190000Z
@@ -1534,19 +1523,6 @@ URL:https://eventibergamo.it/evento/2026-12-17-rosencratz-e-guildenstern-s
  ono-morti/
 END:VEVENT
 BEGIN:VEVENT
-UID:2026-12-17-rosencratz-e-guildenstern-sono-morti-bergamo@eventibergamo.
- it
-DTSTAMP:20261210T121400Z
-DTSTART:20261217T193000Z
-DTEND:20261217T213000Z
-SUMMARY:Rosencratz e Guildenstern sono morti
-LOCATION:Teatro Donizetti\, Bergamo
-DESCRIPTION:45€. Orari e fonte: https://eventibergamo.it/evento/2026-12-
- 17-rosencratz-e-guildenstern-sono-morti-bergamo/
-URL:https://eventibergamo.it/evento/2026-12-17-rosencratz-e-guildenstern-s
- ono-morti-bergamo/
-END:VEVENT
-BEGIN:VEVENT
 UID:2026-12-17-stanchi-di-guerra-spettacolo@eventibergamo.it
 DTSTAMP:20261207T161500Z
 DTSTART:20261217T193000Z
@@ -1893,5 +1869,52 @@ DESCRIPTION:Prezzo n.d.. Orari e fonte: https://eventibergamo.it/evento/20
  26-12-24-la-casa-bergamasca-di-babbo-natale/
 URL:https://eventibergamo.it/evento/2026-12-24-la-casa-bergamasca-di-babbo
  -natale/
+END:VEVENT
+BEGIN:VEVENT
+UID:2026-12-26-la-casa-bergamasca-di-babbo-natale@eventibergamo.it
+DTSTAMP:20261213T120700Z
+DTSTART:20261226T130000Z
+DTEND:20261226T170000Z
+SUMMARY:La Casa Bergamasca di Babbo Natale
+LOCATION:Piazza dell’Orologio\, Clusone
+DESCRIPTION:Prezzo n.d.. Orari e fonte: https://eventibergamo.it/evento/20
+ 26-12-26-la-casa-bergamasca-di-babbo-natale/
+URL:https://eventibergamo.it/evento/2026-12-26-la-casa-bergamasca-di-babbo
+ -natale/
+END:VEVENT
+BEGIN:VEVENT
+UID:2026-12-26-pinocchio-di-qua-e-di-la@eventibergamo.it
+DTSTAMP:20261211T160700Z
+DTSTART:20261226T153000Z
+DTEND:20261226T164500Z
+SUMMARY:Pinocchio di qua e di là
+LOCATION:Gres art 671\, Bergamo
+DESCRIPTION:8€. Orari e fonte: https://eventibergamo.it/evento/2026-12-2
+ 6-pinocchio-di-qua-e-di-la/
+URL:https://eventibergamo.it/evento/2026-12-26-pinocchio-di-qua-e-di-la/
+END:VEVENT
+BEGIN:VEVENT
+UID:2026-12-26-lo-schiaccianoci@eventibergamo.it
+DTSTAMP:20261211T160700Z
+DTSTART:20261226T160000Z
+DTEND:20261226T193000Z
+SUMMARY:Lo schiaccianoci
+LOCATION:Teatro Donizetti\, Bergamo
+DESCRIPTION:Prezzo n.d.. Orari e fonte: https://eventibergamo.it/evento/20
+ 26-12-26-lo-schiaccianoci/
+URL:https://eventibergamo.it/evento/2026-12-26-lo-schiaccianoci/
+END:VEVENT
+BEGIN:VEVENT
+UID:2026-12-26-un-bambino-diventato-papa-spettacolo@eventibergamo.it
+DTSTAMP:20261211T160700Z
+DTSTART:20261226T170000Z
+DTEND:20261226T190000Z
+SUMMARY:Un Bambino diventato Papa Spettacolo
+LOCATION:Auditorium “Lucio Parenzan” – Ospedale Papa Giovanni XXIII\
+ , Bergamo
+DESCRIPTION:Prezzo n.d.. Orari e fonte: https://eventibergamo.it/evento/20
+ 26-12-26-un-bambino-diventato-papa-spettacolo/
+URL:https://eventibergamo.it/evento/2026-12-26-un-bambino-diventato-papa-s
+ pettacolo/
 END:VEVENT
 END:VCALENDAR
