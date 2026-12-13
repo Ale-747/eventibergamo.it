@@ -858,6 +858,29 @@ a.tab { text-decoration: none; display: inline-block; }
 }
 .tessera span { font-weight: 700; font-size: 14px; line-height: 1.2; }
 .tessera em { font-style: normal; font-size: 12px; color: var(--mut); }
+
+/* La fila delle categorie scorre di lato: frecce ai lati e bordi sfumati quando c'è dell'altro
+   (frecceScorri in app.js). Le tessere non cambiano. */
+.scorri-box { position: relative; }
+.scorri-box.ha-dopo .tessere { -webkit-mask-image: linear-gradient(to right, #000 calc(100% - 56px), transparent);
+  mask-image: linear-gradient(to right, #000 calc(100% - 56px), transparent); }
+.scorri-box.ha-prima .tessere { -webkit-mask-image: linear-gradient(to right, transparent, #000 56px);
+  mask-image: linear-gradient(to right, transparent, #000 56px); }
+.scorri-box.ha-prima.ha-dopo .tessere {
+  -webkit-mask-image: linear-gradient(to right, transparent, #000 56px, #000 calc(100% - 56px), transparent);
+  mask-image: linear-gradient(to right, transparent, #000 56px, #000 calc(100% - 56px), transparent); }
+.freccia {
+  position: absolute; top: 50%; z-index: 2; width: 38px; height: 38px; margin-top: -21px; padding: 0 0 3px;
+  display: grid; place-items: center; font: inherit; font-size: 26px; font-weight: 700; line-height: 1;
+  color: var(--fg); background: var(--carta); border: 2px solid var(--line); border-radius: 999px;
+  box-shadow: 0 2px 10px rgba(0, 0, 0, .18); cursor: pointer; transition: transform .15s, border-color .15s;
+}
+.freccia[hidden] { display: none; }
+.freccia.sx { left: -6px; }
+.freccia.dx { right: -6px; }
+.freccia:hover { transform: scale(1.08); border-color: var(--acc); }
+.freccia:focus-visible { outline: 3px solid var(--hot); outline-offset: 2px; }
+@media (max-width: 700px) { .freccia { width: 32px; height: 32px; margin-top: -18px; font-size: 22px; } .freccia.sx { left: -4px; } .freccia.dx { right: -4px; } }
 .tessera.sel { background: var(--acc); color: var(--on-acc); }
 .tessera.sel em { color: var(--on-acc); opacity: .75; }
 .tessera.sel i { background: color-mix(in srgb, var(--on-acc) 15%, transparent); }
@@ -1672,3 +1695,82 @@ html, body { overflow-x: clip; }
   box-shadow: 0 4px 14px rgba(0,0,0,.25); pointer-events: none; }
 .mappa-sfondo span { width: 9px; height: 9px; border-radius: 50%; background: var(--acc); animation: car-pulsa 1s ease-in-out infinite; }
 @media (prefers-reduced-motion: reduce) { .mappa-sfondo span { animation: none; } }
+
+/* ================================================================ cinema allineato al resto (13/12/2026)
+   Ale: «deve essere tutto allineato». /cinema/, le settimane e le pagine sala prendono i pezzi
+   della home: pannello dei filtri su carta, pillole (.pill) al posto dei bottoni quadrati, campi
+   arrotondati come la ricerca, film in schede come gli eventi. Le classi del markup non cambiano:
+   cinema.js continua a leggere gli stessi data-*. */
+.filtri-cinema {
+  margin-top: 22px; padding: 18px 18px 16px; gap: 18px 26px;
+  background: var(--carta); border-radius: var(--raggio);
+}
+.filtri-cinema .filtro { border-top: 0; padding-top: 0; }
+.filtri-cinema .filtro-tit { font-size: 14px; }
+.filtri-cinema .filtro-tit b { font-size: 15px; margin-bottom: 2px; }
+.filtri-cinema .chips, .filtri-cinema .kw-filtro { display: flex; flex-wrap: wrap; gap: 8px; margin-top: 10px; }
+.filtri-cinema .chip, .filtri-cinema .kw-filtro button {
+  flex: none; font: inherit; font-weight: 700; font-size: 15px; line-height: 1.2; cursor: pointer;
+  color: var(--fg); background: var(--carta2); border: 2px solid transparent; border-radius: 999px;
+  padding: 8px 15px 7px; letter-spacing: 0; text-transform: none; white-space: nowrap;
+  transition: background .15s, color .15s, border-color .15s;
+}
+.filtri-cinema .chip i { font-size: 16px; margin-right: 6px; color: inherit; }
+.filtri-cinema .chip:hover, .filtri-cinema .kw-filtro button:hover { border-color: var(--line); }
+.filtri-cinema .chip.sel, .filtri-cinema .chip[aria-pressed="true"],
+.filtri-cinema .kw-filtro button.sel, .filtri-cinema .kw-filtro button[aria-pressed="true"] {
+  background: var(--acc); border-color: var(--acc); color: var(--on-acc);
+}
+.filtri-cinema .kw-filtro button small { font-weight: 500; opacity: .75; margin-left: 3px; }
+.filtri-cinema .campo {
+  margin-top: 10px; border-radius: 999px; background: var(--carta2); border: 2px solid transparent;
+  padding: 11px 18px; font-size: 16px;
+}
+.filtri-cinema .campo:hover { border-color: var(--line); }
+.filtri-cinema .campo:focus { border-color: var(--acc); outline: none; }
+.filtri-cinema select.campo { appearance: none; -webkit-appearance: none; padding-right: 42px; cursor: pointer;
+  background-image: linear-gradient(45deg, transparent 50%, var(--mut) 50%), linear-gradient(135deg, var(--mut) 50%, transparent 50%);
+  background-position: calc(100% - 22px) 52%, calc(100% - 16px) 52%; background-size: 6px 6px; background-repeat: no-repeat; }
+.filtri-cinema .filtro-kw { border-left: 0; padding: 0; font-size: 15px; }
+.filtri-cinema .filtri-nota { font-size: 14px; }
+
+/* le settimane: sotto il titolo, pillole come i rimandi della home */
+header .tabs.settimane { margin-top: 16px; }
+
+/* i film: una scheda per film, come gli eventi */
+ul.lista.cinema { gap: 14px; margin-top: 18px; }
+ul.lista.cinema > li.film {
+  display: flex; gap: 14px; padding: 16px 18px; border: 1px solid transparent;
+  background: var(--carta); border-radius: var(--raggio);
+}
+ul.lista.cinema > li.film:hover { border-color: var(--line); }
+ul.lista.cinema li.film .corpo { flex: 1; min-width: 0; }
+ul.lista.cinema li.film .nome { font-size: 20px; line-height: 1.25; }
+ul.lista.cinema li.film .nome i { background: var(--carta2); }
+ul.lista.cinema li.film .dove { margin-top: 6px; color: var(--mut); font-size: 14px; line-height: 1.4; }
+ul.lista.cinema ul.sale { gap: 0; margin-top: 12px; }
+ul.lista.cinema ul.sale li { padding: 9px 0 8px; border-top: 1px solid var(--line); font-size: 15px; gap: 4px 10px; }
+ul.lista.cinema ul.sale .sala a { color: var(--fg); }
+ul.lista.cinema ul.sale .sala a:hover { color: var(--acc); text-decoration: none; }
+ul.lista.cinema ul.sale b { font-weight: 600; color: var(--mut); white-space: normal; }
+ul.lista.cinema .conta {
+  width: 58px; border: 0; border-radius: 12px; background: var(--carta2); color: var(--mut); padding: 9px 4px 7px;
+}
+ul.lista.cinema .conta b { color: var(--acc); }
+@media (max-width: 560px) {
+  ul.lista.cinema > li.film { padding: 15px 16px; }
+  ul.lista.cinema li.film .nome { font-size: 18px; }
+  ul.lista.cinema ul.sale .sala { flex: 1 0 100%; }
+  ul.lista.cinema .conta { width: 48px; }
+}
+
+/* pagina sala: i giorni in pillole sopra la programmazione, gli orari in pillole sulla scheda */
+.giorni-sala { margin-top: 20px; }
+.ore-film { display: flex; flex-wrap: wrap; gap: 6px; margin-top: 8px; }
+.ore-film span { background: var(--carta2); border-radius: 999px; padding: 4px 10px 3px; font-weight: 700;
+  font-size: 14px; font-variant-numeric: tabular-nums; }
+.filtri.filtri-cinema:not([hidden]) { display: grid; grid-template-columns: 1fr 1fr; gap: 20px 26px; }
+@media (max-width: 560px) { .filtri.filtri-cinema:not([hidden]) { grid-template-columns: 1fr; gap: 18px; } }
+ul.lista.cinema ul.sale li { flex-direction: column; align-items: flex-start; gap: 2px; }
+ul.lista.cinema ul.sale .sala { flex: none; width: 100%; }
+.giorni-sala { flex-wrap: wrap; overflow: visible; }

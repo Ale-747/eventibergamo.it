@@ -476,6 +476,37 @@ function rimettiLingua() {
   if (LINGUA && m && LINGUA.parentNode !== m) m.appendChild(LINGUA);
 }
 
+/* Una fila che scorre di lato (le categorie): se non ci sta tutta, frecce ai lati e i bordi sfumati,
+   e la prima volta della sessione un piccolo scorrimento avanti e indietro, così si capisce che c'è
+   dell'altro. Le tessere restano come sono. (13/12/2026, Ale: lo scroll orizzontale non si capiva.) */
+function frecceScorri(fila) {
+  const box = fila?.parentElement;
+  if (!box?.classList.contains("scorri-box")) return;
+  const sx = box.querySelector(".freccia.sx"), dx = box.querySelector(".freccia.dx");
+  const aggiorna = () => {
+    const max = fila.scrollWidth - fila.clientWidth;
+    const prima = fila.scrollLeft > 4, dopo = fila.scrollLeft < max - 4;
+    sx.hidden = !prima;
+    dx.hidden = !dopo;
+    box.classList.toggle("ha-prima", prima);
+    box.classList.toggle("ha-dopo", dopo);
+  };
+  const passo = () => Math.max(160, fila.clientWidth * 0.7);
+  [sx, dx].forEach((b) => b.addEventListener("click", () =>
+    fila.scrollBy({ left: passo() * Number(b.dataset.scorri), behavior: "smooth" })));
+  fila.addEventListener("scroll", aggiorna, { passive: true });
+  addEventListener("resize", aggiorna, { passive: true });
+  aggiorna();
+  const lento = !matchMedia("(prefers-reduced-motion: reduce)").matches;
+  if (lento && fila.scrollWidth > fila.clientWidth + 4 && !sessionStorage.getItem("eb_scorri_visto")) {
+    sessionStorage.setItem("eb_scorri_visto", "1");
+    setTimeout(() => {
+      fila.scrollBy({ left: 70, behavior: "smooth" });
+      setTimeout(() => fila.scrollBy({ left: -70, behavior: "smooth" }), 650);
+    }, 900);
+  }
+}
+
 function render() {
   LINGUA ??= document.querySelector("nav.lingua");
   const ancora = vistaAncorata();
@@ -591,7 +622,9 @@ function render() {
     </div>
 
     <section class="filtri" aria-label="Filtri">
-      <div class="tessere" id="filtro-cat" role="group" aria-label="Categoria">${tessere}</div>
+      <div class="scorri-box"><div class="tessere" id="filtro-cat" role="group" aria-label="Categoria">${tessere}</div>
+        <button type="button" class="freccia sx" data-scorri="-1" aria-label="Categorie precedenti" hidden>‹</button>
+        <button type="button" class="freccia dx" data-scorri="1" aria-label="Altre categorie" hidden>›</button></div>
       <div class="esito">
         <button type="button" class="bott-filtri" id="apri-filtri" aria-controls="pannello-filtri">
           <span class="icona-filtri" aria-hidden="true"></span>Filtri<b id="n-filtri" hidden></b></button>
@@ -694,6 +727,7 @@ function collega() {
     f.quando = b.dataset.quando;
     render();                                   // cambia il titolo e i giorni a vista
   }));
+  frecceScorri($("#filtro-cat"));
   document.querySelectorAll("#app .tessera[data-cat]").forEach((b) => b.addEventListener("click", () => {
     const v = b.dataset.cat;
     if (f.cat.has(v)) f.cat.delete(v); else f.cat.add(v);
@@ -1897,7 +1931,7 @@ const TOUR = [
     testo: "Scrivi un nome, un locale, un comune, un artista o un film. Sotto, quando: tutto, oggi, stasera (dalle 17), domani, il weekend che viene, o un giorno preciso. In «Tutto» vedi una settimana: il bottone in fondo apre i giorni dopo. La barra ti segue mentre scorri. Anche la pagina di ogni giorno (tocca il titolo di un giorno) ha questi filtri. Cinema e archivio delle serate passate sono in fondo alla pagina." },
   { cerca: ["#filtro-cat"],
     titolo: "Categorie",
-    testo: "Tocca una o più categorie: concerti, sagre, teatro… Il numero dice quanti eventi ci sono con il giorno e gli altri filtri che hai scelto. «Film in sala» mostra i film del giorno. Ritocca per spegnerle." },
+    testo: "Tocca una o più categorie: concerti, sagre, teatro… La fila scorre di lato: trascinala o usa le frecce ai lati per vedere le altre. Il numero dice quanti eventi ci sono con il giorno e gli altri filtri che hai scelto. «Film in sala» mostra i film del giorno. Ritocca per spegnerle." },
   { cerca: ["#apri-filtri"],
     titolo: "Altri filtri",
     testo: "«Filtri» apre il pannello con zona e orario (anche più d'uno), «Gratis / n.d.» (gratis, o prezzo non pubblicato dalle fonti) e le parole chiave (puoi accenderne più d'una: basta che l'evento ne abbia una). Il numero dice quanti ne hai accesi; «Azzera i filtri» rimette tutto." },

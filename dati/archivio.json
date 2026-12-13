@@ -51732,6 +51732,34 @@
           },
           "fonte": "https://www.comune.grumellodelmonte.bg.it/vivere-il-comune/eventi/tra-cielo-e-terra",
           "rilevanza": 1
+        },
+        {
+          "ora": null,
+          "nome": "FEDERICO ZERI Un diario personale",
+          "luogo": "Accademia Carrara, Bergamo",
+          "sede": "Accademia Carrara",
+          "comune": "Bergamo",
+          "zona": "Centro",
+          "categoria": "mostra",
+          "prezzo": {
+            "tipo": "nd"
+          },
+          "fonte": "https://lacarrara.it/",
+          "rilevanza": 1
+        },
+        {
+          "ora": null,
+          "nome": "Ritratto di un’Epoca – Fotografie di Eugenio Goglio",
+          "luogo": "Museo della fotografia Sestini, Bergamo",
+          "sede": "Museo della fotografia Sestini",
+          "comune": "Bergamo",
+          "zona": "Centro",
+          "categoria": "mostra",
+          "prezzo": {
+            "tipo": "nd"
+          },
+          "fonte": "https://museodellestorie.bergamo.it/",
+          "rilevanza": 1
         }
       ],
       "altri": [],
@@ -51989,6 +52017,34 @@
             "tipo": "nd"
           },
           "fonte": "https://teatrotascabile.org/event/scuole-al-luna-park-4/",
+          "rilevanza": 1
+        },
+        {
+          "ora": null,
+          "nome": "Letture e narrazioni per bambine e bambini dai 3 agli 8 anni",
+          "luogo": "Bergamo",
+          "sede": null,
+          "comune": "Bergamo",
+          "zona": "Centro",
+          "categoria": "incontro",
+          "prezzo": {
+            "tipo": "nd"
+          },
+          "fonte": "https://biblioteche.comune.bergamo.it/events",
+          "rilevanza": 1
+        },
+        {
+          "ora": null,
+          "nome": "OLD BUT GOLD... riscopri i classici con noi!",
+          "luogo": "Biblioteca Tiraboschi, Bergamo",
+          "sede": "Biblioteca Tiraboschi",
+          "comune": "Bergamo",
+          "zona": "Centro",
+          "categoria": "incontro",
+          "prezzo": {
+            "tipo": "nd"
+          },
+          "fonte": "https://biblioteche.comune.bergamo.it/events",
           "rilevanza": 1
         }
       ],
@@ -52336,6 +52392,20 @@
             "open day"
           ],
           "rilevanza": 2
+        },
+        {
+          "ora": null,
+          "nome": "UN GRUPPO DI CONSIGLI DI LETTURA. Libri che lasciano il segn",
+          "luogo": "Bergamo",
+          "sede": null,
+          "comune": "Bergamo",
+          "zona": "Centro",
+          "categoria": "incontro",
+          "prezzo": {
+            "tipo": "gratis"
+          },
+          "fonte": "https://biblioteche.comune.bergamo.it/events",
+          "rilevanza": 1
         }
       ],
       "altri": [],
@@ -52975,6 +53045,20 @@
           },
           "fonte": "https://www.unibg.it/eventi",
           "rilevanza": 1
+        },
+        {
+          "ora": null,
+          "nome": "Se consideri le colpe",
+          "luogo": "Bergamo",
+          "sede": null,
+          "comune": "Bergamo",
+          "zona": "Centro",
+          "categoria": "incontro",
+          "prezzo": {
+            "tipo": "nd"
+          },
+          "fonte": "https://biblioteche.comune.bergamo.it/events",
+          "rilevanza": 1
         }
       ],
       "altri": [],
@@ -53123,7 +53207,7 @@
         },
         {
           "ora": "17:30",
-          "nome": "Una ragazza di città di Margaret Harkness",
+          "nome": "Una ragazza di città",
           "luogo": "Biblioteca Tiraboschi - Sala Mimmo Boninelli, Bergamo",
           "sede": "Biblioteca Tiraboschi - Sala Mimmo Boninelli",
           "comune": "Bergamo",
@@ -53132,7 +53216,7 @@
           "prezzo": {
             "tipo": "gratis"
           },
-          "fonte": "https://www.ecodibergamo.it/eventi/eppen/dettaglio/letteratura/bergamo/una-ragazza-di-citta-di-margaret-harkness_307806/",
+          "fonte": "https://biblioteche.comune.bergamo.it/events",
           "ora_fine": "19:00",
           "rilevanza": 1
         },
@@ -53166,24 +53250,6 @@
           },
           "fonte": "https://www.ecodibergamo.it/eventi/eppen/dettaglio/incontri/bergamo/massimo-russo_308599/",
           "ora_fine": "19:30",
-          "rilevanza": 1
-        },
-        {
-          "ora": "18:00",
-          "nome": "Intorno a Rosencrantz e Guildenstern",
-          "luogo": "Sala Musica M. Tremaglia, Teatro Donizetti, Bergamo",
-          "sede": "Sala Musica M. Tremaglia, Teatro Donizetti",
-          "comune": "Bergamo",
-          "zona": "Centro",
-          "categoria": "incontro",
-          "prezzo": {
-            "tipo": "gratis"
-          },
-          "fonte": "https://www.instagram.com/p/DgNR8q5Fzzs/",
-          "keyword": [
-            "teatro",
-            "incontro compagnia"
-          ],
           "rilevanza": 1
         },
         {
@@ -53230,6 +53296,25 @@
             "tipo": "nd"
           },
           "fonte": "https://www.discotechebergamo.it/evento/giovedi-luxury-batik-orio",
+          "rilevanza": 1
+        },
+        {
+          "ora": "20:30",
+          "nome": "Rosencratz e Guildenstern sono morti",
+          "luogo": "Teatro Donizetti, Bergamo",
+          "sede": "Teatro Donizetti",
+          "comune": "Bergamo",
+          "zona": "Centro",
+          "categoria": "teatro",
+          "prezzo": {
+            "tipo": "fisso",
+            "valore": 45
+          },
+          "fonte": "https://www.ecodibergamo.it/eventi/eppen/dettaglio/teatro/bergamo/rosencratz-e-guildenstern-sono-morti_306445/",
+          "keyword": [
+            "teatro",
+            "incontro compagnia"
+          ],
           "rilevanza": 1
         },
         {
@@ -53541,6 +53626,34 @@
             "olly",
             "cena con musica"
           ],
+          "rilevanza": 1
+        },
+        {
+          "ora": null,
+          "nome": "Reading teatrale con l'attrice Renata Pozzi",
+          "luogo": "Biblioteca Gavazzeni, Bergamo",
+          "sede": "Biblioteca Gavazzeni",
+          "comune": "Bergamo",
+          "zona": "Centro",
+          "categoria": "incontro",
+          "prezzo": {
+            "tipo": "gratis"
+          },
+          "fonte": "https://biblioteche.comune.bergamo.it/events",
+          "rilevanza": 1
+        },
+        {
+          "ora": null,
+          "nome": "Tornare a casa di Dörte Hansen",
+          "luogo": "Biblioteca Tiraboschi, Bergamo",
+          "sede": "Biblioteca Tiraboschi",
+          "comune": "Bergamo",
+          "zona": "Centro",
+          "categoria": "incontro",
+          "prezzo": {
+            "tipo": "nd"
+          },
+          "fonte": "https://biblioteche.comune.bergamo.it/events",
           "rilevanza": 1
         }
       ],
@@ -54815,6 +54928,48 @@
             "tipo": "gratis"
           },
           "fonte": "https://www.comune.grumellodelmonte.bg.it/vivere-il-comune/eventi/tour-della-prevenzione-oncologica-ant-visite-dermatologiche-gratuite-grumello-del-monte",
+          "rilevanza": 1
+        },
+        {
+          "ora": null,
+          "nome": "Il ritorno dei Tarocchi",
+          "luogo": "Accademia Carrara, Bergamo",
+          "sede": "Accademia Carrara",
+          "comune": "Bergamo",
+          "zona": "Centro",
+          "categoria": "mostra",
+          "prezzo": {
+            "tipo": "nd"
+          },
+          "fonte": "https://lacarrara.it/",
+          "rilevanza": 1
+        },
+        {
+          "ora": null,
+          "nome": "Passeggiate letterarie per le strade di Boccaleone!",
+          "luogo": "Giardino della biblioteca - Via Piacentini 5, Bergamo",
+          "sede": "Giardino della biblioteca - Via Piacentini 5",
+          "comune": "Bergamo",
+          "zona": "Centro",
+          "categoria": "incontro",
+          "prezzo": {
+            "tipo": "nd"
+          },
+          "fonte": "https://biblioteche.comune.bergamo.it/events",
+          "rilevanza": 1
+        },
+        {
+          "ora": null,
+          "nome": "UN GRUPPO DI CONSIGLI DI LETTURA",
+          "luogo": "Bergamo",
+          "sede": null,
+          "comune": "Bergamo",
+          "zona": "Centro",
+          "categoria": "incontro",
+          "prezzo": {
+            "tipo": "gratis"
+          },
+          "fonte": "https://biblioteche.comune.bergamo.it/events",
           "rilevanza": 1
         }
       ],
@@ -57161,6 +57316,34 @@
           },
           "fonte": "https://www.comune.grumellodelmonte.bg.it/vivere-il-comune/eventi/viaggio-provincia-visita-guidata-alla-rocca-di-soncino-e-al-museo-della-stampa",
           "rilevanza": 1
+        },
+        {
+          "ora": null,
+          "nome": "Visita Guidata – Federico Zeri",
+          "luogo": "Accademia Carrara, Bergamo",
+          "sede": "Accademia Carrara",
+          "comune": "Bergamo",
+          "zona": "Centro",
+          "categoria": "visita",
+          "prezzo": {
+            "tipo": "nd"
+          },
+          "fonte": "https://lacarrara.it/",
+          "rilevanza": 1
+        },
+        {
+          "ora": null,
+          "nome": "Vista da vicino – Ritratto Femminile",
+          "luogo": "Accademia Carrara, Bergamo",
+          "sede": "Accademia Carrara",
+          "comune": "Bergamo",
+          "zona": "Centro",
+          "categoria": "mostra",
+          "prezzo": {
+            "tipo": "nd"
+          },
+          "fonte": "https://lacarrara.it/",
+          "rilevanza": 1
         }
       ],
       "altri": [],
@@ -58431,16 +58614,16 @@
         },
         {
           "ora": "20:45",
-          "nome": "Atalanta – Napoli",
-          "luogo": "New Balance Arena, Bergamo",
-          "sede": "New Balance Arena",
+          "nome": "Atalanta vs Fiorentina",
+          "luogo": "New Balance Arena Bergamo, Bergamo",
+          "sede": "New Balance Arena Bergamo",
           "comune": "Bergamo",
           "zona": "Centro",
-          "categoria": "sagra",
+          "categoria": "sport",
           "prezzo": {
             "tipo": "nd"
           },
-          "fonte": "https://www.eventi.bergamo.it/evento/%f0%9f%a5%87-atalanta-napoli-new-balance-arena-bergamo-citta-biglietti-%e2%9a%bd/",
+          "fonte": "https://www.atalanta.it/partite-e-risultati/prima-squadra/index",
           "ora_fine": "22:45",
           "rilevanza": 1
         },
@@ -58804,6 +58987,34 @@
             "tipo": "gratis"
           },
           "fonte": "https://www.comune.grumellodelmonte.bg.it/vivere-il-comune/eventi/wild-winds-west-il-concerto-del-corpo-musicale-don-sennhauser",
+          "rilevanza": 1
+        },
+        {
+          "ora": null,
+          "nome": "Serie A, allo Stadio di Bergamo si gioca Atalanta-Napoli",
+          "luogo": "Bergamo",
+          "sede": null,
+          "comune": "Bergamo",
+          "zona": "Centro",
+          "categoria": "sport",
+          "prezzo": {
+            "tipo": "nd"
+          },
+          "fonte": "https://www.bergamonews.it/evento/serie-a-allo-stadio-di-bergamo-si-gioca-atalanta-napoli-2/",
+          "rilevanza": 1
+        },
+        {
+          "ora": null,
+          "nome": "Vista da vicino – Madonna col Bambino e San Giovannino",
+          "luogo": "Accademia Carrara, Bergamo",
+          "sede": "Accademia Carrara",
+          "comune": "Bergamo",
+          "zona": "Centro",
+          "categoria": "mostra",
+          "prezzo": {
+            "tipo": "nd"
+          },
+          "fonte": "https://lacarrara.it/",
           "rilevanza": 1
         }
       ],
@@ -60181,6 +60392,20 @@
             "karaoke"
           ],
           "rilevanza": 1
+        },
+        {
+          "ora": null,
+          "nome": "Vista da vicino – Giunone e Cibele",
+          "luogo": "Accademia Carrara, Bergamo",
+          "sede": "Accademia Carrara",
+          "comune": "Bergamo",
+          "zona": "Centro",
+          "categoria": "mostra",
+          "prezzo": {
+            "tipo": "nd"
+          },
+          "fonte": "https://lacarrara.it/",
+          "rilevanza": 1
         }
       ],
       "altri": [],
@@ -61266,6 +61491,34 @@
             "tipo": "nd"
           },
           "fonte": "https://www.instagram.com/p/Dgp45rslAa5/",
+          "rilevanza": 1
+        },
+        {
+          "ora": null,
+          "nome": "Un Natale da Museo",
+          "luogo": "Museo Donizettiano, Palazzo del Podestà, Convento di San Francesco, Rocca, Mura,, Bergamo",
+          "sede": "Museo Donizettiano, Palazzo del Podestà, Convento di San Francesco, Rocca, Mura,",
+          "comune": "Bergamo",
+          "zona": "Centro",
+          "categoria": "mostra",
+          "prezzo": {
+            "tipo": "gratis"
+          },
+          "fonte": "https://museodellestorie.bergamo.it/",
+          "rilevanza": 1
+        },
+        {
+          "ora": null,
+          "nome": "Vista da vicino – Sant’Apollonia accecata e Sant’Apollonia p",
+          "luogo": "Accademia Carrara, Bergamo",
+          "sede": "Accademia Carrara",
+          "comune": "Bergamo",
+          "zona": "Centro",
+          "categoria": "mostra",
+          "prezzo": {
+            "tipo": "nd"
+          },
+          "fonte": "https://lacarrara.it/",
           "rilevanza": 1
         }
       ],
