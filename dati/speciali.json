@@ -174,7 +174,7 @@
    "sede": "Municipio",
    "comune": "Scanzorosciate",
    "zona": "Centro",
-   "categoria": "altro",
+   "categoria": "natale",
    "prezzo": {
     "tipo": "gratis"
    },
@@ -434,6 +434,34 @@
    },
    "fonte": "https://www.eventi.bergamo.it/evento/%f0%9f%9b%8d%ef%b8%8f-mercatino-di-natale-piazza-della-rinascita-corna-imagna-2/",
    "ora_fine": "19:00"
+  },
+  {
+   "data": "2026-12-13",
+   "ora": null,
+   "nome": "Mercatini di Natale",
+   "luogo": "Via Don Milani, Valbrembo",
+   "sede": "Via Don Milani",
+   "comune": "Valbrembo",
+   "zona": "Isola",
+   "categoria": "mercatino",
+   "prezzo": {
+    "tipo": "gratis"
+   },
+   "fonte": "https://www.comune.valbrembo.bg.it/vivere-il-comune/eventi/mercatini-di-natale"
+  },
+  {
+   "data": "2026-12-13",
+   "ora": null,
+   "nome": "Mercatini di Natale a Madone – 13 dicembre 2026",
+   "luogo": "Piazza San Giovanni, Madone",
+   "sede": "Piazza San Giovanni",
+   "comune": "Madone",
+   "zona": "Isola",
+   "categoria": "mercatino",
+   "prezzo": {
+    "tipo": "nd"
+   },
+   "fonte": "https://www.comune.madone.bg.it/vivere-il-comune/eventi/mercatini-di-natale-madone-13-dicembre-2026"
   },
   {
    "data": "2026-12-14",
@@ -755,7 +783,7 @@
    "sede": "Municipio",
    "comune": "Scanzorosciate",
    "zona": "Centro",
-   "categoria": "altro",
+   "categoria": "natale",
    "prezzo": {
     "tipo": "gratis"
    },
@@ -977,7 +1005,7 @@
    "sede": "Centro civico comunale",
    "comune": "Palosco",
    "zona": "Bassa",
-   "categoria": "altro",
+   "categoria": "natale",
    "prezzo": {
     "tipo": "gratis"
    },
@@ -2860,7 +2888,7 @@
    "sede": "Piazza Papa Giovanni XXIII",
    "comune": "Osio Sotto",
    "zona": "Bassa",
-   "categoria": "altro",
+   "categoria": "natale",
    "prezzo": {
     "tipo": "gratis"
    },
@@ -2891,7 +2919,7 @@
    "sede": "Piazza Papa Giovanni XXIII",
    "comune": "Osio Sotto",
    "zona": "Bassa",
-   "categoria": "altro",
+   "categoria": "natale",
    "prezzo": {
     "tipo": "gratis"
    },
@@ -2906,7 +2934,7 @@
    "sede": null,
    "comune": "Clusone",
    "zona": "Valli",
-   "categoria": "altro",
+   "categoria": "natale",
    "prezzo": {
     "tipo": "nd"
    },
@@ -2981,7 +3009,7 @@
    "sede": "Centro storico",
    "comune": "Clusone",
    "zona": "Valli",
-   "categoria": "altro",
+   "categoria": "natale",
    "prezzo": {
     "tipo": "nd"
    },
@@ -3011,7 +3039,7 @@
    "sede": "Piazza Umberto I",
    "comune": "Sarnico",
    "zona": "Valli",
-   "categoria": "altro",
+   "categoria": "teatro",
    "prezzo": {
     "tipo": "nd"
    },
@@ -3026,7 +3054,7 @@
    "sede": null,
    "comune": "Sarnico",
    "zona": "Valli",
-   "categoria": "altro",
+   "categoria": "natale",
    "prezzo": {
     "tipo": "nd"
    },
@@ -3041,7 +3069,7 @@
    "sede": null,
    "comune": "Sarnico",
    "zona": "Valli",
-   "categoria": "altro",
+   "categoria": "teatro",
    "prezzo": {
     "tipo": "nd"
    },
@@ -3062,6 +3090,36 @@
    },
    "fonte": "https://visitlakeiseo.info/eventi/mercatini-di-natale-a-sarnico-3/",
    "al": "2027-01-17"
+  },
+  {
+   "data": "2026-11-29",
+   "ora": null,
+   "nome": "NATALE AL BERNAREGGI",
+   "luogo": "Museo Diocesano Adriano Bernareggi, Bergamo",
+   "sede": "Museo Diocesano Adriano Bernareggi",
+   "comune": "Bergamo",
+   "zona": "Centro",
+   "categoria": "mostra",
+   "prezzo": {
+    "tipo": "nd"
+   },
+   "fonte": "https://fondazionebernareggi.it/",
+   "al": "2027-01-10"
+  },
+  {
+   "data": "2026-12-01",
+   "ora": "15:00",
+   "nome": "L'Arte del Presepe",
+   "luogo": "Almenno San Salvatore",
+   "sede": null,
+   "comune": "Almenno San Salvatore",
+   "zona": "Valli",
+   "categoria": "natale",
+   "prezzo": {
+    "tipo": "gratis"
+   },
+   "fonte": "https://www.comune.almenno-san-salvatore.bg.it/vivere-il-comune/eventi/larte-del-presepe",
+   "al": "2026-12-13"
   },
   {
    "data": "2026-12-01",
@@ -3086,12 +3144,27 @@
    "sede": "Antica Segheria Pianetti Olmo al Brembo",
    "comune": "Olmo al Brembo",
    "zona": "Valli",
-   "categoria": "altro",
+   "categoria": "natale",
    "prezzo": {
     "tipo": "nd"
    },
    "fonte": "https://altobrembo.it/evento/crea-il-tuo-regalo-di-natale-perfetto-2026/",
    "al": "2026-12-23"
+  },
+  {
+   "data": "2026-12-04",
+   "ora": null,
+   "nome": "Aspettando il Natale",
+   "luogo": "Curno",
+   "sede": null,
+   "comune": "Curno",
+   "zona": "Centro",
+   "categoria": "natale",
+   "prezzo": {
+    "tipo": "gratis"
+   },
+   "fonte": "https://www.comune.curno.bg.it/vivere-il-comune/eventi/aspettando-il-natale",
+   "al": "2026-12-25"
   },
   {
    "data": "2026-12-05",
@@ -3177,7 +3250,7 @@
    "sede": "Parco Senatore Silvestri",
    "comune": "Sovere",
    "zona": "Valli",
-   "categoria": "altro",
+   "categoria": "natale",
    "prezzo": {
     "tipo": "nd"
    },
@@ -3230,6 +3303,21 @@
    "al": "2027-01-06"
   },
   {
+   "data": "2026-12-06",
+   "ora": null,
+   "nome": "Mostra \"Natale all'uncinetto\"",
+   "luogo": "Pro Loco Grumello Del Monte, Grumello del Monte",
+   "sede": "Pro Loco Grumello Del Monte",
+   "comune": "Grumello del Monte",
+   "zona": "Bassa",
+   "categoria": "mostra",
+   "prezzo": {
+    "tipo": "gratis"
+   },
+   "fonte": "https://www.comune.grumellodelmonte.bg.it/vivere-il-comune/eventi/mostra-natale-alluncinetto",
+   "al": "2027-01-06"
+  },
+  {
    "data": "2026-12-07",
    "ora": "20:00",
    "nome": "Cene medievali di Natale",
@@ -3243,6 +3331,36 @@
    },
    "fonte": "https://www.ecodibergamo.it/eventi/eppen/dettaglio/food/cavernago/cene-medievali-di-natale_308194/",
    "al": "2026-12-18"
+  },
+  {
+   "data": "2026-12-07",
+   "ora": null,
+   "nome": "Natale a Solza 2026 - La magia di stare insieme",
+   "luogo": "Solza",
+   "sede": null,
+   "comune": "Solza",
+   "zona": "Isola",
+   "categoria": "natale",
+   "prezzo": {
+    "tipo": "gratis"
+   },
+   "fonte": "https://www.comune.solza.bg.it/vivere-il-comune/eventi/natale-solza-2026-la-magia-di-stare-insieme",
+   "al": "2027-01-06"
+  },
+  {
+   "data": "2026-12-08",
+   "ora": null,
+   "nome": "Natale 2026",
+   "luogo": "Casnigo",
+   "sede": null,
+   "comune": "Casnigo",
+   "zona": "Valli",
+   "categoria": "natale",
+   "prezzo": {
+    "tipo": "gratis"
+   },
+   "fonte": "https://www.comune.casnigo.bg.it/vivere-il-comune/eventi/natale-2026",
+   "al": "2027-01-06"
   },
   {
    "data": "2026-12-09",
@@ -3854,7 +3972,7 @@
    "sede": "Biblioteca Centro culturale Roberto Gritti",
    "comune": "Ranica",
    "zona": "Valli",
-   "categoria": "altro",
+   "categoria": "natale",
    "prezzo": {
     "tipo": "fisso",
     "valore": 22
@@ -3899,7 +4017,7 @@
    "sede": "Municipio",
    "comune": "Scanzorosciate",
    "zona": "Centro",
-   "categoria": "altro",
+   "categoria": "natale",
    "prezzo": {
     "tipo": "gratis"
    },
@@ -4166,6 +4284,21 @@
   },
   {
    "data": "2026-12-13",
+   "ora": "10:30",
+   "nome": "Pranzo di \"Natale insieme\"",
+   "luogo": "Parrocchia di Entratico, Entratico",
+   "sede": "Parrocchia di Entratico",
+   "comune": "Entratico",
+   "zona": "Valli",
+   "categoria": "natale",
+   "prezzo": {
+    "tipo": "fisso",
+    "valore": 6
+   },
+   "fonte": "https://www.comune.entratico.bg.it/vivere-il-comune/eventi/pranzo-di-natale-insieme-0"
+  },
+  {
+   "data": "2026-12-13",
    "ora": "12:00",
    "nome": "Mercatino di Natale",
    "luogo": "Piazza Papa Giovanni XXIII, Chignolo d'Isola",
@@ -4202,7 +4335,7 @@
    "sede": "Piazza Garibaldi",
    "comune": "Treviglio",
    "zona": "Bassa",
-   "categoria": "live",
+   "categoria": "classica",
    "prezzo": {
     "tipo": "nd"
    },
@@ -4283,7 +4416,7 @@
    "sede": "Municipio di Sarnico",
    "comune": "Sarnico",
    "zona": "Valli",
-   "categoria": "altro",
+   "categoria": "live",
    "prezzo": {
     "tipo": "nd"
    },
@@ -4354,17 +4487,16 @@
   {
    "data": "2026-12-13",
    "ora": "16:30",
-   "nome": "Concerto di Natale – Christmas 'n' Roll",
+   "nome": "Christmas 'n' roll",
    "luogo": "Oratorio di Casnigo, Casnigo",
    "sede": "Oratorio di Casnigo",
    "comune": "Casnigo",
    "zona": "Valli",
-   "categoria": "live",
+   "categoria": "natale",
    "prezzo": {
-    "tipo": "nd"
+    "tipo": "gratis"
    },
-   "fonte": "https://www.ecodibergamo.it/eventi/eppen/dettaglio/musica/casnigo/concerto-di-natale-christmas-n-roll_308562/",
-   "ora_fine": "18:00"
+   "fonte": "https://www.comune.casnigo.bg.it/vivere-il-comune/eventi/christmas-n-roll"
   },
   {
    "data": "2026-12-13",
@@ -4434,7 +4566,7 @@
    "sede": "Chiesa Parrocchiale Sant’Ambrogio Vescovo e Dottore – Verdellino",
    "comune": "Verdellino",
    "zona": "Bassa",
-   "categoria": "live",
+   "categoria": "classica",
    "prezzo": {
     "tipo": "nd"
    },
@@ -4464,7 +4596,7 @@
    "sede": "Oratorio di Lallio",
    "comune": "Lallio",
    "zona": "Centro",
-   "categoria": "live",
+   "categoria": "classica",
    "prezzo": {
     "tipo": "nd"
    },
@@ -4506,6 +4638,34 @@
    "keyword": [
     "natale"
    ]
+  },
+  {
+   "data": "2026-12-13",
+   "ora": null,
+   "nome": "Mercatini di Natale",
+   "luogo": "Via Don Milani, Valbrembo",
+   "sede": "Via Don Milani",
+   "comune": "Valbrembo",
+   "zona": "Isola",
+   "categoria": "mercatino",
+   "prezzo": {
+    "tipo": "gratis"
+   },
+   "fonte": "https://www.comune.valbrembo.bg.it/vivere-il-comune/eventi/mercatini-di-natale"
+  },
+  {
+   "data": "2026-12-13",
+   "ora": null,
+   "nome": "Mercatini di Natale a Madone – 13 dicembre 2026",
+   "luogo": "Piazza San Giovanni, Madone",
+   "sede": "Piazza San Giovanni",
+   "comune": "Madone",
+   "zona": "Isola",
+   "categoria": "mercatino",
+   "prezzo": {
+    "tipo": "nd"
+   },
+   "fonte": "https://www.comune.madone.bg.it/vivere-il-comune/eventi/mercatini-di-natale-madone-13-dicembre-2026"
   },
   {
    "data": "2026-12-14",
@@ -4559,7 +4719,7 @@
    "sede": "Scuola primaria e secondaria di primo grado",
    "comune": "Martinengo",
    "zona": "Bassa",
-   "categoria": "altro",
+   "categoria": "natale",
    "prezzo": {
     "tipo": "gratis"
    },
@@ -4573,7 +4733,7 @@
    "sede": "Biblioteca bambini e ragazzi",
    "comune": "Treviglio",
    "zona": "Bassa",
-   "categoria": "altro",
+   "categoria": "laboratorio",
    "prezzo": {
     "tipo": "gratis"
    },
@@ -4587,7 +4747,7 @@
    "sede": "Biblioteca comunale",
    "comune": "Martinengo",
    "zona": "Bassa",
-   "categoria": "altro",
+   "categoria": "famiglia",
    "prezzo": {
     "tipo": "gratis"
    },
@@ -4620,7 +4780,7 @@
    "sede": "Centro Civico di San Bernardino",
    "comune": "Caravaggio",
    "zona": "Bassa",
-   "categoria": "altro",
+   "categoria": "natale",
    "prezzo": {
     "tipo": "gratis"
    },
@@ -4649,7 +4809,7 @@
    "sede": "Biblioteca Comunale",
    "comune": "Sarnico",
    "zona": "Valli",
-   "categoria": "altro",
+   "categoria": "famiglia",
    "prezzo": {
     "tipo": "gratis"
    },
@@ -4725,7 +4885,7 @@
    "sede": "Biblioteca bambini e ragazzi",
    "comune": "Treviglio",
    "zona": "Bassa",
-   "categoria": "altro",
+   "categoria": "laboratorio",
    "prezzo": {
     "tipo": "gratis"
    },
@@ -4755,7 +4915,7 @@
    "sede": "Biblioteca Civica Rita Levi Montalcini",
    "comune": "Dalmine",
    "zona": "Bassa",
-   "categoria": "altro",
+   "categoria": "famiglia",
    "prezzo": {
     "tipo": "gratis"
    },
@@ -4813,7 +4973,7 @@
    "sede": "Piazza Locatelli",
    "comune": "Caravaggio",
    "zona": "Bassa",
-   "categoria": "altro",
+   "categoria": "natale",
    "prezzo": {
     "tipo": "gratis"
    },
@@ -4859,7 +5019,7 @@
    "sede": "Chiesa di San Bernardino",
    "comune": "Caravaggio",
    "zona": "Bassa",
-   "categoria": "altro",
+   "categoria": "classica",
    "prezzo": {
     "tipo": "gratis"
    },
@@ -4873,7 +5033,7 @@
    "sede": "Cine-Teatro",
    "comune": "Comun Nuovo",
    "zona": "Bassa",
-   "categoria": "altro",
+   "categoria": "live",
    "prezzo": {
     "tipo": "gratis"
    },
@@ -4882,17 +5042,16 @@
   {
    "data": "2026-12-18",
    "ora": "20:45",
-   "nome": "Tombola letteraria di Natale",
-   "luogo": "Biblioteca di Bottanuco, Bottanuco",
-   "sede": "Biblioteca di Bottanuco",
+   "nome": "Tombola Letteraria di Natale",
+   "luogo": "Biblioteca Comunale, Bottanuco",
+   "sede": "Biblioteca Comunale",
    "comune": "Bottanuco",
    "zona": "Isola",
    "categoria": "sagra",
    "prezzo": {
     "tipo": "gratis"
    },
-   "fonte": "https://www.ecodibergamo.it/eventi/eppen/dettaglio/incontri/bottanuco/tombola-letteraria-di-natale_308242/",
-   "ora_fine": "22:30"
+   "fonte": "https://www.comune.bottanuco.bg.it/vivere-il-comune/eventi/tombola-letteraria-di-natale-0"
   },
   {
    "data": "2026-12-18",
@@ -4961,7 +5120,7 @@
    "sede": null,
    "comune": "Urgnano",
    "zona": "Bassa",
-   "categoria": "altro",
+   "categoria": "famiglia",
    "prezzo": {
     "tipo": "nd"
    },
@@ -5143,7 +5302,7 @@
    "sede": "Biblioteca comunale",
    "comune": "Martinengo",
    "zona": "Bassa",
-   "categoria": "altro",
+   "categoria": "famiglia",
    "prezzo": {
     "tipo": "gratis"
    },
@@ -5157,7 +5316,7 @@
    "sede": "Centro Civico di San Bernardino",
    "comune": "Caravaggio",
    "zona": "Bassa",
-   "categoria": "altro",
+   "categoria": "famiglia",
    "prezzo": {
     "tipo": "gratis"
    },
@@ -5272,6 +5431,20 @@
   {
    "data": "2026-12-19",
    "ora": "15:00",
+   "nome": "Camminata dei Babbi Natale 2026",
+   "luogo": "Comune di Mozzo, Mozzo",
+   "sede": "Comune di Mozzo",
+   "comune": "Mozzo",
+   "zona": "Centro",
+   "categoria": "natale",
+   "prezzo": {
+    "tipo": "gratis"
+   },
+   "fonte": "https://www.comune.mozzo.bg.it/vivere-il-comune/eventi/camminata-dei-babbi-natale-2026"
+  },
+  {
+   "data": "2026-12-19",
+   "ora": "15:00",
    "nome": "Laboratorio di Natale per bambini",
    "luogo": "Auditorium di Sarnico, Sarnico",
    "sede": "Auditorium di Sarnico",
@@ -5292,7 +5465,7 @@
    "sede": "Piazza S. Paolo",
    "comune": "Sarnico",
    "zona": "Valli",
-   "categoria": "altro",
+   "categoria": "natale",
    "prezzo": {
     "tipo": "nd"
    },
@@ -5322,7 +5495,7 @@
    "sede": "Piazza Manara",
    "comune": "Treviglio",
    "zona": "Bassa",
-   "categoria": "live",
+   "categoria": "classica",
    "prezzo": {
     "tipo": "gratis"
    },
@@ -5337,7 +5510,7 @@
    "sede": "Revel Treviglio",
    "comune": "Treviglio",
    "zona": "Bassa",
-   "categoria": "live",
+   "categoria": "classica",
    "prezzo": {
     "tipo": "nd"
    },
@@ -5352,7 +5525,7 @@
    "sede": "Biblioteca Centro Cultura Tullio Carrara",
    "comune": "Nembro",
    "zona": "Valli",
-   "categoria": "altro",
+   "categoria": "natale",
    "prezzo": {
     "tipo": "gratis"
    },
@@ -5366,7 +5539,7 @@
    "sede": "Cine Teatro Astra",
    "comune": "Calcio",
    "zona": "Bassa",
-   "categoria": "altro",
+   "categoria": "natale",
    "prezzo": {
     "tipo": "gratis"
    },
@@ -5381,7 +5554,7 @@
    "sede": "Biblioteca bambini e ragazzi",
    "comune": "Treviglio",
    "zona": "Bassa",
-   "categoria": "altro",
+   "categoria": "laboratorio",
    "prezzo": {
     "tipo": "gratis"
    },
@@ -5491,7 +5664,7 @@
    "sede": null,
    "comune": "Bariano",
    "zona": "Bassa",
-   "categoria": "altro",
+   "categoria": "natale",
    "prezzo": {
     "tipo": "nd"
    },
@@ -5524,6 +5697,20 @@
     "tipo": "gratis"
    },
    "fonte": "https://www.comune.caravaggio.bg.it/it/eventi/concerto-di-natale-735434"
+  },
+  {
+   "data": "2026-12-19",
+   "ora": "20:45",
+   "nome": "Henry's Friends Choir - Concerto Natalizio",
+   "luogo": "Sala della comunità, Bottanuco",
+   "sede": "Sala della comunità",
+   "comune": "Bottanuco",
+   "zona": "Isola",
+   "categoria": "live",
+   "prezzo": {
+    "tipo": "gratis"
+   },
+   "fonte": "https://www.comune.bottanuco.bg.it/vivere-il-comune/eventi/henrys-friends-choir-concerto-natalizio"
   },
   {
    "data": "2026-12-19",
@@ -5595,7 +5782,7 @@
    "sede": "Viale Natale Betelli",
    "comune": "Dalmine",
    "zona": "Bassa",
-   "categoria": "live",
+   "categoria": "classica",
    "prezzo": {
     "tipo": "nd"
    },
@@ -5647,6 +5834,20 @@
     "tipo": "nd"
    },
    "fonte": "https://www.bergamonews.it/evento/a-choruslife-flash-mob-natalizio/"
+  },
+  {
+   "data": "2026-12-19",
+   "ora": null,
+   "nome": "Concerto di Natale",
+   "luogo": "Cineteatro San Fedele, Calusco d'Adda",
+   "sede": "Cineteatro San Fedele",
+   "comune": "Calusco d'Adda",
+   "zona": "Isola",
+   "categoria": "live",
+   "prezzo": {
+    "tipo": "gratis"
+   },
+   "fonte": "https://www.comune.caluscodadda.bg.it/vivere-il-comune/eventi/concerto-di-natale-0"
   },
   {
    "data": "2026-12-19",
@@ -5791,7 +5992,7 @@
    "sede": "Municipio",
    "comune": "Scanzorosciate",
    "zona": "Centro",
-   "categoria": "altro",
+   "categoria": "natale",
    "prezzo": {
     "tipo": "gratis"
    },
@@ -6013,16 +6214,16 @@
   {
    "data": "2026-12-20",
    "ora": "10:00",
-   "nome": "Natale in castello",
+   "nome": "Natale in Castello",
    "luogo": "Castello di Pagazzano, Pagazzano",
    "sede": "Castello di Pagazzano",
    "comune": "Pagazzano",
    "zona": "Bassa",
-   "categoria": "famiglia",
+   "categoria": "natale",
    "prezzo": {
-    "tipo": "nd"
+    "tipo": "gratis"
    },
-   "fonte": "https://www.ecodibergamo.it/eventi/eppen/dettaglio/bambini/pagazzano/natale-in-castello_308124/",
+   "fonte": "https://www.comune.pagazzano.bg.it/vivere-il-comune/eventi/natale-castello-0",
    "ora_fine": "18:00"
   },
   {
@@ -6140,7 +6341,7 @@
    "sede": "Centro civico comunale",
    "comune": "Palosco",
    "zona": "Bassa",
-   "categoria": "altro",
+   "categoria": "natale",
    "prezzo": {
     "tipo": "gratis"
    },
@@ -6170,7 +6371,7 @@
    "sede": "Piazza Umberto I",
    "comune": "Sarnico",
    "zona": "Valli",
-   "categoria": "live",
+   "categoria": "classica",
    "prezzo": {
     "tipo": "nd"
    },
@@ -6185,7 +6386,7 @@
    "sede": "www.comune.ranzanico.bg.it",
    "comune": "Ranzanico",
    "zona": "Valli",
-   "categoria": "altro",
+   "categoria": "natale",
    "prezzo": {
     "tipo": "nd"
    },
@@ -6227,11 +6428,11 @@
    "data": "2026-12-20",
    "ora": "18:00",
    "nome": "Natale in Jazz 2026",
-   "luogo": "Lovere",
-   "sede": null,
+   "luogo": "Sala degli Affreschi dell’Accademia Tadini – Lovere, Lovere",
+   "sede": "Sala degli Affreschi dell’Accademia Tadini – Lovere",
    "comune": "Lovere",
    "zona": "Valli",
-   "categoria": "altro",
+   "categoria": "live",
    "prezzo": {
     "tipo": "nd"
    },
@@ -6299,6 +6500,34 @@
   {
    "data": "2026-12-20",
    "ora": null,
+   "nome": "Concerto di Natale",
+   "luogo": "Piazza della Pace, Ciserano",
+   "sede": "Piazza della Pace",
+   "comune": "Ciserano",
+   "zona": "Bassa",
+   "categoria": "live",
+   "prezzo": {
+    "tipo": "gratis"
+   },
+   "fonte": "https://www.comune.ciserano.bg.it/vivere-il-comune/eventi/concerto-di-natale"
+  },
+  {
+   "data": "2026-12-20",
+   "ora": null,
+   "nome": "FESTA di NATALE - 20 DICEMBRE 2026",
+   "luogo": "Sotto il Monte Giovanni XXIII",
+   "sede": null,
+   "comune": "Sotto il Monte Giovanni XXIII",
+   "zona": "Isola",
+   "categoria": "sagra",
+   "prezzo": {
+    "tipo": "gratis"
+   },
+   "fonte": "https://www.comune.sottoilmontegiovannixxiii.bg.it/vivere-il-comune/eventi/festa-di-natale-20-dicembre-2026"
+  },
+  {
+   "data": "2026-12-20",
+   "ora": null,
    "nome": "Festa di Natale a Sotto il Monte",
    "luogo": "Sotto il Monte",
    "sede": null,
@@ -6323,6 +6552,20 @@
     "tipo": "nd"
    },
    "fonte": "https://www.bergamonews.it/evento/il-gusto-del-natale-a-strozza-giornata-in-compagnia/"
+  },
+  {
+   "data": "2026-12-20",
+   "ora": null,
+   "nome": "Natale in Contrada Montello",
+   "luogo": "Calusco d'Adda",
+   "sede": null,
+   "comune": "Calusco d'Adda",
+   "zona": "Isola",
+   "categoria": "natale",
+   "prezzo": {
+    "tipo": "nd"
+   },
+   "fonte": "https://www.comune.caluscodadda.bg.it/vivere-il-comune/eventi/natale-contrada-montello-1"
   },
   {
    "data": "2026-12-20",
@@ -6424,7 +6667,7 @@
    "sede": "Chiesa parrocchiale di San Nicola e San Lorenzo",
    "comune": "Gandino",
    "zona": "Valli",
-   "categoria": "live",
+   "categoria": "classica",
    "prezzo": {
     "tipo": "gratis"
    },
@@ -6439,7 +6682,7 @@
    "sede": "Teatro Donizetti",
    "comune": "Bergamo",
    "zona": "Centro",
-   "categoria": "live",
+   "categoria": "classica",
    "prezzo": {
     "tipo": "nd"
    },
@@ -6518,11 +6761,25 @@
    "sede": "Biblioteca bambini e ragazzi",
    "comune": "Treviglio",
    "zona": "Bassa",
-   "categoria": "altro",
+   "categoria": "laboratorio",
    "prezzo": {
     "tipo": "gratis"
    },
    "fonte": "https://www.comune.treviglio.bg.it/it/eventi/digeducati-dic-crea-la-tua-decorazione-natalizia-con-la-stampante-3d-736489-736490-736493-736494-736496-736498"
+  },
+  {
+   "data": "2026-12-22",
+   "ora": "16:30",
+   "nome": "LA PIUMA DI BABBO NATALE: Letture e Laboratorio per bambini ",
+   "luogo": "Biblioteca comunale, Cologno al Serio",
+   "sede": "Biblioteca comunale",
+   "comune": "Cologno al Serio",
+   "zona": "Bassa",
+   "categoria": "laboratorio",
+   "prezzo": {
+    "tipo": "nd"
+   },
+   "fonte": "https://www.comune.colognoalserio.bg.it/vivere-il-comune/eventi/la-piuma-di-babbo-natale-letture-e-laboratorio-per-bambini-4-8-anni"
   },
   {
    "data": "2026-12-22",
@@ -6532,7 +6789,7 @@
    "sede": "Biblioteca",
    "comune": "Albino",
    "zona": "Valli",
-   "categoria": "altro",
+   "categoria": "famiglia",
    "prezzo": {
     "tipo": "fisso",
     "valore": 1
@@ -6575,6 +6832,20 @@
     "musica dal vivo",
     "natale"
    ]
+  },
+  {
+   "data": "2026-12-22",
+   "ora": null,
+   "nome": "LABORATORI DI NATALE",
+   "luogo": "Terno d'Isola",
+   "sede": null,
+   "comune": "Terno d'Isola",
+   "zona": "Isola",
+   "categoria": "natale",
+   "prezzo": {
+    "tipo": "gratis"
+   },
+   "fonte": "https://www.comune.ternodisola.bg.it/vivere-il-comune/eventi/laboratori-di-natale"
   },
   {
    "data": "2026-12-22",
@@ -6631,7 +6902,7 @@
    "sede": null,
    "comune": "Urgnano",
    "zona": "Bassa",
-   "categoria": "altro",
+   "categoria": "natale",
    "prezzo": {
     "tipo": "nd"
    },
@@ -6645,7 +6916,7 @@
    "sede": "Municipio",
    "comune": "Cene",
    "zona": "Valli",
-   "categoria": "altro",
+   "categoria": "mostra",
    "prezzo": {
     "tipo": "gratis"
    },
@@ -6668,6 +6939,20 @@
    "keyword": [
     "rock"
    ]
+  },
+  {
+   "data": "2026-12-23",
+   "ora": null,
+   "nome": "Babbo Natale in tour",
+   "luogo": "Piazza della Pace, Ciserano",
+   "sede": "Piazza della Pace",
+   "comune": "Ciserano",
+   "zona": "Bassa",
+   "categoria": "natale",
+   "prezzo": {
+    "tipo": "gratis"
+   },
+   "fonte": "https://www.comune.ciserano.bg.it/vivere-il-comune/eventi/babbo-natale-tour"
   },
   {
    "data": "2026-12-23",
@@ -6755,7 +7040,7 @@
    "sede": "Atelier TreviglioMusei",
    "comune": "Treviglio",
    "zona": "Bassa",
-   "categoria": "altro",
+   "categoria": "mostra",
    "prezzo": {
     "tipo": "gratis"
    },
@@ -6843,7 +7128,7 @@
    "sede": "Piazza del Paradiso (ritrovo)",
    "comune": "Clusone",
    "zona": "Valli",
-   "categoria": "altro",
+   "categoria": "natale",
    "prezzo": {
     "tipo": "gratis"
    },
@@ -6886,7 +7171,7 @@
    "sede": "Centro storico",
    "comune": "Clusone",
    "zona": "Valli",
-   "categoria": "altro",
+   "categoria": "natale",
    "prezzo": {
     "tipo": "nd"
    },
@@ -7628,7 +7913,7 @@
    "sede": "Via Enrico Fermi",
    "comune": "Cene",
    "zona": "Valli",
-   "categoria": "live",
+   "categoria": "classica",
    "prezzo": {
     "tipo": "nd"
    },
@@ -7753,6 +8038,24 @@
    "keyword": [
     "anni 80",
     "cena live"
+   ]
+  },
+  {
+   "data": "2026-12-26",
+   "ora": "20:00",
+   "nome": "ChorusLife Volley Bergamo - Laica Cioccolato UYBA",
+   "luogo": "ChorusLife Arena, Bergamo",
+   "sede": "ChorusLife Arena",
+   "comune": "Bergamo",
+   "zona": "Centro",
+   "categoria": "sport",
+   "prezzo": {
+    "tipo": "nd"
+   },
+   "fonte": "https://www.instagram.com/p/DfrvmBJDdg9/",
+   "keyword": [
+    "pallavolo femminile",
+    "lvf a1"
    ]
   },
   {
@@ -8037,24 +8340,6 @@
   {
    "data": "2026-12-26",
    "ora": null,
-   "nome": "ChorusLife Volley Bergamo - Laica Cioccolato UYBA",
-   "luogo": "ChorusLife Arena, Bergamo",
-   "sede": "ChorusLife Arena",
-   "comune": "Bergamo",
-   "zona": "Centro",
-   "categoria": "sport",
-   "prezzo": {
-    "tipo": "nd"
-   },
-   "fonte": "https://www.instagram.com/p/DfrvmBJDdg9/",
-   "keyword": [
-    "pallavolo femminile",
-    "lvf a1"
-   ]
-  },
-  {
-   "data": "2026-12-26",
-   "ora": null,
    "nome": "Croma + Bar Florio",
    "luogo": "Zero Club, Bergamo",
    "sede": "Zero Club",
@@ -8297,7 +8582,7 @@
    "sede": "Piazza Tredici Martiri",
    "comune": "Lovere",
    "zona": "Valli",
-   "categoria": "altro",
+   "categoria": "natale",
    "prezzo": {
     "tipo": "nd"
    },
@@ -8332,7 +8617,7 @@
    "sede": "Pontile Parco Marinai d'Italia",
    "comune": "Lovere",
    "zona": "Valli",
-   "categoria": "altro",
+   "categoria": "natale",
    "prezzo": {
     "tipo": "nd"
    },
@@ -8366,7 +8651,7 @@
    "sede": "TNT Teatro Nuovo Treviglio",
    "comune": "Treviglio",
    "zona": "Bassa",
-   "categoria": "altro",
+   "categoria": "natale",
    "prezzo": {
     "tipo": "fisso",
     "valore": 7
@@ -8382,7 +8667,7 @@
    "sede": "Chiesa parrocchiale delle Fiorine",
    "comune": "Clusone",
    "zona": "Valli",
-   "categoria": "altro",
+   "categoria": "natale",
    "prezzo": {
     "tipo": "nd"
    },
@@ -8426,7 +8711,7 @@
    "sede": "Via Dordi, Gandellino",
    "comune": "Gandellino",
    "zona": "Valli",
-   "categoria": "live",
+   "categoria": "classica",
    "prezzo": {
     "tipo": "nd"
    },
@@ -8456,7 +8741,7 @@
    "sede": "MAT - Museo Arte Tempo",
    "comune": "Clusone",
    "zona": "Valli",
-   "categoria": "altro",
+   "categoria": "natale",
    "prezzo": {
     "tipo": "nd"
    },
@@ -8581,7 +8866,7 @@
    "sede": "Teatro Mons. Tomasini",
    "comune": "Clusone",
    "zona": "Valli",
-   "categoria": "altro",
+   "categoria": "natale",
    "prezzo": {
     "tipo": "fisso",
     "valore": 5
@@ -8642,7 +8927,7 @@
    "sede": "MAT - Museo Arte Tempo",
    "comune": "Clusone",
    "zona": "Valli",
-   "categoria": "altro",
+   "categoria": "natale",
    "prezzo": {
     "tipo": "nd"
    },
@@ -8657,7 +8942,7 @@
    "sede": "Via Centro, 1",
    "comune": "Piazzatorre",
    "zona": "Valli",
-   "categoria": "altro",
+   "categoria": "natale",
    "prezzo": {
     "tipo": "nd"
    },
@@ -8835,7 +9120,7 @@
    "sede": "Via Costa Magra 2, Gandellino",
    "comune": "Gandellino",
    "zona": "Valli",
-   "categoria": "live",
+   "categoria": "classica",
    "prezzo": {
     "tipo": "nd"
    },
@@ -8850,7 +9135,7 @@
    "sede": "Via IV Novembre, 3",
    "comune": "Piazzatorre",
    "zona": "Valli",
-   "categoria": "altro",
+   "categoria": "natale",
    "prezzo": {
     "tipo": "nd"
    },
@@ -8940,7 +9225,7 @@
    "sede": "Via Santa Maria, Albino",
    "comune": "Albino",
    "zona": "Valli",
-   "categoria": "live",
+   "categoria": "classica",
    "prezzo": {
     "tipo": "gratis"
    },
@@ -9106,7 +9391,7 @@
    "sede": "Via Sottocorna, Albino",
    "comune": "Albino",
    "zona": "Valli",
-   "categoria": "altro",
+   "categoria": "natale",
    "prezzo": {
     "tipo": "nd"
    },
@@ -9521,7 +9806,7 @@
    "sede": "Piazza Garibaldi",
    "comune": "Caravaggio",
    "zona": "Bassa",
-   "categoria": "altro",
+   "categoria": "natale",
    "prezzo": {
     "tipo": "gratis"
    },
@@ -9566,7 +9851,7 @@
    "sede": "Parrocchia di Sant’Antonio di Padova",
    "comune": "Peia",
    "zona": "Valli",
-   "categoria": "live",
+   "categoria": "classica",
    "prezzo": {
     "tipo": "nd"
    },

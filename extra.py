@@ -66,7 +66,7 @@ INTENTI = [
      "titolo": "Concerti a Bergamo e provincia: i prossimi live | Eventibergamo",
      "descr": "I prossimi concerti e live a Bergamo e provincia, dai club ai teatri alle piazze: chi suona, "
               "dove, a che ora e quanto costa.",
-     "ok": lambda e: e.get("categoria") == "live"},
+     "ok": lambda e: e.get("categoria") in ("live", "classica")},
     {"slug": "aperitivi", "h1": "Aperitivi", "em": "a Bergamo",
      "titolo": "Aperitivi a Bergamo: serate, dj set e musica all'ora dell'aperitivo | Eventibergamo",
      "descr": "Aperitivi con musica, dj set e serate nei locali di Bergamo e provincia: quelli che le fonti "
@@ -910,7 +910,8 @@ MESI_EN = ["January", "February", "March", "April", "May", "June", "July", "Augu
 CAT_EN = {"dj": "DJ sets & parties", "live": "Live music", "sagra": "Village festivals", "mostra": "Exhibitions",
           "cinema": "Film screenings", "mercatino": "Markets", "famiglia": "For kids", "aperitivo": "Aperitivo & bar nights",
           "sport": "Sport & outdoors", "teatro": "Theatre & shows", "laboratorio": "Workshops", "torneo": "Games & quizzes",
-          "danza": "Dance", "visita": "Guided tours", "incontro": "Talks & books", "altro": "Other", "cena": "Dinners & tastings"}
+          "danza": "Dance", "visita": "Guided tours", "incontro": "Talks & books", "altro": "Other", "cena": "Dinners & tastings",
+          "classica": "Classical, choirs & bands", "natale": "Christmas & Santa Lucia"}
 ZONE_EN = {"Centro": "Bergamo area", "Bassa": "Lowlands", "Valli": "Valleys & lakes", "Isola": "Isola"}
 
 

@@ -2238,7 +2238,7 @@ const SINONIMI = {
   techno: ["dj", "techno", "house", "elettronic"], house: ["dj", "house"], disco: ["dj", "discotec"], discoteca: ["dj", "discotec"],
   discoteche: ["dj", "discotec"], ballare: ["dj", "danza", "liscio", "latin"], party: ["dj", "party", "festa"], festa: ["festa", "sagra", "party"],
   bimbi: ["famiglia", "bambin", "laborator"], bambini: ["famiglia", "bambin", "laborator"], famiglie: ["famiglia", "bambin"], kids: ["famiglia", "bambin"],
-  concerto: ["live", "concert"], concerti: ["live", "concert"], musica: ["live", "dj", "musica"], band: ["live", "band"], jazz: ["jazz"],
+  concerto: ["live", "classica", "concert"], concerti: ["live", "classica", "concert"], coro: ["classica", "coro"], cori: ["classica", "cor"], gospel: ["classica", "gospel"], banda: ["classica", "band"], musica: ["live", "dj", "musica"], band: ["live", "band"], jazz: ["jazz"],
   teatro: ["teatro", "spettacol"], spettacolo: ["teatro", "spettacol"], comico: ["teatro", "comic", "cabaret"], cabaret: ["teatro", "cabaret", "comic"],
   cena: ["cena", "cenon", "degustaz"], mangiare: ["cena", "sagra", "food", "degustaz"], vino: ["vino", "degustaz", "enoteca", "cantina"],
   birra: ["birra", "beer", "brew"], aperitivo: ["aperitiv", "apericena", "spritz"], aperitivi: ["aperitiv", "apericena"],
@@ -2279,7 +2279,7 @@ function parolaOk(p, t) {
    Il giorno e i filtri sono quelli principali, in alto: qui non ce ne sono altri. */
 const DURATA = (e) => (e.categoria === "dj" ? 240 : ["mostra", "mercatino", "sagra"].includes(e.categoria) ? 300 : 120);
 // Tre famiglie di colore, con la legenda: la notte (dj, danza), la musica dal vivo, tutto il resto.
-const GRUPPO_ORARI = (c) => (["dj", "danza"].includes(c) ? "notte" : c === "live" ? "musica" : "altro");
+const GRUPPO_ORARI = (c) => (["dj", "danza"].includes(c) ? "notte" : ["live", "classica"].includes(c) ? "musica" : "altro");
 function grigliaHtml() {
   const sez = [...document.querySelectorAll("#app section.giorno[data-d]")].find((x) => !x.hidden);
   if (!sez) return '<p class="vuoto">Nessun evento con questi filtri.</p>';
