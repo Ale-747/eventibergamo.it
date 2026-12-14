@@ -8,17 +8,6 @@ X-WR-TIMEZONE:Europe/Rome
 REFRESH-INTERVAL;VALUE=DURATION:PT12H
 X-PUBLISHED-TTL:PT12H
 BEGIN:VEVENT
-UID:2026-11-13-luna-park-di-san-martino@eventibergamo.it
-DTSTAMP:20261113T000000Z
-DTSTART:20261113T133000Z
-DTEND:20261113T153000Z
-SUMMARY:Luna Park di San Martino
-LOCATION:Piazza Papa Giovanni Paolo II\, Alzano Lombardo
-DESCRIPTION:Prezzo n.d.. Orari e fonte: https://eventibergamo.it/2026/11/1
- 3-venerdi/
-URL:https://eventibergamo.it/2026/11/13-venerdi/
-END:VEVENT
-BEGIN:VEVENT
 UID:2026-11-14-luna-park-di-san-martino@eventibergamo.it
 DTSTAMP:20261114T000000Z
 DTSTART:20261114T133000Z
@@ -1097,8 +1086,8 @@ DTSTART:20261220T100000Z
 DTEND:20261220T120000Z
 SUMMARY:Pomeriggio dedicato ai più piccoli
 LOCATION:Piazza Tredici Martiri – Lovere\, Lovere
-DESCRIPTION:Prezzo n.d.. Orari e fonte: https://eventibergamo.it/evento/20
- 26-12-20-pomeriggio-dedicato-ai-piu-piccoli/
+DESCRIPTION:Ingresso gratis. Orari e fonte: https://eventibergamo.it/event
+ o/2026-12-20-pomeriggio-dedicato-ai-piu-piccoli/
 URL:https://eventibergamo.it/evento/2026-12-20-pomeriggio-dedicato-ai-piu-
  piccoli/
 END:VEVENT
@@ -1136,6 +1125,17 @@ DESCRIPTION:8€. Orari e fonte: https://eventibergamo.it/evento/2026-12-2
 URL:https://eventibergamo.it/evento/2026-12-21-natale-giramondo/
 END:VEVENT
 BEGIN:VEVENT
+UID:2026-12-22-laboratori-di-natale@eventibergamo.it
+DTSTAMP:20261213T165000Z
+DTSTART;VALUE=DATE:20261222
+DTEND;VALUE=DATE:20261223
+SUMMARY:LABORATORI DI NATALE PER BAMBINI 7/10 ANNI
+LOCATION:Terno d'Isola
+DESCRIPTION:Ingresso gratis. Orari e fonte: https://eventibergamo.it/event
+ o/2026-12-22-laboratori-di-natale/
+URL:https://eventibergamo.it/evento/2026-12-22-laboratori-di-natale/
+END:VEVENT
+BEGIN:VEVENT
 UID:2026-12-22-un-magico-natale-tutto-da-sfogliare@eventibergamo.it
 DTSTAMP:20261210T121400Z
 DTSTART:20261222T153000Z
@@ -1159,6 +1159,18 @@ DESCRIPTION:35€. Orari e fonte: https://eventibergamo.it/evento/2026-12-
 URL:https://eventibergamo.it/evento/2026-12-23-campus-invernale/
 END:VEVENT
 BEGIN:VEVENT
+UID:2026-12-23-ombre-sulla-neve-paesaggi-ad-acquerello@eventibergamo.it
+DTSTAMP:20261210T121400Z
+DTSTART:20261223T090000Z
+DTEND:20261223T103000Z
+SUMMARY:Ombre sulla neve. Paesaggi ad acquerello
+LOCATION:Atelier TreviglioMusei\, Treviglio
+DESCRIPTION:Ingresso gratis. Orari e fonte: https://eventibergamo.it/event
+ o/2026-12-23-ombre-sulla-neve-paesaggi-ad-acquerello/
+URL:https://eventibergamo.it/evento/2026-12-23-ombre-sulla-neve-paesaggi-a
+ d-acquerello/
+END:VEVENT
+BEGIN:VEVENT
 UID:2026-12-24-campus-invernale@eventibergamo.it
 DTSTAMP:20261211T121000Z
 DTSTART;VALUE=DATE:20261224
@@ -1168,6 +1180,18 @@ LOCATION:Cascina del Sole\, Carobbio degli Angeli
 DESCRIPTION:35€. Orari e fonte: https://eventibergamo.it/evento/2026-12-
  24-campus-invernale/
 URL:https://eventibergamo.it/evento/2026-12-24-campus-invernale/
+END:VEVENT
+BEGIN:VEVENT
+UID:2026-12-24-ombre-sulla-neve-paesaggi-ad-acquerello@eventibergamo.it
+DTSTAMP:20261211T121000Z
+DTSTART:20261224T090000Z
+DTEND:20261224T103000Z
+SUMMARY:Ombre sulla neve. Paesaggi ad acquerello
+LOCATION:Atelier TreviglioMusei\, Treviglio
+DESCRIPTION:Ingresso gratis. Orari e fonte: https://eventibergamo.it/event
+ o/2026-12-24-ombre-sulla-neve-paesaggi-ad-acquerello/
+URL:https://eventibergamo.it/evento/2026-12-24-ombre-sulla-neve-paesaggi-a
+ d-acquerello/
 END:VEVENT
 BEGIN:VEVENT
 UID:2026-12-24-natale-a-gandellino@eventibergamo.it
@@ -1190,5 +1214,40 @@ LOCATION:Centro storico\, Ardesio
 DESCRIPTION:Prezzo n.d.. Orari e fonte: https://eventibergamo.it/evento/20
  26-12-24-baby-christmas/
 URL:https://eventibergamo.it/evento/2026-12-24-baby-christmas/
+END:VEVENT
+BEGIN:VEVENT
+UID:2026-12-27-giro-pony-e-animazione-bimbi@eventibergamo.it
+DTSTAMP:20261214T121100Z
+DTSTART;VALUE=DATE:20261227
+DTEND;VALUE=DATE:20261228
+SUMMARY:Giro pony e animazione bimbi
+LOCATION:Cascina del Sole\, Carobbio degli Angeli
+DESCRIPTION:Prezzo n.d.. Orari e fonte: https://eventibergamo.it/evento/20
+ 26-12-27-giro-pony-e-animazione-bimbi/
+URL:https://eventibergamo.it/evento/2026-12-27-giro-pony-e-animazione-bimb
+ i/
+END:VEVENT
+BEGIN:VEVENT
+UID:2026-12-27-quante-storie-per-un-bambino@eventibergamo.it
+DTSTAMP:20261214T121100Z
+DTSTART:20261227T140000Z
+DTEND:20261227T153000Z
+SUMMARY:Quante storie per un bambino
+LOCATION:Museo Diocesano Adriano Bernareggi\, Bergamo
+DESCRIPTION:2€. Orari e fonte: https://eventibergamo.it/evento/2026-12-2
+ 7-quante-storie-per-un-bambino/
+URL:https://eventibergamo.it/evento/2026-12-27-quante-storie-per-un-bambin
+ o/
+END:VEVENT
+BEGIN:VEVENT
+UID:2026-12-27-detective-dellarte@eventibergamo.it
+DTSTAMP:20261214T121100Z
+DTSTART:20261227T143000Z
+DTEND:20261227T160000Z
+SUMMARY:Detective dell’arte
+LOCATION:Accademia Carrara\, Bergamo
+DESCRIPTION:5€. Orari e fonte: https://eventibergamo.it/evento/2026-12-2
+ 7-detective-dellarte/
+URL:https://eventibergamo.it/evento/2026-12-27-detective-dellarte/
 END:VEVENT
 END:VCALENDAR

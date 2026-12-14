@@ -8,17 +8,6 @@ X-WR-TIMEZONE:Europe/Rome
 REFRESH-INTERVAL;VALUE=DURATION:PT12H
 X-PUBLISHED-TTL:PT12H
 BEGIN:VEVENT
-UID:2026-11-13-afro-vibes@eventibergamo.it
-DTSTAMP:20261113T000000Z
-DTSTART:20261113T223000Z
-DTEND:20261114T023000Z
-SUMMARY:Afro Vibes
-LOCATION:Sabbie Mobili\, Chignolo d'Isola
-DESCRIPTION:Ingresso gratis. Orari e fonte: https://eventibergamo.it/2026/
- 11/13-venerdi/
-URL:https://eventibergamo.it/2026/11/13-venerdi/
-END:VEVENT
-BEGIN:VEVENT
 UID:2026-11-14-afro-grooves-one-night-two-vibes@eventibergamo.it
 DTSTAMP:20261114T000000Z
 DTSTART:20261114T223000Z
@@ -138,8 +127,19 @@ DTSTART:20261218T223000Z
 DTEND:20261219T030000Z
 SUMMARY:Hardcore Night - sala 2
 LOCATION:Sabbie Mobili\, Chignolo d'Isola
-DESCRIPTION:Prezzo n.d.. Orari e fonte: https://eventibergamo.it/evento/20
- 26-12-18-hardcore-night-sala-2/
+DESCRIPTION:Ingresso gratis. Orari e fonte: https://eventibergamo.it/event
+ o/2026-12-18-hardcore-night-sala-2/
 URL:https://eventibergamo.it/evento/2026-12-18-hardcore-night-sala-2/
+END:VEVENT
+BEGIN:VEVENT
+UID:2026-12-19-afro-reunion@eventibergamo.it
+DTSTAMP:20261214T121100Z
+DTSTART:20261219T223000Z
+DTEND:20261220T030000Z
+SUMMARY:Afro Reunion
+LOCATION:Sabbie Mobili\, Chignolo d'Isola
+DESCRIPTION:Prezzo n.d.. Orari e fonte: https://eventibergamo.it/evento/20
+ 26-12-19-afro-reunion/
+URL:https://eventibergamo.it/evento/2026-12-19-afro-reunion/
 END:VEVENT
 END:VCALENDAR

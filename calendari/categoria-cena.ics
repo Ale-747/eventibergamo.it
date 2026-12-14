@@ -8,17 +8,6 @@ X-WR-TIMEZONE:Europe/Rome
 REFRESH-INTERVAL;VALUE=DURATION:PT12H
 X-PUBLISHED-TTL:PT12H
 BEGIN:VEVENT
-UID:2026-11-13-pizzoccherata-e-karaoke-con-kararoby@eventibergamo.it
-DTSTAMP:20261113T000000Z
-DTSTART;VALUE=DATE:20261113
-DTEND;VALUE=DATE:20261114
-SUMMARY:Pizzoccherata e karaoke con Kararoby
-LOCATION:Le Pupe Bistrò\, Ambivere
-DESCRIPTION:20€. Orari e fonte: https://eventibergamo.it/2026/11/13-vene
- rdi/
-URL:https://eventibergamo.it/2026/11/13-venerdi/
-END:VEVENT
-BEGIN:VEVENT
 UID:2026-11-14-pulled-grilled@eventibergamo.it
 DTSTAMP:20261114T000000Z
 DTSTART:20261114T180000Z
@@ -867,6 +856,17 @@ DESCRIPTION:20€. Orari e fonte: https://eventibergamo.it/evento/2026-12-
 URL:https://eventibergamo.it/evento/2026-12-16-il-doge-che-tradi-venezia/
 END:VEVENT
 BEGIN:VEVENT
+UID:2026-12-17-canta-con-kespettacolo@eventibergamo.it
+DTSTAMP:20261214T121100Z
+DTSTART:20261217T200000Z
+DTEND:20261217T220000Z
+SUMMARY:Canta con Kespettacolo
+LOCATION:Casa Costez\, Bergamo
+DESCRIPTION:Prezzo n.d.. Orari e fonte: https://eventibergamo.it/evento/20
+ 26-12-17-canta-con-kespettacolo/
+URL:https://eventibergamo.it/evento/2026-12-17-canta-con-kespettacolo/
+END:VEVENT
+BEGIN:VEVENT
 UID:2026-12-18-cena-cantata-bell-atmosfera@eventibergamo.it
 DTSTAMP:20261207T161500Z
 DTSTART:20261218T200000Z
@@ -889,6 +889,18 @@ DESCRIPTION:Prezzo n.d.. Orari e fonte: https://eventibergamo.it/evento/20
  26-12-19-bell-atmosfera-cena-cantata/
 URL:https://eventibergamo.it/evento/2026-12-19-bell-atmosfera-cena-cantata
  /
+END:VEVENT
+BEGIN:VEVENT
+UID:2026-12-20-assaggi-e-racconti-in-cammino@eventibergamo.it
+DTSTAMP:20261214T121100Z
+DTSTART:20261220T080000Z
+DTEND:20261220T110000Z
+SUMMARY:Assaggi e Racconti in Cammino
+LOCATION:La Corte di San Tomé\, Almenno San Bartolomeo
+DESCRIPTION:Ingresso gratis. Orari e fonte: https://eventibergamo.it/event
+ o/2026-12-20-assaggi-e-racconti-in-cammino/
+URL:https://eventibergamo.it/evento/2026-12-20-assaggi-e-racconti-in-cammi
+ no/
 END:VEVENT
 BEGIN:VEVENT
 UID:2026-12-20-xmas-brunch-jazz@eventibergamo.it

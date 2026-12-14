@@ -8,17 +8,6 @@ X-WR-TIMEZONE:Europe/Rome
 REFRESH-INTERVAL;VALUE=DURATION:PT12H
 X-PUBLISHED-TTL:PT12H
 BEGIN:VEVENT
-UID:2026-11-13-spicy-con-4us-feffo-e-cucky@eventibergamo.it
-DTSTAMP:20261113T000000Z
-DTSTART;VALUE=DATE:20261113
-DTEND;VALUE=DATE:20261114
-SUMMARY:Spicy con 4US\, Feffo e Cucky
-LOCATION:CaPoGiRo Joy Club\, Curno
-DESCRIPTION:Prezzo n.d.. Orari e fonte: https://eventibergamo.it/2026/11/1
- 3-venerdi/
-URL:https://eventibergamo.it/2026/11/13-venerdi/
-END:VEVENT
-BEGIN:VEVENT
 UID:2026-11-14-tocame-con-gio-bona-e-cucky@eventibergamo.it
 DTSTAMP:20261114T000000Z
 DTSTART;VALUE=DATE:20261114
@@ -105,5 +94,27 @@ LOCATION:CaPoGiRo Joy Club\, Curno
 DESCRIPTION:Da 15€. Orari e fonte: https://eventibergamo.it/evento/2026-
  12-12-call-me-baby/
 URL:https://eventibergamo.it/evento/2026-12-12-call-me-baby/
+END:VEVENT
+BEGIN:VEVENT
+UID:2026-12-18-tocame@eventibergamo.it
+DTSTAMP:20261214T121100Z
+DTSTART:20261218T223000Z
+DTEND:20261219T023000Z
+SUMMARY:Tocame
+LOCATION:CaPoGiRo Joy Club\, Curno
+DESCRIPTION:Prezzo n.d.. Orari e fonte: https://eventibergamo.it/evento/20
+ 26-12-18-tocame/
+URL:https://eventibergamo.it/evento/2026-12-18-tocame/
+END:VEVENT
+BEGIN:VEVENT
+UID:2026-12-19-cliche@eventibergamo.it
+DTSTAMP:20261214T121100Z
+DTSTART:20261219T223000Z
+DTEND:20261220T023000Z
+SUMMARY:Cliché
+LOCATION:CaPoGiRo Joy Club\, Curno
+DESCRIPTION:Prezzo n.d.. Orari e fonte: https://eventibergamo.it/evento/20
+ 26-12-19-cliche/
+URL:https://eventibergamo.it/evento/2026-12-19-cliche/
 END:VEVENT
 END:VCALENDAR

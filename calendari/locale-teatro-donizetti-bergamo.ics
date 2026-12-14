@@ -8,17 +8,6 @@ X-WR-TIMEZONE:Europe/Rome
 REFRESH-INTERVAL;VALUE=DURATION:PT12H
 X-PUBLISHED-TTL:PT12H
 BEGIN:VEVENT
-UID:2026-11-13-donizetti-opera-l-esule-di-roma@eventibergamo.it
-DTSTAMP:20261113T000000Z
-DTSTART:20261113T190000Z
-DTEND:20261113T210000Z
-SUMMARY:Donizetti Opera: L'Esule di Roma
-LOCATION:Teatro Donizetti\, Bergamo
-DESCRIPTION:Prezzo n.d.. Orari e fonte: https://eventibergamo.it/2026/11/1
- 3-venerdi/
-URL:https://eventibergamo.it/2026/11/13-venerdi/
-END:VEVENT
-BEGIN:VEVENT
 UID:2026-11-15-donizetti-le-convenienze-teatrali@eventibergamo.it
 DTSTAMP:20261115T000000Z
 DTSTART:20261115T143000Z
@@ -184,6 +173,40 @@ DESCRIPTION:Da 30€. Orari e fonte: https://eventibergamo.it/2026/12/04-v
 URL:https://eventibergamo.it/2026/12/04-venerdi/
 END:VEVENT
 BEGIN:VEVENT
+UID:2026-12-05-la-favola-del-grinch-spettacolo@eventibergamo.it
+DTSTAMP:20261205T000000Z
+DTSTART:20261205T193000Z
+DTEND:20261205T213000Z
+SUMMARY:La favola del Grinch Spettacolo
+LOCATION:Teatro Donizetti\, Bergamo
+DESCRIPTION:Ingresso gratis. Orari e fonte: https://eventibergamo.it/2026/
+ 12/05-sabato/
+URL:https://eventibergamo.it/2026/12/05-sabato/
+END:VEVENT
+BEGIN:VEVENT
+UID:2026-12-06-la-danza-delle-libellule-spettacolo@eventibergamo.it
+DTSTAMP:20261207T152000Z
+DTSTART:20261206T143000Z
+DTEND:20261206T163000Z
+SUMMARY:La Danza delle Libellule Spettacolo
+LOCATION:Teatro Donizetti\, Bergamo
+DESCRIPTION:Prezzo n.d.. Orari e fonte: https://eventibergamo.it/evento/20
+ 26-12-06-la-danza-delle-libellule-spettacolo/
+URL:https://eventibergamo.it/evento/2026-12-06-la-danza-delle-libellule-sp
+ ettacolo/
+END:VEVENT
+BEGIN:VEVENT
+UID:2026-12-07-ghost-il-musical@eventibergamo.it
+DTSTAMP:20261207T152000Z
+DTSTART:20261207T193000Z
+DTEND:20261207T213000Z
+SUMMARY:Ghost il Musical
+LOCATION:Teatro Donizetti\, Bergamo
+DESCRIPTION:Prezzo n.d.. Orari e fonte: https://eventibergamo.it/evento/20
+ 26-12-07-ghost-il-musical/
+URL:https://eventibergamo.it/evento/2026-12-07-ghost-il-musical/
+END:VEVENT
+BEGIN:VEVENT
 UID:2026-12-10-the-watch-plays-genesis@eventibergamo.it
 DTSTAMP:20261207T152000Z
 DTSTART:20261210T193000Z
@@ -197,26 +220,27 @@ END:VEVENT
 BEGIN:VEVENT
 UID:2026-12-12-rosencrantz-e-guildenstern-sono-morti@eventibergamo.it
 DTSTAMP:20261211T121000Z
-DTSTART;VALUE=DATE:20261212
-DTEND;VALUE=DATE:20261213
+DTSTART:20261212T193000Z
+DTEND:20261212T213000Z
 SUMMARY:Rosencrantz e Guildenstern sono morti
 LOCATION:Teatro Donizetti\, Bergamo
-DESCRIPTION:Prezzo n.d.. Orari e fonte: https://eventibergamo.it/evento/20
- 26-12-12-rosencrantz-e-guildenstern-sono-morti/
+DESCRIPTION:45€. Orari e fonte: https://eventibergamo.it/evento/2026-12-
+ 12-rosencrantz-e-guildenstern-sono-morti/
 URL:https://eventibergamo.it/evento/2026-12-12-rosencrantz-e-guildenstern-
  sono-morti/
 END:VEVENT
 BEGIN:VEVENT
-UID:2026-12-12-rosencratz-e-guildenstern-sono-morti@eventibergamo.it
-DTSTAMP:20261207T161500Z
-DTSTART:20261212T193000Z
-DTEND:20261212T213000Z
-SUMMARY:La stagione di Prosa
+UID:2026-12-13-rosencrantz-e-guildenstern-sono-morti-spettacolo@eventiberg
+ amo.it
+DTSTAMP:20261211T121000Z
+DTSTART:20261213T143000Z
+DTEND:20261213T163000Z
+SUMMARY:Rosencrantz e Guildenstern sono morti Spettacolo
 LOCATION:Teatro Donizetti\, Bergamo
-DESCRIPTION:45€. Orari e fonte: https://eventibergamo.it/evento/2026-12-
- 12-rosencratz-e-guildenstern-sono-morti/
-URL:https://eventibergamo.it/evento/2026-12-12-rosencratz-e-guildenstern-s
- ono-morti/
+DESCRIPTION:Prezzo n.d.. Orari e fonte: https://eventibergamo.it/evento/20
+ 26-12-13-rosencrantz-e-guildenstern-sono-morti-spettacolo/
+URL:https://eventibergamo.it/evento/2026-12-13-rosencrantz-e-guildenstern-
+ sono-morti-spettacolo/
 END:VEVENT
 BEGIN:VEVENT
 UID:2026-12-14-luciano-canfora@eventibergamo.it
@@ -228,6 +252,31 @@ LOCATION:Teatro Donizetti\, Bergamo
 DESCRIPTION:12€. Orari e fonte: https://eventibergamo.it/evento/2026-12-
  14-luciano-canfora/
 URL:https://eventibergamo.it/evento/2026-12-14-luciano-canfora/
+END:VEVENT
+BEGIN:VEVENT
+UID:2026-12-15-rosencrantz-e-guildenstern-sono-morti-spettacolo@eventiberg
+ amo.it
+DTSTAMP:20261211T121000Z
+DTSTART:20261215T193000Z
+DTEND:20261215T213000Z
+SUMMARY:Rosencrantz e Guildenstern sono morti Spettacolo
+LOCATION:Teatro Donizetti\, Bergamo
+DESCRIPTION:Prezzo n.d.. Orari e fonte: https://eventibergamo.it/evento/20
+ 26-12-15-rosencrantz-e-guildenstern-sono-morti-spettacolo/
+URL:https://eventibergamo.it/evento/2026-12-15-rosencrantz-e-guildenstern-
+ sono-morti-spettacolo/
+END:VEVENT
+BEGIN:VEVENT
+UID:2026-12-16-rosencratz-e-guildenstern-sono-morti@eventibergamo.it
+DTSTAMP:20261207T161500Z
+DTSTART:20261216T193000Z
+DTEND:20261216T213000Z
+SUMMARY:Rosencrantz e Guildenstern sono morti Spettacolo
+LOCATION:Teatro Donizetti\, Bergamo
+DESCRIPTION:45€. Orari e fonte: https://eventibergamo.it/evento/2026-12-
+ 16-rosencratz-e-guildenstern-sono-morti/
+URL:https://eventibergamo.it/evento/2026-12-16-rosencratz-e-guildenstern-s
+ ono-morti/
 END:VEVENT
 BEGIN:VEVENT
 UID:2026-12-17-rosencratz-e-guildenstern-sono-morti@eventibergamo.it
@@ -253,6 +302,42 @@ DESCRIPTION:45€. Orari e fonte: https://eventibergamo.it/evento/2026-12-
  17-rosencratz-e-guildenstern-sono-morti-bergamo/
 URL:https://eventibergamo.it/evento/2026-12-17-rosencratz-e-guildenstern-s
  ono-morti-bergamo/
+END:VEVENT
+BEGIN:VEVENT
+UID:2026-12-18-rosencratz-e-guildenstern-sono-morti@eventibergamo.it
+DTSTAMP:20261207T161500Z
+DTSTART:20261218T193000Z
+DTEND:20261218T213000Z
+SUMMARY:Rosencrantz e Guildenstern sono morti Spettacolo
+LOCATION:Teatro Donizetti\, Bergamo
+DESCRIPTION:45€. Orari e fonte: https://eventibergamo.it/evento/2026-12-
+ 18-rosencratz-e-guildenstern-sono-morti/
+URL:https://eventibergamo.it/evento/2026-12-18-rosencratz-e-guildenstern-s
+ ono-morti/
+END:VEVENT
+BEGIN:VEVENT
+UID:2026-12-19-rosencratz-e-guildenstern-sono-morti@eventibergamo.it
+DTSTAMP:20261207T161500Z
+DTSTART:20261219T193000Z
+DTEND:20261219T213000Z
+SUMMARY:Rosencrantz e Guildenstern sono morti Spettacolo
+LOCATION:Teatro Donizetti\, Bergamo
+DESCRIPTION:45€. Orari e fonte: https://eventibergamo.it/evento/2026-12-
+ 19-rosencratz-e-guildenstern-sono-morti/
+URL:https://eventibergamo.it/evento/2026-12-19-rosencratz-e-guildenstern-s
+ ono-morti/
+END:VEVENT
+BEGIN:VEVENT
+UID:2026-12-20-rosencratz-e-guildenstern-sono-morti@eventibergamo.it
+DTSTAMP:20261207T161500Z
+DTSTART:20261220T143000Z
+DTEND:20261220T163000Z
+SUMMARY:Rosencrantz e Guildenstern sono morti Spettacolo
+LOCATION:Teatro Donizetti\, Bergamo
+DESCRIPTION:45€. Orari e fonte: https://eventibergamo.it/evento/2026-12-
+ 20-rosencratz-e-guildenstern-sono-morti/
+URL:https://eventibergamo.it/evento/2026-12-20-rosencratz-e-guildenstern-s
+ ono-morti/
 END:VEVENT
 BEGIN:VEVENT
 UID:2026-12-21-charleston-gospel-choir@eventibergamo.it

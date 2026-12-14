@@ -8,17 +8,6 @@ X-WR-TIMEZONE:Europe/Rome
 REFRESH-INTERVAL;VALUE=DURATION:PT12H
 X-PUBLISHED-TTL:PT12H
 BEGIN:VEVENT
-UID:2026-11-13-marco-aime@eventibergamo.it
-DTSTAMP:20261113T000000Z
-DTSTART:20261113T173000Z
-DTEND:20261113T193000Z
-SUMMARY:Marco Aime
-LOCATION:Auditorium CULT!\, Bergamo
-DESCRIPTION:Prezzo n.d.. Orari e fonte: https://eventibergamo.it/2026/11/1
- 3-venerdi/
-URL:https://eventibergamo.it/2026/11/13-venerdi/
-END:VEVENT
-BEGIN:VEVENT
 UID:2026-11-16-solo-per-la-maglia@eventibergamo.it
 DTSTAMP:20261116T000000Z
 DTSTART:20261116T194500Z
@@ -1163,6 +1152,32 @@ URL:https://eventibergamo.it/evento/2026-12-14-old-but-gold-riscopri-i-cla
  ssici-con-noi/
 END:VEVENT
 BEGIN:VEVENT
+UID:2026-12-14-restauro-architettonico-e-archeologia-il-progetto-del-museo
+ @eventibergamo.it
+DTSTAMP:20261214T121100Z
+DTSTART;VALUE=DATE:20261214
+DTEND;VALUE=DATE:20261215
+SUMMARY:Restauro architettonico e archeologia: il progetto del Museo
+LOCATION:Aula B02\, Campus di Ingegneria\, viale G. Marconi 5\, Dalmine
+DESCRIPTION:Prezzo n.d.. Orari e fonte: https://eventibergamo.it/evento/20
+ 26-12-14-restauro-architettonico-e-archeologia-il-progetto-del-museo/
+URL:https://eventibergamo.it/evento/2026-12-14-restauro-architettonico-e-a
+ rcheologia-il-progetto-del-museo/
+END:VEVENT
+BEGIN:VEVENT
+UID:2026-12-14-speranze-paradossi-e-timori-nellera-del-disincanto@eventibe
+ rgamo.it
+DTSTAMP:20261214T121100Z
+DTSTART;VALUE=DATE:20261214
+DTEND;VALUE=DATE:20261215
+SUMMARY:Speranze\, paradossi e timori nell’era del disincanto
+LOCATION:Teatro Greppi\, via Greppi 6\, Bergamo
+DESCRIPTION:Prezzo n.d.. Orari e fonte: https://eventibergamo.it/evento/20
+ 26-12-14-speranze-paradossi-e-timori-nellera-del-disincanto/
+URL:https://eventibergamo.it/evento/2026-12-14-speranze-paradossi-e-timori
+ -nellera-del-disincanto/
+END:VEVENT
+BEGIN:VEVENT
 UID:2026-12-14-il-salotto-della-lingua@eventibergamo.it
 DTSTAMP:20261207T161500Z
 DTSTART:20261214T133000Z
@@ -1463,7 +1478,7 @@ UID:2026-12-17-una-ragazza-di-citta-di-margaret-harkness@eventibergamo.it
 DTSTAMP:20261207T161500Z
 DTSTART:20261217T163000Z
 DTEND:20261217T180000Z
-SUMMARY:Una ragazza di città
+SUMMARY:Una ragazza di città di Margaret Harkness
 LOCATION:Biblioteca Tiraboschi - Sala Mimmo Boninelli\, Bergamo
 DESCRIPTION:Ingresso gratis. Orari e fonte: https://eventibergamo.it/event
  o/2026-12-17-una-ragazza-di-citta-di-margaret-harkness/
@@ -1762,6 +1777,17 @@ URL:https://eventibergamo.it/evento/2026-12-20-commemorazione-tredici-mart
  iri/
 END:VEVENT
 BEGIN:VEVENT
+UID:2026-12-20-natale-in-jazz-2026@eventibergamo.it
+DTSTAMP:20261212T121000Z
+DTSTART:20261220T170000Z
+DTEND:20261220T190000Z
+SUMMARY:Natale in Jazz 2026
+LOCATION:Sala degli Affreschi - Accademia Tadini\, Lovere
+DESCRIPTION:Ingresso gratis. Orari e fonte: https://eventibergamo.it/event
+ o/2026-12-20-natale-in-jazz-2026/
+URL:https://eventibergamo.it/evento/2026-12-20-natale-in-jazz-2026/
+END:VEVENT
+BEGIN:VEVENT
 UID:2026-12-20-onlife-una-serata-in-gioco@eventibergamo.it
 DTSTAMP:20261207T161500Z
 DTSTART:20261220T193000Z
@@ -1875,5 +1901,28 @@ LOCATION:Piazza Umberto I\, Sarnico
 DESCRIPTION:Prezzo n.d.. Orari e fonte: https://eventibergamo.it/evento/20
  26-12-24-auguri-di-natale/
 URL:https://eventibergamo.it/evento/2026-12-24-auguri-di-natale/
+END:VEVENT
+BEGIN:VEVENT
+UID:2026-12-27-arimo-e-la-magia-del-natale-a-lovere@eventibergamo.it
+DTSTAMP:20261211T160700Z
+DTSTART:20261227T140000Z
+DTEND:20261227T170000Z
+SUMMARY:Arimo e la magia del natale a Lovere
+LOCATION:Piazza Tredici Martiri\, Lovere
+DESCRIPTION:Prezzo n.d.. Orari e fonte: https://eventibergamo.it/evento/20
+ 26-12-27-arimo-e-la-magia-del-natale-a-lovere/
+URL:https://eventibergamo.it/evento/2026-12-27-arimo-e-la-magia-del-natale
+ -a-lovere/
+END:VEVENT
+BEGIN:VEVENT
+UID:2026-12-27-natale-con-dickens@eventibergamo.it
+DTSTAMP:20261211T160700Z
+DTSTART:20261227T140000Z
+DTEND:20261227T160000Z
+SUMMARY:Natale con Dickens
+LOCATION:Pontile Parco Marinai d'Italia - Lovere\, Lovere
+DESCRIPTION:Prezzo n.d.. Orari e fonte: https://eventibergamo.it/evento/20
+ 26-12-27-natale-con-dickens/
+URL:https://eventibergamo.it/evento/2026-12-27-natale-con-dickens/
 END:VEVENT
 END:VCALENDAR

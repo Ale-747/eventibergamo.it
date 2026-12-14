@@ -8,17 +8,6 @@ X-WR-TIMEZONE:Europe/Rome
 REFRESH-INTERVAL;VALUE=DURATION:PT12H
 X-PUBLISHED-TTL:PT12H
 BEGIN:VEVENT
-UID:2026-11-13-la-rocca-del-mistero@eventibergamo.it
-DTSTAMP:20261113T000000Z
-DTSTART:20261113T200000Z
-DTEND:20261113T220000Z
-SUMMARY:La Rocca del Mistero
-LOCATION:Rocca Albani\, Urgnano
-DESCRIPTION:12€. Orari e fonte: https://eventibergamo.it/2026/11/13-vene
- rdi/
-URL:https://eventibergamo.it/2026/11/13-venerdi/
-END:VEVENT
-BEGIN:VEVENT
 UID:2026-11-14-la-rocca-del-mistero@eventibergamo.it
 DTSTAMP:20261114T000000Z
 DTSTART:20261114T200000Z
@@ -816,6 +805,18 @@ DESCRIPTION:Prezzo n.d.. Orari e fonte: https://eventibergamo.it/evento/20
 URL:https://eventibergamo.it/evento/2026-12-14-scuole-al-luna-park/
 END:VEVENT
 BEGIN:VEVENT
+UID:2026-12-14-visita-guidata-alla-citta-di-padova@eventibergamo.it
+DTSTAMP:20261214T121100Z
+DTSTART;VALUE=DATE:20261214
+DTEND;VALUE=DATE:20261215
+SUMMARY:Visita guidata alla Città di Padova
+LOCATION:Bariano
+DESCRIPTION:Prezzo n.d.. Orari e fonte: https://eventibergamo.it/evento/20
+ 26-12-14-visita-guidata-alla-citta-di-padova/
+URL:https://eventibergamo.it/evento/2026-12-14-visita-guidata-alla-citta-d
+ i-padova/
+END:VEVENT
+BEGIN:VEVENT
 UID:2026-12-14-visita-a-ravasio-caffe-e-al-nuovo-museo-del-caffe@eventiber
  gamo.it
 DTSTAMP:20261207T161500Z
@@ -1221,5 +1222,134 @@ DESCRIPTION:20€. Orari e fonte: https://eventibergamo.it/evento/2026-12-
  26-i-capolavori-della-collezione-di-palazzo-moroni/
 URL:https://eventibergamo.it/evento/2026-12-26-i-capolavori-della-collezio
  ne-di-palazzo-moroni/
+END:VEVENT
+BEGIN:VEVENT
+UID:2026-12-27-visita-guidata@eventibergamo.it
+DTSTAMP:20261214T121100Z
+DTSTART:20261227T090000Z
+DTEND:20261227T150000Z
+SUMMARY:Visita guidata
+LOCATION:Museo Storico Militare\, Schilpario
+DESCRIPTION:Prezzo n.d.. Orari e fonte: https://eventibergamo.it/evento/20
+ 26-12-27-visita-guidata/
+URL:https://eventibergamo.it/evento/2026-12-27-visita-guidata/
+END:VEVENT
+BEGIN:VEVENT
+UID:2026-12-27-visita-guidata-schilpario@eventibergamo.it
+DTSTAMP:20261214T121100Z
+DTSTART:20261227T100000Z
+DTEND:20261227T130000Z
+SUMMARY:Visita guidata
+LOCATION:Miniera Gaffione\, Schilpario
+DESCRIPTION:Prezzo n.d.. Orari e fonte: https://eventibergamo.it/evento/20
+ 26-12-27-visita-guidata-schilpario/
+URL:https://eventibergamo.it/evento/2026-12-27-visita-guidata-schilpario/
+END:VEVENT
+BEGIN:VEVENT
+UID:2026-12-27-visita-guidata-gandino@eventibergamo.it
+DTSTAMP:20261214T121100Z
+DTSTART:20261227T130000Z
+DTEND:20261227T180000Z
+SUMMARY:Visita guidata
+LOCATION:Museo Basilica di Gandino\, Gandino
+DESCRIPTION:Prezzo n.d.. Orari e fonte: https://eventibergamo.it/evento/20
+ 26-12-27-visita-guidata-gandino/
+URL:https://eventibergamo.it/evento/2026-12-27-visita-guidata-gandino/
+END:VEVENT
+BEGIN:VEVENT
+UID:2026-12-27-i-tessuti-della-collezione-sul-filo-di-una-storia@eventiber
+ gamo.it
+DTSTAMP:20261214T121100Z
+DTSTART:20261227T133000Z
+DTEND:20261227T143000Z
+SUMMARY:I tessuti della collezione: sul filo di una storia
+LOCATION:Palazzo Moroni\, Bergamo
+DESCRIPTION:12€. Orari e fonte: https://eventibergamo.it/evento/2026-12-
+ 27-i-tessuti-della-collezione-sul-filo-di-una-storia/
+URL:https://eventibergamo.it/evento/2026-12-27-i-tessuti-della-collezione-
+ sul-filo-di-una-storia/
+END:VEVENT
+BEGIN:VEVENT
+UID:2026-12-27-visita-guidata-al-borgo-antico@eventibergamo.it
+DTSTAMP:20261214T121100Z
+DTSTART:20261227T140000Z
+DTEND:20261227T160000Z
+SUMMARY:Visita guidata al Borgo antico
+LOCATION:Piazza Tredici Martiri\, Lovere
+DESCRIPTION:Prezzo n.d.. Orari e fonte: https://eventibergamo.it/evento/20
+ 26-12-27-visita-guidata-al-borgo-antico/
+URL:https://eventibergamo.it/evento/2026-12-27-visita-guidata-al-borgo-ant
+ ico/
+END:VEVENT
+BEGIN:VEVENT
+UID:2026-12-27-visite-guidate-al-museo-del-tessile@eventibergamo.it
+DTSTAMP:20261214T121100Z
+DTSTART:20261227T140000Z
+DTEND:20261227T160000Z
+SUMMARY:Visite guidate al Museo del Tessile
+LOCATION:Via Antonio Locatelli\, 29\, Leffe\, Leffe
+DESCRIPTION:Prezzo n.d.. Orari e fonte: https://eventibergamo.it/evento/20
+ 26-12-27-visite-guidate-al-museo-del-tessile/
+URL:https://eventibergamo.it/evento/2026-12-27-visite-guidate-al-museo-del
+ -tessile/
+END:VEVENT
+BEGIN:VEVENT
+UID:2026-12-27-la-sistina-di-lallio@eventibergamo.it
+DTSTAMP:20261214T121100Z
+DTSTART:20261227T143000Z
+DTEND:20261227T160000Z
+SUMMARY:La Sistina di Lallio
+LOCATION:Chiesa di San Bernardino\, Lallio
+DESCRIPTION:Prezzo n.d.. Orari e fonte: https://eventibergamo.it/evento/20
+ 26-12-27-la-sistina-di-lallio/
+URL:https://eventibergamo.it/evento/2026-12-27-la-sistina-di-lallio/
+END:VEVENT
+BEGIN:VEVENT
+UID:2026-12-27-visita-guidata-alla-casa-dell-orfano@eventibergamo.it
+DTSTAMP:20261214T121100Z
+DTSTART:20261227T143000Z
+DTEND:20261227T170000Z
+SUMMARY:Visita guidata alla Casa dell'Orfano
+LOCATION:Casa dell'Orfano\, Clusone
+DESCRIPTION:Ingresso gratis. Orari e fonte: https://eventibergamo.it/event
+ o/2026-12-27-visita-guidata-alla-casa-dell-orfano/
+URL:https://eventibergamo.it/evento/2026-12-27-visita-guidata-alla-casa-de
+ ll-orfano/
+END:VEVENT
+BEGIN:VEVENT
+UID:2026-12-27-dalla-terra-alluniverso-al-planetario@eventibergamo.it
+DTSTAMP:20261214T121100Z
+DTSTART:20261227T144500Z
+DTEND:20261227T154000Z
+SUMMARY:Dalla Terra all’Universo al Planetario
+LOCATION:Parco Astronomico La Torre del Sole\, Brembate di Sopra
+DESCRIPTION:15€. Orari e fonte: https://eventibergamo.it/evento/2026-12-
+ 27-dalla-terra-alluniverso-al-planetario/
+URL:https://eventibergamo.it/evento/2026-12-27-dalla-terra-alluniverso-al-
+ planetario/
+END:VEVENT
+BEGIN:VEVENT
+UID:2026-12-27-i-capolavori-della-collezione-di-palazzo-moroni@eventiberga
+ mo.it
+DTSTAMP:20261214T121100Z
+DTSTART:20261227T150000Z
+DTEND:20261227T160000Z
+SUMMARY:I capolavori della collezione di Palazzo Moroni
+LOCATION:Palazzo Moroni\, Bergamo
+DESCRIPTION:20€. Orari e fonte: https://eventibergamo.it/evento/2026-12-
+ 27-i-capolavori-della-collezione-di-palazzo-moroni/
+URL:https://eventibergamo.it/evento/2026-12-27-i-capolavori-della-collezio
+ ne-di-palazzo-moroni/
+END:VEVENT
+BEGIN:VEVENT
+UID:2026-12-27-occhi-al-cielo@eventibergamo.it
+DTSTAMP:20261214T121100Z
+DTSTART:20261227T160000Z
+DTEND:20261227T173000Z
+SUMMARY:Occhi al Cielo
+LOCATION:Parco Astronomico La Torre del Sole\, Brembate di Sopra
+DESCRIPTION:15€. Orari e fonte: https://eventibergamo.it/evento/2026-12-
+ 27-occhi-al-cielo/
+URL:https://eventibergamo.it/evento/2026-12-27-occhi-al-cielo/
 END:VEVENT
 END:VCALENDAR

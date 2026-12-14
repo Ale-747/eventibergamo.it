@@ -8,39 +8,6 @@ X-WR-TIMEZONE:Europe/Rome
 REFRESH-INTERVAL;VALUE=DURATION:PT12H
 X-PUBLISHED-TTL:PT12H
 BEGIN:VEVENT
-UID:2026-11-13-the-hazzard-country-dance@eventibergamo.it
-DTSTAMP:20261113T000000Z
-DTSTART:20261113T190000Z
-DTEND:20261113T210000Z
-SUMMARY:The Hazzard Country Dance
-LOCATION:NXT Station\, Bergamo
-DESCRIPTION:Ingresso gratis. Orari e fonte: https://eventibergamo.it/2026/
- 11/13-venerdi/
-URL:https://eventibergamo.it/2026/11/13-venerdi/
-END:VEVENT
-BEGIN:VEVENT
-UID:2026-11-13-festival-di-chitarra-e-liuteria@eventibergamo.it
-DTSTAMP:20261113T000000Z
-DTSTART:20261113T193000Z
-DTEND:20261113T213000Z
-SUMMARY:Festival di chitarra e liuteria
-LOCATION:Filandone\, Martinengo
-DESCRIPTION:Ingresso gratis. Orari e fonte: https://eventibergamo.it/2026/
- 11/13-venerdi/
-URL:https://eventibergamo.it/2026/11/13-venerdi/
-END:VEVENT
-BEGIN:VEVENT
-UID:2026-11-13-afro-vibes@eventibergamo.it
-DTSTAMP:20261113T000000Z
-DTSTART:20261113T223000Z
-DTEND:20261114T023000Z
-SUMMARY:Afro Vibes
-LOCATION:Sabbie Mobili\, Chignolo d'Isola
-DESCRIPTION:Ingresso gratis. Orari e fonte: https://eventibergamo.it/2026/
- 11/13-venerdi/
-URL:https://eventibergamo.it/2026/11/13-venerdi/
-END:VEVENT
-BEGIN:VEVENT
 UID:2026-11-14-le-cannibale-set-elettronici-a-gres@eventibergamo.it
 DTSTAMP:20261114T000000Z
 DTSTART:20261114T190000Z
@@ -2741,7 +2708,7 @@ DTSTAMP:20261205T000000Z
 DTSTART:20261205T193000Z
 DTEND:20261205T213000Z
 SUMMARY:La favola del Grinch Spettacolo
-LOCATION:Teatro Gaetano Donizetti\, Bergamo
+LOCATION:Teatro Donizetti\, Bergamo
 DESCRIPTION:Ingresso gratis. Orari e fonte: https://eventibergamo.it/2026/
  12/05-sabato/
 URL:https://eventibergamo.it/2026/12/05-sabato/
@@ -5300,6 +5267,42 @@ URL:https://eventibergamo.it/evento/2026-12-13-djset-by-dj-potto-no-filter
  -aperiskifo-edition/
 END:VEVENT
 BEGIN:VEVENT
+UID:2026-12-14-servire-la-vita-servire-la-pace@eventibergamo.it
+DTSTAMP:20261214T121100Z
+DTSTART;VALUE=DATE:20261214
+DTEND;VALUE=DATE:20261215
+SUMMARY:Servire la vita\, servire la pace
+LOCATION:Cineteatro San Fedele\, Calusco d'Adda
+DESCRIPTION:Ingresso gratis. Orari e fonte: https://eventibergamo.it/event
+ o/2026-12-14-servire-la-vita-servire-la-pace/
+URL:https://eventibergamo.it/evento/2026-12-14-servire-la-vita-servire-la-
+ pace/
+END:VEVENT
+BEGIN:VEVENT
+UID:2026-12-14-viaggio-con-le-lingue-del-mondo@eventibergamo.it
+DTSTAMP:20261214T121100Z
+DTSTART;VALUE=DATE:20261214
+DTEND;VALUE=DATE:20261215
+SUMMARY:Viaggio con le lingue del mondo
+LOCATION:Bariano
+DESCRIPTION:Ingresso gratis. Orari e fonte: https://eventibergamo.it/event
+ o/2026-12-14-viaggio-con-le-lingue-del-mondo/
+URL:https://eventibergamo.it/evento/2026-12-14-viaggio-con-le-lingue-del-m
+ ondo/
+END:VEVENT
+BEGIN:VEVENT
+UID:2026-12-14-mostra-di-presepi-xxvii-edizione@eventibergamo.it
+DTSTAMP:20261214T121100Z
+DTSTART:20261214T063000Z
+DTEND:20261214T083000Z
+SUMMARY:Mostra di presepi – XXVII edizione
+LOCATION:Basilica di S. Martino e S. Maria Assunta\, Treviglio
+DESCRIPTION:Ingresso gratis. Orari e fonte: https://eventibergamo.it/event
+ o/2026-12-14-mostra-di-presepi-xxvii-edizione/
+URL:https://eventibergamo.it/evento/2026-12-14-mostra-di-presepi-xxvii-edi
+ zione/
+END:VEVENT
+BEGIN:VEVENT
 UID:2026-12-14-visita-a-ravasio-caffe-e-al-nuovo-museo-del-caffe@eventiber
  gamo.it
 DTSTAMP:20261207T161500Z
@@ -5311,6 +5314,17 @@ DESCRIPTION:Ingresso gratis. Orari e fonte: https://eventibergamo.it/event
  o/2026-12-14-visita-a-ravasio-caffe-e-al-nuovo-museo-del-caffe/
 URL:https://eventibergamo.it/evento/2026-12-14-visita-a-ravasio-caffe-e-al
  -nuovo-museo-del-caffe/
+END:VEVENT
+BEGIN:VEVENT
+UID:2026-12-14-artoteca-in-biblioteca@eventibergamo.it
+DTSTAMP:20261214T121100Z
+DTSTART:20261214T080000Z
+DTEND:20261214T100000Z
+SUMMARY:Artoteca in biblioteca
+LOCATION:Biblioteca di Treviolo\, Treviolo
+DESCRIPTION:Ingresso gratis. Orari e fonte: https://eventibergamo.it/event
+ o/2026-12-14-artoteca-in-biblioteca/
+URL:https://eventibergamo.it/evento/2026-12-14-artoteca-in-biblioteca/
 END:VEVENT
 BEGIN:VEVENT
 UID:2026-12-14-il-salotto-della-lingua@eventibergamo.it
@@ -5337,6 +5351,17 @@ URL:https://eventibergamo.it/evento/2026-12-14-gruppo-di-lettura-pomeridia
  no-dicembre-2026/
 END:VEVENT
 BEGIN:VEVENT
+UID:2026-12-14-mail-art-in-action@eventibergamo.it
+DTSTAMP:20261214T121100Z
+DTSTART:20261214T140000Z
+DTEND:20261214T160000Z
+SUMMARY:Mail Art in action
+LOCATION:Museo dei Tasso e della Storia postale\, Camerata Cornello
+DESCRIPTION:Ingresso gratis. Orari e fonte: https://eventibergamo.it/event
+ o/2026-12-14-mail-art-in-action/
+URL:https://eventibergamo.it/evento/2026-12-14-mail-art-in-action/
+END:VEVENT
+BEGIN:VEVENT
 UID:2026-12-14-bibliostorie-2026@eventibergamo.it
 DTSTAMP:20261213T165000Z
 DTSTART:20261214T153000Z
@@ -5346,6 +5371,17 @@ LOCATION:Sotto il Monte Giovanni XXIII
 DESCRIPTION:Ingresso gratis. Orari e fonte: https://eventibergamo.it/event
  o/2026-12-14-bibliostorie-2026/
 URL:https://eventibergamo.it/evento/2026-12-14-bibliostorie-2026/
+END:VEVENT
+BEGIN:VEVENT
+UID:2026-12-14-through-her-lens@eventibergamo.it
+DTSTAMP:20261214T121100Z
+DTSTART:20261214T160000Z
+DTEND:20261214T180000Z
+SUMMARY:Through Her Lens
+LOCATION:The Place\, Bergamo
+DESCRIPTION:Ingresso gratis. Orari e fonte: https://eventibergamo.it/event
+ o/2026-12-14-through-her-lens/
+URL:https://eventibergamo.it/evento/2026-12-14-through-her-lens/
 END:VEVENT
 BEGIN:VEVENT
 UID:2026-12-14-gruppo-di-lettura-del-lunedi@eventibergamo.it
@@ -5369,6 +5405,41 @@ LOCATION:Biblioteca Tiraboschi - Sala Mimmo Boninelli\, Bergamo
 DESCRIPTION:Ingresso gratis. Orari e fonte: https://eventibergamo.it/event
  o/2026-12-14-vilette/
 URL:https://eventibergamo.it/evento/2026-12-14-vilette/
+END:VEVENT
+BEGIN:VEVENT
+UID:2026-12-14-impronta-e-segno-i-sigilli-da-materia-a-documento@eventiber
+ gamo.it
+DTSTAMP:20261214T121100Z
+DTSTART:20261214T170000Z
+DTEND:20261214T190000Z
+SUMMARY:Impronta e Segno. I sigilli: da materia a documento
+LOCATION:Biblioteca Civica Angelo Mai di Bergamo\, Bergamo
+DESCRIPTION:Ingresso gratis. Orari e fonte: https://eventibergamo.it/event
+ o/2026-12-14-impronta-e-segno-i-sigilli-da-materia-a-documento/
+URL:https://eventibergamo.it/evento/2026-12-14-impronta-e-segno-i-sigilli-
+ da-materia-a-documento/
+END:VEVENT
+BEGIN:VEVENT
+UID:2026-12-14-krizia@eventibergamo.it
+DTSTAMP:20261214T121100Z
+DTSTART:20261214T170000Z
+DTEND:20261214T190000Z
+SUMMARY:Krizia
+LOCATION:Ex Ateneo - Città Alta\, Bergamo
+DESCRIPTION:Ingresso gratis. Orari e fonte: https://eventibergamo.it/event
+ o/2026-12-14-krizia/
+URL:https://eventibergamo.it/evento/2026-12-14-krizia/
+END:VEVENT
+BEGIN:VEVENT
+UID:2026-12-14-abitare-linverno@eventibergamo.it
+DTSTAMP:20261214T121100Z
+DTSTART:20261214T180000Z
+DTEND:20261214T200000Z
+SUMMARY:Abitare l’inverno
+LOCATION:Amoarte Sofi Gallery\, Bergamo
+DESCRIPTION:Ingresso gratis. Orari e fonte: https://eventibergamo.it/event
+ o/2026-12-14-abitare-linverno/
+URL:https://eventibergamo.it/evento/2026-12-14-abitare-linverno/
 END:VEVENT
 BEGIN:VEVENT
 UID:2026-12-15-un-gruppo-di-consigli-di-lettura-libri-che-lasciano-il-segn
@@ -5746,7 +5817,7 @@ UID:2026-12-17-una-ragazza-di-citta-di-margaret-harkness@eventibergamo.it
 DTSTAMP:20261207T161500Z
 DTSTART:20261217T163000Z
 DTEND:20261217T180000Z
-SUMMARY:Una ragazza di città
+SUMMARY:Una ragazza di città di Margaret Harkness
 LOCATION:Biblioteca Tiraboschi - Sala Mimmo Boninelli\, Bergamo
 DESCRIPTION:Ingresso gratis. Orari e fonte: https://eventibergamo.it/event
  o/2026-12-17-una-ragazza-di-citta-di-margaret-harkness/
@@ -6136,6 +6207,17 @@ LOCATION:Sul territorio del Comune di Albino\, Albino
 DESCRIPTION:Ingresso gratis. Orari e fonte: https://eventibergamo.it/event
  o/2026-12-18-e-tu-piccola-betlemme/
 URL:https://eventibergamo.it/evento/2026-12-18-e-tu-piccola-betlemme/
+END:VEVENT
+BEGIN:VEVENT
+UID:2026-12-18-hardcore-night-sala-2@eventibergamo.it
+DTSTAMP:20261209T120700Z
+DTSTART:20261218T223000Z
+DTEND:20261219T030000Z
+SUMMARY:Hardcore Night - sala 2
+LOCATION:Sabbie Mobili\, Chignolo d'Isola
+DESCRIPTION:Ingresso gratis. Orari e fonte: https://eventibergamo.it/event
+ o/2026-12-18-hardcore-night-sala-2/
+URL:https://eventibergamo.it/evento/2026-12-18-hardcore-night-sala-2/
 END:VEVENT
 BEGIN:VEVENT
 UID:2026-12-19-djset-by-joe-balo@eventibergamo.it
@@ -6623,6 +6705,18 @@ URL:https://eventibergamo.it/evento/2026-12-20-domenica-20-dicembre-villag
  gio-di-natale/
 END:VEVENT
 BEGIN:VEVENT
+UID:2026-12-20-assaggi-e-racconti-in-cammino@eventibergamo.it
+DTSTAMP:20261214T121100Z
+DTSTART:20261220T080000Z
+DTEND:20261220T110000Z
+SUMMARY:Assaggi e Racconti in Cammino
+LOCATION:La Corte di San Tomé\, Almenno San Bartolomeo
+DESCRIPTION:Ingresso gratis. Orari e fonte: https://eventibergamo.it/event
+ o/2026-12-20-assaggi-e-racconti-in-cammino/
+URL:https://eventibergamo.it/evento/2026-12-20-assaggi-e-racconti-in-cammi
+ no/
+END:VEVENT
+BEGIN:VEVENT
 UID:2026-12-20-metti-in-moto-la-solidarieta-auto-moto-raduno-solidale@even
  tibergamo.it
 DTSTAMP:20261210T121400Z
@@ -6645,6 +6739,18 @@ LOCATION:Castello di Pagazzano\, Pagazzano
 DESCRIPTION:Ingresso gratis. Orari e fonte: https://eventibergamo.it/event
  o/2026-12-20-natale-in-castello/
 URL:https://eventibergamo.it/evento/2026-12-20-natale-in-castello/
+END:VEVENT
+BEGIN:VEVENT
+UID:2026-12-20-pomeriggio-dedicato-ai-piu-piccoli@eventibergamo.it
+DTSTAMP:20261211T121000Z
+DTSTART:20261220T100000Z
+DTEND:20261220T120000Z
+SUMMARY:Pomeriggio dedicato ai più piccoli
+LOCATION:Piazza Tredici Martiri – Lovere\, Lovere
+DESCRIPTION:Ingresso gratis. Orari e fonte: https://eventibergamo.it/event
+ o/2026-12-20-pomeriggio-dedicato-ai-piu-piccoli/
+URL:https://eventibergamo.it/evento/2026-12-20-pomeriggio-dedicato-ai-piu-
+ piccoli/
 END:VEVENT
 BEGIN:VEVENT
 UID:2026-12-20-villaggio-di-natale-e-spettacolo-pirotecnico@eventibergamo.
@@ -6715,6 +6821,17 @@ DESCRIPTION:Ingresso gratis. Orari e fonte: https://eventibergamo.it/event
 URL:https://eventibergamo.it/evento/2026-12-20-musica-26-sapori/
 END:VEVENT
 BEGIN:VEVENT
+UID:2026-12-20-natale-in-jazz-2026@eventibergamo.it
+DTSTAMP:20261212T121000Z
+DTSTART:20261220T170000Z
+DTEND:20261220T190000Z
+SUMMARY:Natale in Jazz 2026
+LOCATION:Sala degli Affreschi - Accademia Tadini\, Lovere
+DESCRIPTION:Ingresso gratis. Orari e fonte: https://eventibergamo.it/event
+ o/2026-12-20-natale-in-jazz-2026/
+URL:https://eventibergamo.it/evento/2026-12-20-natale-in-jazz-2026/
+END:VEVENT
+BEGIN:VEVENT
 UID:2026-12-20-festa-del-volontariato-2026-venerdi-18-dicembre-2026-ore-2@
  eventibergamo.it
 DTSTAMP:20261213T165000Z
@@ -6766,7 +6883,7 @@ UID:2026-12-22-laboratori-di-natale@eventibergamo.it
 DTSTAMP:20261213T165000Z
 DTSTART;VALUE=DATE:20261222
 DTEND;VALUE=DATE:20261223
-SUMMARY:LABORATORI DI NATALE
+SUMMARY:LABORATORI DI NATALE PER BAMBINI 7/10 ANNI
 LOCATION:Terno d'Isola
 DESCRIPTION:Ingresso gratis. Orari e fonte: https://eventibergamo.it/event
  o/2026-12-22-laboratori-di-natale/
@@ -6824,7 +6941,7 @@ BEGIN:VEVENT
 UID:2026-12-23-ombre-sulla-neve-paesaggi-ad-acquerello@eventibergamo.it
 DTSTAMP:20261210T121400Z
 DTSTART:20261223T090000Z
-DTEND:20261223T110000Z
+DTEND:20261223T103000Z
 SUMMARY:Ombre sulla neve. Paesaggi ad acquerello
 LOCATION:Atelier TreviglioMusei\, Treviglio
 DESCRIPTION:Ingresso gratis. Orari e fonte: https://eventibergamo.it/event
@@ -6894,13 +7011,24 @@ BEGIN:VEVENT
 UID:2026-12-24-ombre-sulla-neve-paesaggi-ad-acquerello@eventibergamo.it
 DTSTAMP:20261211T121000Z
 DTSTART:20261224T090000Z
-DTEND:20261224T110000Z
+DTEND:20261224T103000Z
 SUMMARY:Ombre sulla neve. Paesaggi ad acquerello
 LOCATION:Atelier TreviglioMusei\, Treviglio
 DESCRIPTION:Ingresso gratis. Orari e fonte: https://eventibergamo.it/event
  o/2026-12-24-ombre-sulla-neve-paesaggi-ad-acquerello/
 URL:https://eventibergamo.it/evento/2026-12-24-ombre-sulla-neve-paesaggi-a
  d-acquerello/
+END:VEVENT
+BEGIN:VEVENT
+UID:2026-12-24-messa-e-ritrovo@eventibergamo.it
+DTSTAMP:20261214T121100Z
+DTSTART:20261224T090000Z
+DTEND:20261224T110000Z
+SUMMARY:Messa e ritrovo
+LOCATION:Piazza Castello\, Palosco
+DESCRIPTION:Ingresso gratis. Orari e fonte: https://eventibergamo.it/event
+ o/2026-12-24-messa-e-ritrovo/
+URL:https://eventibergamo.it/evento/2026-12-24-messa-e-ritrovo/
 END:VEVENT
 BEGIN:VEVENT
 UID:2026-12-24-vista-da-vicino-madonna-col-bambino-e-san-giovannino@eventi
@@ -7055,5 +7183,77 @@ LOCATION:Al Campe\, Isola di Fondra
 DESCRIPTION:Ingresso gratis. Orari e fonte: https://eventibergamo.it/event
  o/2026-12-26-after-christmas-night/
 URL:https://eventibergamo.it/evento/2026-12-26-after-christmas-night/
+END:VEVENT
+BEGIN:VEVENT
+UID:2026-12-27-djset-by-dj-chicco-no-filter@eventibergamo.it
+DTSTAMP:20261214T121100Z
+DTSTART;VALUE=DATE:20261227
+DTEND;VALUE=DATE:20261228
+SUMMARY:Djset by Dj Chicco (No Filter)
+LOCATION:Jam Live Studio\, Nembro
+DESCRIPTION:Ingresso gratis. Orari e fonte: https://eventibergamo.it/event
+ o/2026-12-27-djset-by-dj-chicco-no-filter/
+URL:https://eventibergamo.it/evento/2026-12-27-djset-by-dj-chicco-no-filte
+ r/
+END:VEVENT
+BEGIN:VEVENT
+UID:2026-12-27-mercatino-dell-antiquariato-e-dell-ingegno-italiano@eventib
+ ergamo.it
+DTSTAMP:20261214T121100Z
+DTSTART:20261227T080000Z
+DTEND:20261227T160000Z
+SUMMARY:Mercatino dell'antiquariato e dell'ingegno italiano
+LOCATION:Viale Papa Giovanni XXIII\, San Pellegrino Terme
+DESCRIPTION:Ingresso gratis. Orari e fonte: https://eventibergamo.it/event
+ o/2026-12-27-mercatino-dell-antiquariato-e-dell-ingegno-italiano/
+URL:https://eventibergamo.it/evento/2026-12-27-mercatino-dell-antiquariato
+ -e-dell-ingegno-italiano/
+END:VEVENT
+BEGIN:VEVENT
+UID:2026-12-27-visita-guidata-alla-casa-dell-orfano@eventibergamo.it
+DTSTAMP:20261214T121100Z
+DTSTART:20261227T143000Z
+DTEND:20261227T170000Z
+SUMMARY:Visita guidata alla Casa dell'Orfano
+LOCATION:Casa dell'Orfano\, Clusone
+DESCRIPTION:Ingresso gratis. Orari e fonte: https://eventibergamo.it/event
+ o/2026-12-27-visita-guidata-alla-casa-dell-orfano/
+URL:https://eventibergamo.it/evento/2026-12-27-visita-guidata-alla-casa-de
+ ll-orfano/
+END:VEVENT
+BEGIN:VEVENT
+UID:2026-12-27-concerto-di-natale-presezzo@eventibergamo.it
+DTSTAMP:20261214T121100Z
+DTSTART:20261227T150000Z
+DTEND:20261227T170000Z
+SUMMARY:Concerto di Natale
+LOCATION:Parrocchia dei Santi Fermo e Rustico\, Presezzo
+DESCRIPTION:Ingresso gratis. Orari e fonte: https://eventibergamo.it/event
+ o/2026-12-27-concerto-di-natale-presezzo/
+URL:https://eventibergamo.it/evento/2026-12-27-concerto-di-natale-presezzo
+ /
+END:VEVENT
+BEGIN:VEVENT
+UID:2026-12-27-nella-notte-la-luce@eventibergamo.it
+DTSTAMP:20261214T121100Z
+DTSTART:20261227T150000Z
+DTEND:20261227T163000Z
+SUMMARY:Nella notte la Luce
+LOCATION:Chiesa di San Giovanni Evangelista - Ogna\, Villa D'Ogna
+DESCRIPTION:Ingresso gratis. Orari e fonte: https://eventibergamo.it/event
+ o/2026-12-27-nella-notte-la-luce/
+URL:https://eventibergamo.it/evento/2026-12-27-nella-notte-la-luce/
+END:VEVENT
+BEGIN:VEVENT
+UID:2026-12-27-concerto-natale-mille-mondi@eventibergamo.it
+DTSTAMP:20261211T160700Z
+DTSTART:20261227T200000Z
+DTEND:20261227T220000Z
+SUMMARY:Concerto "Natale mille mondi"
+LOCATION:Parrocchia di Santa Maria Assunta\, Brembate di Sopra
+DESCRIPTION:Ingresso gratis. Orari e fonte: https://eventibergamo.it/event
+ o/2026-12-27-concerto-natale-mille-mondi/
+URL:https://eventibergamo.it/evento/2026-12-27-concerto-natale-mille-mondi
+ /
 END:VEVENT
 END:VCALENDAR
