@@ -8,17 +8,6 @@ X-WR-TIMEZONE:Europe/Rome
 REFRESH-INTERVAL;VALUE=DURATION:PT12H
 X-PUBLISHED-TTL:PT12H
 BEGIN:VEVENT
-UID:2026-11-14-donizetti-opera-alahor-in-granata@eventibergamo.it
-DTSTAMP:20261114T000000Z
-DTSTART:20261114T190000Z
-DTEND:20261114T210000Z
-SUMMARY:Donizetti Opera: Alahor in Granata
-LOCATION:Teatro Sociale\, Bergamo
-DESCRIPTION:Da 65€. Orari e fonte: https://eventibergamo.it/2026/11/14-s
- abato/
-URL:https://eventibergamo.it/2026/11/14-sabato/
-END:VEVENT
-BEGIN:VEVENT
 UID:2026-11-22-alahor-in-granata@eventibergamo.it
 DTSTAMP:20261122T000000Z
 DTSTART:20261122T143000Z
@@ -85,5 +74,27 @@ LOCATION:Teatro Sociale\, Bergamo
 DESCRIPTION:Prezzo n.d.. Orari e fonte: https://eventibergamo.it/evento/20
  26-12-12-boudchart-in-bergamo/
 URL:https://eventibergamo.it/evento/2026-12-12-boudchart-in-bergamo/
+END:VEVENT
+BEGIN:VEVENT
+UID:2026-12-19-messiah@eventibergamo.it
+DTSTAMP:20261207T161500Z
+DTSTART:20261219T170000Z
+DTEND:20261219T190000Z
+SUMMARY:Messiah
+LOCATION:Teatro Sociale\, Bergamo
+DESCRIPTION:Da 20€. Orari e fonte: https://eventibergamo.it/evento/2026-
+ 12-19-messiah/
+URL:https://eventibergamo.it/evento/2026-12-19-messiah/
+END:VEVENT
+BEGIN:VEVENT
+UID:2026-12-27-concerto-di-natale@eventibergamo.it
+DTSTAMP:20261211T160700Z
+DTSTART:20261227T143000Z
+DTEND:20261227T160000Z
+SUMMARY:Concerto di Natale
+LOCATION:Teatro Sociale\, Bergamo
+DESCRIPTION:20€. Orari e fonte: https://eventibergamo.it/evento/2026-12-
+ 27-concerto-di-natale/
+URL:https://eventibergamo.it/evento/2026-12-27-concerto-di-natale/
 END:VEVENT
 END:VCALENDAR

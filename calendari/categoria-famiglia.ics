@@ -8,17 +8,6 @@ X-WR-TIMEZONE:Europe/Rome
 REFRESH-INTERVAL;VALUE=DURATION:PT12H
 X-PUBLISHED-TTL:PT12H
 BEGIN:VEVENT
-UID:2026-11-14-luna-park-di-san-martino@eventibergamo.it
-DTSTAMP:20261114T000000Z
-DTSTART:20261114T133000Z
-DTEND:20261114T153000Z
-SUMMARY:Luna Park di San Martino
-LOCATION:Piazza Papa Giovanni Paolo II\, Alzano Lombardo
-DESCRIPTION:Prezzo n.d.. Orari e fonte: https://eventibergamo.it/2026/11/1
- 4-sabato/
-URL:https://eventibergamo.it/2026/11/14-sabato/
-END:VEVENT
-BEGIN:VEVENT
 UID:2026-11-15-luna-park-di-san-martino@eventibergamo.it
 DTSTAMP:20261115T000000Z
 DTSTART:20261115T133000Z
@@ -1032,6 +1021,18 @@ DESCRIPTION:Prezzo n.d.. Orari e fonte: https://eventibergamo.it/evento/20
 URL:https://eventibergamo.it/evento/2026-12-19-crea-il-tuo-babbo-natale/
 END:VEVENT
 BEGIN:VEVENT
+UID:2026-12-19-tulipania-e-altre-fiabe-bergamasche@eventibergamo.it
+DTSTAMP:20261215T121400Z
+DTSTART:20261219T153000Z
+DTEND:20261219T173000Z
+SUMMARY:Tulipania e altre fiabe bergamasche
+LOCATION:Ninfea Social Club\, Sorisole
+DESCRIPTION:Ingresso gratis. Orari e fonte: https://eventibergamo.it/event
+ o/2026-12-19-tulipania-e-altre-fiabe-bergamasche/
+URL:https://eventibergamo.it/evento/2026-12-19-tulipania-e-altre-fiabe-ber
+ gamasche/
+END:VEVENT
+BEGIN:VEVENT
 UID:2026-12-20-giro-pony-e-animazione-bimbi@eventibergamo.it
 DTSTAMP:20261207T161500Z
 DTSTART;VALUE=DATE:20261220
@@ -1112,6 +1113,18 @@ LOCATION:Centro storico\, Treviglio
 DESCRIPTION:Ingresso gratis. Orari e fonte: https://eventibergamo.it/event
  o/2026-12-20-un-canto-dincanto-va-su/
 URL:https://eventibergamo.it/evento/2026-12-20-un-canto-dincanto-va-su/
+END:VEVENT
+BEGIN:VEVENT
+UID:2026-12-20-magic-winter-con-furgomamme@eventibergamo.it
+DTSTAMP:20261215T121400Z
+DTSTART:20261220T160000Z
+DTEND:20261220T180000Z
+SUMMARY:Magic Winter con Furgomamme
+LOCATION:Ninfea Social Club\, Sorisole
+DESCRIPTION:Ingresso gratis. Orari e fonte: https://eventibergamo.it/event
+ o/2026-12-20-magic-winter-con-furgomamme/
+URL:https://eventibergamo.it/evento/2026-12-20-magic-winter-con-furgomamme
+ /
 END:VEVENT
 BEGIN:VEVENT
 UID:2026-12-21-natale-giramondo@eventibergamo.it
@@ -1249,5 +1262,27 @@ LOCATION:Accademia Carrara\, Bergamo
 DESCRIPTION:5€. Orari e fonte: https://eventibergamo.it/evento/2026-12-2
  7-detective-dellarte/
 URL:https://eventibergamo.it/evento/2026-12-27-detective-dellarte/
+END:VEVENT
+BEGIN:VEVENT
+UID:2026-12-28-agri-camp-invernale@eventibergamo.it
+DTSTAMP:20261215T121400Z
+DTSTART;VALUE=DATE:20261228
+DTEND;VALUE=DATE:20261229
+SUMMARY:Agri-Camp invernale
+LOCATION:Agriturismo Sadira\, Calusco d'Adda
+DESCRIPTION:Prezzo n.d.. Orari e fonte: https://eventibergamo.it/evento/20
+ 26-12-28-agri-camp-invernale/
+URL:https://eventibergamo.it/evento/2026-12-28-agri-camp-invernale/
+END:VEVENT
+BEGIN:VEVENT
+UID:2026-12-28-campus-invernale@eventibergamo.it
+DTSTAMP:20261215T121400Z
+DTSTART;VALUE=DATE:20261228
+DTEND;VALUE=DATE:20261229
+SUMMARY:Campus invernale
+LOCATION:Cascina del Sole\, Carobbio degli Angeli
+DESCRIPTION:35€. Orari e fonte: https://eventibergamo.it/evento/2026-12-
+ 28-campus-invernale/
+URL:https://eventibergamo.it/evento/2026-12-28-campus-invernale/
 END:VEVENT
 END:VCALENDAR

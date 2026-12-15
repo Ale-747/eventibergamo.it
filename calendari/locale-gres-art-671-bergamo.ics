@@ -8,28 +8,6 @@ X-WR-TIMEZONE:Europe/Rome
 REFRESH-INTERVAL;VALUE=DURATION:PT12H
 X-PUBLISHED-TTL:PT12H
 BEGIN:VEVENT
-UID:2026-11-14-open-all-utopia-x-gres-art-671@eventibergamo.it
-DTSTAMP:20261114T000000Z
-DTSTART;VALUE=DATE:20261114
-DTEND;VALUE=DATE:20261115
-SUMMARY:Open All: utōpia x gres art 671
-LOCATION:gres art 671\, Bergamo
-DESCRIPTION:Prezzo n.d.. Orari e fonte: https://eventibergamo.it/2026/11/1
- 4-sabato/
-URL:https://eventibergamo.it/2026/11/14-sabato/
-END:VEVENT
-BEGIN:VEVENT
-UID:2026-11-14-le-cannibale-set-elettronici-a-gres@eventibergamo.it
-DTSTAMP:20261114T000000Z
-DTSTART:20261114T190000Z
-DTEND:20261114T230000Z
-SUMMARY:Le Cannibale: set elettronici a gres+
-LOCATION:Gres art 671\, Bergamo
-DESCRIPTION:Ingresso gratis. Orari e fonte: https://eventibergamo.it/2026/
- 11/14-sabato/
-URL:https://eventibergamo.it/2026/11/14-sabato/
-END:VEVENT
-BEGIN:VEVENT
 UID:2026-11-17-odissea-terra-abitare-il-futuro@eventibergamo.it
 DTSTAMP:20261117T000000Z
 DTSTART:20261117T170000Z
@@ -138,6 +116,17 @@ LOCATION:Gres art 671\, Bergamo
 DESCRIPTION:Prezzo n.d.. Orari e fonte: https://eventibergamo.it/evento/20
  26-12-14-museum-dreams/
 URL:https://eventibergamo.it/evento/2026-12-14-museum-dreams/
+END:VEVENT
+BEGIN:VEVENT
+UID:2026-12-15-museum-dreams@eventibergamo.it
+DTSTAMP:20261215T121400Z
+DTSTART:20261215T150000Z
+DTEND:20261215T170000Z
+SUMMARY:Museum Dreams
+LOCATION:Gres art 671\, Bergamo
+DESCRIPTION:Prezzo n.d.. Orari e fonte: https://eventibergamo.it/evento/20
+ 26-12-15-museum-dreams/
+URL:https://eventibergamo.it/evento/2026-12-15-museum-dreams/
 END:VEVENT
 BEGIN:VEVENT
 UID:2026-12-16-pratica-yoga@eventibergamo.it

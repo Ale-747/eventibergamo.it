@@ -8,17 +8,6 @@ X-WR-TIMEZONE:Europe/Rome
 REFRESH-INTERVAL;VALUE=DURATION:PT12H
 X-PUBLISHED-TTL:PT12H
 BEGIN:VEVENT
-UID:2026-11-14-radio-80-in-concerto@eventibergamo.it
-DTSTAMP:20261114T000000Z
-DTSTART:20261114T203000Z
-DTEND:20261114T223000Z
-SUMMARY:Radio 80 in concerto
-LOCATION:Like It\, Cenate Sotto
-DESCRIPTION:Prezzo n.d.. Orari e fonte: https://eventibergamo.it/2026/11/1
- 4-sabato/
-URL:https://eventibergamo.it/2026/11/14-sabato/
-END:VEVENT
-BEGIN:VEVENT
 UID:2026-11-20-tributo-moda-sensazione-moda@eventibergamo.it
 DTSTAMP:20261120T000000Z
 DTSTART:20261120T203000Z
@@ -105,6 +94,18 @@ LOCATION:Like It\, Cenate Sotto
 DESCRIPTION:Ingresso gratis. Orari e fonte: https://eventibergamo.it/event
  o/2026-12-12-cena-cantata-dj-set/
 URL:https://eventibergamo.it/evento/2026-12-12-cena-cantata-dj-set/
+END:VEVENT
+BEGIN:VEVENT
+UID:2026-12-19-cena-cantata-con-bellatmosfera@eventibergamo.it
+DTSTAMP:20261207T161500Z
+DTSTART:20261219T193000Z
+DTEND:20261219T220000Z
+SUMMARY:Cena cantata Bell'Atmosfera
+LOCATION:Like It\, Cenate Sotto
+DESCRIPTION:Prezzo n.d.. Orari e fonte: https://eventibergamo.it/evento/20
+ 26-12-19-cena-cantata-con-bellatmosfera/
+URL:https://eventibergamo.it/evento/2026-12-19-cena-cantata-con-bellatmosf
+ era/
 END:VEVENT
 BEGIN:VEVENT
 UID:2026-12-22-serata-di-natale@eventibergamo.it

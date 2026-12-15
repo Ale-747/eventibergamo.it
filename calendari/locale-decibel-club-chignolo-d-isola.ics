@@ -8,17 +8,6 @@ X-WR-TIMEZONE:Europe/Rome
 REFRESH-INTERVAL;VALUE=DURATION:PT12H
 X-PUBLISHED-TTL:PT12H
 BEGIN:VEVENT
-UID:2026-11-14-latin-night-con-dj-steve-romei@eventibergamo.it
-DTSTAMP:20261114T000000Z
-DTSTART:20261114T210000Z
-DTEND:20261115T010000Z
-SUMMARY:Latin night con Dj Steve Romei
-LOCATION:Decibel Club\, Chignolo d'Isola
-DESCRIPTION:13€. Orari e fonte: https://eventibergamo.it/2026/11/14-saba
- to/
-URL:https://eventibergamo.it/2026/11/14-sabato/
-END:VEVENT
-BEGIN:VEVENT
 UID:2026-11-15-latino-360-e-bachata-sensual@eventibergamo.it
 DTSTAMP:20261115T000000Z
 DTSTART:20261115T203000Z
@@ -231,12 +220,24 @@ DESCRIPTION:10€. Orari e fonte: https://eventibergamo.it/evento/2026-12-
 URL:https://eventibergamo.it/evento/2026-12-13-bachata-sensual-sala-1/
 END:VEVENT
 BEGIN:VEVENT
+UID:2026-12-18-weekend-latino-al-decibel-club@eventibergamo.it
+DTSTAMP:20261215T121400Z
+DTSTART;VALUE=DATE:20261218
+DTEND;VALUE=DATE:20261219
+SUMMARY:Weekend Latino al Decibel Club
+LOCATION:Decibel Club\, Chignolo D'isola
+DESCRIPTION:Prezzo n.d.. Orari e fonte: https://eventibergamo.it/evento/20
+ 26-12-18-weekend-latino-al-decibel-club/
+URL:https://eventibergamo.it/evento/2026-12-18-weekend-latino-al-decibel-c
+ lub/
+END:VEVENT
+BEGIN:VEVENT
 UID:2026-12-20-social-salsa-100x100@eventibergamo.it
 DTSTAMP:20261209T120700Z
 DTSTART:20261220T133000Z
 DTEND:20261220T180000Z
-SUMMARY:LatinoAmericano con Dj Andry J
-LOCATION:Decibel Club\, Chignolo D'isola
+SUMMARY:Social Salsa 100x100
+LOCATION:Decibel Club\, Chignolo d'Isola
 DESCRIPTION:10€. Orari e fonte: https://eventibergamo.it/evento/2026-12-
  20-social-salsa-100x100/
 URL:https://eventibergamo.it/evento/2026-12-20-social-salsa-100x100/

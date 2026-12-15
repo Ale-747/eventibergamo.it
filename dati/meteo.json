@@ -1,20 +1,13 @@
 {
  "_generato_da": "tools/meteo.py",
- "aggiornato": "2026-12-14T12:11+01:00",
+ "aggiornato": "2026-12-15T12:13+01:00",
  "fonte": "Open-Meteo.com (CC BY 4.0)",
  "giorni": {
-  "2026-12-14": {
-   "icona": "⛅",
-   "testo": "parzialmente nuvoloso",
-   "max": 9,
-   "min": -1,
-   "pioggia": 0
-  },
   "2026-12-15": {
-   "icona": "⛅",
-   "testo": "parzialmente nuvoloso",
+   "icona": "☁️",
+   "testo": "nuvoloso",
    "max": 10,
-   "min": 1,
+   "min": 0,
    "pioggia": 0
   },
   "2026-12-16": {
@@ -28,91 +21,98 @@
    "icona": "🌧️",
    "testo": "pioggia",
    "max": 6,
-   "min": 4,
-   "pioggia": 77
+   "min": 3,
+   "pioggia": 98
   },
   "2026-12-18": {
    "icona": "🌧️",
    "testo": "pioggia",
-   "max": 7,
+   "max": 8,
    "min": 4,
    "pioggia": 100
   },
   "2026-12-19": {
    "icona": "🌧️",
    "testo": "pioggia",
-   "max": 8,
+   "max": 9,
    "min": 6,
-   "pioggia": 92
+   "pioggia": 100
   },
   "2026-12-20": {
-   "icona": "⛈️",
-   "testo": "temporale",
-   "max": 10,
-   "min": 7,
-   "pioggia": 97
+   "icona": "🌧️",
+   "testo": "pioggia",
+   "max": 9,
+   "min": 6,
+   "pioggia": 100
   },
   "2026-12-21": {
-   "icona": "🌦️",
-   "testo": "pioviggine",
-   "max": 8,
-   "min": 1,
-   "pioggia": 67
+   "icona": "☁️",
+   "testo": "nuvoloso",
+   "max": 9,
+   "min": 2,
+   "pioggia": 83
   },
   "2026-12-22": {
    "icona": "🌦️",
    "testo": "pioviggine",
-   "max": 7,
-   "min": -3,
-   "pioggia": 20
+   "max": 8,
+   "min": 1,
+   "pioggia": 31
   },
   "2026-12-23": {
-   "icona": "⛅",
-   "testo": "parzialmente nuvoloso",
-   "max": 6,
-   "min": -3,
-   "pioggia": 14
+   "icona": "🌦️",
+   "testo": "pioviggine",
+   "max": 5,
+   "min": 0,
+   "pioggia": 29
   },
   "2026-12-24": {
-   "icona": "☀️",
-   "testo": "sereno",
-   "max": 7,
-   "min": -4,
-   "pioggia": 12
-  },
-  "2026-12-25": {
-   "icona": "⛅",
-   "testo": "parzialmente nuvoloso",
-   "max": 7,
-   "min": -4,
-   "pioggia": 13
-  },
-  "2026-12-26": {
    "icona": "☁️",
    "testo": "nuvoloso",
-   "max": 8,
+   "max": 7,
    "min": -1,
-   "pioggia": 11
+   "pioggia": 15
   },
-  "2026-12-27": {
+  "2026-12-25": {
    "icona": "☀️",
    "testo": "sereno",
-   "max": 10,
-   "min": 1,
-   "pioggia": 21
+   "max": 7,
+   "min": -2,
+   "pioggia": 8
+  },
+  "2026-12-26": {
+   "icona": "☀️",
+   "testo": "sereno",
+   "max": 7,
+   "min": -5,
+   "pioggia": 9
+  },
+  "2026-12-27": {
+   "icona": "🌤️",
+   "testo": "poco nuvoloso",
+   "max": 6,
+   "min": -5,
+   "pioggia": 29
   },
   "2026-12-28": {
    "icona": "☁️",
    "testo": "nuvoloso",
-   "max": 9,
+   "max": 5,
    "min": -2,
-   "pioggia": 25
+   "pioggia": 29
   },
   "2026-12-29": {
-   "icona": "🌧️",
-   "testo": "pioggia",
+   "icona": "☁️",
+   "testo": "nuvoloso",
+   "max": 5,
+   "min": -2,
+   "pioggia": 16
+  },
+  "2026-12-30": {
+   "icona": "🌤️",
+   "testo": "poco nuvoloso",
    "max": 6,
-   "min": 2,
+   "min": 1,
    "pioggia": null
   }
  }

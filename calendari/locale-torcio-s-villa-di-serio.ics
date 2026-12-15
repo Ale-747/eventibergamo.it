@@ -8,17 +8,6 @@ X-WR-TIMEZONE:Europe/Rome
 REFRESH-INTERVAL;VALUE=DURATION:PT12H
 X-PUBLISHED-TTL:PT12H
 BEGIN:VEVENT
-UID:2026-11-14-le-cattive-idee-live@eventibergamo.it
-DTSTAMP:20261114T000000Z
-DTSTART:20261114T203000Z
-DTEND:20261114T223000Z
-SUMMARY:Le Cattive Idee live
-LOCATION:Torcio's Live\, Villa di Serio
-DESCRIPTION:Prezzo n.d.. Orari e fonte: https://eventibergamo.it/2026/11/1
- 4-sabato/
-URL:https://eventibergamo.it/2026/11/14-sabato/
-END:VEVENT
-BEGIN:VEVENT
 UID:2026-11-20-le-bon-bon-in-concerto@eventibergamo.it
 DTSTAMP:20261120T000000Z
 DTSTART:20261120T203000Z
@@ -85,6 +74,28 @@ DESCRIPTION:Prezzo n.d.. Orari e fonte: https://eventibergamo.it/2026/12/0
 URL:https://eventibergamo.it/2026/12/05-sabato/
 END:VEVENT
 BEGIN:VEVENT
+UID:2026-12-19-tributo-ligabue-ligastory@eventibergamo.it
+DTSTAMP:20261207T161500Z
+DTSTART:20261219T203000Z
+DTEND:20261219T225900Z
+SUMMARY:Ligastory - tributo a Ligabue
+LOCATION:Torcio's Live\, Villa di Serio
+DESCRIPTION:Prezzo n.d.. Orari e fonte: https://eventibergamo.it/evento/20
+ 26-12-19-tributo-ligabue-ligastory/
+URL:https://eventibergamo.it/evento/2026-12-19-tributo-ligabue-ligastory/
+END:VEVENT
+BEGIN:VEVENT
+UID:2026-12-20-tributo-abba-abbaclub@eventibergamo.it
+DTSTAMP:20261207T161500Z
+DTSTART:20261220T203000Z
+DTEND:20261220T225900Z
+SUMMARY:ABBA Club - tributo agli ABBA
+LOCATION:Torcio's Live\, Villa di Serio
+DESCRIPTION:Prezzo n.d.. Orari e fonte: https://eventibergamo.it/evento/20
+ 26-12-20-tributo-abba-abbaclub/
+URL:https://eventibergamo.it/evento/2026-12-20-tributo-abba-abbaclub/
+END:VEVENT
+BEGIN:VEVENT
 UID:2026-12-26-radio80-cena-live@eventibergamo.it
 DTSTAMP:20261213T120700Z
 DTSTART:20261226T180000Z
@@ -94,5 +105,28 @@ LOCATION:Torcio's Live\, Villa di Serio
 DESCRIPTION:Prezzo n.d.. Orari e fonte: https://eventibergamo.it/evento/20
  26-12-26-radio80-cena-live/
 URL:https://eventibergamo.it/evento/2026-12-26-radio80-cena-live/
+END:VEVENT
+BEGIN:VEVENT
+UID:2026-12-26-radio-80-cover-band-anni-80@eventibergamo.it
+DTSTAMP:20261211T160700Z
+DTSTART:20261226T203000Z
+DTEND:20261226T225900Z
+SUMMARY:Radio 80 - cover band anni 80
+LOCATION:Torcio's Live\, Villa di Serio
+DESCRIPTION:Prezzo n.d.. Orari e fonte: https://eventibergamo.it/evento/20
+ 26-12-26-radio-80-cover-band-anni-80/
+URL:https://eventibergamo.it/evento/2026-12-26-radio-80-cover-band-anni-80
+ /
+END:VEVENT
+BEGIN:VEVENT
+UID:2026-12-27-tributo-883-mondo-max@eventibergamo.it
+DTSTAMP:20261214T121100Z
+DTSTART:20261227T203000Z
+DTEND:20261227T225900Z
+SUMMARY:Mondo Max - tributo a Max Pezzali
+LOCATION:Torcio's Live\, Villa di Serio
+DESCRIPTION:Prezzo n.d.. Orari e fonte: https://eventibergamo.it/evento/20
+ 26-12-27-tributo-883-mondo-max/
+URL:https://eventibergamo.it/evento/2026-12-27-tributo-883-mondo-max/
 END:VEVENT
 END:VCALENDAR

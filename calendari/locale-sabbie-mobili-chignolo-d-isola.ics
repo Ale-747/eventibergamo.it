@@ -8,17 +8,6 @@ X-WR-TIMEZONE:Europe/Rome
 REFRESH-INTERVAL;VALUE=DURATION:PT12H
 X-PUBLISHED-TTL:PT12H
 BEGIN:VEVENT
-UID:2026-11-14-afro-grooves-one-night-two-vibes@eventibergamo.it
-DTSTAMP:20261114T000000Z
-DTSTART:20261114T223000Z
-DTEND:20261115T023000Z
-SUMMARY:Afro Grooves: one night two vibes
-LOCATION:Sabbie Mobili\, Chignolo d'Isola
-DESCRIPTION:Ingresso gratis. Orari e fonte: https://eventibergamo.it/2026/
- 11/14-sabato/
-URL:https://eventibergamo.it/2026/11/14-sabato/
-END:VEVENT
-BEGIN:VEVENT
 UID:2026-11-20-s-gabber@eventibergamo.it
 DTSTAMP:20261120T000000Z
 DTSTART:20261120T220000Z
@@ -141,5 +130,17 @@ LOCATION:Sabbie Mobili\, Chignolo d'Isola
 DESCRIPTION:Prezzo n.d.. Orari e fonte: https://eventibergamo.it/evento/20
  26-12-19-afro-reunion/
 URL:https://eventibergamo.it/evento/2026-12-19-afro-reunion/
+END:VEVENT
+BEGIN:VEVENT
+UID:2026-12-26-santo-stefano-alle-sabbie-mobili@eventibergamo.it
+DTSTAMP:20261215T121400Z
+DTSTART:20261226T223000Z
+DTEND:20261227T030000Z
+SUMMARY:Santo Stefano alle Sabbie Mobili
+LOCATION:Sabbie Mobili\, Chignolo d'Isola
+DESCRIPTION:Prezzo n.d.. Orari e fonte: https://eventibergamo.it/evento/20
+ 26-12-26-santo-stefano-alle-sabbie-mobili/
+URL:https://eventibergamo.it/evento/2026-12-26-santo-stefano-alle-sabbie-m
+ obili/
 END:VEVENT
 END:VCALENDAR

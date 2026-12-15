@@ -8,17 +8,6 @@ X-WR-TIMEZONE:Europe/Rome
 REFRESH-INTERVAL;VALUE=DURATION:PT12H
 X-PUBLISHED-TTL:PT12H
 BEGIN:VEVENT
-UID:2026-11-14-la-casita-di-bad-bunny@eventibergamo.it
-DTSTAMP:20261114T000000Z
-DTSTART;VALUE=DATE:20261114
-DTEND;VALUE=DATE:20261115
-SUMMARY:La Casita di Bad Bunny
-LOCATION:Hype Club\, Cortenuova
-DESCRIPTION:Prezzo n.d.. Orari e fonte: https://eventibergamo.it/2026/11/1
- 4-sabato/
-URL:https://eventibergamo.it/2026/11/14-sabato/
-END:VEVENT
-BEGIN:VEVENT
 UID:2026-11-28-lova@eventibergamo.it
 DTSTAMP:20261128T000000Z
 DTSTART:20261128T230000Z
@@ -50,5 +39,16 @@ LOCATION:Hype Club\, Cortenuova
 DESCRIPTION:Prezzo n.d.. Orari e fonte: https://eventibergamo.it/evento/20
  26-12-11-the-afterparty-vol-1/
 URL:https://eventibergamo.it/evento/2026-12-11-the-afterparty-vol-1/
+END:VEVENT
+BEGIN:VEVENT
+UID:2026-12-19-magazine-night@eventibergamo.it
+DTSTAMP:20261215T121400Z
+DTSTART:20261219T230000Z
+DTEND:20261220T033000Z
+SUMMARY:Magazine Night
+LOCATION:Hype Club\, Cortenuova
+DESCRIPTION:Prezzo n.d.. Orari e fonte: https://eventibergamo.it/evento/20
+ 26-12-19-magazine-night/
+URL:https://eventibergamo.it/evento/2026-12-19-magazine-night/
 END:VEVENT
 END:VCALENDAR

@@ -8,17 +8,6 @@ X-WR-TIMEZONE:Europe/Rome
 REFRESH-INTERVAL;VALUE=DURATION:PT12H
 X-PUBLISHED-TTL:PT12H
 BEGIN:VEVENT
-UID:2026-11-14-pulled-grilled@eventibergamo.it
-DTSTAMP:20261114T000000Z
-DTSTART:20261114T180000Z
-DTEND:20261114T200000Z
-SUMMARY:Pulled & Grilled
-LOCATION:Spazio Terzo Mondo\, Seriate
-DESCRIPTION:22€. Orari e fonte: https://eventibergamo.it/2026/11/14-saba
- to/
-URL:https://eventibergamo.it/2026/11/14-sabato/
-END:VEVENT
-BEGIN:VEVENT
 UID:2026-11-18-almenno-divino@eventibergamo.it
 DTSTAMP:20261118T000000Z
 DTSTART:20261118T190000Z
@@ -856,6 +845,17 @@ DESCRIPTION:20€. Orari e fonte: https://eventibergamo.it/evento/2026-12-
 URL:https://eventibergamo.it/evento/2026-12-16-il-doge-che-tradi-venezia/
 END:VEVENT
 BEGIN:VEVENT
+UID:2026-12-17-di-giovedi-con-luca-b@eventibergamo.it
+DTSTAMP:20261215T121400Z
+DTSTART;VALUE=DATE:20261217
+DTEND;VALUE=DATE:20261218
+SUMMARY:Di giovedì con Luca B.
+LOCATION:Into The Woods\, Torre Boldone
+DESCRIPTION:Prezzo n.d.. Orari e fonte: https://eventibergamo.it/evento/20
+ 26-12-17-di-giovedi-con-luca-b/
+URL:https://eventibergamo.it/evento/2026-12-17-di-giovedi-con-luca-b/
+END:VEVENT
+BEGIN:VEVENT
 UID:2026-12-17-canta-con-kespettacolo@eventibergamo.it
 DTSTAMP:20261214T121100Z
 DTSTART:20261217T200000Z
@@ -879,6 +879,30 @@ URL:https://eventibergamo.it/evento/2026-12-18-cena-cantata-bell-atmosfera
  /
 END:VEVENT
 BEGIN:VEVENT
+UID:2026-12-19-chiosco-cavallo-e-viticoltori-valpontida@eventibergamo.it
+DTSTAMP:20261215T121400Z
+DTSTART:20261219T180000Z
+DTEND:20261219T200000Z
+SUMMARY:Chiosco Cavallo e Viticoltori Valpontida
+LOCATION:Ninfea Social Club\, Sorisole
+DESCRIPTION:Ingresso gratis. Orari e fonte: https://eventibergamo.it/event
+ o/2026-12-19-chiosco-cavallo-e-viticoltori-valpontida/
+URL:https://eventibergamo.it/evento/2026-12-19-chiosco-cavallo-e-viticolto
+ ri-valpontida/
+END:VEVENT
+BEGIN:VEVENT
+UID:2026-12-19-cena-cantata-con-bellatmosfera@eventibergamo.it
+DTSTAMP:20261207T161500Z
+DTSTART:20261219T193000Z
+DTEND:20261219T220000Z
+SUMMARY:Cena cantata Bell'Atmosfera
+LOCATION:Like It\, Cenate Sotto
+DESCRIPTION:Prezzo n.d.. Orari e fonte: https://eventibergamo.it/evento/20
+ 26-12-19-cena-cantata-con-bellatmosfera/
+URL:https://eventibergamo.it/evento/2026-12-19-cena-cantata-con-bellatmosf
+ era/
+END:VEVENT
+BEGIN:VEVENT
 UID:2026-12-19-bell-atmosfera-cena-cantata@eventibergamo.it
 DTSTAMP:20261207T161500Z
 DTSTART:20261219T200000Z
@@ -889,6 +913,18 @@ DESCRIPTION:Prezzo n.d.. Orari e fonte: https://eventibergamo.it/evento/20
  26-12-19-bell-atmosfera-cena-cantata/
 URL:https://eventibergamo.it/evento/2026-12-19-bell-atmosfera-cena-cantata
  /
+END:VEVENT
+BEGIN:VEVENT
+UID:2026-12-19-carne-alla-brace-con-karaoke-by-francy-dj@eventibergamo.it
+DTSTAMP:20261207T161500Z
+DTSTART:20261219T203000Z
+DTEND:20261219T225900Z
+SUMMARY:Carne alla brace con karaoke by Francy dj
+LOCATION:Bar Evergreen\, Zandobbio
+DESCRIPTION:Prezzo n.d.. Orari e fonte: https://eventibergamo.it/evento/20
+ 26-12-19-carne-alla-brace-con-karaoke-by-francy-dj/
+URL:https://eventibergamo.it/evento/2026-12-19-carne-alla-brace-con-karaok
+ e-by-francy-dj/
 END:VEVENT
 BEGIN:VEVENT
 UID:2026-12-20-assaggi-e-racconti-in-cammino@eventibergamo.it

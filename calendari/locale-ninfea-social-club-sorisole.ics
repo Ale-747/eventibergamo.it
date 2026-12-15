@@ -8,17 +8,6 @@ X-WR-TIMEZONE:Europe/Rome
 REFRESH-INTERVAL;VALUE=DURATION:PT12H
 X-PUBLISHED-TTL:PT12H
 BEGIN:VEVENT
-UID:2026-11-14-tra-terra-e-cielo@eventibergamo.it
-DTSTAMP:20261114T000000Z
-DTSTART:20261114T160000Z
-DTEND:20261114T180000Z
-SUMMARY:Tra terra e cielo
-LOCATION:Ninfea Social Club\, Sorisole
-DESCRIPTION:Prezzo n.d.. Orari e fonte: https://eventibergamo.it/2026/11/1
- 4-sabato/
-URL:https://eventibergamo.it/2026/11/14-sabato/
-END:VEVENT
-BEGIN:VEVENT
 UID:2026-11-15-feel-your-frequency-yoga-e-dj-set@eventibergamo.it
 DTSTAMP:20261115T000000Z
 DTSTART:20261115T153000Z
@@ -476,6 +465,17 @@ DESCRIPTION:Ingresso gratis. Orari e fonte: https://eventibergamo.it/event
 URL:https://eventibergamo.it/evento/2026-12-13-trash-party-apres-ski/
 END:VEVENT
 BEGIN:VEVENT
+UID:2026-12-15-ginnastica-posturale@eventibergamo.it
+DTSTAMP:20261215T121400Z
+DTSTART:20261215T153000Z
+DTEND:20261215T173000Z
+SUMMARY:Ginnastica posturale
+LOCATION:Ninfea Social Club\, Sorisole
+DESCRIPTION:Ingresso gratis. Orari e fonte: https://eventibergamo.it/event
+ o/2026-12-15-ginnastica-posturale/
+URL:https://eventibergamo.it/evento/2026-12-15-ginnastica-posturale/
+END:VEVENT
+BEGIN:VEVENT
 UID:2026-12-15-natale-a-colori-dipingi-la-tua-scatolina@eventibergamo.it
 DTSTAMP:20261210T121400Z
 DTSTART:20261215T180000Z
@@ -486,6 +486,105 @@ DESCRIPTION:30€. Orari e fonte: https://eventibergamo.it/evento/2026-12-
  15-natale-a-colori-dipingi-la-tua-scatolina/
 URL:https://eventibergamo.it/evento/2026-12-15-natale-a-colori-dipingi-la-
  tua-scatolina/
+END:VEVENT
+BEGIN:VEVENT
+UID:2026-12-16-pilates@eventibergamo.it
+DTSTAMP:20261215T121400Z
+DTSTART:20261216T170000Z
+DTEND:20261216T190000Z
+SUMMARY:Pilates
+LOCATION:Ninfea Social Club\, Sorisole
+DESCRIPTION:Ingresso gratis. Orari e fonte: https://eventibergamo.it/event
+ o/2026-12-16-pilates/
+URL:https://eventibergamo.it/evento/2026-12-16-pilates/
+END:VEVENT
+BEGIN:VEVENT
+UID:2026-12-16-hatha-yoga@eventibergamo.it
+DTSTAMP:20261215T121400Z
+DTSTART:20261216T181500Z
+DTEND:20261216T201500Z
+SUMMARY:Hatha Yoga
+LOCATION:Ninfea Social Club\, Sorisole
+DESCRIPTION:Ingresso gratis. Orari e fonte: https://eventibergamo.it/event
+ o/2026-12-16-hatha-yoga/
+URL:https://eventibergamo.it/evento/2026-12-16-hatha-yoga/
+END:VEVENT
+BEGIN:VEVENT
+UID:2026-12-16-calcetto-boaro@eventibergamo.it
+DTSTAMP:20261215T121400Z
+DTSTART:20261216T200000Z
+DTEND:20261216T220000Z
+SUMMARY:Calcetto Boaro
+LOCATION:Ninfea Social Club\, Sorisole
+DESCRIPTION:Ingresso gratis. Orari e fonte: https://eventibergamo.it/event
+ o/2026-12-16-calcetto-boaro/
+URL:https://eventibergamo.it/evento/2026-12-16-calcetto-boaro/
+END:VEVENT
+BEGIN:VEVENT
+UID:2026-12-17-ginnastica-posturale@eventibergamo.it
+DTSTAMP:20261215T121400Z
+DTSTART:20261217T073000Z
+DTEND:20261217T093000Z
+SUMMARY:Ginnastica posturale
+LOCATION:Ninfea Social Club\, Sorisole
+DESCRIPTION:Ingresso gratis. Orari e fonte: https://eventibergamo.it/event
+ o/2026-12-17-ginnastica-posturale/
+URL:https://eventibergamo.it/evento/2026-12-17-ginnastica-posturale/
+END:VEVENT
+BEGIN:VEVENT
+UID:2026-12-17-capoeira@eventibergamo.it
+DTSTAMP:20261215T121400Z
+DTSTART:20261217T174500Z
+DTEND:20261217T194500Z
+SUMMARY:Capoeira
+LOCATION:Ninfea Social Club\, Sorisole
+DESCRIPTION:Ingresso gratis. Orari e fonte: https://eventibergamo.it/event
+ o/2026-12-17-capoeira/
+URL:https://eventibergamo.it/evento/2026-12-17-capoeira/
+END:VEVENT
+BEGIN:VEVENT
+UID:2026-12-17-social-run@eventibergamo.it
+DTSTAMP:20261215T121400Z
+DTSTART:20261217T180000Z
+DTEND:20261217T200000Z
+SUMMARY:Social Run
+LOCATION:Ninfea Social Club\, Sorisole
+DESCRIPTION:Ingresso gratis. Orari e fonte: https://eventibergamo.it/event
+ o/2026-12-17-social-run/
+URL:https://eventibergamo.it/evento/2026-12-17-social-run/
+END:VEVENT
+BEGIN:VEVENT
+UID:2026-12-17-scacchi@eventibergamo.it
+DTSTAMP:20261215T121400Z
+DTSTART:20261217T200000Z
+DTEND:20261217T220000Z
+SUMMARY:Scacchi
+LOCATION:Ninfea Social Club\, Sorisole
+DESCRIPTION:Ingresso gratis. Orari e fonte: https://eventibergamo.it/event
+ o/2026-12-17-scacchi/
+URL:https://eventibergamo.it/evento/2026-12-17-scacchi/
+END:VEVENT
+BEGIN:VEVENT
+UID:2026-12-17-torneo-di-freccette@eventibergamo.it
+DTSTAMP:20261215T121400Z
+DTSTART:20261217T200000Z
+DTEND:20261217T220000Z
+SUMMARY:Torneo di freccette
+LOCATION:Ninfea Social Club\, Sorisole
+DESCRIPTION:Ingresso gratis. Orari e fonte: https://eventibergamo.it/event
+ o/2026-12-17-torneo-di-freccette/
+URL:https://eventibergamo.it/evento/2026-12-17-torneo-di-freccette/
+END:VEVENT
+BEGIN:VEVENT
+UID:2026-12-18-vinyasa-yoga@eventibergamo.it
+DTSTAMP:20261215T121400Z
+DTSTART:20261218T080000Z
+DTEND:20261218T100000Z
+SUMMARY:Vinyasa Yoga
+LOCATION:Ninfea Social Club\, Sorisole
+DESCRIPTION:Ingresso gratis. Orari e fonte: https://eventibergamo.it/event
+ o/2026-12-18-vinyasa-yoga/
+URL:https://eventibergamo.it/evento/2026-12-18-vinyasa-yoga/
 END:VEVENT
 BEGIN:VEVENT
 UID:2026-12-18-btmnt@eventibergamo.it
@@ -499,6 +598,41 @@ DESCRIPTION:Ingresso gratis. Orari e fonte: https://eventibergamo.it/event
 URL:https://eventibergamo.it/evento/2026-12-18-btmnt/
 END:VEVENT
 BEGIN:VEVENT
+UID:2026-12-19-tulipania-e-altre-fiabe-bergamasche@eventibergamo.it
+DTSTAMP:20261215T121400Z
+DTSTART:20261219T153000Z
+DTEND:20261219T173000Z
+SUMMARY:Tulipania e altre fiabe bergamasche
+LOCATION:Ninfea Social Club\, Sorisole
+DESCRIPTION:Ingresso gratis. Orari e fonte: https://eventibergamo.it/event
+ o/2026-12-19-tulipania-e-altre-fiabe-bergamasche/
+URL:https://eventibergamo.it/evento/2026-12-19-tulipania-e-altre-fiabe-ber
+ gamasche/
+END:VEVENT
+BEGIN:VEVENT
+UID:2026-12-19-chiosco-cavallo-e-viticoltori-valpontida@eventibergamo.it
+DTSTAMP:20261215T121400Z
+DTSTART:20261219T180000Z
+DTEND:20261219T200000Z
+SUMMARY:Chiosco Cavallo e Viticoltori Valpontida
+LOCATION:Ninfea Social Club\, Sorisole
+DESCRIPTION:Ingresso gratis. Orari e fonte: https://eventibergamo.it/event
+ o/2026-12-19-chiosco-cavallo-e-viticoltori-valpontida/
+URL:https://eventibergamo.it/evento/2026-12-19-chiosco-cavallo-e-viticolto
+ ri-valpontida/
+END:VEVENT
+BEGIN:VEVENT
+UID:2026-12-19-discopasta@eventibergamo.it
+DTSTAMP:20261215T121400Z
+DTSTART:20261219T190000Z
+DTEND:20261219T230000Z
+SUMMARY:Discopasta
+LOCATION:Ninfea Social Club\, Sorisole
+DESCRIPTION:Ingresso gratis. Orari e fonte: https://eventibergamo.it/event
+ o/2026-12-19-discopasta/
+URL:https://eventibergamo.it/evento/2026-12-19-discopasta/
+END:VEVENT
+BEGIN:VEVENT
 UID:2026-12-20-xmas-trail-run@eventibergamo.it
 DTSTAMP:20261212T121000Z
 DTSTART:20261220T073000Z
@@ -508,6 +642,29 @@ LOCATION:Ninfea Social Club\, Sorisole
 DESCRIPTION:5€. Orari e fonte: https://eventibergamo.it/evento/2026-12-2
  0-xmas-trail-run/
 URL:https://eventibergamo.it/evento/2026-12-20-xmas-trail-run/
+END:VEVENT
+BEGIN:VEVENT
+UID:2026-12-20-magic-winter-con-furgomamme@eventibergamo.it
+DTSTAMP:20261215T121400Z
+DTSTART:20261220T160000Z
+DTEND:20261220T180000Z
+SUMMARY:Magic Winter con Furgomamme
+LOCATION:Ninfea Social Club\, Sorisole
+DESCRIPTION:Ingresso gratis. Orari e fonte: https://eventibergamo.it/event
+ o/2026-12-20-magic-winter-con-furgomamme/
+URL:https://eventibergamo.it/evento/2026-12-20-magic-winter-con-furgomamme
+ /
+END:VEVENT
+BEGIN:VEVENT
+UID:2026-12-20-drammatico-trio@eventibergamo.it
+DTSTAMP:20261215T121400Z
+DTSTART:20261220T200000Z
+DTEND:20261220T220000Z
+SUMMARY:Drammatico Trio
+LOCATION:Ninfea Social Club\, Sorisole
+DESCRIPTION:Ingresso gratis. Orari e fonte: https://eventibergamo.it/event
+ o/2026-12-20-drammatico-trio/
+URL:https://eventibergamo.it/evento/2026-12-20-drammatico-trio/
 END:VEVENT
 BEGIN:VEVENT
 UID:2026-12-26-belzebass-dawless-techno-live-set@eventibergamo.it

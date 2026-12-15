@@ -8,28 +8,6 @@ X-WR-TIMEZONE:Europe/Rome
 REFRESH-INTERVAL;VALUE=DURATION:PT12H
 X-PUBLISHED-TTL:PT12H
 BEGIN:VEVENT
-UID:2026-11-14-pump-vol-2-1vs1-mixstyle-battle@eventibergamo.it
-DTSTAMP:20261114T000000Z
-DTSTART;VALUE=DATE:20261114
-DTEND;VALUE=DATE:20261115
-SUMMARY:PUMP vol.2: 1vs1 mixstyle battle
-LOCATION:Daste\, Bergamo
-DESCRIPTION:Prezzo n.d.. Orari e fonte: https://eventibergamo.it/2026/11/1
- 4-sabato/
-URL:https://eventibergamo.it/2026/11/14-sabato/
-END:VEVENT
-BEGIN:VEVENT
-UID:2026-11-14-ritmo-latino-colours-night@eventibergamo.it
-DTSTAMP:20261114T000000Z
-DTSTART:20261114T210000Z
-DTEND:20261114T230000Z
-SUMMARY:Ritmo Latino Colours Night
-LOCATION:Amadeus Dancing\, Urgnano
-DESCRIPTION:13€. Orari e fonte: https://eventibergamo.it/2026/11/14-saba
- to/
-URL:https://eventibergamo.it/2026/11/14-sabato/
-END:VEVENT
-BEGIN:VEVENT
 UID:2026-11-20-liscio-con-orchestra-nabila@eventibergamo.it
 DTSTAMP:20261120T000000Z
 DTSTART:20261120T200000Z
@@ -663,6 +641,28 @@ DESCRIPTION:Prezzo n.d.. Orari e fonte: https://eventibergamo.it/evento/20
  26-12-19-liscio-con-orchestra-marco-gelmi/
 URL:https://eventibergamo.it/evento/2026-12-19-liscio-con-orchestra-marco-
  gelmi/
+END:VEVENT
+BEGIN:VEVENT
+UID:2026-12-20-social-salsa-100x100@eventibergamo.it
+DTSTAMP:20261209T120700Z
+DTSTART:20261220T133000Z
+DTEND:20261220T180000Z
+SUMMARY:Social Salsa 100x100
+LOCATION:Decibel Club\, Chignolo d'Isola
+DESCRIPTION:10€. Orari e fonte: https://eventibergamo.it/evento/2026-12-
+ 20-social-salsa-100x100/
+URL:https://eventibergamo.it/evento/2026-12-20-social-salsa-100x100/
+END:VEVENT
+BEGIN:VEVENT
+UID:2026-12-26-lo-schiaccianoci@eventibergamo.it
+DTSTAMP:20261211T160700Z
+DTSTART:20261226T160000Z
+DTEND:20261226T193000Z
+SUMMARY:Lo Schiaccianoci
+LOCATION:Teatro Donizetti\, Bergamo
+DESCRIPTION:Prezzo n.d.. Orari e fonte: https://eventibergamo.it/evento/20
+ 26-12-26-lo-schiaccianoci/
+URL:https://eventibergamo.it/evento/2026-12-26-lo-schiaccianoci/
 END:VEVENT
 BEGIN:VEVENT
 UID:2026-12-26-orchestra-musicalmenno-in-concerto@eventibergamo.it

@@ -8,28 +8,6 @@ X-WR-TIMEZONE:Europe/Rome
 REFRESH-INTERVAL;VALUE=DURATION:PT12H
 X-PUBLISHED-TTL:PT12H
 BEGIN:VEVENT
-UID:2026-11-14-villaggio-di-natale-agli-alpini@eventibergamo.it
-DTSTAMP:20261114T000000Z
-DTSTART;VALUE=DATE:20261114
-DTEND;VALUE=DATE:20261115
-SUMMARY:Villaggio di Natale agli Alpini
-LOCATION:Piazzale degli Alpini\, Bergamo
-DESCRIPTION:Prezzo n.d.. Orari e fonte: https://eventibergamo.it/2026/11/1
- 4-sabato/
-URL:https://eventibergamo.it/2026/11/14-sabato/
-END:VEVENT
-BEGIN:VEVENT
-UID:2026-11-14-mercatino-dell-antiquariato@eventibergamo.it
-DTSTAMP:20261114T000000Z
-DTSTART:20261114T080000Z
-DTEND:20261114T100000Z
-SUMMARY:Mercatino dell'antiquariato
-LOCATION:Piazzale Bersagliere\, Torre Boldone
-DESCRIPTION:Prezzo n.d.. Orari e fonte: https://eventibergamo.it/2026/11/1
- 4-sabato/
-URL:https://eventibergamo.it/2026/11/14-sabato/
-END:VEVENT
-BEGIN:VEVENT
 UID:2026-11-15-villaggio-di-natale-agli-alpini@eventibergamo.it
 DTSTAMP:20261115T000000Z
 DTSTART;VALUE=DATE:20261115
@@ -1331,6 +1309,18 @@ URL:https://eventibergamo.it/evento/2026-12-15-mercato-agricolo-di-gandino
  /
 END:VEVENT
 BEGIN:VEVENT
+UID:2026-12-15-mercatino-villaggio-di-natale@eventibergamo.it
+DTSTAMP:20261211T160700Z
+DTSTART:20261215T083000Z
+DTEND:20261215T190000Z
+SUMMARY:Mercatino Villaggio di Natale
+LOCATION:Viale Papa Giovanni XXIII\, Bergamo
+DESCRIPTION:Prezzo n.d.. Orari e fonte: https://eventibergamo.it/evento/20
+ 26-12-15-mercatino-villaggio-di-natale/
+URL:https://eventibergamo.it/evento/2026-12-15-mercatino-villaggio-di-nata
+ le/
+END:VEVENT
+BEGIN:VEVENT
 UID:2026-12-17-mercatino-di-natale@eventibergamo.it
 DTSTAMP:20261207T161500Z
 DTSTART:20261217T090000Z
@@ -1690,6 +1680,17 @@ URL:https://eventibergamo.it/evento/2026-12-20-mercatino-di-natale-taverno
  la-bergamasca/
 END:VEVENT
 BEGIN:VEVENT
+UID:2026-12-20-villaggio-di-natale@eventibergamo.it
+DTSTAMP:20261207T161500Z
+DTSTART:20261220T083000Z
+DTEND:20261220T183000Z
+SUMMARY:Villaggio di Natale
+LOCATION:Comune Di Peia\, Peia
+DESCRIPTION:Prezzo n.d.. Orari e fonte: https://eventibergamo.it/evento/20
+ 26-12-20-villaggio-di-natale/
+URL:https://eventibergamo.it/evento/2026-12-20-villaggio-di-natale/
+END:VEVENT
+BEGIN:VEVENT
 UID:2026-12-20-mercatino-di-natale-peia@eventibergamo.it
 DTSTAMP:20261211T160700Z
 DTSTART:20261220T083000Z
@@ -1704,11 +1705,11 @@ BEGIN:VEVENT
 UID:2026-12-20-col-cavolo-il-vegan-che-non-ti-aspetti@eventibergamo.it
 DTSTAMP:20261207T161500Z
 DTSTART:20261220T090000Z
-DTEND:20261220T110000Z
+DTEND:20261220T190000Z
 SUMMARY:Col Cavolo: il vegan che non ti aspetti
 LOCATION:Daste\, Bergamo
-DESCRIPTION:Prezzo n.d.. Orari e fonte: https://eventibergamo.it/evento/20
- 26-12-20-col-cavolo-il-vegan-che-non-ti-aspetti/
+DESCRIPTION:Ingresso gratis. Orari e fonte: https://eventibergamo.it/event
+ o/2026-12-20-col-cavolo-il-vegan-che-non-ti-aspetti/
 URL:https://eventibergamo.it/evento/2026-12-20-col-cavolo-il-vegan-che-non
  -ti-aspetti/
 END:VEVENT

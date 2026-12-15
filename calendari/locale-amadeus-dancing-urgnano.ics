@@ -8,17 +8,6 @@ X-WR-TIMEZONE:Europe/Rome
 REFRESH-INTERVAL;VALUE=DURATION:PT12H
 X-PUBLISHED-TTL:PT12H
 BEGIN:VEVENT
-UID:2026-11-14-ritmo-latino-colours-night@eventibergamo.it
-DTSTAMP:20261114T000000Z
-DTSTART:20261114T210000Z
-DTEND:20261114T230000Z
-SUMMARY:Ritmo Latino Colours Night
-LOCATION:Amadeus Dancing\, Urgnano
-DESCRIPTION:13€. Orari e fonte: https://eventibergamo.it/2026/11/14-saba
- to/
-URL:https://eventibergamo.it/2026/11/14-sabato/
-END:VEVENT
-BEGIN:VEVENT
 UID:2026-11-20-liscio-con-orchestra-francesca-mazzuccat@eventibergamo.it
 DTSTAMP:20261120T000000Z
 DTSTART:20261120T210000Z
@@ -127,5 +116,16 @@ LOCATION:Amadeus\, Urgnano
 DESCRIPTION:13€. Orari e fonte: https://eventibergamo.it/evento/2026-12-
  12-ritmo-latino/
 URL:https://eventibergamo.it/evento/2026-12-12-ritmo-latino/
+END:VEVENT
+BEGIN:VEVENT
+UID:2026-12-18-matteo-bensi@eventibergamo.it
+DTSTAMP:20261215T121400Z
+DTSTART:20261218T200000Z
+DTEND:20261218T220000Z
+SUMMARY:Matteo Bensi
+LOCATION:Amadeus Dancing\, Urgnano
+DESCRIPTION:Prezzo n.d.. Orari e fonte: https://eventibergamo.it/evento/20
+ 26-12-18-matteo-bensi/
+URL:https://eventibergamo.it/evento/2026-12-18-matteo-bensi/
 END:VEVENT
 END:VCALENDAR
