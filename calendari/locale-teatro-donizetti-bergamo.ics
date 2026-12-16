@@ -8,17 +8,6 @@ X-WR-TIMEZONE:Europe/Rome
 REFRESH-INTERVAL;VALUE=DURATION:PT12H
 X-PUBLISHED-TTL:PT12H
 BEGIN:VEVENT
-UID:2026-11-15-donizetti-le-convenienze-teatrali@eventibergamo.it
-DTSTAMP:20261115T000000Z
-DTSTART:20261115T143000Z
-DTEND:20261115T163000Z
-SUMMARY:Donizetti: Le convenienze teatrali
-LOCATION:Teatro Donizetti\, Bergamo
-DESCRIPTION:Da 38€. Orari e fonte: https://eventibergamo.it/2026/11/15-d
- omenica/
-URL:https://eventibergamo.it/2026/11/15-domenica/
-END:VEVENT
-BEGIN:VEVENT
 UID:2026-11-19-gala-gianandrea-gavazzeni@eventibergamo.it
 DTSTAMP:20261119T000000Z
 DTSTART:20261119T193000Z
@@ -291,6 +280,19 @@ URL:https://eventibergamo.it/evento/2026-12-17-rosencratz-e-guildenstern-s
  ono-morti/
 END:VEVENT
 BEGIN:VEVENT
+UID:2026-12-17-rosencratz-e-guildenstern-sono-morti-bergamo@eventibergamo.
+ it
+DTSTAMP:20261210T121400Z
+DTSTART:20261217T193000Z
+DTEND:20261217T213000Z
+SUMMARY:Rosencratz e Guildenstern sono morti
+LOCATION:Teatro Donizetti\, Bergamo
+DESCRIPTION:45€. Orari e fonte: https://eventibergamo.it/evento/2026-12-
+ 17-rosencratz-e-guildenstern-sono-morti-bergamo/
+URL:https://eventibergamo.it/evento/2026-12-17-rosencratz-e-guildenstern-s
+ ono-morti-bergamo/
+END:VEVENT
+BEGIN:VEVENT
 UID:2026-12-18-rosencratz-e-guildenstern-sono-morti@eventibergamo.it
 DTSTAMP:20261207T161500Z
 DTSTART:20261218T193000Z
@@ -329,9 +331,9 @@ END:VEVENT
 BEGIN:VEVENT
 UID:2026-12-21-charleston-gospel-choir@eventibergamo.it
 DTSTAMP:20261208T120500Z
-DTSTART:20261221T200000Z
-DTEND:20261221T220000Z
-SUMMARY:Charleston Gospel Choir
+DTSTART:20261221T193000Z
+DTEND:20261221T213000Z
+SUMMARY:Gospel Charleston Choir
 LOCATION:Teatro Donizetti\, Bergamo
 DESCRIPTION:Prezzo n.d.. Orari e fonte: https://eventibergamo.it/evento/20
  26-12-21-charleston-gospel-choir/
@@ -342,7 +344,7 @@ UID:2026-12-26-lo-schiaccianoci@eventibergamo.it
 DTSTAMP:20261211T160700Z
 DTSTART:20261226T160000Z
 DTEND:20261226T193000Z
-SUMMARY:Lo Schiaccianoci
+SUMMARY:Lo schiaccianoci
 LOCATION:Teatro Donizetti\, Bergamo
 DESCRIPTION:Prezzo n.d.. Orari e fonte: https://eventibergamo.it/evento/20
  26-12-26-lo-schiaccianoci/

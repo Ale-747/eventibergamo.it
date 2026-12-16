@@ -15,6 +15,7 @@
 <meta property="og:url" content="https://eventibergamo.it/cinema/sala/boccaleone/">
 
 <meta name="twitter:card" content="summary">
+<meta name="robots" content="max-image-preview:large">
 <meta name="geo.region" content="IT-BG">
 <meta name="geo.placename" content="Bergamo">
 <link rel="icon" href="/favicon.ico" sizes="32x32">
@@ -25,7 +26,8 @@
 <meta name="theme-color" content="#1F1D1B" media="(prefers-color-scheme: dark)">
 <meta name="theme-color" content="#EFE6D6" media="(prefers-color-scheme: light)">
 <link rel="preload" href="/font/archivo-latin-400-normal.woff2" as="font" type="font/woff2" crossorigin>
-<link rel="stylesheet" href="/stile.css?v=e2a0adebb8">
+<link rel="preload" href="/font/anton-latin-400-normal.woff2" as="font" type="font/woff2" crossorigin>
+<link rel="stylesheet" href="/stile.css?v=4d1df40aa2">
 <script>/* Aspetto: testo più grande e alto contrasto, scelti dal piede (localStorage eb_aspetto, vedi /privacy/) */
 (function(){var h=document.documentElement,K="eb_aspetto",C={g:"testo-grande",c:"contrasto"};h.classList.add("js");
 function leggi(){try{return JSON.parse(localStorage.getItem(K)||"{}")}catch(e){return {}}}
@@ -42,16 +44,19 @@ try{if(Object.keys(a).length)localStorage.setItem(K,JSON.stringify(a));else loca
 <body>
   <main class="guscio" id="app">
     <header>
-      <div class="marchio"><a href="/"><span class="punto"></span><b>Eventibergamo</b></a><nav class="lingua" aria-label="Lingua / Language"><a class="lingua-alt sel" href="/cinema/sala/boccaleone/" hreflang="it" lang="it" aria-current="true">IT</a><a class="lingua-alt" href="/en/cinema/sala/boccaleone/" hreflang="en" lang="en">EN</a></nav></div>
+      <div class="barra-su"><div class="marchio"><a href="/"><span class="punto"></span><b>Eventibergamo</b></a><nav class="lingua" aria-label="Lingua / Language"><a class="lingua-alt sel" href="/cinema/sala/boccaleone/" hreflang="it" lang="it" aria-current="true">IT</a><a class="lingua-alt" href="/en/cinema/sala/boccaleone/" hreflang="en" lang="en">EN</a></nav></div><a class="vai-home" href="/"><span class="vh-lungo">Tutti gli eventi</span><span class="vh-corto">Tutti</span> <span aria-hidden="true">→</span></a></div><nav class="scorciatoie" aria-label="Cosa c'è"><a href="/oggi/">Oggi</a><a href="/stasera/">Stasera</a><a href="/weekend/">Weekend</a><a href="/comuni/">Comuni</a><a href="/cinema/">Cinema</a></nav>
       <div class="occhiello"><span>Sala della comunità · Centro</span></div>
       <h1>Cineteatro Oratorio Boccaleone<em>Bergamo</em></h1>
       <div class="pillola">3 settimane · 4 proiezioni</div>
-      <p class="sommario">Bergamo. 1 schermo. <a href="https://boccaleone.18tickets.it/" rel="noopener nofollow">Sito della sala</a>. Programmazione controllata venerdì 11 dicembre; la ricontrolliamo il mercoledì e il venerdì.</p>
+      <p class="sommario">Bergamo. 1 schermo. Programmazione controllata venerdì 11 dicembre; la ricontrolliamo il mercoledì e il venerdì.</p>
+      <div class="azioni sala-azioni"><a class="bott portami" href="https://www.google.com/maps/dir/?api=1&amp;destination=Cineteatro%20Oratorio%20Boccaleone%20Bergamo%2C%20Bergamo" target="_blank" rel="noopener nofollow">Portami lì ↗</a><a class="bott" href="https://boccaleone.18tickets.it/" target="_blank" rel="noopener nofollow">Sito della sala ↗</a></div>
       
     </header>
     <p class="vuoto">Questa settimana non abbiamo trovato spettacoli per questa sala. Gli orari aggiornati sono sul <a href="https://boccaleone.18tickets.it/" rel="noopener nofollow">sito della sala</a>.</p>
+    <p class="vuoto" id="sala-vuoto" hidden>Nessuno spettacolo con questi filtri. <button type="button" class="link" data-togli-sala>Togli i filtri</button></p>
     
-    <section class="giorno"><h2><a href="/cinema/cinema-2026-12-03/">3 → 10 dicembre</a></h2><ul class="lista orari"><li>
+    
+    <details class="sala-passate" open><summary>Le settimane passate (3)</summary><section class="giorno"><h2><a href="/cinema/cinema-2026-12-03/">3 → 10 dicembre</a></h2><ul class="lista orari"><li>
               <div class="ora">dom 6, 15:30</div>
               <div class="corpo"><div class="nome"><i>🎨</i>Shaun, vita da pecora: Z.U.C.C.A.</div>
               <div class="dove">Animazione · Steve Cox, Matthew Walker</div></div></li></ul></section><section class="giorno"><h2><a href="/cinema/cinema-2026-11-26/">26 nov → 3 dic</a></h2><ul class="lista orari"><li>
@@ -63,7 +68,7 @@ try{if(Object.keys(a).length)localStorage.setItem(K,JSON.stringify(a));else loca
               <div class="dove">Drammatico · Giovanni Veronesi</div></div></li></ul></section><section class="giorno"><h2><a href="/cinema/cinema-2026-10-29/">29 ott → 5 nov</a></h2><ul class="lista orari"><li>
               <div class="ora">dom 1, 17:30</div>
               <div class="corpo"><div class="nome"><i>🎥</i>Naza</div>
-              <div class="dove">Documentario · Abraham</div></div></li></ul></section>
+              <div class="dove">Documentario · Abraham</div></div></li></ul></section></details>
     <section class="giorno"><h2>Altre sale in zona Centro</h2><nav class="tabs"><a class="tab" href="/cinema/sala/agora-petosino/">Cinema Agorà Petosino Sorisole</a><a class="tab" href="/cinema/sala/auditorium-liberta/">Cinema Auditorium di Piazza Libertà Bergamo</a><a class="tab" href="/cinema/sala/capitol/">Cinema Capitol Multisala Bergamo</a><a class="tab" href="/cinema/sala/conca-verde/">Cinema Conca Verde Bergamo</a><a class="tab" href="/cinema/sala/del-borgo/">Cinema Teatro del Borgo Bergamo</a><a class="tab" href="/cinema/sala/gavazzeni-seriate/">Cineteatro Gavazzeni Seriate</a><a class="tab" href="/cinema/sala/lottagono/">Cinema Teatro Lottagono Bergamo</a><a class="tab" href="/cinema/sala/notorious-curno/">Notorious Cinemas Curno</a><a class="tab" href="/cinema/">Tutti i film in sala</a></nav></section>
     <footer class="piede">
     <div class="occhiello"><span>Scrivici</span></div>
@@ -72,7 +77,7 @@ try{if(Object.keys(a).length)localStorage.setItem(K,JSON.stringify(a));else loca
       Dove c'è scritto <strong>n.d.</strong> il prezzo non è pubblicato dalle fonti: chiedi all'ingresso.
       Gli orari possono cambiare — verifica sempre sul canale dell'organizzatore.</p>
     <p class="minuto"><a href="/">Home</a> · <a href="/cinema/">Cinema</a> · <a href="/archivio/">Archivio</a> · <a href="/privacy/">Privacy e cookie</a></p>
-    <p class="minuto piede-link"><a href="/stasera/">Stasera</a> · <a href="/gratis/">Gratis</a> · <a href="/concerti/">Concerti</a> · <a href="/bambini/">Con i bambini</a> · <a href="/aperitivi/">Aperitivi</a> · <a href="/serate-fisse/">Serate fisse</a> · <a href="/locandine/">Locandine</a> · <a href="/artisti/">Dj e artisti</a> · <a href="/calendari/">Calendari</a> · <a href="/numeri/">Bergamo in numeri</a> · <a href="/per-i-locali/">Per i locali</a></p>
+    <p class="minuto piede-link"><a href="/stasera/">Stasera</a> · <a href="/gratis/">Gratis</a> · <a href="/concerti/">Concerti</a> · <a href="/bambini/">Con i bambini</a> · <a href="/aperitivi/">Aperitivi</a> · <a href="/serate-fisse/">Serate fisse</a> · <a href="/locandine/">Locandine</a> · <a href="/artisti/">Dj e artisti</a> · <a href="/comuni/">Comuni</a> · <a href="/calendari/">Calendari</a> · <a href="/numeri/">Bergamo in numeri</a> · <a href="/per-i-locali/">Per i locali</a></p>
     <p class="minuto aspetto">Aspetto: <button type="button" class="link" data-aspetto="g" aria-pressed="false">Testo più grande</button> · <button type="button" class="link" data-aspetto="c" aria-pressed="false">Alto contrasto</button></p>
   </footer>
   </main>
@@ -80,13 +85,51 @@ try{if(Object.keys(a).length)localStorage.setItem(K,JSON.stringify(a));else loca
 <script type="application/ld+json">{"@context":"https://schema.org","@type":"MovieTheater","name":"Cineteatro Oratorio Boccaleone","address":{"@type":"PostalAddress","addressLocality":"Bergamo","addressRegion":"BG","addressCountry":"IT"},"screenCount":1,"sameAs":"https://boccaleone.18tickets.it/","url":"https://eventibergamo.it/cinema/sala/boccaleone/"}</script>
 <script type="application/ld+json">{"@context":"https://schema.org","@type":"BreadcrumbList","itemListElement":[{"@type":"ListItem","position":1,"name":"Eventibergamo","item":"https://eventibergamo.it/"},{"@type":"ListItem","position":2,"name":"Cinema","item":"https://eventibergamo.it/cinema/"},{"@type":"ListItem","position":3,"name":"Cineteatro Oratorio Boccaleone","item":"https://eventibergamo.it/cinema/sala/boccaleone/"}]}</script>
 <script>
-(function(){var o=new Intl.DateTimeFormat("sv-SE",{timeZone:"Europe/Rome"}).format(new Date());
-document.querySelectorAll("section[data-d]").forEach(function(s){
-if(s.dataset.d<o)s.hidden=true;else if(s.dataset.d===o)s.querySelector("h2").insertAdjacentText("beforeend"," · oggi");});
-var b=document.querySelectorAll("[data-giorno-sala]");
-b.forEach(function(x){var g=x.dataset.giornoSala;if(g&&g<o){x.hidden=true;return;}
-x.addEventListener("click",function(){b.forEach(function(y){var on=y===x;y.classList.toggle("sel",on);y.setAttribute("aria-pressed",on);});
-document.querySelectorAll("section[data-d]").forEach(function(s){s.hidden=s.dataset.d<o||(g&&s.dataset.d!==g);});});});
+(function(){
+var f=new Intl.DateTimeFormat("sv-SE",{timeZone:"Europe/Rome",year:"numeric",month:"2-digit",day:"2-digit",hour:"2-digit",minute:"2-digit",hourCycle:"h23"});
+var p=f.formatToParts(new Date()).reduce(function(a,x){a[x.type]=x.value;return a},{});
+var o=p.year+"-"+p.month+"-"+p.day,ora=p.hour+":"+p.minute;
+var dm=new Date(Date.UTC(+p.year,+p.month-1,+p.day+1)).toISOString().slice(0,10);
+var $$=function(s,r){return Array.prototype.slice.call((r||document).querySelectorAll(s))};
+$$("section.sala-giorno").forEach(function(s){var d=s.dataset.d;if(d<o){s.remove();return;}
+ if(d===o||d===dm)s.querySelector("h2").insertAdjacentText("beforeend",d===o?" · oggi":" · domani");});
+$$(".sf-giorni > div").forEach(function(r){if(r.dataset.d<o)r.remove();});
+$$("[data-giorno-sala]").forEach(function(b){if(b.dataset.giornoSala&&b.dataset.giornoSala<o)b.remove();
+ else if(b.dataset.giornoSala===o)b.textContent="Oggi";else if(b.dataset.giornoSala===dm)b.textContent="Domani";});
+var gb=$$("[data-giorno-sala]");if(gb.length<3&&gb[0])gb[0].parentNode.remove();
+function giornoDi(el){var s=el.closest("[data-d]");return s?s.dataset.d:"";}
+$$(".sf-ora").forEach(function(x){if(giornoDi(x)===o&&x.dataset.o<ora)x.classList.add("passato");});
+// il prossimo spettacolo
+var best=null;$$("section.sala-giorno .sf-ora:not(.passato)").forEach(function(x){var k=giornoDi(x)+" "+x.dataset.o;if(!best||k<best.k)best={k:k,x:x};});
+var pr=document.getElementById("prossimo");
+if(pr&&best){var li=best.x.closest("li"),g=giornoDi(best.x);best.x.classList.add("primo");
+ pr.innerHTML="<span>Prossimo spettacolo</span> <b></b> <em></em>";pr.querySelector("b").textContent=li.querySelector(".sf-testa b").textContent;
+ pr.querySelector("em").textContent=(g===o?"oggi":g===dm?"domani":"il "+(+g.slice(8)))+" alle "+best.x.dataset.o;pr.hidden=false;}
+var st={giorno:"",fascia:"",gen:{},vista:"giorno"};
+function premi(sel,attr,val){$$(sel).forEach(function(b){var on=b.dataset[attr]===val;b.classList.toggle("sel",on);b.setAttribute("aria-pressed",on);});}
+function applica(){
+ var vg=st.vista==="giorno";$$("section.sala-giorno").forEach(function(s){s.hidden=!vg||(st.giorno&&s.dataset.d!==st.giorno);});
+ $$("section.sala-perfilm").forEach(function(s){s.hidden=vg;});
+ var gens=Object.keys(st.gen),vis=0;
+ $$(".sala-film > li").forEach(function(li){var ok=!gens.length||st.gen[li.dataset.gen];
+  $$(".sf-giorni > div",li).forEach(function(r){r.hidden=st.giorno&&r.dataset.d!==st.giorno;});
+  var n=0;$$(".sf-ora",li).forEach(function(x){var h=st.fascia&&x.dataset.f!==st.fascia;x.hidden=h;var r=x.closest(".sf-giorni > div");if(!h&&!(r&&r.hidden))n++;});
+  $$(".sf-giorni > div",li).forEach(function(r){if(!r.hidden&&!r.querySelector(".sf-ora:not([hidden])"))r.hidden=true;});
+  li.hidden=!ok||!n;});
+ $$("section.sala-giorno,section.sala-perfilm").forEach(function(s){if(!s.hidden&&!s.querySelector(".sala-film > li:not([hidden])"))s.hidden=true;if(!s.hidden)vis++;});
+ var v=document.getElementById("sala-vuoto");if(v)v.hidden=vis>0||!document.querySelector("section.sala-giorno");
+ var att=[];if(st.giorno)att.push("un giorno");if(st.fascia)att.push("una fascia");if(gens.length)att.push(gens.length===1?"un genere":gens.length+" generi");
+ var a=document.getElementById("sala-attivi");if(a){a.hidden=!att.length;a.querySelector("span").textContent="Filtri accesi: "+att.join(", ")+".";}
+}
+document.addEventListener("click",function(e){var b=e.target.closest&&e.target.closest("button");if(!b)return;var ds=b.dataset;
+ if("giornoSala" in ds){st.giorno=ds.giornoSala;premi("[data-giorno-sala]","giornoSala",st.giorno);}
+ else if("fasciaSala" in ds){st.fascia=ds.fasciaSala;premi("[data-fascia-sala]","fasciaSala",st.fascia);}
+ else if("genSala" in ds){var k=ds.genSala;if(st.gen[k])delete st.gen[k];else st.gen[k]=1;b.classList.toggle("sel",!!st.gen[k]);b.setAttribute("aria-pressed",!!st.gen[k]);}
+ else if("vistaSala" in ds){st.vista=ds.vistaSala;premi("[data-vista-sala]","vistaSala",st.vista);}
+ else if("togliSala" in ds){st.giorno="";st.fascia="";st.gen={};premi("[data-giorno-sala]","giornoSala","");premi("[data-fascia-sala]","fasciaSala","");
+  $$("[data-gen-sala]").forEach(function(x){x.classList.remove("sel");x.setAttribute("aria-pressed",false);});}
+ else return;applica();});
+applica();
 })();
 </script>
 <script>(function(){var r=new URLSearchParams(location.search).get("ref");if(r&&/^[a-z0-9-]{1,30}$/i.test(r))window.goatcounter={referrer:r};window.conta=function(p,t){try{var g=window.goatcounter;if(g&&g.count)g.count({path:p,title:t||p,event:true,referrer:""});}catch(e){}};document.addEventListener("click",function(e){try{var a=e.target.closest&&e.target.closest('a[href*="/evento/"]');if(!a||a.classList.contains("torna")||a.host!==location.host)return;var m=(a.getAttribute("href")||"").match(/\/evento\/([^\/?#]+)/);if(!m)return;var i=a.querySelector("img"),q=a.querySelector(".nome,b,h3,strong"),n=((q&&q.textContent)||(i&&i.alt)||a.getAttribute("aria-label")||a.textContent||"").replace(/\s+/g," ").trim().slice(0,80);window.conta("scheda/"+m[1],n+" · da "+location.pathname);}catch(x){}},true);})();</script><script data-goatcounter="https://eventibergamo.goatcounter.com/count" async src="/conta.js"></script>

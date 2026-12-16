@@ -8,28 +8,6 @@ X-WR-TIMEZONE:Europe/Rome
 REFRESH-INTERVAL;VALUE=DURATION:PT12H
 X-PUBLISHED-TTL:PT12H
 BEGIN:VEVENT
-UID:2026-11-15-west-bergamo-wine-friends@eventibergamo.it
-DTSTAMP:20261115T000000Z
-DTSTART:20261115T160000Z
-DTEND:20261115T180000Z
-SUMMARY:West Bergamo Wine & Friends
-LOCATION:Museo del Falegname\, Almenno San Bartolomeo
-DESCRIPTION:Da 5€. Orari e fonte: https://eventibergamo.it/2026/11/15-do
- menica/
-URL:https://eventibergamo.it/2026/11/15-domenica/
-END:VEVENT
-BEGIN:VEVENT
-UID:2026-11-15-apericena-latino-con-dj-steve-romei@eventibergamo.it
-DTSTAMP:20261115T000000Z
-DTSTART:20261115T183000Z
-DTEND:20261115T203000Z
-SUMMARY:Apericena latino con DJ Steve Romei
-LOCATION:Batik\, Orio al Serio
-DESCRIPTION:18€. Orari e fonte: https://eventibergamo.it/2026/11/15-dome
- nica/
-URL:https://eventibergamo.it/2026/11/15-domenica/
-END:VEVENT
-BEGIN:VEVENT
 UID:2026-11-20-karaoke@eventibergamo.it
 DTSTAMP:20261120T000000Z
 DTSTART;VALUE=DATE:20261120
@@ -1232,6 +1210,18 @@ URL:https://eventibergamo.it/evento/2026-12-19-brindisi-di-natale-con-pane
  ttone/
 END:VEVENT
 BEGIN:VEVENT
+UID:2026-12-19-cena-cantata-con-bellatmosfera@eventibergamo.it
+DTSTAMP:20261207T161500Z
+DTSTART:20261219T193000Z
+DTEND:20261219T220000Z
+SUMMARY:Cena Cantata con Bell’Atmosfera
+LOCATION:Via Don Luigi Sturzo\, Cenate Sotto
+DESCRIPTION:Prezzo n.d.. Orari e fonte: https://eventibergamo.it/evento/20
+ 26-12-19-cena-cantata-con-bellatmosfera/
+URL:https://eventibergamo.it/evento/2026-12-19-cena-cantata-con-bellatmosf
+ era/
+END:VEVENT
+BEGIN:VEVENT
 UID:2026-12-19-karaoke-con-luisa-e-mauro@eventibergamo.it
 DTSTAMP:20261207T161500Z
 DTSTART:20261219T200000Z
@@ -1263,6 +1253,18 @@ LOCATION:OFFICINA DEL LUPPOLO Dalmine\, Dalmine
 DESCRIPTION:Prezzo n.d.. Orari e fonte: https://eventibergamo.it/evento/20
  26-12-19-cena-cantata-con-angy/
 URL:https://eventibergamo.it/evento/2026-12-19-cena-cantata-con-angy/
+END:VEVENT
+BEGIN:VEVENT
+UID:2026-12-19-carne-alla-brace-con-karaoke-by-francy-dj@eventibergamo.it
+DTSTAMP:20261207T161500Z
+DTSTART:20261219T203000Z
+DTEND:20261219T225900Z
+SUMMARY:Karaoke con Francy
+LOCATION:Bar Evergreen\, Zandobbio
+DESCRIPTION:Prezzo n.d.. Orari e fonte: https://eventibergamo.it/evento/20
+ 26-12-19-carne-alla-brace-con-karaoke-by-francy-dj/
+URL:https://eventibergamo.it/evento/2026-12-19-carne-alla-brace-con-karaok
+ e-by-francy-dj/
 END:VEVENT
 BEGIN:VEVENT
 UID:2026-12-20-sunday-funday-xmas@eventibergamo.it
@@ -1466,5 +1468,29 @@ DESCRIPTION:18€. Orari e fonte: https://eventibergamo.it/evento/2026-12-
  28-ora-tocca-a-voi-festeggiare-apericena/
 URL:https://eventibergamo.it/evento/2026-12-28-ora-tocca-a-voi-festeggiare
  -apericena/
+END:VEVENT
+BEGIN:VEVENT
+UID:2026-12-29-ora-tocca-a-voi-festeggiare-apericena@eventibergamo.it
+DTSTAMP:20261216T121400Z
+DTSTART;VALUE=DATE:20261229
+DTEND;VALUE=DATE:20261230
+SUMMARY:Ora tocca a voi festeggiare: apericena
+LOCATION:Cascina del Sole\, Carobbio degli Angeli
+DESCRIPTION:18€. Orari e fonte: https://eventibergamo.it/evento/2026-12-
+ 29-ora-tocca-a-voi-festeggiare-apericena/
+URL:https://eventibergamo.it/evento/2026-12-29-ora-tocca-a-voi-festeggiare
+ -apericena/
+END:VEVENT
+BEGIN:VEVENT
+UID:2026-12-29-whitegirlmusic-karaoke-edition@eventibergamo.it
+DTSTAMP:20261216T121400Z
+DTSTART:20261229T200000Z
+DTEND:20261229T220000Z
+SUMMARY:Whitegirlmusic Karaoke Edition
+LOCATION:Ink Club\, Bergamo
+DESCRIPTION:Prezzo n.d.. Orari e fonte: https://eventibergamo.it/evento/20
+ 26-12-29-whitegirlmusic-karaoke-edition/
+URL:https://eventibergamo.it/evento/2026-12-29-whitegirlmusic-karaoke-edit
+ ion/
 END:VEVENT
 END:VCALENDAR

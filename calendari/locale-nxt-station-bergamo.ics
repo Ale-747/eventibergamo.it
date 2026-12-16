@@ -8,17 +8,6 @@ X-WR-TIMEZONE:Europe/Rome
 REFRESH-INTERVAL;VALUE=DURATION:PT12H
 X-PUBLISHED-TTL:PT12H
 BEGIN:VEVENT
-UID:2026-11-15-stalking-blues-love-is-a-liar@eventibergamo.it
-DTSTAMP:20261115T000000Z
-DTSTART:20261115T173000Z
-DTEND:20261115T193000Z
-SUMMARY:Stalking Blues: Love is a Liar
-LOCATION:NXT Station\, Bergamo
-DESCRIPTION:Ingresso gratis. Orari e fonte: https://eventibergamo.it/2026/
- 11/15-domenica/
-URL:https://eventibergamo.it/2026/11/15-domenica/
-END:VEVENT
-BEGIN:VEVENT
 UID:2026-11-19-sagra-dei-risotti@eventibergamo.it
 DTSTAMP:20261119T000000Z
 DTSTART:20261119T170000Z
@@ -358,9 +347,9 @@ BEGIN:VEVENT
 UID:2026-12-18-the-hazzard-country-dance@eventibergamo.it
 DTSTAMP:20261207T161500Z
 DTSTART:20261218T190000Z
-DTEND:20261218T210000Z
+DTEND:20261218T220000Z
 SUMMARY:The Hazzard Country Dance
-LOCATION:NXT Bergamo\, Bergamo
+LOCATION:NXT Station\, Bergamo
 DESCRIPTION:Ingresso gratis. Orari e fonte: https://eventibergamo.it/event
  o/2026-12-18-the-hazzard-country-dance/
 URL:https://eventibergamo.it/evento/2026-12-18-the-hazzard-country-dance/
@@ -401,6 +390,28 @@ URL:https://eventibergamo.it/evento/2026-12-20-sagra-polenta-brasato-e-str
  acotto/
 END:VEVENT
 BEGIN:VEVENT
+UID:2026-12-20-voodoo-mars@eventibergamo.it
+DTSTAMP:20261216T121400Z
+DTSTART:20261220T160000Z
+DTEND:20261220T180000Z
+SUMMARY:Voodoo Mars
+LOCATION:NXT Station\, Bergamo
+DESCRIPTION:Ingresso gratis. Orari e fonte: https://eventibergamo.it/event
+ o/2026-12-20-voodoo-mars/
+URL:https://eventibergamo.it/evento/2026-12-20-voodoo-mars/
+END:VEVENT
+BEGIN:VEVENT
+UID:2026-12-20-all-that-swing@eventibergamo.it
+DTSTAMP:20261216T121400Z
+DTSTART:20261220T190000Z
+DTEND:20261220T210000Z
+SUMMARY:All that Swing
+LOCATION:NXT Station\, Bergamo
+DESCRIPTION:Ingresso gratis. Orari e fonte: https://eventibergamo.it/event
+ o/2026-12-20-all-that-swing/
+URL:https://eventibergamo.it/evento/2026-12-20-all-that-swing/
+END:VEVENT
+BEGIN:VEVENT
 UID:2026-12-24-la-stupidera-maglioni-brutti-edition@eventibergamo.it
 DTSTAMP:20261211T121000Z
 DTSTART:20261224T200000Z
@@ -411,5 +422,53 @@ DESCRIPTION:Ingresso gratis. Orari e fonte: https://eventibergamo.it/event
  o/2026-12-24-la-stupidera-maglioni-brutti-edition/
 URL:https://eventibergamo.it/evento/2026-12-24-la-stupidera-maglioni-brutt
  i-edition/
+END:VEVENT
+BEGIN:VEVENT
+UID:2026-12-25-dickies-to-the-party@eventibergamo.it
+DTSTAMP:20261216T121400Z
+DTSTART:20261225T200000Z
+DTEND:20261225T220000Z
+SUMMARY:Dickies to the Party
+LOCATION:NXT Station\, Bergamo
+DESCRIPTION:Ingresso gratis. Orari e fonte: https://eventibergamo.it/event
+ o/2026-12-25-dickies-to-the-party/
+URL:https://eventibergamo.it/evento/2026-12-25-dickies-to-the-party/
+END:VEVENT
+BEGIN:VEVENT
+UID:2026-12-26-nxtmas-nights-the-bonebreakers-e-the-goose-bumps@eventiberg
+ amo.it
+DTSTAMP:20261216T121400Z
+DTSTART:20261226T200000Z
+DTEND:20261226T220000Z
+SUMMARY:NXTmas Nights: The Bonebreakers e The Goose Bumps
+LOCATION:NXT Bergamo\, Bergamo
+DESCRIPTION:Ingresso gratis. Orari e fonte: https://eventibergamo.it/event
+ o/2026-12-26-nxtmas-nights-the-bonebreakers-e-the-goose-bumps/
+URL:https://eventibergamo.it/evento/2026-12-26-nxtmas-nights-the-bonebreak
+ ers-e-the-goose-bumps/
+END:VEVENT
+BEGIN:VEVENT
+UID:2026-12-27-nxtmas-nights-shakerats-e-the-atomic-shakers@eventibergamo.
+ it
+DTSTAMP:20261216T121400Z
+DTSTART:20261227T200000Z
+DTEND:20261227T220000Z
+SUMMARY:NXTmas Nights: Shakerats e The Atomic Shakers
+LOCATION:NXT Bergamo\, Bergamo
+DESCRIPTION:Ingresso gratis. Orari e fonte: https://eventibergamo.it/event
+ o/2026-12-27-nxtmas-nights-shakerats-e-the-atomic-shakers/
+URL:https://eventibergamo.it/evento/2026-12-27-nxtmas-nights-shakerats-e-t
+ he-atomic-shakers/
+END:VEVENT
+BEGIN:VEVENT
+UID:2026-12-29-milonga-di-fine-anno@eventibergamo.it
+DTSTAMP:20261216T121400Z
+DTSTART:20261229T190000Z
+DTEND:20261229T210000Z
+SUMMARY:Milonga di fine anno
+LOCATION:NXT Bergamo\, Bergamo
+DESCRIPTION:Ingresso gratis. Orari e fonte: https://eventibergamo.it/event
+ o/2026-12-29-milonga-di-fine-anno/
+URL:https://eventibergamo.it/evento/2026-12-29-milonga-di-fine-anno/
 END:VEVENT
 END:VCALENDAR

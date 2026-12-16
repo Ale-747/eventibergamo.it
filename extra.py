@@ -186,8 +186,8 @@ def pagina_serate_fisse(voci, dati, icone, base, oggi):
                        f'<ul class="lista fisse">{"".join(righe)}</ul></section>')
     corpo = f'''  <main class="guscio" id="app">
     <header>
-      {S.marchio(dati.get("brand", {}))}
-      <nav class="tabs" aria-label="Sezioni"><a class="tab" href="/">Tutti gli eventi</a><a class="tab" href="/stasera/">Stasera</a></nav>
+      {S.testata_su(dati)}
+      <nav class="tabs" aria-label="Sezioni"><a class="tab" href="/stasera/">Stasera</a></nav>
       <div class="occhiello"><span>Ogni settimana</span></div>
       <h1>Serate<em>fisse</em></h1>
       <div class="pillola">{len(voci)} appuntamenti che tornano</div>
@@ -261,8 +261,8 @@ def pagine_artisti(radice, arts, dati, base, oggi, ordina):
         for s, a in sorted(arts.items(), key=lambda kv: kv[1]["nome"].casefold()))
     corpo = f'''  <main class="guscio" id="app">
     <header>
-      {S.marchio(dati.get("brand", {}))}
-      <nav class="tabs" aria-label="Sezioni"><a class="tab" href="/">Tutti gli eventi</a><a class="tab" href="/discoteche/">Discoteche</a></nav>
+      {S.testata_su(dati)}
+      <nav class="tabs" aria-label="Sezioni"><a class="tab" href="/discoteche/">Discoteche</a></nav>
       <div class="occhiello"><span>Chi suona</span></div>
       <h1>Dj e<em>artisti</em></h1>
       <div class="pillola">{len(arts)} nomi</div>
@@ -581,8 +581,8 @@ def pagina_numeri(tutti, giorni, dati, cat_tutte, base, oggi):
                  if picco else "")
     corpo = f'''  <main class="guscio numeri" id="app">
     <header>
-      {S.marchio(dati.get("brand", {}))}
-      <nav class="tabs" aria-label="Sezioni"><a class="tab" href="/">Tutti gli eventi</a><a class="tab" href="/archivio/">Archivio</a></nav>
+      {S.testata_su(dati)}
+      <nav class="tabs" aria-label="Sezioni"><a class="tab" href="/archivio/">Archivio</a></nav>
       <div class="occhiello"><span>Dati aperti</span></div>
       <h1>Bergamo<em>in numeri</em></h1>
       <p class="sommario">Cosa succede a Bergamo e provincia, contato su tutti gli eventi che abbiamo pubblicato dal
@@ -752,9 +752,8 @@ def calendari(radice, tutti, dati, base, oggi, cat_ok, zone_ok, per_locale, etic
 navigator.clipboard&&navigator.clipboard.writeText(b.dataset.copia).then(function(){var t=b.textContent;b.textContent="Copiato";setTimeout(function(){b.textContent=t},1800)});});</script>'''
     corpo = f'''  <main class="guscio" id="app">
     <header>
-      {S.marchio(dati.get("brand", {}))}
-      <nav class="tabs" aria-label="Sezioni"><a class="tab" href="/">Tutti gli eventi</a></nav>
-      <div class="occhiello"><span>Nel tuo calendario</span></div>
+      {S.testata_su(dati)}
+            <div class="occhiello"><span>Nel tuo calendario</span></div>
       <h1>Calendari<em>da abbonare</em></h1>
       <p class="sommario">Scegli cosa ti interessa, aggiungilo una volta al calendario del telefono e le date nuove
         arrivano da sole: tutti i dj set del tuo locale, i concerti, gli eventi gratis, la tua zona. Il calendario
@@ -799,8 +798,8 @@ def pagina_locandine(giorni, locandine, dati, base, oggi):
                 'document.querySelectorAll("section[data-d]").forEach(function(s){if(s.dataset.d<o)s.hidden=true;});})();</script>')
     corpo = f'''  <main class="guscio" id="app">
     <header>
-      {S.marchio(dati.get("brand", {}))}
-      <nav class="tabs" aria-label="Sezioni"><a class="tab" href="/">Lista degli eventi</a><a class="tab" href="/discoteche/">Discoteche</a></nav>
+      {S.testata_su(dati)}
+      <nav class="tabs" aria-label="Sezioni"><a class="tab" href="/discoteche/">Discoteche</a></nav>
       <div class="occhiello"><span>Da sfogliare</span></div>
       <h1>Le<em>locandine</em></h1>
       <div class="pillola">{n} serate</div>
@@ -864,7 +863,7 @@ sel.addEventListener("change",aggiorna);tema.addEventListener("change",aggiorna)
 document.getElementById("w-copia").addEventListener("click",function(){{cod.select();navigator.clipboard&&navigator.clipboard.writeText(cod.value);this.textContent="Copiato";}});}})();</script>'''
     corpo = f'''  <main class="guscio testo-lungo" id="app">
     <header>
-      {S.marchio(dati.get("brand", {}))}
+      {S.testata_su(dati)}
       <div class="occhiello"><span>Per locali e organizzatori</span></div>
       <h1>I tuoi eventi<em>sul tuo sito</em></h1>
       <p class="sommario">Hai un locale con una pagina su Eventibergamo? Incolla questo blocchetto nel tuo sito e

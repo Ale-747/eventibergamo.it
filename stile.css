@@ -1774,3 +1774,163 @@ ul.lista.cinema .conta b { color: var(--acc); }
 ul.lista.cinema ul.sale li { flex-direction: column; align-items: flex-start; gap: 2px; }
 ul.lista.cinema ul.sale .sala { flex: none; width: 100%; }
 .giorni-sala { flex-wrap: wrap; overflow: visible; }
+
+/* ================================================================ 16/12/2026: la home sempre a un tocco
+   Pagine dove si arriva da Google (comune, categoria, zona, locale, stagione, intento, evento): una barra
+   che resta in alto col marchio e «Tutti gli eventi», e sotto le scorciatoie (statico.testata_su). */
+.barra-su {
+  position: sticky; top: 0; z-index: 40; display: flex; align-items: center; gap: 10px;
+  margin: -40px -22px 0; padding: 12px 22px;
+  background: color-mix(in srgb, var(--bg) 88%, transparent);
+  -webkit-backdrop-filter: blur(10px); backdrop-filter: blur(10px);
+  border-bottom: 1px solid color-mix(in srgb, var(--line) 70%, transparent);
+  box-shadow: 0 0 0 100vmax color-mix(in srgb, var(--bg) 88%, transparent); clip-path: inset(0 -100vmax);
+}
+.barra-su .marchio { flex: 1; min-width: 0; }
+.barra-su .marchio b { white-space: nowrap; overflow: hidden; text-overflow: ellipsis; }
+.barra-su .marchio .lingua { margin-left: auto; }
+.vai-home {
+  flex: none; display: inline-flex; align-items: center; gap: 6px; min-height: 40px; padding: 8px 16px 7px;
+  border-radius: 999px; background: var(--acc); color: var(--on-acc); text-decoration: none;
+  font-weight: 800; font-size: 15px; white-space: nowrap;
+}
+.vai-home:hover { filter: brightness(1.06); }
+.vai-home:focus-visible { outline: 3px solid var(--hot); outline-offset: 2px; }
+.vh-corto { display: none; }
+@media (max-width: 420px) {
+  .barra-su .marchio b { font-size: 15px; letter-spacing: .1em; }
+  .data-box { width: 62px; }
+  .data-box b { font-size: 32px; }
+  .vai-home { padding: 8px 13px 7px; font-size: 14px; }
+}
+@media (max-width: 360px) { .vh-lungo { display: none; } .vh-corto { display: inline; } }
+.scorciatoie { display: flex; gap: 6px; margin-top: 14px; overflow-x: auto; scrollbar-width: none; padding-bottom: 2px; }
+.scorciatoie::-webkit-scrollbar { display: none; }
+.scorciatoie a {
+  flex: none; padding: 8px 14px 7px; border-radius: 999px; background: var(--carta); color: var(--fg);
+  text-decoration: none; font-weight: 700; font-size: 14px;
+}
+.scorciatoie a:hover { background: var(--carta2); }
+.barra-su + .scorciatoie + .occhiello, .barra-su + .scorciatoie + .tabs { margin-top: 22px; }
+
+/* blocchi di link: locali e comuni vicini (pagine comune, zone) */
+.correlati { margin-top: 26px; }
+.correlati h2 { font-size: 15px; font-family: inherit; font-weight: 800; text-transform: uppercase; letter-spacing: .08em; color: var(--mut); margin-bottom: 10px; }
+.correlati .chips { display: flex; flex-wrap: wrap; gap: 8px; }
+.correlati .chip { text-decoration: none; color: var(--fg); background: var(--carta); border: 0; border-radius: 999px; padding: 8px 14px 7px; font-size: 14px; font-weight: 600; }
+.correlati .chip small { margin-left: 4px; color: var(--mut); font-weight: 700; }
+.correlati .chip:hover { background: var(--carta2); }
+
+/* l'indice dei comuni */
+ul.comuni { list-style: none; display: grid; grid-template-columns: repeat(auto-fill, minmax(190px, 1fr)); gap: 8px; }
+ul.comuni li { background: var(--carta); border-radius: 12px; }
+ul.comuni li[hidden] { display: none; }
+ul.comuni a { display: block; padding: 11px 14px 2px; color: var(--fg); text-decoration: none; font-weight: 700; }
+ul.comuni small { display: block; padding: 0 14px 10px; color: var(--mut); font-size: 13px; }
+ul.comuni a:only-child { padding-bottom: 11px; }
+ul.comuni li:hover { background: var(--carta2); }
+.cerca-comune { display: grid; gap: 6px; margin-top: 18px; max-width: 420px; font-weight: 700; font-size: 14px; }
+.cerca-comune input { font: inherit; font-size: 17px; color: var(--fg); background: var(--carta); border: 2px solid var(--line); border-radius: 999px; padding: 11px 18px; }
+.cerca-comune input:focus { outline: none; border-color: var(--acc); }
+
+/* ---------------------------------------------------------------- la pagina evento, rifatta il 16/12/2026 */
+.pag-evento .tabs.su-evento { margin-top: 14px; }
+.pag-evento .scheda { max-width: none; margin-top: 18px; }
+.scheda-testa { display: flex; gap: 16px; align-items: flex-start; }
+.scheda-testa > div:last-child { min-width: 0; flex: 1; }
+.scheda-testa h1 { margin-top: 8px; }
+.data-box {
+  flex: none; width: 74px; text-align: center; border-radius: 14px; overflow: hidden;
+  background: var(--carta); display: grid; line-height: 1; margin-top: 4px;
+}
+.data-box span { font-size: 12px; font-weight: 800; text-transform: uppercase; letter-spacing: .1em; padding: 6px 0 5px; }
+.data-box span:first-child { background: var(--acc); color: var(--on-acc); }
+.data-box b { font-family: 'Anton', sans-serif; font-weight: 400; font-size: 38px; padding: 4px 0 0; }
+.data-box span:last-child { color: var(--mut); padding-top: 2px; padding-bottom: 8px; }
+.stato { display: inline-block; margin-top: 10px; padding: 4px 11px 3px; border-radius: 999px; background: var(--carta); font-size: 13px; font-weight: 800; }
+.stato.acceso { background: var(--hot); color: #fff; }
+.stato[hidden] { display: none; }
+.scheda-corpo { display: grid; gap: 24px; margin-top: 6px; }
+.scheda-info { min-width: 0; }
+.scheda .fatti dd small { display: block; font-size: 13px; font-weight: 500; color: var(--mut); margin-top: 2px; }
+.scheda .fatti .ora-grande { font-family: 'Anton', sans-serif; font-weight: 400; font-size: 26px; letter-spacing: .01em; }
+.scheda .azioni { display: grid; gap: 10px; }
+.scheda .azioni .fonte { min-height: 56px; }
+.azioni-tre { display: grid; grid-auto-columns: minmax(0, 1fr); grid-auto-flow: column; gap: 8px; }
+.azioni-tre .bott { justify-content: center; padding-left: 8px; padding-right: 8px; font-size: 15px; white-space: nowrap; }
+.scheda-foto .scheda-locandina { margin-top: 0; max-width: 100%; }
+.scopri { display: grid; gap: 8px; margin-top: 22px; }
+.scopri a {
+  display: grid; grid-template-columns: 1fr auto; align-items: center; column-gap: 12px;
+  background: var(--carta); border-radius: var(--raggio); padding: 12px 16px; color: var(--fg); text-decoration: none;
+}
+.scopri a:hover { background: var(--carta2); }
+.scopri small { grid-column: 1; color: var(--mut); font-size: 13px; font-weight: 600; }
+.scopri b { grid-column: 1; font-size: 17px; overflow-wrap: anywhere; }
+.scopri span { grid-column: 2; grid-row: 1 / 3; font-size: 20px; color: var(--acc); }
+@media (min-width: 760px) {
+  .scheda-corpo:has(.scheda-foto) { grid-template-columns: minmax(0, 1fr) minmax(0, 340px); align-items: start; }
+  .scheda-foto { position: sticky; top: 84px; }
+  .data-box { width: 88px; }
+  .data-box b { font-size: 46px; }
+}
+.torna-home {
+  display: block; margin-top: 40px; padding: 20px 22px; border-radius: var(--raggio);
+  background: var(--acc); color: var(--on-acc); text-decoration: none;
+}
+.torna-home b { display: block; font-size: 20px; }
+.torna-home span { display: block; margin-top: 4px; font-size: 14px; font-weight: 600; opacity: .85; }
+
+/* la barra in basso, sul telefono, quando i bottoni grandi sono usciti dallo schermo (evento.js) */
+.barra-azioni {
+  position: fixed; left: 0; right: 0; bottom: 0; z-index: 45; display: flex; gap: 8px;
+  padding: 10px 14px calc(10px + env(safe-area-inset-bottom));
+  background: color-mix(in srgb, var(--bg) 92%, transparent); -webkit-backdrop-filter: blur(10px); backdrop-filter: blur(10px);
+  border-top: 1px solid var(--line); transform: translateY(110%); transition: transform .2s ease;
+}
+.barra-azioni.su { transform: none; }
+.barra-azioni .bott { flex: 1; justify-content: center; min-height: 48px; display: inline-flex; align-items: center; border-radius: 999px; text-decoration: none; }
+.barra-azioni .fonte { flex: 1.4; }
+@media (min-width: 760px) { .barra-azioni { display: none; } }
+@media print { .barra-su, .barra-azioni, .scorciatoie { display: none; } }
+
+/* ---------------------------------------------------------------- la pagina della sala, rifatta il 16/12/2026 */
+.sala-azioni { display: flex; flex-wrap: wrap; gap: 8px; margin-top: 14px; }
+.sala-azioni .bott { border-radius: 999px; text-decoration: none; min-height: 44px; display: inline-flex; align-items: center; }
+.prossimo { margin-top: 18px; padding: 12px 16px; border-radius: var(--raggio); background: var(--carta); display: flex; flex-wrap: wrap; gap: 4px 10px; align-items: baseline; }
+.prossimo[hidden] { display: none; }
+.prossimo span { font-size: 12px; font-weight: 800; letter-spacing: .1em; text-transform: uppercase; color: var(--mut); width: 100%; }
+.prossimo b { font-size: 18px; }
+.prossimo em { font-style: normal; font-weight: 800; color: var(--acc); }
+.filtri-sala { display: grid; gap: 10px; margin-top: 16px; }
+.filtri-sala .quando-riga { margin-top: 0; }
+.filtri-sala .pill small { font-weight: 500; opacity: .75; margin-left: 3px; }
+.sala-generi { display: flex; flex-wrap: wrap; gap: 6px; }
+.sala-generi .chip { font-size: 14px; }
+.vista-sala { display: inline-flex; gap: 4px; padding: 4px; border-radius: 999px; background: var(--carta); justify-self: start; }
+.vista-sala .sw { border-radius: 999px; padding: 7px 16px 6px; }
+ul.sala-film { list-style: none; display: grid; gap: 10px; }
+ul.sala-film > li { background: var(--carta); border-radius: var(--raggio); padding: 14px 16px; display: grid; gap: 12px; }
+ul.sala-film > li[hidden] { display: none; }
+.sf-testa { display: flex; gap: 12px; align-items: flex-start; }
+.sf-testa i { font-style: normal; font-size: 22px; line-height: 1.2; }
+.sf-testa b { display: block; font-size: 18px; line-height: 1.25; }
+.sf-testa small { display: block; margin-top: 3px; color: var(--mut); font-size: 14px; }
+.sf-ore, .sf-giorni dd { display: flex; flex-wrap: wrap; gap: 6px; }
+.sf-ora {
+  font-family: 'Anton', sans-serif; font-size: 18px; letter-spacing: .02em; line-height: 1;
+  padding: 9px 12px 8px; border-radius: 10px; background: var(--carta2); border: 2px solid var(--line);
+}
+.sf-ora[hidden] { display: none; }
+.sf-ora.passato { opacity: .38; text-decoration: line-through; }
+.sf-ora.primo { border-color: var(--acc); background: var(--acc); color: var(--on-acc); }
+.sf-giorni { display: grid; gap: 8px; margin: 0; }
+.sf-giorni > div { display: grid; grid-template-columns: 64px 1fr; gap: 10px; align-items: center; }
+.sf-giorni > div[hidden] { display: none; }
+.sf-giorni dt { font-weight: 800; text-transform: uppercase; font-size: 13px; letter-spacing: .06em; color: var(--mut); }
+.sf-giorni dd { margin: 0; }
+@media (min-width: 760px) {
+  .sala-giorno ul.sala-film > li { grid-template-columns: minmax(0, 1fr) minmax(0, 1.3fr); align-items: center; }
+}
+.sala-passate { margin-top: 36px; }
+.sala-passate summary { cursor: pointer; font-weight: 800; font-size: 16px; padding: 12px 16px; background: var(--carta); border-radius: var(--raggio); }

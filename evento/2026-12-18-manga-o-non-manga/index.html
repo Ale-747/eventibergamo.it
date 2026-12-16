@@ -17,6 +17,7 @@
 <meta property="og:image:width" content="1200">
 <meta property="og:image:height" content="630">
 <meta name="twitter:card" content="summary_large_image">
+<meta name="robots" content="max-image-preview:large">
 <meta name="geo.region" content="IT-BG">
 <meta name="geo.placename" content="Bergamo">
 <link rel="icon" href="/favicon.ico" sizes="32x32">
@@ -27,7 +28,8 @@
 <meta name="theme-color" content="#1F1D1B" media="(prefers-color-scheme: dark)">
 <meta name="theme-color" content="#EFE6D6" media="(prefers-color-scheme: light)">
 <link rel="preload" href="/font/archivo-latin-400-normal.woff2" as="font" type="font/woff2" crossorigin>
-<link rel="stylesheet" href="/stile.css?v=e2a0adebb8">
+<link rel="preload" href="/font/anton-latin-400-normal.woff2" as="font" type="font/woff2" crossorigin>
+<link rel="stylesheet" href="/stile.css?v=4d1df40aa2">
 <script>/* Aspetto: testo più grande e alto contrasto, scelti dal piede (localStorage eb_aspetto, vedi /privacy/) */
 (function(){var h=document.documentElement,K="eb_aspetto",C={g:"testo-grande",c:"contrasto"};h.classList.add("js");
 function leggi(){try{return JSON.parse(localStorage.getItem(K)||"{}")}catch(e){return {}}}
@@ -42,40 +44,52 @@ try{if(Object.keys(a).length)localStorage.setItem(K,JSON.stringify(a));else loca
 <link rel="alternate" hreflang="x-default" href="https://eventibergamo.it/evento/2026-12-18-manga-o-non-manga/">
 </head>
 <body>
-  <main class="guscio" id="app">
+  <main class="guscio pag-evento" id="app">
     <header>
-      <div class="marchio"><a href="/"><span class="punto"></span><b>Eventibergamo</b></a><nav class="lingua" aria-label="Lingua / Language"><a class="lingua-alt sel" href="/evento/2026-12-18-manga-o-non-manga/" hreflang="it" lang="it" aria-current="true">IT</a><a class="lingua-alt" href="/en/evento/2026-12-18-manga-o-non-manga/" hreflang="en" lang="en">EN</a></nav></div>
-      <nav class="tabs" aria-label="Sezioni"><a class="tab" href="/2026/12/18-venerdi/">← Venerdì 18</a><a class="tab" href="/">Tutti gli eventi</a></nav>
+      <div class="barra-su"><div class="marchio"><a href="/"><span class="punto"></span><b>Eventibergamo</b></a><nav class="lingua" aria-label="Lingua / Language"><a class="lingua-alt sel" href="/evento/2026-12-18-manga-o-non-manga/" hreflang="it" lang="it" aria-current="true">IT</a><a class="lingua-alt" href="/en/evento/2026-12-18-manga-o-non-manga/" hreflang="en" lang="en">EN</a></nav></div><a class="vai-home" href="/"><span class="vh-lungo">Tutti gli eventi</span><span class="vh-corto">Tutti</span> <span aria-hidden="true">→</span></a></div>
+      <nav class="tabs su-evento" aria-label="Sezioni"><a class="tab" href="/2026/12/18-venerdi/">← Venerdì 18</a></nav>
     </header>
     <article class="scheda">
-      <div class="occhiello"><span>✨ Altro</span></div>
-      <h1>Manga o non Manga</h1>
-      <p class="anticipo" id="passata" hidden>Questo evento è già passato. <a href="/">Vai agli eventi di adesso</a>.</p>
-      <p class="anticipo" id="e-oggi" hidden>È oggi.</p>
-      <dl class="fatti">
-        <div><dt>Quando</dt><dd>Venerdì 18 dicembre 2026<br>16:30</dd></div>
-        <div><dt>Dove</dt><dd>Biblioteca comunale, Cologno al Serio <span class="zona" data-z="Bassa">Bassa</span></dd></div>
-        <div><dt>Prezzo</dt><dd>Prezzo n.d.</dd></div>
-      </dl>
-      <div class="azioni"><a class="bott pieno fonte" href="https://www.comune.colognoalserio.bg.it/vivere-il-comune/eventi/gruppo-di-lettura-manga-o-non-manga-edizione-per-ragazzi-7" target="_blank" rel="noopener nofollow">Vai alla fonte ↗</a>
-        <button type="button" class="bott" data-azione="condividi" hidden>Condividi</button>
-        <button type="button" class="bott" data-azione="calendario" hidden>Calendario</button>
-        <a class="bott portami" href="https://www.google.com/maps/dir/?api=1&amp;destination=Biblioteca%20comunale%2C%20Cologno%20al%20Serio" data-dest="Biblioteca comunale, Cologno al Serio" target="_blank" rel="noopener nofollow">Portami lì ↗</a>
+      <div class="scheda-testa">
+        <div class="data-box" aria-hidden="true"><span>ven</span><b>18</b><span>dic</span></div>
+        <div>
+          <div class="occhiello"><span>✨ Altro</span></div>
+          <p class="stato" id="stato" hidden></p>
+          <h1>Manga o non Manga</h1>
+        </div>
       </div>
-      
+      <p class="anticipo" id="passata" hidden>Questo evento è già passato. <a href="/">Vai agli eventi di adesso</a>.</p>
+      <div class="scheda-corpo">
+        <div class="scheda-info">
+          <dl class="fatti">
+            <div><dt>Quando</dt><dd>Venerdì 18 dicembre 2026<br><span class="ora-grande">16:30</span></dd></div>
+            <div><dt>Dove</dt><dd>Biblioteca comunale, Cologno al Serio <span class="zona" data-z="Bassa">Bassa</span></dd></div>
+            <div><dt>Prezzo</dt><dd>Prezzo n.d.<small>non pubblicato dalle fonti: chiedi all'ingresso</small></dd></div>
+          </dl>
+          <div class="azioni" id="azioni"><a class="bott pieno fonte" href="https://www.comune.colognoalserio.bg.it/vivere-il-comune/eventi/gruppo-di-lettura-manga-o-non-manga-edizione-per-ragazzi-7" target="_blank" rel="noopener nofollow">Vai alla fonte ↗</a>
+            <div class="azioni-tre">
+              <a class="bott portami" href="https://www.google.com/maps/dir/?api=1&amp;destination=45.57937%2C9.70599" data-dest="45.57937,9.70599" target="_blank" rel="noopener nofollow">Portami lì ↗</a>
+              <button type="button" class="bott" data-azione="calendario" hidden>Calendario</button>
+              <button type="button" class="bott" data-azione="condividi" hidden>Condividi</button>
+            </div>
+          </div>
+          <nav class="scopri" aria-label="Scopri anche"><a href="/comune/cologno-al-serio/"><small>Altri eventi a</small><b>Cologno al Serio</b><span aria-hidden="true">→</span></a><a href="/categoria/altro/"><small>Tutti i</small><b>altro</b><span aria-hidden="true">→</span></a></nav>
+        </div>
+        
+      </div>
       <p class="segnala"><a href="mailto:beninialessandro8@gmail.com?subject=Errore%20su%3A%20Manga%20o%20non%20Manga%20%282026-12-18%29&amp;body=Pagina%3A%20https%3A//eventibergamo.it/evento/2026-12-18-manga-o-non-manga/%0A%0ACosa%20non%20va%20%28orario%2C%20luogo%2C%20prezzo%2C%20annullato%E2%80%A6%29%3A%0A">Qualcosa non torna? Segnala un errore</a></p>
     </article>
     
-    <section class="giorno serata"><h2>Componi la serata</h2><p class="spec-nota">Lo stesso giorno, entro 10 km in linea d'aria.</p><h3>Dopo: musica e serate</h3><ul class="lista"><li><div class="ora">21:00</div><div class="corpo"><div class="nome"><i>🎸</i><a class="vai" href="/evento/2026-12-18-concerto-di-natale-urgnano/">CONCERTO DI NATALE</a></div><div class="dove"><span class="km">a 3,0 km</span> Urgnano</div></div><div class="prezzo nd">n.d.</div></li><li><div class="ora">21:00</div><div class="corpo"><div class="nome"><i>🎸</i><a class="vai" href="/evento/2026-12-18-matteo-bensi/">Matteo Bensi</a></div><div class="dove"><span class="km">a 3,0 km</span> Amadeus Dancing, Urgnano</div></div><div class="prezzo nd">n.d.</div></li><li><div class="ora">21:00<small>→ 23:59</small></div><div class="corpo"><div class="nome"><i>🍹</i><a class="vai" href="/evento/2026-12-18-karaoke-con-silvia/">Karaoke con Silvia</a></div><div class="dove"><span class="km">a 5,8 km</span> Il Pirata, Lurano</div></div><div class="prezzo nd">n.d.</div></li></ul></section>
+    <section class="giorno serata"><h2>Componi la serata</h2><p class="spec-nota">Lo stesso giorno, entro 10 km in linea d'aria.</p><h3>Dopo: musica e serate</h3><ul class="lista"><li><div class="ora">21:00<small>→ 23:00</small></div><div class="corpo"><div class="nome"><i>🎸</i><a class="vai" href="/evento/2026-12-18-concerto-di-natale-urgnano/">Concerto di Natale</a></div><div class="dove"><span class="km">a 2,1 km</span> Cineteatro Cagnola, Urgnano</div></div><div class="prezzo nd">n.d.</div></li><li><div class="ora">21:00</div><div class="corpo"><div class="nome"><i>🎸</i><a class="vai" href="/evento/2026-12-18-matteo-bensi/">Matteo Bensi</a></div><div class="dove"><span class="km">a 2,5 km</span> Amadeus Dancing, Urgnano</div></div><div class="prezzo nd">n.d.</div></li><li><div class="ora">22:30</div><div class="corpo"><div class="nome"><i>🎧</i><a class="vai" href="/evento/2026-12-18-alla-baia-del-re-shadow/">DJ Fiji</a></div><div class="dove"><span class="km">a 4,1 km</span> Baia, Brignano Gera d'Adda</div></div><div class="prezzo nd">n.d.</div></li></ul></section>
     <section class="giorno"><h2>Anche venerdì 18 dicembre</h2><ul class="lista"><li><div class="ora">—</div>
-        <div class="corpo"><div class="nome"><i>✨</i><a class="vai" href="/evento/2026-12-18-alla-baia-del-re-shadow/">Alla Baia del Re: Shadow!</a></div>
-        <div class="dove">Baia del Re, Brignano Gera d'Adda</div></div>
-        <div class="prezzo nd">n.d.</div></li><li><div class="ora">—</div>
         <div class="corpo"><div class="nome"><i>✨</i><a class="vai" href="/evento/2026-12-18-arya-lounge-a-romano-di-lombardia/">Arya Lounge a Romano di Lombardia</a></div>
         <div class="dove">Romano di Lombardia</div></div>
         <div class="prezzo nd">n.d.</div></li><li><div class="ora">—</div>
         <div class="corpo"><div class="nome"><i>✨</i><a class="vai" href="/evento/2026-12-18-barbariccia-dream-a-carobbio-degli-angeli/">Barbariccia Dream a Carobbio degli Angeli</a></div>
         <div class="dove">Carobbio degli Angeli</div></div>
+        <div class="prezzo nd">n.d.</div></li><li><div class="ora">10:00<small>→ 12:00</small></div>
+        <div class="corpo"><div class="nome"><i>✨</i><a class="vai" href="/evento/2026-12-18-incontro-segni-di-gandino/">Convegno &quot;Segni di Gandino&quot;</a></div>
+        <div class="dove">Piazza Vittorio Veneto, Gandino</div></div>
         <div class="prezzo nd">n.d.</div></li><li><div class="ora">19:00</div>
         <div class="corpo"><div class="nome"><i>✨</i><a class="vai" href="/evento/2026-12-18-alla-cafeteria-a-treviolo/">Alla Cafeteria a Treviolo!</a></div>
         <div class="dove">Cafeteria Treviolo, Treviolo</div></div>
@@ -86,6 +100,7 @@ try{if(Object.keys(a).length)localStorage.setItem(K,JSON.stringify(a));else loca
         <div class="corpo"><div class="nome"><i>✨</i><a class="vai" href="/evento/2026-12-18-garota-de-ipanema-curno-bergamo/">Garota de Ipanema, Curno, Bergamo</a></div>
         <div class="dove">Garota de Ipanema, Curno</div></div>
         <div class="prezzo nd">n.d.</div></li></ul><p class="piu"><a href="/2026/12/18-venerdi/">Tutti gli eventi del giorno →</a></p></section>
+    <a class="torna-home" href="/"><b>Tutti gli eventi di Bergamo</b><span>oggi, stasera, il weekend: con i filtri e la mappa →</span></a>
     <footer class="piede">
     <p class="minuto">Dove c'è scritto <strong>n.d.</strong> il prezzo non è pubblicato dalle fonti: chiedi all'ingresso.
       Gli orari possono cambiare — verifica sempre sul canale dell'organizzatore.<br>
@@ -104,7 +119,7 @@ if(v)v.hidden=false;
 if(o===q){var h=document.querySelector(".giorno.corrente");if(h)h.classList.add("oggi");}
 })();
 </script>
-<script src="/evento.js?v=16a261ee72"></script>
+<script src="/evento.js?v=ae444534d1"></script>
 <script>(function(){var r=new URLSearchParams(location.search).get("ref");if(r&&/^[a-z0-9-]{1,30}$/i.test(r))window.goatcounter={referrer:r};window.conta=function(p,t){try{var g=window.goatcounter;if(g&&g.count)g.count({path:p,title:t||p,event:true,referrer:""});}catch(e){}};document.addEventListener("click",function(e){try{var a=e.target.closest&&e.target.closest('a[href*="/evento/"]');if(!a||a.classList.contains("torna")||a.host!==location.host)return;var m=(a.getAttribute("href")||"").match(/\/evento\/([^\/?#]+)/);if(!m)return;var i=a.querySelector("img"),q=a.querySelector(".nome,b,h3,strong"),n=((q&&q.textContent)||(i&&i.alt)||a.getAttribute("aria-label")||a.textContent||"").replace(/\s+/g," ").trim().slice(0,80);window.conta("scheda/"+m[1],n+" · da "+location.pathname);}catch(x){}},true);})();</script><script data-goatcounter="https://eventibergamo.goatcounter.com/count" async src="/conta.js"></script>
 </body>
 </html>

@@ -14,8 +14,7 @@
   const conta = (azione) => {
     try { window.conta?.(`${azione}/${chiave}`, `${e.nome} · ${e.luogo ?? ""} · da pagina evento`); } catch { /* niente */ }
   };
-  document.querySelector("a.fonte")?.addEventListener("click", () => conta("fonte"));
-  document.querySelector(".portami")?.addEventListener("click", () => conta("portami"));
+  // (i click si contano in fondo, dopo la barra in basso che copia fonte e Portami lì)
 
   // L'ora di Bergamo in UTC, qualunque sia il fuso del telefono (stesso conto di app.js).
   function romaUTC(data, ora) {
@@ -81,11 +80,61 @@
     nav.prepend(torna);
   }
 
+  // Lo stato dell'evento rispetto a adesso (16/12/2026): «tra 2 ore», «in corso», «domani», «tra 5 giorni».
+  // Lo calcola il browser con l'ora di Bergamo; niente esce dalla pagina.
+  const stato = document.getElementById("stato");
+  if (stato) {
+    const oggi = new Intl.DateTimeFormat("sv-SE", { timeZone: "Europe/Rome" }).format(new Date());
+    const giorni = Math.round((Date.parse(e.data) - Date.parse(oggi)) / 864e5);
+    let testo = "", acceso = false;
+    if (giorni === 0) {
+      testo = "Oggi";
+      if (e.ora) {
+        const inizio = romaUTC(e.data, e.ora);
+        let fine = e.ora_fine ? romaUTC(e.data, e.ora_fine) : null;
+        if (fine && fine <= inizio) fine = new Date(+fine + 864e5);
+        const min = Math.round((inizio - Date.now()) / 6e4);
+        if (min > 0) testo = min < 60 ? `Oggi, tra ${min} minuti` : `Oggi, tra ${Math.floor(min / 60)} h${min % 60 ? " " + (min % 60) + " min" : ""}`;
+        else if (fine && Date.now() < fine) { testo = "In corso adesso"; acceso = true; }
+        else if (!fine && min > -120) { testo = "È iniziato da poco"; acceso = true; }
+        else testo = "Oggi, è già iniziato";
+      }
+      acceso ||= testo.startsWith("Oggi, tra");
+    } else if (giorni === 1) testo = "Domani";
+    else if (giorni > 1 && giorni < 60) testo = `Tra ${giorni} giorni`;
+    if (testo) { stato.textContent = testo; stato.hidden = false; stato.classList.toggle("acceso", acceso || giorni === 0); }
+  }
+
+  // La barra in basso sul telefono: quando i bottoni grandi escono dallo schermo, fonte e Portami lì
+  // restano a un pollice di distanza. Non c'è sopra la pagina finché si vedono quelli veri.
+  const azioni = document.getElementById("azioni");
+  const fonteBott = azioni?.querySelector("a.fonte"), portamiBott = azioni?.querySelector(".portami");
+  if (azioni && (fonteBott || portamiBott) && "IntersectionObserver" in window) {
+    const barra = document.createElement("div");
+    barra.className = "barra-azioni";
+    barra.setAttribute("aria-hidden", "true");
+    for (const b of [fonteBott, portamiBott]) {
+      if (!b) continue;
+      const c = b.cloneNode(true);
+      c.tabIndex = -1;
+      if (c.classList.contains("fonte")) c.textContent = c.textContent.replace("Vai alla fonte", "Fonte");
+      barra.append(c);
+    }
+    document.body.append(barra);
+    new IntersectionObserver(([v]) => {
+      const sotto = !v.isIntersecting && v.boundingClientRect.top < 0;
+      barra.classList.toggle("su", sotto);
+    }).observe(azioni);
+  }
+  document.querySelectorAll("a.fonte").forEach((a) => a.addEventListener("click", () => conta("fonte")));
+  document.querySelectorAll(".portami").forEach((a) => a.addEventListener("click", () => conta("portami")));
+
   // «Portami lì»: su iPhone e iPad apre Apple Mappe, altrove Google Maps (app o sito). È un link:
   // finché non lo tocchi non parte niente.
   const portami = document.querySelector(".portami");
+  const tuttiPortami = document.querySelectorAll(".portami");
   if (portami && /iphone|ipad|ipod/i.test(navigator.userAgent + (navigator.maxTouchPoints > 1 && /mac/i.test(navigator.platform) ? " ipad" : ""))) {
-    portami.href = "https://maps.apple.com/?daddr=" + encodeURIComponent(portami.dataset.dest);
+    tuttiPortami.forEach((p) => { p.href = "https://maps.apple.com/?daddr=" + encodeURIComponent(p.dataset.dest); });
   }
 
   for (const b of document.querySelectorAll("[data-azione]")) {

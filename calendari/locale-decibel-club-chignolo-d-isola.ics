@@ -8,17 +8,6 @@ X-WR-TIMEZONE:Europe/Rome
 REFRESH-INTERVAL;VALUE=DURATION:PT12H
 X-PUBLISHED-TTL:PT12H
 BEGIN:VEVENT
-UID:2026-11-15-latino-360-e-bachata-sensual@eventibergamo.it
-DTSTAMP:20261115T000000Z
-DTSTART:20261115T203000Z
-DTEND:20261116T003000Z
-SUMMARY:Latino 360 e bachata sensual
-LOCATION:Decibel Club\, Chignolo d'Isola
-DESCRIPTION:10€. Orari e fonte: https://eventibergamo.it/2026/11/15-dome
- nica/
-URL:https://eventibergamo.it/2026/11/15-domenica/
-END:VEVENT
-BEGIN:VEVENT
 UID:2026-11-21-latinoamericano-con-dj-steve-romei@eventibergamo.it
 DTSTAMP:20261121T000000Z
 DTSTART:20261121T210000Z
@@ -222,24 +211,48 @@ END:VEVENT
 BEGIN:VEVENT
 UID:2026-12-18-weekend-latino-al-decibel-club@eventibergamo.it
 DTSTAMP:20261215T121400Z
-DTSTART;VALUE=DATE:20261218
-DTEND;VALUE=DATE:20261219
-SUMMARY:Weekend Latino al Decibel Club
-LOCATION:Decibel Club\, Chignolo D'isola
-DESCRIPTION:Prezzo n.d.. Orari e fonte: https://eventibergamo.it/evento/20
- 26-12-18-weekend-latino-al-decibel-club/
+DTSTART:20261218T210000Z
+DTEND:20261218T230000Z
+SUMMARY:Latin Night del venerdì
+LOCATION:Decibel Club\, Chignolo d'Isola
+DESCRIPTION:13€. Orari e fonte: https://eventibergamo.it/evento/2026-12-
+ 18-weekend-latino-al-decibel-club/
 URL:https://eventibergamo.it/evento/2026-12-18-weekend-latino-al-decibel-c
  lub/
+END:VEVENT
+BEGIN:VEVENT
+UID:2026-12-19-latin-night-e-liscio-con-l-orchestra-alban@eventibergamo.it
+DTSTAMP:20261216T121400Z
+DTSTART:20261219T210000Z
+DTEND:20261219T230000Z
+SUMMARY:Latin Night e liscio con l'Orchestra Alban
+LOCATION:Decibel Club\, Chignolo d'Isola
+DESCRIPTION:13€. Orari e fonte: https://eventibergamo.it/evento/2026-12-
+ 19-latin-night-e-liscio-con-l-orchestra-alban/
+URL:https://eventibergamo.it/evento/2026-12-19-latin-night-e-liscio-con-l-
+ orchestra-alban/
 END:VEVENT
 BEGIN:VEVENT
 UID:2026-12-20-social-salsa-100x100@eventibergamo.it
 DTSTAMP:20261209T120700Z
 DTSTART:20261220T133000Z
 DTEND:20261220T180000Z
-SUMMARY:Social Salsa 100x100
-LOCATION:Decibel Club\, Chignolo d'Isola
+SUMMARY:LatinoAmericano con Dj Andry J
+LOCATION:Decibel Club\, Chignolo D'isola
 DESCRIPTION:10€. Orari e fonte: https://eventibergamo.it/evento/2026-12-
  20-social-salsa-100x100/
 URL:https://eventibergamo.it/evento/2026-12-20-social-salsa-100x100/
+END:VEVENT
+BEGIN:VEVENT
+UID:2026-12-20-doppia-serata-latina-bachata-e-latino-360@eventibergamo.it
+DTSTAMP:20261216T121400Z
+DTSTART:20261220T203000Z
+DTEND:20261220T223000Z
+SUMMARY:Doppia serata latina: bachata e latino 360
+LOCATION:Decibel Club\, Chignolo d'Isola
+DESCRIPTION:10€. Orari e fonte: https://eventibergamo.it/evento/2026-12-
+ 20-doppia-serata-latina-bachata-e-latino-360/
+URL:https://eventibergamo.it/evento/2026-12-20-doppia-serata-latina-bachat
+ a-e-latino-360/
 END:VEVENT
 END:VCALENDAR

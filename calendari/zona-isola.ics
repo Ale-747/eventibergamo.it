@@ -8,50 +8,6 @@ X-WR-TIMEZONE:Europe/Rome
 REFRESH-INTERVAL;VALUE=DURATION:PT12H
 X-PUBLISHED-TTL:PT12H
 BEGIN:VEVENT
-UID:2026-11-15-la-crespi-d-adda-di-emilia@eventibergamo.it
-DTSTAMP:20261115T000000Z
-DTSTART:20261115T090000Z
-DTEND:20261115T110000Z
-SUMMARY:La Crespi d'Adda di Emilia
-LOCATION:Villaggio operaio\, Capriate San Gervasio
-DESCRIPTION:12€. Orari e fonte: https://eventibergamo.it/2026/11/15-dome
- nica/
-URL:https://eventibergamo.it/2026/11/15-domenica/
-END:VEVENT
-BEGIN:VEVENT
-UID:2026-11-15-nel-regno-delle-stelle-al-planetario@eventibergamo.it
-DTSTAMP:20261115T000000Z
-DTSTART:20261115T144500Z
-DTEND:20261115T164500Z
-SUMMARY:Nel regno delle stelle al Planetario
-LOCATION:Parco Astronomico Torre del Sole\, Brembate di Sopra
-DESCRIPTION:Da 10€. Orari e fonte: https://eventibergamo.it/2026/11/15-d
- omenica/
-URL:https://eventibergamo.it/2026/11/15-domenica/
-END:VEVENT
-BEGIN:VEVENT
-UID:2026-11-15-olly-vibes-apericena-con-tributo@eventibergamo.it
-DTSTAMP:20261115T000000Z
-DTSTART:20261115T193000Z
-DTEND:20261115T213000Z
-SUMMARY:Olly Vibes: apericena con tributo
-LOCATION:Le Pupe Bistrò\, Ambivere
-DESCRIPTION:25€. Orari e fonte: https://eventibergamo.it/2026/11/15-dome
- nica/
-URL:https://eventibergamo.it/2026/11/15-domenica/
-END:VEVENT
-BEGIN:VEVENT
-UID:2026-11-15-latino-360-e-bachata-sensual@eventibergamo.it
-DTSTAMP:20261115T000000Z
-DTSTART:20261115T203000Z
-DTEND:20261116T003000Z
-SUMMARY:Latino 360 e bachata sensual
-LOCATION:Decibel Club\, Chignolo d'Isola
-DESCRIPTION:10€. Orari e fonte: https://eventibergamo.it/2026/11/15-dome
- nica/
-URL:https://eventibergamo.it/2026/11/15-domenica/
-END:VEVENT
-BEGIN:VEVENT
 UID:2026-11-20-medicina-crow@eventibergamo.it
 DTSTAMP:20261120T000000Z
 DTSTART:20261120T170000Z
@@ -1980,6 +1936,63 @@ URL:https://eventibergamo.it/evento/2026-12-15-gruppo-di-lettura-tra-le-ri
  ghe/
 END:VEVENT
 BEGIN:VEVENT
+UID:2026-12-16-26-rassegna-teatrale-dell-isola-bergamasca@eventibergamo.it
+DTSTAMP:20261216T121400Z
+DTSTART;VALUE=DATE:20261216
+DTEND;VALUE=DATE:20261217
+SUMMARY:26° RASSEGNA TEATRALE DELL'ISOLA BERGAMASCA
+LOCATION:Terno d'Isola
+DESCRIPTION:Prezzo n.d.. Orari e fonte: https://eventibergamo.it/evento/20
+ 26-12-16-26-rassegna-teatrale-dell-isola-bergamasca/
+URL:https://eventibergamo.it/evento/2026-12-16-26-rassegna-teatrale-dell-i
+ sola-bergamasca/
+END:VEVENT
+BEGIN:VEVENT
+UID:2026-12-16-mandala-e-benessere@eventibergamo.it
+DTSTAMP:20261216T121400Z
+DTSTART;VALUE=DATE:20261216
+DTEND;VALUE=DATE:20261217
+SUMMARY:Mandala e benessere
+LOCATION:Biblioteca Calusco\, Calusco d'Adda
+DESCRIPTION:Prezzo n.d.. Orari e fonte: https://eventibergamo.it/evento/20
+ 26-12-16-mandala-e-benessere/
+URL:https://eventibergamo.it/evento/2026-12-16-mandala-e-benessere/
+END:VEVENT
+BEGIN:VEVENT
+UID:2026-12-16-servire-la-vita-servire-la-pace@eventibergamo.it
+DTSTAMP:20261216T121400Z
+DTSTART;VALUE=DATE:20261216
+DTEND;VALUE=DATE:20261217
+SUMMARY:Servire la vita\, servire la pace
+LOCATION:Cineteatro San Fedele\, Calusco d'Adda
+DESCRIPTION:Ingresso gratis. Orari e fonte: https://eventibergamo.it/event
+ o/2026-12-16-servire-la-vita-servire-la-pace/
+URL:https://eventibergamo.it/evento/2026-12-16-servire-la-vita-servire-la-
+ pace/
+END:VEVENT
+BEGIN:VEVENT
+UID:2026-12-16-la-magia-dell-inverno@eventibergamo.it
+DTSTAMP:20261216T121400Z
+DTSTART:20261216T090000Z
+DTEND:20261216T110000Z
+SUMMARY:La magia dell'inverno
+LOCATION:Sala Cesare Manzoni\, Ponte San Pietro
+DESCRIPTION:Prezzo n.d.. Orari e fonte: https://eventibergamo.it/evento/20
+ 26-12-16-la-magia-dell-inverno/
+URL:https://eventibergamo.it/evento/2026-12-16-la-magia-dell-inverno/
+END:VEVENT
+BEGIN:VEVENT
+UID:2026-12-16-segno-e-colore@eventibergamo.it
+DTSTAMP:20261216T121400Z
+DTSTART:20261216T090000Z
+DTEND:20261216T110000Z
+SUMMARY:Segno e colore
+LOCATION:Sala Fallaci\, Ponte San Pietro
+DESCRIPTION:Prezzo n.d.. Orari e fonte: https://eventibergamo.it/evento/20
+ 26-12-16-segno-e-colore/
+URL:https://eventibergamo.it/evento/2026-12-16-segno-e-colore/
+END:VEVENT
+BEGIN:VEVENT
 UID:2026-12-18-sempre-latino-al-ritrovo-brasil-di-ponte-san-pietro@eventib
  ergamo.it
 DTSTAMP:20261215T121400Z
@@ -1991,18 +2004,6 @@ DESCRIPTION:Prezzo n.d.. Orari e fonte: https://eventibergamo.it/evento/20
  26-12-18-sempre-latino-al-ritrovo-brasil-di-ponte-san-pietro/
 URL:https://eventibergamo.it/evento/2026-12-18-sempre-latino-al-ritrovo-br
  asil-di-ponte-san-pietro/
-END:VEVENT
-BEGIN:VEVENT
-UID:2026-12-18-weekend-latino-al-decibel-club@eventibergamo.it
-DTSTAMP:20261215T121400Z
-DTSTART;VALUE=DATE:20261218
-DTEND;VALUE=DATE:20261219
-SUMMARY:Weekend Latino al Decibel Club
-LOCATION:Decibel Club\, Chignolo D'isola
-DESCRIPTION:Prezzo n.d.. Orari e fonte: https://eventibergamo.it/evento/20
- 26-12-18-weekend-latino-al-decibel-club/
-URL:https://eventibergamo.it/evento/2026-12-18-weekend-latino-al-decibel-c
- lub/
 END:VEVENT
 BEGIN:VEVENT
 UID:2026-12-18-tombola-letteraria-di-natale@eventibergamo.it
@@ -2060,6 +2061,18 @@ LOCATION:J Club\, Ponte San Pietro
 DESCRIPTION:Prezzo n.d.. Orari e fonte: https://eventibergamo.it/evento/20
  26-12-18-balkan-party/
 URL:https://eventibergamo.it/evento/2026-12-18-balkan-party/
+END:VEVENT
+BEGIN:VEVENT
+UID:2026-12-18-weekend-latino-al-decibel-club@eventibergamo.it
+DTSTAMP:20261215T121400Z
+DTSTART:20261218T210000Z
+DTEND:20261218T230000Z
+SUMMARY:Latin Night del venerdì
+LOCATION:Decibel Club\, Chignolo d'Isola
+DESCRIPTION:13€. Orari e fonte: https://eventibergamo.it/evento/2026-12-
+ 18-weekend-latino-al-decibel-club/
+URL:https://eventibergamo.it/evento/2026-12-18-weekend-latino-al-decibel-c
+ lub/
 END:VEVENT
 BEGIN:VEVENT
 UID:2026-12-18-hardcore-night-sala-2@eventibergamo.it
@@ -2189,6 +2202,19 @@ DESCRIPTION:Ingresso gratis. Orari e fonte: https://eventibergamo.it/event
 URL:https://eventibergamo.it/evento/2026-12-19-henry-s-friends-choir/
 END:VEVENT
 BEGIN:VEVENT
+UID:2026-12-19-gala-di-natale-2026-musica-canto-e-danza-per-festeggiare-i@
+ eventibergamo.it
+DTSTAMP:20261216T121400Z
+DTSTART:20261219T194500Z
+DTEND:20261219T214500Z
+SUMMARY:Galà di Natale 2026: musica\, canto e danza per festeggiare i
+LOCATION:Palazzetto dello Sport\, Capriate San Gervasio
+DESCRIPTION:Ingresso gratis. Orari e fonte: https://eventibergamo.it/event
+ o/2026-12-19-gala-di-natale-2026-musica-canto-e-danza-per-festeggiare-i/
+URL:https://eventibergamo.it/evento/2026-12-19-gala-di-natale-2026-musica-
+ canto-e-danza-per-festeggiare-i/
+END:VEVENT
+BEGIN:VEVENT
 UID:2026-12-19-teo-e-le-veline-grasse-in-concerto@eventibergamo.it
 DTSTAMP:20261207T161500Z
 DTSTART:20261219T203000Z
@@ -2199,6 +2225,18 @@ DESCRIPTION:Prezzo n.d.. Orari e fonte: https://eventibergamo.it/evento/20
  26-12-19-teo-e-le-veline-grasse-in-concerto/
 URL:https://eventibergamo.it/evento/2026-12-19-teo-e-le-veline-grasse-in-c
  oncerto/
+END:VEVENT
+BEGIN:VEVENT
+UID:2026-12-19-latin-night-e-liscio-con-l-orchestra-alban@eventibergamo.it
+DTSTAMP:20261216T121400Z
+DTSTART:20261219T210000Z
+DTEND:20261219T230000Z
+SUMMARY:Latin Night e liscio con l'Orchestra Alban
+LOCATION:Decibel Club\, Chignolo d'Isola
+DESCRIPTION:13€. Orari e fonte: https://eventibergamo.it/evento/2026-12-
+ 19-latin-night-e-liscio-con-l-orchestra-alban/
+URL:https://eventibergamo.it/evento/2026-12-19-latin-night-e-liscio-con-l-
+ orchestra-alban/
 END:VEVENT
 BEGIN:VEVENT
 UID:2026-12-19-afro-reunion@eventibergamo.it
@@ -2275,8 +2313,8 @@ UID:2026-12-20-social-salsa-100x100@eventibergamo.it
 DTSTAMP:20261209T120700Z
 DTSTART:20261220T133000Z
 DTEND:20261220T180000Z
-SUMMARY:Social Salsa 100x100
-LOCATION:Decibel Club\, Chignolo d'Isola
+SUMMARY:LatinoAmericano con Dj Andry J
+LOCATION:Decibel Club\, Chignolo D'isola
 DESCRIPTION:10€. Orari e fonte: https://eventibergamo.it/evento/2026-12-
  20-social-salsa-100x100/
 URL:https://eventibergamo.it/evento/2026-12-20-social-salsa-100x100/
@@ -2305,6 +2343,18 @@ URL:https://eventibergamo.it/evento/2026-12-20-visita-guidata-al-monastero
  -di-pontida/
 END:VEVENT
 BEGIN:VEVENT
+UID:2026-12-20-doppia-serata-latina-bachata-e-latino-360@eventibergamo.it
+DTSTAMP:20261216T121400Z
+DTSTART:20261220T203000Z
+DTEND:20261220T223000Z
+SUMMARY:Doppia serata latina: bachata e latino 360
+LOCATION:Decibel Club\, Chignolo d'Isola
+DESCRIPTION:10€. Orari e fonte: https://eventibergamo.it/evento/2026-12-
+ 20-doppia-serata-latina-bachata-e-latino-360/
+URL:https://eventibergamo.it/evento/2026-12-20-doppia-serata-latina-bachat
+ a-e-latino-360/
+END:VEVENT
+BEGIN:VEVENT
 UID:2026-12-21-alleanza-in-biblioteca@eventibergamo.it
 DTSTAMP:20261208T120500Z
 DTSTART:20261221T180000Z
@@ -2325,6 +2375,18 @@ LOCATION:Terno d'Isola
 DESCRIPTION:Ingresso gratis. Orari e fonte: https://eventibergamo.it/event
  o/2026-12-22-laboratori-di-natale/
 URL:https://eventibergamo.it/evento/2026-12-22-laboratori-di-natale/
+END:VEVENT
+BEGIN:VEVENT
+UID:2026-12-23-terzo-tempo-scambio-di-auguri-natalizio@eventibergamo.it
+DTSTAMP:20261216T121400Z
+DTSTART:20261223T083000Z
+DTEND:20261223T103000Z
+SUMMARY:Terzo Tempo - Scambio di Auguri Natalizio
+LOCATION:Oratorio di Bottanuco\, Bottanuco
+DESCRIPTION:Ingresso gratis. Orari e fonte: https://eventibergamo.it/event
+ o/2026-12-23-terzo-tempo-scambio-di-auguri-natalizio/
+URL:https://eventibergamo.it/evento/2026-12-23-terzo-tempo-scambio-di-augu
+ ri-natalizio/
 END:VEVENT
 BEGIN:VEVENT
 UID:2026-12-24-tombolata-di-natale@eventibergamo.it
@@ -2452,5 +2514,103 @@ LOCATION:Agriturismo Sadira\, Calusco d'Adda
 DESCRIPTION:Prezzo n.d.. Orari e fonte: https://eventibergamo.it/evento/20
  26-12-28-agri-camp-invernale/
 URL:https://eventibergamo.it/evento/2026-12-28-agri-camp-invernale/
+END:VEVENT
+BEGIN:VEVENT
+UID:2026-12-28-storie-di-neve@eventibergamo.it
+DTSTAMP:20261216T121400Z
+DTSTART;VALUE=DATE:20261228
+DTEND;VALUE=DATE:20261229
+SUMMARY:Storie di neve
+LOCATION:Valbrembo
+DESCRIPTION:Ingresso gratis. Orari e fonte: https://eventibergamo.it/event
+ o/2026-12-28-storie-di-neve/
+URL:https://eventibergamo.it/evento/2026-12-28-storie-di-neve/
+END:VEVENT
+BEGIN:VEVENT
+UID:2026-12-28-il-sistema-solare-al-planetario@eventibergamo.it
+DTSTAMP:20261216T121400Z
+DTSTART:20261228T140000Z
+DTEND:20261228T145500Z
+SUMMARY:Il Sistema Solare al Planetario
+LOCATION:Parco Astronomico La Torre del Sole\, Brembate di Sopra
+DESCRIPTION:15€. Orari e fonte: https://eventibergamo.it/evento/2026-12-
+ 28-il-sistema-solare-al-planetario/
+URL:https://eventibergamo.it/evento/2026-12-28-il-sistema-solare-al-planet
+ ario/
+END:VEVENT
+BEGIN:VEVENT
+UID:2026-12-28-il-mistero-della-stella-di-natale-al-planetario@eventiberga
+ mo.it
+DTSTAMP:20261211T160700Z
+DTSTART:20261228T151500Z
+DTEND:20261228T161000Z
+SUMMARY:Il Mistero della Stella di Natale al Planetario
+LOCATION:Parco Astronomico La Torre del Sole\, Brembate di Sopra
+DESCRIPTION:15€. Orari e fonte: https://eventibergamo.it/evento/2026-12-
+ 28-il-mistero-della-stella-di-natale-al-planetario/
+URL:https://eventibergamo.it/evento/2026-12-28-il-mistero-della-stella-di-
+ natale-al-planetario/
+END:VEVENT
+BEGIN:VEVENT
+UID:2026-12-29-kamishibai-e-lasagna-di-storie@eventibergamo.it
+DTSTAMP:20261216T121400Z
+DTSTART;VALUE=DATE:20261229
+DTEND;VALUE=DATE:20261230
+SUMMARY:Kamishibai e lasagna di storie
+LOCATION:Valbrembo
+DESCRIPTION:Ingresso gratis. Orari e fonte: https://eventibergamo.it/event
+ o/2026-12-29-kamishibai-e-lasagna-di-storie/
+URL:https://eventibergamo.it/evento/2026-12-29-kamishibai-e-lasagna-di-sto
+ rie/
+END:VEVENT
+BEGIN:VEVENT
+UID:2026-12-29-il-sole-i-meravigliosi-segreti-della-nostra-stella-al-plane
+ @eventibergamo.it
+DTSTAMP:20261216T121400Z
+DTSTART:20261229T133000Z
+DTEND:20261229T152500Z
+SUMMARY:Il Sole: i meravigliosi segreti della nostra stella al Plane
+LOCATION:Parco Astronomico La Torre del Sole\, Brembate di Sopra
+DESCRIPTION:15€. Orari e fonte: https://eventibergamo.it/evento/2026-12-
+ 29-il-sole-i-meravigliosi-segreti-della-nostra-stella-al-plane/
+URL:https://eventibergamo.it/evento/2026-12-29-il-sole-i-meravigliosi-segr
+ eti-della-nostra-stella-al-plane/
+END:VEVENT
+BEGIN:VEVENT
+UID:2026-12-29-il-mistero-della-stella-di-natale-al-planetario@eventiberga
+ mo.it
+DTSTAMP:20261211T160700Z
+DTSTART:20261229T144500Z
+DTEND:20261229T154000Z
+SUMMARY:Il Mistero della Stella di Natale al Planetario
+LOCATION:Parco Astronomico La Torre del Sole\, Brembate di Sopra
+DESCRIPTION:15€. Orari e fonte: https://eventibergamo.it/evento/2026-12-
+ 29-il-mistero-della-stella-di-natale-al-planetario/
+URL:https://eventibergamo.it/evento/2026-12-29-il-mistero-della-stella-di-
+ natale-al-planetario/
+END:VEVENT
+BEGIN:VEVENT
+UID:2026-12-29-teatro-di-natale-martedi-29-dicembre-ore-16-30-teatro-dell@
+ eventibergamo.it
+DTSTAMP:20261216T121400Z
+DTSTART:20261229T153000Z
+DTEND:20261229T173000Z
+SUMMARY:TEATRO DI NATALE MARTEDI' 29 DICEMBRE ORE 16.30 TEATRO DELL'
+LOCATION:Terno d'Isola
+DESCRIPTION:Prezzo n.d.. Orari e fonte: https://eventibergamo.it/evento/20
+ 26-12-29-teatro-di-natale-martedi-29-dicembre-ore-16-30-teatro-dell/
+URL:https://eventibergamo.it/evento/2026-12-29-teatro-di-natale-martedi-29
+ -dicembre-ore-16-30-teatro-dell/
+END:VEVENT
+BEGIN:VEVENT
+UID:2026-12-29-occhi-al-cielo@eventibergamo.it
+DTSTAMP:20261216T121400Z
+DTSTART:20261229T160000Z
+DTEND:20261229T173000Z
+SUMMARY:Occhi al Cielo
+LOCATION:Parco Astronomico La Torre del Sole\, Brembate di Sopra
+DESCRIPTION:15€. Orari e fonte: https://eventibergamo.it/evento/2026-12-
+ 29-occhi-al-cielo/
+URL:https://eventibergamo.it/evento/2026-12-29-occhi-al-cielo/
 END:VEVENT
 END:VCALENDAR

@@ -8,17 +8,6 @@ X-WR-TIMEZONE:Europe/Rome
 REFRESH-INTERVAL;VALUE=DURATION:PT12H
 X-PUBLISHED-TTL:PT12H
 BEGIN:VEVENT
-UID:2026-11-15-federico-zeri-un-diario-personale@eventibergamo.it
-DTSTAMP:20261115T000000Z
-DTSTART:20261115T134500Z
-DTEND:20261115T154500Z
-SUMMARY:Federico Zeri\, un diario personale
-LOCATION:Accademia Carrara\, Bergamo
-DESCRIPTION:21€. Orari e fonte: https://eventibergamo.it/2026/11/15-dome
- nica/
-URL:https://eventibergamo.it/2026/11/15-domenica/
-END:VEVENT
-BEGIN:VEVENT
 UID:2026-11-25-custodire-memorie-al-museo@eventibergamo.it
 DTSTAMP:20261125T000000Z
 DTSTART:20261125T140000Z
@@ -100,15 +89,16 @@ URL:https://eventibergamo.it/evento/2026-12-15-federico-zeri-un-diario-per
  sonale/
 END:VEVENT
 BEGIN:VEVENT
-UID:2026-12-16-custodire-memorie-al-museo@eventibergamo.it
-DTSTAMP:20261207T161500Z
-DTSTART:20261216T140000Z
-DTEND:20261216T160000Z
-SUMMARY:Custodire Memorie… al Museo
+UID:2026-12-16-federico-zeri-un-diario-personale@eventibergamo.it
+DTSTAMP:20261216T121400Z
+DTSTART;VALUE=DATE:20261216
+DTEND;VALUE=DATE:20261217
+SUMMARY:FEDERICO ZERI. Un diario personale
 LOCATION:Accademia Carrara\, Bergamo
-DESCRIPTION:Ingresso gratis. Orari e fonte: https://eventibergamo.it/event
- o/2026-12-16-custodire-memorie-al-museo/
-URL:https://eventibergamo.it/evento/2026-12-16-custodire-memorie-al-museo/
+DESCRIPTION:Prezzo n.d.. Orari e fonte: https://eventibergamo.it/evento/20
+ 26-12-16-federico-zeri-un-diario-personale/
+URL:https://eventibergamo.it/evento/2026-12-16-federico-zeri-un-diario-per
+ sonale/
 END:VEVENT
 BEGIN:VEVENT
 UID:2026-12-18-il-ritorno-dei-tarocchi@eventibergamo.it
@@ -269,7 +259,7 @@ UID:2026-12-26-vista-da-vicino-santapollonia-accecata-e-santapollonia-p@ev
 DTSTAMP:20261213T171200Z
 DTSTART;VALUE=DATE:20261226
 DTEND;VALUE=DATE:20261227
-SUMMARY:Vista da vicino – Sant’Apollonia accecata e Sant’Apollonia p
+SUMMARY:Vista da vicino – Sant'Apollonia accecata e Sant'Apollonia p
 LOCATION:Accademia Carrara\, Bergamo
 DESCRIPTION:Prezzo n.d.. Orari e fonte: https://eventibergamo.it/evento/20
  26-12-26-vista-da-vicino-santapollonia-accecata-e-santapollonia-p/

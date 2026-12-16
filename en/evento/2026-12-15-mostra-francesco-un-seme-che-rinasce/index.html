@@ -17,6 +17,7 @@
 <meta property="og:image:width" content="1200">
 <meta property="og:image:height" content="630">
 <meta name="twitter:card" content="summary_large_image">
+<meta name="robots" content="max-image-preview:large">
 <meta name="geo.region" content="IT-BG">
 <meta name="geo.placename" content="Bergamo">
 <link rel="icon" href="/favicon.ico" sizes="32x32">
@@ -27,7 +28,8 @@
 <meta name="theme-color" content="#1F1D1B" media="(prefers-color-scheme: dark)">
 <meta name="theme-color" content="#EFE6D6" media="(prefers-color-scheme: light)">
 <link rel="preload" href="/font/archivo-latin-400-normal.woff2" as="font" type="font/woff2" crossorigin>
-<link rel="stylesheet" href="/stile.css?v=e2a0adebb8">
+<link rel="preload" href="/font/anton-latin-400-normal.woff2" as="font" type="font/woff2" crossorigin>
+<link rel="stylesheet" href="/stile.css?v=4d1df40aa2">
 <script>/* Aspetto: testo più grande e alto contrasto, scelti dal piede (localStorage eb_aspetto, vedi /privacy/) */
 (function(){var h=document.documentElement,K="eb_aspetto",C={g:"testo-grande",c:"contrasto"};h.classList.add("js");
 function leggi(){try{return JSON.parse(localStorage.getItem(K)||"{}")}catch(e){return {}}}
@@ -40,30 +42,42 @@ try{if(Object.keys(a).length)localStorage.setItem(K,JSON.stringify(a));else loca
 <link rel="alternate" hreflang="it" href="https://eventibergamo.it/evento/2026-12-15-mostra-francesco-un-seme-che-rinasce/">
 <link rel="alternate" hreflang="en" href="https://eventibergamo.it/en/evento/2026-12-15-mostra-francesco-un-seme-che-rinasce/">
 <link rel="alternate" hreflang="x-default" href="https://eventibergamo.it/evento/2026-12-15-mostra-francesco-un-seme-che-rinasce/">
-<script src="/en.js?v=1c32212ee1"></script>
+<script src="/en.js?v=48b56f01d1"></script>
 </head>
 <body>
-  <main class="guscio" id="app">
+  <main class="guscio pag-evento" id="app">
     <header>
-      <div class="marchio"><a href="/en/"><span class="punto"></span><b>Eventibergamo</b></a><nav class="lingua" aria-label="Language"><a class="lingua-alt" href="/evento/2026-12-15-mostra-francesco-un-seme-che-rinasce/" hreflang="it" lang="it">IT</a><a class="lingua-alt sel" href="/en/evento/2026-12-15-mostra-francesco-un-seme-che-rinasce/" hreflang="en" lang="en" aria-current="true">EN</a></nav></div>
-      <nav class="tabs" aria-label="Sections"><a class="tab" href="/en/2026/12/15-martedi/">← Tuesday 15</a><a class="tab" href="/en/">All events</a></nav>
+      <div class="barra-su"><div class="marchio"><a href="/en/"><span class="punto"></span><b>Eventibergamo</b></a><nav class="lingua" aria-label="Language"><a class="lingua-alt" href="/evento/2026-12-15-mostra-francesco-un-seme-che-rinasce/" hreflang="it" lang="it">IT</a><a class="lingua-alt sel" href="/en/evento/2026-12-15-mostra-francesco-un-seme-che-rinasce/" hreflang="en" lang="en" aria-current="true">EN</a></nav></div><a class="vai-home" href="/en/"><span class="vh-lungo">All events</span><span class="vh-corto">All</span> <span aria-hidden="true">→</span></a></div>
+      <nav class="tabs su-evento" aria-label="Sections"><a class="tab" href="/en/2026/12/15-martedi/">← Tuesday 15</a></nav>
     </header>
     <article class="scheda">
-      <div class="occhiello"><span>🖼️ Exhibitions and art</span></div>
-      <h1 class="lungo">Mostra “Francesco, un seme che rinasce”</h1>
-      <p class="anticipo" id="passata" hidden>This event is over. <a href="/en/">Go to what's on now</a>.</p>
-      <p class="anticipo" id="e-oggi" hidden>It's today.</p>
-      <dl class="fatti">
-        <div><dt>When</dt><dd>Tuesday 15 December 2026<br>time not published by the sources</dd></div>
-        <div><dt>Where</dt><dd>Clusone <span class="zona" data-z="Valli">Valleys</span></dd></div>
-        <div><dt>Price</dt><dd>Price n/a</dd></div>
-      </dl>
-      <div class="azioni"><a class="bott pieno fonte" href="https://www.visitclusone.it/eventi/mostra-francesco-un-seme-che-rinasce/" target="_blank" rel="noopener nofollow">Go to the source ↗</a>
-        <button type="button" class="bott" data-azione="condividi" hidden>Share</button>
-        <button type="button" class="bott" data-azione="calendario" hidden>Calendar</button>
-        <a class="bott portami" href="https://www.google.com/maps/dir/?api=1&amp;destination=Clusone%2C%20Clusone" data-dest="Clusone, Clusone" target="_blank" rel="noopener nofollow">Take me there ↗</a>
+      <div class="scheda-testa">
+        <div class="data-box" aria-hidden="true"><span>Mar</span><b>15</b><span>Dec</span></div>
+        <div>
+          <div class="occhiello"><span>🖼️ Exhibitions and art</span></div>
+          <p class="stato" id="stato" hidden></p>
+          <h1 class="lungo">Mostra “Francesco, un seme che rinasce”</h1>
+        </div>
       </div>
-      
+      <p class="anticipo" id="passata" hidden>This event is over. <a href="/en/">Go to what's on now</a>.</p>
+      <div class="scheda-corpo">
+        <div class="scheda-info">
+          <dl class="fatti">
+            <div><dt>When</dt><dd>Tuesday 15 December 2026<br><small>time not published by the sources</small></dd></div>
+            <div><dt>Where</dt><dd>Clusone <span class="zona" data-z="Valli">Valleys</span></dd></div>
+            <div><dt>Price</dt><dd>Price n/a<small>not published by the sources: ask at the door</small></dd></div>
+          </dl>
+          <div class="azioni" id="azioni"><a class="bott pieno fonte" href="https://www.visitclusone.it/eventi/mostra-francesco-un-seme-che-rinasce/" target="_blank" rel="noopener nofollow">Go to the source ↗</a>
+            <div class="azioni-tre">
+              <a class="bott portami" href="https://www.google.com/maps/dir/?api=1&amp;destination=Clusone%2C%20Clusone" data-dest="Clusone, Clusone" target="_blank" rel="noopener nofollow">Take me there ↗</a>
+              <button type="button" class="bott" data-azione="calendario" hidden>Calendar</button>
+              <button type="button" class="bott" data-azione="condividi" hidden>Share</button>
+            </div>
+          </div>
+          <nav class="scopri" aria-label="See also"><a href="/en/comune/clusone/"><small>More events in</small><b>Clusone</b><span aria-hidden="true">→</span></a><a href="/en/categoria/mostra/"><small>All</small><b>exhibitions</b><span aria-hidden="true">→</span></a></nav>
+        </div>
+        
+      </div>
       <p class="segnala"><a href="mailto:beninialessandro8@gmail.com?subject=Errore%20su%3A%20Mostra%20%E2%80%9CFrancesco%2C%20un%20seme%20che%20rinasce%E2%80%9D%20%282026-12-15%29&amp;body=Pagina%3A%20https%3A//eventibergamo.it/evento/2026-12-15-mostra-francesco-un-seme-che-rinasce/%0A%0ACosa%20non%20va%20%28orario%2C%20luogo%2C%20prezzo%2C%20annullato%E2%80%A6%29%3A%0A">Something wrong? Report an error</a></p>
     </article>
     
@@ -87,6 +101,7 @@ try{if(Object.keys(a).length)localStorage.setItem(K,JSON.stringify(a));else loca
         <div class="corpo"><div class="nome"><i>🖼️</i><a class="vai" href="/en/evento/2026-12-15-simeone-tra-la-culla-e-la-croce/">Simeone tra la culla e la croce</a></div>
         <div class="dove">Museo dei Presepi, Gandino</div></div>
         <div class="prezzo nd">n/a</div></li></ul><p class="piu"><a href="/en/2026/12/15-martedi/">All events that day →</a></p></section>
+    <a class="torna-home" href="/en/"><b>All events in Bergamo</b><span>today, tonight, the weekend: with filters and the map →</span></a>
     <footer class="piede">
     <p class="minuto">Where it says <strong>n/a</strong> the price isn't published by the sources: ask at the door. Times can change — always check the organiser's channel.<br>
       <a href="/en/">All events</a> · <a href="/en/oggi/">Today</a> · <a href="/en/weekend/">Weekend</a> · <a href="/en/cinema/">Cinema</a> · <a href="/en/archivio/">Archive</a> · <a href="/en/privacy/">Privacy and cookies</a></p>
@@ -104,7 +119,7 @@ if(v)v.hidden=false;
 if(o===q){var h=document.querySelector(".giorno.corrente");if(h)h.classList.add("oggi");}
 })();
 </script>
-<script src="/evento.js?v=16a261ee72"></script>
+<script src="/evento.js?v=ae444534d1"></script>
 <script>(function(){var r=new URLSearchParams(location.search).get("ref");if(r&&/^[a-z0-9-]{1,30}$/i.test(r))window.goatcounter={referrer:r};window.conta=function(p,t){try{var g=window.goatcounter;if(g&&g.count)g.count({path:p,title:t||p,event:true,referrer:""});}catch(e){}};document.addEventListener("click",function(e){try{var a=e.target.closest&&e.target.closest('a[href*="/evento/"]');if(!a||a.classList.contains("torna")||a.host!==location.host)return;var m=(a.getAttribute("href")||"").match(/\/evento\/([^\/?#]+)/);if(!m)return;var i=a.querySelector("img"),q=a.querySelector(".nome,b,h3,strong"),n=((q&&q.textContent)||(i&&i.alt)||a.getAttribute("aria-label")||a.textContent||"").replace(/\s+/g," ").trim().slice(0,80);window.conta("scheda/"+m[1],n+" · da "+location.pathname);}catch(x){}},true);})();</script><script data-goatcounter="https://eventibergamo.goatcounter.com/count" async src="/conta.js"></script>
 </body>
 </html>

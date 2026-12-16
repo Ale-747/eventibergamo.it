@@ -8,28 +8,6 @@ X-WR-TIMEZONE:Europe/Rome
 REFRESH-INTERVAL;VALUE=DURATION:PT12H
 X-PUBLISHED-TTL:PT12H
 BEGIN:VEVENT
-UID:2026-11-15-la-centrale-dei-dischi@eventibergamo.it
-DTSTAMP:20261115T000000Z
-DTSTART:20261115T100000Z
-DTEND:20261115T120000Z
-SUMMARY:La centrale dei dischi
-LOCATION:Daste\, Bergamo
-DESCRIPTION:Prezzo n.d.. Orari e fonte: https://eventibergamo.it/2026/11/1
- 5-domenica/
-URL:https://eventibergamo.it/2026/11/15-domenica/
-END:VEVENT
-BEGIN:VEVENT
-UID:2026-11-15-aperitivo-con-lab-di-bombe-da-bagno@eventibergamo.it
-DTSTAMP:20261115T000000Z
-DTSTART:20261115T183000Z
-DTEND:20261115T203000Z
-SUMMARY:Aperitivo con lab di bombe da bagno
-LOCATION:Daste\, Bergamo
-DESCRIPTION:Prezzo n.d.. Orari e fonte: https://eventibergamo.it/2026/11/1
- 5-domenica/
-URL:https://eventibergamo.it/2026/11/15-domenica/
-END:VEVENT
-BEGIN:VEVENT
 UID:2026-11-18-daste-lab-crea-il-tuo-gin@eventibergamo.it
 DTSTAMP:20261118T000000Z
 DTSTART:20261118T183000Z
@@ -362,5 +340,27 @@ DESCRIPTION:10€. Orari e fonte: https://eventibergamo.it/evento/2026-12-
  26-video-killed-the-radio-star/
 URL:https://eventibergamo.it/evento/2026-12-26-video-killed-the-radio-star
  /
+END:VEVENT
+BEGIN:VEVENT
+UID:2026-12-27-tributo-a-michael-jackson@eventibergamo.it
+DTSTAMP:20261216T121400Z
+DTSTART:20261227T200000Z
+DTEND:20261227T223000Z
+SUMMARY:Tributo a Michael Jackson
+LOCATION:Daste\, Bergamo
+DESCRIPTION:Da 24€. Orari e fonte: https://eventibergamo.it/evento/2026-
+ 12-27-tributo-a-michael-jackson/
+URL:https://eventibergamo.it/evento/2026-12-27-tributo-a-michael-jackson/
+END:VEVENT
+BEGIN:VEVENT
+UID:2026-12-29-il-cervellone@eventibergamo.it
+DTSTAMP:20261216T121400Z
+DTSTART:20261229T203000Z
+DTEND:20261229T223000Z
+SUMMARY:Il Cervellone
+LOCATION:Daste\, Bergamo
+DESCRIPTION:Prezzo n.d.. Orari e fonte: https://eventibergamo.it/evento/20
+ 26-12-29-il-cervellone/
+URL:https://eventibergamo.it/evento/2026-12-29-il-cervellone/
 END:VEVENT
 END:VCALENDAR

@@ -8,17 +8,6 @@ X-WR-TIMEZONE:Europe/Rome
 REFRESH-INTERVAL;VALUE=DURATION:PT12H
 X-PUBLISHED-TTL:PT12H
 BEGIN:VEVENT
-UID:2026-11-15-volley-bergamo-imoco-conegliano@eventibergamo.it
-DTSTAMP:20261115T000000Z
-DTSTART:20261115T190000Z
-DTEND:20261115T210000Z
-SUMMARY:Volley: Bergamo - Imoco Conegliano
-LOCATION:ChorusLife Arena\, Bergamo
-DESCRIPTION:Prezzo n.d.. Orari e fonte: https://eventibergamo.it/2026/11/1
- 5-domenica/
-URL:https://eventibergamo.it/2026/11/15-domenica/
-END:VEVENT
-BEGIN:VEVENT
 UID:2026-11-19-federico-buffa-number-23@eventibergamo.it
 DTSTAMP:20261119T000000Z
 DTSTART:20261119T200000Z
@@ -211,19 +200,6 @@ DESCRIPTION:Prezzo n.d.. Orari e fonte: https://eventibergamo.it/evento/20
 URL:https://eventibergamo.it/evento/2026-12-13-masters-of-magic/
 END:VEVENT
 BEGIN:VEVENT
-UID:2026-12-19-attack-on-titan-beyond-the-walls-spettacolo@eventibergamo.i
- t
-DTSTAMP:20261207T161500Z
-DTSTART:20261219T190000Z
-DTEND:20261219T210000Z
-SUMMARY:Attack on Titan concert
-LOCATION:ChorusLife Arena\, Bergamo
-DESCRIPTION:Prezzo n.d.. Orari e fonte: https://eventibergamo.it/evento/20
- 26-12-19-attack-on-titan-beyond-the-walls-spettacolo/
-URL:https://eventibergamo.it/evento/2026-12-19-attack-on-titan-beyond-the-
- walls-spettacolo/
-END:VEVENT
-BEGIN:VEVENT
 UID:2026-12-20-concerto-del-corpo-musicale-elia-astori-di-nese@eventiberga
  mo.it
 DTSTAMP:20261207T161500Z
@@ -237,12 +213,34 @@ URL:https://eventibergamo.it/evento/2026-12-20-concerto-del-corpo-musicale
  -elia-astori-di-nese/
 END:VEVENT
 BEGIN:VEVENT
+UID:2026-12-20-babbo-bike@eventibergamo.it
+DTSTAMP:20261216T121400Z
+DTSTART:20261220T140000Z
+DTEND:20261220T180000Z
+SUMMARY:Babbo bike
+LOCATION:ChorusLife\, Bergamo
+DESCRIPTION:Prezzo n.d.. Orari e fonte: https://eventibergamo.it/evento/20
+ 26-12-20-babbo-bike/
+URL:https://eventibergamo.it/evento/2026-12-20-babbo-bike/
+END:VEVENT
+BEGIN:VEVENT
+UID:2026-12-20-il-pacchetto-rosso@eventibergamo.it
+DTSTAMP:20261216T121400Z
+DTSTART:20261220T150000Z
+DTEND:20261220T170000Z
+SUMMARY:Il pacchetto rosso
+LOCATION:ChorusLife\, Bergamo
+DESCRIPTION:Prezzo n.d.. Orari e fonte: https://eventibergamo.it/evento/20
+ 26-12-20-il-pacchetto-rosso/
+URL:https://eventibergamo.it/evento/2026-12-20-il-pacchetto-rosso/
+END:VEVENT
+BEGIN:VEVENT
 UID:2026-12-26-choruslife-volley-bergamo-laica-cioccolato-uyba@eventiberga
  mo.it
 DTSTAMP:20261211T160700Z
 DTSTART:20261226T190000Z
 DTEND:20261226T210000Z
-SUMMARY:ChorusLife Volley Bergamo - Laica Cioccolato UYBA
+SUMMARY:ChorusLife Volley Bergamo - Laica Cioccolato Uyba
 LOCATION:ChorusLife Arena\, Bergamo
 DESCRIPTION:Prezzo n.d.. Orari e fonte: https://eventibergamo.it/evento/20
  26-12-26-choruslife-volley-bergamo-laica-cioccolato-uyba/
@@ -250,14 +248,15 @@ URL:https://eventibergamo.it/evento/2026-12-26-choruslife-volley-bergamo-l
  aica-cioccolato-uyba/
 END:VEVENT
 BEGIN:VEVENT
-UID:2026-12-28-a-christmas-carol@eventibergamo.it
-DTSTAMP:20261211T160700Z
-DTSTART;VALUE=DATE:20261228
-DTEND;VALUE=DATE:20261229
-SUMMARY:A Christmas Carol
-LOCATION:ChorusLife Arena\, Bergamo
+UID:2026-12-27-nella-foresta-silenziosa-e-misteriosa@eventibergamo.it
+DTSTAMP:20261216T121400Z
+DTSTART:20261227T150000Z
+DTEND:20261227T180000Z
+SUMMARY:Nella foresta silenziosa e misteriosa
+LOCATION:ChorusLife\, Bergamo
 DESCRIPTION:Prezzo n.d.. Orari e fonte: https://eventibergamo.it/evento/20
- 26-12-28-a-christmas-carol/
-URL:https://eventibergamo.it/evento/2026-12-28-a-christmas-carol/
+ 26-12-27-nella-foresta-silenziosa-e-misteriosa/
+URL:https://eventibergamo.it/evento/2026-12-27-nella-foresta-silenziosa-e-
+ misteriosa/
 END:VEVENT
 END:VCALENDAR

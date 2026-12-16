@@ -8,39 +8,6 @@ X-WR-TIMEZONE:Europe/Rome
 REFRESH-INTERVAL;VALUE=DURATION:PT12H
 X-PUBLISHED-TTL:PT12H
 BEGIN:VEVENT
-UID:2026-11-15-luna-park-di-san-martino@eventibergamo.it
-DTSTAMP:20261115T000000Z
-DTSTART:20261115T133000Z
-DTEND:20261115T153000Z
-SUMMARY:Luna Park di San Martino
-LOCATION:Piazza Papa Giovanni Paolo II\, Alzano Lombardo
-DESCRIPTION:Prezzo n.d.. Orari e fonte: https://eventibergamo.it/2026/11/1
- 5-domenica/
-URL:https://eventibergamo.it/2026/11/15-domenica/
-END:VEVENT
-BEGIN:VEVENT
-UID:2026-11-15-nel-regno-delle-stelle-al-planetario@eventibergamo.it
-DTSTAMP:20261115T000000Z
-DTSTART:20261115T144500Z
-DTEND:20261115T164500Z
-SUMMARY:Nel regno delle stelle al Planetario
-LOCATION:Parco Astronomico Torre del Sole\, Brembate di Sopra
-DESCRIPTION:Da 10€. Orari e fonte: https://eventibergamo.it/2026/11/15-d
- omenica/
-URL:https://eventibergamo.it/2026/11/15-domenica/
-END:VEVENT
-BEGIN:VEVENT
-UID:2026-11-15-il-brutto-anatroccolo@eventibergamo.it
-DTSTAMP:20261115T000000Z
-DTSTART:20261115T153000Z
-DTEND:20261115T173000Z
-SUMMARY:Il brutto anatroccolo
-LOCATION:Teatro Prova\, Bergamo
-DESCRIPTION:7€. Orari e fonte: https://eventibergamo.it/2026/11/15-domen
- ica/
-URL:https://eventibergamo.it/2026/11/15-domenica/
-END:VEVENT
-BEGIN:VEVENT
 UID:2026-11-22-a-colazione-con-gaetano@eventibergamo.it
 DTSTAMP:20261122T000000Z
 DTSTART:20261122T090000Z
@@ -1010,6 +977,18 @@ URL:https://eventibergamo.it/evento/2026-12-19-piccoli-commedianti-alla-sc
  operta-di-citta-alta/
 END:VEVENT
 BEGIN:VEVENT
+UID:2026-12-19-un-natale-da-leggere-insieme@eventibergamo.it
+DTSTAMP:20261210T121400Z
+DTSTART:20261219T150000Z
+DTEND:20261219T163000Z
+SUMMARY:Un Natale da leggere insieme
+LOCATION:Biblioteca Centro Cultura Tullio Carrara\, Nembro
+DESCRIPTION:Ingresso gratis. Orari e fonte: https://eventibergamo.it/event
+ o/2026-12-19-un-natale-da-leggere-insieme/
+URL:https://eventibergamo.it/evento/2026-12-19-un-natale-da-leggere-insiem
+ e/
+END:VEVENT
+BEGIN:VEVENT
 UID:2026-12-19-crea-il-tuo-babbo-natale@eventibergamo.it
 DTSTAMP:20261207T161500Z
 DTSTART:20261219T153000Z
@@ -1043,6 +1022,17 @@ DESCRIPTION:Prezzo n.d.. Orari e fonte: https://eventibergamo.it/evento/20
  26-12-20-giro-pony-e-animazione-bimbi/
 URL:https://eventibergamo.it/evento/2026-12-20-giro-pony-e-animazione-bimb
  i/
+END:VEVENT
+BEGIN:VEVENT
+UID:2026-12-20-babbo-natale-in-bcc@eventibergamo.it
+DTSTAMP:20261216T121400Z
+DTSTART:20261220T083000Z
+DTEND:20261220T113000Z
+SUMMARY:Babbo Natale in BCC
+LOCATION:Sede Bcc\, Zanica
+DESCRIPTION:Prezzo n.d.. Orari e fonte: https://eventibergamo.it/evento/20
+ 26-12-20-babbo-natale-in-bcc/
+URL:https://eventibergamo.it/evento/2026-12-20-babbo-natale-in-bcc/
 END:VEVENT
 BEGIN:VEVENT
 UID:2026-12-20-la-casa-di-babbo-natale@eventibergamo.it
@@ -1104,6 +1094,17 @@ DESCRIPTION:5€. Orari e fonte: https://eventibergamo.it/evento/2026-12-2
 URL:https://eventibergamo.it/evento/2026-12-20-volta-la-carta/
 END:VEVENT
 BEGIN:VEVENT
+UID:2026-12-20-babbo-bike@eventibergamo.it
+DTSTAMP:20261216T121400Z
+DTSTART:20261220T140000Z
+DTEND:20261220T180000Z
+SUMMARY:Babbo bike
+LOCATION:ChorusLife\, Bergamo
+DESCRIPTION:Prezzo n.d.. Orari e fonte: https://eventibergamo.it/evento/20
+ 26-12-20-babbo-bike/
+URL:https://eventibergamo.it/evento/2026-12-20-babbo-bike/
+END:VEVENT
+BEGIN:VEVENT
 UID:2026-12-20-un-canto-dincanto-va-su@eventibergamo.it
 DTSTAMP:20261207T161500Z
 DTSTART:20261220T143000Z
@@ -1113,6 +1114,17 @@ LOCATION:Centro storico\, Treviglio
 DESCRIPTION:Ingresso gratis. Orari e fonte: https://eventibergamo.it/event
  o/2026-12-20-un-canto-dincanto-va-su/
 URL:https://eventibergamo.it/evento/2026-12-20-un-canto-dincanto-va-su/
+END:VEVENT
+BEGIN:VEVENT
+UID:2026-12-20-il-pacchetto-rosso@eventibergamo.it
+DTSTAMP:20261216T121400Z
+DTSTART:20261220T150000Z
+DTEND:20261220T170000Z
+SUMMARY:Il pacchetto rosso
+LOCATION:ChorusLife\, Bergamo
+DESCRIPTION:Prezzo n.d.. Orari e fonte: https://eventibergamo.it/evento/20
+ 26-12-20-il-pacchetto-rosso/
+URL:https://eventibergamo.it/evento/2026-12-20-il-pacchetto-rosso/
 END:VEVENT
 BEGIN:VEVENT
 UID:2026-12-20-magic-winter-con-furgomamme@eventibergamo.it
@@ -1184,6 +1196,18 @@ URL:https://eventibergamo.it/evento/2026-12-23-ombre-sulla-neve-paesaggi-a
  d-acquerello/
 END:VEVENT
 BEGIN:VEVENT
+UID:2026-12-23-letture-animate-la-magia-del-natale@eventibergamo.it
+DTSTAMP:20261216T121400Z
+DTSTART:20261223T150000Z
+DTEND:20261223T170000Z
+SUMMARY:Letture animate “La Magia del Natale”
+LOCATION:Credaro
+DESCRIPTION:Prezzo n.d.. Orari e fonte: https://eventibergamo.it/evento/20
+ 26-12-23-letture-animate-la-magia-del-natale/
+URL:https://eventibergamo.it/evento/2026-12-23-letture-animate-la-magia-de
+ l-natale/
+END:VEVENT
+BEGIN:VEVENT
 UID:2026-12-24-campus-invernale@eventibergamo.it
 DTSTAMP:20261211T121000Z
 DTSTART;VALUE=DATE:20261224
@@ -1207,17 +1231,6 @@ URL:https://eventibergamo.it/evento/2026-12-24-ombre-sulla-neve-paesaggi-a
  d-acquerello/
 END:VEVENT
 BEGIN:VEVENT
-UID:2026-12-24-natale-a-gandellino@eventibergamo.it
-DTSTAMP:20261211T121000Z
-DTSTART:20261224T130000Z
-DTEND:20261224T180000Z
-SUMMARY:Natale a Gandellino
-LOCATION:Gandellino\, BG\, Italia\, Gandellino
-DESCRIPTION:Prezzo n.d.. Orari e fonte: https://eventibergamo.it/evento/20
- 26-12-24-natale-a-gandellino/
-URL:https://eventibergamo.it/evento/2026-12-24-natale-a-gandellino/
-END:VEVENT
-BEGIN:VEVENT
 UID:2026-12-24-baby-christmas@eventibergamo.it
 DTSTAMP:20261211T121000Z
 DTSTART:20261224T140000Z
@@ -1227,6 +1240,18 @@ LOCATION:Centro storico\, Ardesio
 DESCRIPTION:Prezzo n.d.. Orari e fonte: https://eventibergamo.it/evento/20
  26-12-24-baby-christmas/
 URL:https://eventibergamo.it/evento/2026-12-24-baby-christmas/
+END:VEVENT
+BEGIN:VEVENT
+UID:2026-12-24-arriva-babbo-natale-a-casnigo@eventibergamo.it
+DTSTAMP:20261216T121400Z
+DTSTART:20261224T190000Z
+DTEND:20261224T210000Z
+SUMMARY:Arriva Babbo Natale a Casnigo
+LOCATION:Piazza san Giovanni Battista\, Casnigo
+DESCRIPTION:Prezzo n.d.. Orari e fonte: https://eventibergamo.it/evento/20
+ 26-12-24-arriva-babbo-natale-a-casnigo/
+URL:https://eventibergamo.it/evento/2026-12-24-arriva-babbo-natale-a-casni
+ go/
 END:VEVENT
 BEGIN:VEVENT
 UID:2026-12-27-giro-pony-e-animazione-bimbi@eventibergamo.it
@@ -1239,6 +1264,17 @@ DESCRIPTION:Prezzo n.d.. Orari e fonte: https://eventibergamo.it/evento/20
  26-12-27-giro-pony-e-animazione-bimbi/
 URL:https://eventibergamo.it/evento/2026-12-27-giro-pony-e-animazione-bimb
  i/
+END:VEVENT
+BEGIN:VEVENT
+UID:2026-12-27-babbi-natale-volanti@eventibergamo.it
+DTSTAMP:20261216T121400Z
+DTSTART:20261227T103000Z
+DTEND:20261227T150000Z
+SUMMARY:Babbi Natale Volanti
+LOCATION:Centro Sportivo Rovetta\, Rovetta
+DESCRIPTION:Prezzo n.d.. Orari e fonte: https://eventibergamo.it/evento/20
+ 26-12-27-babbi-natale-volanti/
+URL:https://eventibergamo.it/evento/2026-12-27-babbi-natale-volanti/
 END:VEVENT
 BEGIN:VEVENT
 UID:2026-12-27-quante-storie-per-un-bambino@eventibergamo.it
@@ -1264,6 +1300,18 @@ DESCRIPTION:5€. Orari e fonte: https://eventibergamo.it/evento/2026-12-2
 URL:https://eventibergamo.it/evento/2026-12-27-detective-dellarte/
 END:VEVENT
 BEGIN:VEVENT
+UID:2026-12-27-nella-foresta-silenziosa-e-misteriosa@eventibergamo.it
+DTSTAMP:20261216T121400Z
+DTSTART:20261227T150000Z
+DTEND:20261227T180000Z
+SUMMARY:Nella foresta silenziosa e misteriosa
+LOCATION:ChorusLife\, Bergamo
+DESCRIPTION:Prezzo n.d.. Orari e fonte: https://eventibergamo.it/evento/20
+ 26-12-27-nella-foresta-silenziosa-e-misteriosa/
+URL:https://eventibergamo.it/evento/2026-12-27-nella-foresta-silenziosa-e-
+ misteriosa/
+END:VEVENT
+BEGIN:VEVENT
 UID:2026-12-28-agri-camp-invernale@eventibergamo.it
 DTSTAMP:20261215T121400Z
 DTSTART;VALUE=DATE:20261228
@@ -1284,5 +1332,50 @@ LOCATION:Cascina del Sole\, Carobbio degli Angeli
 DESCRIPTION:35€. Orari e fonte: https://eventibergamo.it/evento/2026-12-
  28-campus-invernale/
 URL:https://eventibergamo.it/evento/2026-12-28-campus-invernale/
+END:VEVENT
+BEGIN:VEVENT
+UID:2026-12-28-storie-di-neve@eventibergamo.it
+DTSTAMP:20261216T121400Z
+DTSTART;VALUE=DATE:20261228
+DTEND;VALUE=DATE:20261229
+SUMMARY:Storie di neve
+LOCATION:Valbrembo
+DESCRIPTION:Ingresso gratis. Orari e fonte: https://eventibergamo.it/event
+ o/2026-12-28-storie-di-neve/
+URL:https://eventibergamo.it/evento/2026-12-28-storie-di-neve/
+END:VEVENT
+BEGIN:VEVENT
+UID:2026-12-28-camp-invernale-scrat-game@eventibergamo.it
+DTSTAMP:20261216T121400Z
+DTSTART:20261228T080000Z
+DTEND:20261228T100000Z
+SUMMARY:Camp Invernale «Scrat Game»
+LOCATION:Casello San Marco\, Bagnatica
+DESCRIPTION:Prezzo n.d.. Orari e fonte: https://eventibergamo.it/evento/20
+ 26-12-28-camp-invernale-scrat-game/
+URL:https://eventibergamo.it/evento/2026-12-28-camp-invernale-scrat-game/
+END:VEVENT
+BEGIN:VEVENT
+UID:2026-12-29-campus-invernale@eventibergamo.it
+DTSTAMP:20261216T121400Z
+DTSTART;VALUE=DATE:20261229
+DTEND;VALUE=DATE:20261230
+SUMMARY:Campus invernale
+LOCATION:Cascina del Sole\, Carobbio degli Angeli
+DESCRIPTION:35€. Orari e fonte: https://eventibergamo.it/evento/2026-12-
+ 29-campus-invernale/
+URL:https://eventibergamo.it/evento/2026-12-29-campus-invernale/
+END:VEVENT
+BEGIN:VEVENT
+UID:2026-12-29-kamishibai-e-lasagna-di-storie@eventibergamo.it
+DTSTAMP:20261216T121400Z
+DTSTART;VALUE=DATE:20261229
+DTEND;VALUE=DATE:20261230
+SUMMARY:Kamishibai e lasagna di storie
+LOCATION:Valbrembo
+DESCRIPTION:Ingresso gratis. Orari e fonte: https://eventibergamo.it/event
+ o/2026-12-29-kamishibai-e-lasagna-di-storie/
+URL:https://eventibergamo.it/evento/2026-12-29-kamishibai-e-lasagna-di-sto
+ rie/
 END:VEVENT
 END:VCALENDAR

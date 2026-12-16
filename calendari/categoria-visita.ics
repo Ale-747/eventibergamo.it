@@ -8,39 +8,6 @@ X-WR-TIMEZONE:Europe/Rome
 REFRESH-INTERVAL;VALUE=DURATION:PT12H
 X-PUBLISHED-TTL:PT12H
 BEGIN:VEVENT
-UID:2026-11-15-la-crespi-d-adda-di-emilia@eventibergamo.it
-DTSTAMP:20261115T000000Z
-DTSTART:20261115T090000Z
-DTEND:20261115T110000Z
-SUMMARY:La Crespi d'Adda di Emilia
-LOCATION:Villaggio operaio\, Capriate San Gervasio
-DESCRIPTION:12€. Orari e fonte: https://eventibergamo.it/2026/11/15-dome
- nica/
-URL:https://eventibergamo.it/2026/11/15-domenica/
-END:VEVENT
-BEGIN:VEVENT
-UID:2026-11-15-visita-al-monastero-di-astino@eventibergamo.it
-DTSTAMP:20261115T000000Z
-DTSTART:20261115T133000Z
-DTEND:20261115T153000Z
-SUMMARY:Visita al Monastero di Astino
-LOCATION:Monastero di Astino\, Bergamo
-DESCRIPTION:17€. Orari e fonte: https://eventibergamo.it/2026/11/15-dome
- nica/
-URL:https://eventibergamo.it/2026/11/15-domenica/
-END:VEVENT
-BEGIN:VEVENT
-UID:2026-11-15-federico-zeri-un-diario-personale@eventibergamo.it
-DTSTAMP:20261115T000000Z
-DTSTART:20261115T134500Z
-DTEND:20261115T154500Z
-SUMMARY:Federico Zeri\, un diario personale
-LOCATION:Accademia Carrara\, Bergamo
-DESCRIPTION:21€. Orari e fonte: https://eventibergamo.it/2026/11/15-dome
- nica/
-URL:https://eventibergamo.it/2026/11/15-domenica/
-END:VEVENT
-BEGIN:VEVENT
 UID:2026-11-16-visita-guidata-museo-del-tessile@eventibergamo.it
 DTSTAMP:20261116T000000Z
 DTSTART:20261116T140000Z
@@ -1259,6 +1226,19 @@ URL:https://eventibergamo.it/evento/2026-12-27-i-tessuti-della-collezione-
  sul-filo-di-una-storia/
 END:VEVENT
 BEGIN:VEVENT
+UID:2026-12-27-un-pomeriggio-da-turisti-a-bergamo-alla-scoperta-di-citta-a
+ @eventibergamo.it
+DTSTAMP:20261216T121400Z
+DTSTART:20261227T134500Z
+DTEND:20261227T154500Z
+SUMMARY:Un pomeriggio da turisti a Bergamo: alla scoperta di Città A
+LOCATION:Piazza Mercato delle scarpe\, Bergamo
+DESCRIPTION:10€. Orari e fonte: https://eventibergamo.it/evento/2026-12-
+ 27-un-pomeriggio-da-turisti-a-bergamo-alla-scoperta-di-citta-a/
+URL:https://eventibergamo.it/evento/2026-12-27-un-pomeriggio-da-turisti-a-
+ bergamo-alla-scoperta-di-citta-a/
+END:VEVENT
+BEGIN:VEVENT
 UID:2026-12-27-visita-guidata-al-borgo-antico@eventibergamo.it
 DTSTAMP:20261214T121100Z
 DTSTART:20261227T140000Z
@@ -1340,5 +1320,87 @@ LOCATION:Parco Astronomico La Torre del Sole\, Brembate di Sopra
 DESCRIPTION:15€. Orari e fonte: https://eventibergamo.it/evento/2026-12-
  27-occhi-al-cielo/
 URL:https://eventibergamo.it/evento/2026-12-27-occhi-al-cielo/
+END:VEVENT
+BEGIN:VEVENT
+UID:2026-12-28-visita-guidata-alla-casa-dell-orfano@eventibergamo.it
+DTSTAMP:20261216T121400Z
+DTSTART:20261228T090000Z
+DTEND:20261228T113000Z
+SUMMARY:Visita guidata alla Casa dell'Orfano
+LOCATION:Casa dell'Orfano\, Clusone
+DESCRIPTION:Ingresso gratis. Orari e fonte: https://eventibergamo.it/event
+ o/2026-12-28-visita-guidata-alla-casa-dell-orfano/
+URL:https://eventibergamo.it/evento/2026-12-28-visita-guidata-alla-casa-de
+ ll-orfano/
+END:VEVENT
+BEGIN:VEVENT
+UID:2026-12-28-visita-guidata@eventibergamo.it
+DTSTAMP:20261216T121400Z
+DTSTART:20261228T100000Z
+DTEND:20261228T130000Z
+SUMMARY:Visita guidata
+LOCATION:Miniera Gaffione\, Schilpario
+DESCRIPTION:Prezzo n.d.. Orari e fonte: https://eventibergamo.it/evento/20
+ 26-12-28-visita-guidata/
+URL:https://eventibergamo.it/evento/2026-12-28-visita-guidata/
+END:VEVENT
+BEGIN:VEVENT
+UID:2026-12-28-cavagna-by-night@eventibergamo.it
+DTSTAMP:20261216T121400Z
+DTSTART:20261228T190000Z
+DTEND:20261228T203000Z
+SUMMARY:Cavagna by night
+LOCATION:Basilica di Santa Maria Maggiore\, Bergamo
+DESCRIPTION:10€. Orari e fonte: https://eventibergamo.it/evento/2026-12-
+ 28-cavagna-by-night/
+URL:https://eventibergamo.it/evento/2026-12-28-cavagna-by-night/
+END:VEVENT
+BEGIN:VEVENT
+UID:2026-12-29-cavagna-by-night-visita-serale-alla-basilica-di-santa-maria
+ @eventibergamo.it
+DTSTAMP:20261216T121400Z
+DTSTART;VALUE=DATE:20261229
+DTEND;VALUE=DATE:20261230
+SUMMARY:CAVAGNA BY NIGHT. Visita serale alla Basilica di Santa Maria
+LOCATION:Basilica di Santa Maria Maggiore\, Bergamo
+DESCRIPTION:Prezzo n.d.. Orari e fonte: https://eventibergamo.it/evento/20
+ 26-12-29-cavagna-by-night-visita-serale-alla-basilica-di-santa-maria/
+URL:https://eventibergamo.it/evento/2026-12-29-cavagna-by-night-visita-ser
+ ale-alla-basilica-di-santa-maria/
+END:VEVENT
+BEGIN:VEVENT
+UID:2026-12-29-visita-guidata@eventibergamo.it
+DTSTAMP:20261216T121400Z
+DTSTART:20261229T100000Z
+DTEND:20261229T130000Z
+SUMMARY:Visita guidata
+LOCATION:Miniera Gaffione\, Schilpario
+DESCRIPTION:Prezzo n.d.. Orari e fonte: https://eventibergamo.it/evento/20
+ 26-12-29-visita-guidata/
+URL:https://eventibergamo.it/evento/2026-12-29-visita-guidata/
+END:VEVENT
+BEGIN:VEVENT
+UID:2026-12-29-il-sole-i-meravigliosi-segreti-della-nostra-stella-al-plane
+ @eventibergamo.it
+DTSTAMP:20261216T121400Z
+DTSTART:20261229T133000Z
+DTEND:20261229T152500Z
+SUMMARY:Il Sole: i meravigliosi segreti della nostra stella al Plane
+LOCATION:Parco Astronomico La Torre del Sole\, Brembate di Sopra
+DESCRIPTION:15€. Orari e fonte: https://eventibergamo.it/evento/2026-12-
+ 29-il-sole-i-meravigliosi-segreti-della-nostra-stella-al-plane/
+URL:https://eventibergamo.it/evento/2026-12-29-il-sole-i-meravigliosi-segr
+ eti-della-nostra-stella-al-plane/
+END:VEVENT
+BEGIN:VEVENT
+UID:2026-12-29-occhi-al-cielo@eventibergamo.it
+DTSTAMP:20261216T121400Z
+DTSTART:20261229T160000Z
+DTEND:20261229T173000Z
+SUMMARY:Occhi al Cielo
+LOCATION:Parco Astronomico La Torre del Sole\, Brembate di Sopra
+DESCRIPTION:15€. Orari e fonte: https://eventibergamo.it/evento/2026-12-
+ 29-occhi-al-cielo/
+URL:https://eventibergamo.it/evento/2026-12-29-occhi-al-cielo/
 END:VEVENT
 END:VCALENDAR

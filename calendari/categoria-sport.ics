@@ -8,17 +8,6 @@ X-WR-TIMEZONE:Europe/Rome
 REFRESH-INTERVAL;VALUE=DURATION:PT12H
 X-PUBLISHED-TTL:PT12H
 BEGIN:VEVENT
-UID:2026-11-15-volley-bergamo-imoco-conegliano@eventibergamo.it
-DTSTAMP:20261115T000000Z
-DTSTART:20261115T190000Z
-DTEND:20261115T210000Z
-SUMMARY:Volley: Bergamo - Imoco Conegliano
-LOCATION:ChorusLife Arena\, Bergamo
-DESCRIPTION:Prezzo n.d.. Orari e fonte: https://eventibergamo.it/2026/11/1
- 5-domenica/
-URL:https://eventibergamo.it/2026/11/15-domenica/
-END:VEVENT
-BEGIN:VEVENT
 UID:2026-11-22-atalanta-inter@eventibergamo.it
 DTSTAMP:20261122T000000Z
 DTSTART:20261122T194500Z
@@ -291,17 +280,6 @@ DESCRIPTION:Ingresso gratis. Orari e fonte: https://eventibergamo.it/event
 URL:https://eventibergamo.it/evento/2026-12-17-ginnastica-posturale/
 END:VEVENT
 BEGIN:VEVENT
-UID:2026-12-17-sapori-daltura@eventibergamo.it
-DTSTAMP:20261207T161500Z
-DTSTART:20261217T093000Z
-DTEND:20261217T113000Z
-SUMMARY:Sapori d’altura
-LOCATION:Località Monte Farno\, Gandino\, Gandino
-DESCRIPTION:25€. Orari e fonte: https://eventibergamo.it/evento/2026-12-
- 17-sapori-daltura/
-URL:https://eventibergamo.it/evento/2026-12-17-sapori-daltura/
-END:VEVENT
-BEGIN:VEVENT
 UID:2026-12-17-capoeira@eventibergamo.it
 DTSTAMP:20261215T121400Z
 DTSTART:20261217T174500Z
@@ -384,19 +362,6 @@ URL:https://eventibergamo.it/evento/2026-12-19-escursione-notturna-sulla-n
  eve-e-cena-in-rifugio/
 END:VEVENT
 BEGIN:VEVENT
-UID:2026-12-20-serie-a-allo-stadio-di-bergamo-si-gioca-atalanta-napoli@eve
- ntibergamo.it
-DTSTAMP:20261207T161500Z
-DTSTART;VALUE=DATE:20261220
-DTEND;VALUE=DATE:20261221
-SUMMARY:Serie A\, allo Stadio di Bergamo si gioca Atalanta-Napoli
-LOCATION:Bergamo
-DESCRIPTION:Prezzo n.d.. Orari e fonte: https://eventibergamo.it/evento/20
- 26-12-20-serie-a-allo-stadio-di-bergamo-si-gioca-atalanta-napoli/
-URL:https://eventibergamo.it/evento/2026-12-20-serie-a-allo-stadio-di-berg
- amo-si-gioca-atalanta-napoli/
-END:VEVENT
-BEGIN:VEVENT
 UID:2026-12-20-babbo-running-sportpiu-bergamo@eventibergamo.it
 DTSTAMP:20261207T161500Z
 DTSTART:20261220T073000Z
@@ -445,17 +410,6 @@ URL:https://eventibergamo.it/evento/2026-12-20-atalanta-napoli-in-diretta-
  tv/
 END:VEVENT
 BEGIN:VEVENT
-UID:2026-12-20-atalanta-napoli@eventibergamo.it
-DTSTAMP:20261211T121000Z
-DTSTART:20261220T194500Z
-DTEND:20261220T214500Z
-SUMMARY:Atalanta vs Fiorentina
-LOCATION:New Balance Arena Bergamo\, Bergamo
-DESCRIPTION:Prezzo n.d.. Orari e fonte: https://eventibergamo.it/evento/20
- 26-12-20-atalanta-napoli/
-URL:https://eventibergamo.it/evento/2026-12-20-atalanta-napoli/
-END:VEVENT
-BEGIN:VEVENT
 UID:2026-12-23-yoga-popolare@eventibergamo.it
 DTSTAMP:20261210T121400Z
 DTSTART:20261223T173000Z
@@ -472,7 +426,7 @@ UID:2026-12-26-choruslife-volley-bergamo-laica-cioccolato-uyba@eventiberga
 DTSTAMP:20261211T160700Z
 DTSTART:20261226T190000Z
 DTEND:20261226T210000Z
-SUMMARY:ChorusLife Volley Bergamo - Laica Cioccolato UYBA
+SUMMARY:ChorusLife Volley Bergamo - Laica Cioccolato Uyba
 LOCATION:ChorusLife Arena\, Bergamo
 DESCRIPTION:Prezzo n.d.. Orari e fonte: https://eventibergamo.it/evento/20
  26-12-26-choruslife-volley-bergamo-laica-cioccolato-uyba/
@@ -491,5 +445,29 @@ DESCRIPTION:15€. Orari e fonte: https://eventibergamo.it/evento/2026-12-
  27-uh-urban-hiking-conca-d-oro-borgo-canale-san-vigilio/
 URL:https://eventibergamo.it/evento/2026-12-27-uh-urban-hiking-conca-d-oro
  -borgo-canale-san-vigilio/
+END:VEVENT
+BEGIN:VEVENT
+UID:2026-12-27-la-natura-ci-fa-belli@eventibergamo.it
+DTSTAMP:20261216T121400Z
+DTSTART:20261227T090000Z
+DTEND:20261227T120000Z
+SUMMARY:La natura ci fa belli
+LOCATION:Monte di Nese\, Alzano Lombardo
+DESCRIPTION:30€. Orari e fonte: https://eventibergamo.it/evento/2026-12-
+ 27-la-natura-ci-fa-belli/
+URL:https://eventibergamo.it/evento/2026-12-27-la-natura-ci-fa-belli/
+END:VEVENT
+BEGIN:VEVENT
+UID:2026-12-28-escursione-notturna-e-cena-al-rifugio-magnolini@eventiberga
+ mo.it
+DTSTAMP:20261216T121400Z
+DTSTART:20261228T154500Z
+DTEND:20261228T213000Z
+SUMMARY:Escursione notturna e cena al rifugio Magnolini
+LOCATION:Rifugio Magnolini\, Costa Volpino
+DESCRIPTION:45€. Orari e fonte: https://eventibergamo.it/evento/2026-12-
+ 28-escursione-notturna-e-cena-al-rifugio-magnolini/
+URL:https://eventibergamo.it/evento/2026-12-28-escursione-notturna-e-cena-
+ al-rifugio-magnolini/
 END:VEVENT
 END:VCALENDAR

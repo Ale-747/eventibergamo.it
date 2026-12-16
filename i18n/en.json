@@ -712,622 +712,217 @@
   "Questa settimana non abbiamo trovato spettacoli per questa sala. Per gli orari conviene sentire la sala.": "This week we found no screenings for this venue. For times, best ask the venue.",
   "Questa settimana non abbiamo trovato spettacoli per questa sala. Gli orari aggiornati sono sul": "This week we found no screenings for this venue. Up-to-date times are on the",
   "sito della sala": "cinema website",
-  "Con lo stesso contatore e le stesse regole contiamo anche alcune azioni: quando apri la scheda di un evento da una lista (insieme alla pagina da cui l'hai aperta), quando tocchi «Vai alla fonte», «Portami lì», «Salva», «Calendario» o «Condividi» (insieme all'indirizzo della pagina dell'evento, al suo nome e al locale), quando apri «Mappa» o «Orari» e quando scegli un filtro, per esempio una categoria, una zona o «Gratis». Della ricerca contiamo solo che l'hai usata, mai cosa hai scritto; di «Vicino a me» solo che l'hai acceso, mai dove sei. Non c'è niente che leghi un'azione a un'altra o a te: anche queste le vediamo solo come totali.": "With the same counter and the same rules we also count a few actions: when you open an event from a list (together with the page you opened it from), when you tap «Go to the source», «Take me there», «Save», «Calendar» or «Share» (together with the address of the event's page, its name and its venue), when you open «Map» or «Times» and when you pick a filter, for example a category, an area or «Free». Of the search we only count that you used it, never what you typed; of «Near me» only that you turned it on, never where you are. Nothing links one action to another or to you: we only see these as totals too."
+  "Con lo stesso contatore e le stesse regole contiamo anche alcune azioni: quando apri la scheda di un evento da una lista (insieme alla pagina da cui l'hai aperta), quando tocchi «Vai alla fonte», «Portami lì», «Salva», «Calendario» o «Condividi» (insieme all'indirizzo della pagina dell'evento, al suo nome e al locale), quando apri «Mappa» o «Orari» e quando scegli un filtro, per esempio una categoria, una zona o «Gratis». Della ricerca contiamo solo che l'hai usata, mai cosa hai scritto; di «Vicino a me» solo che l'hai acceso, mai dove sei. Non c'è niente che leghi un'azione a un'altra o a te: anche queste le vediamo solo come totali.": "With the same counter and the same rules we also count a few actions: when you open an event from a list (together with the page you opened it from), when you tap «Go to the source», «Take me there», «Save», «Calendar» or «Share» (together with the address of the event's page, its name and its venue), when you open «Map» or «Times» and when you pick a filter, for example a category, an area or «Free». Of the search we only count that you used it, never what you typed; of «Near me» only that you turned it on, never where you are. Nothing links one action to another or to you: we only see these as totals too.",
+  "Tutti i": "All",
+  "Tutti gli eventi di Bergamo": "All events in Bergamo",
+  "oggi, stasera, il weekend: con i filtri e la mappa →": "today, tonight, the weekend: with filters and the map →",
+  "Scopri anche": "See also",
+  "Altri eventi a": "More events in",
+  "non pubblicato dalle fonti: chiedi all'ingresso": "not published by the sources: ask at the door",
+  "Le prossime serate qui": "Upcoming nights here",
+  "Bergamo città": "Bergamo city",
+  "mostre": "exhibitions",
+  "sagre": "food festivals",
+  "incontri": "talks",
+  "Eventi a": "Events in",
+  "Tutta la zona →": "The whole area →",
+  "cene": "dinners",
+  "feste di Natale": "Christmas parties",
+  "concerti di cori e bande": "choir and band concerts",
+  "Nessuno spettacolo con questi filtri.": "No showings with these filters.",
+  "serate di ballo": "dance nights",
+  "proiezioni": "screenings",
+  "tornei": "tournaments",
+  "I film in programma": "Films showing",
+  "Per giorno": "By day",
+  "Per film": "By film",
+  "Tutto il giorno": "All day",
+  "Vista": "View",
+  "I comuni": "Towns",
+  "Togli i filtri": "Clear filters",
+  "Prossimo spettacolo": "Next showing",
+  "Comuni": "Towns",
+  "Cerca il tuo comune": "Find your town",
+  "es. Treviglio": "e.g. Treviglio",
+  "Nessun comune con questo nome, per ora.": "No town with this name, for now.",
+  "per comune": "by town",
+  "Scegli il tuo paese: per ognuno gli eventi in programma e quelli già passati, con i locali e i comuni vicini.": "Pick your town: for each one the upcoming events and the past ones, with its venues and the towns nearby.",
+  "Altri comuni": "Other towns",
+  "Tutti i comuni →": "All towns →",
+  "In corso adesso": "On now",
+  "È iniziato da poco": "Just started",
+  "Oggi, è già iniziato": "Today, already started",
+  "Sito della sala ↗": "Cinema website ↗",
+  "Fonte ↗": "Source ↗"
  },
  "schemi": [
+  ["(\\d+) comuni", "$1 towns"],
+  ["Filtri accesi: (.+)\\.", "Filters on: $1."],
+  ["(oggi|domani|il \\d+) alle (\\d\\d:\\d\\d)", "$1 at $2"],
+  ["Tra (\\d+) giorni", "In $1 days"],
+  ["Oggi, tra (\\d+) h(?: (\\d+) min)?", "Today, in $1 h $2 min"],
+  ["Oggi, tra (\\d+) minuti", "Today, in $1 minutes"],
+  ["I locali di (.+)", "Venues in $1"],
+  ["Comune · (.+)", "Town · $1"],
+  ["Comuni vicini \\((.+)\\)", "Nearby towns ($1)"],
+  ["Le settimane passate \\((\\d+)\\)", "Past weeks ($1)"],
   ["(.*)Programmazione controllata (\\S+ \\d+ \\S+); la ricontrolliamo il mercoledì e il venerdì\\.", "$1Schedule checked on $2; we check it again on Wednesdays and Fridays."],
   ["Dall'(\\d+) (\\S+) al (\\d+ \\S+)", "From $1 $2 to $3"],
   ["Dal (\\d+ \\S+) all'(\\d+ \\S+)", "From $1 to $2"],
   ["Anche: (.+)", "Also: $1"],
   ["(.+) — fino al (\\d+ \\S+ \\d{4}), (.+) \\| Eventibergamo", "$1 — until $2, $3 | Eventibergamo"],
-  [
-   "((?:MERCOLEDÌ|mercoledì|Mercoledì|Domenica|DOMENICA|domenica|Martedì|giovedì|venerdì|Venerdì|martedì|GIOVEDÌ|MARTEDÌ|Giovedì|VENERDÌ|sabato|LUNEDÌ|SABATO|Lunedì|Sabato|lunedì)) (\\d{1,2}) ((?:SETTEMBRE|Settembre|settembre|DICEMBRE|FEBBRAIO|NOVEMBRE|novembre|Novembre|dicembre|febbraio|Febbraio|Dicembre|OTTOBRE|Gennaio|Ottobre|ottobre|GENNAIO|gennaio|APRILE|LUGLIO|Agosto|maggio|Giugno|Maggio|agosto|MAGGIO|luglio|AGOSTO|GIUGNO|aprile|Luglio|giugno|Aprile|MARZO|Marzo|marzo)) (\\d{4})",
-   "$1 $2 $3 $4"
-  ],
-  [
-   "((?:MERCOLEDÌ|mercoledì|Mercoledì|Domenica|DOMENICA|domenica|Martedì|giovedì|venerdì|Venerdì|martedì|GIOVEDÌ|MARTEDÌ|Giovedì|VENERDÌ|sabato|LUNEDÌ|SABATO|Lunedì|Sabato|lunedì)) (\\d{1,2}) ((?:SETTEMBRE|Settembre|settembre|DICEMBRE|FEBBRAIO|NOVEMBRE|novembre|Novembre|dicembre|febbraio|Febbraio|Dicembre|OTTOBRE|Gennaio|Ottobre|ottobre|GENNAIO|gennaio|APRILE|LUGLIO|Agosto|maggio|Giugno|Maggio|agosto|MAGGIO|luglio|AGOSTO|GIUGNO|aprile|Luglio|giugno|Aprile|MARZO|Marzo|marzo))",
-   "$1 $2 $3"
-  ],
-  [
-   "((?:MERCOLEDÌ|mercoledì|Mercoledì|Domenica|DOMENICA|domenica|Martedì|giovedì|venerdì|Venerdì|martedì|GIOVEDÌ|MARTEDÌ|Giovedì|VENERDÌ|sabato|LUNEDÌ|SABATO|Lunedì|Sabato|lunedì)) (\\d{1,2})",
-   "$1 $2"
-  ],
-  [
-   "((?:GIO|LUN|sab|MAR|Dom|mar|MER|mer|lun|SAB|Sab|gio|VEN|Mer|Gio|dom|DOM|Ven|Mar|Lun|ven)) (\\d{1,2})",
-   "$1 $2"
-  ],
-  [
-   "(\\d{1,2}) ((?:SETTEMBRE|Settembre|settembre|DICEMBRE|FEBBRAIO|NOVEMBRE|novembre|Novembre|dicembre|febbraio|Febbraio|Dicembre|OTTOBRE|Gennaio|Ottobre|ottobre|GENNAIO|gennaio|APRILE|LUGLIO|Agosto|maggio|Giugno|Maggio|agosto|MAGGIO|luglio|AGOSTO|GIUGNO|aprile|Luglio|giugno|Aprile|MARZO|Marzo|marzo)) (\\d{4})",
-   "$1 $2 $3"
-  ],
-  [
-   "(\\d{1,2}) ((?:SETTEMBRE|Settembre|settembre|DICEMBRE|FEBBRAIO|NOVEMBRE|novembre|Novembre|dicembre|febbraio|Febbraio|Dicembre|OTTOBRE|Gennaio|Ottobre|ottobre|GENNAIO|gennaio|APRILE|LUGLIO|Agosto|maggio|Giugno|Maggio|agosto|MAGGIO|luglio|AGOSTO|GIUGNO|aprile|Luglio|giugno|Aprile|MARZO|Marzo|marzo))",
-   "$1 $2"
-  ],
-  [
-   "(\\d{1,2})° ((?:SETTEMBRE|Settembre|settembre|DICEMBRE|FEBBRAIO|NOVEMBRE|novembre|Novembre|dicembre|febbraio|Febbraio|Dicembre|OTTOBRE|Gennaio|Ottobre|ottobre|GENNAIO|gennaio|APRILE|LUGLIO|Agosto|maggio|Giugno|Maggio|agosto|MAGGIO|luglio|AGOSTO|GIUGNO|aprile|Luglio|giugno|Aprile|MARZO|Marzo|marzo))",
-   "$1 $2"
-  ],
-  [
-   "((?:MERCOLEDÌ|mercoledì|Mercoledì|Domenica|DOMENICA|domenica|Martedì|giovedì|venerdì|Venerdì|martedì|GIOVEDÌ|MARTEDÌ|Giovedì|VENERDÌ|sabato|LUNEDÌ|SABATO|Lunedì|Sabato|lunedì)) (\\d{1,2})° ((?:SETTEMBRE|Settembre|settembre|DICEMBRE|FEBBRAIO|NOVEMBRE|novembre|Novembre|dicembre|febbraio|Febbraio|Dicembre|OTTOBRE|Gennaio|Ottobre|ottobre|GENNAIO|gennaio|APRILE|LUGLIO|Agosto|maggio|Giugno|Maggio|agosto|MAGGIO|luglio|AGOSTO|GIUGNO|aprile|Luglio|giugno|Aprile|MARZO|Marzo|marzo))",
-   "$1 $2 $3"
-  ],
-  [
-   "((?:SETTEMBRE|Settembre|settembre|DICEMBRE|FEBBRAIO|NOVEMBRE|novembre|Novembre|dicembre|febbraio|Febbraio|Dicembre|OTTOBRE|Gennaio|Ottobre|ottobre|GENNAIO|gennaio|APRILE|LUGLIO|Agosto|maggio|Giugno|Maggio|agosto|MAGGIO|luglio|AGOSTO|GIUGNO|aprile|Luglio|giugno|Aprile|MARZO|Marzo|marzo)) (\\d{4})",
-   "$1 $2"
-  ],
-  [
-   "(\\d{1,2}) → (\\d{1,2}) ((?:SETTEMBRE|Settembre|settembre|DICEMBRE|FEBBRAIO|NOVEMBRE|novembre|Novembre|dicembre|febbraio|Febbraio|Dicembre|OTTOBRE|Gennaio|Ottobre|ottobre|GENNAIO|gennaio|APRILE|LUGLIO|Agosto|maggio|Giugno|Maggio|agosto|MAGGIO|luglio|AGOSTO|GIUGNO|aprile|Luglio|giugno|Aprile|MARZO|Marzo|marzo))",
-   "$1 → $2 $3"
-  ],
-  [
-   "(\\d{1,2}) ((?:set|MAR|Mag|giu|GIU|ott|APR|DIC|mar|SET|FEB|mag|nov|feb|Set|Nov|Apr|Dic|MAG|Ago|OTT|apr|Feb|ago|NOV|AGO|Gen|dic|lug|LUG|Lug|Ott|gen|Mar|GEN|Giu)) → (\\d{1,2}) ((?:set|MAR|Mag|giu|GIU|ott|APR|DIC|mar|SET|FEB|mag|nov|feb|Set|Nov|Apr|Dic|MAG|Ago|OTT|apr|Feb|ago|NOV|AGO|Gen|dic|lug|LUG|Lug|Ott|gen|Mar|GEN|Giu))",
-   "$1 $2 → $3 $4"
-  ],
-  [
-   "(\\d{1,2}) ((?:SETTEMBRE|Settembre|settembre|DICEMBRE|FEBBRAIO|NOVEMBRE|novembre|Novembre|dicembre|febbraio|Febbraio|Dicembre|OTTOBRE|Gennaio|Ottobre|ottobre|GENNAIO|gennaio|APRILE|LUGLIO|Agosto|maggio|Giugno|Maggio|agosto|MAGGIO|luglio|AGOSTO|GIUGNO|aprile|Luglio|giugno|Aprile|MARZO|Marzo|marzo)) alle (\\d{1,2}:\\d\\d)",
-   "$1 $2 at $3"
-  ],
-  [
-   "((?:MERCOLEDÌ|mercoledì|Mercoledì|Domenica|DOMENICA|domenica|Martedì|giovedì|venerdì|Venerdì|martedì|GIOVEDÌ|MARTEDÌ|Giovedì|VENERDÌ|sabato|LUNEDÌ|SABATO|Lunedì|Sabato|lunedì) \\d{1,2} (?:SETTEMBRE|Settembre|settembre|DICEMBRE|FEBBRAIO|NOVEMBRE|novembre|Novembre|dicembre|febbraio|Febbraio|Dicembre|OTTOBRE|Gennaio|Ottobre|ottobre|GENNAIO|gennaio|APRILE|LUGLIO|Agosto|maggio|Giugno|Maggio|agosto|MAGGIO|luglio|AGOSTO|GIUGNO|aprile|Luglio|giugno|Aprile|MARZO|Marzo|marzo)) alle (\\d{1,2}:\\d\\d)",
-   "$1 at $2"
-  ],
-  [
-   "((?:MERCOLEDÌ|mercoledì|Mercoledì|Domenica|DOMENICA|domenica|Martedì|giovedì|venerdì|Venerdì|martedì|GIOVEDÌ|MARTEDÌ|Giovedì|VENERDÌ|sabato|LUNEDÌ|SABATO|Lunedì|Sabato|lunedì) \\d{1,2} (?:SETTEMBRE|Settembre|settembre|DICEMBRE|FEBBRAIO|NOVEMBRE|novembre|Novembre|dicembre|febbraio|Febbraio|Dicembre|OTTOBRE|Gennaio|Ottobre|ottobre|GENNAIO|gennaio|APRILE|LUGLIO|Agosto|maggio|Giugno|Maggio|agosto|MAGGIO|luglio|AGOSTO|GIUGNO|aprile|Luglio|giugno|Aprile|MARZO|Marzo|marzo) \\d{4}) alle (\\d{1,2}:\\d\\d)",
-   "$1 at $2"
-  ],
-  [
-   "Anche ((?:MERCOLEDÌ|mercoledì|Mercoledì|Domenica|DOMENICA|domenica|Martedì|giovedì|venerdì|Venerdì|martedì|GIOVEDÌ|MARTEDÌ|Giovedì|VENERDÌ|sabato|LUNEDÌ|SABATO|Lunedì|Sabato|lunedì) \\d{1,2} (?:SETTEMBRE|Settembre|settembre|DICEMBRE|FEBBRAIO|NOVEMBRE|novembre|Novembre|dicembre|febbraio|Febbraio|Dicembre|OTTOBRE|Gennaio|Ottobre|ottobre|GENNAIO|gennaio|APRILE|LUGLIO|Agosto|maggio|Giugno|Maggio|agosto|MAGGIO|luglio|AGOSTO|GIUGNO|aprile|Luglio|giugno|Aprile|MARZO|Marzo|marzo))",
-   "Also on $1"
-  ],
-  [
-   "cosa c'è ((?:MERCOLEDÌ|mercoledì|Mercoledì|Domenica|DOMENICA|domenica|Martedì|giovedì|venerdì|Venerdì|martedì|GIOVEDÌ|MARTEDÌ|Giovedì|VENERDÌ|sabato|LUNEDÌ|SABATO|Lunedì|Sabato|lunedì) \\d{1,2} (?:SETTEMBRE|Settembre|settembre|DICEMBRE|FEBBRAIO|NOVEMBRE|novembre|Novembre|dicembre|febbraio|Febbraio|Dicembre|OTTOBRE|Gennaio|Ottobre|ottobre|GENNAIO|gennaio|APRILE|LUGLIO|Agosto|maggio|Giugno|Maggio|agosto|MAGGIO|luglio|AGOSTO|GIUGNO|aprile|Luglio|giugno|Aprile|MARZO|Marzo|marzo))",
-   "what's on $1"
-  ],
-  [
-   "Dal (\\d{1,2} (?:SETTEMBRE|Settembre|settembre|DICEMBRE|FEBBRAIO|NOVEMBRE|novembre|Novembre|dicembre|febbraio|Febbraio|Dicembre|OTTOBRE|Gennaio|Ottobre|ottobre|GENNAIO|gennaio|APRILE|LUGLIO|Agosto|maggio|Giugno|Maggio|agosto|MAGGIO|luglio|AGOSTO|GIUGNO|aprile|Luglio|giugno|Aprile|MARZO|Marzo|marzo)) al (\\d{1,2} (?:SETTEMBRE|Settembre|settembre|DICEMBRE|FEBBRAIO|NOVEMBRE|novembre|Novembre|dicembre|febbraio|Febbraio|Dicembre|OTTOBRE|Gennaio|Ottobre|ottobre|GENNAIO|gennaio|APRILE|LUGLIO|Agosto|maggio|Giugno|Maggio|agosto|MAGGIO|luglio|AGOSTO|GIUGNO|aprile|Luglio|giugno|Aprile|MARZO|Marzo|marzo))",
-   "From $1 to $2"
-  ],
-  [
-   "Dal (\\d{1,2}) al (\\d{1,2} (?:SETTEMBRE|Settembre|settembre|DICEMBRE|FEBBRAIO|NOVEMBRE|novembre|Novembre|dicembre|febbraio|Febbraio|Dicembre|OTTOBRE|Gennaio|Ottobre|ottobre|GENNAIO|gennaio|APRILE|LUGLIO|Agosto|maggio|Giugno|Maggio|agosto|MAGGIO|luglio|AGOSTO|GIUGNO|aprile|Luglio|giugno|Aprile|MARZO|Marzo|marzo))",
-   "From $1 to $2"
-  ],
-  [
-   "Giorni segnalati: (.+)",
-   "Listed days: $1"
-  ],
-  [
-   "(.+), dalle (\\d{1,2}:\\d\\d)",
-   "$1, from $2"
-  ],
-  [
-   "Questo weekend, (.+)",
-   "This weekend, $1"
-  ],
-  [
-   "← (.+)",
-   "← $1"
-  ],
-  [
-   "(.+) →",
-   "$1 →"
-  ],
-  [
-   "(.+) ↗",
-   "$1 ↗"
-  ],
-  [
-   "(\\d+) eventi",
-   "$1 events"
-  ],
-  [
-   "1 evento",
-   "1 event"
-  ],
-  [
-   "(\\d+) in arrivo",
-   "$1 upcoming"
-  ],
-  [
-   "(\\d+) in arrivo ·",
-   "$1 upcoming ·"
-  ],
-  [
-   "(\\d+) in arrivo · (\\d+) in tutto",
-   "$1 upcoming · $2 in all"
-  ],
-  [
-   "(\\d+) serate",
-   "$1 nights"
-  ],
-  [
-   "1 serata",
-   "1 night"
-  ],
-  [
-   "(\\d+) serate · prossima (.+)",
-   "$1 nights · next $2"
-  ],
-  [
-   "(\\d+) appuntamenti",
-   "$1 events"
-  ],
-  [
-   "(\\d+) mercatini",
-   "$1 markets"
-  ],
-  [
-   "(\\d+) nomi",
-   "$1 names"
-  ],
-  [
-   "(\\d+) giornate, (\\d+) eventi",
-   "$1 days, $2 events"
-  ],
-  [
-   "[Dd]a (\\d+(?:,\\d+)?)€",
-   "from €$1"
-  ],
-  [
-   "[Dd]a (\\d+(?:,\\d+)?) €",
-   "from €$1"
-  ],
-  [
-   "(\\d+(?:,\\d+)?)€",
-   "€$1"
-  ],
-  [
-   "a (\\d+,\\d) km",
-   "$1 km away"
-  ],
-  [
-   "(\\d+) film in (\\d+) sale",
-   "$1 films in $2 cinemas"
-  ],
-  [
-   "1 film in (\\d+) sale",
-   "1 film in $1 cinemas"
-  ],
-  [
-   "(\\d+) film in 1 sala",
-   "$1 films in 1 cinema"
-  ],
-  [
-   "(\\d+) film · (\\d+) sale · (\\d+) comuni",
-   "$1 films · $2 cinemas · $3 towns"
-  ],
-  [
-   "Tutte le sale \\((\\d+)\\)",
-   "All cinemas ($1)"
-  ],
-  [
-   "(\\d+) eventi e (\\d+) film al cinema",
-   "$1 events and $2 films at the cinema"
-  ],
-  [
-   "(\\d+) film in programma",
-   "$1 films showing"
-  ],
-  [
-   "1 film in programma",
-   "1 film showing"
-  ],
-  [
-   "(\\d+) film in programma · (.+)",
-   "$1 films showing · $2"
-  ],
-  [
-   "1 film in programma · (.+)",
-   "1 film showing · $1"
-  ],
-  [
-   "dal (\\d{1,2}) al (\\d{1,2} (?:SETTEMBRE|Settembre|settembre|DICEMBRE|FEBBRAIO|NOVEMBRE|novembre|Novembre|dicembre|febbraio|Febbraio|Dicembre|OTTOBRE|Gennaio|Ottobre|ottobre|GENNAIO|gennaio|APRILE|LUGLIO|Agosto|maggio|Giugno|Maggio|agosto|MAGGIO|luglio|AGOSTO|GIUGNO|aprile|Luglio|giugno|Aprile|MARZO|Marzo|marzo))",
-   "from $1 to $2"
-  ],
-  [
-   "dal (\\d{1,2} (?:SETTEMBRE|Settembre|settembre|DICEMBRE|FEBBRAIO|NOVEMBRE|novembre|Novembre|dicembre|febbraio|Febbraio|Dicembre|OTTOBRE|Gennaio|Ottobre|ottobre|GENNAIO|gennaio|APRILE|LUGLIO|Agosto|maggio|Giugno|Maggio|agosto|MAGGIO|luglio|AGOSTO|GIUGNO|aprile|Luglio|giugno|Aprile|MARZO|Marzo|marzo)) al (\\d{1,2} (?:SETTEMBRE|Settembre|settembre|DICEMBRE|FEBBRAIO|NOVEMBRE|novembre|Novembre|dicembre|febbraio|Febbraio|Dicembre|OTTOBRE|Gennaio|Ottobre|ottobre|GENNAIO|gennaio|APRILE|LUGLIO|Agosto|maggio|Giugno|Maggio|agosto|MAGGIO|luglio|AGOSTO|GIUGNO|aprile|Luglio|giugno|Aprile|MARZO|Marzo|marzo))",
-   "from $1 to $2"
-  ],
-  [
-   "(\\d+) sale non pubblicano giorno e ora esatti: con un giorno o una fascia accesi non compaiono\\.",
-   "$1 cinemas don't publish exact days and times: they don't appear when a day or time slot is selected."
-  ],
-  [
-   "alle ([\\d:, ]+)",
-   "at $1"
-  ],
-  [
-   "alle ([\\d:, ]+) · (.+)",
-   "at $1 · $2"
-  ],
-  [
-   "Trovata (\\d+) (\\S+) dal (.+) · di solito alle (\\d{1,2}:\\d\\d)",
-   "Seen on $1 $2s since $3 · usually at $4"
-  ],
-  [
-   "Trovata (\\d+) (\\S+) dal (.+)",
-   "Seen on $1 $2s since $3"
-  ],
-  [
-   "Prossima: (.+) — (.+)",
-   "Next: $1 — $2"
-  ],
-  [
-   "Meteo a Bergamo: (.+), (-?\\d+)–(-?\\d+)°",
-   "Weather in Bergamo: $1, $2–$3°"
-  ],
-  [
-   "Locandina: (.+)",
-   "Poster: $1"
-  ],
-  [
-   "Locandina di (.+)",
-   "Poster of $1"
-  ],
-  [
-   "Altre sale in zona (.+)",
-   "Other cinemas in the $1 area"
-  ],
-  [
-   "Sala d'essai · (.+)",
-   "Art-house cinema · $1"
-  ],
-  [
-   "Aggiornato il (.+)\\. Dati presi dalle fonti: controlla orari e prenotazioni prima di partire\\.",
-   "Updated on $1. Data taken from the sources: check times and bookings before you go."
-  ],
-  [
-   "(.+) — (\\d{1,2} \\S+ \\d{4}), (.+) \\| Eventibergamo",
-   "$1 — $2, $3 | Eventibergamo"
-  ],
-  [
-   "Cosa fare a Bergamo ((?:MERCOLEDÌ|mercoledì|Mercoledì|Domenica|DOMENICA|domenica|Martedì|giovedì|venerdì|Venerdì|martedì|GIOVEDÌ|MARTEDÌ|Giovedì|VENERDÌ|sabato|LUNEDÌ|SABATO|Lunedì|Sabato|lunedì) \\d{1,2} (?:SETTEMBRE|Settembre|settembre|DICEMBRE|FEBBRAIO|NOVEMBRE|novembre|Novembre|dicembre|febbraio|Febbraio|Dicembre|OTTOBRE|Gennaio|Ottobre|ottobre|GENNAIO|gennaio|APRILE|LUGLIO|Agosto|maggio|Giugno|Maggio|agosto|MAGGIO|luglio|AGOSTO|GIUGNO|aprile|Luglio|giugno|Aprile|MARZO|Marzo|marzo) \\d{4}) — (\\d+) eventi \\| Eventibergamo",
-   "What to do in Bergamo on $1 — $2 events | Eventibergamo"
-  ],
-  [
-   "Eventi a Bergamo — ((?:MERCOLEDÌ|mercoledì|Mercoledì|Domenica|DOMENICA|domenica|Martedì|giovedì|venerdì|Venerdì|martedì|GIOVEDÌ|MARTEDÌ|Giovedì|VENERDÌ|sabato|LUNEDÌ|SABATO|Lunedì|Sabato|lunedì) \\d{1,2} (?:SETTEMBRE|Settembre|settembre|DICEMBRE|FEBBRAIO|NOVEMBRE|novembre|Novembre|dicembre|febbraio|Febbraio|Dicembre|OTTOBRE|Gennaio|Ottobre|ottobre|GENNAIO|gennaio|APRILE|LUGLIO|Agosto|maggio|Giugno|Maggio|agosto|MAGGIO|luglio|AGOSTO|GIUGNO|aprile|Luglio|giugno|Aprile|MARZO|Marzo|marzo) \\d{4})",
-   "Events in Bergamo — $1"
-  ],
-  [
-   "Concerti, dj set, sagre, mostre e feste a Bergamo città e in provincia — (.+)\\. Tocca un evento per i dettagli e la fonte\\.",
-   "Concerts, DJ sets, food festivals, exhibitions and parties in Bergamo and its province — $1. Tap an event for details and the source."
-  ],
-  [
-   "(\\d+) eventi a Bergamo e provincia (.+?): (.+)",
-   "$1 events in Bergamo and its province on $2: $3"
-  ],
-  [
-   "(.+) · (.+) · (.+)\\. (.+): orario, luogo, prezzo e link alla fonte\\.",
-   "$1 · $2 · $3. $4: time, place, price and link to the source."
-  ],
-  [
-   "(.+) · (.+) · (.+)\\. (.+): orario, luogo, prezzo e link alla…",
-   "$1 · $2 · $3. $4: time, place, price and link…"
-  ],
-  [
-   "Al cinema a Bergamo, (.+) — (\\d+) film in (\\d+) sale \\| Eventibergamo",
-   "At the cinema in Bergamo, $1 — $2 films in $3 cinemas | Eventibergamo"
-  ],
-  [
-   "Al cinema a Bergamo — (.+)",
-   "At the cinema in Bergamo — $1"
-  ],
-  [
-   "Guida cinema, (.+)\\.",
-   "Cinema guide, $1."
-  ],
-  [
-   "Tutti i film in sala a Bergamo e provincia (.+): (\\d+) titoli in (\\d+) sale di (\\d+) comuni, con gli orari\\. Multisala, sale d'essai e sale della comunità\\.",
-   "All the films showing in Bergamo and its province $1: $2 titles in $3 cinemas in $4 towns, with showtimes. Multiplexes, art-house and community cinemas."
-  ],
-  [
-   "(.+) a Bergamo, prossime date: (.+)\\. Orari e luoghi\\.",
-   "$1 in Bergamo, upcoming dates: $2. Times and places."
-  ],
-  [
-   "(\\d+) eventi in città e provincia, più i film in sala\\. Tocca un evento per i dettagli e la fonte\\.",
-   "$1 events in the city and province, plus films at the cinema. Tap an event for details and the source."
-  ],
-  [
-   "(\\d+) eventi in città e provincia\\. Tocca un evento per i dettagli e la fonte\\.",
-   "$1 events in the city and province. Tap an event for details and the source."
-  ],
-  [
-   "Tutti gli eventi di Bergamo e provincia di oggi e dei prossimi giorni: (\\d+) tra concerti, dj set, sagre, teatro e mostre, più i film in sala\\. Filtra per giorno, zona, orario e prezzo\\.",
-   "All the events in Bergamo and its province today and in the coming days: $1 concerts, DJ sets, food festivals, theatre and exhibitions, plus films at the cinema. Filter by day, area, time and price."
-  ],
-  [
-   "L'archivio di Eventibergamo: (\\d+) giornate e (\\d+) eventi a Bergamo e provincia, mese per mese, con orari, zone e prezzi\\.",
-   "The Eventibergamo archive: $1 days and $2 events in Bergamo and its province, month by month, with times, areas and prices."
-  ],
-  [
-   "Le date di (.+) a Bergamo e provincia che abbiamo pubblicato, soprattutto a (.+): prima le prossime, poi quelle passate\\. Il nome è come lo scrivono le fonti\\.",
-   "The dates of $1 in Bergamo and its province that we have published, mostly at $2: upcoming first, then past ones. The name is as the sources write it."
-  ],
-  [
-   "Mercatini di Natale (\\d{4}) a (.+): date, orari e luoghi\\.",
-   "Christmas markets $1 in $2: dates, times and places."
-  ],
-  [
-   "Mercatino di Natale di (.+)",
-   "Christmas market in $1"
-  ],
-  [
-   "(\\d+) settimana · (\\d+) proiezion[ei]",
-   "$1 week · $2 screenings"
-  ],
-  [
-   "(\\d+) settimane · (\\d+) proiezioni",
-   "$1 weeks · $2 screenings"
-  ],
-  [
-   "Eventi a Bergamo a (\\S+ \\d{4}) — (\\d+) eventi giorno per giorno \\| Eventibergamo",
-   "Events in Bergamo in $1 — $2 events day by day | Eventibergamo"
-  ],
-  [
-   "(\\d+) eventi in (\\d+) giornate",
-   "$1 events over $2 days"
-  ],
-  [
-   "Concerti, dj set, sagre, mostre, teatro e feste a Bergamo e provincia a (\\S+ \\d{4}), giorno per giorno, con orari, zone e prezzi\\.",
-   "Concerts, DJ sets, food festivals, exhibitions, theatre and parties in Bergamo and its province in $1, day by day, with times, areas and prices."
-  ],
-  [
-   "Cosa fare a Bergamo a (\\S+ \\d{4}): (\\d+) eventi in città e provincia, giorno per giorno, con orari, zone e prezzi\\.",
-   "What to do in Bergamo in $1: $2 events in the city and province, day by day, with times, areas and prices."
-  ],
-  [
-   "Meteo a Bergamo: (.+), (-?\\d+)–(-?\\d+)°, pioggia (\\d+)%",
-   "Weather in Bergamo: $1, $2–$3°, rain $4%"
-  ],
-  [
-   "(.+) a Bergamo e provincia \\| Eventibergamo",
-   "$1 in Bergamo and its province | Eventibergamo"
-  ],
-  [
-   "(.+) a Bergamo e provincia: prossime date \\| Eventibergamo",
-   "$1 in Bergamo and its province: upcoming dates | Eventibergamo"
-  ],
-  [
-   "(.+) a Bergamo e provincia: tutti gli appuntamenti che abbiamo pubblicato, con orario, luogo, zona e prezzo dove le fonti lo dicono\\.",
-   "$1 in Bergamo and its province: all the events we have published, with time, place, area and price where the sources give them."
-  ],
-  [
-   "(.+) a Bergamo e provincia: tutti gli appuntamenti che abbiamo pubblicato, con orario, luogo, zona e prezzo dove le fonti lo dicono\\. Per i film in sala e gli orari delle sale, vedi",
-   "$1 in Bergamo and its province: all the events we have published, with time, place, area and price where the sources give them. For films showing and cinema times, see"
-  ],
-  [
-   "(.+) a Bergamo e provincia, prossime date: (.+)\\. Orari e luoghi\\.",
-   "$1 in Bergamo and its province, upcoming dates: $2. Times and places."
-  ],
-  [
-   "(.+), Bergamo, prossime date: (.+)\\. Orari e luoghi\\.",
-   "$1, Bergamo, upcoming dates: $2. Times and places."
-  ],
-  [
-   "Tutti gli eventi di Bergamo e provincia di oggi e dei prossimi giorni: (\\d+) tra concerti, dj set, sagre, teatro e mostre, più i film in sala\\. Filtra per…",
-   "All the events in Bergamo and its province today and in the coming days: $1 concerts, DJ sets, food festivals, theatre and exhibitions, plus films at the cinema. Filter by…"
-  ],
-  [
-   "Cosa succede a Bergamo e provincia, contato su tutti gli eventi che abbiamo pubblicato dal (.+) a oggi \\((.+)\\)\\. Sono gli eventi che le fonti annunciano e che abbiamo trovato noi: non è un censimento\\. Se li citi, scrivi «fonte: eventibergamo\\.it»\\.",
-   "What's on in Bergamo and its province, counted over all the events we have published from $1 to today ($2). These are the events the sources announce and that we found: it isn't a census. If you quote them, write “source: eventibergamo.it”."
-  ],
-  [
-   "Un quadratino per giorno, più è acceso più eventi\\. Il giorno più pieno: (.+), con (\\d+)\\. In media il giorno più ricco è il (\\S+) \\((\\d+) eventi\\)\\. Tocca un giorno per aprirlo\\.",
-   "One square per day: the brighter, the more events. The busiest day: $1, with $2. On average the busiest day is $3 ($4 events). Tap a day to open it."
-  ],
-  [
-   "Giorni della settimana per ora d'inizio \\(dalle 9 alle 2 di notte; dopo mezzanotte conta la sera prima\\)\\. Il momento più pieno è il (\\S+) alle (\\d+): (\\d+) eventi cominciati a quell'ora\\.",
-   "Days of the week by start time (from 9 am to 2 am; after midnight counts as the evening before). The busiest moment is $1 at $2: $3 events started at that hour."
-  ],
-  [
-   "massimo (\\d+) a settimana",
-   "peak $1 a week"
-  ],
-  [
-   "Quando il prezzo c'è, a quanto è \\(il prezzo intero o il «da»\\): la metà degli eventi costa fino a (\\S+) €\\. Un pallino è un evento\\.",
-   "When there is a price, what it is (the full price or the “from” price): half of the events cost up to €$1. One dot is one event."
-  ],
-  [
-   "(\\d+)–(\\d+) €",
-   "€$1–$2"
-  ],
-  [
-   "(\\d+) serate che tornano ogni settimana a Bergamo e provincia: karaoke, quiz, dj set, jam session\\. Giorno, locale e prossima data\\.",
-   "$1 nights that come back every week in Bergamo and its province: karaoke, quizzes, DJ sets, jam sessions. Day, venue and next date."
-  ],
-  [
-   "(\\d+) appuntamenti che tornano",
-   "$1 recurring nights"
-  ],
-  [
-   "Dall'(\\d+) al (\\d+ \\S+)",
-   "From $1 to $2"
-  ],
-  [
-   "Tutti gli eventi di (.+) →",
-   "All events on $1 →"
-  ],
-  [
-   "Capodanno a Bergamo (\\d{4}) →",
-   "New Year's Eve in Bergamo $1 →"
-  ],
-  [
-   "(\\d+), (\\d+) (\\S+), dalle (\\d{1,2}:\\d\\d)",
-   "$1, $2 $3, from $4"
-  ],
-  [
-   "(.+) — (\\d+) sale · (\\d+) comuni",
-   "$1 — $2 cinemas · $3 towns"
-  ],
-  [
-   "(.+): le prossime serate e gli eventi, con orario e prezzo dove le fonti lo dicono\\. Soprattutto (cinema e proiezioni|teatro e spettacoli|cene e degustazioni|aperitivi e serate|incontri e libri|concerti e live|sport e outdoor|giochi e tornei|dj set / party|visite guidate|sagre e feste|mostre e arte|con i bambini|laboratori|mercatini|danza|altro) e (cinema e proiezioni|teatro e spettacoli|cene e degustazioni|aperitivi e serate|incontri e libri|concerti e live|sport e outdoor|giochi e tornei|dj set / party|visite guidate|sagre e feste|mostre e arte|con i bambini|laboratori|mercatini|danza|altro)\\. Sotto, quello che c'è già stato\\.",
-   "$1: upcoming nights and events, with time and price where the sources give them. Mostly $2 and $3. Below, what has already happened."
-  ],
-  [
-   "(.+): le prossime serate e gli eventi, con orario e prezzo dove le fonti lo dicono\\. Soprattutto (cinema e proiezioni|teatro e spettacoli|cene e degustazioni|aperitivi e serate|incontri e libri|concerti e live|sport e outdoor|giochi e tornei|dj set / party|visite guidate|sagre e feste|mostre e arte|con i bambini|laboratori|mercatini|danza|altro)\\. Sotto, quello che c'è già stato\\.",
-   "$1: upcoming nights and events, with time and price where the sources give them. Mostly $2. Below, what has already happened."
-  ],
-  [
-   "(.+) \\((.+)\\): prossime serate ed eventi \\| Eventibergamo",
-   "$1 ($2): upcoming nights and events | Eventibergamo"
-  ],
-  [
-   "(.+), prossime date: (.+)\\. Orari e luoghi\\.",
-   "$1, upcoming dates: $2. Times and places."
-  ],
-  [
-   "(.+): prossime date a Bergamo \\| Eventibergamo",
-   "$1: upcoming dates in Bergamo | Eventibergamo"
-  ],
-  [
-   "Le date di (.+) a Bergamo e provincia che abbiamo pubblicato, soprattutto a (.+): prima le prossime, poi quelle passate\\. Il nome è come lo scrivono le fonti nel titolo della serata\\.",
-   "The dates of $1 in Bergamo and its province that we have published, mostly at $2: upcoming first, then past ones. The name is as the sources write it in the night's title."
-  ],
-  [
-   "Concerti, dj set, sagre, mostre, teatro e feste a Bergamo e provincia a (\\S+ \\d{4}), giorno per giorno, con orari, zone e prezzi\\. Le giornate passate restano consultabili\\.",
-   "Concerts, DJ sets, food festivals, exhibitions, theatre and parties in Bergamo and its province in $1, day by day, with times, areas and prices. Past days remain available."
-  ],
-  [
-   "(.+): programmazione e orari \\| Eventibergamo",
-   "$1: programme and showtimes | Eventibergamo"
-  ],
-  [
-   "(.+)\\. (\\d+) schermi\\.",
-   "$1. $2 screens."
-  ],
-  [
-   "(.+)\\. 1 schermo\\.",
-   "$1. 1 screen."
-  ],
-  [
-   "(.+)\\. Gestita da (.+)\\. (\\d+) schermi\\.",
-   "$1. Run by $2. $3 screens."
-  ],
-  [
-   "(.+)\\. Gestita da (.+)\\. 1 schermo\\.",
-   "$1. Run by $2. 1 screen."
-  ],
-  [
-   "(.+): la programmazione delle ultime settimane, film per film\\. (.+) in zona (.+)\\.",
-   "$1: the programme of recent weeks, film by film. $2 in the $3 area."
-  ],
-  [
-   "Programmazione (.+), dal (\\d+) al (\\d+ \\S+): (.+)\\. Giorni e orari degli spettacoli\\.",
-   "Programme of $1, from $2 to $3: $4. Days and showtimes."
-  ],
-  [
-   "Programmazione (.+), dall'(\\d+) al (\\d+ \\S+): (.+)\\. Giorni e orari degli spettacoli\\.",
-   "Programme of $1, from $2 to $3: $4. Days and showtimes."
-  ],
-  [
-   "Programmazione (.+), dal (\\d+) al (\\d+ \\S+): (.+)\\. Giorni e orari…",
-   "Programme of $1, from $2 to $3: $4. Days and times…"
-  ],
-  [
-   "Programmazione (.+), dall'(\\d+) al (\\d+ \\S+): (.+)\\. Giorni e…",
-   "Programme of $1, from $2 to $3: $4. Days and…"
-  ],
-  [
-   "Programmazione (.+), dal (\\d+) al (\\d+ \\S+): (.+)",
-   "Programme of $1, from $2 to $3: $4"
-  ],
-  [
-   "Programmazione (.+), (\\d+ \\S+): (.+)\\. Giorni e orari degli spettacoli\\.",
-   "Programme of $1, $2: $3. Days and showtimes."
-  ],
-  [
-   "((?:GIO|LUN|sab|MAR|Dom|mar|MER|mer|lun|SAB|Sab|gio|VEN|Mer|Gio|dom|DOM|Ven|Mar|Lun|ven)) (\\d{1,2}:\\d\\d)",
-   "$1 $2"
-  ],
-  [
-   "Oggi (\\d{1,2}:\\d\\d)",
-   "Today $1"
-  ],
-  [
-   "Oggi (\\d{1,2}) ((?:SETTEMBRE|Settembre|settembre|DICEMBRE|FEBBRAIO|NOVEMBRE|novembre|Novembre|dicembre|febbraio|Febbraio|Dicembre|OTTOBRE|Gennaio|Ottobre|ottobre|GENNAIO|gennaio|APRILE|LUGLIO|Agosto|maggio|Giugno|Maggio|agosto|MAGGIO|luglio|AGOSTO|GIUGNO|aprile|Luglio|giugno|Aprile|MARZO|Marzo|marzo))",
-   "Today $1 $2"
-  ],
-  [
-   "iniziato alle (\\d{1,2}:\\d\\d)",
-   "started at $1"
-  ],
-  [
-   "Mostra (\\d+) risultati",
-   "Show $1 results"
-  ],
-  [
-   "Mostra 1 risultato",
-   "Show 1 result"
-  ],
-  [
-   "Mostra tutti \\((\\d+)\\)",
-   "Show all ($1)"
-  ],
-  [
-   "Mostra i (\\d+) giorni dopo",
-   "Show the next $1 days"
-  ],
-  [
-   "Mostra i (\\d+) giorni dopo · (\\d+) eventi",
-   "Show the next $1 days · $2 events"
-  ],
-  [
-   "tra (\\d+) min",
-   "in $1 min"
-  ],
-  [
-   "tra (\\d+) h (\\d+)",
-   "in $1 h $2"
-  ],
-  [
-   "tra (\\d+) h",
-   "in $1 h"
-  ],
-  [
-   "fino alle (\\d{1,2}(?::\\d\\d)?)",
-   "until $1"
-  ],
-  [
-   "(\\d+) film",
-   "$1 films"
-  ],
-  [
-   "1 film",
-   "1 film"
-  ],
-  [
-   "(\\d+) eventi con l'orario",
-   "$1 events with a time"
-  ],
-  [
-   "1 evento con l'orario",
-   "1 event with a time"
-  ],
-  [
-   "(\\d+) eventi a vista non hanno una posizione e sulla mappa non ci sono\\.",
-   "$1 events in view have no position and aren't on the map."
-  ],
-  [
-   "massima, (.+)",
-   "high, $1"
-  ],
-  [
-   "(.+?) · (.+)",
-   "$1 · $2"
-  ],
-  [
-   "(.+?) — (.+)",
-   "$1 — $2"
-  ],
-  [
-   "(.+?) \\| Eventibergamo",
-   "$1 | Eventibergamo"
-  ],
-  [
-   "(.+?): (.+)",
-   "$1: $2"
-  ]
+  ["((?:MERCOLEDÌ|mercoledì|Mercoledì|Domenica|DOMENICA|domenica|Martedì|giovedì|venerdì|Venerdì|martedì|GIOVEDÌ|MARTEDÌ|Giovedì|VENERDÌ|sabato|LUNEDÌ|SABATO|Lunedì|Sabato|lunedì)) (\\d{1,2}) ((?:SETTEMBRE|Settembre|settembre|DICEMBRE|FEBBRAIO|NOVEMBRE|novembre|Novembre|dicembre|febbraio|Febbraio|Dicembre|OTTOBRE|Gennaio|Ottobre|ottobre|GENNAIO|gennaio|APRILE|LUGLIO|Agosto|maggio|Giugno|Maggio|agosto|MAGGIO|luglio|AGOSTO|GIUGNO|aprile|Luglio|giugno|Aprile|MARZO|Marzo|marzo)) (\\d{4})", "$1 $2 $3 $4"],
+  ["((?:MERCOLEDÌ|mercoledì|Mercoledì|Domenica|DOMENICA|domenica|Martedì|giovedì|venerdì|Venerdì|martedì|GIOVEDÌ|MARTEDÌ|Giovedì|VENERDÌ|sabato|LUNEDÌ|SABATO|Lunedì|Sabato|lunedì)) (\\d{1,2}) ((?:SETTEMBRE|Settembre|settembre|DICEMBRE|FEBBRAIO|NOVEMBRE|novembre|Novembre|dicembre|febbraio|Febbraio|Dicembre|OTTOBRE|Gennaio|Ottobre|ottobre|GENNAIO|gennaio|APRILE|LUGLIO|Agosto|maggio|Giugno|Maggio|agosto|MAGGIO|luglio|AGOSTO|GIUGNO|aprile|Luglio|giugno|Aprile|MARZO|Marzo|marzo))", "$1 $2 $3"],
+  ["((?:MERCOLEDÌ|mercoledì|Mercoledì|Domenica|DOMENICA|domenica|Martedì|giovedì|venerdì|Venerdì|martedì|GIOVEDÌ|MARTEDÌ|Giovedì|VENERDÌ|sabato|LUNEDÌ|SABATO|Lunedì|Sabato|lunedì)) (\\d{1,2})", "$1 $2"],
+  ["((?:GIO|LUN|sab|MAR|Dom|mar|MER|mer|lun|SAB|Sab|gio|VEN|Mer|Gio|dom|DOM|Ven|Mar|Lun|ven)) (\\d{1,2})", "$1 $2"],
+  ["(\\d{1,2}) ((?:SETTEMBRE|Settembre|settembre|DICEMBRE|FEBBRAIO|NOVEMBRE|novembre|Novembre|dicembre|febbraio|Febbraio|Dicembre|OTTOBRE|Gennaio|Ottobre|ottobre|GENNAIO|gennaio|APRILE|LUGLIO|Agosto|maggio|Giugno|Maggio|agosto|MAGGIO|luglio|AGOSTO|GIUGNO|aprile|Luglio|giugno|Aprile|MARZO|Marzo|marzo)) (\\d{4})", "$1 $2 $3"],
+  ["(\\d{1,2}) ((?:SETTEMBRE|Settembre|settembre|DICEMBRE|FEBBRAIO|NOVEMBRE|novembre|Novembre|dicembre|febbraio|Febbraio|Dicembre|OTTOBRE|Gennaio|Ottobre|ottobre|GENNAIO|gennaio|APRILE|LUGLIO|Agosto|maggio|Giugno|Maggio|agosto|MAGGIO|luglio|AGOSTO|GIUGNO|aprile|Luglio|giugno|Aprile|MARZO|Marzo|marzo))", "$1 $2"],
+  ["(\\d{1,2})° ((?:SETTEMBRE|Settembre|settembre|DICEMBRE|FEBBRAIO|NOVEMBRE|novembre|Novembre|dicembre|febbraio|Febbraio|Dicembre|OTTOBRE|Gennaio|Ottobre|ottobre|GENNAIO|gennaio|APRILE|LUGLIO|Agosto|maggio|Giugno|Maggio|agosto|MAGGIO|luglio|AGOSTO|GIUGNO|aprile|Luglio|giugno|Aprile|MARZO|Marzo|marzo))", "$1 $2"],
+  ["((?:MERCOLEDÌ|mercoledì|Mercoledì|Domenica|DOMENICA|domenica|Martedì|giovedì|venerdì|Venerdì|martedì|GIOVEDÌ|MARTEDÌ|Giovedì|VENERDÌ|sabato|LUNEDÌ|SABATO|Lunedì|Sabato|lunedì)) (\\d{1,2})° ((?:SETTEMBRE|Settembre|settembre|DICEMBRE|FEBBRAIO|NOVEMBRE|novembre|Novembre|dicembre|febbraio|Febbraio|Dicembre|OTTOBRE|Gennaio|Ottobre|ottobre|GENNAIO|gennaio|APRILE|LUGLIO|Agosto|maggio|Giugno|Maggio|agosto|MAGGIO|luglio|AGOSTO|GIUGNO|aprile|Luglio|giugno|Aprile|MARZO|Marzo|marzo))", "$1 $2 $3"],
+  ["((?:SETTEMBRE|Settembre|settembre|DICEMBRE|FEBBRAIO|NOVEMBRE|novembre|Novembre|dicembre|febbraio|Febbraio|Dicembre|OTTOBRE|Gennaio|Ottobre|ottobre|GENNAIO|gennaio|APRILE|LUGLIO|Agosto|maggio|Giugno|Maggio|agosto|MAGGIO|luglio|AGOSTO|GIUGNO|aprile|Luglio|giugno|Aprile|MARZO|Marzo|marzo)) (\\d{4})", "$1 $2"],
+  ["(\\d{1,2}) → (\\d{1,2}) ((?:SETTEMBRE|Settembre|settembre|DICEMBRE|FEBBRAIO|NOVEMBRE|novembre|Novembre|dicembre|febbraio|Febbraio|Dicembre|OTTOBRE|Gennaio|Ottobre|ottobre|GENNAIO|gennaio|APRILE|LUGLIO|Agosto|maggio|Giugno|Maggio|agosto|MAGGIO|luglio|AGOSTO|GIUGNO|aprile|Luglio|giugno|Aprile|MARZO|Marzo|marzo))", "$1 → $2 $3"],
+  ["(\\d{1,2}) ((?:set|MAR|Mag|giu|GIU|ott|APR|DIC|mar|SET|FEB|mag|nov|feb|Set|Nov|Apr|Dic|MAG|Ago|OTT|apr|Feb|ago|NOV|AGO|Gen|dic|lug|LUG|Lug|Ott|gen|Mar|GEN|Giu)) → (\\d{1,2}) ((?:set|MAR|Mag|giu|GIU|ott|APR|DIC|mar|SET|FEB|mag|nov|feb|Set|Nov|Apr|Dic|MAG|Ago|OTT|apr|Feb|ago|NOV|AGO|Gen|dic|lug|LUG|Lug|Ott|gen|Mar|GEN|Giu))", "$1 $2 → $3 $4"],
+  ["(\\d{1,2}) ((?:SETTEMBRE|Settembre|settembre|DICEMBRE|FEBBRAIO|NOVEMBRE|novembre|Novembre|dicembre|febbraio|Febbraio|Dicembre|OTTOBRE|Gennaio|Ottobre|ottobre|GENNAIO|gennaio|APRILE|LUGLIO|Agosto|maggio|Giugno|Maggio|agosto|MAGGIO|luglio|AGOSTO|GIUGNO|aprile|Luglio|giugno|Aprile|MARZO|Marzo|marzo)) alle (\\d{1,2}:\\d\\d)", "$1 $2 at $3"],
+  ["((?:MERCOLEDÌ|mercoledì|Mercoledì|Domenica|DOMENICA|domenica|Martedì|giovedì|venerdì|Venerdì|martedì|GIOVEDÌ|MARTEDÌ|Giovedì|VENERDÌ|sabato|LUNEDÌ|SABATO|Lunedì|Sabato|lunedì) \\d{1,2} (?:SETTEMBRE|Settembre|settembre|DICEMBRE|FEBBRAIO|NOVEMBRE|novembre|Novembre|dicembre|febbraio|Febbraio|Dicembre|OTTOBRE|Gennaio|Ottobre|ottobre|GENNAIO|gennaio|APRILE|LUGLIO|Agosto|maggio|Giugno|Maggio|agosto|MAGGIO|luglio|AGOSTO|GIUGNO|aprile|Luglio|giugno|Aprile|MARZO|Marzo|marzo)) alle (\\d{1,2}:\\d\\d)", "$1 at $2"],
+  ["((?:MERCOLEDÌ|mercoledì|Mercoledì|Domenica|DOMENICA|domenica|Martedì|giovedì|venerdì|Venerdì|martedì|GIOVEDÌ|MARTEDÌ|Giovedì|VENERDÌ|sabato|LUNEDÌ|SABATO|Lunedì|Sabato|lunedì) \\d{1,2} (?:SETTEMBRE|Settembre|settembre|DICEMBRE|FEBBRAIO|NOVEMBRE|novembre|Novembre|dicembre|febbraio|Febbraio|Dicembre|OTTOBRE|Gennaio|Ottobre|ottobre|GENNAIO|gennaio|APRILE|LUGLIO|Agosto|maggio|Giugno|Maggio|agosto|MAGGIO|luglio|AGOSTO|GIUGNO|aprile|Luglio|giugno|Aprile|MARZO|Marzo|marzo) \\d{4}) alle (\\d{1,2}:\\d\\d)", "$1 at $2"],
+  ["Anche ((?:MERCOLEDÌ|mercoledì|Mercoledì|Domenica|DOMENICA|domenica|Martedì|giovedì|venerdì|Venerdì|martedì|GIOVEDÌ|MARTEDÌ|Giovedì|VENERDÌ|sabato|LUNEDÌ|SABATO|Lunedì|Sabato|lunedì) \\d{1,2} (?:SETTEMBRE|Settembre|settembre|DICEMBRE|FEBBRAIO|NOVEMBRE|novembre|Novembre|dicembre|febbraio|Febbraio|Dicembre|OTTOBRE|Gennaio|Ottobre|ottobre|GENNAIO|gennaio|APRILE|LUGLIO|Agosto|maggio|Giugno|Maggio|agosto|MAGGIO|luglio|AGOSTO|GIUGNO|aprile|Luglio|giugno|Aprile|MARZO|Marzo|marzo))", "Also on $1"],
+  ["cosa c'è ((?:MERCOLEDÌ|mercoledì|Mercoledì|Domenica|DOMENICA|domenica|Martedì|giovedì|venerdì|Venerdì|martedì|GIOVEDÌ|MARTEDÌ|Giovedì|VENERDÌ|sabato|LUNEDÌ|SABATO|Lunedì|Sabato|lunedì) \\d{1,2} (?:SETTEMBRE|Settembre|settembre|DICEMBRE|FEBBRAIO|NOVEMBRE|novembre|Novembre|dicembre|febbraio|Febbraio|Dicembre|OTTOBRE|Gennaio|Ottobre|ottobre|GENNAIO|gennaio|APRILE|LUGLIO|Agosto|maggio|Giugno|Maggio|agosto|MAGGIO|luglio|AGOSTO|GIUGNO|aprile|Luglio|giugno|Aprile|MARZO|Marzo|marzo))", "what's on $1"],
+  ["Dal (\\d{1,2} (?:SETTEMBRE|Settembre|settembre|DICEMBRE|FEBBRAIO|NOVEMBRE|novembre|Novembre|dicembre|febbraio|Febbraio|Dicembre|OTTOBRE|Gennaio|Ottobre|ottobre|GENNAIO|gennaio|APRILE|LUGLIO|Agosto|maggio|Giugno|Maggio|agosto|MAGGIO|luglio|AGOSTO|GIUGNO|aprile|Luglio|giugno|Aprile|MARZO|Marzo|marzo)) al (\\d{1,2} (?:SETTEMBRE|Settembre|settembre|DICEMBRE|FEBBRAIO|NOVEMBRE|novembre|Novembre|dicembre|febbraio|Febbraio|Dicembre|OTTOBRE|Gennaio|Ottobre|ottobre|GENNAIO|gennaio|APRILE|LUGLIO|Agosto|maggio|Giugno|Maggio|agosto|MAGGIO|luglio|AGOSTO|GIUGNO|aprile|Luglio|giugno|Aprile|MARZO|Marzo|marzo))", "From $1 to $2"],
+  ["Dal (\\d{1,2}) al (\\d{1,2} (?:SETTEMBRE|Settembre|settembre|DICEMBRE|FEBBRAIO|NOVEMBRE|novembre|Novembre|dicembre|febbraio|Febbraio|Dicembre|OTTOBRE|Gennaio|Ottobre|ottobre|GENNAIO|gennaio|APRILE|LUGLIO|Agosto|maggio|Giugno|Maggio|agosto|MAGGIO|luglio|AGOSTO|GIUGNO|aprile|Luglio|giugno|Aprile|MARZO|Marzo|marzo))", "From $1 to $2"],
+  ["Giorni segnalati: (.+)", "Listed days: $1"],
+  ["(.+), dalle (\\d{1,2}:\\d\\d)", "$1, from $2"],
+  ["Questo weekend, (.+)", "This weekend, $1"],
+  ["← (.+)", "← $1"],
+  ["(.+) →", "$1 →"],
+  ["(.+) ↗", "$1 ↗"],
+  ["(\\d+) eventi", "$1 events"],
+  ["1 evento", "1 event"],
+  ["(\\d+) in arrivo", "$1 upcoming"],
+  ["(\\d+) in arrivo ·", "$1 upcoming ·"],
+  ["(\\d+) in arrivo · (\\d+) in tutto", "$1 upcoming · $2 in all"],
+  ["(\\d+) serate", "$1 nights"],
+  ["1 serata", "1 night"],
+  ["(\\d+) serate · prossima (.+)", "$1 nights · next $2"],
+  ["(\\d+) appuntamenti", "$1 events"],
+  ["(\\d+) mercatini", "$1 markets"],
+  ["(\\d+) nomi", "$1 names"],
+  ["(\\d+) giornate, (\\d+) eventi", "$1 days, $2 events"],
+  ["[Dd]a (\\d+(?:,\\d+)?)€", "from €$1"],
+  ["[Dd]a (\\d+(?:,\\d+)?) €", "from €$1"],
+  ["(\\d+(?:,\\d+)?)€", "€$1"],
+  ["a (\\d+,\\d) km", "$1 km away"],
+  ["(\\d+) film in (\\d+) sale", "$1 films in $2 cinemas"],
+  ["1 film in (\\d+) sale", "1 film in $1 cinemas"],
+  ["(\\d+) film in 1 sala", "$1 films in 1 cinema"],
+  ["(\\d+) film · (\\d+) sale · (\\d+) comuni", "$1 films · $2 cinemas · $3 towns"],
+  ["Tutte le sale \\((\\d+)\\)", "All cinemas ($1)"],
+  ["(\\d+) eventi e (\\d+) film al cinema", "$1 events and $2 films at the cinema"],
+  ["(\\d+) film in programma", "$1 films showing"],
+  ["1 film in programma", "1 film showing"],
+  ["(\\d+) film in programma · (.+)", "$1 films showing · $2"],
+  ["1 film in programma · (.+)", "1 film showing · $1"],
+  ["dal (\\d{1,2}) al (\\d{1,2} (?:SETTEMBRE|Settembre|settembre|DICEMBRE|FEBBRAIO|NOVEMBRE|novembre|Novembre|dicembre|febbraio|Febbraio|Dicembre|OTTOBRE|Gennaio|Ottobre|ottobre|GENNAIO|gennaio|APRILE|LUGLIO|Agosto|maggio|Giugno|Maggio|agosto|MAGGIO|luglio|AGOSTO|GIUGNO|aprile|Luglio|giugno|Aprile|MARZO|Marzo|marzo))", "from $1 to $2"],
+  ["dal (\\d{1,2} (?:SETTEMBRE|Settembre|settembre|DICEMBRE|FEBBRAIO|NOVEMBRE|novembre|Novembre|dicembre|febbraio|Febbraio|Dicembre|OTTOBRE|Gennaio|Ottobre|ottobre|GENNAIO|gennaio|APRILE|LUGLIO|Agosto|maggio|Giugno|Maggio|agosto|MAGGIO|luglio|AGOSTO|GIUGNO|aprile|Luglio|giugno|Aprile|MARZO|Marzo|marzo)) al (\\d{1,2} (?:SETTEMBRE|Settembre|settembre|DICEMBRE|FEBBRAIO|NOVEMBRE|novembre|Novembre|dicembre|febbraio|Febbraio|Dicembre|OTTOBRE|Gennaio|Ottobre|ottobre|GENNAIO|gennaio|APRILE|LUGLIO|Agosto|maggio|Giugno|Maggio|agosto|MAGGIO|luglio|AGOSTO|GIUGNO|aprile|Luglio|giugno|Aprile|MARZO|Marzo|marzo))", "from $1 to $2"],
+  ["(\\d+) sale non pubblicano giorno e ora esatti: con un giorno o una fascia accesi non compaiono\\.", "$1 cinemas don't publish exact days and times: they don't appear when a day or time slot is selected."],
+  ["alle ([\\d:, ]+)", "at $1"],
+  ["alle ([\\d:, ]+) · (.+)", "at $1 · $2"],
+  ["Trovata (\\d+) (\\S+) dal (.+) · di solito alle (\\d{1,2}:\\d\\d)", "Seen on $1 $2s since $3 · usually at $4"],
+  ["Trovata (\\d+) (\\S+) dal (.+)", "Seen on $1 $2s since $3"],
+  ["Prossima: (.+) — (.+)", "Next: $1 — $2"],
+  ["Meteo a Bergamo: (.+), (-?\\d+)–(-?\\d+)°", "Weather in Bergamo: $1, $2–$3°"],
+  ["Locandina: (.+)", "Poster: $1"],
+  ["Locandina di (.+)", "Poster of $1"],
+  ["Altre sale in zona (.+)", "Other cinemas in the $1 area"],
+  ["Sala d'essai · (.+)", "Art-house cinema · $1"],
+  ["Aggiornato il (.+)\\. Dati presi dalle fonti: controlla orari e prenotazioni prima di partire\\.", "Updated on $1. Data taken from the sources: check times and bookings before you go."],
+  ["(.+) — (\\d{1,2} \\S+ \\d{4}), (.+) \\| Eventibergamo", "$1 — $2, $3 | Eventibergamo"],
+  ["Cosa fare a Bergamo ((?:MERCOLEDÌ|mercoledì|Mercoledì|Domenica|DOMENICA|domenica|Martedì|giovedì|venerdì|Venerdì|martedì|GIOVEDÌ|MARTEDÌ|Giovedì|VENERDÌ|sabato|LUNEDÌ|SABATO|Lunedì|Sabato|lunedì) \\d{1,2} (?:SETTEMBRE|Settembre|settembre|DICEMBRE|FEBBRAIO|NOVEMBRE|novembre|Novembre|dicembre|febbraio|Febbraio|Dicembre|OTTOBRE|Gennaio|Ottobre|ottobre|GENNAIO|gennaio|APRILE|LUGLIO|Agosto|maggio|Giugno|Maggio|agosto|MAGGIO|luglio|AGOSTO|GIUGNO|aprile|Luglio|giugno|Aprile|MARZO|Marzo|marzo) \\d{4}) — (\\d+) eventi \\| Eventibergamo", "What to do in Bergamo on $1 — $2 events | Eventibergamo"],
+  ["Eventi a Bergamo — ((?:MERCOLEDÌ|mercoledì|Mercoledì|Domenica|DOMENICA|domenica|Martedì|giovedì|venerdì|Venerdì|martedì|GIOVEDÌ|MARTEDÌ|Giovedì|VENERDÌ|sabato|LUNEDÌ|SABATO|Lunedì|Sabato|lunedì) \\d{1,2} (?:SETTEMBRE|Settembre|settembre|DICEMBRE|FEBBRAIO|NOVEMBRE|novembre|Novembre|dicembre|febbraio|Febbraio|Dicembre|OTTOBRE|Gennaio|Ottobre|ottobre|GENNAIO|gennaio|APRILE|LUGLIO|Agosto|maggio|Giugno|Maggio|agosto|MAGGIO|luglio|AGOSTO|GIUGNO|aprile|Luglio|giugno|Aprile|MARZO|Marzo|marzo) \\d{4})", "Events in Bergamo — $1"],
+  ["Concerti, dj set, sagre, mostre e feste a Bergamo città e in provincia — (.+)\\. Tocca un evento per i dettagli e la fonte\\.", "Concerts, DJ sets, food festivals, exhibitions and parties in Bergamo and its province — $1. Tap an event for details and the source."],
+  ["(\\d+) eventi a Bergamo e provincia (.+?): (.+)", "$1 events in Bergamo and its province on $2: $3"],
+  ["(.+) · (.+) · (.+)\\. (.+): orario, luogo, prezzo e link alla fonte\\.", "$1 · $2 · $3. $4: time, place, price and link to the source."],
+  ["(.+) · (.+) · (.+)\\. (.+): orario, luogo, prezzo e link alla…", "$1 · $2 · $3. $4: time, place, price and link…"],
+  ["Al cinema a Bergamo, (.+) — (\\d+) film in (\\d+) sale \\| Eventibergamo", "At the cinema in Bergamo, $1 — $2 films in $3 cinemas | Eventibergamo"],
+  ["Al cinema a Bergamo — (.+)", "At the cinema in Bergamo — $1"],
+  ["Guida cinema, (.+)\\.", "Cinema guide, $1."],
+  ["Tutti i film in sala a Bergamo e provincia (.+): (\\d+) titoli in (\\d+) sale di (\\d+) comuni, con gli orari\\. Multisala, sale d'essai e sale della comunità\\.", "All the films showing in Bergamo and its province $1: $2 titles in $3 cinemas in $4 towns, with showtimes. Multiplexes, art-house and community cinemas."],
+  ["(.+) a Bergamo, prossime date: (.+)\\. Orari e luoghi\\.", "$1 in Bergamo, upcoming dates: $2. Times and places."],
+  ["(\\d+) eventi in città e provincia, più i film in sala\\. Tocca un evento per i dettagli e la fonte\\.", "$1 events in the city and province, plus films at the cinema. Tap an event for details and the source."],
+  ["(\\d+) eventi in città e provincia\\. Tocca un evento per i dettagli e la fonte\\.", "$1 events in the city and province. Tap an event for details and the source."],
+  ["Tutti gli eventi di Bergamo e provincia di oggi e dei prossimi giorni: (\\d+) tra concerti, dj set, sagre, teatro e mostre, più i film in sala\\. Filtra per giorno, zona, orario e prezzo\\.", "All the events in Bergamo and its province today and in the coming days: $1 concerts, DJ sets, food festivals, theatre and exhibitions, plus films at the cinema. Filter by day, area, time and price."],
+  ["L'archivio di Eventibergamo: (\\d+) giornate e (\\d+) eventi a Bergamo e provincia, mese per mese, con orari, zone e prezzi\\.", "The Eventibergamo archive: $1 days and $2 events in Bergamo and its province, month by month, with times, areas and prices."],
+  ["Le date di (.+) a Bergamo e provincia che abbiamo pubblicato, soprattutto a (.+): prima le prossime, poi quelle passate\\. Il nome è come lo scrivono le fonti\\.", "The dates of $1 in Bergamo and its province that we have published, mostly at $2: upcoming first, then past ones. The name is as the sources write it."],
+  ["Mercatini di Natale (\\d{4}) a (.+): date, orari e luoghi\\.", "Christmas markets $1 in $2: dates, times and places."],
+  ["Mercatino di Natale di (.+)", "Christmas market in $1"],
+  ["(\\d+) settimana · (\\d+) proiezion[ei]", "$1 week · $2 screenings"],
+  ["(\\d+) settimane · (\\d+) proiezioni", "$1 weeks · $2 screenings"],
+  ["Eventi a Bergamo a (\\S+ \\d{4}) — (\\d+) eventi giorno per giorno \\| Eventibergamo", "Events in Bergamo in $1 — $2 events day by day | Eventibergamo"],
+  ["(\\d+) eventi in (\\d+) giornate", "$1 events over $2 days"],
+  ["Concerti, dj set, sagre, mostre, teatro e feste a Bergamo e provincia a (\\S+ \\d{4}), giorno per giorno, con orari, zone e prezzi\\.", "Concerts, DJ sets, food festivals, exhibitions, theatre and parties in Bergamo and its province in $1, day by day, with times, areas and prices."],
+  ["Cosa fare a Bergamo a (\\S+ \\d{4}): (\\d+) eventi in città e provincia, giorno per giorno, con orari, zone e prezzi\\.", "What to do in Bergamo in $1: $2 events in the city and province, day by day, with times, areas and prices."],
+  ["Meteo a Bergamo: (.+), (-?\\d+)–(-?\\d+)°, pioggia (\\d+)%", "Weather in Bergamo: $1, $2–$3°, rain $4%"],
+  ["(.+) a Bergamo e provincia \\| Eventibergamo", "$1 in Bergamo and its province | Eventibergamo"],
+  ["(.+) a Bergamo e provincia: prossime date \\| Eventibergamo", "$1 in Bergamo and its province: upcoming dates | Eventibergamo"],
+  ["(.+) a Bergamo e provincia: tutti gli appuntamenti che abbiamo pubblicato, con orario, luogo, zona e prezzo dove le fonti lo dicono\\.", "$1 in Bergamo and its province: all the events we have published, with time, place, area and price where the sources give them."],
+  ["(.+) a Bergamo e provincia: tutti gli appuntamenti che abbiamo pubblicato, con orario, luogo, zona e prezzo dove le fonti lo dicono\\. Per i film in sala e gli orari delle sale, vedi", "$1 in Bergamo and its province: all the events we have published, with time, place, area and price where the sources give them. For films showing and cinema times, see"],
+  ["(.+) a Bergamo e provincia, prossime date: (.+)\\. Orari e luoghi\\.", "$1 in Bergamo and its province, upcoming dates: $2. Times and places."],
+  ["(.+), Bergamo, prossime date: (.+)\\. Orari e luoghi\\.", "$1, Bergamo, upcoming dates: $2. Times and places."],
+  ["Tutti gli eventi di Bergamo e provincia di oggi e dei prossimi giorni: (\\d+) tra concerti, dj set, sagre, teatro e mostre, più i film in sala\\. Filtra per…", "All the events in Bergamo and its province today and in the coming days: $1 concerts, DJ sets, food festivals, theatre and exhibitions, plus films at the cinema. Filter by…"],
+  ["Cosa succede a Bergamo e provincia, contato su tutti gli eventi che abbiamo pubblicato dal (.+) a oggi \\((.+)\\)\\. Sono gli eventi che le fonti annunciano e che abbiamo trovato noi: non è un censimento\\. Se li citi, scrivi «fonte: eventibergamo\\.it»\\.", "What's on in Bergamo and its province, counted over all the events we have published from $1 to today ($2). These are the events the sources announce and that we found: it isn't a census. If you quote them, write “source: eventibergamo.it”."],
+  ["Un quadratino per giorno, più è acceso più eventi\\. Il giorno più pieno: (.+), con (\\d+)\\. In media il giorno più ricco è il (\\S+) \\((\\d+) eventi\\)\\. Tocca un giorno per aprirlo\\.", "One square per day: the brighter, the more events. The busiest day: $1, with $2. On average the busiest day is $3 ($4 events). Tap a day to open it."],
+  ["Giorni della settimana per ora d'inizio \\(dalle 9 alle 2 di notte; dopo mezzanotte conta la sera prima\\)\\. Il momento più pieno è il (\\S+) alle (\\d+): (\\d+) eventi cominciati a quell'ora\\.", "Days of the week by start time (from 9 am to 2 am; after midnight counts as the evening before). The busiest moment is $1 at $2: $3 events started at that hour."],
+  ["massimo (\\d+) a settimana", "peak $1 a week"],
+  ["Quando il prezzo c'è, a quanto è \\(il prezzo intero o il «da»\\): la metà degli eventi costa fino a (\\S+) €\\. Un pallino è un evento\\.", "When there is a price, what it is (the full price or the “from” price): half of the events cost up to €$1. One dot is one event."],
+  ["(\\d+)–(\\d+) €", "€$1–$2"],
+  ["(\\d+) serate che tornano ogni settimana a Bergamo e provincia: karaoke, quiz, dj set, jam session\\. Giorno, locale e prossima data\\.", "$1 nights that come back every week in Bergamo and its province: karaoke, quizzes, DJ sets, jam sessions. Day, venue and next date."],
+  ["(\\d+) appuntamenti che tornano", "$1 recurring nights"],
+  ["Dall'(\\d+) al (\\d+ \\S+)", "From $1 to $2"],
+  ["Tutti gli eventi di (.+) →", "All events on $1 →"],
+  ["Capodanno a Bergamo (\\d{4}) →", "New Year's Eve in Bergamo $1 →"],
+  ["(\\d+), (\\d+) (\\S+), dalle (\\d{1,2}:\\d\\d)", "$1, $2 $3, from $4"],
+  ["(.+) — (\\d+) sale · (\\d+) comuni", "$1 — $2 cinemas · $3 towns"],
+  ["(.+): le prossime serate e gli eventi, con orario e prezzo dove le fonti lo dicono\\. Soprattutto (cinema e proiezioni|teatro e spettacoli|cene e degustazioni|aperitivi e serate|incontri e libri|concerti e live|sport e outdoor|giochi e tornei|dj set / party|visite guidate|sagre e feste|mostre e arte|con i bambini|laboratori|mercatini|danza|altro) e (cinema e proiezioni|teatro e spettacoli|cene e degustazioni|aperitivi e serate|incontri e libri|concerti e live|sport e outdoor|giochi e tornei|dj set / party|visite guidate|sagre e feste|mostre e arte|con i bambini|laboratori|mercatini|danza|altro)\\. Sotto, quello che c'è già stato\\.", "$1: upcoming nights and events, with time and price where the sources give them. Mostly $2 and $3. Below, what has already happened."],
+  ["(.+): le prossime serate e gli eventi, con orario e prezzo dove le fonti lo dicono\\. Soprattutto (cinema e proiezioni|teatro e spettacoli|cene e degustazioni|aperitivi e serate|incontri e libri|concerti e live|sport e outdoor|giochi e tornei|dj set / party|visite guidate|sagre e feste|mostre e arte|con i bambini|laboratori|mercatini|danza|altro)\\. Sotto, quello che c'è già stato\\.", "$1: upcoming nights and events, with time and price where the sources give them. Mostly $2. Below, what has already happened."],
+  ["(.+) \\((.+)\\): prossime serate ed eventi \\| Eventibergamo", "$1 ($2): upcoming nights and events | Eventibergamo"],
+  ["(.+), prossime date: (.+)\\. Orari e luoghi\\.", "$1, upcoming dates: $2. Times and places."],
+  ["(.+): prossime date a Bergamo \\| Eventibergamo", "$1: upcoming dates in Bergamo | Eventibergamo"],
+  ["Le date di (.+) a Bergamo e provincia che abbiamo pubblicato, soprattutto a (.+): prima le prossime, poi quelle passate\\. Il nome è come lo scrivono le fonti nel titolo della serata\\.", "The dates of $1 in Bergamo and its province that we have published, mostly at $2: upcoming first, then past ones. The name is as the sources write it in the night's title."],
+  ["Concerti, dj set, sagre, mostre, teatro e feste a Bergamo e provincia a (\\S+ \\d{4}), giorno per giorno, con orari, zone e prezzi\\. Le giornate passate restano consultabili\\.", "Concerts, DJ sets, food festivals, exhibitions, theatre and parties in Bergamo and its province in $1, day by day, with times, areas and prices. Past days remain available."],
+  ["(.+): programmazione e orari \\| Eventibergamo", "$1: programme and showtimes | Eventibergamo"],
+  ["(.+)\\. (\\d+) schermi\\.", "$1. $2 screens."],
+  ["(.+)\\. 1 schermo\\.", "$1. 1 screen."],
+  ["(.+)\\. Gestita da (.+)\\. (\\d+) schermi\\.", "$1. Run by $2. $3 screens."],
+  ["(.+)\\. Gestita da (.+)\\. 1 schermo\\.", "$1. Run by $2. 1 screen."],
+  ["(.+): la programmazione delle ultime settimane, film per film\\. (.+) in zona (.+)\\.", "$1: the programme of recent weeks, film by film. $2 in the $3 area."],
+  ["Programmazione (.+), dal (\\d+) al (\\d+ \\S+): (.+)\\. Giorni e orari degli spettacoli\\.", "Programme of $1, from $2 to $3: $4. Days and showtimes."],
+  ["Programmazione (.+), dall'(\\d+) al (\\d+ \\S+): (.+)\\. Giorni e orari degli spettacoli\\.", "Programme of $1, from $2 to $3: $4. Days and showtimes."],
+  ["Programmazione (.+), dal (\\d+) al (\\d+ \\S+): (.+)\\. Giorni e orari…", "Programme of $1, from $2 to $3: $4. Days and times…"],
+  ["Programmazione (.+), dall'(\\d+) al (\\d+ \\S+): (.+)\\. Giorni e…", "Programme of $1, from $2 to $3: $4. Days and…"],
+  ["Programmazione (.+), dal (\\d+) al (\\d+ \\S+): (.+)", "Programme of $1, from $2 to $3: $4"],
+  ["Programmazione (.+), (\\d+ \\S+): (.+)\\. Giorni e orari degli spettacoli\\.", "Programme of $1, $2: $3. Days and showtimes."],
+  ["((?:GIO|LUN|sab|MAR|Dom|mar|MER|mer|lun|SAB|Sab|gio|VEN|Mer|Gio|dom|DOM|Ven|Mar|Lun|ven)) (\\d{1,2}:\\d\\d)", "$1 $2"],
+  ["Oggi (\\d{1,2}:\\d\\d)", "Today $1"],
+  ["Oggi (\\d{1,2}) ((?:SETTEMBRE|Settembre|settembre|DICEMBRE|FEBBRAIO|NOVEMBRE|novembre|Novembre|dicembre|febbraio|Febbraio|Dicembre|OTTOBRE|Gennaio|Ottobre|ottobre|GENNAIO|gennaio|APRILE|LUGLIO|Agosto|maggio|Giugno|Maggio|agosto|MAGGIO|luglio|AGOSTO|GIUGNO|aprile|Luglio|giugno|Aprile|MARZO|Marzo|marzo))", "Today $1 $2"],
+  ["iniziato alle (\\d{1,2}:\\d\\d)", "started at $1"],
+  ["Mostra (\\d+) risultati", "Show $1 results"],
+  ["Mostra 1 risultato", "Show 1 result"],
+  ["Mostra tutti \\((\\d+)\\)", "Show all ($1)"],
+  ["Mostra i (\\d+) giorni dopo", "Show the next $1 days"],
+  ["Mostra i (\\d+) giorni dopo · (\\d+) eventi", "Show the next $1 days · $2 events"],
+  ["tra (\\d+) min", "in $1 min"],
+  ["tra (\\d+) h (\\d+)", "in $1 h $2"],
+  ["tra (\\d+) h", "in $1 h"],
+  ["fino alle (\\d{1,2}(?::\\d\\d)?)", "until $1"],
+  ["(\\d+) film", "$1 films"],
+  ["1 film", "1 film"],
+  ["(\\d+) eventi con l'orario", "$1 events with a time"],
+  ["1 evento con l'orario", "1 event with a time"],
+  ["(\\d+) eventi a vista non hanno una posizione e sulla mappa non ci sono\\.", "$1 events in view have no position and aren't on the map."],
+  ["massima, (.+)", "high, $1"],
+  ["(.+?) · (.+)", "$1 · $2"],
+  ["(.+?) — (.+)", "$1 — $2"],
+  ["(.+?) \\| Eventibergamo", "$1 | Eventibergamo"],
+  ["(.+?): (.+)", "$1: $2"]
  ],
  "parole": {
   "lunedì": "Monday",

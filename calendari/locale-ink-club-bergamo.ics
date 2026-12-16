@@ -8,17 +8,6 @@ X-WR-TIMEZONE:Europe/Rome
 REFRESH-INTERVAL;VALUE=DURATION:PT12H
 X-PUBLISHED-TTL:PT12H
 BEGIN:VEVENT
-UID:2026-11-15-wine-note-live-e-aperitivo@eventibergamo.it
-DTSTAMP:20261115T000000Z
-DTSTART;VALUE=DATE:20261115
-DTEND;VALUE=DATE:20261116
-SUMMARY:Wine Note: live e aperitivo
-LOCATION:Ink Club\, Bergamo
-DESCRIPTION:Prezzo n.d.. Orari e fonte: https://eventibergamo.it/2026/11/1
- 5-domenica/
-URL:https://eventibergamo.it/2026/11/15-domenica/
-END:VEVENT
-BEGIN:VEVENT
 UID:2026-11-17-mega-tornei-just-dance-e-mario-kart@eventibergamo.it
 DTSTAMP:20261117T000000Z
 DTSTART:20261117T200000Z
@@ -287,5 +276,17 @@ DESCRIPTION:Prezzo n.d.. Orari e fonte: https://eventibergamo.it/evento/20
  26-12-27-overdrive-release-party-sisma/
 URL:https://eventibergamo.it/evento/2026-12-27-overdrive-release-party-sis
  ma/
+END:VEVENT
+BEGIN:VEVENT
+UID:2026-12-29-whitegirlmusic-karaoke-edition@eventibergamo.it
+DTSTAMP:20261216T121400Z
+DTSTART:20261229T200000Z
+DTEND:20261229T220000Z
+SUMMARY:Whitegirlmusic Karaoke Edition
+LOCATION:Ink Club\, Bergamo
+DESCRIPTION:Prezzo n.d.. Orari e fonte: https://eventibergamo.it/evento/20
+ 26-12-29-whitegirlmusic-karaoke-edition/
+URL:https://eventibergamo.it/evento/2026-12-29-whitegirlmusic-karaoke-edit
+ ion/
 END:VEVENT
 END:VCALENDAR
