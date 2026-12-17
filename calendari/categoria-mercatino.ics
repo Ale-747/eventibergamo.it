@@ -8,17 +8,6 @@ X-WR-TIMEZONE:Europe/Rome
 REFRESH-INTERVAL;VALUE=DURATION:PT12H
 X-PUBLISHED-TTL:PT12H
 BEGIN:VEVENT
-UID:2026-11-16-villaggio-di-natale@eventibergamo.it
-DTSTAMP:20261116T000000Z
-DTSTART;VALUE=DATE:20261116
-DTEND;VALUE=DATE:20261117
-SUMMARY:Villaggio di Natale
-LOCATION:Piazzale degli Alpini\, Bergamo
-DESCRIPTION:Prezzo n.d.. Orari e fonte: https://eventibergamo.it/2026/11/1
- 6-lunedi/
-URL:https://eventibergamo.it/2026/11/16-lunedi/
-END:VEVENT
-BEGIN:VEVENT
 UID:2026-11-20-christmas-village-in-piazza-matteotti@eventibergamo.it
 DTSTAMP:20261120T000000Z
 DTSTART;VALUE=DATE:20261120
@@ -2102,5 +2091,28 @@ LOCATION:Piazza dell’Orologio\, Clusone
 DESCRIPTION:Prezzo n.d.. Orari e fonte: https://eventibergamo.it/evento/20
  26-12-29-mercatino-di-natale/
 URL:https://eventibergamo.it/evento/2026-12-29-mercatino-di-natale/
+END:VEVENT
+BEGIN:VEVENT
+UID:2026-12-30-mercatino-di-natale@eventibergamo.it
+DTSTAMP:20261211T160700Z
+DTSTART:20261230T090000Z
+DTEND:20261230T170000Z
+SUMMARY:Mercatino di Natale
+LOCATION:Comune di Selvino\, Selvino
+DESCRIPTION:Prezzo n.d.. Orari e fonte: https://eventibergamo.it/evento/20
+ 26-12-30-mercatino-di-natale/
+URL:https://eventibergamo.it/evento/2026-12-30-mercatino-di-natale/
+END:VEVENT
+BEGIN:VEVENT
+UID:2026-12-30-mercatino-di-prodotti-tipici@eventibergamo.it
+DTSTAMP:20261217T121300Z
+DTSTART:20261230T093000Z
+DTEND:20261230T220000Z
+SUMMARY:Mercatino di prodotti tipici
+LOCATION:Sede Proloco\, Fuipiano Valle Imagna
+DESCRIPTION:Prezzo n.d.. Orari e fonte: https://eventibergamo.it/evento/20
+ 26-12-30-mercatino-di-prodotti-tipici/
+URL:https://eventibergamo.it/evento/2026-12-30-mercatino-di-prodotti-tipic
+ i/
 END:VEVENT
 END:VCALENDAR

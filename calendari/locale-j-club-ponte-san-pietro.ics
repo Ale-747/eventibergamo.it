@@ -1,0 +1,54 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//eventibergamo.it//calendari//IT
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+X-WR-CALNAME:J Club\, Ponte San Pietro · Eventibergamo
+X-WR-TIMEZONE:Europe/Rome
+REFRESH-INTERVAL;VALUE=DURATION:PT12H
+X-PUBLISHED-TTL:PT12H
+BEGIN:VEVENT
+UID:2026-12-04-balkan-party@eventibergamo.it
+DTSTAMP:20261204T000000Z
+DTSTART:20261204T220000Z
+DTEND:20261205T020000Z
+SUMMARY:Balkan Party
+LOCATION:J Club\, Ponte San Pietro
+DESCRIPTION:Prezzo n.d.. Orari e fonte: https://eventibergamo.it/2026/12/0
+ 4-venerdi/
+URL:https://eventibergamo.it/2026/12/04-venerdi/
+END:VEVENT
+BEGIN:VEVENT
+UID:2026-12-11-vibes-dell-est-europa@eventibergamo.it
+DTSTAMP:20261210T123300Z
+DTSTART:20261211T210000Z
+DTEND:20261212T010000Z
+SUMMARY:Vibes Dell'est Europa
+LOCATION:J Club\, Ponte San Pietro
+DESCRIPTION:15€. Orari e fonte: https://eventibergamo.it/evento/2026-12-
+ 11-vibes-dell-est-europa/
+URL:https://eventibergamo.it/evento/2026-12-11-vibes-dell-est-europa/
+END:VEVENT
+BEGIN:VEVENT
+UID:2026-12-18-balkan-party@eventibergamo.it
+DTSTAMP:20261213T120700Z
+DTSTART:20261218T210000Z
+DTEND:20261219T010000Z
+SUMMARY:Balkan Party
+LOCATION:J Club\, Ponte San Pietro
+DESCRIPTION:Prezzo n.d.. Orari e fonte: https://eventibergamo.it/evento/20
+ 26-12-18-balkan-party/
+URL:https://eventibergamo.it/evento/2026-12-18-balkan-party/
+END:VEVENT
+BEGIN:VEVENT
+UID:2026-12-30-mega-grup-albania@eventibergamo.it
+DTSTAMP:20261217T121300Z
+DTSTART;VALUE=DATE:20261230
+DTEND;VALUE=DATE:20261231
+SUMMARY:Mega Grup Albania
+LOCATION:J Club\, Ponte San Pietro
+DESCRIPTION:20€. Orari e fonte: https://eventibergamo.it/evento/2026-12-
+ 30-mega-grup-albania/
+URL:https://eventibergamo.it/evento/2026-12-30-mega-grup-albania/
+END:VEVENT
+END:VCALENDAR

@@ -165,12 +165,12 @@ END:VEVENT
 BEGIN:VEVENT
 UID:2026-12-18-levels@eventibergamo.it
 DTSTAMP:20261207T161500Z
-DTSTART;VALUE=DATE:20261218
-DTEND;VALUE=DATE:20261219
+DTSTART:20261218T223000Z
+DTEND:20261219T023000Z
 SUMMARY:Levels
 LOCATION:Zero Club\, Bergamo
-DESCRIPTION:Prezzo n.d.. Orari e fonte: https://eventibergamo.it/evento/20
- 26-12-18-levels/
+DESCRIPTION:15€. Orari e fonte: https://eventibergamo.it/evento/2026-12-
+ 18-levels/
 URL:https://eventibergamo.it/evento/2026-12-18-levels/
 END:VEVENT
 BEGIN:VEVENT
@@ -183,6 +183,17 @@ LOCATION:Zero Club\, Bergamo
 DESCRIPTION:Prezzo n.d.. Orari e fonte: https://eventibergamo.it/evento/20
  26-12-19-premiere-the-circle/
 URL:https://eventibergamo.it/evento/2026-12-19-premiere-the-circle/
+END:VEVENT
+BEGIN:VEVENT
+UID:2026-12-19-premiere-rising@eventibergamo.it
+DTSTAMP:20261217T121300Z
+DTSTART:20261219T223000Z
+DTEND:20261220T023000Z
+SUMMARY:Premiere & Rising
+LOCATION:Zero Club\, Bergamo
+DESCRIPTION:15€. Orari e fonte: https://eventibergamo.it/evento/2026-12-
+ 19-premiere-rising/
+URL:https://eventibergamo.it/evento/2026-12-19-premiere-rising/
 END:VEVENT
 BEGIN:VEVENT
 UID:2026-12-22-aloha@eventibergamo.it
@@ -238,5 +249,16 @@ LOCATION:Zero Club\, Bergamo
 DESCRIPTION:Prezzo n.d.. Orari e fonte: https://eventibergamo.it/evento/20
  26-12-26-croma-bar-florio/
 URL:https://eventibergamo.it/evento/2026-12-26-croma-bar-florio/
+END:VEVENT
+BEGIN:VEVENT
+UID:2026-12-30-please@eventibergamo.it
+DTSTAMP:20261217T121300Z
+DTSTART;VALUE=DATE:20261230
+DTEND;VALUE=DATE:20261231
+SUMMARY:Please
+LOCATION:Zero Club\, Bergamo
+DESCRIPTION:Ingresso gratis. Orari e fonte: https://eventibergamo.it/event
+ o/2026-12-30-please/
+URL:https://eventibergamo.it/evento/2026-12-30-please/
 END:VEVENT
 END:VCALENDAR

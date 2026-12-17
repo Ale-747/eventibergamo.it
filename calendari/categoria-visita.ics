@@ -8,17 +8,6 @@ X-WR-TIMEZONE:Europe/Rome
 REFRESH-INTERVAL;VALUE=DURATION:PT12H
 X-PUBLISHED-TTL:PT12H
 BEGIN:VEVENT
-UID:2026-11-16-visita-guidata-museo-del-tessile@eventibergamo.it
-DTSTAMP:20261116T000000Z
-DTSTART:20261116T140000Z
-DTEND:20261116T160000Z
-SUMMARY:Visita guidata Museo del Tessile
-LOCATION:Museo del Tessile\, Leffe
-DESCRIPTION:Prezzo n.d.. Orari e fonte: https://eventibergamo.it/2026/11/1
- 6-lunedi/
-URL:https://eventibergamo.it/2026/11/16-lunedi/
-END:VEVENT
-BEGIN:VEVENT
 UID:2026-11-29-visita-al-villaggio-operaio-di-crespi-d-@eventibergamo.it
 DTSTAMP:20261129T000000Z
 DTSTART:20261129T100000Z
@@ -943,6 +932,20 @@ DESCRIPTION:Prezzo n.d.. Orari e fonte: https://eventibergamo.it/evento/20
 URL:https://eventibergamo.it/evento/2026-12-19-la-sistina-di-lallio/
 END:VEVENT
 BEGIN:VEVENT
+UID:2026-12-19-visita-guidata-al-villaggio-patrimonio-dell-unesco-di-cresp
+ i@eventibergamo.it
+DTSTAMP:20261217T121300Z
+DTSTART:20261219T140000Z
+DTEND:20261219T160000Z
+SUMMARY:Visita guidata al villaggio patrimonio dell'Unesco di Crespi
+LOCATION:Villaggio operaio di Crespi d'Adda\, sito UNESCO\, Capriate San G
+ ervasio
+DESCRIPTION:14€. Orari e fonte: https://eventibergamo.it/evento/2026-12-
+ 19-visita-guidata-al-villaggio-patrimonio-dell-unesco-di-crespi/
+URL:https://eventibergamo.it/evento/2026-12-19-visita-guidata-al-villaggio
+ -patrimonio-dell-unesco-di-crespi/
+END:VEVENT
+BEGIN:VEVENT
 UID:2026-12-19-salmeggia-e-cavagna-pittori-rivali@eventibergamo.it
 DTSTAMP:20261209T120700Z
 DTSTART:20261219T143000Z
@@ -1036,6 +1039,30 @@ LOCATION:Museo Basilica di Gandino\, Gandino
 DESCRIPTION:Prezzo n.d.. Orari e fonte: https://eventibergamo.it/evento/20
  26-12-20-visita-guidata-gandino/
 URL:https://eventibergamo.it/evento/2026-12-20-visita-guidata-gandino/
+END:VEVENT
+BEGIN:VEVENT
+UID:2026-12-20-bergamo-sotterranea@eventibergamo.it
+DTSTAMP:20261217T121300Z
+DTSTART:20261220T140000Z
+DTEND:20261220T160000Z
+SUMMARY:Bergamo Sotterranea
+LOCATION:Ex Chiesa Sant'Agostino\, Bergamo
+DESCRIPTION:16€. Orari e fonte: https://eventibergamo.it/evento/2026-12-
+ 20-bergamo-sotterranea/
+URL:https://eventibergamo.it/evento/2026-12-20-bergamo-sotterranea/
+END:VEVENT
+BEGIN:VEVENT
+UID:2026-12-20-la-meraviglia-del-barocca-di-alzano-lombardo@eventibergamo.
+ it
+DTSTAMP:20261217T121300Z
+DTSTART:20261220T140000Z
+DTEND:20261220T154500Z
+SUMMARY:La meraviglia del Barocca di Alzano Lombardo
+LOCATION:Basilica di San Martino Vescovo\, Alzano Lombardo
+DESCRIPTION:16€. Orari e fonte: https://eventibergamo.it/evento/2026-12-
+ 20-la-meraviglia-del-barocca-di-alzano-lombardo/
+URL:https://eventibergamo.it/evento/2026-12-20-la-meraviglia-del-barocca-d
+ i-alzano-lombardo/
 END:VEVENT
 BEGIN:VEVENT
 UID:2026-12-20-la-sistina-di-lallio@eventibergamo.it
@@ -1402,5 +1429,30 @@ LOCATION:Parco Astronomico La Torre del Sole\, Brembate di Sopra
 DESCRIPTION:15€. Orari e fonte: https://eventibergamo.it/evento/2026-12-
  29-occhi-al-cielo/
 URL:https://eventibergamo.it/evento/2026-12-29-occhi-al-cielo/
+END:VEVENT
+BEGIN:VEVENT
+UID:2026-12-30-santa-grata-arte-e-preghiera-nel-cuore-della-citta@eventibe
+ rgamo.it
+DTSTAMP:20261217T121300Z
+DTSTART:20261230T140000Z
+DTEND:20261230T160000Z
+SUMMARY:Santa Grata. Arte e preghiera\, nel cuore della città
+LOCATION:Museo Diocesano Adriano Bernareggi\, Bergamo
+DESCRIPTION:5€. Orari e fonte: https://eventibergamo.it/evento/2026-12-3
+ 0-santa-grata-arte-e-preghiera-nel-cuore-della-citta/
+URL:https://eventibergamo.it/evento/2026-12-30-santa-grata-arte-e-preghier
+ a-nel-cuore-della-citta/
+END:VEVENT
+BEGIN:VEVENT
+UID:2026-12-30-saturno-e-il-cielo-dinverno@eventibergamo.it
+DTSTAMP:20261217T121300Z
+DTSTART:20261230T163000Z
+DTEND:20261230T190000Z
+SUMMARY:Saturno e il Cielo d’Inverno
+LOCATION:Parco Astronomico La Torre del Sole\, Brembate di Sopra
+DESCRIPTION:Prezzo n.d.. Orari e fonte: https://eventibergamo.it/evento/20
+ 26-12-30-saturno-e-il-cielo-dinverno/
+URL:https://eventibergamo.it/evento/2026-12-30-saturno-e-il-cielo-dinverno
+ /
 END:VEVENT
 END:VCALENDAR

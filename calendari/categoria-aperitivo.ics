@@ -1114,9 +1114,20 @@ DTSTART:20261217T160000Z
 DTEND:20261217T211500Z
 SUMMARY:Last Spritz Party
 LOCATION:Cento10elode\, Bergamo
-DESCRIPTION:Prezzo n.d.. Orari e fonte: https://eventibergamo.it/evento/20
- 26-12-17-last-spritz-party/
+DESCRIPTION:Ingresso gratis. Orari e fonte: https://eventibergamo.it/event
+ o/2026-12-17-last-spritz-party/
 URL:https://eventibergamo.it/evento/2026-12-17-last-spritz-party/
+END:VEVENT
+BEGIN:VEVENT
+UID:2026-12-17-serata-karaoke@eventibergamo.it
+DTSTAMP:20261217T121300Z
+DTSTART:20261217T170000Z
+DTEND:20261217T190000Z
+SUMMARY:Serata Karaoke
+LOCATION:Movida The Club\, Chiuduno
+DESCRIPTION:Ingresso gratis. Orari e fonte: https://eventibergamo.it/event
+ o/2026-12-17-serata-karaoke/
+URL:https://eventibergamo.it/evento/2026-12-17-serata-karaoke/
 END:VEVENT
 BEGIN:VEVENT
 UID:2026-12-17-karaoke-nights@eventibergamo.it
@@ -1140,6 +1151,50 @@ DESCRIPTION:Prezzo n.d.. Orari e fonte: https://eventibergamo.it/evento/20
  26-12-17-animazione-e-karaoke-con-alex-pinna/
 URL:https://eventibergamo.it/evento/2026-12-17-animazione-e-karaoke-con-al
  ex-pinna/
+END:VEVENT
+BEGIN:VEVENT
+UID:2026-12-18-karaoke-balli-e-animazione@eventibergamo.it
+DTSTAMP:20261217T121300Z
+DTSTART;VALUE=DATE:20261218
+DTEND;VALUE=DATE:20261219
+SUMMARY:Karaoke\, balli e animazione
+LOCATION:Badaboom\, Verdellino
+DESCRIPTION:Ingresso gratis. Orari e fonte: https://eventibergamo.it/event
+ o/2026-12-18-karaoke-balli-e-animazione/
+URL:https://eventibergamo.it/evento/2026-12-18-karaoke-balli-e-animazione/
+END:VEVENT
+BEGIN:VEVENT
+UID:2026-12-18-oasi-fiorita-karaoke@eventibergamo.it
+DTSTAMP:20261217T121300Z
+DTSTART;VALUE=DATE:20261218
+DTEND;VALUE=DATE:20261219
+SUMMARY:Oasi Fiorita: Karaoke
+LOCATION:Oasi Fiorita\, Villongo
+DESCRIPTION:Ingresso gratis. Orari e fonte: https://eventibergamo.it/event
+ o/2026-12-18-oasi-fiorita-karaoke/
+URL:https://eventibergamo.it/evento/2026-12-18-oasi-fiorita-karaoke/
+END:VEVENT
+BEGIN:VEVENT
+UID:2026-12-18-eleven-11-karaoke@eventibergamo.it
+DTSTAMP:20261217T121300Z
+DTSTART:20261218T170000Z
+DTEND:20261218T190000Z
+SUMMARY:Eleven 11: Karaoke
+LOCATION:Eleven 11\, Bonate Sotto
+DESCRIPTION:Ingresso gratis. Orari e fonte: https://eventibergamo.it/event
+ o/2026-12-18-eleven-11-karaoke/
+URL:https://eventibergamo.it/evento/2026-12-18-eleven-11-karaoke/
+END:VEVENT
+BEGIN:VEVENT
+UID:2026-12-18-khale-music-karaoke@eventibergamo.it
+DTSTAMP:20261217T121300Z
+DTSTART:20261218T190000Z
+DTEND:20261218T210000Z
+SUMMARY:Khale Music: Karaoke
+LOCATION:Khale Music\, Curno
+DESCRIPTION:Ingresso gratis. Orari e fonte: https://eventibergamo.it/event
+ o/2026-12-18-khale-music-karaoke/
+URL:https://eventibergamo.it/evento/2026-12-18-khale-music-karaoke/
 END:VEVENT
 BEGIN:VEVENT
 UID:2026-12-18-cena-cantata-con-umberto-e-rudy-smaila@eventibergamo.it
@@ -1210,14 +1265,25 @@ URL:https://eventibergamo.it/evento/2026-12-19-brindisi-di-natale-con-pane
  ttone/
 END:VEVENT
 BEGIN:VEVENT
+UID:2026-12-19-karaoke@eventibergamo.it
+DTSTAMP:20261217T121300Z
+DTSTART:20261219T190000Z
+DTEND:20261219T210000Z
+SUMMARY:Karaoke
+LOCATION:Khale Music\, Bergamo
+DESCRIPTION:Ingresso gratis. Orari e fonte: https://eventibergamo.it/event
+ o/2026-12-19-karaoke/
+URL:https://eventibergamo.it/evento/2026-12-19-karaoke/
+END:VEVENT
+BEGIN:VEVENT
 UID:2026-12-19-cena-cantata-con-bellatmosfera@eventibergamo.it
 DTSTAMP:20261207T161500Z
 DTSTART:20261219T193000Z
 DTEND:20261219T220000Z
 SUMMARY:Cena Cantata con Bell’Atmosfera
 LOCATION:Via Don Luigi Sturzo\, Cenate Sotto
-DESCRIPTION:Prezzo n.d.. Orari e fonte: https://eventibergamo.it/evento/20
- 26-12-19-cena-cantata-con-bellatmosfera/
+DESCRIPTION:Ingresso gratis. Orari e fonte: https://eventibergamo.it/event
+ o/2026-12-19-cena-cantata-con-bellatmosfera/
 URL:https://eventibergamo.it/evento/2026-12-19-cena-cantata-con-bellatmosf
  era/
 END:VEVENT
@@ -1231,17 +1297,6 @@ LOCATION:Il Pirata\, Lurano
 DESCRIPTION:Prezzo n.d.. Orari e fonte: https://eventibergamo.it/evento/20
  26-12-19-karaoke-con-luisa-e-mauro/
 URL:https://eventibergamo.it/evento/2026-12-19-karaoke-con-luisa-e-mauro/
-END:VEVENT
-BEGIN:VEVENT
-UID:2026-12-19-karaoke-con-massimo-aletti@eventibergamo.it
-DTSTAMP:20261207T161500Z
-DTSTART:20261219T200000Z
-DTEND:20261219T225900Z
-SUMMARY:Karaoke con Massimo Aletti
-LOCATION:Via Giovanni Carnovali\, Bergamo
-DESCRIPTION:Prezzo n.d.. Orari e fonte: https://eventibergamo.it/evento/20
- 26-12-19-karaoke-con-massimo-aletti/
-URL:https://eventibergamo.it/evento/2026-12-19-karaoke-con-massimo-aletti/
 END:VEVENT
 BEGIN:VEVENT
 UID:2026-12-19-cena-cantata-con-angy@eventibergamo.it
@@ -1278,15 +1333,49 @@ DESCRIPTION:Prezzo n.d.. Orari e fonte: https://eventibergamo.it/evento/20
 URL:https://eventibergamo.it/evento/2026-12-20-sunday-funday-xmas/
 END:VEVENT
 BEGIN:VEVENT
+UID:2026-12-20-il-vero-karaoke@eventibergamo.it
+DTSTAMP:20261217T121300Z
+DTSTART;VALUE=DATE:20261220
+DTEND;VALUE=DATE:20261221
+SUMMARY:Il Vero Karaoke
+LOCATION:Officina del Luppolo\, Dalmine
+DESCRIPTION:Ingresso gratis. Orari e fonte: https://eventibergamo.it/event
+ o/2026-12-20-il-vero-karaoke/
+URL:https://eventibergamo.it/evento/2026-12-20-il-vero-karaoke/
+END:VEVENT
+BEGIN:VEVENT
+UID:2026-12-20-la-domenica-cafeteria-treviolo-bg@eventibergamo.it
+DTSTAMP:20261216T121400Z
+DTSTART:20261220T173000Z
+DTEND:20261220T193000Z
+SUMMARY:l'Apéritif By Earth
+LOCATION:Cafeteria\, Treviolo
+DESCRIPTION:Ingresso gratis. Orari e fonte: https://eventibergamo.it/event
+ o/2026-12-20-la-domenica-cafeteria-treviolo-bg/
+URL:https://eventibergamo.it/evento/2026-12-20-la-domenica-cafeteria-trevi
+ olo-bg/
+END:VEVENT
+BEGIN:VEVENT
 UID:2026-12-20-aperol-party@eventibergamo.it
 DTSTAMP:20261215T121400Z
 DTSTART:20261220T180000Z
 DTEND:20261220T200000Z
 SUMMARY:Aperol Party
 LOCATION:Zen Lounge Bar\, Romano di Lombardia
-DESCRIPTION:Prezzo n.d.. Orari e fonte: https://eventibergamo.it/evento/20
- 26-12-20-aperol-party/
+DESCRIPTION:Ingresso gratis. Orari e fonte: https://eventibergamo.it/event
+ o/2026-12-20-aperol-party/
 URL:https://eventibergamo.it/evento/2026-12-20-aperol-party/
+END:VEVENT
+BEGIN:VEVENT
+UID:2026-12-20-p-tch@eventibergamo.it
+DTSTAMP:20261217T121300Z
+DTSTART:20261220T190000Z
+DTEND:20261220T210000Z
+SUMMARY:P!tch
+LOCATION:Into the Woods\, Torre Boldone
+DESCRIPTION:17€. Orari e fonte: https://eventibergamo.it/evento/2026-12-
+ 20-p-tch/
+URL:https://eventibergamo.it/evento/2026-12-20-p-tch/
 END:VEVENT
 BEGIN:VEVENT
 UID:2026-12-20-karaoke-con-francy@eventibergamo.it
@@ -1295,8 +1384,8 @@ DTSTART:20261220T200000Z
 DTEND:20261220T225900Z
 SUMMARY:Karaoke con Francy
 LOCATION:MOVIDA BAR MUSIC\, Chiuduno
-DESCRIPTION:Prezzo n.d.. Orari e fonte: https://eventibergamo.it/evento/20
- 26-12-20-karaoke-con-francy/
+DESCRIPTION:10€. Orari e fonte: https://eventibergamo.it/evento/2026-12-
+ 20-karaoke-con-francy/
 URL:https://eventibergamo.it/evento/2026-12-20-karaoke-con-francy/
 END:VEVENT
 BEGIN:VEVENT
@@ -1480,6 +1569,18 @@ DESCRIPTION:18€. Orari e fonte: https://eventibergamo.it/evento/2026-12-
  29-ora-tocca-a-voi-festeggiare-apericena/
 URL:https://eventibergamo.it/evento/2026-12-29-ora-tocca-a-voi-festeggiare
  -apericena/
+END:VEVENT
+BEGIN:VEVENT
+UID:2026-12-29-apericena-in-musica-speciale-fine-anno@eventibergamo.it
+DTSTAMP:20261217T121300Z
+DTSTART;VALUE=DATE:20261229
+DTEND;VALUE=DATE:20261230
+SUMMARY:Apericena in musica: speciale fine anno
+LOCATION:Cascina del Sole\, Carobbio degli Angeli
+DESCRIPTION:18€. Orari e fonte: https://eventibergamo.it/evento/2026-12-
+ 29-apericena-in-musica-speciale-fine-anno/
+URL:https://eventibergamo.it/evento/2026-12-29-apericena-in-musica-special
+ e-fine-anno/
 END:VEVENT
 BEGIN:VEVENT
 UID:2026-12-29-whitegirlmusic-karaoke-edition@eventibergamo.it
