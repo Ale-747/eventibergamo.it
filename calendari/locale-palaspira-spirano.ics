@@ -1,0 +1,43 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//eventibergamo.it//calendari//IT
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+X-WR-CALNAME:PalaSpirà\, Spirano · Eventibergamo
+X-WR-TIMEZONE:Europe/Rome
+REFRESH-INTERVAL;VALUE=DURATION:PT12H
+X-PUBLISHED-TTL:PT12H
+BEGIN:VEVENT
+UID:2026-12-11-medicina-crow@eventibergamo.it
+DTSTAMP:20261207T161500Z
+DTSTART:20261211T203000Z
+DTEND:20261211T223000Z
+SUMMARY:Medicina Crow
+LOCATION:Palaspirà\, Spirano
+DESCRIPTION:Ingresso gratis. Orari e fonte: https://eventibergamo.it/event
+ o/2026-12-11-medicina-crow/
+URL:https://eventibergamo.it/evento/2026-12-11-medicina-crow/
+END:VEVENT
+BEGIN:VEVENT
+UID:2026-12-18-sagra-del-porsel@eventibergamo.it
+DTSTAMP:20261207T161500Z
+DTSTART:20261218T180000Z
+DTEND:20261218T200000Z
+SUMMARY:Sagra del Porsèl
+LOCATION:Palaspirà\, Spirano
+DESCRIPTION:Ingresso gratis. Orari e fonte: https://eventibergamo.it/event
+ o/2026-12-18-sagra-del-porsel/
+URL:https://eventibergamo.it/evento/2026-12-18-sagra-del-porsel/
+END:VEVENT
+BEGIN:VEVENT
+UID:2026-12-31-festa-di-capodanno-spirano@eventibergamo.it
+DTSTAMP:20261218T121300Z
+DTSTART:20261231T200000Z
+DTEND:20261231T225900Z
+SUMMARY:Festa di Capodanno
+LOCATION:PalaSpirà\, Spirano
+DESCRIPTION:Prezzo n.d.. Orari e fonte: https://eventibergamo.it/evento/20
+ 26-12-31-festa-di-capodanno-spirano/
+URL:https://eventibergamo.it/evento/2026-12-31-festa-di-capodanno-spirano/
+END:VEVENT
+END:VCALENDAR

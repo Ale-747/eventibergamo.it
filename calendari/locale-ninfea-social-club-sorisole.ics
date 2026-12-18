@@ -8,17 +8,6 @@ X-WR-TIMEZONE:Europe/Rome
 REFRESH-INTERVAL;VALUE=DURATION:PT12H
 X-PUBLISHED-TTL:PT12H
 BEGIN:VEVENT
-UID:2026-11-17-ninfea-comedy-club@eventibergamo.it
-DTSTAMP:20261117T000000Z
-DTSTART:20261117T200000Z
-DTEND:20261117T220000Z
-SUMMARY:Ninfea Comedy Club
-LOCATION:Ninfea Social Club\, Sorisole
-DESCRIPTION:Prezzo n.d.. Orari e fonte: https://eventibergamo.it/2026/11/1
- 7-martedi/
-URL:https://eventibergamo.it/2026/11/17-martedi/
-END:VEVENT
-BEGIN:VEVENT
 UID:2026-11-18-colori-liberi@eventibergamo.it
 DTSTAMP:20261118T000000Z
 DTSTART:20261118T180000Z
@@ -666,5 +655,17 @@ DESCRIPTION:Ingresso gratis. Orari e fonte: https://eventibergamo.it/event
  o/2026-12-26-belzebass-dawless-techno-live-set/
 URL:https://eventibergamo.it/evento/2026-12-26-belzebass-dawless-techno-li
  ve-set/
+END:VEVENT
+BEGIN:VEVENT
+UID:2026-12-31-capodanno-2027-joins-the-club@eventibergamo.it
+DTSTAMP:20261218T121300Z
+DTSTART:20261231T180000Z
+DTEND:20261231T220000Z
+SUMMARY:Capodanno 2027 Joins the Club
+LOCATION:Ninfea Social Club\, Sorisole
+DESCRIPTION:Ingresso gratis. Orari e fonte: https://eventibergamo.it/event
+ o/2026-12-31-capodanno-2027-joins-the-club/
+URL:https://eventibergamo.it/evento/2026-12-31-capodanno-2027-joins-the-cl
+ ub/
 END:VEVENT
 END:VCALENDAR

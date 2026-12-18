@@ -8,28 +8,6 @@ X-WR-TIMEZONE:Europe/Rome
 REFRESH-INTERVAL;VALUE=DURATION:PT12H
 X-PUBLISHED-TTL:PT12H
 BEGIN:VEVENT
-UID:2026-11-17-ia-accelerare-o-frenare@eventibergamo.it
-DTSTAMP:20261117T000000Z
-DTSTART:20261117T170000Z
-DTEND:20261117T190000Z
-SUMMARY:IA: accelerare o frenare?
-LOCATION:Auditorium Gramsci\, Bergamo
-DESCRIPTION:Ingresso gratis. Orari e fonte: https://eventibergamo.it/2026/
- 11/17-martedi/
-URL:https://eventibergamo.it/2026/11/17-martedi/
-END:VEVENT
-BEGIN:VEVENT
-UID:2026-11-17-odissea-terra-abitare-il-futuro@eventibergamo.it
-DTSTAMP:20261117T000000Z
-DTSTART:20261117T170000Z
-DTEND:20261117T190000Z
-SUMMARY:Odissea Terra: Abitare il futuro
-LOCATION:Gres art 671\, Bergamo
-DESCRIPTION:Ingresso gratis. Orari e fonte: https://eventibergamo.it/2026/
- 11/17-martedi/
-URL:https://eventibergamo.it/2026/11/17-martedi/
-END:VEVENT
-BEGIN:VEVENT
 UID:2026-11-18-il-fattore-disumano@eventibergamo.it
 DTSTAMP:20261118T000000Z
 DTSTART:20261118T194500Z
@@ -1574,7 +1552,7 @@ UID:2026-12-18-passeggiate-letterarie-per-le-strade-di-boccaleone@eventibe
 DTSTAMP:20261213T171200Z
 DTSTART;VALUE=DATE:20261218
 DTEND;VALUE=DATE:20261219
-SUMMARY:Passeggiate letterarie per le strade di Boccaleone
+SUMMARY:Passeggiate letterarie per le strade di Boccaleone!
 LOCATION:Giardino della biblioteca - Via Piacentini 5\, Bergamo
 DESCRIPTION:Prezzo n.d.. Orari e fonte: https://eventibergamo.it/evento/20
  26-12-18-passeggiate-letterarie-per-le-strade-di-boccaleone/
@@ -1893,6 +1871,17 @@ URL:https://eventibergamo.it/evento/2026-12-20-commemorazione-tredici-mart
  iri/
 END:VEVENT
 BEGIN:VEVENT
+UID:2026-12-20-merenda-con-babbo-natale@eventibergamo.it
+DTSTAMP:20261218T121300Z
+DTSTART:20261220T143000Z
+DTEND:20261220T163000Z
+SUMMARY:Merenda con Babbo Natale
+LOCATION:In Caffè\, Viale Papa Giovanni XXIII 75\, San Pellegrino Terme
+DESCRIPTION:Prezzo n.d.. Orari e fonte: https://eventibergamo.it/evento/20
+ 26-12-20-merenda-con-babbo-natale/
+URL:https://eventibergamo.it/evento/2026-12-20-merenda-con-babbo-natale/
+END:VEVENT
+BEGIN:VEVENT
 UID:2026-12-20-in-cammino-verso-la-luce@eventibergamo.it
 DTSTAMP:20261211T121000Z
 DTSTART:20261220T160000Z
@@ -2042,6 +2031,17 @@ LOCATION:Biblioteca\, Urgnano
 DESCRIPTION:Prezzo n.d.. Orari e fonte: https://eventibergamo.it/evento/20
  26-12-23-natale-26-8230-in-scatola/
 URL:https://eventibergamo.it/evento/2026-12-23-natale-26-8230-in-scatola/
+END:VEVENT
+BEGIN:VEVENT
+UID:2026-12-23-natale-in-mare-aperto@eventibergamo.it
+DTSTAMP:20261217T121300Z
+DTSTART:20261223T194500Z
+DTEND:20261223T213000Z
+SUMMARY:Natale in mare aperto
+LOCATION:Teatro Comunale - Rogno\, Rogno
+DESCRIPTION:Prezzo n.d.. Orari e fonte: https://eventibergamo.it/evento/20
+ 26-12-23-natale-in-mare-aperto/
+URL:https://eventibergamo.it/evento/2026-12-23-natale-in-mare-aperto/
 END:VEVENT
 BEGIN:VEVENT
 UID:2026-12-24-auguri-di-natale@eventibergamo.it

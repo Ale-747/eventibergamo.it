@@ -1,26 +1,19 @@
 {
  "_generato_da": "tools/meteo.py",
- "aggiornato": "2026-12-17T12:13+01:00",
+ "aggiornato": "2026-12-18T12:13+01:00",
  "fonte": "Open-Meteo.com (CC BY 4.0)",
  "giorni": {
-  "2026-12-17": {
-   "icona": "🌧️",
-   "testo": "pioggia",
-   "max": 7,
-   "min": 4,
-   "pioggia": 100
-  },
   "2026-12-18": {
    "icona": "🌧️",
    "testo": "pioggia",
-   "max": 8,
+   "max": 9,
    "min": 6,
    "pioggia": 100
   },
   "2026-12-19": {
    "icona": "🌧️",
    "testo": "pioggia",
-   "max": 11,
+   "max": 10,
    "min": 7,
    "pioggia": 100
   },
@@ -29,90 +22,97 @@
    "testo": "pioggia",
    "max": 10,
    "min": 7,
-   "pioggia": 99
+   "pioggia": 93
   },
   "2026-12-21": {
    "icona": "🌧️",
    "testo": "pioggia",
    "max": 10,
-   "min": 2,
-   "pioggia": 74
+   "min": 3,
+   "pioggia": 59
   },
   "2026-12-22": {
    "icona": "☁️",
    "testo": "nuvoloso",
    "max": 9,
-   "min": 0,
-   "pioggia": 27
+   "min": 1,
+   "pioggia": 35
   },
   "2026-12-23": {
-   "icona": "⛅",
-   "testo": "parzialmente nuvoloso",
-   "max": 11,
-   "min": 2,
-   "pioggia": 28
+   "icona": "☁️",
+   "testo": "nuvoloso",
+   "max": 12,
+   "min": 1,
+   "pioggia": 25
   },
   "2026-12-24": {
    "icona": "☁️",
    "testo": "nuvoloso",
-   "max": 8,
-   "min": -3,
-   "pioggia": 5
+   "max": 9,
+   "min": 1,
+   "pioggia": 8
   },
   "2026-12-25": {
    "icona": "☁️",
    "testo": "nuvoloso",
-   "max": 6,
-   "min": -3,
-   "pioggia": 2
+   "max": 8,
+   "min": -1,
+   "pioggia": 11
   },
   "2026-12-26": {
-   "icona": "🌫️",
-   "testo": "nebbia",
-   "max": 7,
-   "min": -2,
-   "pioggia": 4
-  },
-  "2026-12-27": {
-   "icona": "🌫️",
-   "testo": "nebbia",
-   "max": 5,
-   "min": -3,
-   "pioggia": 9
-  },
-  "2026-12-28": {
-   "icona": "⛅",
-   "testo": "parzialmente nuvoloso",
-   "max": 5,
-   "min": -3,
-   "pioggia": 16
-  },
-  "2026-12-29": {
    "icona": "☁️",
    "testo": "nuvoloso",
+   "max": 7,
+   "min": -2,
+   "pioggia": 12
+  },
+  "2026-12-27": {
+   "icona": "⛅",
+   "testo": "parzialmente nuvoloso",
    "max": 6,
-   "min": 0,
-   "pioggia": 20
+   "min": -3,
+   "pioggia": 10
+  },
+  "2026-12-28": {
+   "icona": "☀️",
+   "testo": "sereno",
+   "max": 6,
+   "min": -1,
+   "pioggia": 14
+  },
+  "2026-12-29": {
+   "icona": "🌫️",
+   "testo": "nebbia",
+   "max": 2,
+   "min": -3,
+   "pioggia": 16
   },
   "2026-12-30": {
    "icona": "🌫️",
    "testo": "nebbia",
-   "max": 5,
-   "min": 2,
-   "pioggia": 29
+   "max": 1,
+   "min": -2,
+   "pioggia": 23
   },
   "2026-12-31": {
-   "icona": "🌦️",
-   "testo": "pioviggine",
-   "max": 5,
-   "min": 2,
-   "pioggia": 43
+   "icona": "🌫️",
+   "testo": "nebbia",
+   "max": 1,
+   "min": -2,
+   "pioggia": 29
   },
   "2027-01-01": {
-   "icona": "🌦️",
-   "testo": "pioviggine",
-   "max": 7,
-   "min": 2,
+   "icona": "🌫️",
+   "testo": "nebbia",
+   "max": 4,
+   "min": -3,
+   "pioggia": 33
+  },
+  "2027-01-02": {
+   "icona": "☁️",
+   "testo": "nuvoloso",
+   "max": 9,
+   "min": 3,
    "pioggia": null
   }
  }

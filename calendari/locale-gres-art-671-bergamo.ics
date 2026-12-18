@@ -8,17 +8,6 @@ X-WR-TIMEZONE:Europe/Rome
 REFRESH-INTERVAL;VALUE=DURATION:PT12H
 X-PUBLISHED-TTL:PT12H
 BEGIN:VEVENT
-UID:2026-11-17-odissea-terra-abitare-il-futuro@eventibergamo.it
-DTSTAMP:20261117T000000Z
-DTSTART:20261117T170000Z
-DTEND:20261117T190000Z
-SUMMARY:Odissea Terra: Abitare il futuro
-LOCATION:Gres art 671\, Bergamo
-DESCRIPTION:Ingresso gratis. Orari e fonte: https://eventibergamo.it/2026/
- 11/17-martedi/
-URL:https://eventibergamo.it/2026/11/17-martedi/
-END:VEVENT
-BEGIN:VEVENT
 UID:2026-11-25-massimo-recalcati-il-seme-santo@eventibergamo.it
 DTSTAMP:20261125T000000Z
 DTSTART:20261125T173000Z
@@ -160,6 +149,17 @@ LOCATION:Gres art 671\, Bergamo
 DESCRIPTION:Prezzo n.d.. Orari e fonte: https://eventibergamo.it/evento/20
  26-12-17-museum-dreams/
 URL:https://eventibergamo.it/evento/2026-12-17-museum-dreams/
+END:VEVENT
+BEGIN:VEVENT
+UID:2026-12-18-museum-dreams@eventibergamo.it
+DTSTAMP:20261218T121300Z
+DTSTART:20261218T150000Z
+DTEND:20261218T170000Z
+SUMMARY:Museum Dreams
+LOCATION:Gres art 671\, Bergamo
+DESCRIPTION:Prezzo n.d.. Orari e fonte: https://eventibergamo.it/evento/20
+ 26-12-18-museum-dreams/
+URL:https://eventibergamo.it/evento/2026-12-18-museum-dreams/
 END:VEVENT
 BEGIN:VEVENT
 UID:2026-12-19-natale-a-casa-zuccalunga@eventibergamo.it

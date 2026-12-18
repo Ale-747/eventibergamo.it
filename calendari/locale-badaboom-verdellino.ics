@@ -1,0 +1,56 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//eventibergamo.it//calendari//IT
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+X-WR-CALNAME:Badaboom\, Verdellino · Eventibergamo
+X-WR-TIMEZONE:Europe/Rome
+REFRESH-INTERVAL;VALUE=DURATION:PT12H
+X-PUBLISHED-TTL:PT12H
+BEGIN:VEVENT
+UID:2026-12-05-karaoke-e-animazione@eventibergamo.it
+DTSTAMP:20261205T000000Z
+DTSTART;VALUE=DATE:20261205
+DTEND;VALUE=DATE:20261206
+SUMMARY:Karaoke e animazione
+LOCATION:Badaboom\, Verdellino
+DESCRIPTION:Ingresso gratis. Orari e fonte: https://eventibergamo.it/2026/
+ 12/05-sabato/
+URL:https://eventibergamo.it/2026/12/05-sabato/
+END:VEVENT
+BEGIN:VEVENT
+UID:2026-12-07-karaoke-di-natale-con-francy@eventibergamo.it
+DTSTAMP:20261207T152000Z
+DTSTART;VALUE=DATE:20261207
+DTEND;VALUE=DATE:20261208
+SUMMARY:Karaoke di Natale con Francy
+LOCATION:Badaboom\, Verdellino
+DESCRIPTION:Prezzo n.d.. Orari e fonte: https://eventibergamo.it/evento/20
+ 26-12-07-karaoke-di-natale-con-francy/
+URL:https://eventibergamo.it/evento/2026-12-07-karaoke-di-natale-con-franc
+ y/
+END:VEVENT
+BEGIN:VEVENT
+UID:2026-12-18-karaoke-balli-e-animazione@eventibergamo.it
+DTSTAMP:20261217T121300Z
+DTSTART;VALUE=DATE:20261218
+DTEND;VALUE=DATE:20261219
+SUMMARY:Karaoke\, balli e animazione
+LOCATION:Badaboom\, Verdellino
+DESCRIPTION:Ingresso gratis. Orari e fonte: https://eventibergamo.it/event
+ o/2026-12-18-karaoke-balli-e-animazione/
+URL:https://eventibergamo.it/evento/2026-12-18-karaoke-balli-e-animazione/
+END:VEVENT
+BEGIN:VEVENT
+UID:2026-12-31-cenone-di-capodanno-verdellino@eventibergamo.it
+DTSTAMP:20261218T121300Z
+DTSTART:20261231T190000Z
+DTEND:20261231T210000Z
+SUMMARY:Cenone di Capodanno
+LOCATION:Badaboom\, Verdellino
+DESCRIPTION:80€. Orari e fonte: https://eventibergamo.it/evento/2026-12-
+ 31-cenone-di-capodanno-verdellino/
+URL:https://eventibergamo.it/evento/2026-12-31-cenone-di-capodanno-verdell
+ ino/
+END:VEVENT
+END:VCALENDAR
