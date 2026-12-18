@@ -27,7 +27,7 @@
 <meta name="theme-color" content="#EFE6D6" media="(prefers-color-scheme: light)">
 <link rel="preload" href="/font/archivo-latin-400-normal.woff2" as="font" type="font/woff2" crossorigin>
 <link rel="preload" href="/font/anton-latin-400-normal.woff2" as="font" type="font/woff2" crossorigin>
-<link rel="stylesheet" href="/stile.css?v=4d1df40aa2">
+<link rel="stylesheet" href="/stile.css?v=1ec8216b79">
 <script>/* Aspetto: testo più grande e alto contrasto, scelti dal piede (localStorage eb_aspetto, vedi /privacy/) */
 (function(){var h=document.documentElement,K="eb_aspetto",C={g:"testo-grande",c:"contrasto"};h.classList.add("js");
 function leggi(){try{return JSON.parse(localStorage.getItem(K)||"{}")}catch(e){return {}}}
@@ -62,7 +62,7 @@ try{if(Object.keys(a).length)localStorage.setItem(K,JSON.stringify(a));else loca
       <h2>Cosa non facciamo</h2>
       <p>Niente Google Analytics o simili, niente pubblicità, niente pixel dei social, nessun contenuto
         di altri siti che possa tracciarti: caratteri, immagini e script sono serviti da qui, non da
-        server di terzi. Vale anche per la mappa degli eventi: la mappa della provincia (dati
+        server di terzi (l'unica eccezione è l'ultimo passo di «Segnala un locale o un sito», qui sotto). Vale anche per la mappa degli eventi: la mappa della provincia (dati
         OpenStreetMap) e la libreria che la disegna stanno su questo sito, e aprirla non manda niente
         a nessun altro. Non chiediamo nome, email o altri dati per usarlo.</p>
     </section>
@@ -75,7 +75,7 @@ try{if(Object.keys(a).length)localStorage.setItem(K,JSON.stringify(a));else loca
         da cui arrivi (se il browser lo comunica), il tipo di browser e di sistema operativo, la larghezza
         dello schermo. La lingua del browser non la registriamo (è spenta nelle impostazioni del contatore).
         Dall'indirizzo IP GoatCounter ricava solo il paese.</p>
-      <p>Con lo stesso contatore e le stesse regole contiamo anche alcune azioni: quando apri la scheda di un evento da una lista (insieme alla pagina da cui l'hai aperta), quando tocchi «Vai alla fonte», «Portami lì», «Salva», «Calendario» o «Condividi» (insieme all'indirizzo della pagina dell'evento, al suo nome e al locale), quando apri «Mappa» o «Orari» e quando scegli un filtro, per esempio una categoria, una zona o «Gratis». Della ricerca contiamo solo che l'hai usata, mai cosa hai scritto; di «Vicino a me» solo che l'hai acceso, mai dove sei. Non c'è niente che leghi un'azione a un'altra o a te: anche queste le vediamo solo come totali.</p>
+      <p>Con lo stesso contatore e le stesse regole contiamo anche alcune azioni: quando apri la scheda di un evento da una lista (insieme alla pagina da cui l'hai aperta), quando tocchi «Vai alla fonte», «Portami lì», «Salva», «Calendario» o «Condividi» (insieme all'indirizzo della pagina dell'evento, al suo nome e al locale), quando apri «Mappa» o «Orari», quando usi «Segnala un locale o un sito» (se scegli profilo o sito, se arrivi al controllo e se la mandi: mai cosa c'è scritto) e quando scegli un filtro, per esempio una categoria, una zona o «Gratis». Della ricerca contiamo solo che l'hai usata, mai cosa hai scritto; di «Vicino a me» solo che l'hai acceso, mai dove sei. Non c'è niente che leghi un'azione a un'altra o a te: anche queste le vediamo solo come totali.</p>
       <ul class="elenco-privacy">
         <li><strong>Nessun cookie</strong> e niente che ti identifichi salvato sul tuo dispositivo: per
           questo non ti chiediamo il consenso e non c'è un banner.</li>
@@ -189,6 +189,32 @@ try{if(Object.keys(a).length)localStorage.setItem(K,JSON.stringify(a));else loca
     </section>
 
     <section>
+      <h2>Se ci segnali un locale o un sito</h2>
+      <p>Con <a href="/segnala/">«Segnala un locale o un sito»</a> puoi indicarci un profilo Instagram o un sito che pubblica eventi.
+        Non ti chiediamo nome, email o altri dati: la segnalazione è anonima. Riceviamo solo quello che scrivi nei campi
+        (profilo o indirizzo del sito, comune, note). Li usiamo solo per controllare la fonte e, se va, leggere i suoi eventi;
+        le note non le pubblichiamo mai. Non scrivere nelle note dati su di te o su altre persone.</p>
+      <ul class="elenco-privacy">
+        <li><strong>Cloudflare Turnstile.</strong> Solo all'ultimo passo, quando premi «Avanti» per controllare e inviare, il
+          browser carica Turnstile da Cloudflare, Inc. (Stati Uniti): un controllo anti-bot che di solito non ti chiede niente.
+          Per farlo Cloudflare riceve il tuo indirizzo IP e dati tecnici del browser, e li tratta secondo la
+          <a href="https://www.cloudflare.com/turnstile-privacy-policy/" rel="noopener">sua informativa su Turnstile</a>.
+          Se non arrivi a quel passo, Turnstile non si carica.</li>
+        <li><strong>Dove arrivano le segnalazioni.</strong> La segnalazione va a un nostro piccolo programma su Cloudflare
+          Workers, che la salva in un database Cloudflare D1 in Europa occidentale. L'indirizzo IP non lo salva: tiene solo
+          un'impronta cifrata, che cambia ogni giorno: serve a limitare quante segnalazioni si possono
+          mandare (per fermare abusi) e viene cancellata dopo 7 giorni.</li>
+        <li><strong>Per quanto.</strong> Le segnalazioni che abbiamo già controllato si cancellano da sole dopo 180 giorni. Gli
+          eventi delle fonti che aggiungiamo diventano schede come tutte le altre, con la loro fonte.</li>
+        <li><strong>Su che base.</strong> Il nostro legittimo interesse a tenere il sito completo e a proteggerlo dagli abusi
+          (art. 6.1.f GDPR). Cloudflare tratta questi dati per nostro conto; i trasferimenti verso gli Stati Uniti si basano
+          sul Data Privacy Framework UE-USA, a cui Cloudflare aderisce, e sulle clausole contrattuali standard.</li>
+        <li>Turnstile e il modulo non scrivono cookie del nostro sito, quindi il pulsante «Cancella» qui sopra non ha
+          niente da togliere per loro.</li>
+      </ul>
+    </section>
+
+    <section>
       <h2>I link verso altri siti</h2>
       <p>Toccando un evento si apre la sua pagina, qui sul sito; da lì un bottone porta alla fonte:
         il post Instagram o il sito del locale o dell'organizzatore, un portale di eventi o, quando è
@@ -200,12 +226,12 @@ try{if(Object.keys(a).length)localStorage.setItem(K,JSON.stringify(a));else loca
     <section>
       <h2>I tuoi diritti</h2>
       <p>Il sito non chiede dati a nessuno e non è pensato per raccogliere dati di minori. Non prendiamo decisioni automatiche su di te e non facciamo profilazione. Il sito viaggia solo su connessione cifrata (HTTPS).</p>
-      <p>Puoi opporti in qualsiasi momento ai trattamenti basati sul nostro legittimo interesse (art. 21 GDPR): il contatore delle visite, le schede degli eventi, le locandine.</p>
+      <p>Puoi opporti in qualsiasi momento ai trattamenti basati sul nostro legittimo interesse (art. 21 GDPR): il contatore delle visite, le schede degli eventi, le locandine, l'impronta dell'IP delle segnalazioni.</p>
       <p>Puoi chiedere di accedere ai tuoi dati, correggerli, cancellarli, limitarne l'uso od opporti al
         trattamento (artt. 15–21 GDPR), scrivendo a <a href="mailto:beninialessandro8@gmail.com">beninialessandro8@gmail.com</a>. Ti rispondiamo entro un mese. Se pensi che i tuoi dati siano trattati in modo
         scorretto puoi presentare reclamo al
         <a href="https://www.garanteprivacy.it" rel="noopener">Garante per la protezione dei dati personali</a>.</p>
-      <p class="minuto">Ultimo aggiornamento di questa pagina: venerdì 11 dicembre 2026.</p>
+      <p class="minuto">Ultimo aggiornamento di questa pagina: venerdì 18 dicembre 2026.</p>
     </section>
     <footer class="piede">
     <div class="occhiello"><span>Scrivici</span></div>
@@ -214,7 +240,7 @@ try{if(Object.keys(a).length)localStorage.setItem(K,JSON.stringify(a));else loca
       Dove c'è scritto <strong>n.d.</strong> il prezzo non è pubblicato dalle fonti: chiedi all'ingresso.
       Gli orari possono cambiare — verifica sempre sul canale dell'organizzatore.</p>
     <p class="minuto"><a href="/">Home</a> · <a href="/cinema/">Cinema</a> · <a href="/archivio/">Archivio</a> · <a href="/privacy/">Privacy e cookie</a></p>
-    <p class="minuto piede-link"><a href="/stasera/">Stasera</a> · <a href="/gratis/">Gratis</a> · <a href="/concerti/">Concerti</a> · <a href="/bambini/">Con i bambini</a> · <a href="/aperitivi/">Aperitivi</a> · <a href="/serate-fisse/">Serate fisse</a> · <a href="/locandine/">Locandine</a> · <a href="/artisti/">Dj e artisti</a> · <a href="/comuni/">Comuni</a> · <a href="/calendari/">Calendari</a> · <a href="/numeri/">Bergamo in numeri</a> · <a href="/per-i-locali/">Per i locali</a></p>
+    <p class="minuto piede-link"><a href="/stasera/">Stasera</a> · <a href="/gratis/">Gratis</a> · <a href="/concerti/">Concerti</a> · <a href="/bambini/">Con i bambini</a> · <a href="/aperitivi/">Aperitivi</a> · <a href="/serate-fisse/">Serate fisse</a> · <a href="/locandine/">Locandine</a> · <a href="/artisti/">Dj e artisti</a> · <a href="/comuni/">Comuni</a> · <a href="/calendari/">Calendari</a> · <a href="/numeri/">Bergamo in numeri</a> · <a href="/per-i-locali/">Per i locali</a> · <a href="/segnala/">Segnala un locale o un sito</a></p>
     <p class="minuto aspetto">Aspetto: <button type="button" class="link" data-aspetto="g" aria-pressed="false">Testo più grande</button> · <button type="button" class="link" data-aspetto="c" aria-pressed="false">Alto contrasto</button></p>
   </footer>
   </main>

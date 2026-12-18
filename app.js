@@ -1209,7 +1209,7 @@ function piede(dati) {
     <p class="minuto piede-link"><a href="/stasera/">Stasera</a> · <a href="/gratis/">Gratis</a> · <a href="/concerti/">Concerti</a> ·
       <a href="/bambini/">Con i bambini</a> · <a href="/aperitivi/">Aperitivi</a> · <a href="/serate-fisse/">Serate fisse</a> ·
       <a href="/locandine/">Locandine</a> · <a href="/artisti/">Dj e artisti</a> · <a href="/calendari/">Calendari</a> ·
-      <a href="/numeri/">Bergamo in numeri</a> · <a href="/per-i-locali/">Per i locali</a></p>
+      <a href="/numeri/">Bergamo in numeri</a> · <a href="/per-i-locali/">Per i locali</a> · <a href="/segnala/">Segnala un locale o un sito</a></p>
     <p class="minuto aspetto">Aspetto: <button type="button" class="link" data-aspetto="g" aria-pressed="false">Testo più grande</button> ·
       <button type="button" class="link" data-aspetto="c" aria-pressed="false">Alto contrasto</button>${
       NOVITA.attivo ? ' · <button type="button" class="link" data-azione="spegni-novita">Spegni le novità</button>' : ""}</p>
@@ -1954,7 +1954,7 @@ const TOUR = [
     titolo: "Il tuo profilo",
     testo: "Scegli i filtri che vuoi trovare già accesi quando torni: quando, categorie, zona, orario, gratis / n.d. (le parole chiave no). Resta su questo dispositivo, senza account." },
   { titolo: "Tutto qui",
-    testo: "Puoi rivedere questo giro quando vuoi da «Come funziona il sito», in fondo alla pagina. Lì trovi anche le pagine Stasera, Gratis, Concerti, Serate fisse, Locandine, Dj e artisti, i calendari da abbonare, «Testo più grande» e «Alto contrasto», cosa facciamo (e non facciamo) con i tuoi dati e come mettere il sito sulla schermata Home come un'app." },
+    testo: "Puoi rivedere questo giro quando vuoi da «Come funziona il sito», in fondo alla pagina. Lì trovi anche le pagine Stasera, Gratis, Concerti, Serate fisse, Locandine, Dj e artisti, i calendari da abbonare, «Segnala un locale o un sito» per dirci chi manca, «Testo più grande» e «Alto contrasto», cosa facciamo (e non facciamo) con i tuoi dati e come mettere il sito sulla schermata Home come un'app." },
 ];
 
 const COOKIE_TOUR = "eb_tour";

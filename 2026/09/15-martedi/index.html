@@ -27,7 +27,7 @@
 <meta name="theme-color" content="#EFE6D6" media="(prefers-color-scheme: light)">
 <link rel="preload" href="/font/archivo-latin-400-normal.woff2" as="font" type="font/woff2" crossorigin>
 <link rel="preload" href="/font/anton-latin-400-normal.woff2" as="font" type="font/woff2" crossorigin>
-<link rel="stylesheet" href="/stile.css?v=4d1df40aa2">
+<link rel="stylesheet" href="/stile.css?v=1ec8216b79">
 <script>/* Aspetto: testo più grande e alto contrasto, scelti dal piede (localStorage eb_aspetto, vedi /privacy/) */
 (function(){var h=document.documentElement,K="eb_aspetto",C={g:"testo-grande",c:"contrasto"};h.classList.add("js");
 function leggi(){try{return JSON.parse(localStorage.getItem(K)||"{}")}catch(e){return {}}}
@@ -105,7 +105,7 @@ try{if(Object.keys(a).length)localStorage.setItem(K,JSON.stringify(a));else loca
       Dove c'è scritto <strong>n.d.</strong> il prezzo non è pubblicato dalle fonti: chiedi all'ingresso.
       Gli orari possono cambiare — verifica sempre sul canale dell'organizzatore.</p>
     <p class="minuto"><a href="/">Home</a> · <a href="/cinema/">Cinema</a> · <a href="/archivio/">Archivio</a> · <a href="/privacy/">Privacy e cookie</a></p>
-    <p class="minuto piede-link"><a href="/stasera/">Stasera</a> · <a href="/gratis/">Gratis</a> · <a href="/concerti/">Concerti</a> · <a href="/bambini/">Con i bambini</a> · <a href="/aperitivi/">Aperitivi</a> · <a href="/serate-fisse/">Serate fisse</a> · <a href="/locandine/">Locandine</a> · <a href="/artisti/">Dj e artisti</a> · <a href="/comuni/">Comuni</a> · <a href="/calendari/">Calendari</a> · <a href="/numeri/">Bergamo in numeri</a> · <a href="/per-i-locali/">Per i locali</a></p>
+    <p class="minuto piede-link"><a href="/stasera/">Stasera</a> · <a href="/gratis/">Gratis</a> · <a href="/concerti/">Concerti</a> · <a href="/bambini/">Con i bambini</a> · <a href="/aperitivi/">Aperitivi</a> · <a href="/serate-fisse/">Serate fisse</a> · <a href="/locandine/">Locandine</a> · <a href="/artisti/">Dj e artisti</a> · <a href="/comuni/">Comuni</a> · <a href="/calendari/">Calendari</a> · <a href="/numeri/">Bergamo in numeri</a> · <a href="/per-i-locali/">Per i locali</a> · <a href="/segnala/">Segnala un locale o un sito</a></p>
     <p class="minuto aspetto">Aspetto: <button type="button" class="link" data-aspetto="g" aria-pressed="false">Testo più grande</button> · <button type="button" class="link" data-aspetto="c" aria-pressed="false">Alto contrasto</button></p>
   </footer>
   </main>
@@ -119,7 +119,7 @@ if(v)v.hidden=false;
 if(o===q){var h=document.querySelector(".giorno.corrente");if(h)h.classList.add("oggi");}
 })();
 </script>
-<script src="/app.js?v=a0e091bde4"></script>
+<script src="/app.js?v=c53923972f"></script>
 <script>(function(){var r=new URLSearchParams(location.search).get("ref");if(r&&/^[a-z0-9-]{1,30}$/i.test(r))window.goatcounter={referrer:r};window.conta=function(p,t){try{var g=window.goatcounter;if(g&&g.count)g.count({path:p,title:t||p,event:true,referrer:""});}catch(e){}};document.addEventListener("click",function(e){try{var a=e.target.closest&&e.target.closest('a[href*="/evento/"]');if(!a||a.classList.contains("torna")||a.host!==location.host)return;var m=(a.getAttribute("href")||"").match(/\/evento\/([^\/?#]+)/);if(!m)return;var i=a.querySelector("img"),q=a.querySelector(".nome,b,h3,strong"),n=((q&&q.textContent)||(i&&i.alt)||a.getAttribute("aria-label")||a.textContent||"").replace(/\s+/g," ").trim().slice(0,80);window.conta("scheda/"+m[1],n+" · da "+location.pathname);}catch(x){}},true);})();</script><script data-goatcounter="https://eventibergamo.goatcounter.com/count" async src="/conta.js"></script>
 </body>
 </html>

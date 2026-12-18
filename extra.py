@@ -9,6 +9,7 @@ funzioni di guscio (pagina, esc, marchio, piede…) sono le sue, così le pagine
     /calendari/ e /calendari/*.ics              calendari da abbonare (categoria, zona, locale)
     /locandine/                                 il muro delle locandine ufficiali
     /per-i-locali/ e /widget/<slug>/            il blocchetto da incollare sul sito del locale
+    /segnala/                                   il form delle segnalazioni: profili IG e siti (Worker in ../segnala/, dal 18/12/2026)
     /en/                                        la versione inglese (interfaccia; titoli originali)
 
 Regole di sempre: niente dati inventati (tutto viene dall'archivio), niente immagini dei concorrenti
@@ -899,6 +900,190 @@ document.getElementById("w-copia").addEventListener("click",function(){{cod.sele
                       "aggiornate ogni giorno, senza cookie.", base + "/per-i-locali/", corpo, coda=script))
     urls.append(("/per-i-locali/", oggi, "monthly", "0.3"))
     return urls, len(elenco)
+
+
+# ------------------------------------------------------------------ segnala
+#
+# /segnala/ (dal 18/12/2026, Ale): chi vuole ci segnala una fonte, cioè un profilo Instagram o un sito che pubblica
+# eventi della provincia. Niente eventi singoli (Ale, 18/12/2026: la gente non guarda se l'evento c'è già, solo rumore).
+# Il form manda al Worker Cloudflare in ../segnala/ (Turnstile, limiti, validazione: lì le regole vere; qui solo
+# l'aiuto a compilare). La ricorrente `segnalazioni` controlla la fonte prima di aggiungerla (tools/segnalazioni.py).
+# Niente dati di chi segnala. Turnstile si carica solo al passo «Invia», così chi apre la pagina e basta non contatta
+# Cloudflare. I testi che il JavaScript mostra stanno nell'HTML (span nascosti data-m): lingua.py li traduce in /en/.
+
+SEGNALA_JS = r'''<script>
+(function(){
+var F=document.getElementById("form-segnala");if(!F)return;
+var W=F.dataset.worker,K=F.dataset.chiave,EN=document.documentElement.lang==="en";
+var t0=Date.now(),tipo="",widget=null,token="",dati=null;
+function C(p){try{window.conta&&window.conta("segnala/"+p);}catch(e){}}
+function M(k){var e=document.querySelector('[data-m="'+k+'"]');return e?e.textContent:k;}
+function $(id){return document.getElementById(id);}
+function passo(n){F.querySelectorAll(".passo").forEach(function(p){p.hidden=p.dataset.passo!==String(n);});
+  var h=F.querySelector('.passo[data-passo="'+n+'"] h2');if(h){h.setAttribute("tabindex","-1");h.focus();}}
+F.querySelectorAll("[data-tipo]").forEach(function(b){b.addEventListener("click",function(){
+  tipo=b.dataset.tipo;C("scelta-"+tipo);F.querySelectorAll(".campi").forEach(function(c){c.hidden=c.dataset.per!==tipo;});passo(2);});});
+F.querySelectorAll("[data-indietro]").forEach(function(b){b.addEventListener("click",function(){passo(+b.dataset.indietro);});});
+function val(id){var e=$(id);return e?e.value.trim():"";}
+function https(u){try{var x=new URL(u);return x.protocol==="https:"&&x.hostname.indexOf(".")>0;}catch(e){return false;}}
+function errore(id,k){var e=$(id);e.setCustomValidity(M(k));e.reportValidity();e.addEventListener("input",function(){e.setCustomValidity("");},{once:true});return null;}
+function raccogli(){
+  var d={tipo:tipo};
+  if(tipo==="instagram"){
+    var h=val("s-handle").toLowerCase().replace(/^https?:\/\/(www\.)?instagram\.com\//,"").replace(/^@/,"").replace(/[\/?#].*$/,"");
+    if(!/^(?!.*\.\.)(?!\.)[a-z0-9._]{1,30}$/.test(h)||/\.$/.test(h))return errore("s-handle","e-handle");
+    d.handle=h;if(val("s-comune-i"))d.comune=val("s-comune-i");if(val("s-note-i"))d.note=val("s-note-i");
+  }else{
+    if(!https(val("s-url")))return errore("s-url","e-url");
+    if(/(^|\.)(instagram\.com|facebook\.com|tiktok\.com)$/.test(new URL(val("s-url")).hostname))return errore("s-url","e-social");
+    d.url=val("s-url");if(val("s-note-s"))d.note=val("s-note-s");
+  }
+  return d;
+}
+function riga(k,v){return v?"<dt>"+M(k)+"</dt><dd>"+String(v).replace(/[&<>"]/g,function(c){return{"&":"&amp;","<":"&lt;",">":"&gt;",'"':"&quot;"}[c];})+"</dd>":"";}
+$("s-avanti").addEventListener("click",function(){
+  dati=raccogli();if(!dati)return;
+  $("s-riepilogo").innerHTML=riga("r-profilo",dati.handle&&"@"+dati.handle)+riga("r-sito",dati.url)+
+    riga("r-comune",dati.comune)+riga("r-note",dati.note);
+  passo(3);C("controlla-"+tipo);caricaTurnstile();});
+function caricaTurnstile(){
+  if(widget!==null||!window.turnstile&&document.getElementById("ts-js"))return;
+  if(!window.turnstile){var s=document.createElement("script");s.id="ts-js";s.async=true;
+    s.src="https://challenges.cloudflare.com/turnstile/v0/api.js?render=explicit";
+    s.onload=caricaTurnstile;s.onerror=function(){stato("e-rete");};document.head.appendChild(s);return;}
+  widget=turnstile.render("#s-turnstile",{sitekey:K,action:"segnala",language:EN?"en":"it",appearance:"interaction-only",
+    callback:function(t){token=t;$("s-invia").disabled=false;},
+    "expired-callback":function(){token="";$("s-invia").disabled=true;},
+    "error-callback":function(){token="";$("s-invia").disabled=true;stato("e-bot");}});}
+function stato(k,ok){var e=$("s-stato");e.textContent=M(k);e.className="minuto "+(ok?"ok":"no");}
+$("s-invia").addEventListener("click",function(){
+  if(!dati||!token)return;var b=this;b.disabled=true;stato("invio");
+  var corpo=Object.assign({},dati,{cf_turnstile:token,t:Date.now()-t0,sito_web:val("s-sito-web")});
+  fetch(W,{method:"POST",headers:{"Content-Type":"application/json"},body:JSON.stringify(corpo),credentials:"omit",referrerPolicy:"no-referrer"})
+  .then(function(r){return r.json().catch(function(){return{};}).then(function(j){return{r:r,j:j};});})
+  .then(function(x){
+    if(x.r.ok){F.reset();dati=null;passo(4);C("inviata-"+tipo);return;}
+    C("rifiutata-"+x.r.status);
+    var e=$("s-stato");e.className="minuto no";
+    e.textContent=x.r.status===429?M("e-troppe"):x.r.status===403?M("e-bot"):(!EN&&x.j.errore)?x.j.errore:M("e-generico");
+    token="";if(window.turnstile&&widget!==null)turnstile.reset(widget);})
+  .catch(function(){stato("e-rete");b.disabled=false;});});
+$("s-ancora").addEventListener("click",function(){tipo="";if(window.turnstile&&widget!==null)turnstile.reset(widget);token="";$("s-invia").disabled=true;$("s-stato").textContent="";passo(1);});
+F.addEventListener("submit",function(e){e.preventDefault();});
+F.hidden=false;var n=document.getElementById("senza-js");if(n)n.hidden=true;
+})();
+</script>'''
+
+SEGNALA_MSG = {
+    "e-handle": "Scrivi il nome del profilo, per esempio @nomelocale.",
+    "e-url": "Serve l'indirizzo del sito, che inizia con https://.",
+    "e-social": "Questo è un social: un profilo Instagram si segnala come profilo.",
+    "e-troppe": "Hai mandato tante segnalazioni in poco tempo: riprova tra un po'.",
+    "e-bot": "Il controllo anti-bot non è andato: ricarica la pagina e riprova.",
+    "e-rete": "Non riusciamo a raggiungere il server: controlla la connessione e riprova.",
+    "e-generico": "Qualcosa non va nei dati: controlla i campi e riprova.",
+    "invio": "Invio in corso…",
+    "r-comune": "Comune", "r-profilo": "Profilo", "r-sito": "Sito", "r-note": "Note",
+}
+
+
+def pagina_segnala(radice, dati, base, oggi):
+    """La pagina /segnala/. Ridà le voci per la sitemap (vuote se manca la configurazione)."""
+    cfg = dati.get("segnala") or {}
+    if not cfg.get("worker") or not cfg.get("turnstile_site_key"):
+        print("  ! segnala: manca worker o turnstile_site_key in config.json → niente /segnala/")
+        return []
+    E = S.esc
+    msg = "".join(f'<span data-m="{k}">{E(v)}</span>' for k, v in SEGNALA_MSG.items())
+
+    def campo(id_, etichetta, tipo="text", aiuto="", extra="", obbl=True):
+        a = f'<small class="aiuto">{aiuto}</small>' if aiuto else ""
+        f_ = "" if obbl else ' <span class="facolt">(se lo sai)</span>'
+        return (f'<label for="{id_}"><b>{etichetta}</b>{f_}</label>{a}'
+                f'<input id="{id_}" type="{tipo}" {extra}{" required" if obbl else ""}>')
+
+    def note(id_):
+        return (f'<label for="{id_}"><b>Note</b> <span class="facolt">(facoltative)</span></label>'
+                f'<textarea id="{id_}" rows="3" maxlength="300"></textarea>')
+
+    corpo = f'''  <main class="guscio testo-lungo">
+    <header>
+      {S.testata_su(dati, scorciatoie=False)}
+      <div class="occhiello"><span>Segnala</span></div>
+      <h1>Ci manca qualcuno?<em>Diccelo</em></h1>
+      <p class="sommario">Un locale, un'associazione o un organizzatore che pubblica i suoi eventi su Instagram, o un sito
+        con il calendario degli eventi della provincia: segnalacelo in tre passi. Lo controlliamo e, se va, da quel giorno
+        leggiamo i suoi eventi tutti i giorni.</p>
+    </header>
+    <p id="senza-js" class="minuto">Per mandare una segnalazione serve JavaScript acceso. In alternativa scrivici dai contatti in fondo alla pagina.</p>
+    <form id="form-segnala" class="form-segnala" hidden novalidate data-worker="{E(cfg["worker"])}"
+          data-chiave="{E(cfg["turnstile_site_key"])}">
+      <div class="messaggi" hidden>{msg}</div>
+      <div class="esca" aria-hidden="true"><label for="s-sito-web">Sito web</label><input id="s-sito-web" tabindex="-1" autocomplete="off"></div>
+
+      <section class="passo" data-passo="1">
+        <h2>1 · Cosa vuoi segnalare?</h2>
+        <div class="scelte">
+          <button type="button" class="scelta" data-tipo="instagram"><b>Un profilo Instagram</b><small>Un locale o un organizzatore che pubblica i suoi eventi</small></button>
+          <button type="button" class="scelta" data-tipo="sito"><b>Un sito di eventi</b><small>Un portale, un calendario, la pagina eventi di un comune o di un locale</small></button>
+        </div>
+        <p class="avviso-3"><strong>Almeno 3 giorni prima.</strong> Se vuoi che un evento compaia su Eventibergamo, segnalaci il profilo o il sito che lo pubblica almeno 3 giorni prima dell'evento: ci serve il tempo per controllare la fonte e leggere i suoi eventi.</p>
+        <p class="minuto">Non raccogliamo eventi singoli: se un evento manca, segnalaci il profilo o il sito di chi lo organizza.</p>
+      </section>
+
+      <section class="passo" data-passo="2" hidden>
+        <h2>2 · I dettagli</h2>
+        <div class="campi" data-per="instagram" hidden>
+          {campo("s-handle", "Profilo Instagram", aiuto="Il nome del profilo (@nomelocale) o il suo link", extra='maxlength="120" autocomplete="off" autocapitalize="none"')}
+          {campo("s-comune-i", "Comune", aiuto="Dove si trova il locale o dove organizza", extra='maxlength="60"', obbl=False)}
+          {note("s-note-i")}
+        </div>
+        <div class="campi" data-per="sito" hidden>
+          {campo("s-url", "Indirizzo del sito", "url", aiuto="La pagina dove sono elencati gli eventi", extra='maxlength="500" placeholder="https://"')}
+          {note("s-note-s")}
+        </div>
+        <p class="tasti"><button type="button" class="bott" data-indietro="1">← Indietro</button>
+          <button type="button" class="bott pieno" id="s-avanti">Avanti →</button></p>
+      </section>
+
+      <section class="passo" data-passo="3" hidden>
+        <h2>3 · Controlla e invia</h2>
+        <dl class="riepilogo" id="s-riepilogo"></dl>
+        <div id="s-turnstile" class="turnstile"></div>
+        <p class="minuto">Per fermare i bot questo passo usa Cloudflare Turnstile: vedi sotto.</p>
+        <p class="tasti"><button type="button" class="bott" data-indietro="2">← Correggi</button>
+          <button type="button" class="bott pieno" id="s-invia" disabled>Invia la segnalazione</button></p>
+        <p id="s-stato" class="minuto" role="status" aria-live="polite"></p>
+      </section>
+
+      <section class="passo" data-passo="4" hidden>
+        <h2>Grazie!</h2>
+        <p>La segnalazione è arrivata. La controlliamo e, se torna tutto, nei prossimi giorni i suoi eventi compaiono sul sito.
+          Non ti avvisiamo: non sappiamo chi sei, ed è giusto così.</p>
+        <p class="tasti"><button type="button" class="bott pieno" id="s-ancora">Segnala altro</button></p>
+      </section>
+    </form>
+
+    <section>
+      <h2>Cosa succede dopo</h2>
+      <p>Ogni segnalazione la apriamo noi. Un profilo o un sito entra fra le nostre fonti solo se è della provincia di
+        Bergamo, è attivo e pubblica eventi con data; se lo leggiamo già, o se è una pagina che raccoglie gli eventi di altri,
+        non lo aggiungiamo. Da lì in poi i suoi eventi li prendiamo come tutti gli altri, sempre dalla fonte. Non pubblichiamo
+        mai le tue note.</p>
+      <h2>I tuoi dati</h2>
+      <p>Non ti chiediamo nome, email o altro: la segnalazione è anonima. Per fermare i bot e chi manda troppe segnalazioni,
+        all'ultimo passo il browser carica Cloudflare Turnstile, e il nostro server su Cloudflare tiene per 7 giorni
+        un'impronta cifrata del tuo indirizzo IP (non l'indirizzo), che cambia ogni giorno.
+        Dettagli nella <a href="/privacy/">privacy</a>.</p>
+    </section>
+    {S.piede_statico(dati)}
+  </main>'''
+    S.scrivi(radice / "segnala" / "index.html",
+             S.pagina("Segnala un locale o un sito di eventi a Bergamo | Eventibergamo",
+                      "Un locale su Instagram o un sito con gli eventi di Bergamo e provincia che non trovi qui? "
+                      "Segnalacelo: lo controlliamo e leggiamo i suoi eventi ogni giorno.",
+                      base + "/segnala/", corpo, tema="settimana", coda=SEGNALA_JS))
+    return [("/segnala/", oggi, "monthly", "0.4")]
 
 
 # ------------------------------------------------------------------ English

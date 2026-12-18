@@ -1934,3 +1934,35 @@ ul.sala-film > li[hidden] { display: none; }
 }
 .sala-passate { margin-top: 36px; }
 .sala-passate summary { cursor: pointer; font-weight: 800; font-size: 16px; padding: 12px 16px; background: var(--carta); border-radius: var(--raggio); }
+
+/* /segnala/ (18/12/2026): il form a passi delle segnalazioni */
+.form-segnala { max-width: 560px; }
+.form-segnala .passo { display: grid; gap: 8px; }
+.form-segnala .passo h2:focus { outline: none; }
+.form-segnala .campi { display: grid; gap: 6px; }
+.form-segnala label { margin-top: 10px; }
+.form-segnala .aiuto { color: var(--mut); font-size: 13px; line-height: 1.35; }
+.form-segnala .facolt { color: var(--mut); font-weight: 400; font-size: 13px; }
+.form-segnala input:not([type="radio"]), .form-segnala textarea { font: inherit; font-size: 16px; color: var(--fg);
+  background: var(--carta); border: 2px solid var(--line); border-radius: 12px; padding: 10px 12px; width: 100%; box-sizing: border-box; }
+.form-segnala input:focus-visible, .form-segnala textarea:focus-visible { outline: 3px solid var(--hot); outline-offset: 1px; }
+.form-segnala .scelte { display: grid; gap: 10px; }
+.form-segnala .scelta { display: grid; gap: 4px; text-align: left; font: inherit; color: var(--fg); background: var(--carta);
+  border: 2px solid var(--line); border-radius: var(--raggio); padding: 14px 16px; cursor: pointer; min-height: 44px; }
+.form-segnala .scelta:hover { border-color: var(--acc); }
+.form-segnala .scelta:focus-visible { outline: 3px solid var(--hot); outline-offset: 2px; }
+.form-segnala .scelta b { font-size: 17px; }
+.form-segnala .scelta small { color: var(--mut); font-size: 14px; }
+.form-segnala .prezzi { border: 0; padding: 0; margin: 10px 0 0; display: flex; flex-wrap: wrap; gap: 6px 16px; }
+.form-segnala .prezzi legend { margin-bottom: 4px; }
+.form-segnala .prezzi label { margin: 0; display: flex; align-items: center; gap: 6px; min-height: 44px; }
+.form-segnala .tasti { display: flex; flex-wrap: wrap; gap: 10px; margin-top: 16px; }
+.form-segnala .bott:disabled { opacity: .5; cursor: not-allowed; }
+.form-segnala .riepilogo { display: grid; grid-template-columns: max-content 1fr; gap: 6px 14px; margin: 0;
+  background: var(--carta); border-radius: var(--raggio); padding: 14px 16px; }
+.form-segnala .riepilogo dt { color: var(--mut); font-size: 14px; }
+.form-segnala .riepilogo dd { margin: 0; overflow-wrap: anywhere; }
+.form-segnala .turnstile { min-height: 0; }
+.form-segnala .ok { color: var(--acc); } .form-segnala .no { color: var(--hot); }
+.form-segnala .esca { position: absolute; left: -9999px; width: 1px; height: 1px; overflow: hidden; }
+.form-segnala .avviso-3 { background: var(--carta); border-left: 4px solid var(--acc); border-radius: 10px; padding: 10px 14px; margin: 14px 0 0; font-size: 15px; }
