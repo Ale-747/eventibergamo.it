@@ -107973,7 +107973,7 @@
       },
       "titolo": "17 film e dove li danno",
       "sottotitolo": "Da giovedì 17 a giovedì 24 dicembre: multisala, sale d'essai e sale della comunità.",
-      "hook": "17 film in 32 sale e 25 comuni, da Clusone a Treviglio, con gli orari sala per sala.",
+      "hook": "17 film in 33 sale e 26 comuni, da Clusone a Treviglio, con gli orari sala per sala.",
       "film": [
         {
           "titolo": "La notte delle fragole",
@@ -110561,6 +110561,21 @@
                 {
                   "data": "2026-12-20",
                   "ora": "16:00"
+                }
+              ]
+            },
+            {
+              "id": "nuovo-chiuduno",
+              "nome": "Cineteatro Nuovo",
+              "comune": "Chiuduno",
+              "zona": "Bassa",
+              "tipo": "comunita",
+              "quando": "dom 20, 16:30",
+              "prezzo": null,
+              "spettacoli": [
+                {
+                  "data": "2026-12-20",
+                  "ora": "16:30"
                 }
               ]
             }
@@ -114303,6 +114318,18 @@
           "gestore": null,
           "schermi": 1,
           "note": "Alta Valle Brembana. Se programma, è la sala più remota del registro: vale una menzione a sé."
+        },
+        {
+          "id": "nuovo-chiuduno",
+          "nome": "Cineteatro Nuovo",
+          "comune": "Chiuduno",
+          "zona": "Bassa",
+          "tipo": "comunita",
+          "indirizzo": null,
+          "url": "https://chiuduno.18tickets.it/",
+          "gestore": null,
+          "schermi": 1,
+          "note": null
         },
         {
           "id": "iride-vega-costa-volpino",
