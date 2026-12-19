@@ -8,17 +8,6 @@ X-WR-TIMEZONE:Europe/Rome
 REFRESH-INTERVAL;VALUE=DURATION:PT12H
 X-PUBLISHED-TTL:PT12H
 BEGIN:VEVENT
-UID:2026-11-18-face2face-party@eventibergamo.it
-DTSTAMP:20261118T000000Z
-DTSTART:20261118T220000Z
-DTEND:20261119T020000Z
-SUMMARY:Face2Face Party
-LOCATION:Setai Club\, Orio al Serio
-DESCRIPTION:10€. Orari e fonte: https://eventibergamo.it/2026/11/18-merc
- oledi/
-URL:https://eventibergamo.it/2026/11/18-mercoledi/
-END:VEVENT
-BEGIN:VEVENT
 UID:2026-11-21-peligrosa@eventibergamo.it
 DTSTAMP:20261121T000000Z
 DTSTART:20261121T223000Z
@@ -142,5 +131,17 @@ LOCATION:Setai Club\, Orio al Serio
 DESCRIPTION:Prezzo n.d.. Orari e fonte: https://eventibergamo.it/evento/20
  26-12-19-alla-discoteca-setai/
 URL:https://eventibergamo.it/evento/2026-12-19-alla-discoteca-setai/
+END:VEVENT
+BEGIN:VEVENT
+UID:2026-12-23-face2face-party-discoteca-setai@eventibergamo.it
+DTSTAMP:20261219T122000Z
+DTSTART:20261223T220000Z
+DTEND:20261224T020000Z
+SUMMARY:Face2Face Party @ discoteca Setai
+LOCATION:Setai Club\, Orio al Serio
+DESCRIPTION:Prezzo n.d.. Orari e fonte: https://eventibergamo.it/evento/20
+ 26-12-23-face2face-party-discoteca-setai/
+URL:https://eventibergamo.it/evento/2026-12-23-face2face-party-discoteca-s
+ etai/
 END:VEVENT
 END:VCALENDAR

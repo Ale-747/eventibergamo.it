@@ -8,17 +8,6 @@ X-WR-TIMEZONE:Europe/Rome
 REFRESH-INTERVAL;VALUE=DURATION:PT12H
 X-PUBLISHED-TTL:PT12H
 BEGIN:VEVENT
-UID:2026-11-18-buena-vibra@eventibergamo.it
-DTSTAMP:20261118T000000Z
-DTSTART:20261118T210000Z
-DTEND:20261119T010000Z
-SUMMARY:Buena Vibra
-LOCATION:Garota de Ipanema\, Curno
-DESCRIPTION:Prezzo n.d.. Orari e fonte: https://eventibergamo.it/2026/11/1
- 8-mercoledi/
-URL:https://eventibergamo.it/2026/11/18-mercoledi/
-END:VEVENT
-BEGIN:VEVENT
 UID:2026-11-20-traviesa@eventibergamo.it
 DTSTAMP:20261120T000000Z
 DTSTART:20261120T230000Z
@@ -155,5 +144,18 @@ LOCATION:Garota de Ipanema\, Curno
 DESCRIPTION:Prezzo n.d.. Orari e fonte: https://eventibergamo.it/evento/20
  26-12-19-mundo-latino/
 URL:https://eventibergamo.it/evento/2026-12-19-mundo-latino/
+END:VEVENT
+BEGIN:VEVENT
+UID:2026-12-23-buena-vibra-mercoledi-latino-garota-de-ipanema@eventibergam
+ o.it
+DTSTAMP:20261219T122000Z
+DTSTART:20261223T210000Z
+DTEND:20261224T010000Z
+SUMMARY:Buena Vibra\, mercoledì latino @ Garota de Ipanema
+LOCATION:Garota de Ipanema\, Curno
+DESCRIPTION:Prezzo n.d.. Orari e fonte: https://eventibergamo.it/evento/20
+ 26-12-23-buena-vibra-mercoledi-latino-garota-de-ipanema/
+URL:https://eventibergamo.it/evento/2026-12-23-buena-vibra-mercoledi-latin
+ o-garota-de-ipanema/
 END:VEVENT
 END:VCALENDAR

@@ -3,7 +3,7 @@ VERSION:2.0
 PRODID:-//eventibergamo.it//calendari//IT
 CALSCALE:GREGORIAN
 METHOD:PUBLISH
-X-WR-CALNAME:Kraken Factory\, Alzano Lombardo · Eventibergamo
+X-WR-CALNAME:Kraken Factory\, Alzano lombardo · Eventibergamo
 X-WR-TIMEZONE:Europe/Rome
 REFRESH-INTERVAL;VALUE=DURATION:PT12H
 X-PUBLISHED-TTL:PT12H
@@ -106,5 +106,50 @@ LOCATION:Kraken Factory\, Alzano Lombardo
 DESCRIPTION:Ingresso gratis. Orari e fonte: https://eventibergamo.it/event
  o/2026-12-18-kraken-factory-afrostation/
 URL:https://eventibergamo.it/evento/2026-12-18-kraken-factory-afrostation/
+END:VEVENT
+BEGIN:VEVENT
+UID:2026-12-19-tributo-vasco-rossi-brivido@eventibergamo.it
+DTSTAMP:20261219T122000Z
+DTSTART:20261219T203000Z
+DTEND:20261219T225900Z
+SUMMARY:Tributo Vasco Rossi Brivido
+LOCATION:Kraken Factory\, Alzano lombardo
+DESCRIPTION:Prezzo n.d.. Orari e fonte: https://eventibergamo.it/evento/20
+ 26-12-19-tributo-vasco-rossi-brivido/
+URL:https://eventibergamo.it/evento/2026-12-19-tributo-vasco-rossi-brivido
+ /
+END:VEVENT
+BEGIN:VEVENT
+UID:2026-12-20-karaoke-con-massimo-aletti@eventibergamo.it
+DTSTAMP:20261219T122000Z
+DTSTART:20261220T200000Z
+DTEND:20261220T225900Z
+SUMMARY:Karaoke con Massimo Aletti
+LOCATION:Kraken Factory\, Alzano lombardo
+DESCRIPTION:Prezzo n.d.. Orari e fonte: https://eventibergamo.it/evento/20
+ 26-12-20-karaoke-con-massimo-aletti/
+URL:https://eventibergamo.it/evento/2026-12-20-karaoke-con-massimo-aletti/
+END:VEVENT
+BEGIN:VEVENT
+UID:2026-12-24-afro-con-dj-mauri@eventibergamo.it
+DTSTAMP:20261219T122000Z
+DTSTART:20261224T213000Z
+DTEND:20261224T225900Z
+SUMMARY:Afro con Dj Mauri
+LOCATION:Kraken Factory\, Alzano lombardo
+DESCRIPTION:Prezzo n.d.. Orari e fonte: https://eventibergamo.it/evento/20
+ 26-12-24-afro-con-dj-mauri/
+URL:https://eventibergamo.it/evento/2026-12-24-afro-con-dj-mauri/
+END:VEVENT
+BEGIN:VEVENT
+UID:2026-12-31-afro-con-dj-mauri@eventibergamo.it
+DTSTAMP:20261219T122000Z
+DTSTART:20261231T213000Z
+DTEND:20261231T225900Z
+SUMMARY:Afro con Dj Mauri
+LOCATION:Kraken Factory\, Alzano lombardo
+DESCRIPTION:Prezzo n.d.. Orari e fonte: https://eventibergamo.it/evento/20
+ 26-12-31-afro-con-dj-mauri/
+URL:https://eventibergamo.it/evento/2026-12-31-afro-con-dj-mauri/
 END:VEVENT
 END:VCALENDAR

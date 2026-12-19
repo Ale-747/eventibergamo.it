@@ -8,17 +8,6 @@ X-WR-TIMEZONE:Europe/Rome
 REFRESH-INTERVAL;VALUE=DURATION:PT12H
 X-PUBLISHED-TTL:PT12H
 BEGIN:VEVENT
-UID:2026-11-18-stand-up-comedy-con-gio-fattoruso@eventibergamo.it
-DTSTAMP:20261118T000000Z
-DTSTART:20261118T200000Z
-DTEND:20261118T220000Z
-SUMMARY:Stand up comedy con Giò Fattoruso
-LOCATION:Daste\, Bergamo
-DESCRIPTION:Ingresso gratis. Orari e fonte: https://eventibergamo.it/2026/
- 11/18-mercoledi/
-URL:https://eventibergamo.it/2026/11/18-mercoledi/
-END:VEVENT
-BEGIN:VEVENT
 UID:2026-11-19-federico-buffa-number-23@eventibergamo.it
 DTSTAMP:20261119T000000Z
 DTSTART:20261119T200000Z
@@ -1633,19 +1622,6 @@ DESCRIPTION:Prezzo n.d.. Orari e fonte: https://eventibergamo.it/evento/20
 URL:https://eventibergamo.it/evento/2026-12-19-albino-sillumina-di-magia/
 END:VEVENT
 BEGIN:VEVENT
-UID:2026-12-19-natale-al-cinema-con-le-proiezioni-del-cineteatro-agora-di-
- m@eventibergamo.it
-DTSTAMP:20261214T121100Z
-DTSTART;VALUE=DATE:20261219
-DTEND;VALUE=DATE:20261220
-SUMMARY:Natale al cinema con le proiezioni del CineTeatro Agorà di M
-LOCATION:CineTeatro Agorà\, Mozzo
-DESCRIPTION:Prezzo n.d.. Orari e fonte: https://eventibergamo.it/evento/20
- 26-12-19-natale-al-cinema-con-le-proiezioni-del-cineteatro-agora-di-m/
-URL:https://eventibergamo.it/evento/2026-12-19-natale-al-cinema-con-le-pro
- iezioni-del-cineteatro-agora-di-m/
-END:VEVENT
-BEGIN:VEVENT
 UID:2026-12-19-pandemonium-teatro-gli-spettacoli-del-week-end@eventibergam
  o.it
 DTSTAMP:20261216T121400Z
@@ -1695,6 +1671,30 @@ URL:https://eventibergamo.it/evento/2026-12-19-francesco-di-terra-e-di-ven
  to/
 END:VEVENT
 BEGIN:VEVENT
+UID:2026-12-19-26-rassegna-teatrale-dell-isola-bergamasca@eventibergamo.it
+DTSTAMP:20261219T122000Z
+DTSTART;VALUE=DATE:20261219
+DTEND;VALUE=DATE:20261220
+SUMMARY:26° RASSEGNA TEATRALE DELL'ISOLA BERGAMASCA
+LOCATION:Terno d'Isola
+DESCRIPTION:Prezzo n.d.. Orari e fonte: https://eventibergamo.it/evento/20
+ 26-12-19-26-rassegna-teatrale-dell-isola-bergamasca/
+URL:https://eventibergamo.it/evento/2026-12-19-26-rassegna-teatrale-dell-i
+ sola-bergamasca/
+END:VEVENT
+BEGIN:VEVENT
+UID:2026-12-19-punto-dono-ci-prendiamo-un-caffe@eventibergamo.it
+DTSTAMP:20261219T122000Z
+DTSTART:20261219T090000Z
+DTEND:20261219T110000Z
+SUMMARY:PUNTO DONO. Ci prendiamo un caffè?
+LOCATION:Bergamo
+DESCRIPTION:Prezzo n.d.. Orari e fonte: https://eventibergamo.it/evento/20
+ 26-12-19-punto-dono-ci-prendiamo-un-caffe/
+URL:https://eventibergamo.it/evento/2026-12-19-punto-dono-ci-prendiamo-un-
+ caffe/
+END:VEVENT
+BEGIN:VEVENT
 UID:2026-12-19-casa-babbo-natale@eventibergamo.it
 DTSTAMP:20261210T121400Z
 DTSTART:20261219T130000Z
@@ -1706,15 +1706,26 @@ DESCRIPTION:Prezzo n.d.. Orari e fonte: https://eventibergamo.it/evento/20
 URL:https://eventibergamo.it/evento/2026-12-19-casa-babbo-natale/
 END:VEVENT
 BEGIN:VEVENT
-UID:2026-12-19-natale-a-casa-zuccalunga@eventibergamo.it
-DTSTAMP:20261207T161500Z
-DTSTART:20261219T153000Z
-DTEND:20261219T164500Z
-SUMMARY:Natale a Casa Zuccalunga
-LOCATION:Gres art 671\, Bergamo
-DESCRIPTION:8€. Orari e fonte: https://eventibergamo.it/evento/2026-12-1
- 9-natale-a-casa-zuccalunga/
-URL:https://eventibergamo.it/evento/2026-12-19-natale-a-casa-zuccalunga/
+UID:2026-12-19-spettacolo-di-natale@eventibergamo.it
+DTSTAMP:20261219T122000Z
+DTSTART:20261219T140000Z
+DTEND:20261219T160000Z
+SUMMARY:Spettacolo di Natale
+LOCATION:Costa Valle Imagna\, Costa Valle Imagna
+DESCRIPTION:Prezzo n.d.. Orari e fonte: https://eventibergamo.it/evento/20
+ 26-12-19-spettacolo-di-natale/
+URL:https://eventibergamo.it/evento/2026-12-19-spettacolo-di-natale/
+END:VEVENT
+BEGIN:VEVENT
+UID:2026-12-19-neve-spettacolo@eventibergamo.it
+DTSTAMP:20261219T122000Z
+DTSTART:20261219T143000Z
+DTEND:20261219T163000Z
+SUMMARY:Neve Spettacolo
+LOCATION:Berzo San Fermo\, Berzo San Fermo
+DESCRIPTION:Prezzo n.d.. Orari e fonte: https://eventibergamo.it/evento/20
+ 26-12-19-neve-spettacolo/
+URL:https://eventibergamo.it/evento/2026-12-19-neve-spettacolo/
 END:VEVENT
 BEGIN:VEVENT
 UID:2026-12-19-laqua@eventibergamo.it
@@ -1726,6 +1737,18 @@ LOCATION:Teatro Renzo Vescovi\, Bergamo
 DESCRIPTION:Ingresso gratis. Orari e fonte: https://eventibergamo.it/event
  o/2026-12-19-laqua/
 URL:https://eventibergamo.it/evento/2026-12-19-laqua/
+END:VEVENT
+BEGIN:VEVENT
+UID:2026-12-19-il-cielo-di-santa-lucia-spettacolo@eventibergamo.it
+DTSTAMP:20261219T122000Z
+DTSTART:20261219T160000Z
+DTEND:20261219T180000Z
+SUMMARY:Il Cielo di Santa Lucia Spettacolo
+LOCATION:Teatro Monsignor Tomasini\, Clusone
+DESCRIPTION:Prezzo n.d.. Orari e fonte: https://eventibergamo.it/evento/20
+ 26-12-19-il-cielo-di-santa-lucia-spettacolo/
+URL:https://eventibergamo.it/evento/2026-12-19-il-cielo-di-santa-lucia-spe
+ ttacolo/
 END:VEVENT
 BEGIN:VEVENT
 UID:2026-12-19-aperitivo-con-delitto@eventibergamo.it
@@ -1831,6 +1854,17 @@ DESCRIPTION:Prezzo n.d.. Orari e fonte: https://eventibergamo.it/evento/20
  26-12-19-dialettale-ol-sangh-stremit/
 URL:https://eventibergamo.it/evento/2026-12-19-dialettale-ol-sangh-stremit
  /
+END:VEVENT
+BEGIN:VEVENT
+UID:2026-12-19-quiz-il-cervellone@eventibergamo.it
+DTSTAMP:20261219T122000Z
+DTSTART:20261219T203000Z
+DTEND:20261219T225900Z
+SUMMARY:Quiz Il Cervellone
+LOCATION:Pancafè\, Albino
+DESCRIPTION:Prezzo n.d.. Orari e fonte: https://eventibergamo.it/evento/20
+ 26-12-19-quiz-il-cervellone/
+URL:https://eventibergamo.it/evento/2026-12-19-quiz-il-cervellone/
 END:VEVENT
 BEGIN:VEVENT
 UID:2026-12-20-a-suisio-in-scena-a-christmas-carol@eventibergamo.it
@@ -2064,18 +2098,6 @@ URL:https://eventibergamo.it/evento/2026-12-26-un-bambino-diventato-papa-s
  pettacolo/
 END:VEVENT
 BEGIN:VEVENT
-UID:2026-12-27-a-valtorta-in-scena-tutto-gratis-al-primo@eventibergamo.it
-DTSTAMP:20261218T121300Z
-DTSTART;VALUE=DATE:20261227
-DTEND;VALUE=DATE:20261228
-SUMMARY:A Valtorta in scena “Tutto gratis al primo”
-LOCATION:Valtorta
-DESCRIPTION:Prezzo n.d.. Orari e fonte: https://eventibergamo.it/evento/20
- 26-12-27-a-valtorta-in-scena-tutto-gratis-al-primo/
-URL:https://eventibergamo.it/evento/2026-12-27-a-valtorta-in-scena-tutto-g
- ratis-al-primo/
-END:VEVENT
-BEGIN:VEVENT
 UID:2026-12-27-burattini-baraca-e-borati@eventibergamo.it
 DTSTAMP:20261214T121100Z
 DTSTART:20261227T133000Z
@@ -2121,6 +2143,18 @@ DESCRIPTION:Prezzo n.d.. Orari e fonte: https://eventibergamo.it/evento/20
  26-12-27-arrivederci-amore-ciao-lanima-e-il-gelato/
 URL:https://eventibergamo.it/evento/2026-12-27-arrivederci-amore-ciao-lani
  ma-e-il-gelato/
+END:VEVENT
+BEGIN:VEVENT
+UID:2026-12-27-tutto-gratis-al-primo-commedia@eventibergamo.it
+DTSTAMP:20261219T122000Z
+DTSTART:20261227T200000Z
+DTEND:20261227T225900Z
+SUMMARY:Tutto gratis al primo Commedia
+LOCATION:Via Papa Giovanni XXIII\, Valtorta
+DESCRIPTION:Prezzo n.d.. Orari e fonte: https://eventibergamo.it/evento/20
+ 26-12-27-tutto-gratis-al-primo-commedia/
+URL:https://eventibergamo.it/evento/2026-12-27-tutto-gratis-al-primo-comme
+ dia/
 END:VEVENT
 BEGIN:VEVENT
 UID:2026-12-28-il-sistema-solare-al-planetario@eventibergamo.it
@@ -2264,5 +2298,17 @@ DESCRIPTION:Da 57€. Orari e fonte: https://eventibergamo.it/evento/2026-
  12-31-katia-follesa-speciale-capodanno/
 URL:https://eventibergamo.it/evento/2026-12-31-katia-follesa-speciale-capo
  danno/
+END:VEVENT
+BEGIN:VEVENT
+UID:2027-01-01-pirotecnico-musicale-spettacolo@eventibergamo.it
+DTSTAMP:20261219T122000Z
+DTSTART:20270101T183000Z
+DTEND:20270101T193000Z
+SUMMARY:Pirotecnico Musicale Spettacolo
+LOCATION:Comune Di Ponte San Pietro\, Ponte San Pietro
+DESCRIPTION:Prezzo n.d.. Orari e fonte: https://eventibergamo.it/evento/20
+ 27-01-01-pirotecnico-musicale-spettacolo/
+URL:https://eventibergamo.it/evento/2027-01-01-pirotecnico-musicale-spetta
+ colo/
 END:VEVENT
 END:VCALENDAR

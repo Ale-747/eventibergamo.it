@@ -8,17 +8,6 @@ X-WR-TIMEZONE:Europe/Rome
 REFRESH-INTERVAL;VALUE=DURATION:PT12H
 X-PUBLISHED-TTL:PT12H
 BEGIN:VEVENT
-UID:2026-11-18-almenno-divino@eventibergamo.it
-DTSTAMP:20261118T000000Z
-DTSTART:20261118T190000Z
-DTEND:20261118T210000Z
-SUMMARY:Almenno Divino
-LOCATION:Sala delle Associazioni\, Almenno San Bartolomeo
-DESCRIPTION:Da 30€. Orari e fonte: https://eventibergamo.it/2026/11/18-m
- ercoledi/
-URL:https://eventibergamo.it/2026/11/18-mercoledi/
-END:VEVENT
-BEGIN:VEVENT
 UID:2026-11-19-il-lato-buono-dell-autunno@eventibergamo.it
 DTSTAMP:20261119T000000Z
 DTSTART:20261119T180000Z
@@ -980,17 +969,6 @@ DESCRIPTION:Ingresso gratis. Orari e fonte: https://eventibergamo.it/event
 URL:https://eventibergamo.it/evento/2026-12-20-musica-26-sapori/
 END:VEVENT
 BEGIN:VEVENT
-UID:2026-12-20-christmas-party@eventibergamo.it
-DTSTAMP:20261217T121300Z
-DTSTART:20261220T170000Z
-DTEND:20261220T190000Z
-SUMMARY:Christmas Party
-LOCATION:Eleven 11\, Bonate Sotto
-DESCRIPTION:Ingresso gratis. Orari e fonte: https://eventibergamo.it/event
- o/2026-12-20-christmas-party/
-URL:https://eventibergamo.it/evento/2026-12-20-christmas-party/
-END:VEVENT
-BEGIN:VEVENT
 UID:2026-12-20-aperitivo-martini-discoteca-bobadilla@eventibergamo.it
 DTSTAMP:20261216T121400Z
 DTSTART:20261220T180000Z
@@ -1157,8 +1135,8 @@ DTSTART:20261225T183000Z
 DTEND:20261225T203000Z
 SUMMARY:La cena degli avanzi
 LOCATION:CSA Pacì Paciana\, Bergamo
-DESCRIPTION:Prezzo n.d.. Orari e fonte: https://eventibergamo.it/evento/20
- 26-12-25-la-cena-degli-avanzi/
+DESCRIPTION:5€. Orari e fonte: https://eventibergamo.it/evento/2026-12-2
+ 5-la-cena-degli-avanzi/
 URL:https://eventibergamo.it/evento/2026-12-25-la-cena-degli-avanzi/
 END:VEVENT
 BEGIN:VEVENT
@@ -1203,8 +1181,8 @@ DTSTART:20261226T191500Z
 DTEND:20261226T225900Z
 SUMMARY:Santo Stefano alla Cascina
 LOCATION:Cascina del Sole\, Carobbio degli Angeli
-DESCRIPTION:Prezzo n.d.. Orari e fonte: https://eventibergamo.it/evento/20
- 26-12-26-santo-stefano-alla-cascina/
+DESCRIPTION:35€. Orari e fonte: https://eventibergamo.it/evento/2026-12-
+ 26-santo-stefano-alla-cascina/
 URL:https://eventibergamo.it/evento/2026-12-26-santo-stefano-alla-cascina/
 END:VEVENT
 BEGIN:VEVENT
@@ -1381,6 +1359,17 @@ DESCRIPTION:60€. Orari e fonte: https://eventibergamo.it/evento/2026-12-
  31-the-golden-night-cenone-di-capodanno/
 URL:https://eventibergamo.it/evento/2026-12-31-the-golden-night-cenone-di-
  capodanno/
+END:VEVENT
+BEGIN:VEVENT
+UID:2026-12-31-capodanno-in-officina@eventibergamo.it
+DTSTAMP:20261219T122000Z
+DTSTART;VALUE=DATE:20261231
+DTEND;VALUE=DATE:20270101
+SUMMARY:Capodanno in Officina
+LOCATION:Officina Panarari\, Treviglio
+DESCRIPTION:Prezzo n.d.. Orari e fonte: https://eventibergamo.it/evento/20
+ 26-12-31-capodanno-in-officina/
+URL:https://eventibergamo.it/evento/2026-12-31-capodanno-in-officina/
 END:VEVENT
 BEGIN:VEVENT
 UID:2026-12-31-new-year-night@eventibergamo.it

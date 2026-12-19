@@ -8,61 +8,6 @@ X-WR-TIMEZONE:Europe/Rome
 REFRESH-INTERVAL;VALUE=DURATION:PT12H
 X-PUBLISHED-TTL:PT12H
 BEGIN:VEVENT
-UID:2026-11-18-il-quaderno-di-tommaso@eventibergamo.it
-DTSTAMP:20261118T000000Z
-DTSTART:20261118T140000Z
-DTEND:20261118T160000Z
-SUMMARY:Il quaderno di Tommaso
-LOCATION:Cinema San Marco\, Bergamo
-DESCRIPTION:Ingresso gratis. Orari e fonte: https://eventibergamo.it/2026/
- 11/18-mercoledi/
-URL:https://eventibergamo.it/2026/11/18-mercoledi/
-END:VEVENT
-BEGIN:VEVENT
-UID:2026-11-18-buon-viaggio-marie@eventibergamo.it
-DTSTAMP:20261118T000000Z
-DTSTART:20261118T194500Z
-DTEND:20261118T214500Z
-SUMMARY:Buon viaggio\, Marie
-LOCATION:Cinema Teatro Loverini\, Gandino
-DESCRIPTION:6€. Orari e fonte: https://eventibergamo.it/2026/11/18-merco
- ledi/
-URL:https://eventibergamo.it/2026/11/18-mercoledi/
-END:VEVENT
-BEGIN:VEVENT
-UID:2026-11-18-non-moriro-di-fame@eventibergamo.it
-DTSTAMP:20261118T000000Z
-DTSTART:20261118T194500Z
-DTEND:20261118T214500Z
-SUMMARY:Non morirò di fame
-LOCATION:Anteo spazioCinema\, Treviglio
-DESCRIPTION:3€. Orari e fonte: https://eventibergamo.it/2026/11/18-merco
- ledi/
-URL:https://eventibergamo.it/2026/11/18-mercoledi/
-END:VEVENT
-BEGIN:VEVENT
-UID:2026-11-18-l-essere-amato@eventibergamo.it
-DTSTAMP:20261118T000000Z
-DTSTART:20261118T200000Z
-DTEND:20261118T220000Z
-SUMMARY:L'essere amato
-LOCATION:Lo Schermo Bianco\, Bergamo
-DESCRIPTION:Prezzo n.d.. Orari e fonte: https://eventibergamo.it/2026/11/1
- 8-mercoledi/
-URL:https://eventibergamo.it/2026/11/18-mercoledi/
-END:VEVENT
-BEGIN:VEVENT
-UID:2026-11-18-il-canto-della-foresta@eventibergamo.it
-DTSTAMP:20261118T000000Z
-DTSTART:20261118T200000Z
-DTEND:20261118T220000Z
-SUMMARY:Il canto della foresta
-LOCATION:CULT! Sala dell'Orologio\, Bergamo
-DESCRIPTION:Prezzo n.d.. Orari e fonte: https://eventibergamo.it/2026/11/1
- 8-mercoledi/
-URL:https://eventibergamo.it/2026/11/18-mercoledi/
-END:VEVENT
-BEGIN:VEVENT
 UID:2026-11-19-gianni-amelio-la-regia@eventibergamo.it
 DTSTAMP:20261119T000000Z
 DTSTART:20261119T194500Z
@@ -551,6 +496,17 @@ DESCRIPTION:Prezzo n.d.. Orari e fonte: https://eventibergamo.it/evento/20
 URL:https://eventibergamo.it/evento/2026-12-19-la-notte-delle-fragole/
 END:VEVENT
 BEGIN:VEVENT
+UID:2026-12-19-natale-al-cinema@eventibergamo.it
+DTSTAMP:20261219T122000Z
+DTSTART:20261219T194500Z
+DTEND:20261219T214500Z
+SUMMARY:Natale al cinema
+LOCATION:Cineteatro Agorà\, Mozzo
+DESCRIPTION:7€. Orari e fonte: https://eventibergamo.it/evento/2026-12-1
+ 9-natale-al-cinema/
+URL:https://eventibergamo.it/evento/2026-12-19-natale-al-cinema/
+END:VEVENT
+BEGIN:VEVENT
 UID:2026-12-20-la-notte-delle-fragole@eventibergamo.it
 DTSTAMP:20261216T121400Z
 DTSTART:20261220T150000Z
@@ -639,5 +595,16 @@ LOCATION:Cineteca\, Ardesio
 DESCRIPTION:Prezzo n.d.. Orari e fonte: https://eventibergamo.it/evento/20
  26-12-29-natale-in-cineteca/
 URL:https://eventibergamo.it/evento/2026-12-29-natale-in-cineteca/
+END:VEVENT
+BEGIN:VEVENT
+UID:2027-01-01-bentornati-al-sud@eventibergamo.it
+DTSTAMP:20261219T122000Z
+DTSTART:20270101T194500Z
+DTEND:20270101T220000Z
+SUMMARY:Bentornati al Sud
+LOCATION:Auditorium San Zeno\, Osio Sopra
+DESCRIPTION:Prezzo n.d.. Orari e fonte: https://eventibergamo.it/evento/20
+ 27-01-01-bentornati-al-sud/
+URL:https://eventibergamo.it/evento/2027-01-01-bentornati-al-sud/
 END:VEVENT
 END:VCALENDAR
