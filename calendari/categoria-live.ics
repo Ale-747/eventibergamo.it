@@ -8,50 +8,6 @@ X-WR-TIMEZONE:Europe/Rome
 REFRESH-INTERVAL;VALUE=DURATION:PT12H
 X-PUBLISHED-TTL:PT12H
 BEGIN:VEVENT
-UID:2026-11-19-back-to-the-80s@eventibergamo.it
-DTSTAMP:20261119T000000Z
-DTSTART;VALUE=DATE:20261119
-DTEND;VALUE=DATE:20261120
-SUMMARY:Back To The 80s
-LOCATION:Teatro Gavazzeni\, Seriate
-DESCRIPTION:Prezzo n.d.. Orari e fonte: https://eventibergamo.it/2026/11/1
- 9-giovedi/
-URL:https://eventibergamo.it/2026/11/19-giovedi/
-END:VEVENT
-BEGIN:VEVENT
-UID:2026-11-19-giorgio-canali-rossosolo-live@eventibergamo.it
-DTSTAMP:20261119T000000Z
-DTSTART:20261119T190000Z
-DTEND:20261119T210000Z
-SUMMARY:Giorgio Canali: Rossosolo Live
-LOCATION:NXT Station\, Bergamo
-DESCRIPTION:Ingresso gratis. Orari e fonte: https://eventibergamo.it/2026/
- 11/19-giovedi/
-URL:https://eventibergamo.it/2026/11/19-giovedi/
-END:VEVENT
-BEGIN:VEVENT
-UID:2026-11-19-gala-gianandrea-gavazzeni@eventibergamo.it
-DTSTAMP:20261119T000000Z
-DTSTART:20261119T193000Z
-DTEND:20261119T213000Z
-SUMMARY:Gala Gianandrea Gavazzeni
-LOCATION:Teatro Donizetti\, Bergamo
-DESCRIPTION:Prezzo n.d.. Orari e fonte: https://eventibergamo.it/2026/11/1
- 9-giovedi/
-URL:https://eventibergamo.it/2026/11/19-giovedi/
-END:VEVENT
-BEGIN:VEVENT
-UID:2026-11-19-le-belle-epoque-in-concerto@eventibergamo.it
-DTSTAMP:20261119T000000Z
-DTSTART:20261119T200000Z
-DTEND:20261119T220000Z
-SUMMARY:Le Belle Epoque in concerto
-LOCATION:Revel\, Treviglio
-DESCRIPTION:Prezzo n.d.. Orari e fonte: https://eventibergamo.it/2026/11/1
- 9-giovedi/
-URL:https://eventibergamo.it/2026/11/19-giovedi/
-END:VEVENT
-BEGIN:VEVENT
 UID:2026-11-20-spacca-molto-spacca-male@eventibergamo.it
 DTSTAMP:20261120T000000Z
 DTSTART;VALUE=DATE:20261120
@@ -3895,18 +3851,6 @@ URL:https://eventibergamo.it/evento/2026-12-20-prismabanda-street-band-in-
  concerto/
 END:VEVENT
 BEGIN:VEVENT
-UID:2026-12-20-rosencratz-e-guildenstern-sono-morti@eventibergamo.it
-DTSTAMP:20261207T161500Z
-DTSTART:20261220T143000Z
-DTEND:20261220T163000Z
-SUMMARY:Rosencrantz e Guildenstern sono morti Spettacolo
-LOCATION:Teatro Donizetti\, Bergamo
-DESCRIPTION:45€. Orari e fonte: https://eventibergamo.it/evento/2026-12-
- 20-rosencratz-e-guildenstern-sono-morti/
-URL:https://eventibergamo.it/evento/2026-12-20-rosencratz-e-guildenstern-s
- ono-morti/
-END:VEVENT
-BEGIN:VEVENT
 UID:2026-12-20-scambio-di-auguri-a-rovetta@eventibergamo.it
 DTSTAMP:20261207T161500Z
 DTSTART:20261220T143000Z
@@ -3931,18 +3875,6 @@ URL:https://eventibergamo.it/evento/2026-12-20-cornamuse-celtiche-in-conce
  rto/
 END:VEVENT
 BEGIN:VEVENT
-UID:2026-12-20-i-segreti-di-babbo-natale-spettacolo@eventibergamo.it
-DTSTAMP:20261207T161500Z
-DTSTART:20261220T153000Z
-DTEND:20261220T170000Z
-SUMMARY:I Segreti di Babbo Natale Spettacolo
-LOCATION:Teatro di Loreto\, Bergamo
-DESCRIPTION:7€. Orari e fonte: https://eventibergamo.it/evento/2026-12-2
- 0-i-segreti-di-babbo-natale-spettacolo/
-URL:https://eventibergamo.it/evento/2026-12-20-i-segreti-di-babbo-natale-s
- pettacolo/
-END:VEVENT
-BEGIN:VEVENT
 UID:2026-12-20-irene-sacchetti-e-fabio-bussola-in-concerto@eventibergamo.i
  t
 DTSTAMP:20261217T121300Z
@@ -3960,8 +3892,8 @@ UID:2026-12-20-voodoo-mars@eventibergamo.it
 DTSTAMP:20261216T121400Z
 DTSTART:20261220T160000Z
 DTEND:20261220T180000Z
-SUMMARY:VooDoo Mars in concerto
-LOCATION:Piazzale degli Alpini\, Bergamo
+SUMMARY:Voodoo Mars
+LOCATION:NXT Station\, Bergamo
 DESCRIPTION:Ingresso gratis. Orari e fonte: https://eventibergamo.it/event
  o/2026-12-20-voodoo-mars/
 URL:https://eventibergamo.it/evento/2026-12-20-voodoo-mars/
@@ -3971,7 +3903,7 @@ UID:2026-12-20-i-piccoli-musici-in-concerto@eventibergamo.it
 DTSTAMP:20261207T161500Z
 DTSTART:20261220T193000Z
 DTEND:20261220T213000Z
-SUMMARY:I Piccoli Musici in concerto
+SUMMARY:Concerto di Natale con I Piccoli Musici
 LOCATION:Cineteatro Sorriso\, Gorle
 DESCRIPTION:Ingresso gratis. Orari e fonte: https://eventibergamo.it/event
  o/2026-12-20-i-piccoli-musici-in-concerto/
@@ -4038,28 +3970,15 @@ URL:https://eventibergamo.it/evento/2026-12-20-tributo-fabrizio-de-andre-c
  ontrocanto/
 END:VEVENT
 BEGIN:VEVENT
-UID:2026-12-20-christmas-in-red-concerto-di-natale-dell-ass-musicale-doni@
- eventibergamo.it
-DTSTAMP:20261212T121000Z
-DTSTART:20261220T194500Z
-DTEND:20261220T214500Z
-SUMMARY:Christmas in Red. Concerto di Natale dell'Ass. Musicale Doni
-LOCATION:TNT Teatro Nuovo Treviglio\, Treviglio
-DESCRIPTION:10€. Orari e fonte: https://eventibergamo.it/evento/2026-12-
- 20-christmas-in-red-concerto-di-natale-dell-ass-musicale-doni/
-URL:https://eventibergamo.it/evento/2026-12-20-christmas-in-red-concerto-d
- i-natale-dell-ass-musicale-doni/
-END:VEVENT
-BEGIN:VEVENT
-UID:2026-12-20-atalanta-napoli@eventibergamo.it
+UID:2026-12-20-christmas-in-red@eventibergamo.it
 DTSTAMP:20261211T121000Z
 DTSTART:20261220T194500Z
 DTEND:20261220T214500Z
-SUMMARY:Atalanta – Napoli
-LOCATION:New Balance Arena\, Bergamo
-DESCRIPTION:Prezzo n.d.. Orari e fonte: https://eventibergamo.it/evento/20
- 26-12-20-atalanta-napoli/
-URL:https://eventibergamo.it/evento/2026-12-20-atalanta-napoli/
+SUMMARY:Christmas in Red
+LOCATION:TNT - Teatro Nuovo Treviglio\, Treviglio
+DESCRIPTION:10€. Orari e fonte: https://eventibergamo.it/evento/2026-12-
+ 20-christmas-in-red/
+URL:https://eventibergamo.it/evento/2026-12-20-christmas-in-red/
 END:VEVENT
 BEGIN:VEVENT
 UID:2026-12-20-drammatico-trio@eventibergamo.it
@@ -4077,8 +3996,8 @@ UID:2026-12-20-tributo-abba-abbaclub@eventibergamo.it
 DTSTAMP:20261207T161500Z
 DTSTART:20261220T203000Z
 DTEND:20261220T225900Z
-SUMMARY:Tributo Abba AbbaClub
-LOCATION:Torcio’S Pizza DRINK&FOOD\, Villa di Serio
+SUMMARY:ABBA Club - tributo agli ABBA
+LOCATION:Torcio's Live\, Villa di Serio
 DESCRIPTION:Ingresso gratis. Orari e fonte: https://eventibergamo.it/event
  o/2026-12-20-tributo-abba-abbaclub/
 URL:https://eventibergamo.it/evento/2026-12-20-tributo-abba-abbaclub/
@@ -4117,6 +4036,28 @@ DESCRIPTION:Prezzo n.d.. Orari e fonte: https://eventibergamo.it/evento/20
  26-12-21-greta-caserta-quintet-brass-mousike/
 URL:https://eventibergamo.it/evento/2026-12-21-greta-caserta-quintet-brass
  -mousike/
+END:VEVENT
+BEGIN:VEVENT
+UID:2026-12-22-allegra-baracca@eventibergamo.it
+DTSTAMP:20261220T121100Z
+DTSTART;VALUE=DATE:20261222
+DTEND;VALUE=DATE:20261223
+SUMMARY:Allegra Baracca
+LOCATION:Ink Pub\, Bergamo
+DESCRIPTION:Prezzo n.d.. Orari e fonte: https://eventibergamo.it/evento/20
+ 26-12-22-allegra-baracca/
+URL:https://eventibergamo.it/evento/2026-12-22-allegra-baracca/
+END:VEVENT
+BEGIN:VEVENT
+UID:2026-12-22-tazzamista-a-squarcingola@eventibergamo.it
+DTSTAMP:20261220T121100Z
+DTSTART;VALUE=DATE:20261222
+DTEND;VALUE=DATE:20261223
+SUMMARY:Tazzamista a Squarcingola
+LOCATION:Barry's\, Bergamo
+DESCRIPTION:Prezzo n.d.. Orari e fonte: https://eventibergamo.it/evento/20
+ 26-12-22-tazzamista-a-squarcingola/
+URL:https://eventibergamo.it/evento/2026-12-22-tazzamista-a-squarcingola/
 END:VEVENT
 BEGIN:VEVENT
 UID:2026-12-23-american-christmas-rock-party@eventibergamo.it
@@ -4278,6 +4219,19 @@ DESCRIPTION:Prezzo n.d.. Orari e fonte: https://eventibergamo.it/evento/20
 URL:https://eventibergamo.it/evento/2026-12-25-dickies-in-concerto/
 END:VEVENT
 BEGIN:VEVENT
+UID:2026-12-26-serata-karaoke-e-musica-con-stefania-e-luca@eventibergamo.i
+ t
+DTSTAMP:20261220T121100Z
+DTSTART;VALUE=DATE:20261226
+DTEND;VALUE=DATE:20261227
+SUMMARY:Serata Karaoke e Musica con Stefania e Luca
+LOCATION:Oasi Fiorita\, Villongo
+DESCRIPTION:Prezzo n.d.. Orari e fonte: https://eventibergamo.it/evento/20
+ 26-12-26-serata-karaoke-e-musica-con-stefania-e-luca/
+URL:https://eventibergamo.it/evento/2026-12-26-serata-karaoke-e-musica-con
+ -stefania-e-luca/
+END:VEVENT
+BEGIN:VEVENT
 UID:2026-12-26-la-casa-bergamasca-di-babbo-natale@eventibergamo.it
 DTSTAMP:20261213T120700Z
 DTSTART:20261226T130000Z
@@ -4346,6 +4300,17 @@ URL:https://eventibergamo.it/evento/2026-12-26-concerto-di-santo-stefano-c
  lusone/
 END:VEVENT
 BEGIN:VEVENT
+UID:2026-12-26-concerto-di-natale-2026@eventibergamo.it
+DTSTAMP:20261220T121100Z
+DTSTART:20261226T194500Z
+DTEND:20261226T214500Z
+SUMMARY:Concerto di Natale 2026
+LOCATION:Sovere
+DESCRIPTION:Prezzo n.d.. Orari e fonte: https://eventibergamo.it/evento/20
+ 26-12-26-concerto-di-natale-2026/
+URL:https://eventibergamo.it/evento/2026-12-26-concerto-di-natale-2026/
+END:VEVENT
+BEGIN:VEVENT
 UID:2026-12-26-belzebass-dawless-techno-live-set@eventibergamo.it
 DTSTAMP:20261211T160700Z
 DTSTART:20261226T200000Z
@@ -4371,23 +4336,12 @@ URL:https://eventibergamo.it/evento/2026-12-26-nxtmas-nights-the-bonebreak
  ers-e-the-goose-bumps/
 END:VEVENT
 BEGIN:VEVENT
-UID:2026-12-26-colpi-di-soul-discopasta@eventibergamo.it
-DTSTAMP:20261211T160700Z
-DTSTART:20261226T200000Z
-DTEND:20261226T225900Z
-SUMMARY:Colpi di Soul in concerto
-LOCATION:Ink Club\, Bergamo
-DESCRIPTION:Prezzo n.d.. Orari e fonte: https://eventibergamo.it/evento/20
- 26-12-26-colpi-di-soul-discopasta/
-URL:https://eventibergamo.it/evento/2026-12-26-colpi-di-soul-discopasta/
-END:VEVENT
-BEGIN:VEVENT
 UID:2026-12-26-radio-80-cover-band-anni-80@eventibergamo.it
 DTSTAMP:20261211T160700Z
 DTSTART:20261226T203000Z
 DTEND:20261226T225900Z
-SUMMARY:Radio 80 in concerto
-LOCATION:Torcio’S Pizza DRINK&FOOD\, Villa di Serio
+SUMMARY:Radio 80 - cover band anni 80
+LOCATION:Torcio's Live\, Villa di Serio
 DESCRIPTION:Prezzo n.d.. Orari e fonte: https://eventibergamo.it/evento/20
  26-12-26-radio-80-cover-band-anni-80/
 URL:https://eventibergamo.it/evento/2026-12-26-radio-80-cover-band-anni-80
@@ -4487,17 +4441,6 @@ URL:https://eventibergamo.it/evento/2026-12-27-concerto-di-natale-presezzo
  /
 END:VEVENT
 BEGIN:VEVENT
-UID:2026-12-27-la-conta-di-natale@eventibergamo.it
-DTSTAMP:20261211T160700Z
-DTSTART:20261227T150000Z
-DTEND:20261227T170000Z
-SUMMARY:La Conta di Natale\, Spettacolo
-LOCATION:Teatro Nuovo Treviglio\, Treviglio
-DESCRIPTION:7€. Orari e fonte: https://eventibergamo.it/evento/2026-12-2
- 7-la-conta-di-natale/
-URL:https://eventibergamo.it/evento/2026-12-27-la-conta-di-natale/
-END:VEVENT
-BEGIN:VEVENT
 UID:2026-12-27-nella-notte-la-luce@eventibergamo.it
 DTSTAMP:20261214T121100Z
 DTSTART:20261227T150000Z
@@ -4584,7 +4527,7 @@ UID:2026-12-27-overdrive-release-party-sisma@eventibergamo.it
 DTSTAMP:20261214T121100Z
 DTSTART:20261227T200000Z
 DTEND:20261227T225900Z
-SUMMARY:The Apes in concerto
+SUMMARY:Overdrive: release party Sisma
 LOCATION:Ink Club\, Bergamo
 DESCRIPTION:Prezzo n.d.. Orari e fonte: https://eventibergamo.it/evento/20
  26-12-27-overdrive-release-party-sisma/
@@ -4620,8 +4563,8 @@ UID:2026-12-27-tributo-883-mondo-max@eventibergamo.it
 DTSTAMP:20261214T121100Z
 DTSTART:20261227T203000Z
 DTEND:20261227T225900Z
-SUMMARY:Tributo 883 Mondo Max
-LOCATION:Torcio’S Pizza DRINK&FOOD\, Villa di Serio
+SUMMARY:Mondo Max - tributo a Max Pezzali
+LOCATION:Torcio's Live\, Villa di Serio
 DESCRIPTION:Prezzo n.d.. Orari e fonte: https://eventibergamo.it/evento/20
  26-12-27-tributo-883-mondo-max/
 URL:https://eventibergamo.it/evento/2026-12-27-tributo-883-mondo-max/
@@ -4639,15 +4582,17 @@ URL:https://eventibergamo.it/evento/2026-12-27-tambourine-hotel-in-concert
  o/
 END:VEVENT
 BEGIN:VEVENT
-UID:2026-12-28-a-christmas-carol@eventibergamo.it
-DTSTAMP:20261211T160700Z
-DTSTART:20261228T193000Z
-DTEND:20261228T220000Z
-SUMMARY:A Christmas Carol Musical
-LOCATION:ChorusLife Bergamo\, Bergamo
-DESCRIPTION:36€. Orari e fonte: https://eventibergamo.it/evento/2026-12-
- 28-a-christmas-carol/
-URL:https://eventibergamo.it/evento/2026-12-28-a-christmas-carol/
+UID:2026-12-28-paolo-winner-musica-anni-80-90-e-2000-karaoke-e-balli@event
+ ibergamo.it
+DTSTAMP:20261215T121400Z
+DTSTART:20261228T203000Z
+DTEND:20261228T225900Z
+SUMMARY:Paolo Winner: musica anni 80\, 90 e 2000\, karaoke e balli
+LOCATION:Ranch Cascina del Sole\, via Carducci 6\, Carobbio degli Angeli
+DESCRIPTION:18€. Orari e fonte: https://eventibergamo.it/evento/2026-12-
+ 28-paolo-winner-musica-anni-80-90-e-2000-karaoke-e-balli/
+URL:https://eventibergamo.it/evento/2026-12-28-paolo-winner-musica-anni-80
+ -90-e-2000-karaoke-e-balli/
 END:VEVENT
 BEGIN:VEVENT
 UID:2026-12-29-cena-cantata-con-tributo-celentano@eventibergamo.it
@@ -4791,7 +4736,7 @@ UID:2026-12-31-voglio-tornare-negli-anni-90-in-concerto@eventibergamo.it
 DTSTAMP:20261218T121300Z
 DTSTART:20261231T213000Z
 DTEND:20261231T225900Z
-SUMMARY:Voglio Tornare negli Anni 90 in concerto
+SUMMARY:Voglio tornare negli anni 90: Capodanno
 LOCATION:Piazzale degli Alpini\, Bergamo
 DESCRIPTION:Ingresso gratis. Orari e fonte: https://eventibergamo.it/event
  o/2026-12-31-voglio-tornare-negli-anni-90-in-concerto/
@@ -4855,5 +4800,29 @@ DESCRIPTION:Prezzo n.d.. Orari e fonte: https://eventibergamo.it/evento/20
  27-01-01-concerto-di-capodanno-bergamo-2/
 URL:https://eventibergamo.it/evento/2027-01-01-concerto-di-capodanno-berga
  mo-2/
+END:VEVENT
+BEGIN:VEVENT
+UID:2027-01-02-so-pure-alanis-morissette-tribute@eventibergamo.it
+DTSTAMP:20261220T121100Z
+DTSTART;VALUE=DATE:20270102
+DTEND;VALUE=DATE:20270103
+SUMMARY:So Pure: Alanis Morissette tribute
+LOCATION:Druso\, Ranica
+DESCRIPTION:Prezzo n.d.. Orari e fonte: https://eventibergamo.it/evento/20
+ 27-01-02-so-pure-alanis-morissette-tribute/
+URL:https://eventibergamo.it/evento/2027-01-02-so-pure-alanis-morissette-t
+ ribute/
+END:VEVENT
+BEGIN:VEVENT
+UID:2027-01-02-concerto-con-leslie-abbadini-in-quartetto@eventibergamo.it
+DTSTAMP:20261220T121100Z
+DTSTART:20270102T193000Z
+DTEND:20270102T213000Z
+SUMMARY:Concerto con Leslie Abbadini in quartetto
+LOCATION:Chiesa Parrocchiale\, Rovetta
+DESCRIPTION:Prezzo n.d.. Orari e fonte: https://eventibergamo.it/evento/20
+ 27-01-02-concerto-con-leslie-abbadini-in-quartetto/
+URL:https://eventibergamo.it/evento/2027-01-02-concerto-con-leslie-abbadin
+ i-in-quartetto/
 END:VEVENT
 END:VCALENDAR

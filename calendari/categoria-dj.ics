@@ -8,17 +8,6 @@ X-WR-TIMEZONE:Europe/Rome
 REFRESH-INTERVAL;VALUE=DURATION:PT12H
 X-PUBLISHED-TTL:PT12H
 BEGIN:VEVENT
-UID:2026-11-19-we-dance-batik-orio-by-juice@eventibergamo.it
-DTSTAMP:20261119T000000Z
-DTSTART;VALUE=DATE:20261119
-DTEND;VALUE=DATE:20261120
-SUMMARY:We Dance! Batik Orio by Juice!
-LOCATION:Batik / Food.Drink.Musik\, Orio al Serio
-DESCRIPTION:Prezzo n.d.. Orari e fonte: https://eventibergamo.it/2026/11/1
- 9-giovedi/
-URL:https://eventibergamo.it/2026/11/19-giovedi/
-END:VEVENT
-BEGIN:VEVENT
 UID:2026-11-20-unibg-party-w-l-opera@eventibergamo.it
 DTSTAMP:20261120T000000Z
 DTSTART:20261120T230000Z
@@ -4997,6 +4986,17 @@ DESCRIPTION:17€. Orari e fonte: https://eventibergamo.it/evento/2026-12-
 URL:https://eventibergamo.it/evento/2026-12-20-pitch/
 END:VEVENT
 BEGIN:VEVENT
+UID:2026-12-20-tribal-trance@eventibergamo.it
+DTSTAMP:20261220T121100Z
+DTSTART:20261220T170000Z
+DTEND:20261220T210000Z
+SUMMARY:Tribal Trance
+LOCATION:Ninfea Social Club\, Via G. Marconi 65\, Sorisole
+DESCRIPTION:Ingresso gratis. Orari e fonte: https://eventibergamo.it/event
+ o/2026-12-20-tribal-trance/
+URL:https://eventibergamo.it/evento/2026-12-20-tribal-trance/
+END:VEVENT
+BEGIN:VEVENT
 UID:2026-12-20-tranqi-sunday@eventibergamo.it
 DTSTAMP:20261211T121000Z
 DTSTART:20261220T173000Z
@@ -5044,10 +5044,10 @@ END:VEVENT
 BEGIN:VEVENT
 UID:2026-12-20-christmas-latin-party@eventibergamo.it
 DTSTAMP:20261214T121100Z
-DTSTART:20261220T210000Z
-DTEND:20261220T225900Z
-SUMMARY:LatinoAmericano con Steve Romei
-LOCATION:Queen Club\, Cassinone
+DTSTART:20261220T203000Z
+DTEND:20261221T003000Z
+SUMMARY:Christmas Latin Party
+LOCATION:Queen Club\, Seriate
 DESCRIPTION:10€. Orari e fonte: https://eventibergamo.it/evento/2026-12-
  20-christmas-latin-party/
 URL:https://eventibergamo.it/evento/2026-12-20-christmas-latin-party/
@@ -5186,8 +5186,8 @@ UID:2026-12-23-erci-dj@eventibergamo.it
 DTSTAMP:20261216T121400Z
 DTSTART:20261223T213000Z
 DTEND:20261223T225900Z
-SUMMARY:Musica Hit Commerciale con Dj Erci
-LOCATION:Baia Del Re\, Brignano Gera d'Adda
+SUMMARY:Erci DJ
+LOCATION:Baia\, Brignano Gera d'Adda
 DESCRIPTION:Prezzo n.d.. Orari e fonte: https://eventibergamo.it/evento/20
  26-12-23-erci-dj/
 URL:https://eventibergamo.it/evento/2026-12-23-erci-dj/
@@ -5557,6 +5557,17 @@ DESCRIPTION:Ingresso gratis. Orari e fonte: https://eventibergamo.it/event
 URL:https://eventibergamo.it/evento/2026-12-26-afro-music-con-dj-pedros/
 END:VEVENT
 BEGIN:VEVENT
+UID:2026-12-26-colpi-di-soul-discopasta@eventibergamo.it
+DTSTAMP:20261211T160700Z
+DTSTART:20261226T210000Z
+DTEND:20261227T010000Z
+SUMMARY:Colpi di Soul & Discopasta
+LOCATION:Ink Club\, Bergamo
+DESCRIPTION:Prezzo n.d.. Orari e fonte: https://eventibergamo.it/evento/20
+ 26-12-26-colpi-di-soul-discopasta/
+URL:https://eventibergamo.it/evento/2026-12-26-colpi-di-soul-discopasta/
+END:VEVENT
+BEGIN:VEVENT
 UID:2026-12-26-afro-story-con-dj-mauri@eventibergamo.it
 DTSTAMP:20261211T160700Z
 DTSTART:20261226T210000Z
@@ -5572,7 +5583,7 @@ UID:2026-12-26-side-a-vinyl-sessions-alexc@eventibergamo.it
 DTSTAMP:20261211T160700Z
 DTSTART:20261226T210000Z
 DTEND:20261226T225900Z
-SUMMARY:Musica Vinile con Dj AlexC
+SUMMARY:Side A Vinyl Sessions: AlexC.
 LOCATION:In Croissanteria Lab\, Carobbio degli Angeli
 DESCRIPTION:Prezzo n.d.. Orari e fonte: https://eventibergamo.it/evento/20
  26-12-26-side-a-vinyl-sessions-alexc/
@@ -5608,8 +5619,8 @@ UID:2026-12-26-erci-dj@eventibergamo.it
 DTSTAMP:20261216T121400Z
 DTSTART:20261226T213000Z
 DTEND:20261226T225900Z
-SUMMARY:Musica Hit Commerciale con Dj Erci
-LOCATION:Baia Del Re\, Brignano Gera d'Adda
+SUMMARY:Erci DJ
+LOCATION:Baia\, Brignano Gera d'Adda
 DESCRIPTION:Prezzo n.d.. Orari e fonte: https://eventibergamo.it/evento/20
  26-12-26-erci-dj/
 URL:https://eventibergamo.it/evento/2026-12-26-erci-dj/
@@ -5818,6 +5829,17 @@ URL:https://eventibergamo.it/evento/2026-12-30-musica-con-mega-club-albani
  a/
 END:VEVENT
 BEGIN:VEVENT
+UID:2026-12-31-nid-nye-party@eventibergamo.it
+DTSTAMP:20261220T121100Z
+DTSTART;VALUE=DATE:20261231
+DTEND;VALUE=DATE:20270101
+SUMMARY:NØID NYE Party
+LOCATION:Zero Club\, Via Evaristo Baschenis 9\, Bergamo
+DESCRIPTION:15€. Orari e fonte: https://eventibergamo.it/evento/2026-12-
+ 31-nid-nye-party/
+URL:https://eventibergamo.it/evento/2026-12-31-nid-nye-party/
+END:VEVENT
+BEGIN:VEVENT
 UID:2026-12-31-happy-new-year@eventibergamo.it
 DTSTAMP:20261218T121300Z
 DTSTART:20261231T230000Z
@@ -5923,25 +5945,12 @@ URL:https://eventibergamo.it/evento/2026-12-31-afro-con-djs-valo-vavi-sira
  /
 END:VEVENT
 BEGIN:VEVENT
-UID:2026-12-31-capodanno-latinoamericano-con-dj-steve-romei@eventibergamo.
- it
-DTSTAMP:20261218T121300Z
-DTSTART:20261231T210000Z
-DTEND:20261231T225900Z
-SUMMARY:Capodanno LatinoAmericano con Dj Steve Romei
-LOCATION:Decibel Club\, Chignolo D'isola
-DESCRIPTION:Da 15€. Orari e fonte: https://eventibergamo.it/evento/2026-
- 12-31-capodanno-latinoamericano-con-dj-steve-romei/
-URL:https://eventibergamo.it/evento/2026-12-31-capodanno-latinoamericano-c
- on-dj-steve-romei/
-END:VEVENT
-BEGIN:VEVENT
 UID:2026-12-31-capodanno-ritmo-latino-notte-latina-di-fine-anno@eventiberg
  amo.it
 DTSTAMP:20261218T121300Z
 DTSTART:20261231T210000Z
-DTEND:20261231T225900Z
-SUMMARY:LatinoAmericano con Dj Silva
+DTEND:20270101T030000Z
+SUMMARY:Capodanno Ritmo Latino: Notte Latina di Fine Anno
 LOCATION:Amadeus Dancing\, Urgnano
 DESCRIPTION:28€. Orari e fonte: https://eventibergamo.it/evento/2026-12-
  31-capodanno-ritmo-latino-notte-latina-di-fine-anno/
@@ -6049,5 +6058,39 @@ LOCATION:In Croissanteria Lab\, Carobbio degli Angeli
 DESCRIPTION:Prezzo n.d.. Orari e fonte: https://eventibergamo.it/evento/20
  27-01-01-afro-con-dj-mauri/
 URL:https://eventibergamo.it/evento/2027-01-01-afro-con-dj-mauri/
+END:VEVENT
+BEGIN:VEVENT
+UID:2027-01-02-apres-ski-metaphora@eventibergamo.it
+DTSTAMP:20261220T121100Z
+DTSTART;VALUE=DATE:20270102
+DTEND;VALUE=DATE:20270103
+SUMMARY:Après-ski: Metaphora
+LOCATION:Baita Belfud\, Foppolo
+DESCRIPTION:Prezzo n.d.. Orari e fonte: https://eventibergamo.it/evento/20
+ 27-01-02-apres-ski-metaphora/
+URL:https://eventibergamo.it/evento/2027-01-02-apres-ski-metaphora/
+END:VEVENT
+BEGIN:VEVENT
+UID:2027-01-02-winter-hot-night@eventibergamo.it
+DTSTAMP:20261220T121100Z
+DTSTART:20270102T230000Z
+DTEND:20270103T030000Z
+SUMMARY:Winter Hot Night
+LOCATION:Grizzly Disco Club\, Foppolo
+DESCRIPTION:Ingresso gratis. Orari e fonte: https://eventibergamo.it/event
+ o/2027-01-02-winter-hot-night/
+URL:https://eventibergamo.it/evento/2027-01-02-winter-hot-night/
+END:VEVENT
+BEGIN:VEVENT
+UID:2027-01-02-the-duo-that-kicks-off-the-year@eventibergamo.it
+DTSTAMP:20261220T121100Z
+DTSTART:20270102T220000Z
+DTEND:20270103T020000Z
+SUMMARY:The duo that kicks off the year
+LOCATION:Al Campe\, Isola di Fondra
+DESCRIPTION:Ingresso gratis. Orari e fonte: https://eventibergamo.it/event
+ o/2027-01-02-the-duo-that-kicks-off-the-year/
+URL:https://eventibergamo.it/evento/2027-01-02-the-duo-that-kicks-off-the-
+ year/
 END:VEVENT
 END:VCALENDAR

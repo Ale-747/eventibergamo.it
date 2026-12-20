@@ -8,28 +8,6 @@ X-WR-TIMEZONE:Europe/Rome
 REFRESH-INTERVAL;VALUE=DURATION:PT12H
 X-PUBLISHED-TTL:PT12H
 BEGIN:VEVENT
-UID:2026-11-19-sagra-dei-risotti@eventibergamo.it
-DTSTAMP:20261119T000000Z
-DTSTART:20261119T170000Z
-DTEND:20261119T190000Z
-SUMMARY:Sagra dei risotti
-LOCATION:NXT Station\, Bergamo
-DESCRIPTION:Ingresso gratis. Orari e fonte: https://eventibergamo.it/2026/
- 11/19-giovedi/
-URL:https://eventibergamo.it/2026/11/19-giovedi/
-END:VEVENT
-BEGIN:VEVENT
-UID:2026-11-19-giorgio-canali-rossosolo-live@eventibergamo.it
-DTSTAMP:20261119T000000Z
-DTSTART:20261119T190000Z
-DTEND:20261119T210000Z
-SUMMARY:Giorgio Canali: Rossosolo Live
-LOCATION:NXT Station\, Bergamo
-DESCRIPTION:Ingresso gratis. Orari e fonte: https://eventibergamo.it/2026/
- 11/19-giovedi/
-URL:https://eventibergamo.it/2026/11/19-giovedi/
-END:VEVENT
-BEGIN:VEVENT
 UID:2026-11-20-the-hazzard@eventibergamo.it
 DTSTAMP:20261120T000000Z
 DTSTART:20261120T190000Z
@@ -352,6 +330,17 @@ LOCATION:NXT Bergamo\, Bergamo
 DESCRIPTION:Ingresso gratis. Orari e fonte: https://eventibergamo.it/event
  o/2026-12-19-born-to-be-80s-christmas/
 URL:https://eventibergamo.it/evento/2026-12-19-born-to-be-80s-christmas/
+END:VEVENT
+BEGIN:VEVENT
+UID:2026-12-20-voodoo-mars@eventibergamo.it
+DTSTAMP:20261216T121400Z
+DTSTART:20261220T160000Z
+DTEND:20261220T180000Z
+SUMMARY:Voodoo Mars
+LOCATION:NXT Station\, Bergamo
+DESCRIPTION:Ingresso gratis. Orari e fonte: https://eventibergamo.it/event
+ o/2026-12-20-voodoo-mars/
+URL:https://eventibergamo.it/evento/2026-12-20-voodoo-mars/
 END:VEVENT
 BEGIN:VEVENT
 UID:2026-12-21-celebrazione-della-notte-di-yalda@eventibergamo.it

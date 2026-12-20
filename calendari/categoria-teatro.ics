@@ -8,17 +8,6 @@ X-WR-TIMEZONE:Europe/Rome
 REFRESH-INTERVAL;VALUE=DURATION:PT12H
 X-PUBLISHED-TTL:PT12H
 BEGIN:VEVENT
-UID:2026-11-19-federico-buffa-number-23@eventibergamo.it
-DTSTAMP:20261119T000000Z
-DTSTART:20261119T200000Z
-DTEND:20261119T220000Z
-SUMMARY:Federico Buffa: Number 23
-LOCATION:ChorusLife Arena\, Bergamo
-DESCRIPTION:Da 28€. Orari e fonte: https://eventibergamo.it/2026/11/19-g
- iovedi/
-URL:https://eventibergamo.it/2026/11/19-giovedi/
-END:VEVENT
-BEGIN:VEVENT
 UID:2026-11-20-le-convenienze-ed-inconvenienze-teatrali@eventibergamo.it
 DTSTAMP:20261120T000000Z
 DTSTART:20261120T190000Z
@@ -1928,6 +1917,18 @@ URL:https://eventibergamo.it/evento/2026-12-20-una-valle-di-artisti-scultu
  re-di-neve/
 END:VEVENT
 BEGIN:VEVENT
+UID:2026-12-20-punto-dono-ci-prendiamo-un-caffe@eventibergamo.it
+DTSTAMP:20261220T121100Z
+DTSTART:20261220T090000Z
+DTEND:20261220T110000Z
+SUMMARY:PUNTO DONO. Ci prendiamo un caffè?
+LOCATION:Bergamo
+DESCRIPTION:Prezzo n.d.. Orari e fonte: https://eventibergamo.it/evento/20
+ 26-12-20-punto-dono-ci-prendiamo-un-caffe/
+URL:https://eventibergamo.it/evento/2026-12-20-punto-dono-ci-prendiamo-un-
+ caffe/
+END:VEVENT
+BEGIN:VEVENT
 UID:2026-12-20-a-casa-di-una-stella@eventibergamo.it
 DTSTAMP:20261213T165000Z
 DTSTART:20261220T094500Z
@@ -1962,6 +1963,18 @@ DESCRIPTION:Prezzo n.d.. Orari e fonte: https://eventibergamo.it/evento/20
 URL:https://eventibergamo.it/evento/2026-12-20-casa-babbo-natale/
 END:VEVENT
 BEGIN:VEVENT
+UID:2026-12-20-rosencratz-e-guildenstern-sono-morti@eventibergamo.it
+DTSTAMP:20261207T161500Z
+DTSTART:20261220T143000Z
+DTEND:20261220T163000Z
+SUMMARY:Rosencratz e Guildenstern sono morti
+LOCATION:Teatro Donizetti\, Bergamo
+DESCRIPTION:45€. Orari e fonte: https://eventibergamo.it/evento/2026-12-
+ 20-rosencratz-e-guildenstern-sono-morti/
+URL:https://eventibergamo.it/evento/2026-12-20-rosencratz-e-guildenstern-s
+ ono-morti/
+END:VEVENT
+BEGIN:VEVENT
 UID:2026-12-20-il-filo-segreto-di-pinocchio-collodi-200@eventibergamo.it
 DTSTAMP:20261218T121300Z
 DTSTART:20261220T150000Z
@@ -1983,6 +1996,18 @@ LOCATION:Teatro degli Storti\, Alzano Lombardo
 DESCRIPTION:7€. Orari e fonte: https://eventibergamo.it/evento/2026-12-2
  0-canto-di-natale/
 URL:https://eventibergamo.it/evento/2026-12-20-canto-di-natale/
+END:VEVENT
+BEGIN:VEVENT
+UID:2026-12-20-i-segreti-di-babbo-natale-spettacolo@eventibergamo.it
+DTSTAMP:20261207T161500Z
+DTSTART:20261220T153000Z
+DTEND:20261220T163000Z
+SUMMARY:I segreti di Babbo Natale
+LOCATION:Teatro di Loreto\, Bergamo
+DESCRIPTION:7€. Orari e fonte: https://eventibergamo.it/evento/2026-12-2
+ 0-i-segreti-di-babbo-natale-spettacolo/
+URL:https://eventibergamo.it/evento/2026-12-20-i-segreti-di-babbo-natale-s
+ pettacolo/
 END:VEVENT
 BEGIN:VEVENT
 UID:2026-12-20-laqua@eventibergamo.it
@@ -2122,6 +2147,17 @@ URL:https://eventibergamo.it/evento/2026-12-27-il-mistero-della-stella-di-
  natale-al-planetario/
 END:VEVENT
 BEGIN:VEVENT
+UID:2026-12-27-la-conta-di-natale@eventibergamo.it
+DTSTAMP:20261211T160700Z
+DTSTART:20261227T150000Z
+DTEND:20261227T170000Z
+SUMMARY:La conta di Natale
+LOCATION:TNT - Teatro Nuovo Treviglio\, Treviglio
+DESCRIPTION:7€. Orari e fonte: https://eventibergamo.it/evento/2026-12-2
+ 7-la-conta-di-natale/
+URL:https://eventibergamo.it/evento/2026-12-27-la-conta-di-natale/
+END:VEVENT
+BEGIN:VEVENT
 UID:2026-12-27-mamma-e-papa-giochiamo@eventibergamo.it
 DTSTAMP:20261214T121100Z
 DTSTART:20261227T153000Z
@@ -2180,6 +2216,17 @@ DESCRIPTION:15€. Orari e fonte: https://eventibergamo.it/evento/2026-12-
  28-il-mistero-della-stella-di-natale-al-planetario/
 URL:https://eventibergamo.it/evento/2026-12-28-il-mistero-della-stella-di-
  natale-al-planetario/
+END:VEVENT
+BEGIN:VEVENT
+UID:2026-12-28-a-christmas-carol@eventibergamo.it
+DTSTAMP:20261211T160700Z
+DTSTART:20261228T193000Z
+DTEND:20261228T223000Z
+SUMMARY:A Christmas Carol
+LOCATION:ChorusLife Arena\, Bergamo
+DESCRIPTION:36€. Orari e fonte: https://eventibergamo.it/evento/2026-12-
+ 28-a-christmas-carol/
+URL:https://eventibergamo.it/evento/2026-12-28-a-christmas-carol/
 END:VEVENT
 BEGIN:VEVENT
 UID:2026-12-28-arrivederci-amore-ciao-lanima-e-il-gelato@eventibergamo.it
@@ -2310,5 +2357,17 @@ DESCRIPTION:Prezzo n.d.. Orari e fonte: https://eventibergamo.it/evento/20
  27-01-01-pirotecnico-musicale-spettacolo/
 URL:https://eventibergamo.it/evento/2027-01-01-pirotecnico-musicale-spetta
  colo/
+END:VEVENT
+BEGIN:VEVENT
+UID:2027-01-02-balletto-al-donizetti-in-scena-carmen@eventibergamo.it
+DTSTAMP:20261220T121100Z
+DTSTART;VALUE=DATE:20270102
+DTEND;VALUE=DATE:20270103
+SUMMARY:Balletto\, al Donizetti in scena “Carmen”
+LOCATION:Bergamo
+DESCRIPTION:Prezzo n.d.. Orari e fonte: https://eventibergamo.it/evento/20
+ 27-01-02-balletto-al-donizetti-in-scena-carmen/
+URL:https://eventibergamo.it/evento/2027-01-02-balletto-al-donizetti-in-sc
+ ena-carmen/
 END:VEVENT
 END:VCALENDAR

@@ -8,50 +8,6 @@ X-WR-TIMEZONE:Europe/Rome
 REFRESH-INTERVAL;VALUE=DURATION:PT12H
 X-PUBLISHED-TTL:PT12H
 BEGIN:VEVENT
-UID:2026-11-19-sagra-dei-risotti@eventibergamo.it
-DTSTAMP:20261119T000000Z
-DTSTART:20261119T170000Z
-DTEND:20261119T190000Z
-SUMMARY:Sagra dei risotti
-LOCATION:NXT Station\, Bergamo
-DESCRIPTION:Ingresso gratis. Orari e fonte: https://eventibergamo.it/2026/
- 11/19-giovedi/
-URL:https://eventibergamo.it/2026/11/19-giovedi/
-END:VEVENT
-BEGIN:VEVENT
-UID:2026-11-19-giorgio-canali-rossosolo-live@eventibergamo.it
-DTSTAMP:20261119T000000Z
-DTSTART:20261119T190000Z
-DTEND:20261119T210000Z
-SUMMARY:Giorgio Canali: Rossosolo Live
-LOCATION:NXT Station\, Bergamo
-DESCRIPTION:Ingresso gratis. Orari e fonte: https://eventibergamo.it/2026/
- 11/19-giovedi/
-URL:https://eventibergamo.it/2026/11/19-giovedi/
-END:VEVENT
-BEGIN:VEVENT
-UID:2026-11-19-uno-contro-tutti-simultanea-di-scacchi@eventibergamo.it
-DTSTAMP:20261119T000000Z
-DTSTART:20261119T193000Z
-DTEND:20261119T213000Z
-SUMMARY:Uno contro tutti: simultanea di scacchi
-LOCATION:Ninfea Social Club\, Sorisole
-DESCRIPTION:Ingresso gratis. Orari e fonte: https://eventibergamo.it/2026/
- 11/19-giovedi/
-URL:https://eventibergamo.it/2026/11/19-giovedi/
-END:VEVENT
-BEGIN:VEVENT
-UID:2026-11-19-gianni-amelio-la-regia@eventibergamo.it
-DTSTAMP:20261119T000000Z
-DTSTART:20261119T194500Z
-DTEND:20261119T214500Z
-SUMMARY:Gianni Amelio: la regia
-LOCATION:TNT - Teatro Nuovo Treviglio\, Treviglio
-DESCRIPTION:Ingresso gratis. Orari e fonte: https://eventibergamo.it/2026/
- 11/19-giovedi/
-URL:https://eventibergamo.it/2026/11/19-giovedi/
-END:VEVENT
-BEGIN:VEVENT
 UID:2026-11-20-spacca-molto-spacca-male@eventibergamo.it
 DTSTAMP:20261120T000000Z
 DTSTART;VALUE=DATE:20261120
@@ -8189,6 +8145,41 @@ DESCRIPTION:Ingresso gratis. Orari e fonte: https://eventibergamo.it/event
 URL:https://eventibergamo.it/evento/2026-12-20-il-vero-karaoke/
 END:VEVENT
 BEGIN:VEVENT
+UID:2026-12-20-mostra-natale-all-uncinetto@eventibergamo.it
+DTSTAMP:20261220T121100Z
+DTSTART;VALUE=DATE:20261220
+DTEND;VALUE=DATE:20261221
+SUMMARY:Mostra "Natale all'uncinetto"
+LOCATION:Pro Loco Grumello Del Monte\, Grumello del Monte
+DESCRIPTION:Ingresso gratis. Orari e fonte: https://eventibergamo.it/event
+ o/2026-12-20-mostra-natale-all-uncinetto/
+URL:https://eventibergamo.it/evento/2026-12-20-mostra-natale-all-uncinetto
+ /
+END:VEVENT
+BEGIN:VEVENT
+UID:2026-12-20-servire-la-vita-servire-la-pace@eventibergamo.it
+DTSTAMP:20261220T121100Z
+DTSTART;VALUE=DATE:20261220
+DTEND;VALUE=DATE:20261221
+SUMMARY:Servire la vita\, servire la pace
+LOCATION:Cineteatro San Fedele\, Calusco d'Adda
+DESCRIPTION:Ingresso gratis. Orari e fonte: https://eventibergamo.it/event
+ o/2026-12-20-servire-la-vita-servire-la-pace/
+URL:https://eventibergamo.it/evento/2026-12-20-servire-la-vita-servire-la-
+ pace/
+END:VEVENT
+BEGIN:VEVENT
+UID:2026-12-20-mostra-dei-presepi@eventibergamo.it
+DTSTAMP:20261220T121100Z
+DTSTART:20261220T063000Z
+DTEND:20261220T083000Z
+SUMMARY:Mostra dei presepi
+LOCATION:Basilica di San Martino\, Treviglio
+DESCRIPTION:Ingresso gratis. Orari e fonte: https://eventibergamo.it/event
+ o/2026-12-20-mostra-dei-presepi/
+URL:https://eventibergamo.it/evento/2026-12-20-mostra-dei-presepi/
+END:VEVENT
+BEGIN:VEVENT
 UID:2026-12-20-domenica-20-dicembre-villaggio-di-natale@eventibergamo.it
 DTSTAMP:20261210T121400Z
 DTSTART:20261220T080000Z
@@ -8216,14 +8207,25 @@ BEGIN:VEVENT
 UID:2026-12-20-metti-in-moto-la-solidarieta-auto-moto-raduno-solidale@even
  tibergamo.it
 DTSTAMP:20261210T121400Z
-DTSTART:20261220T090000Z
-DTEND:20261220T100000Z
-SUMMARY:Raduno Auto Moto Storiche
+DTSTART:20261220T080000Z
+DTEND:20261220T120000Z
+SUMMARY:Metti in moto la solidarietà: auto-moto raduno solidale
 LOCATION:Piazza Cameroni\, Treviglio
 DESCRIPTION:Ingresso gratis. Orari e fonte: https://eventibergamo.it/event
  o/2026-12-20-metti-in-moto-la-solidarieta-auto-moto-raduno-solidale/
 URL:https://eventibergamo.it/evento/2026-12-20-metti-in-moto-la-solidariet
  a-auto-moto-raduno-solidale/
+END:VEVENT
+BEGIN:VEVENT
+UID:2026-12-20-mostra-calendario-d-arte@eventibergamo.it
+DTSTAMP:20261220T121100Z
+DTSTART:20261220T080000Z
+DTEND:20261220T100000Z
+SUMMARY:Mostra Calendario d' Arte
+LOCATION:Palazzo Gallavresi\, Caravaggio
+DESCRIPTION:Ingresso gratis. Orari e fonte: https://eventibergamo.it/event
+ o/2026-12-20-mostra-calendario-d-arte/
+URL:https://eventibergamo.it/evento/2026-12-20-mostra-calendario-d-arte/
 END:VEVENT
 BEGIN:VEVENT
 UID:2026-12-20-col-cavolo-il-vegan-che-non-ti-aspetti@eventibergamo.it
@@ -8247,6 +8249,17 @@ LOCATION:Castello di Pagazzano\, Pagazzano
 DESCRIPTION:Ingresso gratis. Orari e fonte: https://eventibergamo.it/event
  o/2026-12-20-natale-in-castello/
 URL:https://eventibergamo.it/evento/2026-12-20-natale-in-castello/
+END:VEVENT
+BEGIN:VEVENT
+UID:2026-12-20-trame-alpine@eventibergamo.it
+DTSTAMP:20261220T121100Z
+DTSTART:20261220T090000Z
+DTEND:20261220T110000Z
+SUMMARY:Trame alpine
+LOCATION:Sala Portec\, Clusone
+DESCRIPTION:Ingresso gratis. Orari e fonte: https://eventibergamo.it/event
+ o/2026-12-20-trame-alpine/
+URL:https://eventibergamo.it/evento/2026-12-20-trame-alpine/
 END:VEVENT
 BEGIN:VEVENT
 UID:2026-12-20-be-stupid@eventibergamo.it
@@ -8341,6 +8354,17 @@ URL:https://eventibergamo.it/evento/2026-12-20-visita-guidata-a-mostra-mul
  tipla/
 END:VEVENT
 BEGIN:VEVENT
+UID:2026-12-20-mail-art-in-action@eventibergamo.it
+DTSTAMP:20261220T121100Z
+DTSTART:20261220T140000Z
+DTEND:20261220T160000Z
+SUMMARY:Mail Art in action
+LOCATION:Museo dei Tasso e della Storia postale\, Camerata Cornello
+DESCRIPTION:Ingresso gratis. Orari e fonte: https://eventibergamo.it/event
+ o/2026-12-20-mail-art-in-action/
+URL:https://eventibergamo.it/evento/2026-12-20-mail-art-in-action/
+END:VEVENT
+BEGIN:VEVENT
 UID:2026-12-20-un-canto-dincanto-va-su@eventibergamo.it
 DTSTAMP:20261207T161500Z
 DTSTART:20261220T143000Z
@@ -8350,6 +8374,17 @@ LOCATION:Centro storico\, Treviglio
 DESCRIPTION:Ingresso gratis. Orari e fonte: https://eventibergamo.it/event
  o/2026-12-20-un-canto-dincanto-va-su/
 URL:https://eventibergamo.it/evento/2026-12-20-un-canto-dincanto-va-su/
+END:VEVENT
+BEGIN:VEVENT
+UID:2026-12-20-l-attesa@eventibergamo.it
+DTSTAMP:20261220T121100Z
+DTSTART:20261220T150000Z
+DTEND:20261220T170000Z
+SUMMARY:L'attesa
+LOCATION:Biblioteca Centro Cultura Tullio Carrara\, Nembro
+DESCRIPTION:Ingresso gratis. Orari e fonte: https://eventibergamo.it/event
+ o/2026-12-20-l-attesa/
+URL:https://eventibergamo.it/evento/2026-12-20-l-attesa/
 END:VEVENT
 BEGIN:VEVENT
 UID:2026-12-20-laqua@eventibergamo.it
@@ -8390,11 +8425,22 @@ UID:2026-12-20-voodoo-mars@eventibergamo.it
 DTSTAMP:20261216T121400Z
 DTSTART:20261220T160000Z
 DTEND:20261220T180000Z
-SUMMARY:VooDoo Mars in concerto
-LOCATION:Piazzale degli Alpini\, Bergamo
+SUMMARY:Voodoo Mars
+LOCATION:NXT Station\, Bergamo
 DESCRIPTION:Ingresso gratis. Orari e fonte: https://eventibergamo.it/event
  o/2026-12-20-voodoo-mars/
 URL:https://eventibergamo.it/evento/2026-12-20-voodoo-mars/
+END:VEVENT
+BEGIN:VEVENT
+UID:2026-12-20-through-her-lens@eventibergamo.it
+DTSTAMP:20261220T121100Z
+DTSTART:20261220T160000Z
+DTEND:20261220T180000Z
+SUMMARY:Through Her Lens
+LOCATION:The Place\, Bergamo
+DESCRIPTION:Ingresso gratis. Orari e fonte: https://eventibergamo.it/event
+ o/2026-12-20-through-her-lens/
+URL:https://eventibergamo.it/evento/2026-12-20-through-her-lens/
 END:VEVENT
 BEGIN:VEVENT
 UID:2026-12-20-natale-in-jazz-2026@eventibergamo.it
@@ -8417,6 +8463,41 @@ LOCATION:Eleven 11\, Bonate Sotto
 DESCRIPTION:Ingresso gratis. Orari e fonte: https://eventibergamo.it/event
  o/2026-12-20-christmas-party/
 URL:https://eventibergamo.it/evento/2026-12-20-christmas-party/
+END:VEVENT
+BEGIN:VEVENT
+UID:2026-12-20-impronta-e-segno-i-sigilli-da-materia-a-documento@eventiber
+ gamo.it
+DTSTAMP:20261220T121100Z
+DTSTART:20261220T170000Z
+DTEND:20261220T190000Z
+SUMMARY:Impronta e Segno. I sigilli: da materia a documento
+LOCATION:Biblioteca Civica Angelo Mai di Bergamo\, Bergamo
+DESCRIPTION:Ingresso gratis. Orari e fonte: https://eventibergamo.it/event
+ o/2026-12-20-impronta-e-segno-i-sigilli-da-materia-a-documento/
+URL:https://eventibergamo.it/evento/2026-12-20-impronta-e-segno-i-sigilli-
+ da-materia-a-documento/
+END:VEVENT
+BEGIN:VEVENT
+UID:2026-12-20-krizia@eventibergamo.it
+DTSTAMP:20261220T121100Z
+DTSTART:20261220T170000Z
+DTEND:20261220T190000Z
+SUMMARY:Krizia
+LOCATION:Ex Ateneo - Città Alta\, Bergamo
+DESCRIPTION:Ingresso gratis. Orari e fonte: https://eventibergamo.it/event
+ o/2026-12-20-krizia/
+URL:https://eventibergamo.it/evento/2026-12-20-krizia/
+END:VEVENT
+BEGIN:VEVENT
+UID:2026-12-20-tribal-trance@eventibergamo.it
+DTSTAMP:20261220T121100Z
+DTSTART:20261220T170000Z
+DTEND:20261220T210000Z
+SUMMARY:Tribal Trance
+LOCATION:Ninfea Social Club\, Via G. Marconi 65\, Sorisole
+DESCRIPTION:Ingresso gratis. Orari e fonte: https://eventibergamo.it/event
+ o/2026-12-20-tribal-trance/
+URL:https://eventibergamo.it/evento/2026-12-20-tribal-trance/
 END:VEVENT
 BEGIN:VEVENT
 UID:2026-12-20-tranqi-sunday@eventibergamo.it
@@ -8451,6 +8532,17 @@ LOCATION:Zen Lounge Bar\, Romano di Lombardia
 DESCRIPTION:Ingresso gratis. Orari e fonte: https://eventibergamo.it/event
  o/2026-12-20-aperol-party/
 URL:https://eventibergamo.it/evento/2026-12-20-aperol-party/
+END:VEVENT
+BEGIN:VEVENT
+UID:2026-12-20-abitare-linverno@eventibergamo.it
+DTSTAMP:20261220T121100Z
+DTSTART:20261220T180000Z
+DTEND:20261220T200000Z
+SUMMARY:Abitare l’inverno
+LOCATION:Amoarte Sofi Gallery\, Bergamo
+DESCRIPTION:Ingresso gratis. Orari e fonte: https://eventibergamo.it/event
+ o/2026-12-20-abitare-linverno/
+URL:https://eventibergamo.it/evento/2026-12-20-abitare-linverno/
 END:VEVENT
 BEGIN:VEVENT
 UID:2026-12-20-sagra-polenta-brasato-e-stracotto@eventibergamo.it
@@ -8493,7 +8585,7 @@ UID:2026-12-20-i-piccoli-musici-in-concerto@eventibergamo.it
 DTSTAMP:20261207T161500Z
 DTSTART:20261220T193000Z
 DTEND:20261220T213000Z
-SUMMARY:I Piccoli Musici in concerto
+SUMMARY:Concerto di Natale con I Piccoli Musici
 LOCATION:Cineteatro Sorriso\, Gorle
 DESCRIPTION:Ingresso gratis. Orari e fonte: https://eventibergamo.it/event
  o/2026-12-20-i-piccoli-musici-in-concerto/
@@ -8527,8 +8619,8 @@ UID:2026-12-20-tributo-abba-abbaclub@eventibergamo.it
 DTSTAMP:20261207T161500Z
 DTSTART:20261220T203000Z
 DTEND:20261220T225900Z
-SUMMARY:Tributo Abba AbbaClub
-LOCATION:Torcio’S Pizza DRINK&FOOD\, Villa di Serio
+SUMMARY:ABBA Club - tributo agli ABBA
+LOCATION:Torcio's Live\, Villa di Serio
 DESCRIPTION:Ingresso gratis. Orari e fonte: https://eventibergamo.it/event
  o/2026-12-20-tributo-abba-abbaclub/
 URL:https://eventibergamo.it/evento/2026-12-20-tributo-abba-abbaclub/
@@ -9336,7 +9428,7 @@ UID:2026-12-31-voglio-tornare-negli-anni-90-in-concerto@eventibergamo.it
 DTSTAMP:20261218T121300Z
 DTSTART:20261231T213000Z
 DTEND:20261231T225900Z
-SUMMARY:Voglio Tornare negli Anni 90 in concerto
+SUMMARY:Voglio tornare negli anni 90: Capodanno
 LOCATION:Piazzale degli Alpini\, Bergamo
 DESCRIPTION:Ingresso gratis. Orari e fonte: https://eventibergamo.it/event
  o/2026-12-31-voglio-tornare-negli-anni-90-in-concerto/
@@ -9400,5 +9492,78 @@ DESCRIPTION:Ingresso gratis. Orari e fonte: https://eventibergamo.it/event
  o/2027-01-01-i-concerti-natalizi-di-treviolo-gran-gala-di-capodanno/
 URL:https://eventibergamo.it/evento/2027-01-01-i-concerti-natalizi-di-trev
  iolo-gran-gala-di-capodanno/
+END:VEVENT
+BEGIN:VEVENT
+UID:2027-01-02-bask-in-sieme-2027-a-grumello-del-monte-il-2-torneo-intern@
+ eventibergamo.it
+DTSTAMP:20261220T121100Z
+DTSTART;VALUE=DATE:20270102
+DTEND;VALUE=DATE:20270103
+SUMMARY:Bask-In-Sieme 2027: a Grumello del Monte il 2° Torneo Intern
+LOCATION:Palazzetto Comunale\, Grumello del Monte
+DESCRIPTION:Ingresso gratis. Orari e fonte: https://eventibergamo.it/event
+ o/2027-01-02-bask-in-sieme-2027-a-grumello-del-monte-il-2-torneo-intern/
+URL:https://eventibergamo.it/evento/2027-01-02-bask-in-sieme-2027-a-grumel
+ lo-del-monte-il-2-torneo-intern/
+END:VEVENT
+BEGIN:VEVENT
+UID:2027-01-02-winter-hot-night@eventibergamo.it
+DTSTAMP:20261220T121100Z
+DTSTART:20270102T230000Z
+DTEND:20270103T030000Z
+SUMMARY:Winter Hot Night
+LOCATION:Grizzly Disco Club\, Foppolo
+DESCRIPTION:Ingresso gratis. Orari e fonte: https://eventibergamo.it/event
+ o/2027-01-02-winter-hot-night/
+URL:https://eventibergamo.it/evento/2027-01-02-winter-hot-night/
+END:VEVENT
+BEGIN:VEVENT
+UID:2027-01-02-mercato-agricolo-linea-verde@eventibergamo.it
+DTSTAMP:20261220T121100Z
+DTSTART:20270102T073000Z
+DTEND:20270102T093000Z
+SUMMARY:Mercato Agricolo Linea Verde
+LOCATION:Piazzetta Servalli\, Leffe
+DESCRIPTION:Ingresso gratis. Orari e fonte: https://eventibergamo.it/event
+ o/2027-01-02-mercato-agricolo-linea-verde/
+URL:https://eventibergamo.it/evento/2027-01-02-mercato-agricolo-linea-verd
+ e/
+END:VEVENT
+BEGIN:VEVENT
+UID:2027-01-02-visita-guidata-a-mostra-multipla@eventibergamo.it
+DTSTAMP:20261220T121100Z
+DTSTART:20270102T140000Z
+DTEND:20270102T160000Z
+SUMMARY:Visita guidata a mostra Multipla
+LOCATION:Palazzo della Cultura\, Gromo
+DESCRIPTION:Ingresso gratis. Orari e fonte: https://eventibergamo.it/event
+ o/2027-01-02-visita-guidata-a-mostra-multipla/
+URL:https://eventibergamo.it/evento/2027-01-02-visita-guidata-a-mostra-mul
+ tipla/
+END:VEVENT
+BEGIN:VEVENT
+UID:2027-01-02-porte-aperte-al-palazzo-pretorio-winter-edition@eventiberga
+ mo.it
+DTSTAMP:20261220T121100Z
+DTSTART:20270102T150000Z
+DTEND:20270102T170000Z
+SUMMARY:Porte aperte al Palazzo Pretorio – winter edition
+LOCATION:Palazzo Pretorio\, Vilminore di Scalve
+DESCRIPTION:Ingresso gratis. Orari e fonte: https://eventibergamo.it/event
+ o/2027-01-02-porte-aperte-al-palazzo-pretorio-winter-edition/
+URL:https://eventibergamo.it/evento/2027-01-02-porte-aperte-al-palazzo-pre
+ torio-winter-edition/
+END:VEVENT
+BEGIN:VEVENT
+UID:2027-01-02-the-duo-that-kicks-off-the-year@eventibergamo.it
+DTSTAMP:20261220T121100Z
+DTSTART:20270102T220000Z
+DTEND:20270103T020000Z
+SUMMARY:The duo that kicks off the year
+LOCATION:Al Campe\, Isola di Fondra
+DESCRIPTION:Ingresso gratis. Orari e fonte: https://eventibergamo.it/event
+ o/2027-01-02-the-duo-that-kicks-off-the-year/
+URL:https://eventibergamo.it/evento/2027-01-02-the-duo-that-kicks-off-the-
+ year/
 END:VEVENT
 END:VCALENDAR

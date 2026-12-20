@@ -8,17 +8,6 @@ X-WR-TIMEZONE:Europe/Rome
 REFRESH-INTERVAL;VALUE=DURATION:PT12H
 X-PUBLISHED-TTL:PT12H
 BEGIN:VEVENT
-UID:2026-11-19-federico-buffa-number-23@eventibergamo.it
-DTSTAMP:20261119T000000Z
-DTSTART:20261119T200000Z
-DTEND:20261119T220000Z
-SUMMARY:Federico Buffa: Number 23
-LOCATION:ChorusLife Arena\, Bergamo
-DESCRIPTION:Da 28€. Orari e fonte: https://eventibergamo.it/2026/11/19-g
- iovedi/
-URL:https://eventibergamo.it/2026/11/19-giovedi/
-END:VEVENT
-BEGIN:VEVENT
 UID:2026-11-20-fratello-sole-sorella-luna@eventibergamo.it
 DTSTAMP:20261120T000000Z
 DTSTART:20261120T200000Z
@@ -258,6 +247,17 @@ DESCRIPTION:Prezzo n.d.. Orari e fonte: https://eventibergamo.it/evento/20
  26-12-27-nella-foresta-silenziosa-e-misteriosa/
 URL:https://eventibergamo.it/evento/2026-12-27-nella-foresta-silenziosa-e-
  misteriosa/
+END:VEVENT
+BEGIN:VEVENT
+UID:2026-12-28-a-christmas-carol@eventibergamo.it
+DTSTAMP:20261211T160700Z
+DTSTART:20261228T193000Z
+DTEND:20261228T223000Z
+SUMMARY:A Christmas Carol
+LOCATION:ChorusLife Arena\, Bergamo
+DESCRIPTION:36€. Orari e fonte: https://eventibergamo.it/evento/2026-12-
+ 28-a-christmas-carol/
+URL:https://eventibergamo.it/evento/2026-12-28-a-christmas-carol/
 END:VEVENT
 BEGIN:VEVENT
 UID:2026-12-31-katia-follesa-speciale-capodanno@eventibergamo.it

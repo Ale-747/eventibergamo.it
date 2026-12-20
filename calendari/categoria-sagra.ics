@@ -8,28 +8,6 @@ X-WR-TIMEZONE:Europe/Rome
 REFRESH-INTERVAL;VALUE=DURATION:PT12H
 X-PUBLISHED-TTL:PT12H
 BEGIN:VEVENT
-UID:2026-11-19-sagra-dei-risotti@eventibergamo.it
-DTSTAMP:20261119T000000Z
-DTSTART:20261119T170000Z
-DTEND:20261119T190000Z
-SUMMARY:Sagra dei risotti
-LOCATION:NXT Station\, Bergamo
-DESCRIPTION:Ingresso gratis. Orari e fonte: https://eventibergamo.it/2026/
- 11/19-giovedi/
-URL:https://eventibergamo.it/2026/11/19-giovedi/
-END:VEVENT
-BEGIN:VEVENT
-UID:2026-11-19-sagra-alpina-novembrina@eventibergamo.it
-DTSTAMP:20261119T000000Z
-DTSTART:20261119T183000Z
-DTEND:20261119T203000Z
-SUMMARY:Sagra Alpina Novembrina
-LOCATION:Ex Bocciofila\, Lallio
-DESCRIPTION:Prezzo n.d.. Orari e fonte: https://eventibergamo.it/2026/11/1
- 9-giovedi/
-URL:https://eventibergamo.it/2026/11/19-giovedi/
-END:VEVENT
-BEGIN:VEVENT
 UID:2026-11-21-serata-trippa-con-gli-alpini@eventibergamo.it
 DTSTAMP:20261121T000000Z
 DTSTART;VALUE=DATE:20261121
@@ -1780,6 +1758,17 @@ URL:https://eventibergamo.it/evento/2026-12-20-alla-bombonera-torna-mangia
  dischi/
 END:VEVENT
 BEGIN:VEVENT
+UID:2026-12-20-mercatino-antico-in-via@eventibergamo.it
+DTSTAMP:20261207T161500Z
+DTSTART:20261220T080000Z
+DTEND:20261220T180000Z
+SUMMARY:Antico in Via
+LOCATION:Centro storico\, Treviglio
+DESCRIPTION:Prezzo n.d.. Orari e fonte: https://eventibergamo.it/evento/20
+ 26-12-20-mercatino-antico-in-via/
+URL:https://eventibergamo.it/evento/2026-12-20-mercatino-antico-in-via/
+END:VEVENT
+BEGIN:VEVENT
 UID:2026-12-20-il-presepe-e-le-capanne-tradizionali@eventibergamo.it
 DTSTAMP:20261216T121400Z
 DTSTART:20261220T080000Z
@@ -2386,5 +2375,28 @@ LOCATION:Comune Di Ponte San Pietro\, Ponte San Pietro
 DESCRIPTION:Prezzo n.d.. Orari e fonte: https://eventibergamo.it/evento/20
  27-01-01-capodanno-con-radio-ponte/
 URL:https://eventibergamo.it/evento/2027-01-01-capodanno-con-radio-ponte/
+END:VEVENT
+BEGIN:VEVENT
+UID:2027-01-02-festa-di-san-defendente-e-presepe-vivente@eventibergamo.it
+DTSTAMP:20261211T160700Z
+DTSTART:20270102T090000Z
+DTEND:20270102T110000Z
+SUMMARY:Festa di San Defendente e presepe vivente
+LOCATION:Chiesa di San Defendente\, Clusone
+DESCRIPTION:Prezzo n.d.. Orari e fonte: https://eventibergamo.it/evento/20
+ 27-01-02-festa-di-san-defendente-e-presepe-vivente/
+URL:https://eventibergamo.it/evento/2027-01-02-festa-di-san-defendente-e-p
+ resepe-vivente/
+END:VEVENT
+BEGIN:VEVENT
+UID:2027-01-02-giochi-in-fiera@eventibergamo.it
+DTSTAMP:20261220T121100Z
+DTSTART:20270102T090000Z
+DTEND:20270102T110000Z
+SUMMARY:Giochi in fiera
+LOCATION:Fiera\, Bergamo
+DESCRIPTION:Da 5€. Orari e fonte: https://eventibergamo.it/evento/2027-0
+ 1-02-giochi-in-fiera/
+URL:https://eventibergamo.it/evento/2027-01-02-giochi-in-fiera/
 END:VEVENT
 END:VCALENDAR
