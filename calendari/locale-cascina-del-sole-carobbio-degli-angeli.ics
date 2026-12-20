@@ -30,6 +30,17 @@ DESCRIPTION:Ingresso gratis. Orari e fonte: https://eventibergamo.it/2026/
 URL:https://eventibergamo.it/2026/11/28-sabato/
 END:VEVENT
 BEGIN:VEVENT
+UID:2026-11-29-karaoke-con-paolo-winner@eventibergamo.it
+DTSTAMP:20261129T000000Z
+DTSTART;VALUE=DATE:20261129
+DTEND;VALUE=DATE:20261130
+SUMMARY:Karaoke con Paolo Winner
+LOCATION:Ranch Cascina del Sole\, Carobbio degli Angeli
+DESCRIPTION:Prezzo n.d.. Orari e fonte: https://eventibergamo.it/2026/11/2
+ 9-domenica/
+URL:https://eventibergamo.it/2026/11/29-domenica/
+END:VEVENT
+BEGIN:VEVENT
 UID:2026-11-29-karaoke-e-latin-night@eventibergamo.it
 DTSTAMP:20261129T000000Z
 DTSTART:20261129T183000Z
@@ -130,6 +141,18 @@ DESCRIPTION:Prezzo n.d.. Orari e fonte: https://eventibergamo.it/evento/20
 URL:https://eventibergamo.it/evento/2026-12-08-latin-night-del-martedi/
 END:VEVENT
 BEGIN:VEVENT
+UID:2026-12-12-gusto-e-divertimento-alla-cascina@eventibergamo.it
+DTSTAMP:20261207T161500Z
+DTSTART;VALUE=DATE:20261212
+DTEND;VALUE=DATE:20261213
+SUMMARY:Gusto e divertimento alla Cascina
+LOCATION:Ranch Cascina del Sole\, Carobbio degli Angeli
+DESCRIPTION:Prezzo n.d.. Orari e fonte: https://eventibergamo.it/evento/20
+ 26-12-12-gusto-e-divertimento-alla-cascina/
+URL:https://eventibergamo.it/evento/2026-12-12-gusto-e-divertimento-alla-c
+ ascina/
+END:VEVENT
+BEGIN:VEVENT
 UID:2026-12-13-karaoke-con-paolo-winner@eventibergamo.it
 DTSTAMP:20261207T161500Z
 DTSTART;VALUE=DATE:20261213
@@ -139,6 +162,18 @@ LOCATION:Cascina del Sole\, Carobbio degli Angeli
 DESCRIPTION:Prezzo n.d.. Orari e fonte: https://eventibergamo.it/evento/20
  26-12-13-karaoke-con-paolo-winner/
 URL:https://eventibergamo.it/evento/2026-12-13-karaoke-con-paolo-winner/
+END:VEVENT
+BEGIN:VEVENT
+UID:2026-12-13-santa-lucia-alla-cascina-del-sole@eventibergamo.it
+DTSTAMP:20261207T161500Z
+DTSTART;VALUE=DATE:20261213
+DTEND;VALUE=DATE:20261214
+SUMMARY:Santa Lucia alla Cascina del Sole
+LOCATION:Ranch Cascina del Sole\, Carobbio degli Angeli
+DESCRIPTION:Prezzo n.d.. Orari e fonte: https://eventibergamo.it/evento/20
+ 26-12-13-santa-lucia-alla-cascina-del-sole/
+URL:https://eventibergamo.it/evento/2026-12-13-santa-lucia-alla-cascina-de
+ l-sole/
 END:VEVENT
 BEGIN:VEVENT
 UID:2026-12-13-latin-night-della-domenica@eventibergamo.it
@@ -214,8 +249,8 @@ END:VEVENT
 BEGIN:VEVENT
 UID:2026-12-21-chitarrata-e-cena-cantata-con-cristian-zac@eventibergamo.it
 DTSTAMP:20261210T121400Z
-DTSTART;VALUE=DATE:20261221
-DTEND;VALUE=DATE:20261222
+DTSTART:20261221T203000Z
+DTEND:20261221T225900Z
 SUMMARY:Chitarrata e cena cantata con Cristian Zac
 LOCATION:Cascina del Sole\, Carobbio degli Angeli
 DESCRIPTION:Prezzo n.d.. Orari e fonte: https://eventibergamo.it/evento/20
@@ -224,40 +259,16 @@ URL:https://eventibergamo.it/evento/2026-12-21-chitarrata-e-cena-cantata-c
  on-cristian-zac/
 END:VEVENT
 BEGIN:VEVENT
-UID:2026-12-21-intrattenimento-musicale-con-cristian-zac@eventibergamo.it
-DTSTAMP:20261219T122000Z
-DTSTART:20261221T203000Z
-DTEND:20261221T225900Z
-SUMMARY:Intrattenimento Musicale con Cristian Zac
-LOCATION:Cascina Del Sole\, Carobbio degli Angeli
-DESCRIPTION:Prezzo n.d.. Orari e fonte: https://eventibergamo.it/evento/20
- 26-12-21-intrattenimento-musicale-con-cristian-zac/
-URL:https://eventibergamo.it/evento/2026-12-21-intrattenimento-musicale-co
- n-cristian-zac/
-END:VEVENT
-BEGIN:VEVENT
 UID:2026-12-22-cena-di-natale-con-alex-pinna@eventibergamo.it
 DTSTAMP:20261210T121400Z
-DTSTART;VALUE=DATE:20261222
-DTEND;VALUE=DATE:20261223
+DTSTART:20261222T203000Z
+DTEND:20261222T225900Z
 SUMMARY:Cena di Natale con Alex Pinna
 LOCATION:Cascina del Sole\, Carobbio degli Angeli
 DESCRIPTION:Prezzo n.d.. Orari e fonte: https://eventibergamo.it/evento/20
  26-12-22-cena-di-natale-con-alex-pinna/
 URL:https://eventibergamo.it/evento/2026-12-22-cena-di-natale-con-alex-pin
  na/
-END:VEVENT
-BEGIN:VEVENT
-UID:2026-12-22-animazione-e-karaoke-con-alex-pinna@eventibergamo.it
-DTSTAMP:20261209T120700Z
-DTSTART:20261222T203000Z
-DTEND:20261222T225900Z
-SUMMARY:Animazione e Karaoke con Alex Pinna
-LOCATION:Cascina Del Sole\, Carobbio degli Angeli
-DESCRIPTION:Prezzo n.d.. Orari e fonte: https://eventibergamo.it/evento/20
- 26-12-22-animazione-e-karaoke-con-alex-pinna/
-URL:https://eventibergamo.it/evento/2026-12-22-animazione-e-karaoke-con-al
- ex-pinna/
 END:VEVENT
 BEGIN:VEVENT
 UID:2026-12-23-campus-invernale@eventibergamo.it
@@ -273,26 +284,14 @@ END:VEVENT
 BEGIN:VEVENT
 UID:2026-12-23-cena-e-ballo-con-alex-pinna@eventibergamo.it
 DTSTAMP:20261210T121400Z
-DTSTART;VALUE=DATE:20261223
-DTEND;VALUE=DATE:20261224
+DTSTART:20261223T203000Z
+DTEND:20261223T225900Z
 SUMMARY:Cena e ballo con Alex Pinna
 LOCATION:Cascina del Sole\, Carobbio degli Angeli
 DESCRIPTION:Prezzo n.d.. Orari e fonte: https://eventibergamo.it/evento/20
  26-12-23-cena-e-ballo-con-alex-pinna/
 URL:https://eventibergamo.it/evento/2026-12-23-cena-e-ballo-con-alex-pinna
  /
-END:VEVENT
-BEGIN:VEVENT
-UID:2026-12-23-animazione-e-karaoke-con-alex-pinna@eventibergamo.it
-DTSTAMP:20261210T121400Z
-DTSTART:20261223T203000Z
-DTEND:20261223T225900Z
-SUMMARY:Animazione e Karaoke con Alex Pinna
-LOCATION:Cascina Del Sole\, Carobbio degli Angeli
-DESCRIPTION:Prezzo n.d.. Orari e fonte: https://eventibergamo.it/evento/20
- 26-12-23-animazione-e-karaoke-con-alex-pinna/
-URL:https://eventibergamo.it/evento/2026-12-23-animazione-e-karaoke-con-al
- ex-pinna/
 END:VEVENT
 BEGIN:VEVENT
 UID:2026-12-24-campus-invernale@eventibergamo.it
@@ -385,6 +384,19 @@ URL:https://eventibergamo.it/evento/2026-12-28-ora-tocca-a-voi-festeggiare
  -apericena/
 END:VEVENT
 BEGIN:VEVENT
+UID:2026-12-28-paolo-winner-musica-anni-80-90-e-2000-karaoke-e-balli@event
+ ibergamo.it
+DTSTAMP:20261215T121400Z
+DTSTART:20261228T203000Z
+DTEND:20261228T225900Z
+SUMMARY:Paolo Winner: musica anni 80\, 90 e 2000\, karaoke e balli
+LOCATION:Ranch Cascina del Sole\, via Carducci 6\, Carobbio degli Angeli
+DESCRIPTION:18€. Orari e fonte: https://eventibergamo.it/evento/2026-12-
+ 28-paolo-winner-musica-anni-80-90-e-2000-karaoke-e-balli/
+URL:https://eventibergamo.it/evento/2026-12-28-paolo-winner-musica-anni-80
+ -90-e-2000-karaoke-e-balli/
+END:VEVENT
+BEGIN:VEVENT
 UID:2026-12-29-campus-invernale@eventibergamo.it
 DTSTAMP:20261216T121400Z
 DTSTART;VALUE=DATE:20261229
@@ -454,15 +466,16 @@ DESCRIPTION:35€. Orari e fonte: https://eventibergamo.it/evento/2026-12-
 URL:https://eventibergamo.it/evento/2026-12-31-campus-invernale/
 END:VEVENT
 BEGIN:VEVENT
-UID:2026-12-31-capodanno-con-cenone-e-dj@eventibergamo.it
+UID:2026-12-31-capodanno-al-ranch-cascina-del-sole@eventibergamo.it
 DTSTAMP:20261218T121300Z
 DTSTART;VALUE=DATE:20261231
 DTEND;VALUE=DATE:20270101
-SUMMARY:Capodanno con cenone e dj
+SUMMARY:Capodanno al Ranch Cascina del Sole
 LOCATION:Cascina del Sole\, Carobbio degli Angeli
 DESCRIPTION:Prezzo n.d.. Orari e fonte: https://eventibergamo.it/evento/20
- 26-12-31-capodanno-con-cenone-e-dj/
-URL:https://eventibergamo.it/evento/2026-12-31-capodanno-con-cenone-e-dj/
+ 26-12-31-capodanno-al-ranch-cascina-del-sole/
+URL:https://eventibergamo.it/evento/2026-12-31-capodanno-al-ranch-cascina-
+ del-sole/
 END:VEVENT
 BEGIN:VEVENT
 UID:2027-01-02-campus-invernale@eventibergamo.it

@@ -199,7 +199,7 @@ BEGIN:VEVENT
 UID:2026-12-20-pitch@eventibergamo.it
 DTSTAMP:20261218T121300Z
 DTSTART:20261220T170000Z
-DTEND:20261220T210000Z
+DTEND:20261220T190000Z
 SUMMARY:Pitch
 LOCATION:Into the Woods\, Torre Boldone
 DESCRIPTION:17€. Orari e fonte: https://eventibergamo.it/evento/2026-12-
@@ -207,39 +207,16 @@ DESCRIPTION:17€. Orari e fonte: https://eventibergamo.it/evento/2026-12-
 URL:https://eventibergamo.it/evento/2026-12-20-pitch/
 END:VEVENT
 BEGIN:VEVENT
-UID:2026-12-20-p-tch@eventibergamo.it
-DTSTAMP:20261217T121300Z
-DTSTART:20261220T190000Z
-DTEND:20261220T210000Z
-SUMMARY:P!tch
-LOCATION:Into the Woods\, Torre Boldone
-DESCRIPTION:17€. Orari e fonte: https://eventibergamo.it/evento/2026-12-
- 20-p-tch/
-URL:https://eventibergamo.it/evento/2026-12-20-p-tch/
-END:VEVENT
-BEGIN:VEVENT
 UID:2026-12-31-cenone-di-capodanno-con-alle-torelli-e-teo-trigili@eventibe
  rgamo.it
 DTSTAMP:20261218T121300Z
-DTSTART;VALUE=DATE:20261231
-DTEND;VALUE=DATE:20270101
+DTSTART:20261231T190000Z
+DTEND:20261231T210000Z
 SUMMARY:Cenone di Capodanno con Alle Torelli e Teo Trigili
 LOCATION:Into The Woods\, Torre Boldone
 DESCRIPTION:80€. Orari e fonte: https://eventibergamo.it/evento/2026-12-
  31-cenone-di-capodanno-con-alle-torelli-e-teo-trigili/
 URL:https://eventibergamo.it/evento/2026-12-31-cenone-di-capodanno-con-all
  e-torelli-e-teo-trigili/
-END:VEVENT
-BEGIN:VEVENT
-UID:2026-12-31-capodanno-2027-dinner-show-e-party@eventibergamo.it
-DTSTAMP:20261218T121300Z
-DTSTART:20261231T190000Z
-DTEND:20261231T210000Z
-SUMMARY:Capodanno 2027: dinner show e party
-LOCATION:Into The Woods\, Torre Boldone
-DESCRIPTION:80€. Orari e fonte: https://eventibergamo.it/evento/2026-12-
- 31-capodanno-2027-dinner-show-e-party/
-URL:https://eventibergamo.it/evento/2026-12-31-capodanno-2027-dinner-show-
- e-party/
 END:VEVENT
 END:VCALENDAR

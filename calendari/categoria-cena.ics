@@ -959,18 +959,6 @@ DESCRIPTION:Prezzo n.d.. Orari e fonte: https://eventibergamo.it/evento/20
 URL:https://eventibergamo.it/evento/2026-12-22-serata-di-natale/
 END:VEVENT
 BEGIN:VEVENT
-UID:2026-12-22-cena-di-natale-con-alex-pinna@eventibergamo.it
-DTSTAMP:20261210T121400Z
-DTSTART;VALUE=DATE:20261222
-DTEND;VALUE=DATE:20261223
-SUMMARY:Cena di Natale con Alex Pinna
-LOCATION:Cascina del Sole\, Carobbio degli Angeli
-DESCRIPTION:Prezzo n.d.. Orari e fonte: https://eventibergamo.it/evento/20
- 26-12-22-cena-di-natale-con-alex-pinna/
-URL:https://eventibergamo.it/evento/2026-12-22-cena-di-natale-con-alex-pin
- na/
-END:VEVENT
-BEGIN:VEVENT
 UID:2026-12-22-incanto-di-natale@eventibergamo.it
 DTSTAMP:20261209T120700Z
 DTSTART:20261222T193000Z
@@ -982,16 +970,16 @@ DESCRIPTION:40€. Orari e fonte: https://eventibergamo.it/evento/2026-12-
 URL:https://eventibergamo.it/evento/2026-12-22-incanto-di-natale/
 END:VEVENT
 BEGIN:VEVENT
-UID:2026-12-23-cena-e-ballo-con-alex-pinna@eventibergamo.it
+UID:2026-12-22-cena-di-natale-con-alex-pinna@eventibergamo.it
 DTSTAMP:20261210T121400Z
-DTSTART;VALUE=DATE:20261223
-DTEND;VALUE=DATE:20261224
-SUMMARY:Cena e ballo con Alex Pinna
+DTSTART:20261222T203000Z
+DTEND:20261222T225900Z
+SUMMARY:Cena di Natale con Alex Pinna
 LOCATION:Cascina del Sole\, Carobbio degli Angeli
 DESCRIPTION:Prezzo n.d.. Orari e fonte: https://eventibergamo.it/evento/20
- 26-12-23-cena-e-ballo-con-alex-pinna/
-URL:https://eventibergamo.it/evento/2026-12-23-cena-e-ballo-con-alex-pinna
- /
+ 26-12-22-cena-di-natale-con-alex-pinna/
+URL:https://eventibergamo.it/evento/2026-12-22-cena-di-natale-con-alex-pin
+ na/
 END:VEVENT
 BEGIN:VEVENT
 UID:2026-12-23-per-favore-buffet@eventibergamo.it
@@ -1015,6 +1003,18 @@ DESCRIPTION:Prezzo n.d.. Orari e fonte: https://eventibergamo.it/evento/20
  26-12-23-enoteca-14-festeggia-10-anni/
 URL:https://eventibergamo.it/evento/2026-12-23-enoteca-14-festeggia-10-ann
  i/
+END:VEVENT
+BEGIN:VEVENT
+UID:2026-12-23-cena-e-ballo-con-alex-pinna@eventibergamo.it
+DTSTAMP:20261210T121400Z
+DTSTART:20261223T203000Z
+DTEND:20261223T225900Z
+SUMMARY:Cena e ballo con Alex Pinna
+LOCATION:Cascina del Sole\, Carobbio degli Angeli
+DESCRIPTION:Prezzo n.d.. Orari e fonte: https://eventibergamo.it/evento/20
+ 26-12-23-cena-e-ballo-con-alex-pinna/
+URL:https://eventibergamo.it/evento/2026-12-23-cena-e-ballo-con-alex-pinna
+ /
 END:VEVENT
 BEGIN:VEVENT
 UID:2026-12-24-vigilia-con-cena-e-karaoke@eventibergamo.it
@@ -1153,15 +1153,16 @@ DESCRIPTION:35€. Orari e fonte: https://eventibergamo.it/evento/2026-12-
 URL:https://eventibergamo.it/evento/2026-12-26-santo-stefano-alla-cascina/
 END:VEVENT
 BEGIN:VEVENT
-UID:2026-12-31-capodanno-2027@eventibergamo.it
+UID:2026-12-31-capodanno-al-ranch-cascina-del-sole@eventibergamo.it
 DTSTAMP:20261218T121300Z
 DTSTART;VALUE=DATE:20261231
 DTEND;VALUE=DATE:20270101
-SUMMARY:Capodanno 2027
-LOCATION:Ranch Cascina del Sole\, via Carducci 6\, Carobbio degli Angeli
+SUMMARY:Capodanno al Ranch Cascina del Sole
+LOCATION:Cascina del Sole\, Carobbio degli Angeli
 DESCRIPTION:Prezzo n.d.. Orari e fonte: https://eventibergamo.it/evento/20
- 26-12-31-capodanno-2027/
-URL:https://eventibergamo.it/evento/2026-12-31-capodanno-2027/
+ 26-12-31-capodanno-al-ranch-cascina-del-sole/
+URL:https://eventibergamo.it/evento/2026-12-31-capodanno-al-ranch-cascina-
+ del-sole/
 END:VEVENT
 BEGIN:VEVENT
 UID:2026-12-31-capodanno-2027-glitter-champagne@eventibergamo.it
@@ -1176,29 +1177,6 @@ URL:https://eventibergamo.it/evento/2026-12-31-capodanno-2027-glitter-cham
  pagne/
 END:VEVENT
 BEGIN:VEVENT
-UID:2026-12-31-capodanno-al-like-it@eventibergamo.it
-DTSTAMP:20261218T121300Z
-DTSTART;VALUE=DATE:20261231
-DTEND;VALUE=DATE:20270101
-SUMMARY:Capodanno al Like It
-LOCATION:Like It Restaurant\, Cenate Sotto
-DESCRIPTION:100€. Orari e fonte: https://eventibergamo.it/evento/2026-12
- -31-capodanno-al-like-it/
-URL:https://eventibergamo.it/evento/2026-12-31-capodanno-al-like-it/
-END:VEVENT
-BEGIN:VEVENT
-UID:2026-12-31-capodanno-al-ranch-cascina-del-sole@eventibergamo.it
-DTSTAMP:20261218T121300Z
-DTSTART;VALUE=DATE:20261231
-DTEND;VALUE=DATE:20270101
-SUMMARY:Capodanno al Ranch Cascina del Sole
-LOCATION:Ranch Cascina del Sole\, Carobbio degli Angeli
-DESCRIPTION:Prezzo n.d.. Orari e fonte: https://eventibergamo.it/evento/20
- 26-12-31-capodanno-al-ranch-cascina-del-sole/
-URL:https://eventibergamo.it/evento/2026-12-31-capodanno-al-ranch-cascina-
- del-sole/
-END:VEVENT
-BEGIN:VEVENT
 UID:2026-12-31-capodanno-all-oasi-di-terno@eventibergamo.it
 DTSTAMP:20261218T121300Z
 DTSTART;VALUE=DATE:20261231
@@ -1209,29 +1187,6 @@ DESCRIPTION:40€. Orari e fonte: https://eventibergamo.it/evento/2026-12-
  31-capodanno-all-oasi-di-terno/
 URL:https://eventibergamo.it/evento/2026-12-31-capodanno-all-oasi-di-terno
  /
-END:VEVENT
-BEGIN:VEVENT
-UID:2026-12-31-capodanno-con-cenone-e-dj@eventibergamo.it
-DTSTAMP:20261218T121300Z
-DTSTART;VALUE=DATE:20261231
-DTEND;VALUE=DATE:20270101
-SUMMARY:Capodanno con cenone e dj
-LOCATION:Cascina del Sole\, Carobbio degli Angeli
-DESCRIPTION:Prezzo n.d.. Orari e fonte: https://eventibergamo.it/evento/20
- 26-12-31-capodanno-con-cenone-e-dj/
-URL:https://eventibergamo.it/evento/2026-12-31-capodanno-con-cenone-e-dj/
-END:VEVENT
-BEGIN:VEVENT
-UID:2026-12-31-capodanno-con-musica-e-lotteria@eventibergamo.it
-DTSTAMP:20261218T121300Z
-DTSTART;VALUE=DATE:20261231
-DTEND;VALUE=DATE:20270101
-SUMMARY:Capodanno con musica e lotteria
-LOCATION:Like It Restaurant\, Cenate Sotto
-DESCRIPTION:100€. Orari e fonte: https://eventibergamo.it/evento/2026-12
- -31-capodanno-con-musica-e-lotteria/
-URL:https://eventibergamo.it/evento/2026-12-31-capodanno-con-musica-e-lott
- eria/
 END:VEVENT
 BEGIN:VEVENT
 UID:2026-12-31-capodanno-con-noi@eventibergamo.it
@@ -1250,7 +1205,7 @@ DTSTAMP:20261218T121300Z
 DTSTART;VALUE=DATE:20261231
 DTEND;VALUE=DATE:20270101
 SUMMARY:Capodanno da Backdoor 1253
-LOCATION:Backdoor 1253 - Secret Bar\, Calusco d'Isola
+LOCATION:Backdoor 1253 - Secret Bar\, Calusco d'Adda
 DESCRIPTION:Prezzo n.d.. Orari e fonte: https://eventibergamo.it/evento/20
  26-12-31-capodanno-da-backdoor-1253/
 URL:https://eventibergamo.it/evento/2026-12-31-capodanno-da-backdoor-1253/
@@ -1266,19 +1221,6 @@ DESCRIPTION:Prezzo n.d.. Orari e fonte: https://eventibergamo.it/evento/20
  26-12-31-cenone-di-capodanno-brignano-gera-d-adda/
 URL:https://eventibergamo.it/evento/2026-12-31-cenone-di-capodanno-brignan
  o-gera-d-adda/
-END:VEVENT
-BEGIN:VEVENT
-UID:2026-12-31-cenone-di-capodanno-con-alle-torelli-e-teo-trigili@eventibe
- rgamo.it
-DTSTAMP:20261218T121300Z
-DTSTART;VALUE=DATE:20261231
-DTEND;VALUE=DATE:20270101
-SUMMARY:Cenone di Capodanno con Alle Torelli e Teo Trigili
-LOCATION:Into The Woods\, Torre Boldone
-DESCRIPTION:80€. Orari e fonte: https://eventibergamo.it/evento/2026-12-
- 31-cenone-di-capodanno-con-alle-torelli-e-teo-trigili/
-URL:https://eventibergamo.it/evento/2026-12-31-cenone-di-capodanno-con-all
- e-torelli-e-teo-trigili/
 END:VEVENT
 BEGIN:VEVENT
 UID:2026-12-31-cenone-di-capodanno-con-kararoby@eventibergamo.it
@@ -1302,18 +1244,6 @@ LOCATION:Locanda Viola\, Pagazzano
 DESCRIPTION:100€. Orari e fonte: https://eventibergamo.it/evento/2026-12
  -31-menu-di-capodanno/
 URL:https://eventibergamo.it/evento/2026-12-31-menu-di-capodanno/
-END:VEVENT
-BEGIN:VEVENT
-UID:2026-12-31-menu-di-capodanno-cenate-sotto@eventibergamo.it
-DTSTAMP:20261218T121300Z
-DTSTART;VALUE=DATE:20261231
-DTEND;VALUE=DATE:20270101
-SUMMARY:Menù di Capodanno
-LOCATION:Like It\, Cenate Sotto
-DESCRIPTION:100€. Orari e fonte: https://eventibergamo.it/evento/2026-12
- -31-menu-di-capodanno-cenate-sotto/
-URL:https://eventibergamo.it/evento/2026-12-31-menu-di-capodanno-cenate-so
- tto/
 END:VEVENT
 BEGIN:VEVENT
 UID:2026-12-31-the-golden-night-cenone-di-capodanno@eventibergamo.it
@@ -1362,17 +1292,6 @@ URL:https://eventibergamo.it/evento/2026-12-31-capodanno-da-hortus-con-ser
  ata-sax/
 END:VEVENT
 BEGIN:VEVENT
-UID:2026-12-31-capodanno-a-trevigliofiera@eventibergamo.it
-DTSTAMP:20261218T121300Z
-DTSTART:20261231T183000Z
-DTEND:20261231T225000Z
-SUMMARY:Capodanno a TreviglioFIERA
-LOCATION:TreviglioFiera\, Treviglio
-DESCRIPTION:70€. Orari e fonte: https://eventibergamo.it/evento/2026-12-
- 31-capodanno-a-trevigliofiera/
-URL:https://eventibergamo.it/evento/2026-12-31-capodanno-a-trevigliofiera/
-END:VEVENT
-BEGIN:VEVENT
 UID:2026-12-31-cenone-di-capodanno@eventibergamo.it
 DTSTAMP:20261218T121300Z
 DTSTART:20261231T183000Z
@@ -1382,6 +1301,19 @@ LOCATION:Oratorio di Valcanale\, Ardesio
 DESCRIPTION:Prezzo n.d.. Orari e fonte: https://eventibergamo.it/evento/20
  26-12-31-cenone-di-capodanno/
 URL:https://eventibergamo.it/evento/2026-12-31-cenone-di-capodanno/
+END:VEVENT
+BEGIN:VEVENT
+UID:2026-12-31-cenone-di-capodanno-con-alle-torelli-e-teo-trigili@eventibe
+ rgamo.it
+DTSTAMP:20261218T121300Z
+DTSTART:20261231T190000Z
+DTEND:20261231T210000Z
+SUMMARY:Cenone di Capodanno con Alle Torelli e Teo Trigili
+LOCATION:Into The Woods\, Torre Boldone
+DESCRIPTION:80€. Orari e fonte: https://eventibergamo.it/evento/2026-12-
+ 31-cenone-di-capodanno-con-alle-torelli-e-teo-trigili/
+URL:https://eventibergamo.it/evento/2026-12-31-cenone-di-capodanno-con-all
+ e-torelli-e-teo-trigili/
 END:VEVENT
 BEGIN:VEVENT
 UID:2026-12-31-cenone-di-capodanno-verdellino@eventibergamo.it
@@ -1405,6 +1337,17 @@ LOCATION:BeerGarden\, Barzana
 DESCRIPTION:Prezzo n.d.. Orari e fonte: https://eventibergamo.it/evento/20
  26-12-31-new-year-2027/
 URL:https://eventibergamo.it/evento/2026-12-31-new-year-2027/
+END:VEVENT
+BEGIN:VEVENT
+UID:2026-12-31-capodanno-al-like-it@eventibergamo.it
+DTSTAMP:20261218T121300Z
+DTSTART:20261231T193000Z
+DTEND:20261231T220000Z
+SUMMARY:Capodanno al Like It
+LOCATION:Like It\, Cenate Sotto
+DESCRIPTION:100€. Orari e fonte: https://eventibergamo.it/evento/2026-12
+ -31-capodanno-al-like-it/
+URL:https://eventibergamo.it/evento/2026-12-31-capodanno-al-like-it/
 END:VEVENT
 BEGIN:VEVENT
 UID:2026-12-31-capodanno-al-muretto@eventibergamo.it

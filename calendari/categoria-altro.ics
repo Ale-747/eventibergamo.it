@@ -2030,28 +2030,6 @@ DESCRIPTION:Prezzo n.d.. Orari e fonte: https://eventibergamo.it/evento/20
 URL:https://eventibergamo.it/evento/2026-12-19-pinocchio/
 END:VEVENT
 BEGIN:VEVENT
-UID:2026-12-20-saggio-b-music@eventibergamo.it
-DTSTAMP:20261207T161500Z
-DTSTART;VALUE=DATE:20261220
-DTEND;VALUE=DATE:20261221
-SUMMARY:Saggio B-Music
-LOCATION:Druso\, Ranica
-DESCRIPTION:Prezzo n.d.. Orari e fonte: https://eventibergamo.it/evento/20
- 26-12-20-saggio-b-music/
-URL:https://eventibergamo.it/evento/2026-12-20-saggio-b-music/
-END:VEVENT
-BEGIN:VEVENT
-UID:2026-12-20-wild-winds-of-the-west@eventibergamo.it
-DTSTAMP:20261213T165000Z
-DTSTART;VALUE=DATE:20261220
-DTEND;VALUE=DATE:20261221
-SUMMARY:Wild Winds of the West
-LOCATION:Palafeste\, Grumello del Monte
-DESCRIPTION:Ingresso gratis. Orari e fonte: https://eventibergamo.it/event
- o/2026-12-20-wild-winds-of-the-west/
-URL:https://eventibergamo.it/evento/2026-12-20-wild-winds-of-the-west/
-END:VEVENT
-BEGIN:VEVENT
 UID:2026-12-20-appuntamento-al-cinema@eventibergamo.it
 DTSTAMP:20261220T121100Z
 DTSTART;VALUE=DATE:20261220
@@ -2119,6 +2097,17 @@ DESCRIPTION:Ingresso gratis. Orari e fonte: https://eventibergamo.it/event
 URL:https://eventibergamo.it/evento/2026-12-20-be-stupid/
 END:VEVENT
 BEGIN:VEVENT
+UID:2026-12-20-wild-winds-of-the-west@eventibergamo.it
+DTSTAMP:20261213T165000Z
+DTSTART:20261220T153000Z
+DTEND:20261220T173000Z
+SUMMARY:Wild Winds of the West
+LOCATION:Palafeste\, Grumello del Monte
+DESCRIPTION:Ingresso gratis. Orari e fonte: https://eventibergamo.it/event
+ o/2026-12-20-wild-winds-of-the-west/
+URL:https://eventibergamo.it/evento/2026-12-20-wild-winds-of-the-west/
+END:VEVENT
+BEGIN:VEVENT
 UID:2026-12-20-twila@eventibergamo.it
 DTSTAMP:20261218T121300Z
 DTSTART:20261220T180000Z
@@ -2128,6 +2117,17 @@ LOCATION:Caffelatte\, Suisio
 DESCRIPTION:Prezzo n.d.. Orari e fonte: https://eventibergamo.it/evento/20
  26-12-20-twila/
 URL:https://eventibergamo.it/evento/2026-12-20-twila/
+END:VEVENT
+BEGIN:VEVENT
+UID:2026-12-20-saggio-b-music@eventibergamo.it
+DTSTAMP:20261207T161500Z
+DTSTART:20261220T193000Z
+DTEND:20261220T220000Z
+SUMMARY:Saggio B-Music
+LOCATION:Druso\, Ranica
+DESCRIPTION:Da 10€. Orari e fonte: https://eventibergamo.it/evento/2026-
+ 12-20-saggio-b-music/
+URL:https://eventibergamo.it/evento/2026-12-20-saggio-b-music/
 END:VEVENT
 BEGIN:VEVENT
 UID:2026-12-21-celebrazione-della-notte-di-yalda@eventibergamo.it
@@ -2205,7 +2205,7 @@ DTSTAMP:20261212T121000Z
 DTSTART:20261223T080000Z
 DTEND:20261223T100000Z
 SUMMARY:Regala le Magnifiche Valli
-LOCATION:Via Europa 111/C\, Ponte Nossa\, Ponte Nossa
+LOCATION:Via Europa 111/C\, Ponte Nossa
 DESCRIPTION:Prezzo n.d.. Orari e fonte: https://eventibergamo.it/evento/20
  26-12-23-regala-le-magnifiche-valli/
 URL:https://eventibergamo.it/evento/2026-12-23-regala-le-magnifiche-valli/
@@ -2319,18 +2319,6 @@ LOCATION:Castro
 DESCRIPTION:Prezzo n.d.. Orari e fonte: https://eventibergamo.it/evento/20
  26-12-31-capodanno-in-oratorio-2027/
 URL:https://eventibergamo.it/evento/2026-12-31-capodanno-in-oratorio-2027/
-END:VEVENT
-BEGIN:VEVENT
-UID:2026-12-31-capodanno-2027-cafeteria-di-treviolo@eventibergamo.it
-DTSTAMP:20261218T121300Z
-DTSTART:20261231T221500Z
-DTEND:20270101T001500Z
-SUMMARY:Capodanno 2027 @ Cafeteria di Treviolo
-LOCATION:Cafeteria Treviolo\, Treviolo
-DESCRIPTION:Prezzo n.d.. Orari e fonte: https://eventibergamo.it/evento/20
- 26-12-31-capodanno-2027-cafeteria-di-treviolo/
-URL:https://eventibergamo.it/evento/2026-12-31-capodanno-2027-cafeteria-di
- -treviolo/
 END:VEVENT
 BEGIN:VEVENT
 UID:2027-01-01-buon-anno-in-vetta@eventibergamo.it

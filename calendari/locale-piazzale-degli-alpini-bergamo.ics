@@ -8,6 +8,39 @@ X-WR-TIMEZONE:Europe/Rome
 REFRESH-INTERVAL;VALUE=DURATION:PT12H
 X-PUBLISHED-TTL:PT12H
 BEGIN:VEVENT
+UID:2026-11-20-mercatino-villaggio-di-natale@eventibergamo.it
+DTSTAMP:20261120T000000Z
+DTSTART:20261120T083000Z
+DTEND:20261120T103000Z
+SUMMARY:Mercatino Villaggio di Natale
+LOCATION:Piazzale Alpini\, Bergamo
+DESCRIPTION:Prezzo n.d.. Orari e fonte: https://eventibergamo.it/2026/11/2
+ 0-venerdi/
+URL:https://eventibergamo.it/2026/11/20-venerdi/
+END:VEVENT
+BEGIN:VEVENT
+UID:2026-11-21-mercatino-villaggio-di-natale@eventibergamo.it
+DTSTAMP:20261121T000000Z
+DTSTART:20261121T083000Z
+DTEND:20261121T103000Z
+SUMMARY:Mercatino Villaggio di Natale
+LOCATION:Piazzale Alpini\, Bergamo
+DESCRIPTION:Prezzo n.d.. Orari e fonte: https://eventibergamo.it/2026/11/2
+ 1-sabato/
+URL:https://eventibergamo.it/2026/11/21-sabato/
+END:VEVENT
+BEGIN:VEVENT
+UID:2026-11-22-mercatino-villaggio-di-natale@eventibergamo.it
+DTSTAMP:20261122T000000Z
+DTSTART:20261122T083000Z
+DTEND:20261122T103000Z
+SUMMARY:Mercatino Villaggio di Natale
+LOCATION:Piazzale Alpini\, Bergamo
+DESCRIPTION:Prezzo n.d.. Orari e fonte: https://eventibergamo.it/2026/11/2
+ 2-domenica/
+URL:https://eventibergamo.it/2026/11/22-domenica/
+END:VEVENT
+BEGIN:VEVENT
 UID:2026-11-27-mercatino-villaggio-di-natale@eventibergamo.it
 DTSTAMP:20261127T000000Z
 DTSTART:20261127T083000Z
@@ -155,17 +188,6 @@ LOCATION:Piazzale degli Alpini\, Bergamo
 DESCRIPTION:Ingresso gratis. Orari e fonte: https://eventibergamo.it/event
  o/2026-12-20-all-that-swing/
 URL:https://eventibergamo.it/evento/2026-12-20-all-that-swing/
-END:VEVENT
-BEGIN:VEVENT
-UID:2026-12-25-dickies-in-concerto@eventibergamo.it
-DTSTAMP:20261217T121300Z
-DTSTART:20261225T200000Z
-DTEND:20261225T220000Z
-SUMMARY:Dickies in concerto
-LOCATION:Piazzale degli Alpini\, Bergamo
-DESCRIPTION:Prezzo n.d.. Orari e fonte: https://eventibergamo.it/evento/20
- 26-12-25-dickies-in-concerto/
-URL:https://eventibergamo.it/evento/2026-12-25-dickies-in-concerto/
 END:VEVENT
 BEGIN:VEVENT
 UID:2026-12-31-voglio-tornare-negli-anni-90-in-concerto@eventibergamo.it

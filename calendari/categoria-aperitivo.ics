@@ -1353,6 +1353,17 @@ DESCRIPTION:Ingresso gratis. Orari e fonte: https://eventibergamo.it/event
 URL:https://eventibergamo.it/evento/2026-12-20-il-vero-karaoke/
 END:VEVENT
 BEGIN:VEVENT
+UID:2026-12-20-pitch@eventibergamo.it
+DTSTAMP:20261218T121300Z
+DTSTART:20261220T170000Z
+DTEND:20261220T190000Z
+SUMMARY:Pitch
+LOCATION:Into the Woods\, Torre Boldone
+DESCRIPTION:17€. Orari e fonte: https://eventibergamo.it/evento/2026-12-
+ 20-pitch/
+URL:https://eventibergamo.it/evento/2026-12-20-pitch/
+END:VEVENT
+BEGIN:VEVENT
 UID:2026-12-20-la-domenica-cafeteria-treviolo-bg@eventibergamo.it
 DTSTAMP:20261216T121400Z
 DTSTART:20261220T173000Z
@@ -1374,17 +1385,6 @@ LOCATION:Zen Lounge Bar\, Romano di Lombardia
 DESCRIPTION:Ingresso gratis. Orari e fonte: https://eventibergamo.it/event
  o/2026-12-20-aperol-party/
 URL:https://eventibergamo.it/evento/2026-12-20-aperol-party/
-END:VEVENT
-BEGIN:VEVENT
-UID:2026-12-20-p-tch@eventibergamo.it
-DTSTAMP:20261217T121300Z
-DTSTART:20261220T190000Z
-DTEND:20261220T210000Z
-SUMMARY:P!tch
-LOCATION:Into the Woods\, Torre Boldone
-DESCRIPTION:17€. Orari e fonte: https://eventibergamo.it/evento/2026-12-
- 20-p-tch/
-URL:https://eventibergamo.it/evento/2026-12-20-p-tch/
 END:VEVENT
 BEGIN:VEVENT
 UID:2026-12-20-karaoke-con-francy@eventibergamo.it
@@ -1414,7 +1414,7 @@ DTSTAMP:20261219T122000Z
 DTSTART:20261220T200000Z
 DTEND:20261220T225900Z
 SUMMARY:Karaoke con Massimo Aletti
-LOCATION:Kraken Factory\, Alzano lombardo
+LOCATION:Kraken Factory\, Alzano Lombardo
 DESCRIPTION:Prezzo n.d.. Orari e fonte: https://eventibergamo.it/evento/20
  26-12-20-karaoke-con-massimo-aletti/
 URL:https://eventibergamo.it/evento/2026-12-20-karaoke-con-massimo-aletti/
@@ -1431,18 +1431,6 @@ DESCRIPTION:Prezzo n.d.. Orari e fonte: https://eventibergamo.it/evento/20
 URL:https://eventibergamo.it/evento/2026-12-20-karaoke-con-luisa-e-mauro/
 END:VEVENT
 BEGIN:VEVENT
-UID:2026-12-21-intrattenimento-musicale-con-cristian-zac@eventibergamo.it
-DTSTAMP:20261219T122000Z
-DTSTART:20261221T203000Z
-DTEND:20261221T225900Z
-SUMMARY:Intrattenimento Musicale con Cristian Zac
-LOCATION:Cascina Del Sole\, Carobbio degli Angeli
-DESCRIPTION:Prezzo n.d.. Orari e fonte: https://eventibergamo.it/evento/20
- 26-12-21-intrattenimento-musicale-con-cristian-zac/
-URL:https://eventibergamo.it/evento/2026-12-21-intrattenimento-musicale-co
- n-cristian-zac/
-END:VEVENT
-BEGIN:VEVENT
 UID:2026-12-22-karaoke-nights@eventibergamo.it
 DTSTAMP:20261209T120700Z
 DTSTART:20261222T180000Z
@@ -1452,30 +1440,6 @@ LOCATION:Officina Panarari\, Treviglio
 DESCRIPTION:Prezzo n.d.. Orari e fonte: https://eventibergamo.it/evento/20
  26-12-22-karaoke-nights/
 URL:https://eventibergamo.it/evento/2026-12-22-karaoke-nights/
-END:VEVENT
-BEGIN:VEVENT
-UID:2026-12-22-animazione-e-karaoke-con-alex-pinna@eventibergamo.it
-DTSTAMP:20261209T120700Z
-DTSTART:20261222T203000Z
-DTEND:20261222T225900Z
-SUMMARY:Animazione e Karaoke con Alex Pinna
-LOCATION:Cascina Del Sole\, Carobbio degli Angeli
-DESCRIPTION:Prezzo n.d.. Orari e fonte: https://eventibergamo.it/evento/20
- 26-12-22-animazione-e-karaoke-con-alex-pinna/
-URL:https://eventibergamo.it/evento/2026-12-22-animazione-e-karaoke-con-al
- ex-pinna/
-END:VEVENT
-BEGIN:VEVENT
-UID:2026-12-23-animazione-e-karaoke-con-alex-pinna@eventibergamo.it
-DTSTAMP:20261210T121400Z
-DTSTART:20261223T203000Z
-DTEND:20261223T225900Z
-SUMMARY:Animazione e Karaoke con Alex Pinna
-LOCATION:Cascina Del Sole\, Carobbio degli Angeli
-DESCRIPTION:Prezzo n.d.. Orari e fonte: https://eventibergamo.it/evento/20
- 26-12-23-animazione-e-karaoke-con-alex-pinna/
-URL:https://eventibergamo.it/evento/2026-12-23-animazione-e-karaoke-con-al
- ex-pinna/
 END:VEVENT
 BEGIN:VEVENT
 UID:2026-12-24-vigilia-soft-club@eventibergamo.it
@@ -1636,18 +1600,6 @@ DESCRIPTION:Prezzo n.d.. Orari e fonte: https://eventibergamo.it/evento/20
  26-12-29-whitegirlmusic-karaoke-edition/
 URL:https://eventibergamo.it/evento/2026-12-29-whitegirlmusic-karaoke-edit
  ion/
-END:VEVENT
-BEGIN:VEVENT
-UID:2026-12-31-cena-capodanno-con-bellatmosfera@eventibergamo.it
-DTSTAMP:20261218T121300Z
-DTSTART:20261231T193000Z
-DTEND:20261231T220000Z
-SUMMARY:Cena Capodanno con Bell’Atmosfera
-LOCATION:Via Don Luigi Sturzo\, Cenate Sotto
-DESCRIPTION:Prezzo n.d.. Orari e fonte: https://eventibergamo.it/evento/20
- 26-12-31-cena-capodanno-con-bellatmosfera/
-URL:https://eventibergamo.it/evento/2026-12-31-cena-capodanno-con-bellatmo
- sfera/
 END:VEVENT
 BEGIN:VEVENT
 UID:2026-12-31-capodanno-karaoke-con-stefano-motti@eventibergamo.it

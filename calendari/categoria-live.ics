@@ -266,7 +266,7 @@ DTSTAMP:20261121T000000Z
 DTSTART:20261121T203000Z
 DTEND:20261121T223000Z
 SUMMARY:Serata Musicale Live
-LOCATION:Dieci10\, Bergamo
+LOCATION:Dieci10\, Grassobbio
 DESCRIPTION:Ingresso gratis. Orari e fonte: https://eventibergamo.it/2026/
  11/21-sabato/
 URL:https://eventibergamo.it/2026/11/21-sabato/
@@ -519,7 +519,7 @@ DTSTAMP:20261127T000000Z
 DTSTART:20261127T200000Z
 DTEND:20261127T220000Z
 SUMMARY:Vittoria & Assa
-LOCATION:Dieci10\, Bergamo
+LOCATION:Dieci10\, Grassobbio
 DESCRIPTION:Ingresso gratis. Orari e fonte: https://eventibergamo.it/2026/
  11/27-venerdi/
 URL:https://eventibergamo.it/2026/11/27-venerdi/
@@ -717,7 +717,7 @@ DTSTAMP:20261128T000000Z
 DTSTART:20261128T203000Z
 DTEND:20261128T223000Z
 SUMMARY:Melophiles Band
-LOCATION:Dieci10\, Bergamo
+LOCATION:Dieci10\, Grassobbio
 DESCRIPTION:Ingresso gratis. Orari e fonte: https://eventibergamo.it/2026/
  11/28-sabato/
 URL:https://eventibergamo.it/2026/11/28-sabato/
@@ -728,7 +728,7 @@ DTSTAMP:20261128T000000Z
 DTSTART:20261128T203000Z
 DTEND:20261128T223000Z
 SUMMARY:Ruvido Tributo Rock Italiano
-LOCATION:Dieci10\, Bergamo
+LOCATION:Dieci10\, Grassobbio
 DESCRIPTION:Ingresso gratis. Orari e fonte: https://eventibergamo.it/2026/
  11/28-sabato/
 URL:https://eventibergamo.it/2026/11/28-sabato/
@@ -981,7 +981,7 @@ DTSTAMP:20261204T000000Z
 DTSTART:20261204T193000Z
 DTEND:20261204T213000Z
 SUMMARY:Stand Up
-LOCATION:Dieci10\, Bergamo
+LOCATION:Dieci10\, Grassobbio
 DESCRIPTION:Ingresso gratis. Orari e fonte: https://eventibergamo.it/2026/
  12/04-venerdi/
 URL:https://eventibergamo.it/2026/12/04-venerdi/
@@ -1823,7 +1823,7 @@ DTSTAMP:20261210T123300Z
 DTSTART:20261210T200000Z
 DTEND:20261210T220000Z
 SUMMARY:Greta Caserta & Michele Gentilini
-LOCATION:Dieci10\, Bergamo
+LOCATION:Dieci10\, Grassobbio
 DESCRIPTION:Ingresso gratis. Orari e fonte: https://eventibergamo.it/event
  o/2026-12-10-greta-caserta-michele-gentilini/
 URL:https://eventibergamo.it/evento/2026-12-10-greta-caserta-michele-genti
@@ -2804,7 +2804,7 @@ DTSTAMP:20261217T121300Z
 DTSTART:20261217T173000Z
 DTEND:20261217T193000Z
 SUMMARY:Jazz Quintet
-LOCATION:Dieci10\, Bergamo
+LOCATION:Dieci10\, Grassobbio
 DESCRIPTION:Ingresso gratis. Orari e fonte: https://eventibergamo.it/event
  o/2026-12-17-jazz-quintet/
 URL:https://eventibergamo.it/evento/2026-12-17-jazz-quintet/
@@ -3856,7 +3856,7 @@ DTSTAMP:20261207T161500Z
 DTSTART:20261220T143000Z
 DTEND:20261220T163000Z
 SUMMARY:Scambio di auguri
-LOCATION:Piazza Ferrari\, Rovetta\, Rovetta
+LOCATION:Piazza Ferrari\, Rovetta
 DESCRIPTION:Prezzo n.d.. Orari e fonte: https://eventibergamo.it/evento/20
  26-12-20-scambio-di-auguri-a-rovetta/
 URL:https://eventibergamo.it/evento/2026-12-20-scambio-di-auguri-a-rovetta
@@ -4003,18 +4003,6 @@ DESCRIPTION:Ingresso gratis. Orari e fonte: https://eventibergamo.it/event
 URL:https://eventibergamo.it/evento/2026-12-20-tributo-abba-abbaclub/
 END:VEVENT
 BEGIN:VEVENT
-UID:2026-12-21-chitarrata-e-cena-cantata-con-cristian-zac@eventibergamo.it
-DTSTAMP:20261210T121400Z
-DTSTART;VALUE=DATE:20261221
-DTEND;VALUE=DATE:20261222
-SUMMARY:Chitarrata e cena cantata con Cristian Zac
-LOCATION:Cascina del Sole\, Carobbio degli Angeli
-DESCRIPTION:Prezzo n.d.. Orari e fonte: https://eventibergamo.it/evento/20
- 26-12-21-chitarrata-e-cena-cantata-con-cristian-zac/
-URL:https://eventibergamo.it/evento/2026-12-21-chitarrata-e-cena-cantata-c
- on-cristian-zac/
-END:VEVENT
-BEGIN:VEVENT
 UID:2026-12-21-the-messiah-concerto@eventibergamo.it
 DTSTAMP:20261208T120500Z
 DTSTART:20261221T190000Z
@@ -4036,6 +4024,18 @@ DESCRIPTION:Prezzo n.d.. Orari e fonte: https://eventibergamo.it/evento/20
  26-12-21-greta-caserta-quintet-brass-mousike/
 URL:https://eventibergamo.it/evento/2026-12-21-greta-caserta-quintet-brass
  -mousike/
+END:VEVENT
+BEGIN:VEVENT
+UID:2026-12-21-chitarrata-e-cena-cantata-con-cristian-zac@eventibergamo.it
+DTSTAMP:20261210T121400Z
+DTSTART:20261221T203000Z
+DTEND:20261221T225900Z
+SUMMARY:Chitarrata e cena cantata con Cristian Zac
+LOCATION:Cascina del Sole\, Carobbio degli Angeli
+DESCRIPTION:Prezzo n.d.. Orari e fonte: https://eventibergamo.it/evento/20
+ 26-12-21-chitarrata-e-cena-cantata-con-cristian-zac/
+URL:https://eventibergamo.it/evento/2026-12-21-chitarrata-e-cena-cantata-c
+ on-cristian-zac/
 END:VEVENT
 BEGIN:VEVENT
 UID:2026-12-22-allegra-baracca@eventibergamo.it
@@ -4151,18 +4151,6 @@ DESCRIPTION:Prezzo n.d.. Orari e fonte: https://eventibergamo.it/evento/20
 URL:https://eventibergamo.it/evento/2026-12-24-suonavan-le-vie-d-intorno/
 END:VEVENT
 BEGIN:VEVENT
-UID:2026-12-24-francesco-zazza-in-concerto@eventibergamo.it
-DTSTAMP:20261219T122000Z
-DTSTART:20261224T200000Z
-DTEND:20261224T222900Z
-SUMMARY:Francesco Zazza in concerto
-LOCATION:Viale Giulio Cesare\, Bergamo
-DESCRIPTION:Prezzo n.d.. Orari e fonte: https://eventibergamo.it/evento/20
- 26-12-24-francesco-zazza-in-concerto/
-URL:https://eventibergamo.it/evento/2026-12-24-francesco-zazza-in-concerto
- /
-END:VEVENT
-BEGIN:VEVENT
 UID:2026-12-24-la-pastorela-in-concerto@eventibergamo.it
 DTSTAMP:20261211T121000Z
 DTSTART:20261224T201500Z
@@ -4208,17 +4196,6 @@ DESCRIPTION:Ingresso gratis. Orari e fonte: https://eventibergamo.it/event
 URL:https://eventibergamo.it/evento/2026-12-25-dickies-to-the-party/
 END:VEVENT
 BEGIN:VEVENT
-UID:2026-12-25-dickies-in-concerto@eventibergamo.it
-DTSTAMP:20261217T121300Z
-DTSTART:20261225T200000Z
-DTEND:20261225T220000Z
-SUMMARY:Dickies in concerto
-LOCATION:Piazzale degli Alpini\, Bergamo
-DESCRIPTION:Prezzo n.d.. Orari e fonte: https://eventibergamo.it/evento/20
- 26-12-25-dickies-in-concerto/
-URL:https://eventibergamo.it/evento/2026-12-25-dickies-in-concerto/
-END:VEVENT
-BEGIN:VEVENT
 UID:2026-12-26-serata-karaoke-e-musica-con-stefania-e-luca@eventibergamo.i
  t
 DTSTAMP:20261220T121100Z
@@ -4244,17 +4221,6 @@ URL:https://eventibergamo.it/evento/2026-12-26-la-casa-bergamasca-di-babbo
  -natale/
 END:VEVENT
 BEGIN:VEVENT
-UID:2026-12-26-concerto-di-s-stefano@eventibergamo.it
-DTSTAMP:20261216T121400Z
-DTSTART:20261226T150000Z
-DTEND:20261226T170000Z
-SUMMARY:Concerto di S. Stefano
-LOCATION:Corpo musicale San Pio X\, Cene
-DESCRIPTION:Prezzo n.d.. Orari e fonte: https://eventibergamo.it/evento/20
- 26-12-26-concerto-di-s-stefano/
-URL:https://eventibergamo.it/evento/2026-12-26-concerto-di-s-stefano/
-END:VEVENT
-BEGIN:VEVENT
 UID:2026-12-26-medicina-crow@eventibergamo.it
 DTSTAMP:20261211T160700Z
 DTSTART:20261226T160000Z
@@ -4264,17 +4230,6 @@ LOCATION:Mercatini di Natale\, Dalmine
 DESCRIPTION:Prezzo n.d.. Orari e fonte: https://eventibergamo.it/evento/20
  26-12-26-medicina-crow/
 URL:https://eventibergamo.it/evento/2026-12-26-medicina-crow/
-END:VEVENT
-BEGIN:VEVENT
-UID:2026-12-26-radio80-cena-live@eventibergamo.it
-DTSTAMP:20261213T120700Z
-DTSTART:20261226T180000Z
-DTEND:20261226T200000Z
-SUMMARY:Radio80: cena live
-LOCATION:Torcio's Live\, Villa di Serio
-DESCRIPTION:Prezzo n.d.. Orari e fonte: https://eventibergamo.it/evento/20
- 26-12-26-radio80-cena-live/
-URL:https://eventibergamo.it/evento/2026-12-26-radio80-cena-live/
 END:VEVENT
 BEGIN:VEVENT
 UID:2026-12-26-concerto-di-santo-stefano@eventibergamo.it
@@ -4446,7 +4401,7 @@ DTSTAMP:20261214T121100Z
 DTSTART:20261227T150000Z
 DTEND:20261227T163000Z
 SUMMARY:Nella notte la Luce
-LOCATION:Chiesa di San Giovanni Evangelista - Ogna\, Villa D'Ogna
+LOCATION:Chiesa di San Giovanni Evangelista - Ogna\, Villa d'Ogna
 DESCRIPTION:Ingresso gratis. Orari e fonte: https://eventibergamo.it/event
  o/2026-12-27-nella-notte-la-luce/
 URL:https://eventibergamo.it/evento/2026-12-27-nella-notte-la-luce/
@@ -4493,7 +4448,7 @@ DTSTAMP:20261217T121300Z
 DTSTART:20261227T194500Z
 DTEND:20261227T214500Z
 SUMMARY:Salvi Previtali Alinovi in concerto
-LOCATION:Costa Valle Imagna\, Costa Valle Imagna
+LOCATION:Costa Valle Imagna
 DESCRIPTION:Prezzo n.d.. Orari e fonte: https://eventibergamo.it/evento/20
  26-12-27-salvi-previtali-alinovi-in-concerto/
 URL:https://eventibergamo.it/evento/2026-12-27-salvi-previtali-alinovi-in-
@@ -4618,17 +4573,6 @@ DESCRIPTION:Ingresso gratis. Orari e fonte: https://eventibergamo.it/event
 URL:https://eventibergamo.it/evento/2026-12-29-nella-notte-la-luce/
 END:VEVENT
 BEGIN:VEVENT
-UID:2026-12-30-mega-grup-albania@eventibergamo.it
-DTSTAMP:20261217T121300Z
-DTSTART;VALUE=DATE:20261230
-DTEND;VALUE=DATE:20261231
-SUMMARY:Mega Grup Albania
-LOCATION:J Club\, Ponte San Pietro
-DESCRIPTION:20€. Orari e fonte: https://eventibergamo.it/evento/2026-12-
- 30-mega-grup-albania/
-URL:https://eventibergamo.it/evento/2026-12-30-mega-grup-albania/
-END:VEVENT
-BEGIN:VEVENT
 UID:2026-12-30-paregems-in-concerto@eventibergamo.it
 DTSTAMP:20261219T122000Z
 DTSTART:20261230T203000Z
@@ -4640,16 +4584,15 @@ DESCRIPTION:Prezzo n.d.. Orari e fonte: https://eventibergamo.it/evento/20
 URL:https://eventibergamo.it/evento/2026-12-30-paregems-in-concerto/
 END:VEVENT
 BEGIN:VEVENT
-UID:2026-12-31-capodanno-2027-dinner-show-e-party@eventibergamo.it
-DTSTAMP:20261218T121300Z
-DTSTART:20261231T190000Z
-DTEND:20261231T210000Z
-SUMMARY:Capodanno 2027: dinner show e party
-LOCATION:Into The Woods\, Torre Boldone
-DESCRIPTION:80€. Orari e fonte: https://eventibergamo.it/evento/2026-12-
- 31-capodanno-2027-dinner-show-e-party/
-URL:https://eventibergamo.it/evento/2026-12-31-capodanno-2027-dinner-show-
- e-party/
+UID:2026-12-30-mega-grup-albania@eventibergamo.it
+DTSTAMP:20261217T121300Z
+DTSTART:20261230T213000Z
+DTEND:20261230T225900Z
+SUMMARY:Mega Grup Albania
+LOCATION:J Club\, Ponte San Pietro
+DESCRIPTION:20€. Orari e fonte: https://eventibergamo.it/evento/2026-12-
+ 30-mega-grup-albania/
+URL:https://eventibergamo.it/evento/2026-12-30-mega-grup-albania/
 END:VEVENT
 BEGIN:VEVENT
 UID:2026-12-31-cena-cantata-di-capodanno@eventibergamo.it
@@ -4661,19 +4604,6 @@ LOCATION:Officina Panarari\, Treviglio
 DESCRIPTION:100€. Orari e fonte: https://eventibergamo.it/evento/2026-12
  -31-cena-cantata-di-capodanno/
 URL:https://eventibergamo.it/evento/2026-12-31-cena-cantata-di-capodanno/
-END:VEVENT
-BEGIN:VEVENT
-UID:2026-12-31-voglio-tornare-negli-anni-90-capodanno-2027@eventibergamo.i
- t
-DTSTAMP:20261218T121300Z
-DTSTART:20261231T200000Z
-DTEND:20261231T224500Z
-SUMMARY:Voglio tornare negli anni '90: Capodanno 2027
-LOCATION:NXT Station\, Bergamo
-DESCRIPTION:Ingresso gratis. Orari e fonte: https://eventibergamo.it/event
- o/2026-12-31-voglio-tornare-negli-anni-90-capodanno-2027/
-URL:https://eventibergamo.it/evento/2026-12-31-voglio-tornare-negli-anni-9
- 0-capodanno-2027/
 END:VEVENT
 BEGIN:VEVENT
 UID:2026-12-31-magical-mystery-story@eventibergamo.it

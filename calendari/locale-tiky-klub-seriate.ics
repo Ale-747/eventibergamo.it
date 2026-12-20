@@ -8,6 +8,17 @@ X-WR-TIMEZONE:Europe/Rome
 REFRESH-INTERVAL;VALUE=DURATION:PT12H
 X-PUBLISHED-TTL:PT12H
 BEGIN:VEVENT
+UID:2026-11-20-g-c-after-dinner@eventibergamo.it
+DTSTAMP:20261120T000000Z
+DTSTART:20261120T190000Z
+DTEND:20261120T210000Z
+SUMMARY:G&C - After Dinner
+LOCATION:Tiky Klub\, via Nazionale 93\, Seriate
+DESCRIPTION:Ingresso gratis. Orari e fonte: https://eventibergamo.it/2026/
+ 11/20-venerdi/
+URL:https://eventibergamo.it/2026/11/20-venerdi/
+END:VEVENT
+BEGIN:VEVENT
 UID:2026-11-25-tiky-klub-del-mercoledi@eventibergamo.it
 DTSTAMP:20261125T000000Z
 DTSTART;VALUE=DATE:20261125
