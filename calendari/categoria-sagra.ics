@@ -1662,18 +1662,6 @@ DESCRIPTION:Prezzo n.d.. Orari e fonte: https://eventibergamo.it/evento/20
 URL:https://eventibergamo.it/evento/2026-12-20-il-gusto-del-natale/
 END:VEVENT
 BEGIN:VEVENT
-UID:2026-12-20-vintage-pit-stop-a-choruslife@eventibergamo.it
-DTSTAMP:20261207T161500Z
-DTSTART;VALUE=DATE:20261220
-DTEND;VALUE=DATE:20261221
-SUMMARY:“Vintage Pit-Stop” a ChorusLife
-LOCATION:Bergamo
-DESCRIPTION:Prezzo n.d.. Orari e fonte: https://eventibergamo.it/evento/20
- 26-12-20-vintage-pit-stop-a-choruslife/
-URL:https://eventibergamo.it/evento/2026-12-20-vintage-pit-stop-a-chorusli
- fe/
-END:VEVENT
-BEGIN:VEVENT
 UID:2026-12-20-festa-di-natale-a-sotto-il-monte@eventibergamo.it
 DTSTAMP:20261210T121400Z
 DTSTART;VALUE=DATE:20261220
@@ -1789,6 +1777,17 @@ LOCATION:Borgo Palazzo\, Bergamo
 DESCRIPTION:Prezzo n.d.. Orari e fonte: https://eventibergamo.it/evento/20
  26-12-20-busker-artisti-di-strada/
 URL:https://eventibergamo.it/evento/2026-12-20-busker-artisti-di-strada/
+END:VEVENT
+BEGIN:VEVENT
+UID:2026-12-20-vintage-pitstop@eventibergamo.it
+DTSTAMP:20261220T182100Z
+DTSTART:20261220T090000Z
+DTEND:20261220T110000Z
+SUMMARY:Vintage Pitstop
+LOCATION:ChorusLife\, Bergamo
+DESCRIPTION:Prezzo n.d.. Orari e fonte: https://eventibergamo.it/evento/20
+ 26-12-20-vintage-pitstop/
+URL:https://eventibergamo.it/evento/2026-12-20-vintage-pitstop/
 END:VEVENT
 BEGIN:VEVENT
 UID:2026-12-20-camminata-dei-babbi-natale@eventibergamo.it
