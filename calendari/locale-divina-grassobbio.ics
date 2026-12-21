@@ -8,17 +8,6 @@ X-WR-TIMEZONE:Europe/Rome
 REFRESH-INTERVAL;VALUE=DURATION:PT12H
 X-PUBLISHED-TTL:PT12H
 BEGIN:VEVENT
-UID:2026-11-20-divina@eventibergamo.it
-DTSTAMP:20261120T000000Z
-DTSTART:20261120T200000Z
-DTEND:20261121T000000Z
-SUMMARY:Divina
-LOCATION:Divina\, Grassobbio
-DESCRIPTION:Ingresso gratis. Orari e fonte: https://eventibergamo.it/2026/
- 11/20-venerdi/
-URL:https://eventibergamo.it/2026/11/20-venerdi/
-END:VEVENT
-BEGIN:VEVENT
 UID:2026-11-21-miss-divina@eventibergamo.it
 DTSTAMP:20261121T000000Z
 DTSTART:20261121T200000Z
@@ -144,5 +133,16 @@ DESCRIPTION:Ingresso gratis. Orari e fonte: https://eventibergamo.it/event
  o/2026-12-18-miss-divina-show-presentazione-calendario-2027-male-models/
 URL:https://eventibergamo.it/evento/2026-12-18-miss-divina-show-presentazi
  one-calendario-2027-male-models/
+END:VEVENT
+BEGIN:VEVENT
+UID:2026-12-26-divina-santo-stefano@eventibergamo.it
+DTSTAMP:20261221T121100Z
+DTSTART;VALUE=DATE:20261226
+DTEND;VALUE=DATE:20261227
+SUMMARY:Divina: Santo Stefano
+LOCATION:Divina\, Grassobbio
+DESCRIPTION:Prezzo n.d.. Orari e fonte: https://eventibergamo.it/evento/20
+ 26-12-26-divina-santo-stefano/
+URL:https://eventibergamo.it/evento/2026-12-26-divina-santo-stefano/
 END:VEVENT
 END:VCALENDAR

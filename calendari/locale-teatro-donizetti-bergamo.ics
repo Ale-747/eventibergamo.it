@@ -8,28 +8,6 @@ X-WR-TIMEZONE:Europe/Rome
 REFRESH-INTERVAL;VALUE=DURATION:PT12H
 X-PUBLISHED-TTL:PT12H
 BEGIN:VEVENT
-UID:2026-11-20-ennio-morricone-e-boris-porena@eventibergamo.it
-DTSTAMP:20261120T000000Z
-DTSTART:20261120T170000Z
-DTEND:20261120T190000Z
-SUMMARY:Ennio Morricone e Boris Porena
-LOCATION:Teatro Donizetti\, Bergamo
-DESCRIPTION:Ingresso gratis. Orari e fonte: https://eventibergamo.it/2026/
- 11/20-venerdi/
-URL:https://eventibergamo.it/2026/11/20-venerdi/
-END:VEVENT
-BEGIN:VEVENT
-UID:2026-11-20-le-convenienze-ed-inconvenienze-teatrali@eventibergamo.it
-DTSTAMP:20261120T000000Z
-DTSTART:20261120T190000Z
-DTEND:20261120T210000Z
-SUMMARY:Le convenienze ed inconvenienze teatrali
-LOCATION:Teatro Donizetti\, Bergamo
-DESCRIPTION:Da 38€. Orari e fonte: https://eventibergamo.it/2026/11/20-v
- enerdi/
-URL:https://eventibergamo.it/2026/11/20-venerdi/
-END:VEVENT
-BEGIN:VEVENT
 UID:2026-11-21-le-istituzioni-di-roma@eventibergamo.it
 DTSTAMP:20261121T000000Z
 DTSTART:20261121T170000Z
@@ -336,5 +314,27 @@ LOCATION:Teatro Donizetti\, Bergamo
 DESCRIPTION:Da 12€. Orari e fonte: https://eventibergamo.it/evento/2026-
  12-31-magical-mystery-story/
 URL:https://eventibergamo.it/evento/2026-12-31-magical-mystery-story/
+END:VEVENT
+BEGIN:VEVENT
+UID:2027-01-03-la-duchessa-di-chicago@eventibergamo.it
+DTSTAMP:20261221T121100Z
+DTSTART:20270103T193000Z
+DTEND:20270103T213000Z
+SUMMARY:La duchessa di Chicago
+LOCATION:Teatro Donizetti\, Bergamo
+DESCRIPTION:Da 12€. Orari e fonte: https://eventibergamo.it/evento/2027-
+ 01-03-la-duchessa-di-chicago/
+URL:https://eventibergamo.it/evento/2027-01-03-la-duchessa-di-chicago/
+END:VEVENT
+BEGIN:VEVENT
+UID:2027-01-03-stagione-di-operette@eventibergamo.it
+DTSTAMP:20261221T121100Z
+DTSTART:20270103T193000Z
+DTEND:20270103T213000Z
+SUMMARY:Stagione di Operette
+LOCATION:Teatro Donizetti\, Bergamo
+DESCRIPTION:Prezzo n.d.. Orari e fonte: https://eventibergamo.it/evento/20
+ 27-01-03-stagione-di-operette/
+URL:https://eventibergamo.it/evento/2027-01-03-stagione-di-operette/
 END:VEVENT
 END:VCALENDAR

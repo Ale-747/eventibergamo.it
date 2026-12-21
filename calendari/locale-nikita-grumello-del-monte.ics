@@ -8,17 +8,6 @@ X-WR-TIMEZONE:Europe/Rome
 REFRESH-INTERVAL;VALUE=DURATION:PT12H
 X-PUBLISHED-TTL:PT12H
 BEGIN:VEVENT
-UID:2026-11-20-ventitre@eventibergamo.it
-DTSTAMP:20261120T000000Z
-DTSTART:20261120T213000Z
-DTEND:20261121T013000Z
-SUMMARY:Ventitré
-LOCATION:Nikita\, Grumello del Monte
-DESCRIPTION:Prezzo n.d.. Orari e fonte: https://eventibergamo.it/2026/11/2
- 0-venerdi/
-URL:https://eventibergamo.it/2026/11/20-venerdi/
-END:VEVENT
-BEGIN:VEVENT
 UID:2026-11-21-enter-the-void-the-block-palmas@eventibergamo.it
 DTSTAMP:20261121T000000Z
 DTSTART:20261121T230000Z
@@ -138,5 +127,27 @@ LOCATION:Nikita\, Grumello del Monte
 DESCRIPTION:Da 15€. Orari e fonte: https://eventibergamo.it/evento/2026-
  12-19-enter-the-void/
 URL:https://eventibergamo.it/evento/2026-12-19-enter-the-void/
+END:VEVENT
+BEGIN:VEVENT
+UID:2026-12-25-discoteca-nikita@eventibergamo.it
+DTSTAMP:20261221T121100Z
+DTSTART;VALUE=DATE:20261225
+DTEND;VALUE=DATE:20261226
+SUMMARY:@ discoteca Nikita!
+LOCATION:Nikita\, Grumello del Monte
+DESCRIPTION:Prezzo n.d.. Orari e fonte: https://eventibergamo.it/evento/20
+ 26-12-25-discoteca-nikita/
+URL:https://eventibergamo.it/evento/2026-12-25-discoteca-nikita/
+END:VEVENT
+BEGIN:VEVENT
+UID:2026-12-26-alla-discoteca-nikita@eventibergamo.it
+DTSTAMP:20261221T121100Z
+DTSTART;VALUE=DATE:20261226
+DTEND;VALUE=DATE:20261227
+SUMMARY:Alla discoteca Nikita
+LOCATION:Nikita\, Grumello del Monte
+DESCRIPTION:Prezzo n.d.. Orari e fonte: https://eventibergamo.it/evento/20
+ 26-12-26-alla-discoteca-nikita/
+URL:https://eventibergamo.it/evento/2026-12-26-alla-discoteca-nikita/
 END:VEVENT
 END:VCALENDAR

@@ -8,39 +8,6 @@ X-WR-TIMEZONE:Europe/Rome
 REFRESH-INTERVAL;VALUE=DURATION:PT12H
 X-PUBLISHED-TTL:PT12H
 BEGIN:VEVENT
-UID:2026-11-20-le-convenienze-ed-inconvenienze-teatrali@eventibergamo.it
-DTSTAMP:20261120T000000Z
-DTSTART:20261120T190000Z
-DTEND:20261120T210000Z
-SUMMARY:Le convenienze ed inconvenienze teatrali
-LOCATION:Teatro Donizetti\, Bergamo
-DESCRIPTION:Da 38€. Orari e fonte: https://eventibergamo.it/2026/11/20-v
- enerdi/
-URL:https://eventibergamo.it/2026/11/20-venerdi/
-END:VEVENT
-BEGIN:VEVENT
-UID:2026-11-20-fratello-sole-sorella-luna@eventibergamo.it
-DTSTAMP:20261120T000000Z
-DTSTART:20261120T200000Z
-DTEND:20261120T220000Z
-SUMMARY:Fratello Sole Sorella Luna
-LOCATION:ChorusLife\, Bergamo
-DESCRIPTION:32\,2€. Orari e fonte: https://eventibergamo.it/2026/11/20-v
- enerdi/
-URL:https://eventibergamo.it/2026/11/20-venerdi/
-END:VEVENT
-BEGIN:VEVENT
-UID:2026-11-20-ahi-maria-teatro-canzone-per-rino-gaetan@eventibergamo.it
-DTSTAMP:20261120T000000Z
-DTSTART:20261120T200000Z
-DTEND:20261120T220000Z
-SUMMARY:Ahi Maria! Teatro canzone per Rino Gaetano
-LOCATION:TNT - Teatro Nuovo Treviglio\, Treviglio
-DESCRIPTION:Prezzo n.d.. Orari e fonte: https://eventibergamo.it/2026/11/2
- 0-venerdi/
-URL:https://eventibergamo.it/2026/11/20-venerdi/
-END:VEVENT
-BEGIN:VEVENT
 UID:2026-11-21-lesule-di-roma@eventibergamo.it
 DTSTAMP:20261121T000000Z
 DTSTART:20261121T190000Z
@@ -2021,6 +1988,30 @@ URL:https://eventibergamo.it/evento/2026-12-20-allegro-ma-non-troppo-spett
  acolo/
 END:VEVENT
 BEGIN:VEVENT
+UID:2026-12-21-26-rassegna-teatrale-dell-isola-bergamasca@eventibergamo.it
+DTSTAMP:20261221T121100Z
+DTSTART;VALUE=DATE:20261221
+DTEND;VALUE=DATE:20261222
+SUMMARY:26° RASSEGNA TEATRALE DELL'ISOLA BERGAMASCA
+LOCATION:Terno d'Isola
+DESCRIPTION:Prezzo n.d.. Orari e fonte: https://eventibergamo.it/evento/20
+ 26-12-21-26-rassegna-teatrale-dell-isola-bergamasca/
+URL:https://eventibergamo.it/evento/2026-12-21-26-rassegna-teatrale-dell-i
+ sola-bergamasca/
+END:VEVENT
+BEGIN:VEVENT
+UID:2026-12-21-punto-dono-ci-prendiamo-un-caffe@eventibergamo.it
+DTSTAMP:20261221T121100Z
+DTSTART:20261221T090000Z
+DTEND:20261221T110000Z
+SUMMARY:PUNTO DONO. Ci prendiamo un caffè?
+LOCATION:Bergamo
+DESCRIPTION:Prezzo n.d.. Orari e fonte: https://eventibergamo.it/evento/20
+ 26-12-21-punto-dono-ci-prendiamo-un-caffe/
+URL:https://eventibergamo.it/evento/2026-12-21-punto-dono-ci-prendiamo-un-
+ caffe/
+END:VEVENT
+BEGIN:VEVENT
 UID:2026-12-22-quiz-game-bingo@eventibergamo.it
 DTSTAMP:20261209T120700Z
 DTSTART:20261222T210000Z
@@ -2209,11 +2200,11 @@ BEGIN:VEVENT
 UID:2026-12-28-arrivederci-amore-ciao-lanima-e-il-gelato@eventibergamo.it
 DTSTAMP:20261216T121400Z
 DTSTART:20261228T193000Z
-DTEND:20261228T203000Z
-SUMMARY:ARRIVEDERCI AMORE CIAO. L’ANIMA E IL GELATO
+DTEND:20261228T213000Z
+SUMMARY:Arrivederci amore ciao. L'anima e il gelato.
 LOCATION:Teatro Renzo Vescovi\, Bergamo
-DESCRIPTION:Prezzo n.d.. Orari e fonte: https://eventibergamo.it/evento/20
- 26-12-28-arrivederci-amore-ciao-lanima-e-il-gelato/
+DESCRIPTION:10€. Orari e fonte: https://eventibergamo.it/evento/2026-12-
+ 28-arrivederci-amore-ciao-lanima-e-il-gelato/
 URL:https://eventibergamo.it/evento/2026-12-28-arrivederci-amore-ciao-lani
  ma-e-il-gelato/
 END:VEVENT
@@ -2346,5 +2337,62 @@ DESCRIPTION:Prezzo n.d.. Orari e fonte: https://eventibergamo.it/evento/20
  27-01-02-balletto-al-donizetti-in-scena-carmen/
 URL:https://eventibergamo.it/evento/2027-01-02-balletto-al-donizetti-in-sc
  ena-carmen/
+END:VEVENT
+BEGIN:VEVENT
+UID:2027-01-02-te-ndo-gna-u@eventibergamo.it
+DTSTAMP:20261221T121100Z
+DTSTART:20270102T200000Z
+DTEND:20270102T220000Z
+SUMMARY:Tè 'ndo gna ü
+LOCATION:Cinema Prealpi Schilpario\, Schilpario
+DESCRIPTION:Prezzo n.d.. Orari e fonte: https://eventibergamo.it/evento/20
+ 27-01-02-te-ndo-gna-u/
+URL:https://eventibergamo.it/evento/2027-01-02-te-ndo-gna-u/
+END:VEVENT
+BEGIN:VEVENT
+UID:2027-01-03-il-mistero-della-stella-di-natale-al-planetario@eventiberga
+ mo.it
+DTSTAMP:20261211T160700Z
+DTSTART:20270103T133000Z
+DTEND:20270103T142500Z
+SUMMARY:Il Mistero della Stella di Natale al Planetario
+LOCATION:Parco Astronomico La Torre del Sole\, Brembate di Sopra
+DESCRIPTION:15€. Orari e fonte: https://eventibergamo.it/evento/2027-01-
+ 03-il-mistero-della-stella-di-natale-al-planetario/
+URL:https://eventibergamo.it/evento/2027-01-03-il-mistero-della-stella-di-
+ natale-al-planetario/
+END:VEVENT
+BEGIN:VEVENT
+UID:2027-01-03-la-duchessa-di-chicago@eventibergamo.it
+DTSTAMP:20261221T121100Z
+DTSTART:20270103T193000Z
+DTEND:20270103T213000Z
+SUMMARY:La duchessa di Chicago
+LOCATION:Teatro Donizetti\, Bergamo
+DESCRIPTION:Da 12€. Orari e fonte: https://eventibergamo.it/evento/2027-
+ 01-03-la-duchessa-di-chicago/
+URL:https://eventibergamo.it/evento/2027-01-03-la-duchessa-di-chicago/
+END:VEVENT
+BEGIN:VEVENT
+UID:2027-01-03-stagione-di-operette@eventibergamo.it
+DTSTAMP:20261221T121100Z
+DTSTART:20270103T193000Z
+DTEND:20270103T213000Z
+SUMMARY:Stagione di Operette
+LOCATION:Teatro Donizetti\, Bergamo
+DESCRIPTION:Prezzo n.d.. Orari e fonte: https://eventibergamo.it/evento/20
+ 27-01-03-stagione-di-operette/
+URL:https://eventibergamo.it/evento/2027-01-03-stagione-di-operette/
+END:VEVENT
+BEGIN:VEVENT
+UID:2027-01-03-stand-up-comedy@eventibergamo.it
+DTSTAMP:20261221T121100Z
+DTSTART:20270103T200000Z
+DTEND:20270103T220000Z
+SUMMARY:Stand up comedy
+LOCATION:Via Centro\, 1\, Piazzatorre
+DESCRIPTION:Prezzo n.d.. Orari e fonte: https://eventibergamo.it/evento/20
+ 27-01-03-stand-up-comedy/
+URL:https://eventibergamo.it/evento/2027-01-03-stand-up-comedy/
 END:VEVENT
 END:VCALENDAR

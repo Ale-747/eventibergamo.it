@@ -8,17 +8,6 @@ X-WR-TIMEZONE:Europe/Rome
 REFRESH-INTERVAL;VALUE=DURATION:PT12H
 X-PUBLISHED-TTL:PT12H
 BEGIN:VEVENT
-UID:2026-11-20-iron-maiden-tribute-dennis-stratton@eventibergamo.it
-DTSTAMP:20261120T000000Z
-DTSTART:20261120T203000Z
-DTEND:20261120T223000Z
-SUMMARY:Iron Maiden tribute: Dennis Stratton
-LOCATION:Druso\, Ranica
-DESCRIPTION:15€. Orari e fonte: https://eventibergamo.it/2026/11/20-vene
- rdi/
-URL:https://eventibergamo.it/2026/11/20-venerdi/
-END:VEVENT
-BEGIN:VEVENT
 UID:2026-11-21-party-indie-power@eventibergamo.it
 DTSTAMP:20261121T000000Z
 DTSTART:20261121T203000Z
@@ -255,5 +244,17 @@ DESCRIPTION:Prezzo n.d.. Orari e fonte: https://eventibergamo.it/evento/20
  27-01-02-so-pure-alanis-morissette-tribute/
 URL:https://eventibergamo.it/evento/2027-01-02-so-pure-alanis-morissette-t
  ribute/
+END:VEVENT
+BEGIN:VEVENT
+UID:2027-01-03-touch-of-devil-500-horse-power@eventibergamo.it
+DTSTAMP:20261221T121100Z
+DTSTART:20270103T170000Z
+DTEND:20270103T190000Z
+SUMMARY:Touch of Devil + 500 Horse Power
+LOCATION:Druso\, Ranica
+DESCRIPTION:10€. Orari e fonte: https://eventibergamo.it/evento/2027-01-
+ 03-touch-of-devil-500-horse-power/
+URL:https://eventibergamo.it/evento/2027-01-03-touch-of-devil-500-horse-po
+ wer/
 END:VEVENT
 END:VCALENDAR

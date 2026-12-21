@@ -8,17 +8,6 @@ X-WR-TIMEZONE:Europe/Rome
 REFRESH-INTERVAL;VALUE=DURATION:PT12H
 X-PUBLISHED-TTL:PT12H
 BEGIN:VEVENT
-UID:2026-11-20-vibe-club-oasi-upside-down@eventibergamo.it
-DTSTAMP:20261120T000000Z
-DTSTART:20261120T223000Z
-DTEND:20261121T023000Z
-SUMMARY:Vibe Club: Oasi / Upside Down
-LOCATION:Vibe Club\, Treviolo
-DESCRIPTION:Prezzo n.d.. Orari e fonte: https://eventibergamo.it/2026/11/2
- 0-venerdi/
-URL:https://eventibergamo.it/2026/11/20-venerdi/
-END:VEVENT
-BEGIN:VEVENT
 UID:2026-11-27-active@eventibergamo.it
 DTSTAMP:20261127T000000Z
 DTSTART;VALUE=DATE:20261127
@@ -140,5 +129,38 @@ DESCRIPTION:Prezzo n.d.. Orari e fonte: https://eventibergamo.it/evento/20
  26-12-12-pezzaband-tributo-a-max-pezzali-e-883/
 URL:https://eventibergamo.it/evento/2026-12-12-pezzaband-tributo-a-max-pez
  zali-e-883/
+END:VEVENT
+BEGIN:VEVENT
+UID:2026-12-23-kora@eventibergamo.it
+DTSTAMP:20261221T121100Z
+DTSTART;VALUE=DATE:20261223
+DTEND;VALUE=DATE:20261224
+SUMMARY:Kora
+LOCATION:VIBE CLUB\, Treviolo
+DESCRIPTION:Prezzo n.d.. Orari e fonte: https://eventibergamo.it/evento/20
+ 26-12-23-kora/
+URL:https://eventibergamo.it/evento/2026-12-23-kora/
+END:VEVENT
+BEGIN:VEVENT
+UID:2026-12-23-preset-by-vibe-logic@eventibergamo.it
+DTSTAMP:20261221T121100Z
+DTSTART:20261223T203000Z
+DTEND:20261224T003000Z
+SUMMARY:Preset by Vibe - Logic
+LOCATION:VIBE CLUB\, Treviolo
+DESCRIPTION:Prezzo n.d.. Orari e fonte: https://eventibergamo.it/evento/20
+ 26-12-23-preset-by-vibe-logic/
+URL:https://eventibergamo.it/evento/2026-12-23-preset-by-vibe-logic/
+END:VEVENT
+BEGIN:VEVENT
+UID:2026-12-26-shrek-party@eventibergamo.it
+DTSTAMP:20261221T121100Z
+DTSTART;VALUE=DATE:20261226
+DTEND;VALUE=DATE:20261227
+SUMMARY:Shrek Party
+LOCATION:VIBE CLUB\, Treviolo
+DESCRIPTION:Prezzo n.d.. Orari e fonte: https://eventibergamo.it/evento/20
+ 26-12-26-shrek-party/
+URL:https://eventibergamo.it/evento/2026-12-26-shrek-party/
 END:VEVENT
 END:VCALENDAR

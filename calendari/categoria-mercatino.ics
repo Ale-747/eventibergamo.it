@@ -8,28 +8,6 @@ X-WR-TIMEZONE:Europe/Rome
 REFRESH-INTERVAL;VALUE=DURATION:PT12H
 X-PUBLISHED-TTL:PT12H
 BEGIN:VEVENT
-UID:2026-11-20-christmas-village-in-piazza-matteotti@eventibergamo.it
-DTSTAMP:20261120T000000Z
-DTSTART;VALUE=DATE:20261120
-DTEND;VALUE=DATE:20261121
-SUMMARY:“Christmas Village” in Piazza Matteotti
-LOCATION:Piazza Matteotti\, Bergamo
-DESCRIPTION:Prezzo n.d.. Orari e fonte: https://eventibergamo.it/2026/11/2
- 0-venerdi/
-URL:https://eventibergamo.it/2026/11/20-venerdi/
-END:VEVENT
-BEGIN:VEVENT
-UID:2026-11-20-mercatino-villaggio-di-natale@eventibergamo.it
-DTSTAMP:20261120T000000Z
-DTSTART:20261120T083000Z
-DTEND:20261120T103000Z
-SUMMARY:Mercatino Villaggio di Natale
-LOCATION:Piazzale Alpini\, Bergamo
-DESCRIPTION:Prezzo n.d.. Orari e fonte: https://eventibergamo.it/2026/11/2
- 0-venerdi/
-URL:https://eventibergamo.it/2026/11/20-venerdi/
-END:VEVENT
-BEGIN:VEVENT
 UID:2026-11-21-mercatino-villaggio-di-natale@eventibergamo.it
 DTSTAMP:20261121T000000Z
 DTSTART:20261121T083000Z
@@ -1916,17 +1894,6 @@ DESCRIPTION:Prezzo n.d.. Orari e fonte: https://eventibergamo.it/evento/20
 URL:https://eventibergamo.it/evento/2026-12-26-mercatino-agricolo-km-0/
 END:VEVENT
 BEGIN:VEVENT
-UID:2026-12-26-il-bello-il-buono-il-bio@eventibergamo.it
-DTSTAMP:20261220T175100Z
-DTSTART:20261226T080000Z
-DTEND:20261226T160000Z
-SUMMARY:Il Bello\, Il Buono\, Il Bio
-LOCATION:Comune di San Pellegrino Terme\, San Pellegrino Terme
-DESCRIPTION:Ingresso gratis. Orari e fonte: https://eventibergamo.it/event
- o/2026-12-26-il-bello-il-buono-il-bio/
-URL:https://eventibergamo.it/evento/2026-12-26-il-bello-il-buono-il-bio/
-END:VEVENT
-BEGIN:VEVENT
 UID:2026-12-26-mercatino-villaggio-di-natale@eventibergamo.it
 DTSTAMP:20261211T160700Z
 DTSTART:20261226T083000Z
@@ -1984,6 +1951,29 @@ DESCRIPTION:Prezzo n.d.. Orari e fonte: https://eventibergamo.it/evento/20
  26-12-26-mercatino-di-natale-sarnico/
 URL:https://eventibergamo.it/evento/2026-12-26-mercatino-di-natale-sarnico
  /
+END:VEVENT
+BEGIN:VEVENT
+UID:2026-12-26-mercatini-di-natale-valleve@eventibergamo.it
+DTSTAMP:20261221T121100Z
+DTSTART:20261226T140000Z
+DTEND:20261226T160000Z
+SUMMARY:Mercatini di Natale Valleve
+LOCATION:Centro\, Valleve
+DESCRIPTION:Prezzo n.d.. Orari e fonte: https://eventibergamo.it/evento/20
+ 26-12-26-mercatini-di-natale-valleve/
+URL:https://eventibergamo.it/evento/2026-12-26-mercatini-di-natale-valleve
+ /
+END:VEVENT
+BEGIN:VEVENT
+UID:2026-12-26-bancarella-di-natale@eventibergamo.it
+DTSTAMP:20261221T121100Z
+DTSTART:20261226T150000Z
+DTEND:20261226T170000Z
+SUMMARY:Bancarella di Natale
+LOCATION:Santuario di Costa San Gallo\, San Giovanni Bianco
+DESCRIPTION:Prezzo n.d.. Orari e fonte: https://eventibergamo.it/evento/20
+ 26-12-26-bancarella-di-natale/
+URL:https://eventibergamo.it/evento/2026-12-26-bancarella-di-natale/
 END:VEVENT
 BEGIN:VEVENT
 UID:2026-12-27-mercatino-dell-antiquariato-e-dell-ingegno-italiano@eventib

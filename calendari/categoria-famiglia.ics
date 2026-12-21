@@ -1185,9 +1185,9 @@ BEGIN:VEVENT
 UID:2026-12-22-un-magico-natale-tutto-da-sfogliare@eventibergamo.it
 DTSTAMP:20261210T121400Z
 DTSTART:20261222T153000Z
-DTEND:20261222T173000Z
+DTEND:20261222T170000Z
 SUMMARY:Un magico Natale tutto da sfogliare
-LOCATION:Biblioteca comunale\, Albino
+LOCATION:Biblioteca di Albino\, Albino
 DESCRIPTION:1€. Orari e fonte: https://eventibergamo.it/evento/2026-12-2
  2-un-magico-natale-tutto-da-sfogliare/
 URL:https://eventibergamo.it/evento/2026-12-22-un-magico-natale-tutto-da-s
@@ -1215,6 +1215,19 @@ DESCRIPTION:Ingresso gratis. Orari e fonte: https://eventibergamo.it/event
  o/2026-12-23-ombre-sulla-neve-paesaggi-ad-acquerello/
 URL:https://eventibergamo.it/evento/2026-12-23-ombre-sulla-neve-paesaggi-a
  d-acquerello/
+END:VEVENT
+BEGIN:VEVENT
+UID:2026-12-23-accendiamo-una-stella-laboratorio-e-merenda-per-bambini@eve
+ ntibergamo.it
+DTSTAMP:20261221T121100Z
+DTSTART:20261223T140000Z
+DTEND:20261223T160000Z
+SUMMARY:Accendiamo una stella (laboratorio e merenda per bambini)
+LOCATION:ProLoco\, Piazza Brembana
+DESCRIPTION:Prezzo n.d.. Orari e fonte: https://eventibergamo.it/evento/20
+ 26-12-23-accendiamo-una-stella-laboratorio-e-merenda-per-bambini/
+URL:https://eventibergamo.it/evento/2026-12-23-accendiamo-una-stella-labor
+ atorio-e-merenda-per-bambini/
 END:VEVENT
 BEGIN:VEVENT
 UID:2026-12-23-letture-animate-la-magia-del-natale@eventibergamo.it
@@ -1455,5 +1468,16 @@ LOCATION:Cascina del Sole\, Carobbio degli Angeli
 DESCRIPTION:35€. Orari e fonte: https://eventibergamo.it/evento/2027-01-
  02-campus-invernale/
 URL:https://eventibergamo.it/evento/2027-01-02-campus-invernale/
+END:VEVENT
+BEGIN:VEVENT
+UID:2027-01-03-choruslife-play@eventibergamo.it
+DTSTAMP:20261221T121100Z
+DTSTART:20270103T090000Z
+DTEND:20270103T180000Z
+SUMMARY:ChorusLife play
+LOCATION:ChorusLife\, Bergamo
+DESCRIPTION:Prezzo n.d.. Orari e fonte: https://eventibergamo.it/evento/20
+ 27-01-03-choruslife-play/
+URL:https://eventibergamo.it/evento/2027-01-03-choruslife-play/
 END:VEVENT
 END:VCALENDAR
