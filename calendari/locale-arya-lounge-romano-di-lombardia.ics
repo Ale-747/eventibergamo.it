@@ -8,17 +8,6 @@ X-WR-TIMEZONE:Europe/Rome
 REFRESH-INTERVAL;VALUE=DURATION:PT12H
 X-PUBLISHED-TTL:PT12H
 BEGIN:VEVENT
-UID:2026-11-21-saturday-night@eventibergamo.it
-DTSTAMP:20261121T000000Z
-DTSTART:20261121T200000Z
-DTEND:20261122T000000Z
-SUMMARY:Saturday Night
-LOCATION:Arya Lounge\, Romano di Lombardia
-DESCRIPTION:Ingresso gratis. Orari e fonte: https://eventibergamo.it/2026/
- 11/21-sabato/
-URL:https://eventibergamo.it/2026/11/21-sabato/
-END:VEVENT
-BEGIN:VEVENT
 UID:2026-11-27-flex-it-friday-night-mode@eventibergamo.it
 DTSTAMP:20261127T000000Z
 DTSTART:20261127T200000Z
@@ -118,5 +107,16 @@ DESCRIPTION:Prezzo n.d.. Orari e fonte: https://eventibergamo.it/evento/20
  26-12-24-arya-loca-christmas-edition/
 URL:https://eventibergamo.it/evento/2026-12-24-arya-loca-christmas-edition
  /
+END:VEVENT
+BEGIN:VEVENT
+UID:2026-12-25-miu-miuu@eventibergamo.it
+DTSTAMP:20261222T121300Z
+DTSTART;VALUE=DATE:20261225
+DTEND;VALUE=DATE:20261226
+SUMMARY:MIU MIUU
+LOCATION:Arya Lounge\, Romano di Lombardia
+DESCRIPTION:Prezzo n.d.. Orari e fonte: https://eventibergamo.it/evento/20
+ 26-12-25-miu-miuu/
+URL:https://eventibergamo.it/evento/2026-12-25-miu-miuu/
 END:VEVENT
 END:VCALENDAR

@@ -8,39 +8,6 @@ X-WR-TIMEZONE:Europe/Rome
 REFRESH-INTERVAL;VALUE=DURATION:PT12H
 X-PUBLISHED-TTL:PT12H
 BEGIN:VEVENT
-UID:2026-11-21-cena-cantata@eventibergamo.it
-DTSTAMP:20261121T000000Z
-DTSTART:20261121T190000Z
-DTEND:20261121T210000Z
-SUMMARY:Cena Cantata
-LOCATION:Into the Woods\, Torre Boldone
-DESCRIPTION:Ingresso gratis. Orari e fonte: https://eventibergamo.it/2026/
- 11/21-sabato/
-URL:https://eventibergamo.it/2026/11/21-sabato/
-END:VEVENT
-BEGIN:VEVENT
-UID:2026-11-21-one-place-two-souls@eventibergamo.it
-DTSTAMP:20261121T000000Z
-DTSTART:20261121T200000Z
-DTEND:20261121T220000Z
-SUMMARY:One Place\, Two Souls
-LOCATION:Casa Costez\, Bergamo
-DESCRIPTION:20€. Orari e fonte: https://eventibergamo.it/2026/11/21-saba
- to/
-URL:https://eventibergamo.it/2026/11/21-sabato/
-END:VEVENT
-BEGIN:VEVENT
-UID:2026-11-21-alt-moda@eventibergamo.it
-DTSTAMP:20261121T000000Z
-DTSTART:20261121T200000Z
-DTEND:20261121T220000Z
-SUMMARY:Alt@moda
-LOCATION:Officina del Luppolo\, Dalmine
-DESCRIPTION:Ingresso gratis. Orari e fonte: https://eventibergamo.it/2026/
- 11/21-sabato/
-URL:https://eventibergamo.it/2026/11/21-sabato/
-END:VEVENT
-BEGIN:VEVENT
 UID:2026-11-22-the-donizetti-brunch@eventibergamo.it
 DTSTAMP:20261122T000000Z
 DTSTART:20261122T100000Z
@@ -1132,18 +1099,6 @@ URL:https://eventibergamo.it/evento/2026-12-31-capodanno-al-ranch-cascina-
  del-sole/
 END:VEVENT
 BEGIN:VEVENT
-UID:2026-12-31-capodanno-2027-glitter-champagne@eventibergamo.it
-DTSTAMP:20261218T121300Z
-DTSTART;VALUE=DATE:20261231
-DTEND;VALUE=DATE:20270101
-SUMMARY:Capodanno 2027 - Glitter & Champagne
-LOCATION:Cafeteria\, Treviolo
-DESCRIPTION:Prezzo n.d.. Orari e fonte: https://eventibergamo.it/evento/20
- 26-12-31-capodanno-2027-glitter-champagne/
-URL:https://eventibergamo.it/evento/2026-12-31-capodanno-2027-glitter-cham
- pagne/
-END:VEVENT
-BEGIN:VEVENT
 UID:2026-12-31-capodanno-all-oasi-di-terno@eventibergamo.it
 DTSTAMP:20261218T121300Z
 DTSTART;VALUE=DATE:20261231
@@ -1304,6 +1259,63 @@ DESCRIPTION:Prezzo n.d.. Orari e fonte: https://eventibergamo.it/evento/20
 URL:https://eventibergamo.it/evento/2026-12-31-new-year-2027/
 END:VEVENT
 BEGIN:VEVENT
+UID:2026-12-31-capodanno-2027-glitter-champagne@eventibergamo.it
+DTSTAMP:20261218T121300Z
+DTSTART:20261231T190000Z
+DTEND:20261231T210000Z
+SUMMARY:Capodanno 2027 - Glitter & Champagne
+LOCATION:Cafeteria\, Treviolo
+DESCRIPTION:Da 15€. Orari e fonte: https://eventibergamo.it/evento/2026-
+ 12-31-capodanno-2027-glitter-champagne/
+URL:https://eventibergamo.it/evento/2026-12-31-capodanno-2027-glitter-cham
+ pagne/
+END:VEVENT
+BEGIN:VEVENT
+UID:2026-12-31-capodanno-a-podere-cavaga@eventibergamo.it
+DTSTAMP:20261222T121300Z
+DTSTART:20261231T190000Z
+DTEND:20270101T000000Z
+SUMMARY:Capodanno a Podere Cavàga
+LOCATION:Podere Cavàga\, Foresto Sparso
+DESCRIPTION:135€. Orari e fonte: https://eventibergamo.it/evento/2026-12
+ -31-capodanno-a-podere-cavaga/
+URL:https://eventibergamo.it/evento/2026-12-31-capodanno-a-podere-cavaga/
+END:VEVENT
+BEGIN:VEVENT
+UID:2026-12-31-fuori-campo-capodanno@eventibergamo.it
+DTSTAMP:20261222T121300Z
+DTSTART:20261231T190000Z
+DTEND:20270101T010000Z
+SUMMARY:Fuori Campo: Capodanno
+LOCATION:Fuori Campo\, Curno
+DESCRIPTION:65€. Orari e fonte: https://eventibergamo.it/evento/2026-12-
+ 31-fuori-campo-capodanno/
+URL:https://eventibergamo.it/evento/2026-12-31-fuori-campo-capodanno/
+END:VEVENT
+BEGIN:VEVENT
+UID:2026-12-31-peperi-capodanno@eventibergamo.it
+DTSTAMP:20261222T121300Z
+DTSTART:20261231T190000Z
+DTEND:20261231T210000Z
+SUMMARY:Peperì: Capodanno
+LOCATION:Peperì\, Bergamo
+DESCRIPTION:140€. Orari e fonte: https://eventibergamo.it/evento/2026-12
+ -31-peperi-capodanno/
+URL:https://eventibergamo.it/evento/2026-12-31-peperi-capodanno/
+END:VEVENT
+BEGIN:VEVENT
+UID:2026-12-31-tenuta-canova-capodanno-2027@eventibergamo.it
+DTSTAMP:20261222T121300Z
+DTSTART:20261231T190000Z
+DTEND:20261231T210000Z
+SUMMARY:Tenuta Canova: Capodanno 2027
+LOCATION:Tenuta Canova\, Cologno al Serio
+DESCRIPTION:Prezzo n.d.. Orari e fonte: https://eventibergamo.it/evento/20
+ 26-12-31-tenuta-canova-capodanno-2027/
+URL:https://eventibergamo.it/evento/2026-12-31-tenuta-canova-capodanno-202
+ 7/
+END:VEVENT
+BEGIN:VEVENT
 UID:2026-12-31-capodanno-al-like-it@eventibergamo.it
 DTSTAMP:20261218T121300Z
 DTSTART:20261231T193000Z
@@ -1335,5 +1347,16 @@ LOCATION:Casa Costez\, Bergamo
 DESCRIPTION:150€. Orari e fonte: https://eventibergamo.it/evento/2026-12
  -31-new-year-s-gala/
 URL:https://eventibergamo.it/evento/2026-12-31-new-year-s-gala/
+END:VEVENT
+BEGIN:VEVENT
+UID:2026-12-31-mataphora@eventibergamo.it
+DTSTAMP:20261222T121300Z
+DTSTART:20261231T210000Z
+DTEND:20261231T230000Z
+SUMMARY:Mataphora
+LOCATION:Ninfea\, Sorisole
+DESCRIPTION:Ingresso gratis. Orari e fonte: https://eventibergamo.it/event
+ o/2026-12-31-mataphora/
+URL:https://eventibergamo.it/evento/2026-12-31-mataphora/
 END:VEVENT
 END:VCALENDAR

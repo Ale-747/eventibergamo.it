@@ -8,83 +8,6 @@ X-WR-TIMEZONE:Europe/Rome
 REFRESH-INTERVAL;VALUE=DURATION:PT12H
 X-PUBLISHED-TTL:PT12H
 BEGIN:VEVENT
-UID:2026-11-21-liscio-con-orchestra-ivan-anna@eventibergamo.it
-DTSTAMP:20261121T000000Z
-DTSTART:20261121T183000Z
-DTEND:20261121T203000Z
-SUMMARY:Liscio con Orchestra Ivan & Anna
-LOCATION:Palafeste\, Grumello del Monte
-DESCRIPTION:Prezzo n.d.. Orari e fonte: https://eventibergamo.it/2026/11/2
- 1-sabato/
-URL:https://eventibergamo.it/2026/11/21-sabato/
-END:VEVENT
-BEGIN:VEVENT
-UID:2026-11-21-liscio-con-orchestra-gabry-e-frank@eventibergamo.it
-DTSTAMP:20261121T000000Z
-DTSTART:20261121T200000Z
-DTEND:20261121T220000Z
-SUMMARY:Liscio con Orchestra Gabry e Frank
-LOCATION:Vip Dance\, Cologno al Serio
-DESCRIPTION:Prezzo n.d.. Orari e fonte: https://eventibergamo.it/2026/11/2
- 1-sabato/
-URL:https://eventibergamo.it/2026/11/21-sabato/
-END:VEVENT
-BEGIN:VEVENT
-UID:2026-11-21-afrostation-happy-days@eventibergamo.it
-DTSTAMP:20261121T000000Z
-DTSTART:20261121T203000Z
-DTEND:20261121T223000Z
-SUMMARY:Afrostation Happy Days
-LOCATION:Afrostation Happy Days\, Clusone
-DESCRIPTION:Ingresso gratis. Orari e fonte: https://eventibergamo.it/2026/
- 11/21-sabato/
-URL:https://eventibergamo.it/2026/11/21-sabato/
-END:VEVENT
-BEGIN:VEVENT
-UID:2026-11-21-latinoamericano-con-dj-steve-romei@eventibergamo.it
-DTSTAMP:20261121T000000Z
-DTSTART:20261121T210000Z
-DTEND:20261121T230000Z
-SUMMARY:LatinoAmericano con Dj Steve Romei
-LOCATION:Discoteca Decibel\, Chignolo d'Isola
-DESCRIPTION:Prezzo n.d.. Orari e fonte: https://eventibergamo.it/2026/11/2
- 1-sabato/
-URL:https://eventibergamo.it/2026/11/21-sabato/
-END:VEVENT
-BEGIN:VEVENT
-UID:2026-11-21-liscio-con-orchestra-mary-maffeis@eventibergamo.it
-DTSTAMP:20261121T000000Z
-DTSTART:20261121T210000Z
-DTEND:20261121T230000Z
-SUMMARY:Liscio con Orchestra Mary Maffeis
-LOCATION:Discoteca Decibel\, Chignolo d'Isola
-DESCRIPTION:Prezzo n.d.. Orari e fonte: https://eventibergamo.it/2026/11/2
- 1-sabato/
-URL:https://eventibergamo.it/2026/11/21-sabato/
-END:VEVENT
-BEGIN:VEVENT
-UID:2026-11-21-latinoamericano-con-dj-andrea-loco@eventibergamo.it
-DTSTAMP:20261121T000000Z
-DTSTART:20261121T210000Z
-DTEND:20261121T230000Z
-SUMMARY:LatinoAmericano con Dj Andrea Loco
-LOCATION:Amadeus\, Urgnano
-DESCRIPTION:13€. Orari e fonte: https://eventibergamo.it/2026/11/21-saba
- to/
-URL:https://eventibergamo.it/2026/11/21-sabato/
-END:VEVENT
-BEGIN:VEVENT
-UID:2026-11-21-latinoamericano-dj-ricky-e-max@eventibergamo.it
-DTSTAMP:20261121T000000Z
-DTSTART:20261121T220000Z
-DTEND:20261122T000000Z
-SUMMARY:LatinoAmericano Dj Ricky e Max
-LOCATION:Ritrovo Brasil\, Ponte San Pietro
-DESCRIPTION:Prezzo n.d.. Orari e fonte: https://eventibergamo.it/2026/11/2
- 1-sabato/
-URL:https://eventibergamo.it/2026/11/21-sabato/
-END:VEVENT
-BEGIN:VEVENT
 UID:2026-11-22-liscio-con-orchestra-i-marea@eventibergamo.it
 DTSTAMP:20261122T000000Z
 DTSTART:20261122T140000Z
@@ -727,6 +650,18 @@ URL:https://eventibergamo.it/evento/2026-12-26-orchestra-musicalmenno-in-c
  oncerto/
 END:VEVENT
 BEGIN:VEVENT
+UID:2026-12-26-latinoamericano-con-dj-silva@eventibergamo.it
+DTSTAMP:20261219T122000Z
+DTSTART:20261226T210000Z
+DTEND:20261226T225900Z
+SUMMARY:Ritmo Latino - edizione natalizia
+LOCATION:Amadeus\, Urgnano
+DESCRIPTION:13€. Orari e fonte: https://eventibergamo.it/evento/2026-12-
+ 26-latinoamericano-con-dj-silva/
+URL:https://eventibergamo.it/evento/2026-12-26-latinoamericano-con-dj-silv
+ a/
+END:VEVENT
+BEGIN:VEVENT
 UID:2026-12-27-liscio-con-orchestra-i-marea@eventibergamo.it
 DTSTAMP:20261219T122000Z
 DTSTART:20261227T140000Z
@@ -748,6 +683,28 @@ LOCATION:NXT Station\, Bergamo
 DESCRIPTION:Ingresso gratis. Orari e fonte: https://eventibergamo.it/event
  o/2026-12-29-milonga-di-fine-anno/
 URL:https://eventibergamo.it/evento/2026-12-29-milonga-di-fine-anno/
+END:VEVENT
+BEGIN:VEVENT
+UID:2026-12-31-ritrovo-brasil@eventibergamo.it
+DTSTAMP:20261222T121300Z
+DTSTART;VALUE=DATE:20261231
+DTEND;VALUE=DATE:20270101
+SUMMARY:Ritrovo Brasil
+LOCATION:Ritrovo Brasil\, Ponte San Pietro
+DESCRIPTION:Prezzo n.d.. Orari e fonte: https://eventibergamo.it/evento/20
+ 26-12-31-ritrovo-brasil/
+URL:https://eventibergamo.it/evento/2026-12-31-ritrovo-brasil/
+END:VEVENT
+BEGIN:VEVENT
+UID:2026-12-31-queen-club@eventibergamo.it
+DTSTAMP:20261222T121300Z
+DTSTART:20261231T203000Z
+DTEND:20270101T040000Z
+SUMMARY:Queen Club
+LOCATION:Queen Club\, Seriate
+DESCRIPTION:Prezzo n.d.. Orari e fonte: https://eventibergamo.it/evento/20
+ 26-12-31-queen-club/
+URL:https://eventibergamo.it/evento/2026-12-31-queen-club/
 END:VEVENT
 BEGIN:VEVENT
 UID:2026-12-31-capodanno-latinoamericano-con-dj-steve-romei@eventibergamo.
@@ -772,5 +729,16 @@ LOCATION:Scuola di ballo bergamo – Evolution Time ASD\, Torre de' Roveri
 DESCRIPTION:Prezzo n.d.. Orari e fonte: https://eventibergamo.it/evento/20
  26-12-31-liscio-con-orchestra-mirte/
 URL:https://eventibergamo.it/evento/2026-12-31-liscio-con-orchestra-mirte/
+END:VEVENT
+BEGIN:VEVENT
+UID:2026-12-31-mundo-latino@eventibergamo.it
+DTSTAMP:20261222T121300Z
+DTSTART:20261231T220000Z
+DTEND:20270101T000000Z
+SUMMARY:Mundo Latino
+LOCATION:Garota de Ipanema\, Curno
+DESCRIPTION:Prezzo n.d.. Orari e fonte: https://eventibergamo.it/evento/20
+ 26-12-31-mundo-latino/
+URL:https://eventibergamo.it/evento/2026-12-31-mundo-latino/
 END:VEVENT
 END:VCALENDAR

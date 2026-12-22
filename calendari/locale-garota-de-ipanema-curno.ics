@@ -8,17 +8,6 @@ X-WR-TIMEZONE:Europe/Rome
 REFRESH-INTERVAL;VALUE=DURATION:PT12H
 X-PUBLISHED-TTL:PT12H
 BEGIN:VEVENT
-UID:2026-11-21-sabado-de-pikete-happy-bday-dj-beto@eventibergamo.it
-DTSTAMP:20261121T000000Z
-DTSTART:20261121T230000Z
-DTEND:20261122T030000Z
-SUMMARY:Sabado de Pikete - Happy Bday Dj Beto
-LOCATION:Garota de Ipanema\, Curno
-DESCRIPTION:Prezzo n.d.. Orari e fonte: https://eventibergamo.it/2026/11/2
- 1-sabato/
-URL:https://eventibergamo.it/2026/11/21-sabato/
-END:VEVENT
-BEGIN:VEVENT
 UID:2026-11-27-traviesa@eventibergamo.it
 DTSTAMP:20261127T000000Z
 DTSTART;VALUE=DATE:20261127
@@ -146,5 +135,28 @@ DESCRIPTION:Prezzo n.d.. Orari e fonte: https://eventibergamo.it/evento/20
  26-12-23-buena-vibra-mercoledi-latino-garota-de-ipanema/
 URL:https://eventibergamo.it/evento/2026-12-23-buena-vibra-mercoledi-latin
  o-garota-de-ipanema/
+END:VEVENT
+BEGIN:VEVENT
+UID:2026-12-25-garota-de-ipanema-curno-bergamo@eventibergamo.it
+DTSTAMP:20261222T121300Z
+DTSTART;VALUE=DATE:20261225
+DTEND;VALUE=DATE:20261226
+SUMMARY:Garota de Ipanema\, Curno\, Bergamo
+LOCATION:Garota de Ipanema\, Curno
+DESCRIPTION:Prezzo n.d.. Orari e fonte: https://eventibergamo.it/evento/20
+ 26-12-25-garota-de-ipanema-curno-bergamo/
+URL:https://eventibergamo.it/evento/2026-12-25-garota-de-ipanema-curno-ber
+ gamo/
+END:VEVENT
+BEGIN:VEVENT
+UID:2026-12-31-mundo-latino@eventibergamo.it
+DTSTAMP:20261222T121300Z
+DTSTART:20261231T220000Z
+DTEND:20270101T000000Z
+SUMMARY:Mundo Latino
+LOCATION:Garota de Ipanema\, Curno
+DESCRIPTION:Prezzo n.d.. Orari e fonte: https://eventibergamo.it/evento/20
+ 26-12-31-mundo-latino/
+URL:https://eventibergamo.it/evento/2026-12-31-mundo-latino/
 END:VEVENT
 END:VCALENDAR

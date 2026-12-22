@@ -8,17 +8,6 @@ X-WR-TIMEZONE:Europe/Rome
 REFRESH-INTERVAL;VALUE=DURATION:PT12H
 X-PUBLISHED-TTL:PT12H
 BEGIN:VEVENT
-UID:2026-11-21-serata-trippa-con-gli-alpini@eventibergamo.it
-DTSTAMP:20261121T000000Z
-DTSTART;VALUE=DATE:20261121
-DTEND;VALUE=DATE:20261122
-SUMMARY:Serata trippa con gli Alpini
-LOCATION:Brembate di Sopra\, Brembate di Sopra
-DESCRIPTION:Prezzo n.d.. Orari e fonte: https://eventibergamo.it/2026/11/2
- 1-sabato/
-URL:https://eventibergamo.it/2026/11/21-sabato/
-END:VEVENT
-BEGIN:VEVENT
 UID:2026-11-26-sagra-zola-taleggio-e-bollito@eventibergamo.it
 DTSTAMP:20261126T000000Z
 DTSTART:20261126T200000Z
@@ -1973,6 +1962,33 @@ URL:https://eventibergamo.it/evento/2026-12-21-festa-di-natale-dell-asilo-
  di-gandino/
 END:VEVENT
 BEGIN:VEVENT
+UID:2026-12-22-manifestazione-pubblica-per-il-completamento-tangenziale-su
+ d@eventibergamo.it
+DTSTAMP:20261222T121300Z
+DTSTART;VALUE=DATE:20261222
+DTEND;VALUE=DATE:20261223
+SUMMARY:Manifestazione pubblica per il completamento tangenziale Sud
+LOCATION:Villa d'Almè
+DESCRIPTION:Prezzo n.d.. Orari e fonte: https://eventibergamo.it/evento/20
+ 26-12-22-manifestazione-pubblica-per-il-completamento-tangenziale-sud/
+URL:https://eventibergamo.it/evento/2026-12-22-manifestazione-pubblica-per
+ -il-completamento-tangenziale-sud/
+END:VEVENT
+BEGIN:VEVENT
+UID:2026-12-22-nati-per-leggere-in-festa-2026-fa-tappa-alla-biblioteca-di-
+ g@eventibergamo.it
+DTSTAMP:20261222T121300Z
+DTSTART;VALUE=DATE:20261222
+DTEND;VALUE=DATE:20261223
+SUMMARY:Nati per Leggere in Festa 2026 fa tappa alla Biblioteca di G
+LOCATION:Biblioteca di Grumello Del Monte\, Grumello del Monte
+DESCRIPTION:Ingresso gratis. Orari e fonte: https://eventibergamo.it/event
+ o/2026-12-22-nati-per-leggere-in-festa-2026-fa-tappa-alla-biblioteca-di-g
+ /
+URL:https://eventibergamo.it/evento/2026-12-22-nati-per-leggere-in-festa-2
+ 026-fa-tappa-alla-biblioteca-di-g/
+END:VEVENT
+BEGIN:VEVENT
 UID:2026-12-22-fiaccolata-di-natale-a-cazzano-s-andrea@eventibergamo.it
 DTSTAMP:20261216T121400Z
 DTSTART:20261222T184500Z
@@ -2245,8 +2261,8 @@ DTSTART:20261231T183000Z
 DTEND:20270101T000000Z
 SUMMARY:Notte di san Silvestro a Colere
 LOCATION:Presolana Cultural Forum\, Colere
-DESCRIPTION:Prezzo n.d.. Orari e fonte: https://eventibergamo.it/evento/20
- 26-12-31-notte-di-san-silvestro-a-colere/
+DESCRIPTION:Ingresso gratis. Orari e fonte: https://eventibergamo.it/event
+ o/2026-12-31-notte-di-san-silvestro-a-colere/
 URL:https://eventibergamo.it/evento/2026-12-31-notte-di-san-silvestro-a-co
  lere/
 END:VEVENT
@@ -2374,5 +2390,17 @@ DESCRIPTION:Ingresso gratis. Orari e fonte: https://eventibergamo.it/event
  o/2027-01-03-laboratori-in-festa-crea-gioca-sorridi/
 URL:https://eventibergamo.it/evento/2027-01-03-laboratori-in-festa-crea-gi
  oca-sorridi/
+END:VEVENT
+BEGIN:VEVENT
+UID:2027-01-04-festa-dell-asilo-winter-edition@eventibergamo.it
+DTSTAMP:20261222T121300Z
+DTSTART:20270104T130000Z
+DTEND:20270104T170000Z
+SUMMARY:Festa dell'asilo winter edition
+LOCATION:Palacolere\, Colere
+DESCRIPTION:5€. Orari e fonte: https://eventibergamo.it/evento/2027-01-0
+ 4-festa-dell-asilo-winter-edition/
+URL:https://eventibergamo.it/evento/2027-01-04-festa-dell-asilo-winter-edi
+ tion/
 END:VEVENT
 END:VCALENDAR

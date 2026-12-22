@@ -8,17 +8,6 @@ X-WR-TIMEZONE:Europe/Rome
 REFRESH-INTERVAL;VALUE=DURATION:PT12H
 X-PUBLISHED-TTL:PT12H
 BEGIN:VEVENT
-UID:2026-11-21-serata-musicale-live@eventibergamo.it
-DTSTAMP:20261121T000000Z
-DTSTART:20261121T203000Z
-DTEND:20261121T223000Z
-SUMMARY:Serata Musicale Live
-LOCATION:Dieci10\, Grassobbio
-DESCRIPTION:Ingresso gratis. Orari e fonte: https://eventibergamo.it/2026/
- 11/21-sabato/
-URL:https://eventibergamo.it/2026/11/21-sabato/
-END:VEVENT
-BEGIN:VEVENT
 UID:2026-11-22-kizomba-con-dj-michele@eventibergamo.it
 DTSTAMP:20261122T000000Z
 DTSTART:20261122T151500Z
@@ -242,6 +231,17 @@ LOCATION:Dieci10\, Grassobbio
 DESCRIPTION:Prezzo n.d.. Orari e fonte: https://eventibergamo.it/evento/20
  26-12-20-serata-latina/
 URL:https://eventibergamo.it/evento/2026-12-20-serata-latina/
+END:VEVENT
+BEGIN:VEVENT
+UID:2026-12-31-dj-set-revival@eventibergamo.it
+DTSTAMP:20261222T121300Z
+DTSTART;VALUE=DATE:20261231
+DTEND;VALUE=DATE:20270101
+SUMMARY:Dj Set Revival
+LOCATION:Dieci10\, Grassobbio
+DESCRIPTION:90€. Orari e fonte: https://eventibergamo.it/evento/2026-12-
+ 31-dj-set-revival/
+URL:https://eventibergamo.it/evento/2026-12-31-dj-set-revival/
 END:VEVENT
 BEGIN:VEVENT
 UID:2026-12-31-karaoke-con-alba-project@eventibergamo.it

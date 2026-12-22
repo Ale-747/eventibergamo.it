@@ -8,17 +8,6 @@ X-WR-TIMEZONE:Europe/Rome
 REFRESH-INTERVAL;VALUE=DURATION:PT12H
 X-PUBLISHED-TTL:PT12H
 BEGIN:VEVENT
-UID:2026-11-21-calenton@eventibergamo.it
-DTSTAMP:20261121T000000Z
-DTSTART:20261121T220000Z
-DTEND:20261122T020000Z
-SUMMARY:Calenton
-LOCATION:Bobadilla\, Dalmine
-DESCRIPTION:Prezzo n.d.. Orari e fonte: https://eventibergamo.it/2026/11/2
- 1-sabato/
-URL:https://eventibergamo.it/2026/11/21-sabato/
-END:VEVENT
-BEGIN:VEVENT
 UID:2026-11-28-urban@eventibergamo.it
 DTSTAMP:20261128T000000Z
 DTSTART:20261128T220000Z
@@ -199,5 +188,28 @@ LOCATION:Bobadilla\, Dalmine
 DESCRIPTION:Prezzo n.d.. Orari e fonte: https://eventibergamo.it/evento/20
  26-12-26-urban-og/
 URL:https://eventibergamo.it/evento/2026-12-26-urban-og/
+END:VEVENT
+BEGIN:VEVENT
+UID:2026-12-27-aperitivo-martini-discoteca-bobadilla@eventibergamo.it
+DTSTAMP:20261222T121300Z
+DTSTART:20261227T180000Z
+DTEND:20261227T220000Z
+SUMMARY:Aperitivo Martini @ Discoteca Bobadilla
+LOCATION:Bobadilla\, Dalmine
+DESCRIPTION:Prezzo n.d.. Orari e fonte: https://eventibergamo.it/evento/20
+ 26-12-27-aperitivo-martini-discoteca-bobadilla/
+URL:https://eventibergamo.it/evento/2026-12-27-aperitivo-martini-discoteca
+ -bobadilla/
+END:VEVENT
+BEGIN:VEVENT
+UID:2026-12-31-dopocena-disco@eventibergamo.it
+DTSTAMP:20261222T121300Z
+DTSTART:20261231T220000Z
+DTEND:20270101T050000Z
+SUMMARY:Dopocena disco
+LOCATION:Bobadilla\, Dalmine
+DESCRIPTION:Da 25€. Orari e fonte: https://eventibergamo.it/evento/2026-
+ 12-31-dopocena-disco/
+URL:https://eventibergamo.it/evento/2026-12-31-dopocena-disco/
 END:VEVENT
 END:VCALENDAR

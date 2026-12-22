@@ -8,17 +8,6 @@ X-WR-TIMEZONE:Europe/Rome
 REFRESH-INTERVAL;VALUE=DURATION:PT12H
 X-PUBLISHED-TTL:PT12H
 BEGIN:VEVENT
-UID:2026-11-21-latinoamericano-dj-ricky-e-max@eventibergamo.it
-DTSTAMP:20261121T000000Z
-DTSTART:20261121T220000Z
-DTEND:20261122T000000Z
-SUMMARY:LatinoAmericano Dj Ricky e Max
-LOCATION:Ritrovo Brasil\, Ponte San Pietro
-DESCRIPTION:Prezzo n.d.. Orari e fonte: https://eventibergamo.it/2026/11/2
- 1-sabato/
-URL:https://eventibergamo.it/2026/11/21-sabato/
-END:VEVENT
-BEGIN:VEVENT
 UID:2026-11-27-friday-latin-party@eventibergamo.it
 DTSTAMP:20261127T000000Z
 DTSTART:20261127T220000Z
@@ -109,5 +98,27 @@ LOCATION:Ritrovo Brasil\, Ponte San Pietro
 DESCRIPTION:Ingresso gratis. Orari e fonte: https://eventibergamo.it/event
  o/2026-12-19-sabado-latino/
 URL:https://eventibergamo.it/evento/2026-12-19-sabado-latino/
+END:VEVENT
+BEGIN:VEVENT
+UID:2026-12-25-festeggia-con-noi@eventibergamo.it
+DTSTAMP:20261222T121300Z
+DTSTART:20261225T220000Z
+DTEND:20261226T020000Z
+SUMMARY:Festeggia con noi
+LOCATION:Ritrovo Brasil\, Ponte San Pietro
+DESCRIPTION:Prezzo n.d.. Orari e fonte: https://eventibergamo.it/evento/20
+ 26-12-25-festeggia-con-noi/
+URL:https://eventibergamo.it/evento/2026-12-25-festeggia-con-noi/
+END:VEVENT
+BEGIN:VEVENT
+UID:2026-12-31-ritrovo-brasil@eventibergamo.it
+DTSTAMP:20261222T121300Z
+DTSTART;VALUE=DATE:20261231
+DTEND;VALUE=DATE:20270101
+SUMMARY:Ritrovo Brasil
+LOCATION:Ritrovo Brasil\, Ponte San Pietro
+DESCRIPTION:Prezzo n.d.. Orari e fonte: https://eventibergamo.it/evento/20
+ 26-12-31-ritrovo-brasil/
+URL:https://eventibergamo.it/evento/2026-12-31-ritrovo-brasil/
 END:VEVENT
 END:VCALENDAR

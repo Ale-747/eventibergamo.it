@@ -8,17 +8,6 @@ X-WR-TIMEZONE:Europe/Rome
 REFRESH-INTERVAL;VALUE=DURATION:PT12H
 X-PUBLISHED-TTL:PT12H
 BEGIN:VEVENT
-UID:2026-11-21-suave@eventibergamo.it
-DTSTAMP:20261121T000000Z
-DTSTART:20261121T223000Z
-DTEND:20261122T023000Z
-SUMMARY:Suave
-LOCATION:Thanka\, Seriate
-DESCRIPTION:Prezzo n.d.. Orari e fonte: https://eventibergamo.it/2026/11/2
- 1-sabato/
-URL:https://eventibergamo.it/2026/11/21-sabato/
-END:VEVENT
-BEGIN:VEVENT
 UID:2026-11-27-noche-latina@eventibergamo.it
 DTSTAMP:20261127T000000Z
 DTSTART:20261127T213000Z
@@ -117,5 +106,16 @@ LOCATION:Thanka\, Seriate
 DESCRIPTION:Da 15€. Orari e fonte: https://eventibergamo.it/evento/2026-
  12-19-muchacha/
 URL:https://eventibergamo.it/evento/2026-12-19-muchacha/
+END:VEVENT
+BEGIN:VEVENT
+UID:2026-12-26-pleasure-italy@eventibergamo.it
+DTSTAMP:20261222T121300Z
+DTSTART;VALUE=DATE:20261226
+DTEND;VALUE=DATE:20261227
+SUMMARY:pleasure.italy
+LOCATION:Thanka\, Seriate
+DESCRIPTION:Prezzo n.d.. Orari e fonte: https://eventibergamo.it/evento/20
+ 26-12-26-pleasure-italy/
+URL:https://eventibergamo.it/evento/2026-12-26-pleasure-italy/
 END:VEVENT
 END:VCALENDAR

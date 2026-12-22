@@ -8,17 +8,6 @@ X-WR-TIMEZONE:Europe/Rome
 REFRESH-INTERVAL;VALUE=DURATION:PT12H
 X-PUBLISHED-TTL:PT12H
 BEGIN:VEVENT
-UID:2026-11-21-lesule-di-roma@eventibergamo.it
-DTSTAMP:20261121T000000Z
-DTSTART:20261121T190000Z
-DTEND:20261121T210000Z
-SUMMARY:L’Esule di Roma
-LOCATION:Teatro Donizetti\, Bergamo
-DESCRIPTION:20€. Orari e fonte: https://eventibergamo.it/2026/11/21-saba
- to/
-URL:https://eventibergamo.it/2026/11/21-sabato/
-END:VEVENT
-BEGIN:VEVENT
 UID:2026-11-22-alahor-in-granata@eventibergamo.it
 DTSTAMP:20261122T000000Z
 DTSTART:20261122T143000Z
@@ -2012,6 +2001,30 @@ URL:https://eventibergamo.it/evento/2026-12-21-punto-dono-ci-prendiamo-un-
  caffe/
 END:VEVENT
 BEGIN:VEVENT
+UID:2026-12-22-26-rassegna-teatrale-dell-isola-bergamasca@eventibergamo.it
+DTSTAMP:20261222T121300Z
+DTSTART;VALUE=DATE:20261222
+DTEND;VALUE=DATE:20261223
+SUMMARY:26° RASSEGNA TEATRALE DELL'ISOLA BERGAMASCA
+LOCATION:Terno d'Isola
+DESCRIPTION:Prezzo n.d.. Orari e fonte: https://eventibergamo.it/evento/20
+ 26-12-22-26-rassegna-teatrale-dell-isola-bergamasca/
+URL:https://eventibergamo.it/evento/2026-12-22-26-rassegna-teatrale-dell-i
+ sola-bergamasca/
+END:VEVENT
+BEGIN:VEVENT
+UID:2026-12-22-punto-dono-ci-prendiamo-un-caffe@eventibergamo.it
+DTSTAMP:20261222T121300Z
+DTSTART:20261222T090000Z
+DTEND:20261222T110000Z
+SUMMARY:PUNTO DONO. Ci prendiamo un caffè?
+LOCATION:Bergamo
+DESCRIPTION:Prezzo n.d.. Orari e fonte: https://eventibergamo.it/evento/20
+ 26-12-22-punto-dono-ci-prendiamo-un-caffe/
+URL:https://eventibergamo.it/evento/2026-12-22-punto-dono-ci-prendiamo-un-
+ caffe/
+END:VEVENT
+BEGIN:VEVENT
 UID:2026-12-22-quiz-game-bingo@eventibergamo.it
 DTSTAMP:20261209T120700Z
 DTSTART:20261222T210000Z
@@ -2091,6 +2104,18 @@ URL:https://eventibergamo.it/evento/2026-12-26-un-bambino-diventato-papa-s
  pettacolo/
 END:VEVENT
 BEGIN:VEVENT
+UID:2026-12-27-intothewoods-a-torre-boldone@eventibergamo.it
+DTSTAMP:20261222T121300Z
+DTSTART;VALUE=DATE:20261227
+DTEND;VALUE=DATE:20261228
+SUMMARY:Intothewoods a Torre Boldone!
+LOCATION:Torre Boldone
+DESCRIPTION:Prezzo n.d.. Orari e fonte: https://eventibergamo.it/evento/20
+ 26-12-27-intothewoods-a-torre-boldone/
+URL:https://eventibergamo.it/evento/2026-12-27-intothewoods-a-torre-boldon
+ e/
+END:VEVENT
+BEGIN:VEVENT
 UID:2026-12-27-burattini-baraca-e-borati@eventibergamo.it
 DTSTAMP:20261214T121100Z
 DTSTART:20261227T133000Z
@@ -2140,11 +2165,11 @@ BEGIN:VEVENT
 UID:2026-12-27-arrivederci-amore-ciao-lanima-e-il-gelato@eventibergamo.it
 DTSTAMP:20261214T121100Z
 DTSTART:20261227T193000Z
-DTEND:20261227T203000Z
-SUMMARY:ARRIVEDERCI AMORE CIAO. L’ANIMA E IL GELATO
+DTEND:20261227T213000Z
+SUMMARY:Arrivederci amore ciao. L'anima e il gelato.
 LOCATION:Teatro Renzo Vescovi\, Bergamo
-DESCRIPTION:Prezzo n.d.. Orari e fonte: https://eventibergamo.it/evento/20
- 26-12-27-arrivederci-amore-ciao-lanima-e-il-gelato/
+DESCRIPTION:10€. Orari e fonte: https://eventibergamo.it/evento/2026-12-
+ 27-arrivederci-amore-ciao-lanima-e-il-gelato/
 URL:https://eventibergamo.it/evento/2026-12-27-arrivederci-amore-ciao-lani
  ma-e-il-gelato/
 END:VEVENT
@@ -2394,5 +2419,30 @@ LOCATION:Via Centro\, 1\, Piazzatorre
 DESCRIPTION:Prezzo n.d.. Orari e fonte: https://eventibergamo.it/evento/20
  27-01-03-stand-up-comedy/
 URL:https://eventibergamo.it/evento/2027-01-03-stand-up-comedy/
+END:VEVENT
+BEGIN:VEVENT
+UID:2027-01-04-favole-e-animali-del-cielo-al-planetario@eventibergamo.it
+DTSTAMP:20261222T121300Z
+DTSTART:20270104T140000Z
+DTEND:20270104T145500Z
+SUMMARY:Favole e Animali del Cielo al Planetario
+LOCATION:Parco Astronomico La Torre del Sole\, Brembate di Sopra
+DESCRIPTION:15€. Orari e fonte: https://eventibergamo.it/evento/2027-01-
+ 04-favole-e-animali-del-cielo-al-planetario/
+URL:https://eventibergamo.it/evento/2027-01-04-favole-e-animali-del-cielo-
+ al-planetario/
+END:VEVENT
+BEGIN:VEVENT
+UID:2027-01-04-il-mistero-della-stella-di-natale-al-planetario@eventiberga
+ mo.it
+DTSTAMP:20261211T160700Z
+DTSTART:20270104T151500Z
+DTEND:20270104T161000Z
+SUMMARY:Il Mistero della Stella di Natale al Planetario
+LOCATION:Parco Astronomico La Torre del Sole\, Brembate di Sopra
+DESCRIPTION:15€. Orari e fonte: https://eventibergamo.it/evento/2027-01-
+ 04-il-mistero-della-stella-di-natale-al-planetario/
+URL:https://eventibergamo.it/evento/2027-01-04-il-mistero-della-stella-di-
+ natale-al-planetario/
 END:VEVENT
 END:VCALENDAR

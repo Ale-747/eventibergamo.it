@@ -1402,6 +1402,17 @@ DESCRIPTION:Prezzo n.d.. Orari e fonte: https://eventibergamo.it/evento/20
 URL:https://eventibergamo.it/evento/2026-12-28-camp-invernale-scrat-game/
 END:VEVENT
 BEGIN:VEVENT
+UID:2026-12-28-vacanze-di-natale-si-gioca@eventibergamo.it
+DTSTAMP:20261217T121300Z
+DTSTART:20261228T090000Z
+DTEND:20261228T110000Z
+SUMMARY:Vacanze di Natale? Si gioca!
+LOCATION:Biblioteca Centro Cultura Tullio Carrara\, Nembro
+DESCRIPTION:Ingresso gratis. Orari e fonte: https://eventibergamo.it/event
+ o/2026-12-28-vacanze-di-natale-si-gioca/
+URL:https://eventibergamo.it/evento/2026-12-28-vacanze-di-natale-si-gioca/
+END:VEVENT
+BEGIN:VEVENT
 UID:2026-12-29-campus-invernale@eventibergamo.it
 DTSTAMP:20261216T121400Z
 DTSTART;VALUE=DATE:20261229
@@ -1430,9 +1441,9 @@ DTSTAMP:20261220T121100Z
 DTSTART:20261229T093000Z
 DTEND:20261229T113000Z
 SUMMARY:Storie attorno al kamishibai
-LOCATION:Rogno
-DESCRIPTION:Prezzo n.d.. Orari e fonte: https://eventibergamo.it/evento/20
- 26-12-29-storie-attorno-al-kamishibai/
+LOCATION:Biblioteca comunale\, Rogno
+DESCRIPTION:Ingresso gratis. Orari e fonte: https://eventibergamo.it/event
+ o/2026-12-29-storie-attorno-al-kamishibai/
 URL:https://eventibergamo.it/evento/2026-12-29-storie-attorno-al-kamishiba
  i/
 END:VEVENT
@@ -1479,5 +1490,50 @@ LOCATION:ChorusLife\, Bergamo
 DESCRIPTION:Prezzo n.d.. Orari e fonte: https://eventibergamo.it/evento/20
  27-01-03-choruslife-play/
 URL:https://eventibergamo.it/evento/2027-01-03-choruslife-play/
+END:VEVENT
+BEGIN:VEVENT
+UID:2027-01-04-agri-camp-invernale@eventibergamo.it
+DTSTAMP:20261222T121300Z
+DTSTART;VALUE=DATE:20270104
+DTEND;VALUE=DATE:20270105
+SUMMARY:Agri-Camp invernale
+LOCATION:Agriturismo Sadira\, Calusco d'Adda
+DESCRIPTION:Prezzo n.d.. Orari e fonte: https://eventibergamo.it/evento/20
+ 27-01-04-agri-camp-invernale/
+URL:https://eventibergamo.it/evento/2027-01-04-agri-camp-invernale/
+END:VEVENT
+BEGIN:VEVENT
+UID:2027-01-04-campus-invernale@eventibergamo.it
+DTSTAMP:20261222T121300Z
+DTSTART;VALUE=DATE:20270104
+DTEND;VALUE=DATE:20270105
+SUMMARY:Campus invernale
+LOCATION:Cascina del Sole\, Carobbio degli Angeli
+DESCRIPTION:35€. Orari e fonte: https://eventibergamo.it/evento/2027-01-
+ 04-campus-invernale/
+URL:https://eventibergamo.it/evento/2027-01-04-campus-invernale/
+END:VEVENT
+BEGIN:VEVENT
+UID:2027-01-04-quante-storie-per-un-bambino@eventibergamo.it
+DTSTAMP:20261222T121300Z
+DTSTART:20270104T140000Z
+DTEND:20270104T153000Z
+SUMMARY:Quante storie per un bambino
+LOCATION:Museo Diocesano Adriano Bernareggi\, Bergamo
+DESCRIPTION:2€. Orari e fonte: https://eventibergamo.it/evento/2027-01-0
+ 4-quante-storie-per-un-bambino/
+URL:https://eventibergamo.it/evento/2027-01-04-quante-storie-per-un-bambin
+ o/
+END:VEVENT
+BEGIN:VEVENT
+UID:2027-01-04-giochi-in-scatola@eventibergamo.it
+DTSTAMP:20261222T121300Z
+DTSTART:20270104T143000Z
+DTEND:20270104T163000Z
+SUMMARY:Giochi in scatola
+LOCATION:Biblioteca comunale\, Rogno
+DESCRIPTION:Prezzo n.d.. Orari e fonte: https://eventibergamo.it/evento/20
+ 27-01-04-giochi-in-scatola/
+URL:https://eventibergamo.it/evento/2027-01-04-giochi-in-scatola/
 END:VEVENT
 END:VCALENDAR

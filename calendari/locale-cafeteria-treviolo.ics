@@ -8,17 +8,6 @@ X-WR-TIMEZONE:Europe/Rome
 REFRESH-INTERVAL;VALUE=DURATION:PT12H
 X-PUBLISHED-TTL:PT12H
 BEGIN:VEVENT
-UID:2026-11-21-saturday-vibes@eventibergamo.it
-DTSTAMP:20261121T000000Z
-DTSTART:20261121T210000Z
-DTEND:20261122T010000Z
-SUMMARY:Saturday Vibes
-LOCATION:Cafeteria\, Treviolo
-DESCRIPTION:Ingresso gratis. Orari e fonte: https://eventibergamo.it/2026/
- 11/21-sabato/
-URL:https://eventibergamo.it/2026/11/21-sabato/
-END:VEVENT
-BEGIN:VEVENT
 UID:2026-11-22-l-aperitif-by-earth@eventibergamo.it
 DTSTAMP:20261122T000000Z
 DTSTART:20261122T173000Z
@@ -187,12 +176,12 @@ END:VEVENT
 BEGIN:VEVENT
 UID:2026-12-31-capodanno-2027-glitter-champagne@eventibergamo.it
 DTSTAMP:20261218T121300Z
-DTSTART;VALUE=DATE:20261231
-DTEND;VALUE=DATE:20270101
+DTSTART:20261231T190000Z
+DTEND:20261231T210000Z
 SUMMARY:Capodanno 2027 - Glitter & Champagne
 LOCATION:Cafeteria\, Treviolo
-DESCRIPTION:Prezzo n.d.. Orari e fonte: https://eventibergamo.it/evento/20
- 26-12-31-capodanno-2027-glitter-champagne/
+DESCRIPTION:Da 15€. Orari e fonte: https://eventibergamo.it/evento/2026-
+ 12-31-capodanno-2027-glitter-champagne/
 URL:https://eventibergamo.it/evento/2026-12-31-capodanno-2027-glitter-cham
  pagne/
 END:VEVENT

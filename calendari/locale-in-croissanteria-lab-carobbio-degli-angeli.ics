@@ -8,17 +8,6 @@ X-WR-TIMEZONE:Europe/Rome
 REFRESH-INTERVAL;VALUE=DURATION:PT12H
 X-PUBLISHED-TTL:PT12H
 BEGIN:VEVENT
-UID:2026-11-21-side-a@eventibergamo.it
-DTSTAMP:20261121T000000Z
-DTSTART:20261121T210000Z
-DTEND:20261122T010000Z
-SUMMARY:Side A
-LOCATION:In Croissanteria Lab\, Carobbio degli Angeli
-DESCRIPTION:Ingresso gratis. Orari e fonte: https://eventibergamo.it/2026/
- 11/21-sabato/
-URL:https://eventibergamo.it/2026/11/21-sabato/
-END:VEVENT
-BEGIN:VEVENT
 UID:2026-11-27-side-a@eventibergamo.it
 DTSTAMP:20261127T000000Z
 DTSTART:20261127T210000Z
@@ -131,6 +120,17 @@ DESCRIPTION:Ingresso gratis. Orari e fonte: https://eventibergamo.it/event
  o/2026-12-19-side-a-vinyl-sessions-dj-mauri/
 URL:https://eventibergamo.it/evento/2026-12-19-side-a-vinyl-sessions-dj-ma
  uri/
+END:VEVENT
+BEGIN:VEVENT
+UID:2026-12-24-la-vigilia@eventibergamo.it
+DTSTAMP:20261222T121300Z
+DTSTART:20261224T180000Z
+DTEND:20261224T220000Z
+SUMMARY:La vigilia
+LOCATION:In Croissanteria Lab\, Carobbio degli Angeli
+DESCRIPTION:Prezzo n.d.. Orari e fonte: https://eventibergamo.it/evento/20
+ 26-12-24-la-vigilia/
+URL:https://eventibergamo.it/evento/2026-12-24-la-vigilia/
 END:VEVENT
 BEGIN:VEVENT
 UID:2026-12-26-side-a-vinyl-sessions-alexc@eventibergamo.it

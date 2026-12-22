@@ -8,17 +8,6 @@ X-WR-TIMEZONE:Europe/Rome
 REFRESH-INTERVAL;VALUE=DURATION:PT12H
 X-PUBLISHED-TTL:PT12H
 BEGIN:VEVENT
-UID:2026-11-21-party-indie-power@eventibergamo.it
-DTSTAMP:20261121T000000Z
-DTSTART:20261121T203000Z
-DTEND:20261122T003000Z
-SUMMARY:Party Indie Power
-LOCATION:Druso\, Ranica
-DESCRIPTION:Prezzo n.d.. Orari e fonte: https://eventibergamo.it/2026/11/2
- 1-sabato/
-URL:https://eventibergamo.it/2026/11/21-sabato/
-END:VEVENT
-BEGIN:VEVENT
 UID:2026-11-22-jueves-tarde-guitar-sextet-in-concerto@eventibergamo.it
 DTSTAMP:20261122T000000Z
 DTSTART:20261122T170000Z
@@ -236,12 +225,12 @@ END:VEVENT
 BEGIN:VEVENT
 UID:2027-01-02-so-pure-alanis-morissette-tribute@eventibergamo.it
 DTSTAMP:20261220T121100Z
-DTSTART;VALUE=DATE:20270102
-DTEND;VALUE=DATE:20270103
+DTSTART:20270102T203000Z
+DTEND:20270102T223000Z
 SUMMARY:So Pure: Alanis Morissette tribute
 LOCATION:Druso\, Ranica
-DESCRIPTION:Prezzo n.d.. Orari e fonte: https://eventibergamo.it/evento/20
- 27-01-02-so-pure-alanis-morissette-tribute/
+DESCRIPTION:10€. Orari e fonte: https://eventibergamo.it/evento/2027-01-
+ 02-so-pure-alanis-morissette-tribute/
 URL:https://eventibergamo.it/evento/2027-01-02-so-pure-alanis-morissette-t
  ribute/
 END:VEVENT

@@ -8,17 +8,6 @@ X-WR-TIMEZONE:Europe/Rome
 REFRESH-INTERVAL;VALUE=DURATION:PT12H
 X-PUBLISHED-TTL:PT12H
 BEGIN:VEVENT
-UID:2026-11-21-sabbie-explosion@eventibergamo.it
-DTSTAMP:20261121T000000Z
-DTSTART:20261121T223000Z
-DTEND:20261122T023000Z
-SUMMARY:Sabbie Explosion
-LOCATION:Sabbie Mobili\, Chignolo d'Isola
-DESCRIPTION:15€. Orari e fonte: https://eventibergamo.it/2026/11/21-saba
- to/
-URL:https://eventibergamo.it/2026/11/21-sabato/
-END:VEVENT
-BEGIN:VEVENT
 UID:2026-11-27-afro-vibes@eventibergamo.it
 DTSTAMP:20261127T000000Z
 DTSTART:20261127T223000Z
@@ -130,6 +119,18 @@ LOCATION:Sabbie Mobili\, Chignolo d'Isola
 DESCRIPTION:Prezzo n.d.. Orari e fonte: https://eventibergamo.it/evento/20
  26-12-24-la-vigilia-delle-sabbie/
 URL:https://eventibergamo.it/evento/2026-12-24-la-vigilia-delle-sabbie/
+END:VEVENT
+BEGIN:VEVENT
+UID:2026-12-25-doppio-divertimento-sabbie-mobili@eventibergamo.it
+DTSTAMP:20261222T121300Z
+DTSTART;VALUE=DATE:20261225
+DTEND;VALUE=DATE:20261226
+SUMMARY:Doppio Divertimento @ Sabbie Mobili!
+LOCATION:Sabbie Mobili\, Chignolo d'Isola
+DESCRIPTION:Prezzo n.d.. Orari e fonte: https://eventibergamo.it/evento/20
+ 26-12-25-doppio-divertimento-sabbie-mobili/
+URL:https://eventibergamo.it/evento/2026-12-25-doppio-divertimento-sabbie-
+ mobili/
 END:VEVENT
 BEGIN:VEVENT
 UID:2026-12-26-santo-stefano-alle-sabbie-mobili@eventibergamo.it
