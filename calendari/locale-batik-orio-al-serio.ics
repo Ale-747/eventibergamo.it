@@ -8,17 +8,6 @@ X-WR-TIMEZONE:Europe/Rome
 REFRESH-INTERVAL;VALUE=DURATION:PT12H
 X-PUBLISHED-TTL:PT12H
 BEGIN:VEVENT
-UID:2026-11-22-latinoamericano-con-dj-steve-romei@eventibergamo.it
-DTSTAMP:20261122T000000Z
-DTSTART:20261122T203000Z
-DTEND:20261122T223000Z
-SUMMARY:LatinoAmericano con Dj Steve Romei
-LOCATION:Batik Bar\, Orio al Serio
-DESCRIPTION:Prezzo n.d.. Orari e fonte: https://eventibergamo.it/2026/11/2
- 2-domenica/
-URL:https://eventibergamo.it/2026/11/22-domenica/
-END:VEVENT
-BEGIN:VEVENT
 UID:2026-11-26-ogni-giovedi-we-dance@eventibergamo.it
 DTSTAMP:20261126T000000Z
 DTSTART;VALUE=DATE:20261126
@@ -146,6 +135,17 @@ URL:https://eventibergamo.it/evento/2026-12-18-numax-sax-beats-in-concerto
  /
 END:VEVENT
 BEGIN:VEVENT
+UID:2026-12-23-karaoke-con-margherita@eventibergamo.it
+DTSTAMP:20261223T123100Z
+DTSTART;VALUE=DATE:20261223
+DTEND;VALUE=DATE:20261224
+SUMMARY:Karaoke con Margherita
+LOCATION:Batik\, Orio al Serio
+DESCRIPTION:Prezzo n.d.. Orari e fonte: https://eventibergamo.it/evento/20
+ 26-12-23-karaoke-con-margherita/
+URL:https://eventibergamo.it/evento/2026-12-23-karaoke-con-margherita/
+END:VEVENT
+BEGIN:VEVENT
 UID:2026-12-24-we-dance-batik-orio-by-juice@eventibergamo.it
 DTSTAMP:20261219T122000Z
 DTSTART:20261224T180000Z
@@ -156,6 +156,17 @@ DESCRIPTION:Prezzo n.d.. Orari e fonte: https://eventibergamo.it/evento/20
  26-12-24-we-dance-batik-orio-by-juice/
 URL:https://eventibergamo.it/evento/2026-12-24-we-dance-batik-orio-by-juic
  e/
+END:VEVENT
+BEGIN:VEVENT
+UID:2026-12-27-karaoke-con-angela@eventibergamo.it
+DTSTAMP:20261223T123100Z
+DTSTART;VALUE=DATE:20261227
+DTEND;VALUE=DATE:20261228
+SUMMARY:Karaoke con Angela
+LOCATION:Batik\, Orio al Serio
+DESCRIPTION:Prezzo n.d.. Orari e fonte: https://eventibergamo.it/evento/20
+ 26-12-27-karaoke-con-angela/
+URL:https://eventibergamo.it/evento/2026-12-27-karaoke-con-angela/
 END:VEVENT
 BEGIN:VEVENT
 UID:2026-12-30-serata-con-i-tarocchi@eventibergamo.it

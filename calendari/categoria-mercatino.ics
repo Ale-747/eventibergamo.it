@@ -8,50 +8,6 @@ X-WR-TIMEZONE:Europe/Rome
 REFRESH-INTERVAL;VALUE=DURATION:PT12H
 X-PUBLISHED-TTL:PT12H
 BEGIN:VEVENT
-UID:2026-11-22-mercatino-villaggio-di-natale@eventibergamo.it
-DTSTAMP:20261122T000000Z
-DTSTART:20261122T083000Z
-DTEND:20261122T103000Z
-SUMMARY:Mercatino Villaggio di Natale
-LOCATION:Piazzale Alpini\, Bergamo
-DESCRIPTION:Prezzo n.d.. Orari e fonte: https://eventibergamo.it/2026/11/2
- 2-domenica/
-URL:https://eventibergamo.it/2026/11/22-domenica/
-END:VEVENT
-BEGIN:VEVENT
-UID:2026-11-22-vintage-pitstop@eventibergamo.it
-DTSTAMP:20261122T000000Z
-DTSTART:20261122T090000Z
-DTEND:20261122T110000Z
-SUMMARY:Vintage Pitstop
-LOCATION:ChorusLife\, Bergamo
-DESCRIPTION:Prezzo n.d.. Orari e fonte: https://eventibergamo.it/2026/11/2
- 2-domenica/
-URL:https://eventibergamo.it/2026/11/22-domenica/
-END:VEVENT
-BEGIN:VEVENT
-UID:2026-11-22-mercatino-di-natale-a-castione-della-pre@eventibergamo.it
-DTSTAMP:20261122T000000Z
-DTSTART:20261122T090000Z
-DTEND:20261122T110000Z
-SUMMARY:Mercatino di Natale a Castione della Presolana
-LOCATION:Piazza Dorga\, Castione della Presolana
-DESCRIPTION:Prezzo n.d.. Orari e fonte: https://eventibergamo.it/2026/11/2
- 2-domenica/
-URL:https://eventibergamo.it/2026/11/22-domenica/
-END:VEVENT
-BEGIN:VEVENT
-UID:2026-11-22-mercatino-di-natale-a-clusone@eventibergamo.it
-DTSTAMP:20261122T000000Z
-DTSTART:20261122T090000Z
-DTEND:20261122T110000Z
-SUMMARY:Mercatino di Natale a Clusone
-LOCATION:Centro paese\, Clusone
-DESCRIPTION:Prezzo n.d.. Orari e fonte: https://eventibergamo.it/2026/11/2
- 2-domenica/
-URL:https://eventibergamo.it/2026/11/22-domenica/
-END:VEVENT
-BEGIN:VEVENT
 UID:2026-11-27-mercatino-villaggio-di-natale@eventibergamo.it
 DTSTAMP:20261127T000000Z
 DTSTART:20261127T083000Z
@@ -2128,5 +2084,16 @@ DESCRIPTION:Prezzo n.d.. Orari e fonte: https://eventibergamo.it/evento/20
  27-01-02-mercatini-nelle-vecchie-stalle-di-azzone/
 URL:https://eventibergamo.it/evento/2027-01-02-mercatini-nelle-vecchie-sta
  lle-di-azzone/
+END:VEVENT
+BEGIN:VEVENT
+UID:2027-01-05-mercato-agricolo@eventibergamo.it
+DTSTAMP:20261211T160700Z
+DTSTART;VALUE=DATE:20270105
+DTEND;VALUE=DATE:20270106
+SUMMARY:Mercato agricolo
+LOCATION:Gandino
+DESCRIPTION:Prezzo n.d.. Orari e fonte: https://eventibergamo.it/evento/20
+ 27-01-05-mercato-agricolo/
+URL:https://eventibergamo.it/evento/2027-01-05-mercato-agricolo/
 END:VEVENT
 END:VCALENDAR

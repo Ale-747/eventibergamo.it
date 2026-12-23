@@ -8,50 +8,6 @@ X-WR-TIMEZONE:Europe/Rome
 REFRESH-INTERVAL;VALUE=DURATION:PT12H
 X-PUBLISHED-TTL:PT12H
 BEGIN:VEVENT
-UID:2026-11-22-rataplam-in-concerto@eventibergamo.it
-DTSTAMP:20261122T000000Z
-DTSTART:20261122T160000Z
-DTEND:20261122T180000Z
-SUMMARY:Rataplam in concerto
-LOCATION:Palazzo Visconti\, Brignano Gera d'Adda
-DESCRIPTION:Prezzo n.d.. Orari e fonte: https://eventibergamo.it/2026/11/2
- 2-domenica/
-URL:https://eventibergamo.it/2026/11/22-domenica/
-END:VEVENT
-BEGIN:VEVENT
-UID:2026-11-22-jueves-tarde-guitar-sextet-in-concerto@eventibergamo.it
-DTSTAMP:20261122T000000Z
-DTSTART:20261122T170000Z
-DTEND:20261122T190000Z
-SUMMARY:Jueves Tarde Guitar Sextet in concerto
-LOCATION:Druso\, Ranica
-DESCRIPTION:Prezzo n.d.. Orari e fonte: https://eventibergamo.it/2026/11/2
- 2-domenica/
-URL:https://eventibergamo.it/2026/11/22-domenica/
-END:VEVENT
-BEGIN:VEVENT
-UID:2026-11-22-la-malaleche-in-concerto@eventibergamo.it
-DTSTAMP:20261122T000000Z
-DTSTART:20261122T200000Z
-DTEND:20261122T220000Z
-SUMMARY:La Malaleche in concerto
-LOCATION:Ninfea\, Sorisole
-DESCRIPTION:Prezzo n.d.. Orari e fonte: https://eventibergamo.it/2026/11/2
- 2-domenica/
-URL:https://eventibergamo.it/2026/11/22-domenica/
-END:VEVENT
-BEGIN:VEVENT
-UID:2026-11-22-sprait-in-concerto@eventibergamo.it
-DTSTAMP:20261122T000000Z
-DTSTART:20261122T200000Z
-DTEND:20261122T220000Z
-SUMMARY:Sprait in concerto
-LOCATION:Revel\, Treviglio
-DESCRIPTION:Prezzo n.d.. Orari e fonte: https://eventibergamo.it/2026/11/2
- 2-domenica/
-URL:https://eventibergamo.it/2026/11/22-domenica/
-END:VEVENT
-BEGIN:VEVENT
 UID:2026-11-24-tributo-vasco-rossi-vascombriccola@eventibergamo.it
 DTSTAMP:20261124T000000Z
 DTSTART:20261124T203000Z
@@ -3745,13 +3701,36 @@ BEGIN:VEVENT
 UID:2026-12-23-concerto-dinverno-radici-e-orizzonti@eventibergamo.it
 DTSTAMP:20261222T121300Z
 DTSTART:20261223T200000Z
-DTEND:20261223T220000Z
-SUMMARY:CONCERTO D’INVERNO: RADICI E ORIZZONTI
-LOCATION:Romano di Lombardia
+DTEND:20261223T223000Z
+SUMMARY:Concerto d'inverno: radici e orizzonti
+LOCATION:Piazzetta Chiesa di San Pietro ai Cappuccini\, Romano di Lombardi
+ a
 DESCRIPTION:Prezzo n.d.. Orari e fonte: https://eventibergamo.it/evento/20
  26-12-23-concerto-dinverno-radici-e-orizzonti/
 URL:https://eventibergamo.it/evento/2026-12-23-concerto-dinverno-radici-e-
  orizzonti/
+END:VEVENT
+BEGIN:VEVENT
+UID:2026-12-23-caro-natale-ti-scrivo@eventibergamo.it
+DTSTAMP:20261223T123100Z
+DTSTART:20261223T200000Z
+DTEND:20261223T220000Z
+SUMMARY:Caro Natale\, ti scrivo…
+LOCATION:Chiesa Parrocchiale di Santa Margherita\, Brusaporto
+DESCRIPTION:Prezzo n.d.. Orari e fonte: https://eventibergamo.it/evento/20
+ 26-12-23-caro-natale-ti-scrivo/
+URL:https://eventibergamo.it/evento/2026-12-23-caro-natale-ti-scrivo/
+END:VEVENT
+BEGIN:VEVENT
+UID:2026-12-23-christmas-songs@eventibergamo.it
+DTSTAMP:20261223T123100Z
+DTSTART:20261223T200000Z
+DTEND:20261223T220000Z
+SUMMARY:Christmas songs
+LOCATION:Marienplatz\, Bergamo
+DESCRIPTION:Ingresso gratis. Orari e fonte: https://eventibergamo.it/event
+ o/2026-12-23-christmas-songs/
+URL:https://eventibergamo.it/evento/2026-12-23-christmas-songs/
 END:VEVENT
 BEGIN:VEVENT
 UID:2026-12-23-cena-cantata-con-angy@eventibergamo.it
@@ -3891,6 +3870,18 @@ URL:https://eventibergamo.it/evento/2026-12-26-serata-karaoke-e-musica-con
  -stefania-e-luca/
 END:VEVENT
 BEGIN:VEVENT
+UID:2026-12-26-liscio-con-orchestra-flu-band@eventibergamo.it
+DTSTAMP:20261223T123100Z
+DTSTART;VALUE=DATE:20261226
+DTEND;VALUE=DATE:20261227
+SUMMARY:Liscio con orchestra Flu Band
+LOCATION:Decibel Club\, Chignolo d'Isola
+DESCRIPTION:13€. Orari e fonte: https://eventibergamo.it/evento/2026-12-
+ 26-liscio-con-orchestra-flu-band/
+URL:https://eventibergamo.it/evento/2026-12-26-liscio-con-orchestra-flu-ba
+ nd/
+END:VEVENT
+BEGIN:VEVENT
 UID:2026-12-26-la-casa-bergamasca-di-babbo-natale@eventibergamo.it
 DTSTAMP:20261213T120700Z
 DTSTART:20261226T130000Z
@@ -3962,11 +3953,11 @@ BEGIN:VEVENT
 UID:2026-12-26-concerto-augurale-costa-volpino@eventibergamo.it
 DTSTAMP:20261222T121300Z
 DTSTART:20261226T194500Z
-DTEND:20261226T214500Z
-SUMMARY:Concerto Augurale – Costa Volpino
-LOCATION:Pala CBL\, Costa Volpino
-DESCRIPTION:Prezzo n.d.. Orari e fonte: https://eventibergamo.it/evento/20
- 26-12-26-concerto-augurale-costa-volpino/
+DTEND:20261226T223000Z
+SUMMARY:Concerto Augurale - Costa Volpino
+LOCATION:Pala CBL di Costa Volpino\, Costa Volpino
+DESCRIPTION:Ingresso gratis. Orari e fonte: https://eventibergamo.it/event
+ o/2026-12-26-concerto-augurale-costa-volpino/
 URL:https://eventibergamo.it/evento/2026-12-26-concerto-augurale-costa-vol
  pino/
 END:VEVENT
@@ -4052,18 +4043,6 @@ LOCATION:Dalmine
 DESCRIPTION:Prezzo n.d.. Orari e fonte: https://eventibergamo.it/evento/20
  26-12-27-natale-che-spettacolo/
 URL:https://eventibergamo.it/evento/2026-12-27-natale-che-spettacolo/
-END:VEVENT
-BEGIN:VEVENT
-UID:2026-12-27-candlelight-symphonies-christmas-edition@eventibergamo.it
-DTSTAMP:20261217T121300Z
-DTSTART;VALUE=DATE:20261227
-DTEND;VALUE=DATE:20261228
-SUMMARY:Candlelight Symphonies Christmas Edition
-LOCATION:Costa Valle Imagna
-DESCRIPTION:Prezzo n.d.. Orari e fonte: https://eventibergamo.it/evento/20
- 26-12-27-candlelight-symphonies-christmas-edition/
-URL:https://eventibergamo.it/evento/2026-12-27-candlelight-symphonies-chri
- stmas-edition/
 END:VEVENT
 BEGIN:VEVENT
 UID:2026-12-27-la-casa-bergamasca-di-babbo-natale@eventibergamo.it
@@ -4194,6 +4173,18 @@ URL:https://eventibergamo.it/evento/2026-12-27-salvi-previtali-alinovi-in-
  concerto/
 END:VEVENT
 BEGIN:VEVENT
+UID:2026-12-27-silly-symphonies-candlelight@eventibergamo.it
+DTSTAMP:20261223T123100Z
+DTSTART:20261227T194500Z
+DTEND:20261227T213000Z
+SUMMARY:Silly Symphonies Candlelight
+LOCATION:Cine - teatro parrocchiale\, Costa Valle Imagna
+DESCRIPTION:Ingresso gratis. Orari e fonte: https://eventibergamo.it/event
+ o/2026-12-27-silly-symphonies-candlelight/
+URL:https://eventibergamo.it/evento/2026-12-27-silly-symphonies-candleligh
+ t/
+END:VEVENT
+BEGIN:VEVENT
 UID:2026-12-27-cifarelli-co-in-concerto@eventibergamo.it
 DTSTAMP:20261214T121100Z
 DTSTART:20261227T200000Z
@@ -4310,6 +4301,19 @@ LOCATION:Chiesa parrocchiale Santo Stefano martire di Stabello\, Zogno
 DESCRIPTION:Ingresso gratis. Orari e fonte: https://eventibergamo.it/event
  o/2026-12-29-nella-notte-la-luce/
 URL:https://eventibergamo.it/evento/2026-12-29-nella-notte-la-luce/
+END:VEVENT
+BEGIN:VEVENT
+UID:2026-12-30-serata-brasiliana-con-ricardo-janotto-e-federico-duende@eve
+ ntibergamo.it
+DTSTAMP:20261223T123100Z
+DTSTART:20261230T200000Z
+DTEND:20261230T220000Z
+SUMMARY:Serata brasiliana con Ricardo Janotto e Federico Duende
+LOCATION:Marienplatz\, Bergamo
+DESCRIPTION:Ingresso gratis. Orari e fonte: https://eventibergamo.it/event
+ o/2026-12-30-serata-brasiliana-con-ricardo-janotto-e-federico-duende/
+URL:https://eventibergamo.it/evento/2026-12-30-serata-brasiliana-con-ricar
+ do-janotto-e-federico-duende/
 END:VEVENT
 BEGIN:VEVENT
 UID:2026-12-30-paregems-in-concerto@eventibergamo.it
@@ -4577,6 +4581,17 @@ URL:https://eventibergamo.it/evento/2027-01-03-touch-of-devil-500-horse-po
  wer/
 END:VEVENT
 BEGIN:VEVENT
+UID:2027-01-03-ettore-e-marco-giuradei@eventibergamo.it
+DTSTAMP:20261223T123100Z
+DTSTART:20270103T200000Z
+DTEND:20270103T220000Z
+SUMMARY:Ettore e Marco Giuradei
+LOCATION:NXT Station\, Bergamo
+DESCRIPTION:Ingresso gratis. Orari e fonte: https://eventibergamo.it/event
+ o/2027-01-03-ettore-e-marco-giuradei/
+URL:https://eventibergamo.it/evento/2027-01-03-ettore-e-marco-giuradei/
+END:VEVENT
+BEGIN:VEVENT
 UID:2027-01-03-radio-laura-tributo-a-laura-pausini@eventibergamo.it
 DTSTAMP:20261221T121100Z
 DTSTART:20270103T203000Z
@@ -4598,5 +4613,60 @@ LOCATION:Al Campe\, Isola di Fondra
 DESCRIPTION:Ingresso gratis. Orari e fonte: https://eventibergamo.it/event
  o/2027-01-04-cena-cantata-con-dj-set/
 URL:https://eventibergamo.it/evento/2027-01-04-cena-cantata-con-dj-set/
+END:VEVENT
+BEGIN:VEVENT
+UID:2027-01-05-switch-to-90-jolly-blu@eventibergamo.it
+DTSTAMP:20261222T121300Z
+DTSTART;VALUE=DATE:20270105
+DTEND;VALUE=DATE:20270106
+SUMMARY:Switch to '90 + Jolly Blu
+LOCATION:Druso\, Ranica
+DESCRIPTION:Prezzo n.d.. Orari e fonte: https://eventibergamo.it/evento/20
+ 27-01-05-switch-to-90-jolly-blu/
+URL:https://eventibergamo.it/evento/2027-01-05-switch-to-90-jolly-blu/
+END:VEVENT
+BEGIN:VEVENT
+UID:2027-01-05-concerto-d-epifania@eventibergamo.it
+DTSTAMP:20261214T121100Z
+DTSTART:20270105T193000Z
+DTEND:20270105T210000Z
+SUMMARY:Concerto d'Epifania
+LOCATION:Chiesa di Sant'Andrea Apostolo\, Bergamo
+DESCRIPTION:Ingresso gratis. Orari e fonte: https://eventibergamo.it/event
+ o/2027-01-05-concerto-d-epifania/
+URL:https://eventibergamo.it/evento/2027-01-05-concerto-d-epifania/
+END:VEVENT
+BEGIN:VEVENT
+UID:2027-01-05-concerto-dellepifania@eventibergamo.it
+DTSTAMP:20261217T121300Z
+DTSTART:20270105T194500Z
+DTEND:20270105T213000Z
+SUMMARY:Concerto dell'Epifania
+LOCATION:Cinema Teatro Crystal\, Lovere
+DESCRIPTION:Prezzo n.d.. Orari e fonte: https://eventibergamo.it/evento/20
+ 27-01-05-concerto-dellepifania/
+URL:https://eventibergamo.it/evento/2027-01-05-concerto-dellepifania/
+END:VEVENT
+BEGIN:VEVENT
+UID:2027-01-05-concerto-di-ottoni@eventibergamo.it
+DTSTAMP:20261211T160700Z
+DTSTART:20270105T200000Z
+DTEND:20270105T220000Z
+SUMMARY:Concerto di Ottoni
+LOCATION:Parrocchia\, Premolo
+DESCRIPTION:Prezzo n.d.. Orari e fonte: https://eventibergamo.it/evento/20
+ 27-01-05-concerto-di-ottoni/
+URL:https://eventibergamo.it/evento/2027-01-05-concerto-di-ottoni/
+END:VEVENT
+BEGIN:VEVENT
+UID:2027-01-05-medicina-crow@eventibergamo.it
+DTSTAMP:20261211T160700Z
+DTSTART:20270105T203000Z
+DTEND:20270105T223000Z
+SUMMARY:Medicina Crow
+LOCATION:Torcio's Live\, Villa di Serio
+DESCRIPTION:Prezzo n.d.. Orari e fonte: https://eventibergamo.it/evento/20
+ 27-01-05-medicina-crow/
+URL:https://eventibergamo.it/evento/2027-01-05-medicina-crow/
 END:VEVENT
 END:VCALENDAR

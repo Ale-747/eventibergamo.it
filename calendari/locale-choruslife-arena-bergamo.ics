@@ -8,28 +8,6 @@ X-WR-TIMEZONE:Europe/Rome
 REFRESH-INTERVAL;VALUE=DURATION:PT12H
 X-PUBLISHED-TTL:PT12H
 BEGIN:VEVENT
-UID:2026-11-22-vintage-pitstop@eventibergamo.it
-DTSTAMP:20261122T000000Z
-DTSTART:20261122T090000Z
-DTEND:20261122T110000Z
-SUMMARY:Vintage Pitstop
-LOCATION:ChorusLife\, Bergamo
-DESCRIPTION:Prezzo n.d.. Orari e fonte: https://eventibergamo.it/2026/11/2
- 2-domenica/
-URL:https://eventibergamo.it/2026/11/22-domenica/
-END:VEVENT
-BEGIN:VEVENT
-UID:2026-11-22-osvaldo-poli@eventibergamo.it
-DTSTAMP:20261122T000000Z
-DTSTART:20261122T160000Z
-DTEND:20261122T180000Z
-SUMMARY:Osvaldo Poli
-LOCATION:ChorusLife\, Bergamo
-DESCRIPTION:Da 36€. Orari e fonte: https://eventibergamo.it/2026/11/22-d
- omenica/
-URL:https://eventibergamo.it/2026/11/22-domenica/
-END:VEVENT
-BEGIN:VEVENT
 UID:2026-11-25-gigi-d-alessio-in-concerto@eventibergamo.it
 DTSTAMP:20261125T000000Z
 DTSTART:20261125T200000Z
@@ -319,5 +297,16 @@ LOCATION:ChorusLife\, Bergamo
 DESCRIPTION:Prezzo n.d.. Orari e fonte: https://eventibergamo.it/evento/20
  27-01-03-choruslife-play/
 URL:https://eventibergamo.it/evento/2027-01-03-choruslife-play/
+END:VEVENT
+BEGIN:VEVENT
+UID:2027-01-05-la-notte-dei-krampus@eventibergamo.it
+DTSTAMP:20261217T121300Z
+DTSTART:20270105T093000Z
+DTEND:20270105T180000Z
+SUMMARY:La notte dei Krampus
+LOCATION:ChorusLife\, Bergamo
+DESCRIPTION:Prezzo n.d.. Orari e fonte: https://eventibergamo.it/evento/20
+ 27-01-05-la-notte-dei-krampus/
+URL:https://eventibergamo.it/evento/2027-01-05-la-notte-dei-krampus/
 END:VEVENT
 END:VCALENDAR

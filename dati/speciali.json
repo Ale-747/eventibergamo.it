@@ -1,5 +1,5 @@
 {
- "aggiornato": "2026-12-22",
+ "aggiornato": "2026-12-23",
  "eventi": [
   {
    "data": "2026-11-14",
@@ -607,8 +607,8 @@
    "data": "2026-11-27",
    "ora": null,
    "nome": "UNA NOTTE A BETLEMME. Le Natività di Enea Salmeggia e Giovan",
-   "luogo": "Museo Diocesano Adriano Bernareggi, Bergamo",
-   "sede": "Museo Diocesano Adriano Bernareggi",
+   "luogo": "Museo Bernareggi, Bergamo",
+   "sede": "Museo Bernareggi",
    "comune": "Bergamo",
    "zona": "Centro",
    "categoria": "mostra",
@@ -727,8 +727,8 @@
    "data": "2026-11-29",
    "ora": null,
    "nome": "NATALE AL BERNAREGGI",
-   "luogo": "Museo Diocesano Adriano Bernareggi, Bergamo",
-   "sede": "Museo Diocesano Adriano Bernareggi",
+   "luogo": "Museo Diocesano Adriano Bernareggi - Piazza Duomo, 5 - Città Alta, Bergamo, Bergamo",
+   "sede": "Museo Diocesano Adriano Bernareggi - Piazza Duomo, 5 - Città Alta, Bergamo",
    "comune": "Bergamo",
    "zona": "Centro",
    "categoria": "mostra",
@@ -4608,8 +4608,8 @@
    "data": "2026-12-21",
    "ora": null,
    "nome": "LA PIENEZZA DEL TEMPO. Visita speciale di Natale",
-   "luogo": "Museo Diocesano Adriano Bernareggi, Bergamo",
-   "sede": "Museo Diocesano Adriano Bernareggi",
+   "luogo": "Museo Diocesano Adriano Bernareggi - Piazza Duomo, 5 - Città Alta, Bergamo, Bergamo",
+   "sede": "Museo Diocesano Adriano Bernareggi - Piazza Duomo, 5 - Città Alta, Bergamo",
    "comune": "Bergamo",
    "zona": "Centro",
    "categoria": "visita",
@@ -4817,6 +4817,24 @@
     "tipo": "nd"
    },
    "fonte": "https://visitlakeiseo.info/eventi/letture-animate-la-magia-del-natale/"
+  },
+  {
+   "data": "2026-12-23",
+   "ora": "18:00",
+   "nome": "Hardcore Christmas Party",
+   "luogo": "Ninfea Social Club, Sorisole",
+   "sede": "Ninfea Social Club",
+   "comune": "Sorisole",
+   "zona": "Centro",
+   "categoria": "dj",
+   "prezzo": {
+    "tipo": "gratis"
+   },
+   "fonte": "https://www.instagram.com/p/DhNiuflIYv3/",
+   "keyword": [
+    "hardcore",
+    "dj set"
+   ]
   },
   {
    "data": "2026-12-23",
@@ -5099,7 +5117,7 @@
   {
    "data": "2026-12-24",
    "ora": "15:00",
-   "nome": "Scambio Auguri con gli alpini",
+   "nome": "Scambio Auguri con gli Alpini",
    "luogo": "Piazza del Paradiso (ritrovo), Clusone",
    "sede": "Piazza del Paradiso (ritrovo)",
    "comune": "Clusone",
@@ -5217,6 +5235,24 @@
   {
    "data": "2026-12-24",
    "ora": "19:00",
+   "nome": "La vigilia",
+   "luogo": "In Croissanteria Lab, Carobbio degli Angeli",
+   "sede": "In Croissanteria Lab",
+   "comune": "Carobbio degli Angeli",
+   "zona": "Bassa",
+   "categoria": "dj",
+   "prezzo": {
+    "tipo": "nd"
+   },
+   "fonte": "https://www.instagram.com/p/DhN2fvzRot7/",
+   "keyword": [
+    "brindisi",
+    "vigilia"
+   ]
+  },
+  {
+   "data": "2026-12-24",
+   "ora": "19:00",
    "nome": "We Dance! Batik Orio by Juice!",
    "luogo": "Batik / Food.Drink.Musik, Orio al Serio",
    "sede": "Batik / Food.Drink.Musik",
@@ -5227,6 +5263,25 @@
     "tipo": "nd"
    },
    "fonte": "https://www.discotechebergamo.it/evento/giovedi-luxury-batik-orio"
+  },
+  {
+   "data": "2026-12-24",
+   "ora": "19:30",
+   "nome": "The Night Before The Beat",
+   "luogo": "Circolo Al Bafo, Seriate",
+   "sede": "Circolo Al Bafo",
+   "comune": "Seriate",
+   "zona": "Centro",
+   "categoria": "dj",
+   "prezzo": {
+    "tipo": "nd"
+   },
+   "fonte": "https://www.instagram.com/p/DhNQSeYut8l/",
+   "keyword": [
+    "northern soul",
+    "ska",
+    "reggae"
+   ]
   },
   {
    "data": "2026-12-24",
@@ -5292,6 +5347,21 @@
   },
   {
    "data": "2026-12-24",
+   "ora": "20:45",
+   "nome": "Presepe vivente",
+   "luogo": "Castello, Cividate al Piano",
+   "sede": "Castello",
+   "comune": "Cividate al Piano",
+   "zona": "Bassa",
+   "categoria": "sagra",
+   "prezzo": {
+    "tipo": "nd"
+   },
+   "fonte": "https://www.ecodibergamo.it/eventi/eppen/dettaglio/manifestazioni/cividate-al-piano/presepe-vivente_308984/",
+   "al": "2027-01-06"
+  },
+  {
+   "data": "2026-12-24",
    "ora": "21:00",
    "nome": "Aspettando il Natale a Leffe",
    "luogo": "Centro storico, Leffe",
@@ -5315,12 +5385,31 @@
    "zona": "Centro",
    "categoria": "dj",
    "prezzo": {
-    "tipo": "nd"
+    "tipo": "fisso",
+    "valore": 10
    },
    "fonte": "https://www.instagram.com/p/DgfgkBsDPBq/",
    "keyword": [
     "indie",
     "tombolata"
+   ]
+  },
+  {
+   "data": "2026-12-24",
+   "ora": "21:00",
+   "nome": "Fermenti Sonori",
+   "luogo": "Totem Brewing Co., Scanzorosciate",
+   "sede": "Totem Brewing Co.",
+   "comune": "Scanzorosciate",
+   "zona": "Centro",
+   "categoria": "live",
+   "prezzo": {
+    "tipo": "nd"
+   },
+   "fonte": "https://www.instagram.com/p/DhNXQfRIDwW/",
+   "keyword": [
+    "busker",
+    "loopstation"
    ]
   },
   {
@@ -5396,6 +5485,23 @@
   },
   {
    "data": "2026-12-24",
+   "ora": "22:00",
+   "nome": "LR System",
+   "luogo": "Ninfea Social Club, Sorisole",
+   "sede": "Ninfea Social Club",
+   "comune": "Sorisole",
+   "zona": "Centro",
+   "categoria": "dj",
+   "prezzo": {
+    "tipo": "gratis"
+   },
+   "fonte": "https://www.instagram.com/p/DhNiuflIYv3/",
+   "keyword": [
+    "dj set"
+   ]
+  },
+  {
+   "data": "2026-12-24",
    "ora": "23:00",
    "nome": "La banda dei Babbi Natale 2.0",
    "luogo": "Al Campe, Isola di Fondra",
@@ -5448,6 +5554,20 @@
    "keyword": [
     "dj set"
    ]
+  },
+  {
+   "data": "2026-12-24",
+   "ora": null,
+   "nome": "Movida the club a Chiuduno, Bergamo",
+   "luogo": "Chiuduno",
+   "sede": null,
+   "comune": "Chiuduno",
+   "zona": "Bassa",
+   "categoria": "dj",
+   "prezzo": {
+    "tipo": "nd"
+   },
+   "fonte": "https://www.discotechebergamo.it/evento/movida-the-club-chiuduno"
   },
   {
    "data": "2026-12-24",
@@ -5517,6 +5637,25 @@
   {
    "data": "2026-12-24",
    "ora": null,
+   "nome": "Vigilia di Natale al Barry's",
+   "luogo": "Barry's, Bergamo",
+   "sede": "Barry's",
+   "comune": "Bergamo",
+   "zona": "Centro",
+   "categoria": "dj",
+   "prezzo": {
+    "tipo": "nd"
+   },
+   "fonte": "https://www.instagram.com/p/DhNKXO_P1G6/",
+   "keyword": [
+    "vigilia",
+    "dj set",
+    "brindisi"
+   ]
+  },
+  {
+   "data": "2026-12-24",
+   "ora": null,
    "nome": "Vigilia di Natale: brace, auguri e karaoke",
    "luogo": "Bar Evergreen, Zandobbio",
    "sede": "Bar Evergreen",
@@ -5545,6 +5684,23 @@
     "tipo": "nd"
    },
    "fonte": "https://lacarrara.it/"
+  },
+  {
+   "data": "2026-12-25",
+   "ora": "18:00",
+   "nome": "Christmas Trash",
+   "luogo": "Ninfea Social Club, Sorisole",
+   "sede": "Ninfea Social Club",
+   "comune": "Sorisole",
+   "zona": "Centro",
+   "categoria": "dj",
+   "prezzo": {
+    "tipo": "gratis"
+   },
+   "fonte": "https://www.instagram.com/p/DhNiuflIYv3/",
+   "keyword": [
+    "dj set"
+   ]
   },
   {
    "data": "2026-12-25",
@@ -5645,6 +5801,43 @@
   },
   {
    "data": "2026-12-25",
+   "ora": "22:00",
+   "nome": "HEIDER and 16MANU",
+   "luogo": "Bar San Marco, Sarnico",
+   "sede": "Bar San Marco",
+   "comune": "Sarnico",
+   "zona": "Valli",
+   "categoria": "dj",
+   "prezzo": {
+    "tipo": "nd"
+   },
+   "fonte": "https://www.instagram.com/p/DhM7u0LNPDY/",
+   "keyword": [
+    "dj set"
+   ],
+   "ora_fine": "02:00"
+  },
+  {
+   "data": "2026-12-25",
+   "ora": "22:00",
+   "nome": "Night of Eagles - serata albanese",
+   "luogo": "Majorelle Lounge Bar, Bergamo",
+   "sede": "Majorelle Lounge Bar",
+   "comune": "Bergamo",
+   "zona": "Centro",
+   "categoria": "dj",
+   "prezzo": {
+    "tipo": "nd"
+   },
+   "fonte": "https://www.instagram.com/reel/DhOp0wAMsUh/",
+   "keyword": [
+    "albanian",
+    "dj set"
+   ],
+   "ora_fine": "02:00"
+  },
+  {
+   "data": "2026-12-25",
    "ora": "23:00",
    "nome": "Christmas Night",
    "luogo": "CaPoGiRo Joy Club, Curno",
@@ -5659,6 +5852,25 @@
    "keyword": [
     "natale",
     "club"
+   ]
+  },
+  {
+   "data": "2026-12-25",
+   "ora": "23:00",
+   "nome": "Festeggia con noi",
+   "luogo": "Ritrovo Brasil, Ponte San Pietro",
+   "sede": "Ritrovo Brasil",
+   "comune": "Ponte San Pietro",
+   "zona": "Isola",
+   "categoria": "dj",
+   "prezzo": {
+    "tipo": "nd"
+   },
+   "fonte": "https://www.instagram.com/reel/DhNVOw4hjKp/",
+   "keyword": [
+    "natale",
+    "2 sale",
+    "dj set"
    ]
   },
   {
@@ -5717,6 +5929,34 @@
   },
   {
    "data": "2026-12-25",
+   "ora": "23:30",
+   "nome": "Vog Club di Seriate!",
+   "luogo": "Seriate",
+   "sede": null,
+   "comune": "Seriate",
+   "zona": "Centro",
+   "categoria": "dj",
+   "prezzo": {
+    "tipo": "nd"
+   },
+   "fonte": "https://www.discotechebergamo.it/evento/venerdi-vog-club-seriate"
+  },
+  {
+   "data": "2026-12-25",
+   "ora": "23:30",
+   "nome": "at Vibe Music Zone",
+   "luogo": "Vibe Music Zone, Treviolo",
+   "sede": "Vibe Music Zone",
+   "comune": "Treviolo",
+   "zona": "Centro",
+   "categoria": "altro",
+   "prezzo": {
+    "tipo": "nd"
+   },
+   "fonte": "https://www.discotechebergamo.it/evento/venerdi-sera-vibe-treviolo-bergamo"
+  },
+  {
+   "data": "2026-12-25",
    "ora": null,
    "nome": "@ discoteca Nikita!",
    "luogo": "Nikita, Grumello del Monte",
@@ -5728,6 +5968,24 @@
     "tipo": "nd"
    },
    "fonte": "https://www.discotechebergamo.it/evento/venerdi-sera-nikita"
+  },
+  {
+   "data": "2026-12-25",
+   "ora": null,
+   "nome": "Afrodylan: Afroraduno di Natale",
+   "luogo": "Discoteca Queen, Seriate",
+   "sede": "Discoteca Queen",
+   "comune": "Seriate",
+   "zona": "Centro",
+   "categoria": "dj",
+   "prezzo": {
+    "tipo": "nd"
+   },
+   "fonte": "https://www.instagram.com/reel/DhNhuvWtxOg/",
+   "keyword": [
+    "afro",
+    "dj set"
+   ]
   },
   {
    "data": "2026-12-25",
@@ -5840,6 +6098,34 @@
   {
    "data": "2026-12-25",
    "ora": null,
+   "nome": "Doppio Divertimento @ Sabbie Mobili!",
+   "luogo": "Sabbie Mobili, Chignolo d'Isola",
+   "sede": "Sabbie Mobili",
+   "comune": "Chignolo d'Isola",
+   "zona": "Isola",
+   "categoria": "altro",
+   "prezzo": {
+    "tipo": "nd"
+   },
+   "fonte": "https://www.discotechebergamo.it/evento/venerdi-sera-discoteca-sabbie-mobili"
+  },
+  {
+   "data": "2026-12-25",
+   "ora": null,
+   "nome": "Garota de Ipanema, Curno, Bergamo",
+   "luogo": "Garota de Ipanema, Curno",
+   "sede": "Garota de Ipanema",
+   "comune": "Curno",
+   "zona": "Centro",
+   "categoria": "altro",
+   "prezzo": {
+    "tipo": "nd"
+   },
+   "fonte": "https://www.discotechebergamo.it/evento/venerdì-sabato-sera-garota-de-ipanema-curno"
+  },
+  {
+   "data": "2026-12-25",
+   "ora": null,
    "nome": "Hidden Hell",
    "luogo": "Zero Club, Bergamo",
    "sede": "Zero Club",
@@ -5852,6 +6138,23 @@
    "fonte": "https://www.instagram.com/p/DgiQ0P5ofcU/",
    "keyword": [
     "techno"
+   ]
+  },
+  {
+   "data": "2026-12-25",
+   "ora": null,
+   "nome": "MIU MIUU",
+   "luogo": "Arya Lounge, Romano di Lombardia",
+   "sede": "Arya Lounge",
+   "comune": "Romano di Lombardia",
+   "zona": "Bassa",
+   "categoria": "dj",
+   "prezzo": {
+    "tipo": "nd"
+   },
+   "fonte": "https://www.instagram.com/reel/DhN_K2vHCAp/",
+   "keyword": [
+    "natale"
    ]
   },
   {
@@ -5930,6 +6233,20 @@
   {
    "data": "2026-12-25",
    "ora": null,
+   "nome": "UFO a Mozzo",
+   "luogo": "Ufo, Mozzo",
+   "sede": "Ufo",
+   "comune": "Mozzo",
+   "zona": "Centro",
+   "categoria": "altro",
+   "prezzo": {
+    "tipo": "nd"
+   },
+   "fonte": "https://www.discotechebergamo.it/evento/venerdi-sabato-ufo-mozzo-live-music-eventi"
+  },
+  {
+   "data": "2026-12-25",
+   "ora": null,
    "nome": "Venerdì sera @ discoteca Setai Club",
    "luogo": "Setai Club, Orio al Serio",
    "sede": "Setai Club",
@@ -5958,16 +6275,55 @@
   {
    "data": "2026-12-25",
    "ora": null,
-   "nome": "Weekend Latino al Decibel Club",
-   "luogo": "Decibel Club, Chignolo d'Isola",
-   "sede": "Decibel Club",
-   "comune": "Chignolo d'Isola",
-   "zona": "Isola",
+   "nome": "Weekend at OpenSpace Discoteque & Restaurant",
+   "luogo": "OpenSpace Discoteque, Curno",
+   "sede": "OpenSpace Discoteque",
+   "comune": "Curno",
+   "zona": "Centro",
+   "categoria": "altro",
+   "prezzo": {
+    "tipo": "nd"
+   },
+   "fonte": "https://www.discotechebergamo.it/evento/weekend-discoteca-ristorante-openspace-curno"
+  },
+  {
+   "data": "2026-12-26",
+   "ora": "00:00",
+   "nome": "Enter the Void",
+   "luogo": "Nikita, Grumello del Monte",
+   "sede": "Nikita",
+   "comune": "Grumello del Monte",
+   "zona": "Bassa",
    "categoria": "dj",
    "prezzo": {
     "tipo": "nd"
    },
-   "fonte": "https://www.discotechebergamo.it/evento/weekend-decibel-club-chignolo-isola"
+   "fonte": "https://www.instagram.com/p/DhNRFSxiXzO/",
+   "keyword": [
+    "dj set",
+    "techno"
+   ],
+   "ora_fine": "04:00"
+  },
+  {
+   "data": "2026-12-26",
+   "ora": "00:00",
+   "nome": "LOVA",
+   "luogo": "Hype Club, Cortenuova",
+   "sede": "Hype Club",
+   "comune": "Cortenuova",
+   "zona": "Bassa",
+   "categoria": "dj",
+   "prezzo": {
+    "tipo": "nd"
+   },
+   "fonte": "https://www.instagram.com/p/DhOAsCMoV3y/",
+   "keyword": [
+    "pop",
+    "reggaeton",
+    "urban"
+   ],
+   "ora_fine": "04:30"
   },
   {
    "data": "2026-12-26",
@@ -6041,6 +6397,22 @@
     "valore": 12
    },
    "fonte": "https://www.comune.gandino.bg.it/it/eventi/presepi-in-valseriana-quando-la-tradizione-artigiana-diventa-arte",
+   "ora_fine": "19:00"
+  },
+  {
+   "data": "2026-12-26",
+   "ora": "15:00",
+   "nome": "Tour dei Presepi in ValSeriana",
+   "luogo": "Villa Carrara, Villa di Serio",
+   "sede": "Villa Carrara",
+   "comune": "Villa di Serio",
+   "zona": "Valli",
+   "categoria": "mostra",
+   "prezzo": {
+    "tipo": "fisso",
+    "valore": 12
+   },
+   "fonte": "https://www.ecodibergamo.it/eventi/eppen/dettaglio/manifestazioni/ponte-nossa/tour-dei-presepi-in-valseriana_308458/",
    "ora_fine": "19:00"
   },
   {
@@ -6144,6 +6516,24 @@
     "tipo": "gratis"
    },
    "fonte": "https://invalcavallina.it/evento/natale-in-grotta/"
+  },
+  {
+   "data": "2026-12-26",
+   "ora": "16:30",
+   "nome": "Noodles Connection",
+   "luogo": "Ninfea Social Club, Sorisole",
+   "sede": "Ninfea Social Club",
+   "comune": "Sorisole",
+   "zona": "Centro",
+   "categoria": "laboratorio",
+   "prezzo": {
+    "tipo": "gratis"
+   },
+   "fonte": "https://www.instagram.com/p/DhNiuflIYv3/",
+   "keyword": [
+    "tattoo",
+    "musica elettronica"
+   ]
   },
   {
    "data": "2026-12-26",
@@ -6256,6 +6646,39 @@
   },
   {
    "data": "2026-12-26",
+   "ora": "20:00",
+   "nome": "Thanka a Seriate, Bergamo",
+   "luogo": "Seriate",
+   "sede": null,
+   "comune": "Seriate",
+   "zona": "Centro",
+   "categoria": "altro",
+   "prezzo": {
+    "tipo": "nd"
+   },
+   "fonte": "https://www.discotechebergamo.it/evento/thanka-seriate-bergamo"
+  },
+  {
+   "data": "2026-12-26",
+   "ora": "20:00",
+   "nome": "utopia x tassino",
+   "luogo": "Tassino Café, Bergamo",
+   "sede": "Tassino Café",
+   "comune": "Bergamo",
+   "zona": "Centro",
+   "categoria": "dj",
+   "prezzo": {
+    "tipo": "nd"
+   },
+   "fonte": "https://www.instagram.com/p/DhN4Q-VgRV9/",
+   "keyword": [
+    "musica",
+    "brindisi"
+   ],
+   "ora_fine": "00:00"
+  },
+  {
+   "data": "2026-12-26",
    "ora": "20:15",
    "nome": "Santo Stefano alla Cascina",
    "luogo": "Cascina del Sole, Carobbio degli Angeli",
@@ -6288,6 +6711,21 @@
    },
    "fonte": "https://www.ecodibergamo.it/eventi/eppen/dettaglio/musica/almenno-san-bartolomeo/concerto-di-santo-stefano_307811/",
    "ora_fine": "22:00"
+  },
+  {
+   "data": "2026-12-26",
+   "ora": "20:45",
+   "nome": "Concerto Augurale - Costa Volpino",
+   "luogo": "Pala CBL di Costa Volpino, Costa Volpino",
+   "sede": "Pala CBL di Costa Volpino",
+   "comune": "Costa Volpino",
+   "zona": "Valli",
+   "categoria": "live",
+   "prezzo": {
+    "tipo": "gratis"
+   },
+   "fonte": "https://www.ecodibergamo.it/eventi/eppen/dettaglio/musica/costa-volpino/concerto-augurale-costa-volpino_308981/",
+   "ora_fine": "23:30"
   },
   {
    "data": "2026-12-26",
@@ -6460,6 +6898,43 @@
   {
    "data": "2026-12-26",
    "ora": "22:00",
+   "nome": "ICONIK and REZEN",
+   "luogo": "Bar San Marco, Sarnico",
+   "sede": "Bar San Marco",
+   "comune": "Sarnico",
+   "zona": "Valli",
+   "categoria": "dj",
+   "prezzo": {
+    "tipo": "nd"
+   },
+   "fonte": "https://www.instagram.com/p/DhM-BVXNGbF/",
+   "keyword": [
+    "dj set"
+   ],
+   "ora_fine": "02:00"
+  },
+  {
+   "data": "2026-12-26",
+   "ora": "22:00",
+   "nome": "Ritmo Latino - edizione natalizia",
+   "luogo": "Amadeus, Urgnano",
+   "sede": "Amadeus",
+   "comune": "Urgnano",
+   "zona": "Bassa",
+   "categoria": "danza",
+   "prezzo": {
+    "tipo": "fisso",
+    "valore": 13
+   },
+   "fonte": "https://www.instagram.com/p/DhOCb4MIyBO/",
+   "keyword": [
+    "latino",
+    "balli"
+   ]
+  },
+  {
+   "data": "2026-12-26",
+   "ora": "22:00",
    "nome": "Side A Vinyl Sessions: AlexC.",
    "luogo": "In Croissanteria Lab, Carobbio degli Angeli",
    "sede": "In Croissanteria Lab",
@@ -6529,6 +7004,20 @@
   {
    "data": "2026-12-26",
    "ora": "23:00",
+   "nome": "Alla discoteca Life di Rovetta, Bergamo",
+   "luogo": "Life Club, Rovetta",
+   "sede": "Life Club",
+   "comune": "Rovetta",
+   "zona": "Valli",
+   "categoria": "dj",
+   "prezzo": {
+    "tipo": "nd"
+   },
+   "fonte": "https://www.discotechebergamo.it/evento/sabato-notte-discoteca-life-rovetta-bergamo"
+  },
+  {
+   "data": "2026-12-26",
+   "ora": "23:00",
    "nome": "Happy B-Day Dylan 33 Years",
    "luogo": "Bolgia, Osio Sopra",
    "sede": "Bolgia",
@@ -6576,6 +7065,37 @@
     "santo stefano"
    ],
    "ora_fine": "04:00"
+  },
+  {
+   "data": "2026-12-26",
+   "ora": null,
+   "nome": "Alla discoteca Setai",
+   "luogo": "Setai Club, Orio al Serio",
+   "sede": "Setai Club",
+   "comune": "Orio al Serio",
+   "zona": "Centro",
+   "categoria": "dj",
+   "prezzo": {
+    "tipo": "nd"
+   },
+   "fonte": "https://www.discotechebergamo.it/evento/sabato-discoteca-setai-club"
+  },
+  {
+   "data": "2026-12-26",
+   "ora": null,
+   "nome": "Christmas Is Over",
+   "luogo": "Cocò, Rogno",
+   "sede": "Cocò",
+   "comune": "Rogno",
+   "zona": "Valli",
+   "categoria": "dj",
+   "prezzo": {
+    "tipo": "nd"
+   },
+   "fonte": "https://www.instagram.com/reel/DhNbdvIhR9a/",
+   "keyword": [
+    "over 25"
+   ]
   },
   {
    "data": "2026-12-26",
@@ -6777,6 +7297,42 @@
     "tipo": "nd"
    },
    "fonte": "https://lacarrara.it/"
+  },
+  {
+   "data": "2026-12-26",
+   "ora": null,
+   "nome": "pleasure.italy",
+   "luogo": "Thanka, Seriate",
+   "sede": "Thanka",
+   "comune": "Seriate",
+   "zona": "Centro",
+   "categoria": "dj",
+   "prezzo": {
+    "tipo": "nd"
+   },
+   "fonte": "https://www.instagram.com/reel/DhNa6Uciav-/",
+   "keyword": [
+    "dj set"
+   ]
+  },
+  {
+   "data": "2026-12-27",
+   "ora": "08:30",
+   "nome": "XMAS Trail Run",
+   "luogo": "Ninfea Social Club, Sorisole",
+   "sede": "Ninfea Social Club",
+   "comune": "Sorisole",
+   "zona": "Centro",
+   "categoria": "sport",
+   "prezzo": {
+    "tipo": "fisso",
+    "valore": 5
+   },
+   "fonte": "https://www.instagram.com/p/DhNlZDZIA8D/",
+   "keyword": [
+    "trail",
+    "corsa"
+   ]
   },
   {
    "data": "2026-12-27",
@@ -7063,20 +7619,6 @@
   {
    "data": "2026-12-27",
    "ora": null,
-   "nome": "Candlelight Symphonies Christmas Edition",
-   "luogo": "Costa Valle Imagna",
-   "sede": null,
-   "comune": "Costa Valle Imagna",
-   "zona": "Valli",
-   "categoria": "live",
-   "prezzo": {
-    "tipo": "nd"
-   },
-   "fonte": "https://www.bergamonews.it/evento/candlelight-symphonies-christmas-edition-a-costa-valle-imagna/"
-  },
-  {
-   "data": "2026-12-27",
-   "ora": null,
    "nome": "Natale… che spettacolo!",
    "luogo": "Dalmine",
    "sede": null,
@@ -7226,6 +7768,21 @@
    },
    "fonte": "https://www.ecodibergamo.it/eventi/eppen/dettaglio/spettacoli/brembate-di-sopra/il-mistero-della-stella-di-natale-al-planetario_308472/",
    "ora_fine": "16:40"
+  },
+  {
+   "data": "2026-12-29",
+   "ora": "16:00",
+   "nome": "La Baby Dance degli Elfi",
+   "luogo": "Oratorio, Castione della Presolana",
+   "sede": "Oratorio",
+   "comune": "Castione della Presolana",
+   "zona": "Valli",
+   "categoria": "famiglia",
+   "prezzo": {
+    "tipo": "nd"
+   },
+   "fonte": "https://www.ecodibergamo.it/eventi/eppen/dettaglio/bambini/castione-della-presolana/la-baby-dance-degli-elfi_308979/",
+   "al": "2027-01-05"
   },
   {
    "data": "2026-12-29",
@@ -7572,15 +8129,15 @@
    "data": "2027-01-03",
    "ora": "15:00",
    "nome": "Mostra dei presepi",
-   "luogo": "Museo Etnografico San Vigilio, Rogno",
-   "sede": "Museo Etnografico San Vigilio",
+   "luogo": "Museo Etnografico di San Vigilio, Rogno",
+   "sede": "Museo Etnografico di San Vigilio",
    "comune": "Rogno",
    "zona": "Valli",
    "categoria": "mostra",
    "prezzo": {
     "tipo": "nd"
    },
-   "fonte": "https://visitlakeiseo.info/eventi/mostra-dei-presepi-rogno-2027-01-03/",
+   "fonte": "https://www.ecodibergamo.it/eventi/eppen/dettaglio/incontri/rogno/mostra-dei-presepi_308701/",
    "ora_fine": "18:00"
   },
   {
@@ -7601,15 +8158,15 @@
    "data": "2027-01-03",
    "ora": "21:00",
    "nome": "Concerto Gospel Amazing Christmas",
-   "luogo": "Via Santa Maria, Albino, Albino",
-   "sede": "Via Santa Maria, Albino",
+   "luogo": "Oratorio di Comenduno, Albino",
+   "sede": "Oratorio di Comenduno",
    "comune": "Albino",
    "zona": "Valli",
    "categoria": "classica",
    "prezzo": {
-    "tipo": "gratis"
+    "tipo": "nd"
    },
-   "fonte": "https://www.valseriana.eu/eventi/concerto-gospel-amazing-christmas/",
+   "fonte": "https://www.ecodibergamo.it/eventi/eppen/dettaglio/musica/albino/concerto-gospel-amazing-christmas_308455/",
    "ora_fine": "23:00"
   },
   {
@@ -7783,20 +8340,6 @@
   },
   {
    "data": "2027-01-05",
-   "ora": "10:00",
-   "nome": "Presepe a Comenduno di Albino",
-   "luogo": "Via Sottocorna, Albino, Albino",
-   "sede": "Via Sottocorna, Albino",
-   "comune": "Albino",
-   "zona": "Valli",
-   "categoria": "natale",
-   "prezzo": {
-    "tipo": "nd"
-   },
-   "fonte": "https://www.valseriana.eu/eventi/presepe-a-comenduno-di-albino/"
-  },
-  {
-   "data": "2027-01-05",
    "ora": "10:30",
    "nome": "La notte dei Krampus",
    "luogo": "ChorusLife, Bergamo",
@@ -7921,20 +8464,6 @@
   },
   {
    "data": "2027-01-05",
-   "ora": "20:30",
-   "nome": "Concerto del gruppo vocale Esalon",
-   "luogo": "Piazza Castello, Rovetta, Rovetta",
-   "sede": "Piazza Castello, Rovetta",
-   "comune": "Rovetta",
-   "zona": "Valli",
-   "categoria": "live",
-   "prezzo": {
-    "tipo": "nd"
-   },
-   "fonte": "https://www.valseriana.eu/eventi/concerto-del-gruppo-vocale-esalon/"
-  },
-  {
-   "data": "2027-01-05",
    "ora": "20:45",
    "nome": "Bentornati al sud",
    "luogo": "Auditorium San Zeno, Osio Sopra",
@@ -7951,7 +8480,7 @@
   {
    "data": "2027-01-05",
    "ora": "20:45",
-   "nome": "Concerto dell’Epifania",
+   "nome": "Concerto dell'Epifania",
    "luogo": "Cinema Teatro Crystal, Lovere",
    "sede": "Cinema Teatro Crystal",
    "comune": "Lovere",
@@ -7960,7 +8489,7 @@
    "prezzo": {
     "tipo": "nd"
    },
-   "fonte": "https://visitlakeiseo.info/eventi/concerto-dellepifania-9/",
+   "fonte": "https://www.ecodibergamo.it/eventi/eppen/dettaglio/incontri/lovere/concerto-dellepifania_308879/",
    "ora_fine": "22:30"
   },
   {
@@ -7982,15 +8511,15 @@
    "data": "2027-01-05",
    "ora": "21:00",
    "nome": "Concerto di Ottoni",
-   "luogo": "Via Ranica, 38, Premolo, Premolo",
-   "sede": "Via Ranica, 38, Premolo",
+   "luogo": "Parrocchia, Premolo",
+   "sede": "Parrocchia",
    "comune": "Premolo",
    "zona": "Valli",
    "categoria": "live",
    "prezzo": {
-    "tipo": "gratis"
+    "tipo": "nd"
    },
-   "fonte": "https://www.valseriana.eu/eventi/concerto-di-ottoni/",
+   "fonte": "https://www.ecodibergamo.it/eventi/eppen/dettaglio/manifestazioni/premolo/concerto-di-ottoni_308454/",
    "ora_fine": "23:00"
   },
   {
@@ -8063,20 +8592,6 @@
   {
    "data": "2027-01-05",
    "ora": null,
-   "nome": "Segni del territorio – Mostra di mappe e abiti storici",
-   "luogo": "Piazza Vittorio Veneto, Gandino, Gandino",
-   "sede": "Piazza Vittorio Veneto, Gandino",
-   "comune": "Gandino",
-   "zona": "Valli",
-   "categoria": "mostra",
-   "prezzo": {
-    "tipo": "gratis"
-   },
-   "fonte": "https://www.valseriana.eu/eventi/segni-del-territorio/"
-  },
-  {
-   "data": "2027-01-05",
-   "ora": null,
    "nome": "Switch to '90 + Jolly Blu",
    "luogo": "Druso, Ranica",
    "sede": "Druso",
@@ -8109,6 +8624,49 @@
     "anni 90",
     "tribute 883"
    ]
+  },
+  {
+   "data": "2027-01-05",
+   "ora": null,
+   "nome": "“Camminiamo insieme”",
+   "luogo": "La Rabona Sporting Centro Sportivo Colombera, Mozzo",
+   "sede": "La Rabona Sporting Centro Sportivo Colombera",
+   "comune": "Mozzo",
+   "zona": "Centro",
+   "categoria": "altro",
+   "prezzo": {
+    "tipo": "gratis"
+   },
+   "fonte": "https://www.comune.mozzo.bg.it/vivere-il-comune/eventi/camminiamo-insieme-0",
+   "al": "2027-05-27"
+  },
+  {
+   "data": "2027-01-06",
+   "ora": "09:00",
+   "nome": "Il Bello, il buono e il bio",
+   "luogo": "Viale Papa Giovanni XXIII, San Pellegrino Terme",
+   "sede": "Viale Papa Giovanni XXIII",
+   "comune": "San Pellegrino Terme",
+   "zona": "Valli",
+   "categoria": "altro",
+   "prezzo": {
+    "tipo": "gratis"
+   },
+   "fonte": "https://www.comune.sanpellegrinoterme.bg.it/it/eventi/mercatino-dell-antiquariato-e-dell-ingegno-italiano-2023-v1-2023-22-09-2023-661125-661127-661128-661129-661130-661131-661132-699674-699677-699679-699680-699681-738620"
+  },
+  {
+   "data": "2027-01-06",
+   "ora": "09:00",
+   "nome": "Presepi in mostra",
+   "luogo": "Via Papa Giovanni XXIII, 60, Villa di Serio, Villa di Serio",
+   "sede": "Via Papa Giovanni XXIII, 60, Villa di Serio",
+   "comune": "Villa di Serio",
+   "zona": "Valli",
+   "categoria": "mostra",
+   "prezzo": {
+    "tipo": "nd"
+   },
+   "fonte": "https://www.valseriana.eu/eventi/presepi-in-mostra/"
   },
   {
    "data": "2027-01-06",
@@ -8245,6 +8803,20 @@
    },
    "fonte": "https://www.comune.treviglio.bg.it/it/eventi/gran-gala-dellepifania-concerto-con-lorchestra-prelude",
    "ora_fine": "12:30"
+  },
+  {
+   "data": "2027-01-06",
+   "ora": "11:45",
+   "nome": "La befana vien dal cielo",
+   "luogo": "Località Cirano, Gandino, Gandino",
+   "sede": "Località Cirano, Gandino",
+   "comune": "Gandino",
+   "zona": "Valli",
+   "categoria": "natale",
+   "prezzo": {
+    "tipo": "nd"
+   },
+   "fonte": "https://www.comune.gandino.bg.it/it/eventi/la-befana-vien-dal-cielo-738837"
   },
   {
    "data": "2027-01-06",
@@ -8414,6 +8986,20 @@
   {
    "data": "2027-01-06",
    "ora": "16:00",
+   "nome": "Cantiamo il Natale",
+   "luogo": "Via Cà Zenucchi, 13, Peia, Peia",
+   "sede": "Via Cà Zenucchi, 13, Peia",
+   "comune": "Peia",
+   "zona": "Valli",
+   "categoria": "live",
+   "prezzo": {
+    "tipo": "nd"
+   },
+   "fonte": "https://www.valseriana.eu/eventi/cantiamo-il-natale/"
+  },
+  {
+   "data": "2027-01-06",
+   "ora": "16:00",
    "nome": "Corale Sant’Antonio in concerto",
    "luogo": "Parrocchia di Sant’Antonio di Padova, Peia",
    "sede": "Parrocchia di Sant’Antonio di Padova",
@@ -8550,6 +9136,20 @@
   },
   {
    "data": "2027-01-06",
+   "ora": "17:30",
+   "nome": "L’arrivo in paese dei Re Magi",
+   "luogo": "Via Santissima Trinità, 9, Casnigo, Casnigo",
+   "sede": "Via Santissima Trinità, 9, Casnigo",
+   "comune": "Casnigo",
+   "zona": "Valli",
+   "categoria": "famiglia",
+   "prezzo": {
+    "tipo": "nd"
+   },
+   "fonte": "https://www.valseriana.eu/eventi/larrivo-in-paese-dei-re-magi/"
+  },
+  {
+   "data": "2027-01-06",
    "ora": "19:30",
    "nome": "Super mega apericena della Befana",
    "luogo": "Cascina del Sole, Carobbio degli Angeli",
@@ -8566,6 +9166,20 @@
     "anni 90",
     "befana"
    ]
+  },
+  {
+   "data": "2027-01-06",
+   "ora": "20:30",
+   "nome": "L'infinitamente piccolo",
+   "luogo": "Chiesa Cenacolo, Osio Sotto",
+   "sede": "Chiesa Cenacolo",
+   "comune": "Osio Sotto",
+   "zona": "Bassa",
+   "categoria": "altro",
+   "prezzo": {
+    "tipo": "gratis"
+   },
+   "fonte": "https://www.comune.osiosotto.bg.it/it/eventi/l-infinitamente-piccolo"
   },
   {
    "data": "2027-01-06",

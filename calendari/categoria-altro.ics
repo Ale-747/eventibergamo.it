@@ -8,39 +8,6 @@ X-WR-TIMEZONE:Europe/Rome
 REFRESH-INTERVAL;VALUE=DURATION:PT12H
 X-PUBLISHED-TTL:PT12H
 BEGIN:VEVENT
-UID:2026-11-22-naif@eventibergamo.it
-DTSTAMP:20261122T000000Z
-DTSTART:20261122T170000Z
-DTEND:20261122T190000Z
-SUMMARY:Naïf
-LOCATION:Bar Pavone\, Calcio
-DESCRIPTION:Ingresso gratis. Orari e fonte: https://eventibergamo.it/2026/
- 11/22-domenica/
-URL:https://eventibergamo.it/2026/11/22-domenica/
-END:VEVENT
-BEGIN:VEVENT
-UID:2026-11-22-l-aperitif-by-earth@eventibergamo.it
-DTSTAMP:20261122T000000Z
-DTSTART:20261122T173000Z
-DTEND:20261122T193000Z
-SUMMARY:L'Apéritif by Earth
-LOCATION:Cafeteria\, Treviolo
-DESCRIPTION:5€. Orari e fonte: https://eventibergamo.it/2026/11/22-domen
- ica/
-URL:https://eventibergamo.it/2026/11/22-domenica/
-END:VEVENT
-BEGIN:VEVENT
-UID:2026-11-22-all-that-swing@eventibergamo.it
-DTSTAMP:20261122T000000Z
-DTSTART:20261122T190000Z
-DTEND:20261122T210000Z
-SUMMARY:All That Swing
-LOCATION:Nxt\, Bergamo
-DESCRIPTION:Ingresso gratis. Orari e fonte: https://eventibergamo.it/2026/
- 11/22-domenica/
-URL:https://eventibergamo.it/2026/11/22-domenica/
-END:VEVENT
-BEGIN:VEVENT
 UID:2026-11-24-tela-libera-live@eventibergamo.it
 DTSTAMP:20261124T000000Z
 DTSTART:20261124T200000Z
@@ -2191,6 +2158,65 @@ DESCRIPTION:Prezzo n.d.. Orari e fonte: https://eventibergamo.it/evento/20
 URL:https://eventibergamo.it/evento/2026-12-23-karma-lounge-a-treviolo/
 END:VEVENT
 BEGIN:VEVENT
+UID:2026-12-23-appuntamento-al-cinema@eventibergamo.it
+DTSTAMP:20261223T123100Z
+DTSTART;VALUE=DATE:20261223
+DTEND;VALUE=DATE:20261224
+SUMMARY:Appuntamento al cinema
+LOCATION:Calusco d'Adda
+DESCRIPTION:Prezzo n.d.. Orari e fonte: https://eventibergamo.it/evento/20
+ 26-12-23-appuntamento-al-cinema/
+URL:https://eventibergamo.it/evento/2026-12-23-appuntamento-al-cinema/
+END:VEVENT
+BEGIN:VEVENT
+UID:2026-12-23-invecchiamento-attivo-tre-pomeriggi-di-informazione-e-preve
+ @eventibergamo.it
+DTSTAMP:20261223T123100Z
+DTSTART;VALUE=DATE:20261223
+DTEND;VALUE=DATE:20261224
+SUMMARY:Invecchiamento Attivo: Tre pomeriggi di informazione e preve
+LOCATION:Grumello del Monte
+DESCRIPTION:Ingresso gratis. Orari e fonte: https://eventibergamo.it/event
+ o/2026-12-23-invecchiamento-attivo-tre-pomeriggi-di-informazione-e-preve/
+URL:https://eventibergamo.it/evento/2026-12-23-invecchiamento-attivo-tre-p
+ omeriggi-di-informazione-e-preve/
+END:VEVENT
+BEGIN:VEVENT
+UID:2026-12-23-mandala-e-benessere@eventibergamo.it
+DTSTAMP:20261223T123100Z
+DTSTART;VALUE=DATE:20261223
+DTEND;VALUE=DATE:20261224
+SUMMARY:Mandala e benessere
+LOCATION:Biblioteca Calusco\, Calusco d'Adda
+DESCRIPTION:Prezzo n.d.. Orari e fonte: https://eventibergamo.it/evento/20
+ 26-12-23-mandala-e-benessere/
+URL:https://eventibergamo.it/evento/2026-12-23-mandala-e-benessere/
+END:VEVENT
+BEGIN:VEVENT
+UID:2026-12-23-servire-la-vita-servire-la-pace@eventibergamo.it
+DTSTAMP:20261223T123100Z
+DTSTART;VALUE=DATE:20261223
+DTEND;VALUE=DATE:20261224
+SUMMARY:Servire la vita\, servire la pace
+LOCATION:Cineteatro San Fedele\, Calusco d'Adda
+DESCRIPTION:Ingresso gratis. Orari e fonte: https://eventibergamo.it/event
+ o/2026-12-23-servire-la-vita-servire-la-pace/
+URL:https://eventibergamo.it/evento/2026-12-23-servire-la-vita-servire-la-
+ pace/
+END:VEVENT
+BEGIN:VEVENT
+UID:2026-12-23-viaggio-con-le-lingue-del-mondo@eventibergamo.it
+DTSTAMP:20261223T123100Z
+DTSTART;VALUE=DATE:20261223
+DTEND;VALUE=DATE:20261224
+SUMMARY:Viaggio con le lingue del mondo
+LOCATION:Bariano
+DESCRIPTION:Ingresso gratis. Orari e fonte: https://eventibergamo.it/event
+ o/2026-12-23-viaggio-con-le-lingue-del-mondo/
+URL:https://eventibergamo.it/evento/2026-12-23-viaggio-con-le-lingue-del-m
+ ondo/
+END:VEVENT
+BEGIN:VEVENT
 UID:2026-12-23-cri-neve-2026-centro-ricreativo-invernale-a-treviglio@event
  ibergamo.it
 DTSTAMP:20261210T121400Z
@@ -2645,5 +2671,16 @@ LOCATION:Valtorta
 DESCRIPTION:Prezzo n.d.. Orari e fonte: https://eventibergamo.it/evento/20
  27-01-04-i-racconti-del-focolare/
 URL:https://eventibergamo.it/evento/2027-01-04-i-racconti-del-focolare/
+END:VEVENT
+BEGIN:VEVENT
+UID:2027-01-05-camminiamo-insieme@eventibergamo.it
+DTSTAMP:20261223T123100Z
+DTSTART;VALUE=DATE:20270105
+DTEND;VALUE=DATE:20270106
+SUMMARY:“Camminiamo insieme”
+LOCATION:La Rabona Sporting Centro Sportivo Colombera\, Mozzo
+DESCRIPTION:Ingresso gratis. Orari e fonte: https://eventibergamo.it/event
+ o/2027-01-05-camminiamo-insieme/
+URL:https://eventibergamo.it/evento/2027-01-05-camminiamo-insieme/
 END:VEVENT
 END:VCALENDAR

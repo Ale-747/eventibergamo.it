@@ -8,17 +8,6 @@ X-WR-TIMEZONE:Europe/Rome
 REFRESH-INTERVAL;VALUE=DURATION:PT12H
 X-PUBLISHED-TTL:PT12H
 BEGIN:VEVENT
-UID:2026-11-22-a-colazione-con-gaetano@eventibergamo.it
-DTSTAMP:20261122T000000Z
-DTSTART:20261122T090000Z
-DTEND:20261122T110000Z
-SUMMARY:A colazione con Gaetano
-LOCATION:Teatro Donizetti\, Bergamo
-DESCRIPTION:12€. Orari e fonte: https://eventibergamo.it/2026/11/22-dome
- nica/
-URL:https://eventibergamo.it/2026/11/22-domenica/
-END:VEVENT
-BEGIN:VEVENT
 UID:2026-11-26-thor-e-il-mondo-di-glatar@eventibergamo.it
 DTSTAMP:20261126T000000Z
 DTSTART:20261126T160000Z
@@ -1448,6 +1437,17 @@ URL:https://eventibergamo.it/evento/2026-12-29-storie-attorno-al-kamishiba
  i/
 END:VEVENT
 BEGIN:VEVENT
+UID:2026-12-29-la-baby-dance-degli-elfi@eventibergamo.it
+DTSTAMP:20261223T123100Z
+DTSTART:20261229T150000Z
+DTEND:20261229T170000Z
+SUMMARY:La Baby Dance degli Elfi
+LOCATION:Oratorio\, Castione della Presolana
+DESCRIPTION:Prezzo n.d.. Orari e fonte: https://eventibergamo.it/evento/20
+ 26-12-29-la-baby-dance-degli-elfi/
+URL:https://eventibergamo.it/evento/2026-12-29-la-baby-dance-degli-elfi/
+END:VEVENT
+BEGIN:VEVENT
 UID:2026-12-30-campus-invernale@eventibergamo.it
 DTSTAMP:20261217T121300Z
 DTSTART;VALUE=DATE:20261230
@@ -1535,5 +1535,16 @@ LOCATION:Biblioteca comunale\, Rogno
 DESCRIPTION:Prezzo n.d.. Orari e fonte: https://eventibergamo.it/evento/20
  27-01-04-giochi-in-scatola/
 URL:https://eventibergamo.it/evento/2027-01-04-giochi-in-scatola/
+END:VEVENT
+BEGIN:VEVENT
+UID:2027-01-05-campus-invernale@eventibergamo.it
+DTSTAMP:20261223T123100Z
+DTSTART;VALUE=DATE:20270105
+DTEND;VALUE=DATE:20270106
+SUMMARY:Campus invernale
+LOCATION:Cascina del Sole\, Carobbio degli Angeli
+DESCRIPTION:35€. Orari e fonte: https://eventibergamo.it/evento/2027-01-
+ 05-campus-invernale/
+URL:https://eventibergamo.it/evento/2027-01-05-campus-invernale/
 END:VEVENT
 END:VCALENDAR

@@ -8,28 +8,6 @@ X-WR-TIMEZONE:Europe/Rome
 REFRESH-INTERVAL;VALUE=DURATION:PT12H
 X-PUBLISHED-TTL:PT12H
 BEGIN:VEVENT
-UID:2026-11-22-mercatino-villaggio-di-natale@eventibergamo.it
-DTSTAMP:20261122T000000Z
-DTSTART:20261122T083000Z
-DTEND:20261122T103000Z
-SUMMARY:Mercatino Villaggio di Natale
-LOCATION:Piazzale Alpini\, Bergamo
-DESCRIPTION:Prezzo n.d.. Orari e fonte: https://eventibergamo.it/2026/11/2
- 2-domenica/
-URL:https://eventibergamo.it/2026/11/22-domenica/
-END:VEVENT
-BEGIN:VEVENT
-UID:2026-11-22-all-that-swing@eventibergamo.it
-DTSTAMP:20261122T000000Z
-DTSTART:20261122T190000Z
-DTEND:20261122T210000Z
-SUMMARY:All That Swing
-LOCATION:Nxt\, Bergamo
-DESCRIPTION:Ingresso gratis. Orari e fonte: https://eventibergamo.it/2026/
- 11/22-domenica/
-URL:https://eventibergamo.it/2026/11/22-domenica/
-END:VEVENT
-BEGIN:VEVENT
 UID:2026-11-25-tango-argentino-el-ultimo-tren@eventibergamo.it
 DTSTAMP:20261125T000000Z
 DTSTART:20261125T190000Z
@@ -587,5 +565,16 @@ DESCRIPTION:Ingresso gratis. Orari e fonte: https://eventibergamo.it/event
  o/2026-12-31-voglio-tornare-negli-anni-90-capodanno-2027/
 URL:https://eventibergamo.it/evento/2026-12-31-voglio-tornare-negli-anni-9
  0-capodanno-2027/
+END:VEVENT
+BEGIN:VEVENT
+UID:2027-01-03-ettore-e-marco-giuradei@eventibergamo.it
+DTSTAMP:20261223T123100Z
+DTSTART:20270103T200000Z
+DTEND:20270103T220000Z
+SUMMARY:Ettore e Marco Giuradei
+LOCATION:NXT Station\, Bergamo
+DESCRIPTION:Ingresso gratis. Orari e fonte: https://eventibergamo.it/event
+ o/2027-01-03-ettore-e-marco-giuradei/
+URL:https://eventibergamo.it/evento/2027-01-03-ettore-e-marco-giuradei/
 END:VEVENT
 END:VCALENDAR

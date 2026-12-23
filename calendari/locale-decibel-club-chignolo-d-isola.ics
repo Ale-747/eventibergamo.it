@@ -8,17 +8,6 @@ X-WR-TIMEZONE:Europe/Rome
 REFRESH-INTERVAL;VALUE=DURATION:PT12H
 X-PUBLISHED-TTL:PT12H
 BEGIN:VEVENT
-UID:2026-11-22-liscio-con-orchestra-flu-band@eventibergamo.it
-DTSTAMP:20261122T000000Z
-DTSTART:20261122T140000Z
-DTEND:20261122T160000Z
-SUMMARY:Liscio con Orchestra Flu Band
-LOCATION:Discoteca Decibel\, Chignolo d'Isola
-DESCRIPTION:Prezzo n.d.. Orari e fonte: https://eventibergamo.it/2026/11/2
- 2-domenica/
-URL:https://eventibergamo.it/2026/11/22-domenica/
-END:VEVENT
-BEGIN:VEVENT
 UID:2026-11-27-latin-night@eventibergamo.it
 DTSTAMP:20261127T000000Z
 DTSTART:20261127T210000Z
@@ -236,14 +225,59 @@ END:VEVENT
 BEGIN:VEVENT
 UID:2026-12-25-weekend-latino-al-decibel-club@eventibergamo.it
 DTSTAMP:20261221T121100Z
-DTSTART;VALUE=DATE:20261225
-DTEND;VALUE=DATE:20261226
-SUMMARY:Weekend Latino al Decibel Club
+DTSTART:20261225T210000Z
+DTEND:20261226T010000Z
+SUMMARY:Christmas Latin Party
 LOCATION:Decibel Club\, Chignolo d'Isola
-DESCRIPTION:Prezzo n.d.. Orari e fonte: https://eventibergamo.it/evento/20
- 26-12-25-weekend-latino-al-decibel-club/
+DESCRIPTION:13€. Orari e fonte: https://eventibergamo.it/evento/2026-12-
+ 25-weekend-latino-al-decibel-club/
 URL:https://eventibergamo.it/evento/2026-12-25-weekend-latino-al-decibel-c
  lub/
+END:VEVENT
+BEGIN:VEVENT
+UID:2026-12-26-liscio-con-orchestra-flu-band@eventibergamo.it
+DTSTAMP:20261223T123100Z
+DTSTART;VALUE=DATE:20261226
+DTEND;VALUE=DATE:20261227
+SUMMARY:Liscio con orchestra Flu Band
+LOCATION:Decibel Club\, Chignolo d'Isola
+DESCRIPTION:13€. Orari e fonte: https://eventibergamo.it/evento/2026-12-
+ 26-liscio-con-orchestra-flu-band/
+URL:https://eventibergamo.it/evento/2026-12-26-liscio-con-orchestra-flu-ba
+ nd/
+END:VEVENT
+BEGIN:VEVENT
+UID:2026-12-26-latin-night@eventibergamo.it
+DTSTAMP:20261223T123100Z
+DTSTART:20261226T210000Z
+DTEND:20261227T010000Z
+SUMMARY:Latin Night
+LOCATION:Decibel Club\, Chignolo d'Isola
+DESCRIPTION:13€. Orari e fonte: https://eventibergamo.it/evento/2026-12-
+ 26-latin-night/
+URL:https://eventibergamo.it/evento/2026-12-26-latin-night/
+END:VEVENT
+BEGIN:VEVENT
+UID:2026-12-27-bachata-sensual@eventibergamo.it
+DTSTAMP:20261223T123100Z
+DTSTART:20261227T203000Z
+DTEND:20261228T003000Z
+SUMMARY:Bachata Sensual
+LOCATION:Decibel Club\, Chignolo d'Isola
+DESCRIPTION:10€. Orari e fonte: https://eventibergamo.it/evento/2026-12-
+ 27-bachata-sensual/
+URL:https://eventibergamo.it/evento/2026-12-27-bachata-sensual/
+END:VEVENT
+BEGIN:VEVENT
+UID:2026-12-27-latino-360@eventibergamo.it
+DTSTAMP:20261223T123100Z
+DTSTART:20261227T203000Z
+DTEND:20261228T003000Z
+SUMMARY:Latino 360
+LOCATION:Decibel Club\, Chignolo d'Isola
+DESCRIPTION:10€. Orari e fonte: https://eventibergamo.it/evento/2026-12-
+ 27-latino-360/
+URL:https://eventibergamo.it/evento/2026-12-27-latino-360/
 END:VEVENT
 BEGIN:VEVENT
 UID:2026-12-31-capodanno-latinoamericano-con-dj-steve-romei@eventibergamo.

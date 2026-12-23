@@ -8,28 +8,6 @@ X-WR-TIMEZONE:Europe/Rome
 REFRESH-INTERVAL;VALUE=DURATION:PT12H
 X-PUBLISHED-TTL:PT12H
 BEGIN:VEVENT
-UID:2026-11-22-il-cervellone@eventibergamo.it
-DTSTAMP:20261122T000000Z
-DTSTART;VALUE=DATE:20261122
-DTEND;VALUE=DATE:20261123
-SUMMARY:Il Cervellone
-LOCATION:Officina del Luppolo\, Dalmine
-DESCRIPTION:Ingresso gratis. Orari e fonte: https://eventibergamo.it/2026/
- 11/22-domenica/
-URL:https://eventibergamo.it/2026/11/22-domenica/
-END:VEVENT
-BEGIN:VEVENT
-UID:2026-11-22-karaoke@eventibergamo.it
-DTSTAMP:20261122T000000Z
-DTSTART:20261122T160000Z
-DTEND:20261122T180000Z
-SUMMARY:Karaoke
-LOCATION:Movida The Club\, Chiuduno
-DESCRIPTION:Ingresso gratis. Orari e fonte: https://eventibergamo.it/2026/
- 11/22-domenica/
-URL:https://eventibergamo.it/2026/11/22-domenica/
-END:VEVENT
-BEGIN:VEVENT
 UID:2026-11-24-aperitivo-e-tarocchi@eventibergamo.it
 DTSTAMP:20261124T000000Z
 DTSTART:20261124T160000Z
@@ -1354,6 +1332,17 @@ DESCRIPTION:Prezzo n.d.. Orari e fonte: https://eventibergamo.it/evento/20
 URL:https://eventibergamo.it/evento/2026-12-22-karaoke-nights/
 END:VEVENT
 BEGIN:VEVENT
+UID:2026-12-23-karaoke-con-margherita@eventibergamo.it
+DTSTAMP:20261223T123100Z
+DTSTART;VALUE=DATE:20261223
+DTEND;VALUE=DATE:20261224
+SUMMARY:Karaoke con Margherita
+LOCATION:Batik\, Orio al Serio
+DESCRIPTION:Prezzo n.d.. Orari e fonte: https://eventibergamo.it/evento/20
+ 26-12-23-karaoke-con-margherita/
+URL:https://eventibergamo.it/evento/2026-12-23-karaoke-con-margherita/
+END:VEVENT
+BEGIN:VEVENT
 UID:2026-12-24-vigilia-soft-club@eventibergamo.it
 DTSTAMP:20261211T121000Z
 DTSTART:20261224T170000Z
@@ -1431,6 +1420,17 @@ LOCATION:Via Francesca\, Verdello
 DESCRIPTION:Prezzo n.d.. Orari e fonte: https://eventibergamo.it/evento/20
  26-12-26-karaoke-con-francy/
 URL:https://eventibergamo.it/evento/2026-12-26-karaoke-con-francy/
+END:VEVENT
+BEGIN:VEVENT
+UID:2026-12-27-karaoke-con-angela@eventibergamo.it
+DTSTAMP:20261223T123100Z
+DTSTART;VALUE=DATE:20261227
+DTEND;VALUE=DATE:20261228
+SUMMARY:Karaoke con Angela
+LOCATION:Batik\, Orio al Serio
+DESCRIPTION:Prezzo n.d.. Orari e fonte: https://eventibergamo.it/evento/20
+ 26-12-27-karaoke-con-angela/
+URL:https://eventibergamo.it/evento/2026-12-27-karaoke-con-angela/
 END:VEVENT
 BEGIN:VEVENT
 UID:2026-12-27-karaoke-con-paolo-winner@eventibergamo.it

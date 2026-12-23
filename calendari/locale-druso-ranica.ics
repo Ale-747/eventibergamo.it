@@ -8,17 +8,6 @@ X-WR-TIMEZONE:Europe/Rome
 REFRESH-INTERVAL;VALUE=DURATION:PT12H
 X-PUBLISHED-TTL:PT12H
 BEGIN:VEVENT
-UID:2026-11-22-jueves-tarde-guitar-sextet-in-concerto@eventibergamo.it
-DTSTAMP:20261122T000000Z
-DTSTART:20261122T170000Z
-DTEND:20261122T190000Z
-SUMMARY:Jueves Tarde Guitar Sextet in concerto
-LOCATION:Druso\, Ranica
-DESCRIPTION:Prezzo n.d.. Orari e fonte: https://eventibergamo.it/2026/11/2
- 2-domenica/
-URL:https://eventibergamo.it/2026/11/22-domenica/
-END:VEVENT
-BEGIN:VEVENT
 UID:2026-11-27-filagosto-band-battle@eventibergamo.it
 DTSTAMP:20261127T000000Z
 DTSTART:20261127T200000Z
@@ -245,5 +234,16 @@ DESCRIPTION:10€. Orari e fonte: https://eventibergamo.it/evento/2027-01-
  03-touch-of-devil-500-horse-power/
 URL:https://eventibergamo.it/evento/2027-01-03-touch-of-devil-500-horse-po
  wer/
+END:VEVENT
+BEGIN:VEVENT
+UID:2027-01-05-switch-to-90-jolly-blu@eventibergamo.it
+DTSTAMP:20261222T121300Z
+DTSTART;VALUE=DATE:20270105
+DTEND;VALUE=DATE:20270106
+SUMMARY:Switch to '90 + Jolly Blu
+LOCATION:Druso\, Ranica
+DESCRIPTION:Prezzo n.d.. Orari e fonte: https://eventibergamo.it/evento/20
+ 27-01-05-switch-to-90-jolly-blu/
+URL:https://eventibergamo.it/evento/2027-01-05-switch-to-90-jolly-blu/
 END:VEVENT
 END:VCALENDAR

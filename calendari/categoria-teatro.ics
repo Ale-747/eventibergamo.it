@@ -8,28 +8,6 @@ X-WR-TIMEZONE:Europe/Rome
 REFRESH-INTERVAL;VALUE=DURATION:PT12H
 X-PUBLISHED-TTL:PT12H
 BEGIN:VEVENT
-UID:2026-11-22-alahor-in-granata@eventibergamo.it
-DTSTAMP:20261122T000000Z
-DTSTART:20261122T143000Z
-DTEND:20261122T163000Z
-SUMMARY:Alahor in Granata
-LOCATION:Teatro Sociale\, Bergamo
-DESCRIPTION:Da 65€. Orari e fonte: https://eventibergamo.it/2026/11/22-d
- omenica/
-URL:https://eventibergamo.it/2026/11/22-domenica/
-END:VEVENT
-BEGIN:VEVENT
-UID:2026-11-22-osvaldo-poli@eventibergamo.it
-DTSTAMP:20261122T000000Z
-DTSTART:20261122T160000Z
-DTEND:20261122T180000Z
-SUMMARY:Osvaldo Poli
-LOCATION:ChorusLife\, Bergamo
-DESCRIPTION:Da 36€. Orari e fonte: https://eventibergamo.it/2026/11/22-d
- omenica/
-URL:https://eventibergamo.it/2026/11/22-domenica/
-END:VEVENT
-BEGIN:VEVENT
 UID:2026-11-25-le-convenienze-e-inconvenienze-aziendali@eventibergamo.it
 DTSTAMP:20261125T000000Z
 DTSTART:20261125T183000Z
@@ -2036,6 +2014,18 @@ DESCRIPTION:Prezzo n.d.. Orari e fonte: https://eventibergamo.it/evento/20
 URL:https://eventibergamo.it/evento/2026-12-22-quiz-game-bingo/
 END:VEVENT
 BEGIN:VEVENT
+UID:2026-12-23-26-rassegna-teatrale-dell-isola-bergamasca@eventibergamo.it
+DTSTAMP:20261223T123100Z
+DTSTART;VALUE=DATE:20261223
+DTEND;VALUE=DATE:20261224
+SUMMARY:26° RASSEGNA TEATRALE DELL'ISOLA BERGAMASCA
+LOCATION:Terno d'Isola
+DESCRIPTION:Prezzo n.d.. Orari e fonte: https://eventibergamo.it/evento/20
+ 26-12-23-26-rassegna-teatrale-dell-isola-bergamasca/
+URL:https://eventibergamo.it/evento/2026-12-23-26-rassegna-teatrale-dell-i
+ sola-bergamasca/
+END:VEVENT
+BEGIN:VEVENT
 UID:2026-12-23-quiz-game-bingo@eventibergamo.it
 DTSTAMP:20261216T121400Z
 DTSTART:20261223T210000Z
@@ -2364,6 +2354,17 @@ URL:https://eventibergamo.it/evento/2027-01-02-balletto-al-donizetti-in-sc
  ena-carmen/
 END:VEVENT
 BEGIN:VEVENT
+UID:2027-01-02-carmen@eventibergamo.it
+DTSTAMP:20261223T123100Z
+DTSTART:20270102T160000Z
+DTEND:20270102T180000Z
+SUMMARY:CARMEN
+LOCATION:Bergamo
+DESCRIPTION:Prezzo n.d.. Orari e fonte: https://eventibergamo.it/evento/20
+ 27-01-02-carmen/
+URL:https://eventibergamo.it/evento/2027-01-02-carmen/
+END:VEVENT
+BEGIN:VEVENT
 UID:2027-01-02-te-ndo-gna-u@eventibergamo.it
 DTSTAMP:20261221T121100Z
 DTSTART:20270102T200000Z
@@ -2444,5 +2445,29 @@ DESCRIPTION:15€. Orari e fonte: https://eventibergamo.it/evento/2027-01-
  04-il-mistero-della-stella-di-natale-al-planetario/
 URL:https://eventibergamo.it/evento/2027-01-04-il-mistero-della-stella-di-
  natale-al-planetario/
+END:VEVENT
+BEGIN:VEVENT
+UID:2027-01-05-il-mistero-della-stella-di-natale-al-planetario@eventiberga
+ mo.it
+DTSTAMP:20261211T160700Z
+DTSTART:20270105T133000Z
+DTEND:20270105T142500Z
+SUMMARY:Il Mistero della Stella di Natale al Planetario
+LOCATION:Parco Astronomico La Torre del Sole\, Brembate di Sopra
+DESCRIPTION:15€. Orari e fonte: https://eventibergamo.it/evento/2027-01-
+ 05-il-mistero-della-stella-di-natale-al-planetario/
+URL:https://eventibergamo.it/evento/2027-01-05-il-mistero-della-stella-di-
+ natale-al-planetario/
+END:VEVENT
+BEGIN:VEVENT
+UID:2027-01-05-pinocchio@eventibergamo.it
+DTSTAMP:20261217T121300Z
+DTSTART:20270105T160000Z
+DTEND:20270105T170000Z
+SUMMARY:Pinocchio
+LOCATION:Teatro Renzo Vescovi\, Bergamo
+DESCRIPTION:Ingresso gratis. Orari e fonte: https://eventibergamo.it/event
+ o/2027-01-05-pinocchio/
+URL:https://eventibergamo.it/evento/2027-01-05-pinocchio/
 END:VEVENT
 END:VCALENDAR
