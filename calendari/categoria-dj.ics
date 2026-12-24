@@ -4755,18 +4755,6 @@ DESCRIPTION:Prezzo n.d.. Orari e fonte: https://eventibergamo.it/evento/20
 URL:https://eventibergamo.it/evento/2026-12-23-beatmode/
 END:VEVENT
 BEGIN:VEVENT
-UID:2026-12-24-djset-by-dj-potto-la-vigilia@eventibergamo.it
-DTSTAMP:20261211T121000Z
-DTSTART;VALUE=DATE:20261224
-DTEND;VALUE=DATE:20261225
-SUMMARY:Djset by Dj Potto (La Vigilia)
-LOCATION:Jam Live Studio\, Nembro
-DESCRIPTION:Ingresso gratis. Orari e fonte: https://eventibergamo.it/event
- o/2026-12-24-djset-by-dj-potto-la-vigilia/
-URL:https://eventibergamo.it/evento/2026-12-24-djset-by-dj-potto-la-vigili
- a/
-END:VEVENT
-BEGIN:VEVENT
 UID:2026-12-24-please@eventibergamo.it
 DTSTAMP:20261211T121000Z
 DTSTART;VALUE=DATE:20261224
@@ -4807,10 +4795,22 @@ DTSTART;VALUE=DATE:20261224
 DTEND;VALUE=DATE:20261225
 SUMMARY:Vigilia di Natale al Barry's
 LOCATION:Barry's\, Bergamo
-DESCRIPTION:Prezzo n.d.. Orari e fonte: https://eventibergamo.it/evento/20
- 26-12-24-vigilia-di-natale-al-barry-s/
+DESCRIPTION:Ingresso gratis. Orari e fonte: https://eventibergamo.it/event
+ o/2026-12-24-vigilia-di-natale-al-barry-s/
 URL:https://eventibergamo.it/evento/2026-12-24-vigilia-di-natale-al-barry-
  s/
+END:VEVENT
+BEGIN:VEVENT
+UID:2026-12-24-vigilia-di-natale-countdown-di-mezzanotte@eventibergamo.it
+DTSTAMP:20261224T121600Z
+DTSTART;VALUE=DATE:20261224
+DTEND;VALUE=DATE:20261225
+SUMMARY:Vigilia di Natale: countdown di mezzanotte
+LOCATION:Arya Lounge\, Romano di Lombardia
+DESCRIPTION:Prezzo n.d.. Orari e fonte: https://eventibergamo.it/evento/20
+ 26-12-24-vigilia-di-natale-countdown-di-mezzanotte/
+URL:https://eventibergamo.it/evento/2026-12-24-vigilia-di-natale-countdown
+ -di-mezzanotte/
 END:VEVENT
 BEGIN:VEVENT
 UID:2026-12-24-we-dance-batik-orio-by-juice@eventibergamo.it
@@ -4864,8 +4864,8 @@ DTSTART:20261224T200000Z
 DTEND:20261224T222900Z
 SUMMARY:Hi-Fi Fever: Francesco Zazza (Vigilia)
 LOCATION:Sprint\, Bergamo
-DESCRIPTION:Prezzo n.d.. Orari e fonte: https://eventibergamo.it/evento/20
- 26-12-24-hi-fi-fever-francesco-zazza-vigilia/
+DESCRIPTION:Ingresso gratis. Orari e fonte: https://eventibergamo.it/event
+ o/2026-12-24-hi-fi-fever-francesco-zazza-vigilia/
 URL:https://eventibergamo.it/evento/2026-12-24-hi-fi-fever-francesco-zazza
  -vigilia/
 END:VEVENT
@@ -4882,15 +4882,15 @@ URL:https://eventibergamo.it/evento/2026-12-24-la-stupidera-maglioni-brutt
  i-edition/
 END:VEVENT
 BEGIN:VEVENT
-UID:2026-12-24-la-vigilia-con-mare@eventibergamo.it
-DTSTAMP:20261216T121400Z
+UID:2026-12-24-c-estlavie@eventibergamo.it
+DTSTAMP:20261224T121600Z
 DTSTART:20261224T200000Z
-DTEND:20261225T000000Z
-SUMMARY:La Vigilia con Mare
-LOCATION:Mint Lounge\, Chiuduno
+DTEND:20261224T230000Z
+SUMMARY:C'estLaVie
+LOCATION:Baracù\, Bottanuco
 DESCRIPTION:Prezzo n.d.. Orari e fonte: https://eventibergamo.it/evento/20
- 26-12-24-la-vigilia-con-mare/
-URL:https://eventibergamo.it/evento/2026-12-24-la-vigilia-con-mare/
+ 26-12-24-c-estlavie/
+URL:https://eventibergamo.it/evento/2026-12-24-c-estlavie/
 END:VEVENT
 BEGIN:VEVENT
 UID:2026-12-24-musica-con-dj-kevin-krest@eventibergamo.it
@@ -4910,8 +4910,8 @@ DTSTART:20261224T210000Z
 DTEND:20261225T010000Z
 SUMMARY:Arya Loca - Christmas edition
 LOCATION:Arya Lounge\, Romano di Lombardia
-DESCRIPTION:Prezzo n.d.. Orari e fonte: https://eventibergamo.it/evento/20
- 26-12-24-arya-loca-christmas-edition/
+DESCRIPTION:Ingresso gratis. Orari e fonte: https://eventibergamo.it/event
+ o/2026-12-24-arya-loca-christmas-edition/
 URL:https://eventibergamo.it/evento/2026-12-24-arya-loca-christmas-edition
  /
 END:VEVENT
@@ -4927,6 +4927,17 @@ DESCRIPTION:Ingresso gratis. Orari e fonte: https://eventibergamo.it/event
 URL:https://eventibergamo.it/evento/2026-12-24-lr-system/
 END:VEVENT
 BEGIN:VEVENT
+UID:2026-12-24-nikita@eventibergamo.it
+DTSTAMP:20261224T121600Z
+DTSTART:20261224T210000Z
+DTEND:20261225T010000Z
+SUMMARY:Nikita
+LOCATION:Nikita\, Grumello del Monte
+DESCRIPTION:Prezzo n.d.. Orari e fonte: https://eventibergamo.it/evento/20
+ 26-12-24-nikita/
+URL:https://eventibergamo.it/evento/2026-12-24-nikita/
+END:VEVENT
+BEGIN:VEVENT
 UID:2026-12-24-afro-con-dj-mauri@eventibergamo.it
 DTSTAMP:20261219T122000Z
 DTSTART:20261224T213000Z
@@ -4936,6 +4947,18 @@ LOCATION:Kraken Factory\, Alzano Lombardo
 DESCRIPTION:Prezzo n.d.. Orari e fonte: https://eventibergamo.it/evento/20
  26-12-24-afro-con-dj-mauri/
 URL:https://eventibergamo.it/evento/2026-12-24-afro-con-dj-mauri/
+END:VEVENT
+BEGIN:VEVENT
+UID:2026-12-24-djset-by-dj-potto-la-vigilia@eventibergamo.it
+DTSTAMP:20261211T121000Z
+DTSTART:20261224T213000Z
+DTEND:20261225T013000Z
+SUMMARY:Djset by Dj Potto (La Vigilia)
+LOCATION:Jam Live Studio\, Nembro
+DESCRIPTION:Ingresso gratis. Orari e fonte: https://eventibergamo.it/event
+ o/2026-12-24-djset-by-dj-potto-la-vigilia/
+URL:https://eventibergamo.it/evento/2026-12-24-djset-by-dj-potto-la-vigili
+ a/
 END:VEVENT
 BEGIN:VEVENT
 UID:2026-12-24-la-banda-dei-babbi-natale-2-0@eventibergamo.it
@@ -4961,57 +4984,11 @@ DESCRIPTION:Prezzo n.d.. Orari e fonte: https://eventibergamo.it/evento/20
 URL:https://eventibergamo.it/evento/2026-12-24-la-vigilia-delle-sabbie/
 END:VEVENT
 BEGIN:VEVENT
-UID:2026-12-25-djset-by-dj-pazzini-con-andre-scrooge-natale@eventibergamo.
- it
-DTSTAMP:20261211T160700Z
-DTSTART;VALUE=DATE:20261225
-DTEND;VALUE=DATE:20261226
-SUMMARY:Djset by Dj Pazzini con Andre Scrooge (Natale)
-LOCATION:Jam Live Studio\, Nembro
-DESCRIPTION:Ingresso gratis. Orari e fonte: https://eventibergamo.it/event
- o/2026-12-25-djset-by-dj-pazzini-con-andre-scrooge-natale/
-URL:https://eventibergamo.it/evento/2026-12-25-djset-by-dj-pazzini-con-and
- re-scrooge-natale/
-END:VEVENT
-BEGIN:VEVENT
-UID:2026-12-25-hidden-hell@eventibergamo.it
-DTSTAMP:20261211T160700Z
-DTSTART;VALUE=DATE:20261225
-DTEND;VALUE=DATE:20261226
-SUMMARY:Hidden Hell
-LOCATION:Zero Club\, Bergamo
-DESCRIPTION:Prezzo n.d.. Orari e fonte: https://eventibergamo.it/evento/20
- 26-12-25-hidden-hell/
-URL:https://eventibergamo.it/evento/2026-12-25-hidden-hell/
-END:VEVENT
-BEGIN:VEVENT
-UID:2026-12-25-viper@eventibergamo.it
-DTSTAMP:20261211T160700Z
-DTSTART;VALUE=DATE:20261225
-DTEND;VALUE=DATE:20261226
-SUMMARY:Viper
-LOCATION:Bobadilla\, Dalmine
-DESCRIPTION:Prezzo n.d.. Orari e fonte: https://eventibergamo.it/evento/20
- 26-12-25-viper/
-URL:https://eventibergamo.it/evento/2026-12-25-viper/
-END:VEVENT
-BEGIN:VEVENT
-UID:2026-12-25-christmas-night@eventibergamo.it
-DTSTAMP:20261216T121400Z
-DTSTART;VALUE=DATE:20261225
-DTEND;VALUE=DATE:20261226
-SUMMARY:Christmas Night
-LOCATION:Life Club\, via Vogno 7\, Rovetta
-DESCRIPTION:Prezzo n.d.. Orari e fonte: https://eventibergamo.it/evento/20
- 26-12-25-christmas-night/
-URL:https://eventibergamo.it/evento/2026-12-25-christmas-night/
-END:VEVENT
-BEGIN:VEVENT
 UID:2026-12-25-discoteca-nikita@eventibergamo.it
 DTSTAMP:20261221T121100Z
 DTSTART;VALUE=DATE:20261225
 DTEND;VALUE=DATE:20261226
-SUMMARY:@ discoteca Nikita!
+SUMMARY:fnkyparty
 LOCATION:Nikita\, Grumello del Monte
 DESCRIPTION:Prezzo n.d.. Orari e fonte: https://eventibergamo.it/evento/20
  26-12-25-discoteca-nikita/
@@ -5030,18 +5007,6 @@ URL:https://eventibergamo.it/evento/2026-12-25-venerdi-sera-discoteca-seta
  i-club/
 END:VEVENT
 BEGIN:VEVENT
-UID:2026-12-25-afrodylan-afroraduno-di-natale@eventibergamo.it
-DTSTAMP:20261222T121300Z
-DTSTART;VALUE=DATE:20261225
-DTEND;VALUE=DATE:20261226
-SUMMARY:Afrodylan: Afroraduno di Natale
-LOCATION:Discoteca Queen\, Seriate
-DESCRIPTION:Prezzo n.d.. Orari e fonte: https://eventibergamo.it/evento/20
- 26-12-25-afrodylan-afroraduno-di-natale/
-URL:https://eventibergamo.it/evento/2026-12-25-afrodylan-afroraduno-di-nat
- ale/
-END:VEVENT
-BEGIN:VEVENT
 UID:2026-12-25-miu-miuu@eventibergamo.it
 DTSTAMP:20261222T121300Z
 DTSTART;VALUE=DATE:20261225
@@ -5051,6 +5016,17 @@ LOCATION:Arya Lounge\, Romano di Lombardia
 DESCRIPTION:Prezzo n.d.. Orari e fonte: https://eventibergamo.it/evento/20
  26-12-25-miu-miuu/
 URL:https://eventibergamo.it/evento/2026-12-25-miu-miuu/
+END:VEVENT
+BEGIN:VEVENT
+UID:2026-12-25-hidden-hell@eventibergamo.it
+DTSTAMP:20261211T160700Z
+DTSTART:20261225T230000Z
+DTEND:20261226T030000Z
+SUMMARY:Hidden Hell
+LOCATION:Zero Club\, Bergamo
+DESCRIPTION:15€. Orari e fonte: https://eventibergamo.it/evento/2026-12-
+ 25-hidden-hell/
+URL:https://eventibergamo.it/evento/2026-12-25-hidden-hell/
 END:VEVENT
 BEGIN:VEVENT
 UID:2026-12-25-musica-con-dj-fun@eventibergamo.it
@@ -5081,8 +5057,8 @@ DTSTART:20261225T200000Z
 DTEND:20261226T000000Z
 SUMMARY:Il Natale con Salimei
 LOCATION:Mint Lounge\, Chiuduno
-DESCRIPTION:Prezzo n.d.. Orari e fonte: https://eventibergamo.it/evento/20
- 26-12-25-il-natale-con-salimei/
+DESCRIPTION:Ingresso gratis. Orari e fonte: https://eventibergamo.it/event
+ o/2026-12-25-il-natale-con-salimei/
 URL:https://eventibergamo.it/evento/2026-12-25-il-natale-con-salimei/
 END:VEVENT
 BEGIN:VEVENT
@@ -5114,8 +5090,8 @@ DTSTART:20261225T210000Z
 DTEND:20261226T010000Z
 SUMMARY:HEIDER and 16MANU
 LOCATION:Bar San Marco\, Sarnico
-DESCRIPTION:Prezzo n.d.. Orari e fonte: https://eventibergamo.it/evento/20
- 26-12-25-heider-and-16manu/
+DESCRIPTION:Ingresso gratis. Orari e fonte: https://eventibergamo.it/event
+ o/2026-12-25-heider-and-16manu/
 URL:https://eventibergamo.it/evento/2026-12-25-heider-and-16manu/
 END:VEVENT
 BEGIN:VEVENT
@@ -5143,15 +5119,41 @@ URL:https://eventibergamo.it/evento/2026-12-25-weekend-latino-al-decibel-c
  lub/
 END:VEVENT
 BEGIN:VEVENT
-UID:2026-12-25-afro-con-dj-mauri@eventibergamo.it
-DTSTAMP:20261219T122000Z
+UID:2026-12-25-dopocena-di-natale-con-miumiuu-official@eventibergamo.it
+DTSTAMP:20261224T121600Z
+DTSTART:20261225T210000Z
+DTEND:20261226T010000Z
+SUMMARY:Dopocena di Natale con miumiuu_official_
+LOCATION:Arya Lounge\, Romano di Lombardia
+DESCRIPTION:Ingresso gratis. Orari e fonte: https://eventibergamo.it/event
+ o/2026-12-25-dopocena-di-natale-con-miumiuu-official/
+URL:https://eventibergamo.it/evento/2026-12-25-dopocena-di-natale-con-mium
+ iuu-official/
+END:VEVENT
+BEGIN:VEVENT
+UID:2026-12-25-afrodylan-afroraduno-di-natale@eventibergamo.it
+DTSTAMP:20261222T121300Z
 DTSTART:20261225T213000Z
 DTEND:20261225T225900Z
-SUMMARY:Afro con Dj Mauri
-LOCATION:Queen Club\, Seriate
-DESCRIPTION:Prezzo n.d.. Orari e fonte: https://eventibergamo.it/evento/20
- 26-12-25-afro-con-dj-mauri/
-URL:https://eventibergamo.it/evento/2026-12-25-afro-con-dj-mauri/
+SUMMARY:Afrodylan: Afroraduno di Natale
+LOCATION:Discoteca Queen\, Seriate
+DESCRIPTION:Ingresso gratis. Orari e fonte: https://eventibergamo.it/event
+ o/2026-12-25-afrodylan-afroraduno-di-natale/
+URL:https://eventibergamo.it/evento/2026-12-25-afrodylan-afroraduno-di-nat
+ ale/
+END:VEVENT
+BEGIN:VEVENT
+UID:2026-12-25-djset-by-dj-pazzini-con-andre-scrooge-natale@eventibergamo.
+ it
+DTSTAMP:20261211T160700Z
+DTSTART:20261225T213000Z
+DTEND:20261226T013000Z
+SUMMARY:Djset by Dj Pazzini con Andre Scrooge (Natale)
+LOCATION:Jam Live Studio\, Nembro
+DESCRIPTION:Ingresso gratis. Orari e fonte: https://eventibergamo.it/event
+ o/2026-12-25-djset-by-dj-pazzini-con-andre-scrooge-natale/
+URL:https://eventibergamo.it/evento/2026-12-25-djset-by-dj-pazzini-con-and
+ re-scrooge-natale/
 END:VEVENT
 BEGIN:VEVENT
 UID:2026-12-25-christmas-night-curno@eventibergamo.it
@@ -5160,8 +5162,8 @@ DTSTART:20261225T220000Z
 DTEND:20261226T020000Z
 SUMMARY:Christmas Night
 LOCATION:CaPoGiRo Joy Club\, Curno
-DESCRIPTION:Prezzo n.d.. Orari e fonte: https://eventibergamo.it/evento/20
- 26-12-25-christmas-night-curno/
+DESCRIPTION:Da 20€. Orari e fonte: https://eventibergamo.it/evento/2026-
+ 12-25-christmas-night-curno/
 URL:https://eventibergamo.it/evento/2026-12-25-christmas-night-curno/
 END:VEVENT
 BEGIN:VEVENT
@@ -5174,6 +5176,17 @@ LOCATION:Ritrovo Brasil\, Ponte San Pietro
 DESCRIPTION:Prezzo n.d.. Orari e fonte: https://eventibergamo.it/evento/20
  26-12-25-festeggia-con-noi/
 URL:https://eventibergamo.it/evento/2026-12-25-festeggia-con-noi/
+END:VEVENT
+BEGIN:VEVENT
+UID:2026-12-25-viper@eventibergamo.it
+DTSTAMP:20261211T160700Z
+DTSTART:20261225T220000Z
+DTEND:20261226T020000Z
+SUMMARY:Viper
+LOCATION:Bobadilla\, Dalmine
+DESCRIPTION:Da 10€. Orari e fonte: https://eventibergamo.it/evento/2026-
+ 12-25-viper/
+URL:https://eventibergamo.it/evento/2026-12-25-viper/
 END:VEVENT
 BEGIN:VEVENT
 UID:2026-12-25-christmas-event-con-leon@eventibergamo.it
@@ -5221,6 +5234,17 @@ DESCRIPTION:Prezzo n.d.. Orari e fonte: https://eventibergamo.it/evento/20
 URL:https://eventibergamo.it/evento/2026-12-25-vog-club-di-seriate/
 END:VEVENT
 BEGIN:VEVENT
+UID:2026-12-25-christmas-night@eventibergamo.it
+DTSTAMP:20261216T121400Z
+DTSTART:20261225T223000Z
+DTEND:20261226T023000Z
+SUMMARY:Christmas Night
+LOCATION:Life Club\, via Vogno 7\, Rovetta
+DESCRIPTION:17€. Orari e fonte: https://eventibergamo.it/evento/2026-12-
+ 25-christmas-night/
+URL:https://eventibergamo.it/evento/2026-12-25-christmas-night/
+END:VEVENT
+BEGIN:VEVENT
 UID:2026-12-26-croma-bar-florio@eventibergamo.it
 DTSTAMP:20261211T160700Z
 DTSTART;VALUE=DATE:20261226
@@ -5232,39 +5256,6 @@ DESCRIPTION:Prezzo n.d.. Orari e fonte: https://eventibergamo.it/evento/20
 URL:https://eventibergamo.it/evento/2026-12-26-croma-bar-florio/
 END:VEVENT
 BEGIN:VEVENT
-UID:2026-12-26-djset-by-dj-dach@eventibergamo.it
-DTSTAMP:20261211T160700Z
-DTSTART;VALUE=DATE:20261226
-DTEND;VALUE=DATE:20261227
-SUMMARY:Djset by Dj Dach
-LOCATION:Jam Live Studio\, Nembro
-DESCRIPTION:Ingresso gratis. Orari e fonte: https://eventibergamo.it/event
- o/2026-12-26-djset-by-dj-dach/
-URL:https://eventibergamo.it/evento/2026-12-26-djset-by-dj-dach/
-END:VEVENT
-BEGIN:VEVENT
-UID:2026-12-26-urban-og@eventibergamo.it
-DTSTAMP:20261211T160700Z
-DTSTART;VALUE=DATE:20261226
-DTEND;VALUE=DATE:20261227
-SUMMARY:Urban OG
-LOCATION:Bobadilla\, Dalmine
-DESCRIPTION:Prezzo n.d.. Orari e fonte: https://eventibergamo.it/evento/20
- 26-12-26-urban-og/
-URL:https://eventibergamo.it/evento/2026-12-26-urban-og/
-END:VEVENT
-BEGIN:VEVENT
-UID:2026-12-26-cheri@eventibergamo.it
-DTSTAMP:20261221T121100Z
-DTSTART;VALUE=DATE:20261226
-DTEND;VALUE=DATE:20261227
-SUMMARY:Chéri
-LOCATION:CaPoGiRo Joy Club\, Curno
-DESCRIPTION:Prezzo n.d.. Orari e fonte: https://eventibergamo.it/evento/20
- 26-12-26-cheri/
-URL:https://eventibergamo.it/evento/2026-12-26-cheri/
-END:VEVENT
-BEGIN:VEVENT
 UID:2026-12-26-divina-santo-stefano@eventibergamo.it
 DTSTAMP:20261221T121100Z
 DTSTART;VALUE=DATE:20261226
@@ -5274,17 +5265,6 @@ LOCATION:Divina\, Grassobbio
 DESCRIPTION:Prezzo n.d.. Orari e fonte: https://eventibergamo.it/evento/20
  26-12-26-divina-santo-stefano/
 URL:https://eventibergamo.it/evento/2026-12-26-divina-santo-stefano/
-END:VEVENT
-BEGIN:VEVENT
-UID:2026-12-26-shrek-party@eventibergamo.it
-DTSTAMP:20261221T121100Z
-DTSTART;VALUE=DATE:20261226
-DTEND;VALUE=DATE:20261227
-SUMMARY:Shrek Party
-LOCATION:VIBE CLUB\, Treviolo
-DESCRIPTION:Prezzo n.d.. Orari e fonte: https://eventibergamo.it/evento/20
- 26-12-26-shrek-party/
-URL:https://eventibergamo.it/evento/2026-12-26-shrek-party/
 END:VEVENT
 BEGIN:VEVENT
 UID:2026-12-26-alla-discoteca-setai@eventibergamo.it
@@ -5309,17 +5289,6 @@ DESCRIPTION:Prezzo n.d.. Orari e fonte: https://eventibergamo.it/evento/20
 URL:https://eventibergamo.it/evento/2026-12-26-christmas-is-over/
 END:VEVENT
 BEGIN:VEVENT
-UID:2026-12-26-pleasure-italy@eventibergamo.it
-DTSTAMP:20261222T121300Z
-DTSTART;VALUE=DATE:20261226
-DTEND;VALUE=DATE:20261227
-SUMMARY:pleasure.italy
-LOCATION:Thanka\, Seriate
-DESCRIPTION:Prezzo n.d.. Orari e fonte: https://eventibergamo.it/evento/20
- 26-12-26-pleasure-italy/
-URL:https://eventibergamo.it/evento/2026-12-26-pleasure-italy/
-END:VEVENT
-BEGIN:VEVENT
 UID:2026-12-26-aperi-single@eventibergamo.it
 DTSTAMP:20261223T123100Z
 DTSTART;VALUE=DATE:20261226
@@ -5331,14 +5300,48 @@ DESCRIPTION:Prezzo n.d.. Orari e fonte: https://eventibergamo.it/evento/20
 URL:https://eventibergamo.it/evento/2026-12-26-aperi-single/
 END:VEVENT
 BEGIN:VEVENT
+UID:2026-12-26-saturday-vibes@eventibergamo.it
+DTSTAMP:20261224T121600Z
+DTSTART;VALUE=DATE:20261226
+DTEND;VALUE=DATE:20261227
+SUMMARY:Saturday Vibes
+LOCATION:Cafeteria\, Treviolo
+DESCRIPTION:Ingresso gratis. Orari e fonte: https://eventibergamo.it/event
+ o/2026-12-26-saturday-vibes/
+URL:https://eventibergamo.it/evento/2026-12-26-saturday-vibes/
+END:VEVENT
+BEGIN:VEVENT
+UID:2026-12-26-trap-hip-hop-ultima-serata-dell-anno@eventibergamo.it
+DTSTAMP:20261224T121600Z
+DTSTART;VALUE=DATE:20261226
+DTEND;VALUE=DATE:20261227
+SUMMARY:Trap & hip hop: ultima serata dell'anno
+LOCATION:Arya Lounge\, Romano di Lombardia
+DESCRIPTION:Prezzo n.d.. Orari e fonte: https://eventibergamo.it/evento/20
+ 26-12-26-trap-hip-hop-ultima-serata-dell-anno/
+URL:https://eventibergamo.it/evento/2026-12-26-trap-hip-hop-ultima-serata-
+ dell-anno/
+END:VEVENT
+BEGIN:VEVENT
+UID:2026-12-26-maracaibo-official@eventibergamo.it
+DTSTAMP:20261224T121600Z
+DTSTART;VALUE=DATE:20261226
+DTEND;VALUE=DATE:20261227
+SUMMARY:maracaibo_official
+LOCATION:Nikita\, Grumello del Monte
+DESCRIPTION:Prezzo n.d.. Orari e fonte: https://eventibergamo.it/evento/20
+ 26-12-26-maracaibo-official/
+URL:https://eventibergamo.it/evento/2026-12-26-maracaibo-official/
+END:VEVENT
+BEGIN:VEVENT
 UID:2026-12-26-alla-discoteca-nikita@eventibergamo.it
 DTSTAMP:20261221T121100Z
 DTSTART:20261226T230000Z
 DTEND:20261227T030000Z
 SUMMARY:Enter the Void
 LOCATION:Nikita\, Grumello del Monte
-DESCRIPTION:Prezzo n.d.. Orari e fonte: https://eventibergamo.it/evento/20
- 26-12-26-alla-discoteca-nikita/
+DESCRIPTION:Da 15€. Orari e fonte: https://eventibergamo.it/evento/2026-
+ 12-26-alla-discoteca-nikita/
 URL:https://eventibergamo.it/evento/2026-12-26-alla-discoteca-nikita/
 END:VEVENT
 BEGIN:VEVENT
@@ -5351,6 +5354,17 @@ LOCATION:Hype Club\, Cortenuova
 DESCRIPTION:Prezzo n.d.. Orari e fonte: https://eventibergamo.it/evento/20
  26-12-26-lova/
 URL:https://eventibergamo.it/evento/2026-12-26-lova/
+END:VEVENT
+BEGIN:VEVENT
+UID:2026-12-26-cheri@eventibergamo.it
+DTSTAMP:20261221T121100Z
+DTSTART:20261226T230000Z
+DTEND:20261227T030000Z
+SUMMARY:Chéri
+LOCATION:CaPoGiRo Joy Club\, Curno
+DESCRIPTION:Da 15€. Orari e fonte: https://eventibergamo.it/evento/2026-
+ 12-26-cheri/
+URL:https://eventibergamo.it/evento/2026-12-26-cheri/
 END:VEVENT
 BEGIN:VEVENT
 UID:2026-12-26-apres-ski-mirko-e-mauri@eventibergamo.it
@@ -5394,8 +5408,8 @@ DTSTART:20261226T200000Z
 DTEND:20261227T000000Z
 SUMMARY:Santo Stefano con Joebalo e Toolab
 LOCATION:Mint Lounge\, Chiuduno
-DESCRIPTION:Prezzo n.d.. Orari e fonte: https://eventibergamo.it/evento/20
- 26-12-26-santo-stefano-con-joebalo-e-toolab/
+DESCRIPTION:Ingresso gratis. Orari e fonte: https://eventibergamo.it/event
+ o/2026-12-26-santo-stefano-con-joebalo-e-toolab/
 URL:https://eventibergamo.it/evento/2026-12-26-santo-stefano-con-joebalo-e
  -toolab/
 END:VEVENT
@@ -5429,8 +5443,8 @@ DTSTART:20261226T210000Z
 DTEND:20261227T010000Z
 SUMMARY:Colpi di Soul & Discopasta
 LOCATION:Ink Club\, Bergamo
-DESCRIPTION:Prezzo n.d.. Orari e fonte: https://eventibergamo.it/evento/20
- 26-12-26-colpi-di-soul-discopasta/
+DESCRIPTION:Ingresso gratis. Orari e fonte: https://eventibergamo.it/event
+ o/2026-12-26-colpi-di-soul-discopasta/
 URL:https://eventibergamo.it/evento/2026-12-26-colpi-di-soul-discopasta/
 END:VEVENT
 BEGIN:VEVENT
@@ -5451,8 +5465,8 @@ DTSTART:20261226T210000Z
 DTEND:20261226T225900Z
 SUMMARY:Side A Vinyl Sessions: AlexC.
 LOCATION:In Croissanteria Lab\, Carobbio degli Angeli
-DESCRIPTION:Prezzo n.d.. Orari e fonte: https://eventibergamo.it/evento/20
- 26-12-26-side-a-vinyl-sessions-alexc/
+DESCRIPTION:Ingresso gratis. Orari e fonte: https://eventibergamo.it/event
+ o/2026-12-26-side-a-vinyl-sessions-alexc/
 URL:https://eventibergamo.it/evento/2026-12-26-side-a-vinyl-sessions-alexc
  /
 END:VEVENT
@@ -5475,8 +5489,8 @@ DTSTART:20261226T210000Z
 DTEND:20261227T010000Z
 SUMMARY:ICONIK and REZEN
 LOCATION:Bar San Marco\, Sarnico
-DESCRIPTION:Prezzo n.d.. Orari e fonte: https://eventibergamo.it/evento/20
- 26-12-26-iconik-and-rezen/
+DESCRIPTION:Ingresso gratis. Orari e fonte: https://eventibergamo.it/event
+ o/2026-12-26-iconik-and-rezen/
 URL:https://eventibergamo.it/evento/2026-12-26-iconik-and-rezen/
 END:VEVENT
 BEGIN:VEVENT
@@ -5491,15 +5505,37 @@ DESCRIPTION:13€. Orari e fonte: https://eventibergamo.it/evento/2026-12-
 URL:https://eventibergamo.it/evento/2026-12-26-latin-night/
 END:VEVENT
 BEGIN:VEVENT
+UID:2026-12-26-coco-clubbing@eventibergamo.it
+DTSTAMP:20261224T121600Z
+DTSTART:20261226T210000Z
+DTEND:20261227T010000Z
+SUMMARY:Coco Clubbing
+LOCATION:Coco Clubbing\, Rogno
+DESCRIPTION:Da 10€. Orari e fonte: https://eventibergamo.it/evento/2026-
+ 12-26-coco-clubbing/
+URL:https://eventibergamo.it/evento/2026-12-26-coco-clubbing/
+END:VEVENT
+BEGIN:VEVENT
 UID:2026-12-26-erci-dj@eventibergamo.it
 DTSTAMP:20261216T121400Z
 DTSTART:20261226T213000Z
 DTEND:20261226T225900Z
 SUMMARY:Erci DJ
 LOCATION:Baia\, Brignano Gera d'Adda
-DESCRIPTION:Prezzo n.d.. Orari e fonte: https://eventibergamo.it/evento/20
- 26-12-26-erci-dj/
+DESCRIPTION:Ingresso gratis. Orari e fonte: https://eventibergamo.it/event
+ o/2026-12-26-erci-dj/
 URL:https://eventibergamo.it/evento/2026-12-26-erci-dj/
+END:VEVENT
+BEGIN:VEVENT
+UID:2026-12-26-djset-by-dj-dach@eventibergamo.it
+DTSTAMP:20261211T160700Z
+DTSTART:20261226T213000Z
+DTEND:20261227T013000Z
+SUMMARY:Djset by Dj Dach
+LOCATION:Jam Live Studio\, Nembro
+DESCRIPTION:Ingresso gratis. Orari e fonte: https://eventibergamo.it/event
+ o/2026-12-26-djset-by-dj-dach/
+URL:https://eventibergamo.it/evento/2026-12-26-djset-by-dj-dach/
 END:VEVENT
 BEGIN:VEVENT
 UID:2026-12-26-after-christmas-night@eventibergamo.it
@@ -5524,18 +5560,6 @@ DESCRIPTION:Prezzo n.d.. Orari e fonte: https://eventibergamo.it/evento/20
 URL:https://eventibergamo.it/evento/2026-12-26-happy-b-day-dylan-33-years/
 END:VEVENT
 BEGIN:VEVENT
-UID:2026-12-26-il-sabato-sera-firmato-oronero@eventibergamo.it
-DTSTAMP:20261221T121100Z
-DTSTART:20261226T220000Z
-DTEND:20261227T020000Z
-SUMMARY:Il Sabato sera firmato Oronero
-LOCATION:Oronero Love & Music\, Nembro
-DESCRIPTION:Prezzo n.d.. Orari e fonte: https://eventibergamo.it/evento/20
- 26-12-26-il-sabato-sera-firmato-oronero/
-URL:https://eventibergamo.it/evento/2026-12-26-il-sabato-sera-firmato-oron
- ero/
-END:VEVENT
-BEGIN:VEVENT
 UID:2026-12-26-alla-discoteca-life-di-rovetta-bergamo@eventibergamo.it
 DTSTAMP:20261222T121300Z
 DTSTART:20261226T220000Z
@@ -5548,6 +5572,39 @@ URL:https://eventibergamo.it/evento/2026-12-26-alla-discoteca-life-di-rove
  tta-bergamo/
 END:VEVENT
 BEGIN:VEVENT
+UID:2026-12-26-urban-og@eventibergamo.it
+DTSTAMP:20261211T160700Z
+DTSTART:20261226T220000Z
+DTEND:20261227T020000Z
+SUMMARY:Urban OG
+LOCATION:Bobadilla\, Dalmine
+DESCRIPTION:Da 15€. Orari e fonte: https://eventibergamo.it/evento/2026-
+ 12-26-urban-og/
+URL:https://eventibergamo.it/evento/2026-12-26-urban-og/
+END:VEVENT
+BEGIN:VEVENT
+UID:2026-12-26-balkaton-party@eventibergamo.it
+DTSTAMP:20261224T121600Z
+DTSTART:20261226T220000Z
+DTEND:20261227T020000Z
+SUMMARY:Balkaton Party
+LOCATION:JClub\, Ponte San Pietro
+DESCRIPTION:Prezzo n.d.. Orari e fonte: https://eventibergamo.it/evento/20
+ 26-12-26-balkaton-party/
+URL:https://eventibergamo.it/evento/2026-12-26-balkaton-party/
+END:VEVENT
+BEGIN:VEVENT
+UID:2026-12-26-movida-the-club@eventibergamo.it
+DTSTAMP:20261224T121600Z
+DTSTART:20261226T220000Z
+DTEND:20261227T020000Z
+SUMMARY:Movida The Club
+LOCATION:Movida The Club\, Chiuduno
+DESCRIPTION:Ingresso gratis. Orari e fonte: https://eventibergamo.it/event
+ o/2026-12-26-movida-the-club/
+URL:https://eventibergamo.it/evento/2026-12-26-movida-the-club/
+END:VEVENT
+BEGIN:VEVENT
 UID:2026-12-26-santo-stefano-alle-sabbie-mobili@eventibergamo.it
 DTSTAMP:20261215T121400Z
 DTSTART:20261226T223000Z
@@ -5558,6 +5615,28 @@ DESCRIPTION:Prezzo n.d.. Orari e fonte: https://eventibergamo.it/evento/20
  26-12-26-santo-stefano-alle-sabbie-mobili/
 URL:https://eventibergamo.it/evento/2026-12-26-santo-stefano-alle-sabbie-m
  obili/
+END:VEVENT
+BEGIN:VEVENT
+UID:2026-12-26-shrek-party@eventibergamo.it
+DTSTAMP:20261221T121100Z
+DTSTART:20261226T223000Z
+DTEND:20261227T023000Z
+SUMMARY:Shrek Party
+LOCATION:VIBE CLUB\, Treviolo
+DESCRIPTION:18€. Orari e fonte: https://eventibergamo.it/evento/2026-12-
+ 26-shrek-party/
+URL:https://eventibergamo.it/evento/2026-12-26-shrek-party/
+END:VEVENT
+BEGIN:VEVENT
+UID:2026-12-26-pleasure-italy@eventibergamo.it
+DTSTAMP:20261222T121300Z
+DTSTART:20261226T223000Z
+DTEND:20261227T023000Z
+SUMMARY:pleasure.italy
+LOCATION:Thanka\, Seriate
+DESCRIPTION:Da 15€. Orari e fonte: https://eventibergamo.it/evento/2026-
+ 12-26-pleasure-italy/
+URL:https://eventibergamo.it/evento/2026-12-26-pleasure-italy/
 END:VEVENT
 BEGIN:VEVENT
 UID:2026-12-27-djset-by-dj-chicco-no-filter@eventibergamo.it
@@ -5749,6 +5828,28 @@ LOCATION:Grizzly Disco Club\, Foppolo
 DESCRIPTION:20€. Orari e fonte: https://eventibergamo.it/evento/2026-12-
  30-shots-happens/
 URL:https://eventibergamo.it/evento/2026-12-30-shots-happens/
+END:VEVENT
+BEGIN:VEVENT
+UID:2026-12-30-giulia-santori-dj-set@eventibergamo.it
+DTSTAMP:20261224T121600Z
+DTSTART:20261230T153000Z
+DTEND:20261230T183000Z
+SUMMARY:Giulia Santori DJ Set
+LOCATION:NXT Station\, Bergamo
+DESCRIPTION:Ingresso gratis. Orari e fonte: https://eventibergamo.it/event
+ o/2026-12-30-giulia-santori-dj-set/
+URL:https://eventibergamo.it/evento/2026-12-30-giulia-santori-dj-set/
+END:VEVENT
+BEGIN:VEVENT
+UID:2026-12-30-pavone-karaoke-party@eventibergamo.it
+DTSTAMP:20261224T121600Z
+DTSTART:20261230T200000Z
+DTEND:20261231T000000Z
+SUMMARY:Pavone Karaoke Party
+LOCATION:Bar Pavone\, Calcio
+DESCRIPTION:Prezzo n.d.. Orari e fonte: https://eventibergamo.it/evento/20
+ 26-12-30-pavone-karaoke-party/
+URL:https://eventibergamo.it/evento/2026-12-30-pavone-karaoke-party/
 END:VEVENT
 BEGIN:VEVENT
 UID:2026-12-30-hi-fi-fever-raregems@eventibergamo.it
@@ -6081,6 +6182,18 @@ DESCRIPTION:Ingresso gratis. Orari e fonte: https://eventibergamo.it/event
 URL:https://eventibergamo.it/evento/2027-01-02-winter-hot-night/
 END:VEVENT
 BEGIN:VEVENT
+UID:2027-01-02-what-s-my-age-again-2000-party@eventibergamo.it
+DTSTAMP:20261224T121600Z
+DTSTART:20270102T200000Z
+DTEND:20270103T000000Z
+SUMMARY:What's My Age Again? 2000 Party
+LOCATION:NXT Station\, Bergamo
+DESCRIPTION:Ingresso gratis. Orari e fonte: https://eventibergamo.it/event
+ o/2027-01-02-what-s-my-age-again-2000-party/
+URL:https://eventibergamo.it/evento/2027-01-02-what-s-my-age-again-2000-pa
+ rty/
+END:VEVENT
+BEGIN:VEVENT
 UID:2027-01-02-the-duo-that-kicks-off-the-year@eventibergamo.it
 DTSTAMP:20261220T121100Z
 DTSTART:20270102T220000Z
@@ -6127,6 +6240,18 @@ URL:https://eventibergamo.it/evento/2027-01-05-winter-holidays-closing-par
  ty/
 END:VEVENT
 BEGIN:VEVENT
+UID:2027-01-05-born-to-be-80s-party-international@eventibergamo.it
+DTSTAMP:20261224T121600Z
+DTSTART:20270105T200000Z
+DTEND:20270106T000000Z
+SUMMARY:Born To Be 80s Party International
+LOCATION:NXT Station\, Bergamo
+DESCRIPTION:Ingresso gratis. Orari e fonte: https://eventibergamo.it/event
+ o/2027-01-05-born-to-be-80s-party-international/
+URL:https://eventibergamo.it/evento/2027-01-05-born-to-be-80s-party-intern
+ ational/
+END:VEVENT
+BEGIN:VEVENT
 UID:2027-01-05-befana-beats-2-0@eventibergamo.it
 DTSTAMP:20261211T160700Z
 DTSTART:20270105T220000Z
@@ -6136,5 +6261,17 @@ LOCATION:Al Campe\, Isola di Fondra
 DESCRIPTION:Ingresso gratis. Orari e fonte: https://eventibergamo.it/event
  o/2027-01-05-befana-beats-2-0/
 URL:https://eventibergamo.it/evento/2027-01-05-befana-beats-2-0/
+END:VEVENT
+BEGIN:VEVENT
+UID:2027-01-06-apres-ski-rooftop-party-con-saltafos@eventibergamo.it
+DTSTAMP:20261224T121600Z
+DTSTART:20270106T153000Z
+DTEND:20270106T183000Z
+SUMMARY:Après-ski rooftop party con Saltafos
+LOCATION:NXT Station\, Bergamo
+DESCRIPTION:Prezzo n.d.. Orari e fonte: https://eventibergamo.it/evento/20
+ 27-01-06-apres-ski-rooftop-party-con-saltafos/
+URL:https://eventibergamo.it/evento/2027-01-06-apres-ski-rooftop-party-con
+ -saltafos/
 END:VEVENT
 END:VCALENDAR

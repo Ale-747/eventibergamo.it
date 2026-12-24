@@ -118,15 +118,37 @@ DESCRIPTION:Da 15€. Orari e fonte: https://eventibergamo.it/evento/2026-
 URL:https://eventibergamo.it/evento/2026-12-19-enter-the-void/
 END:VEVENT
 BEGIN:VEVENT
+UID:2026-12-24-nikita@eventibergamo.it
+DTSTAMP:20261224T121600Z
+DTSTART:20261224T210000Z
+DTEND:20261225T010000Z
+SUMMARY:Nikita
+LOCATION:Nikita\, Grumello del Monte
+DESCRIPTION:Prezzo n.d.. Orari e fonte: https://eventibergamo.it/evento/20
+ 26-12-24-nikita/
+URL:https://eventibergamo.it/evento/2026-12-24-nikita/
+END:VEVENT
+BEGIN:VEVENT
 UID:2026-12-25-discoteca-nikita@eventibergamo.it
 DTSTAMP:20261221T121100Z
 DTSTART;VALUE=DATE:20261225
 DTEND;VALUE=DATE:20261226
-SUMMARY:@ discoteca Nikita!
+SUMMARY:fnkyparty
 LOCATION:Nikita\, Grumello del Monte
 DESCRIPTION:Prezzo n.d.. Orari e fonte: https://eventibergamo.it/evento/20
  26-12-25-discoteca-nikita/
 URL:https://eventibergamo.it/evento/2026-12-25-discoteca-nikita/
+END:VEVENT
+BEGIN:VEVENT
+UID:2026-12-26-maracaibo-official@eventibergamo.it
+DTSTAMP:20261224T121600Z
+DTSTART;VALUE=DATE:20261226
+DTEND;VALUE=DATE:20261227
+SUMMARY:maracaibo_official
+LOCATION:Nikita\, Grumello del Monte
+DESCRIPTION:Prezzo n.d.. Orari e fonte: https://eventibergamo.it/evento/20
+ 26-12-26-maracaibo-official/
+URL:https://eventibergamo.it/evento/2026-12-26-maracaibo-official/
 END:VEVENT
 BEGIN:VEVENT
 UID:2026-12-26-alla-discoteca-nikita@eventibergamo.it
@@ -135,8 +157,8 @@ DTSTART:20261226T230000Z
 DTEND:20261227T030000Z
 SUMMARY:Enter the Void
 LOCATION:Nikita\, Grumello del Monte
-DESCRIPTION:Prezzo n.d.. Orari e fonte: https://eventibergamo.it/evento/20
- 26-12-26-alla-discoteca-nikita/
+DESCRIPTION:Da 15€. Orari e fonte: https://eventibergamo.it/evento/2026-
+ 12-26-alla-discoteca-nikita/
 URL:https://eventibergamo.it/evento/2026-12-26-alla-discoteca-nikita/
 END:VEVENT
 END:VCALENDAR
