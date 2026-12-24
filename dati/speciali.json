@@ -5168,8 +5168,8 @@
    "data": "2026-12-24",
    "ora": "10:00",
    "nome": "Mercatino di Natale, Centro storico",
-   "luogo": "Treviglio",
-   "sede": null,
+   "luogo": "Centro storico, Treviglio",
+   "sede": "Centro storico",
    "comune": "Treviglio",
    "zona": "Bassa",
    "categoria": "mercatino",
@@ -5182,8 +5182,8 @@
    "data": "2026-12-24",
    "ora": "10:00",
    "nome": "Mercatino di Natale, Lungolago",
-   "luogo": "Sarnico",
-   "sede": null,
+   "luogo": "Lungolago Sarnico, Sarnico",
+   "sede": "Lungolago Sarnico",
    "comune": "Sarnico",
    "zona": "Valli",
    "categoria": "mercatino",
@@ -5359,8 +5359,8 @@
    "data": "2026-12-24",
    "ora": "16:00",
    "nome": "Visite al Museo Moto e Motori – dicembre 4° appuntamento",
-   "luogo": "Clusone",
-   "sede": null,
+   "luogo": "Museo Moto e Motori, Clusone",
+   "sede": "Museo Moto e Motori",
    "comune": "Clusone",
    "zona": "Valli",
    "categoria": "visita",
@@ -5844,6 +5844,20 @@
   {
    "data": "2026-12-24",
    "ora": null,
+   "nome": "Movida The Club",
+   "luogo": "Movida The Club, Chiuduno",
+   "sede": "Movida The Club",
+   "comune": "Chiuduno",
+   "zona": "Bassa",
+   "categoria": "dj",
+   "prezzo": {
+    "tipo": "nd"
+   },
+   "fonte": "https://www.discotechebergamo.it/evento/movida-the-club-chiuduno"
+  },
+  {
+   "data": "2026-12-24",
+   "ora": null,
    "nome": "Please",
    "luogo": "Zero Club, Bergamo",
    "sede": "Zero Club",
@@ -6067,8 +6081,8 @@
    "data": "2026-12-25",
    "ora": "10:00",
    "nome": "Mercatino di Natale, Lungolago",
-   "luogo": "Sarnico",
-   "sede": null,
+   "luogo": "Lungolago Sarnico, Sarnico",
+   "sede": "Lungolago Sarnico",
    "comune": "Sarnico",
    "zona": "Valli",
    "categoria": "mercatino",
@@ -6093,20 +6107,6 @@
    "keyword": [
     "dj set"
    ]
-  },
-  {
-   "data": "2026-12-25",
-   "ora": "19:00",
-   "nome": "Alla Cafeteria a Treviolo!",
-   "luogo": "Cafeteria Treviolo, Treviolo",
-   "sede": "Cafeteria Treviolo",
-   "comune": "Treviolo",
-   "zona": "Centro",
-   "categoria": "altro",
-   "prezzo": {
-    "tipo": "nd"
-   },
-   "fonte": "https://www.discotechebergamo.it/evento/weekend-cafeteria"
   },
   {
    "data": "2026-12-25",
@@ -6420,30 +6420,44 @@
   {
    "data": "2026-12-25",
    "ora": "23:30",
-   "nome": "at Vibe Music Zone",
-   "luogo": "Vibe Music Zone, Treviolo",
-   "sede": "Vibe Music Zone",
-   "comune": "Treviolo",
+   "nome": "Venerdì sera",
+   "luogo": "Tiky Klub, Seriate",
+   "sede": "Tiky Klub",
+   "comune": "Seriate",
    "zona": "Centro",
-   "categoria": "altro",
+   "categoria": "dj",
    "prezzo": {
     "tipo": "nd"
    },
-   "fonte": "https://www.discotechebergamo.it/evento/venerdi-sera-vibe-treviolo-bergamo"
+   "fonte": "https://www.discotechebergamo.it/evento/tiky-klub-venerdi-sera"
+  },
+  {
+   "data": "2026-12-25",
+   "ora": "23:30",
+   "nome": "Vog Club",
+   "luogo": "Vog Club, Seriate",
+   "sede": "Vog Club",
+   "comune": "Seriate",
+   "zona": "Centro",
+   "categoria": "dj",
+   "prezzo": {
+    "tipo": "nd"
+   },
+   "fonte": "https://www.discotechebergamo.it/evento/venerdi-vog-club-seriate"
   },
   {
    "data": "2026-12-25",
    "ora": null,
-   "nome": "Alla Baia del Re: Shadow!",
-   "luogo": "Baia del Re, Brignano Gera d'Adda",
-   "sede": "Baia del Re",
-   "comune": "Brignano Gera d'Adda",
+   "nome": "Barbariccia Dream",
+   "luogo": "Barbariccia Dream, Carobbio degli Angeli",
+   "sede": "Barbariccia Dream",
+   "comune": "Carobbio degli Angeli",
    "zona": "Bassa",
    "categoria": "altro",
    "prezzo": {
     "tipo": "nd"
    },
-   "fonte": "https://www.discotechebergamo.it/evento/venerdi-sera-baia-del-re"
+   "fonte": "https://www.discotechebergamo.it/evento/barbariccia-beach"
   },
   {
    "data": "2026-12-25",
@@ -6465,30 +6479,16 @@
   {
    "data": "2026-12-25",
    "ora": null,
-   "nome": "Doppio Divertimento @ Sabbie Mobili!",
-   "luogo": "Sabbie Mobili, Chignolo d'Isola",
-   "sede": "Sabbie Mobili",
-   "comune": "Chignolo d'Isola",
-   "zona": "Isola",
+   "nome": "Charleston",
+   "luogo": "Charleston, Treviglio",
+   "sede": "Charleston",
+   "comune": "Treviglio",
+   "zona": "Bassa",
    "categoria": "altro",
    "prezzo": {
     "tipo": "nd"
    },
-   "fonte": "https://www.discotechebergamo.it/evento/venerdi-sera-discoteca-sabbie-mobili"
-  },
-  {
-   "data": "2026-12-25",
-   "ora": null,
-   "nome": "Garota de Ipanema, Curno, Bergamo",
-   "luogo": "Garota de Ipanema, Curno",
-   "sede": "Garota de Ipanema",
-   "comune": "Curno",
-   "zona": "Centro",
-   "categoria": "altro",
-   "prezzo": {
-    "tipo": "nd"
-   },
-   "fonte": "https://www.discotechebergamo.it/evento/venerdì-sabato-sera-garota-de-ipanema-curno"
+   "fonte": "https://www.discotechebergamo.it/evento/venerdi-sera-charleston-treviglio"
   },
   {
    "data": "2026-12-25",
@@ -6583,21 +6583,7 @@
   {
    "data": "2026-12-25",
    "ora": null,
-   "nome": "UFO a Mozzo",
-   "luogo": "Ufo, Mozzo",
-   "sede": "Ufo",
-   "comune": "Mozzo",
-   "zona": "Centro",
-   "categoria": "altro",
-   "prezzo": {
-    "tipo": "nd"
-   },
-   "fonte": "https://www.discotechebergamo.it/evento/venerdi-sabato-ufo-mozzo-live-music-eventi"
-  },
-  {
-   "data": "2026-12-25",
-   "ora": null,
-   "nome": "Venerdì sera @ discoteca Setai Club",
+   "nome": "Venerdì sera",
    "luogo": "Setai Club, Orio al Serio",
    "sede": "Setai Club",
    "comune": "Orio al Serio",
@@ -6607,20 +6593,6 @@
     "tipo": "nd"
    },
    "fonte": "https://www.discotechebergamo.it/evento/venerdì-sera-discoteca-setai-club"
-  },
-  {
-   "data": "2026-12-25",
-   "ora": null,
-   "nome": "Weekend at OpenSpace Discoteque & Restaurant",
-   "luogo": "OpenSpace Discoteque, Curno",
-   "sede": "OpenSpace Discoteque",
-   "comune": "Curno",
-   "zona": "Centro",
-   "categoria": "altro",
-   "prezzo": {
-    "tipo": "nd"
-   },
-   "fonte": "https://www.discotechebergamo.it/evento/weekend-discoteca-ristorante-openspace-curno"
   },
   {
    "data": "2026-12-25",
@@ -7318,7 +7290,7 @@
   {
    "data": "2026-12-26",
    "ora": "22:00",
-   "nome": "Coco Clubbing",
+   "nome": "Christmas Is Over",
    "luogo": "Coco Clubbing, Rogno",
    "sede": "Coco Clubbing",
    "comune": "Rogno",
@@ -7328,7 +7300,10 @@
     "tipo": "da",
     "valore": 10
    },
-   "fonte": "https://www.instagram.com/p/DhTOAgqCJyC/"
+   "fonte": "https://www.instagram.com/reel/DhNbdvIhR9a/",
+   "keyword": [
+    "over 25"
+   ]
   },
   {
    "data": "2026-12-26",
@@ -7492,20 +7467,6 @@
   {
    "data": "2026-12-26",
    "ora": "23:00",
-   "nome": "Alla discoteca Life di Rovetta, Bergamo",
-   "luogo": "Life Club, Rovetta",
-   "sede": "Life Club",
-   "comune": "Rovetta",
-   "zona": "Valli",
-   "categoria": "dj",
-   "prezzo": {
-    "tipo": "nd"
-   },
-   "fonte": "https://www.discotechebergamo.it/evento/sabato-notte-discoteca-life-rovetta-bergamo"
-  },
-  {
-   "data": "2026-12-26",
-   "ora": "23:00",
    "nome": "Balkaton Party",
    "luogo": "JClub, Ponte San Pietro",
    "sede": "JClub",
@@ -7630,20 +7591,6 @@
   {
    "data": "2026-12-26",
    "ora": null,
-   "nome": "Alla discoteca Setai",
-   "luogo": "Setai Club, Orio al Serio",
-   "sede": "Setai Club",
-   "comune": "Orio al Serio",
-   "zona": "Centro",
-   "categoria": "dj",
-   "prezzo": {
-    "tipo": "nd"
-   },
-   "fonte": "https://www.discotechebergamo.it/evento/sabato-discoteca-setai-club"
-  },
-  {
-   "data": "2026-12-26",
-   "ora": null,
    "nome": "Aperi Single",
    "luogo": "Discoteca Queen, Seriate",
    "sede": "Discoteca Queen",
@@ -7657,23 +7604,6 @@
    "keyword": [
     "aperitivo",
     "single"
-   ]
-  },
-  {
-   "data": "2026-12-26",
-   "ora": null,
-   "nome": "Christmas Is Over",
-   "luogo": "Cocò, Rogno",
-   "sede": "Cocò",
-   "comune": "Rogno",
-   "zona": "Valli",
-   "categoria": "dj",
-   "prezzo": {
-    "tipo": "nd"
-   },
-   "fonte": "https://www.instagram.com/reel/DhNbdvIhR9a/",
-   "keyword": [
-    "over 25"
    ]
   },
   {
@@ -8120,20 +8050,6 @@
     "tipo": "nd"
    },
    "fonte": "https://www.visitclusone.it/eventi/presepe-vivente-delle-fiorine/"
-  },
-  {
-   "data": "2026-12-27",
-   "ora": "17:00",
-   "nome": "Concerto di Natale",
-   "luogo": "Chiesa Parrocchiale di Branzi, Branzi",
-   "sede": "Chiesa Parrocchiale di Branzi",
-   "comune": "Branzi",
-   "zona": "Valli",
-   "categoria": "live",
-   "prezzo": {
-    "tipo": "nd"
-   },
-   "fonte": "https://www.instagram.com/p/DhLVrPRnhh1/"
   },
   {
    "data": "2026-12-27",
@@ -9812,7 +9728,7 @@
    "prezzo": {
     "tipo": "gratis"
    },
-   "fonte": "https://www.ecodibergamo.it/eventi/eppen/dettaglio/spettacoli/bergamo/pinocchio_308690/",
+   "fonte": "https://www.bergamonews.it/evento/al-teatro-renzo-vescovi-in-scena-pinocchio/",
    "ora_fine": "18:00"
   },
   {
@@ -9921,20 +9837,6 @@
     "tipo": "nd"
    },
    "fonte": "https://www.valseriana.eu/eventi/colere-il-paese-dei-presepi/"
-  },
-  {
-   "data": "2027-01-06",
-   "ora": null,
-   "nome": "Pinocchio",
-   "luogo": "Bergamo",
-   "sede": null,
-   "comune": "Bergamo",
-   "zona": "Centro",
-   "categoria": "teatro",
-   "prezzo": {
-    "tipo": "nd"
-   },
-   "fonte": "https://www.bergamonews.it/evento/al-teatro-renzo-vescovi-in-scena-pinocchio/"
   }
  ]
 }

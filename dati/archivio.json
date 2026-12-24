@@ -72639,8 +72639,8 @@
         {
           "ora": "16:00",
           "nome": "Visite al Museo Moto e Motori – dicembre 4° appuntamento",
-          "luogo": "Clusone",
-          "sede": null,
+          "luogo": "Museo Moto e Motori, Clusone",
+          "sede": "Museo Moto e Motori",
           "comune": "Clusone",
           "zona": "Valli",
           "categoria": "visita",
@@ -73535,8 +73535,8 @@
         {
           "ora": null,
           "nome": "Apertura museo dei presepi",
-          "luogo": "Gandino",
-          "sede": null,
+          "luogo": "Museo dei Presepi, Gandino",
+          "sede": "Museo dei Presepi",
           "comune": "Gandino",
           "zona": "Valli",
           "categoria": "mostra",
@@ -73982,7 +73982,7 @@
         },
         {
           "ora": "19:00",
-          "nome": "Alla Cafeteria a Treviolo!",
+          "nome": "Cafeteria Treviolo",
           "luogo": "Cafeteria Treviolo, Treviolo",
           "sede": "Cafeteria Treviolo",
           "comune": "Treviolo",
@@ -74360,7 +74360,7 @@
         },
         {
           "ora": "23:30",
-          "nome": "at Vibe Music Zone",
+          "nome": "Vibe Music Zone",
           "luogo": "Vibe Music Zone, Treviolo",
           "sede": "Vibe Music Zone",
           "comune": "Treviolo",
@@ -74514,7 +74514,7 @@
         },
         {
           "ora": null,
-          "nome": "Alla Baia del Re: Shadow!",
+          "nome": "Shadow",
           "luogo": "Baia del Re, Brignano Gera d'Adda",
           "sede": "Baia del Re",
           "comune": "Brignano Gera d'Adda",
@@ -74542,7 +74542,7 @@
         },
         {
           "ora": null,
-          "nome": "Venerdì sera @ discoteca Setai Club",
+          "nome": "Venerdì sera",
           "luogo": "Setai Club, Orio al Serio",
           "sede": "Setai Club",
           "comune": "Orio al Serio",
@@ -74556,7 +74556,7 @@
         },
         {
           "ora": null,
-          "nome": "Doppio Divertimento @ Sabbie Mobili!",
+          "nome": "Doppio Divertimento",
           "luogo": "Sabbie Mobili, Chignolo d'Isola",
           "sede": "Sabbie Mobili",
           "comune": "Chignolo d'Isola",
@@ -74570,7 +74570,7 @@
         },
         {
           "ora": null,
-          "nome": "Garota de Ipanema, Curno, Bergamo",
+          "nome": "Garota de Ipanema",
           "luogo": "Garota de Ipanema, Curno",
           "sede": "Garota de Ipanema",
           "comune": "Curno",
@@ -74601,7 +74601,7 @@
         },
         {
           "ora": null,
-          "nome": "UFO a Mozzo",
+          "nome": "UFO",
           "luogo": "Ufo, Mozzo",
           "sede": "Ufo",
           "comune": "Mozzo",
@@ -74615,7 +74615,7 @@
         },
         {
           "ora": null,
-          "nome": "Weekend at OpenSpace Discoteque & Restaurant",
+          "nome": "Weekend",
           "luogo": "OpenSpace Discoteque, Curno",
           "sede": "OpenSpace Discoteque",
           "comune": "Curno",
@@ -75702,7 +75702,7 @@
         },
         {
           "ora": "22:00",
-          "nome": "Coco Clubbing",
+          "nome": "Christmas Is Over",
           "luogo": "Coco Clubbing, Rogno",
           "sede": "Coco Clubbing",
           "comune": "Rogno",
@@ -75712,9 +75712,11 @@
             "tipo": "da",
             "valore": 10
           },
-          "fonte": "https://www.instagram.com/p/DhTOAgqCJyC/",
-          "rilevanza": 2,
-          "fonte_alt": "https://www.instagram.com/reel/DhNbdvIhR9a/"
+          "fonte": "https://www.instagram.com/reel/DhNbdvIhR9a/",
+          "keyword": [
+            "over 25"
+          ],
+          "rilevanza": 2
         },
         {
           "ora": "22:30",
@@ -75788,7 +75790,7 @@
         },
         {
           "ora": "23:00",
-          "nome": "Alla discoteca Life di Rovetta, Bergamo",
+          "nome": "Life Club",
           "luogo": "Life Club, Rovetta",
           "sede": "Life Club",
           "comune": "Rovetta",
@@ -76044,7 +76046,7 @@
         },
         {
           "ora": null,
-          "nome": "Alla discoteca Setai",
+          "nome": "Setai Club",
           "luogo": "Setai Club, Orio al Serio",
           "sede": "Setai Club",
           "comune": "Orio al Serio",
@@ -76054,23 +76056,6 @@
             "tipo": "nd"
           },
           "fonte": "https://www.discotechebergamo.it/evento/sabato-discoteca-setai-club",
-          "rilevanza": 1
-        },
-        {
-          "ora": null,
-          "nome": "Christmas Is Over",
-          "luogo": "Cocò, Rogno",
-          "sede": "Cocò",
-          "comune": "Rogno",
-          "zona": "Valli",
-          "categoria": "dj",
-          "prezzo": {
-            "tipo": "nd"
-          },
-          "fonte": "https://www.instagram.com/reel/DhNbdvIhR9a/",
-          "keyword": [
-            "over 25"
-          ],
           "rilevanza": 1
         },
         {
@@ -77017,8 +77002,8 @@
         {
           "ora": "17:00",
           "nome": "Concerto del Coro alpino “Voci del Brembo”",
-          "luogo": "Via Umberto I, Branzi",
-          "sede": "Via Umberto I",
+          "luogo": "Chiesa Parrocchiale di Branzi, Branzi",
+          "sede": "Chiesa Parrocchiale di Branzi",
           "comune": "Branzi",
           "zona": "Valli",
           "categoria": "classica",
@@ -77026,7 +77011,7 @@
             "tipo": "nd"
           },
           "fonte": "https://altobrembo.it/evento/concerto-del-coro-alpino-voci-del-brembo/",
-          "rilevanza": 1
+          "rilevanza": 2
         },
         {
           "ora": "17:00",
@@ -77043,20 +77028,6 @@
           "fonte": "https://www.ecodibergamo.it/eventi/eppen/dettaglio/scienza/brembate-di-sopra/occhi-al-cielo-laboratorio_308314/",
           "ora_fine": "18:30",
           "rilevanza": 1
-        },
-        {
-          "ora": "17:00",
-          "nome": "Concerto di Natale",
-          "luogo": "Chiesa Parrocchiale di Branzi, Branzi",
-          "sede": "Chiesa Parrocchiale di Branzi",
-          "comune": "Branzi",
-          "zona": "Valli",
-          "categoria": "live",
-          "prezzo": {
-            "tipo": "nd"
-          },
-          "fonte": "https://www.instagram.com/p/DhLVrPRnhh1/",
-          "rilevanza": 2
         },
         {
           "ora": "18:00",
@@ -77109,7 +77080,7 @@
         },
         {
           "ora": "19:00",
-          "nome": "Aperitivo Martini @ Discoteca Bobadilla",
+          "nome": "Aperitivo Martini",
           "luogo": "Bobadilla, Dalmine",
           "sede": "Bobadilla",
           "comune": "Dalmine",
@@ -77278,17 +77249,17 @@
         },
         {
           "ora": "20:45",
-          "nome": "Salvi Previtali Alinovi in concerto",
-          "luogo": "Costa Valle Imagna",
-          "sede": "Costa Valle Imagna",
+          "nome": "Silly Symphonies Candlelight",
+          "luogo": "Cine - teatro parrocchiale, Costa Valle Imagna",
+          "sede": "Cine - teatro parrocchiale",
           "comune": "Costa Valle Imagna",
           "zona": "Valli",
           "categoria": "live",
           "prezzo": {
-            "tipo": "nd"
+            "tipo": "gratis"
           },
-          "fonte": "https://www.eventi.bergamo.it/evento/%f0%9f%8e%b8-salvi-previtali-alinovi-in-concerto-teatro-costa-valle-imagna/",
-          "ora_fine": "22:45",
+          "fonte": "https://www.ecodibergamo.it/eventi/eppen/dettaglio/musica/costa-valle-imagna/silly-symphonies-candlelight_308965/",
+          "ora_fine": "22:30",
           "rilevanza": 1
         },
         {
@@ -77304,21 +77275,6 @@
           },
           "fonte": "https://www.eventi.bergamo.it/evento/%f0%9f%8e%b8-coro-camos-in-concerto-chiesa-parrocchiale-ponte-nossa/",
           "ora_fine": "22:45",
-          "rilevanza": 1
-        },
-        {
-          "ora": "20:45",
-          "nome": "Silly Symphonies Candlelight",
-          "luogo": "Cine - teatro parrocchiale, Costa Valle Imagna",
-          "sede": "Cine - teatro parrocchiale",
-          "comune": "Costa Valle Imagna",
-          "zona": "Valli",
-          "categoria": "live",
-          "prezzo": {
-            "tipo": "gratis"
-          },
-          "fonte": "https://www.ecodibergamo.it/eventi/eppen/dettaglio/musica/costa-valle-imagna/silly-symphonies-candlelight_308965/",
-          "ora_fine": "22:30",
           "rilevanza": 1
         },
         {
@@ -77674,7 +77630,7 @@
         },
         {
           "ora": null,
-          "nome": "La Domenica @ Cafeteria Treviolo, BG",
+          "nome": "La Domenica",
           "luogo": "Cafeteria Treviolo, Treviolo",
           "sede": "Cafeteria Treviolo",
           "comune": "Treviolo",
@@ -77724,8 +77680,8 @@
         {
           "ora": null,
           "nome": "Un bambino diventato Papa",
-          "luogo": "Alzano Lombardo",
-          "sede": null,
+          "luogo": "Teatro degli Storti, Alzano Lombardo",
+          "sede": "Teatro degli Storti",
           "comune": "Alzano Lombardo",
           "zona": "Valli",
           "categoria": "famiglia",
@@ -80096,19 +80052,18 @@
         },
         {
           "ora": "21:30",
-          "nome": "Queen Club",
-          "luogo": "Queen Club, Seriate",
-          "sede": "Queen Club",
+          "nome": "Capodanno",
+          "luogo": "Discoteca Queen, Seriate",
+          "sede": "Discoteca Queen",
           "comune": "Seriate",
           "zona": "Centro",
-          "categoria": "danza",
+          "categoria": "dj",
           "prezzo": {
             "tipo": "nd"
           },
-          "fonte": "https://www.instagram.com/p/DhNwsORiCiK/",
+          "fonte": "https://www.instagram.com/p/DhQQ7fLjVTc/",
           "keyword": [
-            "latino",
-            "afro"
+            "capodanno"
           ],
           "ora_fine": "05:00",
           "rilevanza": 2
@@ -80406,16 +80361,21 @@
         },
         {
           "ora": "23:00",
-          "nome": "Cenone e Animazione",
+          "nome": "Capodanno al Ranch Cascina del Sole",
           "luogo": "Cascina del Sole, Carobbio degli Angeli",
           "sede": "Cascina del Sole",
           "comune": "Carobbio degli Angeli",
           "zona": "Bassa",
-          "categoria": "dj",
+          "categoria": "cena",
           "prezzo": {
             "tipo": "nd"
           },
-          "fonte": "https://www.instagram.com/p/DhNwsORiCiK/",
+          "fonte": "https://www.instagram.com/p/DgcB6cjDevP/",
+          "keyword": [
+            "capodanno",
+            "cenone",
+            "animazione"
+          ],
           "ora_fine": "04:00",
           "rilevanza": 2
         },
@@ -80524,25 +80484,6 @@
           "keyword": [
             "campus",
             "bambini"
-          ],
-          "rilevanza": 1
-        },
-        {
-          "ora": null,
-          "nome": "Capodanno al Ranch Cascina del Sole",
-          "luogo": "Cascina del Sole, Carobbio degli Angeli",
-          "sede": "Cascina del Sole",
-          "comune": "Carobbio degli Angeli",
-          "zona": "Bassa",
-          "categoria": "cena",
-          "prezzo": {
-            "tipo": "nd"
-          },
-          "fonte": "https://www.instagram.com/p/DgcB6cjDevP/",
-          "keyword": [
-            "capodanno",
-            "cenone",
-            "animazione"
           ],
           "rilevanza": 1
         },
@@ -80744,23 +80685,6 @@
             "commerciale"
           ],
           "rilevanza": 2
-        },
-        {
-          "ora": null,
-          "nome": "Capodanno",
-          "luogo": "Discoteca Queen, Seriate",
-          "sede": "Discoteca Queen",
-          "comune": "Seriate",
-          "zona": "Centro",
-          "categoria": "dj",
-          "prezzo": {
-            "tipo": "nd"
-          },
-          "fonte": "https://www.instagram.com/p/DhQQ7fLjVTc/",
-          "keyword": [
-            "capodanno"
-          ],
-          "rilevanza": 1
         }
       ],
       "altri": [],
@@ -81281,8 +81205,8 @@
         {
           "ora": "16:00",
           "nome": "Visite al Museo Moto e Motori – ottobre 1° appuntamento",
-          "luogo": "Clusone",
-          "sede": null,
+          "luogo": "Museo Moto e Motori, Clusone",
+          "sede": "Museo Moto e Motori",
           "comune": "Clusone",
           "zona": "Valli",
           "categoria": "visita",

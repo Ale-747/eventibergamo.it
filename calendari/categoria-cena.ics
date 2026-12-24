@@ -1077,18 +1077,6 @@ URL:https://eventibergamo.it/evento/2026-12-28-monday-club-dinner-vinyl-se
  t/
 END:VEVENT
 BEGIN:VEVENT
-UID:2026-12-31-capodanno-al-ranch-cascina-del-sole@eventibergamo.it
-DTSTAMP:20261218T121300Z
-DTSTART;VALUE=DATE:20261231
-DTEND;VALUE=DATE:20270101
-SUMMARY:Capodanno al Ranch Cascina del Sole
-LOCATION:Cascina del Sole\, Carobbio degli Angeli
-DESCRIPTION:Prezzo n.d.. Orari e fonte: https://eventibergamo.it/evento/20
- 26-12-31-capodanno-al-ranch-cascina-del-sole/
-URL:https://eventibergamo.it/evento/2026-12-31-capodanno-al-ranch-cascina-
- del-sole/
-END:VEVENT
-BEGIN:VEVENT
 UID:2026-12-31-capodanno-all-oasi-di-terno@eventibergamo.it
 DTSTAMP:20261218T121300Z
 DTSTART;VALUE=DATE:20261231
@@ -1348,5 +1336,17 @@ LOCATION:Ninfea\, Sorisole
 DESCRIPTION:Ingresso gratis. Orari e fonte: https://eventibergamo.it/event
  o/2026-12-31-mataphora/
 URL:https://eventibergamo.it/evento/2026-12-31-mataphora/
+END:VEVENT
+BEGIN:VEVENT
+UID:2026-12-31-capodanno-al-ranch-cascina-del-sole@eventibergamo.it
+DTSTAMP:20261218T121300Z
+DTSTART:20261231T220000Z
+DTEND:20270101T030000Z
+SUMMARY:Capodanno al Ranch Cascina del Sole
+LOCATION:Cascina del Sole\, Carobbio degli Angeli
+DESCRIPTION:Prezzo n.d.. Orari e fonte: https://eventibergamo.it/evento/20
+ 26-12-31-capodanno-al-ranch-cascina-del-sole/
+URL:https://eventibergamo.it/evento/2026-12-31-capodanno-al-ranch-cascina-
+ del-sole/
 END:VEVENT
 END:VCALENDAR
