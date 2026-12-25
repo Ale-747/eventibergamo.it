@@ -8,28 +8,6 @@ X-WR-TIMEZONE:Europe/Rome
 REFRESH-INTERVAL;VALUE=DURATION:PT12H
 X-PUBLISHED-TTL:PT12H
 BEGIN:VEVENT
-UID:2026-11-24-aperitivo-e-tarocchi@eventibergamo.it
-DTSTAMP:20261124T000000Z
-DTSTART:20261124T160000Z
-DTEND:20261124T180000Z
-SUMMARY:Aperitivo e tarocchi
-LOCATION:Officina Panarari\, Treviglio
-DESCRIPTION:25€. Orari e fonte: https://eventibergamo.it/2026/11/24-mart
- edi/
-URL:https://eventibergamo.it/2026/11/24-martedi/
-END:VEVENT
-BEGIN:VEVENT
-UID:2026-11-24-bryndiamo-in-lingua@eventibergamo.it
-DTSTAMP:20261124T000000Z
-DTSTART:20261124T180000Z
-DTEND:20261124T200000Z
-SUMMARY:Bryndiamo in lingua
-LOCATION:Unplug\, Bergamo
-DESCRIPTION:30€. Orari e fonte: https://eventibergamo.it/2026/11/24-mart
- edi/
-URL:https://eventibergamo.it/2026/11/24-martedi/
-END:VEVENT
-BEGIN:VEVENT
 UID:2026-11-27-karaoke@eventibergamo.it
 DTSTAMP:20261127T000000Z
 DTSTART;VALUE=DATE:20261127
@@ -1389,26 +1367,109 @@ URL:https://eventibergamo.it/evento/2026-12-25-brindisi-di-natale-al-banco
  ne/
 END:VEVENT
 BEGIN:VEVENT
+UID:2026-12-25-karaoke-con-lucia-e-simone-bar-perla@eventibergamo.it
+DTSTAMP:20261225T121400Z
+DTSTART:20261225T190000Z
+DTEND:20261225T210000Z
+SUMMARY:Karaoke con Lucia e Simone\, Bar Perla
+LOCATION:Calcio
+DESCRIPTION:Prezzo n.d.. Orari e fonte: https://eventibergamo.it/evento/20
+ 26-12-25-karaoke-con-lucia-e-simone-bar-perla/
+URL:https://eventibergamo.it/evento/2026-12-25-karaoke-con-lucia-e-simone-
+ bar-perla/
+END:VEVENT
+BEGIN:VEVENT
 UID:2026-12-25-karaoke-con-roby-e-dan@eventibergamo.it
 DTSTAMP:20261211T160700Z
 DTSTART:20261225T200000Z
 DTEND:20261225T225900Z
-SUMMARY:Karaoke con Roby e Dan
+SUMMARY:Karaoke con Roby e Dan\, Il Pirata
 LOCATION:Il Pirata\, Lurano
 DESCRIPTION:Prezzo n.d.. Orari e fonte: https://eventibergamo.it/evento/20
  26-12-25-karaoke-con-roby-e-dan/
 URL:https://eventibergamo.it/evento/2026-12-25-karaoke-con-roby-e-dan/
 END:VEVENT
 BEGIN:VEVENT
+UID:2026-12-25-karaoke-con-angy-eleven-11@eventibergamo.it
+DTSTAMP:20261225T121400Z
+DTSTART:20261225T200000Z
+DTEND:20261225T220000Z
+SUMMARY:Karaoke con Angy\, Eleven 11
+LOCATION:Eleven 11\, Bonate Sotto
+DESCRIPTION:Prezzo n.d.. Orari e fonte: https://eventibergamo.it/evento/20
+ 26-12-25-karaoke-con-angy-eleven-11/
+URL:https://eventibergamo.it/evento/2026-12-25-karaoke-con-angy-eleven-11/
+END:VEVENT
+BEGIN:VEVENT
+UID:2026-12-25-animazione-e-karaoke-con-paolo-winner-oasi-fiorita@eventibe
+ rgamo.it
+DTSTAMP:20261225T121400Z
+DTSTART:20261225T203000Z
+DTEND:20261225T223000Z
+SUMMARY:Animazione e Karaoke con Paolo Winner\, Oasi Fiorita
+LOCATION:Oasi Fiorita\, Villongo
+DESCRIPTION:Prezzo n.d.. Orari e fonte: https://eventibergamo.it/evento/20
+ 26-12-25-animazione-e-karaoke-con-paolo-winner-oasi-fiorita/
+URL:https://eventibergamo.it/evento/2026-12-25-animazione-e-karaoke-con-pa
+ olo-winner-oasi-fiorita/
+END:VEVENT
+BEGIN:VEVENT
+UID:2026-12-25-karaoke-con-nunzio-e-rosanna-khale-music@eventibergamo.it
+DTSTAMP:20261225T121400Z
+DTSTART:20261225T203000Z
+DTEND:20261225T223000Z
+SUMMARY:Karaoke con Nunzio e Rosanna\, Khalè Music
+LOCATION:Khale Music\, Curno
+DESCRIPTION:Prezzo n.d.. Orari e fonte: https://eventibergamo.it/evento/20
+ 26-12-25-karaoke-con-nunzio-e-rosanna-khale-music/
+URL:https://eventibergamo.it/evento/2026-12-25-karaoke-con-nunzio-e-rosann
+ a-khale-music/
+END:VEVENT
+BEGIN:VEVENT
+UID:2026-12-26-karaoke-e-animazione-con-franci@eventibergamo.it
+DTSTAMP:20261225T121400Z
+DTSTART;VALUE=DATE:20261226
+DTEND;VALUE=DATE:20261227
+SUMMARY:Karaoke e animazione con Franci
+LOCATION:Badaboom\, Verdellino
+DESCRIPTION:Prezzo n.d.. Orari e fonte: https://eventibergamo.it/evento/20
+ 26-12-26-karaoke-e-animazione-con-franci/
+URL:https://eventibergamo.it/evento/2026-12-26-karaoke-e-animazione-con-fr
+ anci/
+END:VEVENT
+BEGIN:VEVENT
+UID:2026-12-26-aperisingle@eventibergamo.it
+DTSTAMP:20261225T121400Z
+DTSTART:20261226T190000Z
+DTEND:20261227T030000Z
+SUMMARY:Aperisingle
+LOCATION:Queen Club\, Seriate
+DESCRIPTION:Prezzo n.d.. Orari e fonte: https://eventibergamo.it/evento/20
+ 26-12-26-aperisingle/
+URL:https://eventibergamo.it/evento/2026-12-26-aperisingle/
+END:VEVENT
+BEGIN:VEVENT
 UID:2026-12-26-karaoke-con-silvia@eventibergamo.it
 DTSTAMP:20261211T160700Z
 DTSTART:20261226T200000Z
 DTEND:20261226T225900Z
-SUMMARY:Karaoke con Silvia
+SUMMARY:Karaoke con Silvia\, Il Pirata
 LOCATION:Il Pirata\, Lurano
 DESCRIPTION:Prezzo n.d.. Orari e fonte: https://eventibergamo.it/evento/20
  26-12-26-karaoke-con-silvia/
 URL:https://eventibergamo.it/evento/2026-12-26-karaoke-con-silvia/
+END:VEVENT
+BEGIN:VEVENT
+UID:2026-12-26-karaoke-con-luisa-e-mauro-lucerosa@eventibergamo.it
+DTSTAMP:20261225T121400Z
+DTSTART:20261226T200000Z
+DTEND:20261226T220000Z
+SUMMARY:Karaoke con Luisa e Mauro\, Lucerosa
+LOCATION:Zandobbio
+DESCRIPTION:Prezzo n.d.. Orari e fonte: https://eventibergamo.it/evento/20
+ 26-12-26-karaoke-con-luisa-e-mauro-lucerosa/
+URL:https://eventibergamo.it/evento/2026-12-26-karaoke-con-luisa-e-mauro-l
+ ucerosa/
 END:VEVENT
 BEGIN:VEVENT
 UID:2026-12-26-karaoke-con-francy@eventibergamo.it
@@ -1420,6 +1481,44 @@ LOCATION:Via Francesca\, Verdello
 DESCRIPTION:Prezzo n.d.. Orari e fonte: https://eventibergamo.it/evento/20
  26-12-26-karaoke-con-francy/
 URL:https://eventibergamo.it/evento/2026-12-26-karaoke-con-francy/
+END:VEVENT
+BEGIN:VEVENT
+UID:2026-12-26-serata-karaoke-e-musica-con-stefania-e-luca@eventibergamo.i
+ t
+DTSTAMP:20261220T121100Z
+DTSTART:20261226T203000Z
+DTEND:20261226T223000Z
+SUMMARY:Karaoke con Stefania e Luca\, Oasi Fiorita
+LOCATION:Oasi Fiorita\, Villongo
+DESCRIPTION:Prezzo n.d.. Orari e fonte: https://eventibergamo.it/evento/20
+ 26-12-26-serata-karaoke-e-musica-con-stefania-e-luca/
+URL:https://eventibergamo.it/evento/2026-12-26-serata-karaoke-e-musica-con
+ -stefania-e-luca/
+END:VEVENT
+BEGIN:VEVENT
+UID:2026-12-26-intrattenimento-musicale-con-antonio-castro-bea-secret@even
+ tibergamo.it
+DTSTAMP:20261225T121400Z
+DTSTART:20261226T203000Z
+DTEND:20261226T223000Z
+SUMMARY:Intrattenimento Musicale con Antonio Castro\, Bea Secret
+LOCATION:Bergamo
+DESCRIPTION:Prezzo n.d.. Orari e fonte: https://eventibergamo.it/evento/20
+ 26-12-26-intrattenimento-musicale-con-antonio-castro-bea-secret/
+URL:https://eventibergamo.it/evento/2026-12-26-intrattenimento-musicale-co
+ n-antonio-castro-bea-secret/
+END:VEVENT
+BEGIN:VEVENT
+UID:2026-12-26-karaoke-con-francy-badaboom@eventibergamo.it
+DTSTAMP:20261225T121400Z
+DTSTART:20261226T203000Z
+DTEND:20261226T223000Z
+SUMMARY:Karaoke con Francy\, Badaboom
+LOCATION:Verdellino
+DESCRIPTION:Prezzo n.d.. Orari e fonte: https://eventibergamo.it/evento/20
+ 26-12-26-karaoke-con-francy-badaboom/
+URL:https://eventibergamo.it/evento/2026-12-26-karaoke-con-francy-badaboom
+ /
 END:VEVENT
 BEGIN:VEVENT
 UID:2026-12-27-karaoke-con-angela@eventibergamo.it
@@ -1471,11 +1570,23 @@ UID:2026-12-27-karaoke-con-steven@eventibergamo.it
 DTSTAMP:20261214T121100Z
 DTSTART:20261227T200000Z
 DTEND:20261227T225900Z
-SUMMARY:Karaoke con Steven
+SUMMARY:Karaoke con Steven\, Il Pirata
 LOCATION:Il Pirata\, Lurano
 DESCRIPTION:Prezzo n.d.. Orari e fonte: https://eventibergamo.it/evento/20
  26-12-27-karaoke-con-steven/
 URL:https://eventibergamo.it/evento/2026-12-27-karaoke-con-steven/
+END:VEVENT
+BEGIN:VEVENT
+UID:2026-12-27-karaoke-con-massimo-aletti-kraken-factory@eventibergamo.it
+DTSTAMP:20261225T121400Z
+DTSTART:20261227T200000Z
+DTEND:20261227T220000Z
+SUMMARY:Karaoke con Massimo Aletti\, Kraken Factory
+LOCATION:Kraken Factory\, Alzano Lombardo
+DESCRIPTION:Prezzo n.d.. Orari e fonte: https://eventibergamo.it/evento/20
+ 26-12-27-karaoke-con-massimo-aletti-kraken-factory/
+URL:https://eventibergamo.it/evento/2026-12-27-karaoke-con-massimo-aletti-
+ kraken-factory/
 END:VEVENT
 BEGIN:VEVENT
 UID:2026-12-28-ora-tocca-a-voi-festeggiare-apericena@eventibergamo.it
@@ -1488,6 +1599,19 @@ DESCRIPTION:18€. Orari e fonte: https://eventibergamo.it/evento/2026-12-
  28-ora-tocca-a-voi-festeggiare-apericena/
 URL:https://eventibergamo.it/evento/2026-12-28-ora-tocca-a-voi-festeggiare
  -apericena/
+END:VEVENT
+BEGIN:VEVENT
+UID:2026-12-28-paolo-winner-musica-anni-80-90-e-2000-karaoke-e-balli@event
+ ibergamo.it
+DTSTAMP:20261215T121400Z
+DTSTART:20261228T203000Z
+DTEND:20261228T225900Z
+SUMMARY:Animazione e Karaoke con Paolo Winner\, Cascina del Sole
+LOCATION:Cascina del Sole\, Carobbio degli Angeli
+DESCRIPTION:18€. Orari e fonte: https://eventibergamo.it/evento/2026-12-
+ 28-paolo-winner-musica-anni-80-90-e-2000-karaoke-e-balli/
+URL:https://eventibergamo.it/evento/2026-12-28-paolo-winner-musica-anni-80
+ -90-e-2000-karaoke-e-balli/
 END:VEVENT
 BEGIN:VEVENT
 UID:2026-12-29-ora-tocca-a-voi-festeggiare-apericena@eventibergamo.it
@@ -1593,5 +1717,18 @@ DESCRIPTION:18€. Orari e fonte: https://eventibergamo.it/evento/2027-01-
  06-super-mega-apericena-della-befana/
 URL:https://eventibergamo.it/evento/2027-01-06-super-mega-apericena-della-
  befana/
+END:VEVENT
+BEGIN:VEVENT
+UID:2027-01-07-intrattenimento-musicale-con-antonio-castro-manue@eventiber
+ gamo.it
+DTSTAMP:20261225T121400Z
+DTSTART:20270107T200000Z
+DTEND:20270107T220000Z
+SUMMARY:Intrattenimento Musicale con Antonio Castro\, Manuè
+LOCATION:Pedrengo
+DESCRIPTION:Prezzo n.d.. Orari e fonte: https://eventibergamo.it/evento/20
+ 27-01-07-intrattenimento-musicale-con-antonio-castro-manue/
+URL:https://eventibergamo.it/evento/2027-01-07-intrattenimento-musicale-co
+ n-antonio-castro-manue/
 END:VEVENT
 END:VCALENDAR

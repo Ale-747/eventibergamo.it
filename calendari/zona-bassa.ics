@@ -8,39 +8,6 @@ X-WR-TIMEZONE:Europe/Rome
 REFRESH-INTERVAL;VALUE=DURATION:PT12H
 X-PUBLISHED-TTL:PT12H
 BEGIN:VEVENT
-UID:2026-11-24-aperitivo-e-tarocchi@eventibergamo.it
-DTSTAMP:20261124T000000Z
-DTSTART:20261124T160000Z
-DTEND:20261124T180000Z
-SUMMARY:Aperitivo e tarocchi
-LOCATION:Officina Panarari\, Treviglio
-DESCRIPTION:25€. Orari e fonte: https://eventibergamo.it/2026/11/24-mart
- edi/
-URL:https://eventibergamo.it/2026/11/24-martedi/
-END:VEVENT
-BEGIN:VEVENT
-UID:2026-11-24-la-valpolicella-di-la-dama@eventibergamo.it
-DTSTAMP:20261124T000000Z
-DTSTART:20261124T180000Z
-DTEND:20261124T200000Z
-SUMMARY:La Valpolicella di La Dama
-LOCATION:Enoteca La Bidule\, Treviglio
-DESCRIPTION:27€. Orari e fonte: https://eventibergamo.it/2026/11/24-mart
- edi/
-URL:https://eventibergamo.it/2026/11/24-martedi/
-END:VEVENT
-BEGIN:VEVENT
-UID:2026-11-24-le-marocchinate-del-44@eventibergamo.it
-DTSTAMP:20261124T000000Z
-DTSTART:20261124T194500Z
-DTEND:20261124T214500Z
-SUMMARY:Le marocchinate del '44
-LOCATION:TNT - Teatro Nuovo Treviglio\, Treviglio
-DESCRIPTION:Prezzo n.d.. Orari e fonte: https://eventibergamo.it/2026/11/2
- 4-martedi/
-URL:https://eventibergamo.it/2026/11/24-martedi/
-END:VEVENT
-BEGIN:VEVENT
 UID:2026-11-25-se-domani-non-torno@eventibergamo.it
 DTSTAMP:20261125T000000Z
 DTSTART:20261125T193000Z
@@ -6649,6 +6616,63 @@ DESCRIPTION:Prezzo n.d.. Orari e fonte: https://eventibergamo.it/evento/20
 URL:https://eventibergamo.it/evento/2026-12-25-miu-miuu/
 END:VEVENT
 BEGIN:VEVENT
+UID:2026-12-25-mostra-natale-all-uncinetto@eventibergamo.it
+DTSTAMP:20261225T121400Z
+DTSTART;VALUE=DATE:20261225
+DTEND;VALUE=DATE:20261226
+SUMMARY:Mostra "Natale all'uncinetto"
+LOCATION:Pro Loco Grumello Del Monte\, Grumello del Monte
+DESCRIPTION:Ingresso gratis. Orari e fonte: https://eventibergamo.it/event
+ o/2026-12-25-mostra-natale-all-uncinetto/
+URL:https://eventibergamo.it/evento/2026-12-25-mostra-natale-all-uncinetto
+ /
+END:VEVENT
+BEGIN:VEVENT
+UID:2026-12-25-mostra-dei-presepi@eventibergamo.it
+DTSTAMP:20261225T121400Z
+DTSTART:20261225T063000Z
+DTEND:20261225T083000Z
+SUMMARY:Mostra dei presepi
+LOCATION:Basilica di San Martino\, Treviglio
+DESCRIPTION:Ingresso gratis. Orari e fonte: https://eventibergamo.it/event
+ o/2026-12-25-mostra-dei-presepi/
+URL:https://eventibergamo.it/evento/2026-12-25-mostra-dei-presepi/
+END:VEVENT
+BEGIN:VEVENT
+UID:2026-12-25-mostra-calendario-d-arte@eventibergamo.it
+DTSTAMP:20261225T121400Z
+DTSTART:20261225T080000Z
+DTEND:20261225T100000Z
+SUMMARY:Mostra Calendario d' Arte
+LOCATION:Palazzo Gallavresi\, Caravaggio
+DESCRIPTION:Ingresso gratis. Orari e fonte: https://eventibergamo.it/event
+ o/2026-12-25-mostra-calendario-d-arte/
+URL:https://eventibergamo.it/evento/2026-12-25-mostra-calendario-d-arte/
+END:VEVENT
+BEGIN:VEVENT
+UID:2026-12-25-presepi-emozioni-e-tradizione@eventibergamo.it
+DTSTAMP:20261225T121400Z
+DTSTART:20261225T080000Z
+DTEND:20261225T100000Z
+SUMMARY:Presepi... emozioni e tradizione
+LOCATION:Oratorio San Giovanni Bosco\, Zanica
+DESCRIPTION:Prezzo n.d.. Orari e fonte: https://eventibergamo.it/evento/20
+ 26-12-25-presepi-emozioni-e-tradizione/
+URL:https://eventibergamo.it/evento/2026-12-25-presepi-emozioni-e-tradizio
+ ne/
+END:VEVENT
+BEGIN:VEVENT
+UID:2026-12-25-letterine-di-natale@eventibergamo.it
+DTSTAMP:20261225T121400Z
+DTSTART:20261225T133000Z
+DTEND:20261225T153000Z
+SUMMARY:Letterine di Natale
+LOCATION:Museo del Presepio\, Dalmine
+DESCRIPTION:Prezzo n.d.. Orari e fonte: https://eventibergamo.it/evento/20
+ 26-12-25-letterine-di-natale/
+URL:https://eventibergamo.it/evento/2026-12-25-letterine-di-natale/
+END:VEVENT
+BEGIN:VEVENT
 UID:2026-12-25-bentornati-al-sud-grumello-del-monte@eventibergamo.it
 DTSTAMP:20261222T121300Z
 DTSTART:20261225T160000Z
@@ -6661,11 +6685,23 @@ URL:https://eventibergamo.it/evento/2026-12-25-bentornati-al-sud-grumello-
  del-monte/
 END:VEVENT
 BEGIN:VEVENT
+UID:2026-12-25-karaoke-con-lucia-e-simone-bar-perla@eventibergamo.it
+DTSTAMP:20261225T121400Z
+DTSTART:20261225T190000Z
+DTEND:20261225T210000Z
+SUMMARY:Karaoke con Lucia e Simone\, Bar Perla
+LOCATION:Calcio
+DESCRIPTION:Prezzo n.d.. Orari e fonte: https://eventibergamo.it/evento/20
+ 26-12-25-karaoke-con-lucia-e-simone-bar-perla/
+URL:https://eventibergamo.it/evento/2026-12-25-karaoke-con-lucia-e-simone-
+ bar-perla/
+END:VEVENT
+BEGIN:VEVENT
 UID:2026-12-25-karaoke-con-roby-e-dan@eventibergamo.it
 DTSTAMP:20261211T160700Z
 DTSTART:20261225T200000Z
 DTEND:20261225T225900Z
-SUMMARY:Karaoke con Roby e Dan
+SUMMARY:Karaoke con Roby e Dan\, Il Pirata
 LOCATION:Il Pirata\, Lurano
 DESCRIPTION:Prezzo n.d.. Orari e fonte: https://eventibergamo.it/evento/20
  26-12-25-karaoke-con-roby-e-dan/
@@ -6675,12 +6711,24 @@ BEGIN:VEVENT
 UID:2026-12-25-il-natale-con-salimei@eventibergamo.it
 DTSTAMP:20261217T121300Z
 DTSTART:20261225T200000Z
-DTEND:20261226T000000Z
-SUMMARY:Il Natale con Salimei
-LOCATION:Mint Lounge\, Chiuduno
+DTEND:20261225T220000Z
+SUMMARY:Serata di Natale
+LOCATION:Mint\, Chiuduno
 DESCRIPTION:Ingresso gratis. Orari e fonte: https://eventibergamo.it/event
  o/2026-12-25-il-natale-con-salimei/
 URL:https://eventibergamo.it/evento/2026-12-25-il-natale-con-salimei/
+END:VEVENT
+BEGIN:VEVENT
+UID:2026-12-25-musica-con-dj-albert-do-siciliano@eventibergamo.it
+DTSTAMP:20261225T121400Z
+DTSTART:20261225T203000Z
+DTEND:20261226T003000Z
+SUMMARY:Musica con Dj Albert\, Do Siciliano
+LOCATION:Dó Siciliano\, Pontirolo Nuovo
+DESCRIPTION:Prezzo n.d.. Orari e fonte: https://eventibergamo.it/evento/20
+ 26-12-25-musica-con-dj-albert-do-siciliano/
+URL:https://eventibergamo.it/evento/2026-12-25-musica-con-dj-albert-do-sic
+ iliano/
 END:VEVENT
 BEGIN:VEVENT
 UID:2026-12-25-dopocena-di-natale-con-miumiuu-official@eventibergamo.it
@@ -6698,7 +6746,7 @@ BEGIN:VEVENT
 UID:2026-12-25-viper@eventibergamo.it
 DTSTAMP:20261211T160700Z
 DTSTART:20261225T220000Z
-DTEND:20261226T020000Z
+DTEND:20261226T030000Z
 SUMMARY:Viper
 LOCATION:Bobadilla\, Dalmine
 DESCRIPTION:Da 10€. Orari e fonte: https://eventibergamo.it/evento/2026-
@@ -6750,6 +6798,18 @@ LOCATION:Nikita\, Grumello del Monte
 DESCRIPTION:Prezzo n.d.. Orari e fonte: https://eventibergamo.it/evento/20
  26-12-26-maracaibo-official/
 URL:https://eventibergamo.it/evento/2026-12-26-maracaibo-official/
+END:VEVENT
+BEGIN:VEVENT
+UID:2026-12-26-karaoke-e-animazione-con-franci@eventibergamo.it
+DTSTAMP:20261225T121400Z
+DTSTART;VALUE=DATE:20261226
+DTEND;VALUE=DATE:20261227
+SUMMARY:Karaoke e animazione con Franci
+LOCATION:Badaboom\, Verdellino
+DESCRIPTION:Prezzo n.d.. Orari e fonte: https://eventibergamo.it/evento/20
+ 26-12-26-karaoke-e-animazione-con-franci/
+URL:https://eventibergamo.it/evento/2026-12-26-karaoke-e-animazione-con-fr
+ anci/
 END:VEVENT
 BEGIN:VEVENT
 UID:2026-12-26-alla-discoteca-nikita@eventibergamo.it
@@ -6812,7 +6872,7 @@ UID:2026-12-26-karaoke-con-silvia@eventibergamo.it
 DTSTAMP:20261211T160700Z
 DTSTART:20261226T200000Z
 DTEND:20261226T225900Z
-SUMMARY:Karaoke con Silvia
+SUMMARY:Karaoke con Silvia\, Il Pirata
 LOCATION:Il Pirata\, Lurano
 DESCRIPTION:Prezzo n.d.. Orari e fonte: https://eventibergamo.it/evento/20
  26-12-26-karaoke-con-silvia/
@@ -6843,6 +6903,17 @@ URL:https://eventibergamo.it/evento/2026-12-26-pull-up-saturday-night-mode
  /
 END:VEVENT
 BEGIN:VEVENT
+UID:2026-12-26-brina-pasticceria-dj-set@eventibergamo.it
+DTSTAMP:20261225T121400Z
+DTSTART:20261226T200000Z
+DTEND:20261227T000000Z
+SUMMARY:Brina Pasticceria: Dj set
+LOCATION:Brina Pasticceria\, Cologno al Serio
+DESCRIPTION:Prezzo n.d.. Orari e fonte: https://eventibergamo.it/evento/20
+ 26-12-26-brina-pasticceria-dj-set/
+URL:https://eventibergamo.it/evento/2026-12-26-brina-pasticceria-dj-set/
+END:VEVENT
+BEGIN:VEVENT
 UID:2026-12-26-karaoke-con-francy@eventibergamo.it
 DTSTAMP:20261211T160700Z
 DTSTART:20261226T203000Z
@@ -6863,6 +6934,18 @@ LOCATION:Street 89\, Bolgare
 DESCRIPTION:Ingresso gratis. Orari e fonte: https://eventibergamo.it/event
  o/2026-12-26-afro-music-con-dj-pedros/
 URL:https://eventibergamo.it/evento/2026-12-26-afro-music-con-dj-pedros/
+END:VEVENT
+BEGIN:VEVENT
+UID:2026-12-26-karaoke-con-francy-badaboom@eventibergamo.it
+DTSTAMP:20261225T121400Z
+DTSTART:20261226T203000Z
+DTEND:20261226T223000Z
+SUMMARY:Karaoke con Francy\, Badaboom
+LOCATION:Verdellino
+DESCRIPTION:Prezzo n.d.. Orari e fonte: https://eventibergamo.it/evento/20
+ 26-12-26-karaoke-con-francy-badaboom/
+URL:https://eventibergamo.it/evento/2026-12-26-karaoke-con-francy-badaboom
+ /
 END:VEVENT
 BEGIN:VEVENT
 UID:2026-12-26-side-a-vinyl-sessions-alexc@eventibergamo.it
@@ -6889,12 +6972,37 @@ URL:https://eventibergamo.it/evento/2026-12-26-latinoamericano-con-dj-silv
  a/
 END:VEVENT
 BEGIN:VEVENT
+UID:2026-12-26-latinoamericano-con-dj-silva-amadeus@eventibergamo.it
+DTSTAMP:20261225T121400Z
+DTSTART:20261226T210000Z
+DTEND:20261227T010000Z
+SUMMARY:LatinoAmericano con Dj Silva\, Amadeus
+LOCATION:Urgnano
+DESCRIPTION:Prezzo n.d.. Orari e fonte: https://eventibergamo.it/evento/20
+ 26-12-26-latinoamericano-con-dj-silva-amadeus/
+URL:https://eventibergamo.it/evento/2026-12-26-latinoamericano-con-dj-silv
+ a-amadeus/
+END:VEVENT
+BEGIN:VEVENT
+UID:2026-12-26-musica-vinile-con-dj-alexc-croissanteria-lab@eventibergamo.
+ it
+DTSTAMP:20261225T121400Z
+DTSTART:20261226T210000Z
+DTEND:20261227T010000Z
+SUMMARY:Musica Vinile con Dj AlexC\, Croissanteria Lab
+LOCATION:Carobbio degli Angeli
+DESCRIPTION:Prezzo n.d.. Orari e fonte: https://eventibergamo.it/evento/20
+ 26-12-26-musica-vinile-con-dj-alexc-croissanteria-lab/
+URL:https://eventibergamo.it/evento/2026-12-26-musica-vinile-con-dj-alexc-
+ croissanteria-lab/
+END:VEVENT
+BEGIN:VEVENT
 UID:2026-12-26-erci-dj@eventibergamo.it
 DTSTAMP:20261216T121400Z
 DTSTART:20261226T213000Z
 DTEND:20261226T225900Z
-SUMMARY:Erci DJ
-LOCATION:Baia\, Brignano Gera d'Adda
+SUMMARY:Musica Hit Commerciale con Dj Erci\, Baia del Re
+LOCATION:Baia del Re\, Brignano Gera d'Adda
 DESCRIPTION:Ingresso gratis. Orari e fonte: https://eventibergamo.it/event
  o/2026-12-26-erci-dj/
 URL:https://eventibergamo.it/evento/2026-12-26-erci-dj/
@@ -6914,7 +7022,7 @@ BEGIN:VEVENT
 UID:2026-12-26-urban-og@eventibergamo.it
 DTSTAMP:20261211T160700Z
 DTSTART:20261226T220000Z
-DTEND:20261227T020000Z
+DTEND:20261227T030000Z
 SUMMARY:Urban OG
 LOCATION:Bobadilla\, Dalmine
 DESCRIPTION:Da 15€. Orari e fonte: https://eventibergamo.it/evento/2026-
@@ -6956,6 +7064,41 @@ DESCRIPTION:Prezzo n.d.. Orari e fonte: https://eventibergamo.it/evento/20
 URL:https://eventibergamo.it/evento/2026-12-27-natale-che-spettacolo/
 END:VEVENT
 BEGIN:VEVENT
+UID:2026-12-27-a-treviglio-in-scena-la-conta-di-natale@eventibergamo.it
+DTSTAMP:20261225T121400Z
+DTSTART;VALUE=DATE:20261227
+DTEND;VALUE=DATE:20261228
+SUMMARY:A Treviglio in scena “La conta di Natale”
+LOCATION:Treviglio
+DESCRIPTION:Prezzo n.d.. Orari e fonte: https://eventibergamo.it/evento/20
+ 26-12-27-a-treviglio-in-scena-la-conta-di-natale/
+URL:https://eventibergamo.it/evento/2026-12-27-a-treviglio-in-scena-la-con
+ ta-di-natale/
+END:VEVENT
+BEGIN:VEVENT
+UID:2026-12-27-domenica-in-famiglia-pony-e-animali@eventibergamo.it
+DTSTAMP:20261225T121400Z
+DTSTART;VALUE=DATE:20261227
+DTEND;VALUE=DATE:20261228
+SUMMARY:Domenica in famiglia: pony e animali
+LOCATION:Ranch Cascina del Sole\, Carobbio degli Angeli
+DESCRIPTION:Prezzo n.d.. Orari e fonte: https://eventibergamo.it/evento/20
+ 26-12-27-domenica-in-famiglia-pony-e-animali/
+URL:https://eventibergamo.it/evento/2026-12-27-domenica-in-famiglia-pony-e
+ -animali/
+END:VEVENT
+BEGIN:VEVENT
+UID:2026-12-27-brunch-dj-set@eventibergamo.it
+DTSTAMP:20261225T121400Z
+DTSTART:20261227T100000Z
+DTEND:20261227T140000Z
+SUMMARY:Brunch & dj set
+LOCATION:Brina Bistrot\, Brignano Gera d'Adda
+DESCRIPTION:Ingresso gratis. Orari e fonte: https://eventibergamo.it/event
+ o/2026-12-27-brunch-dj-set/
+URL:https://eventibergamo.it/evento/2026-12-27-brunch-dj-set/
+END:VEVENT
+BEGIN:VEVENT
 UID:2026-12-27-liscio-con-orchestra-i-marea@eventibergamo.it
 DTSTAMP:20261219T122000Z
 DTSTART:20261227T140000Z
@@ -6984,7 +7127,7 @@ UID:2026-12-27-la-conta-di-natale@eventibergamo.it
 DTSTAMP:20261211T160700Z
 DTSTART:20261227T150000Z
 DTEND:20261227T170000Z
-SUMMARY:La conta di Natale
+SUMMARY:La Conta di Natale\, Spettacolo\, TNT Teatro Nuovo
 LOCATION:TNT - Teatro Nuovo Treviglio\, Treviglio
 DESCRIPTION:7€. Orari e fonte: https://eventibergamo.it/evento/2026-12-2
  7-la-conta-di-natale/
@@ -7075,7 +7218,7 @@ UID:2026-12-27-karaoke-con-steven@eventibergamo.it
 DTSTAMP:20261214T121100Z
 DTSTART:20261227T200000Z
 DTEND:20261227T225900Z
-SUMMARY:Karaoke con Steven
+SUMMARY:Karaoke con Steven\, Il Pirata
 LOCATION:Il Pirata\, Lurano
 DESCRIPTION:Prezzo n.d.. Orari e fonte: https://eventibergamo.it/evento/20
  26-12-27-karaoke-con-steven/
@@ -7097,7 +7240,7 @@ UID:2026-12-27-tambourine-hotel-in-concerto@eventibergamo.it
 DTSTAMP:20261219T122000Z
 DTSTART:20261227T213000Z
 DTEND:20261227T225900Z
-SUMMARY:Tambourine Hotel in concerto
+SUMMARY:Tambourine Hotel in concerto\, Monangi Brew
 LOCATION:Monangi Brew Pub\, Dalmine
 DESCRIPTION:Prezzo n.d.. Orari e fonte: https://eventibergamo.it/evento/20
  26-12-27-tambourine-hotel-in-concerto/
@@ -7145,8 +7288,8 @@ UID:2026-12-28-paolo-winner-musica-anni-80-90-e-2000-karaoke-e-balli@event
 DTSTAMP:20261215T121400Z
 DTSTART:20261228T203000Z
 DTEND:20261228T225900Z
-SUMMARY:Paolo Winner: musica anni 80\, 90 e 2000\, karaoke e balli
-LOCATION:Ranch Cascina del Sole\, via Carducci 6\, Carobbio degli Angeli
+SUMMARY:Animazione e Karaoke con Paolo Winner\, Cascina del Sole
+LOCATION:Cascina del Sole\, Carobbio degli Angeli
 DESCRIPTION:18€. Orari e fonte: https://eventibergamo.it/evento/2026-12-
  28-paolo-winner-musica-anni-80-90-e-2000-karaoke-e-balli/
 URL:https://eventibergamo.it/evento/2026-12-28-paolo-winner-musica-anni-80
@@ -7203,8 +7346,8 @@ UID:2026-12-29-latinoamericano-con-dj-steve-romei@eventibergamo.it
 DTSTAMP:20261217T121300Z
 DTSTART:20261229T210000Z
 DTEND:20261229T225900Z
-SUMMARY:LatinoAmericano con Dj Steve Romei
-LOCATION:Cascina Del Sole\, Carobbio degli Angeli
+SUMMARY:LatinoAmericano con Dj Steve Romei\, Cascina del Sole
+LOCATION:Cascina del Sole\, Carobbio degli Angeli
 DESCRIPTION:Prezzo n.d.. Orari e fonte: https://eventibergamo.it/evento/20
  26-12-29-latinoamericano-con-dj-steve-romei/
 URL:https://eventibergamo.it/evento/2026-12-29-latinoamericano-con-dj-stev
@@ -7312,6 +7455,18 @@ LOCATION:Officina Panarari\, Treviglio
 DESCRIPTION:Prezzo n.d.. Orari e fonte: https://eventibergamo.it/evento/20
  26-12-31-capodanno-in-officina/
 URL:https://eventibergamo.it/evento/2026-12-31-capodanno-in-officina/
+END:VEVENT
+BEGIN:VEVENT
+UID:2026-12-31-happy-new-year-romano-di-lombardia@eventibergamo.it
+DTSTAMP:20261225T121400Z
+DTSTART;VALUE=DATE:20261231
+DTEND;VALUE=DATE:20270101
+SUMMARY:Happy New Year
+LOCATION:Arya Lounge Bar\, Romano di Lombardia
+DESCRIPTION:Prezzo n.d.. Orari e fonte: https://eventibergamo.it/evento/20
+ 26-12-31-happy-new-year-romano-di-lombardia/
+URL:https://eventibergamo.it/evento/2026-12-31-happy-new-year-romano-di-lo
+ mbardia/
 END:VEVENT
 BEGIN:VEVENT
 UID:2026-12-31-capodanno-a-trevigliofiera@eventibergamo.it
@@ -7789,5 +7944,29 @@ LOCATION:Chiesa Cenacolo\, Osio Sotto
 DESCRIPTION:Ingresso gratis. Orari e fonte: https://eventibergamo.it/event
  o/2027-01-06-l-infinitamente-piccolo/
 URL:https://eventibergamo.it/evento/2027-01-06-l-infinitamente-piccolo/
+END:VEVENT
+BEGIN:VEVENT
+UID:2027-01-07-pronti-paint-via-digeducati-gennaio-2027@eventibergamo.it
+DTSTAMP:20261225T121400Z
+DTSTART:20270107T150000Z
+DTEND:20270107T170000Z
+SUMMARY:Pronti\, Paint… via! | digEducati gennaio 2027
+LOCATION:Biblioteca bambini e ragazzi\, Treviglio
+DESCRIPTION:Ingresso gratis. Orari e fonte: https://eventibergamo.it/event
+ o/2027-01-07-pronti-paint-via-digeducati-gennaio-2027/
+URL:https://eventibergamo.it/evento/2027-01-07-pronti-paint-via-digeducati
+ -gennaio-2027/
+END:VEVENT
+BEGIN:VEVENT
+UID:2027-01-07-made-in-bergamo-gli-artisti-di-bergamo@eventibergamo.it
+DTSTAMP:20261225T121400Z
+DTSTART:20270107T194500Z
+DTEND:20270107T214500Z
+SUMMARY:Made in Bergamo gli artisti di Bergamo
+LOCATION:Biblioteca Civica Rita Levi Montalcini\, Dalmine
+DESCRIPTION:Ingresso gratis. Orari e fonte: https://eventibergamo.it/event
+ o/2027-01-07-made-in-bergamo-gli-artisti-di-bergamo/
+URL:https://eventibergamo.it/evento/2027-01-07-made-in-bergamo-gli-artisti
+ -di-bergamo/
 END:VEVENT
 END:VCALENDAR

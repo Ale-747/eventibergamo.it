@@ -8,17 +8,6 @@ X-WR-TIMEZONE:Europe/Rome
 REFRESH-INTERVAL;VALUE=DURATION:PT12H
 X-PUBLISHED-TTL:PT12H
 BEGIN:VEVENT
-UID:2026-11-24-la-valpolicella-di-la-dama@eventibergamo.it
-DTSTAMP:20261124T000000Z
-DTSTART:20261124T180000Z
-DTEND:20261124T200000Z
-SUMMARY:La Valpolicella di La Dama
-LOCATION:Enoteca La Bidule\, Treviglio
-DESCRIPTION:27€. Orari e fonte: https://eventibergamo.it/2026/11/24-mart
- edi/
-URL:https://eventibergamo.it/2026/11/24-martedi/
-END:VEVENT
-BEGIN:VEVENT
 UID:2026-11-26-sapori-d-altura@eventibergamo.it
 DTSTAMP:20261126T000000Z
 DTSTART:20261126T094500Z
@@ -1348,5 +1337,16 @@ DESCRIPTION:Prezzo n.d.. Orari e fonte: https://eventibergamo.it/evento/20
  26-12-31-capodanno-al-ranch-cascina-del-sole/
 URL:https://eventibergamo.it/evento/2026-12-31-capodanno-al-ranch-cascina-
  del-sole/
+END:VEVENT
+BEGIN:VEVENT
+UID:2027-01-07-di-giovedi-dinner-dj-set@eventibergamo.it
+DTSTAMP:20261225T121400Z
+DTSTART;VALUE=DATE:20270107
+DTEND;VALUE=DATE:20270108
+SUMMARY:Di giovedì: dinner & DJ set
+LOCATION:Into The Woods\, Torre Boldone
+DESCRIPTION:Prezzo n.d.. Orari e fonte: https://eventibergamo.it/evento/20
+ 27-01-07-di-giovedi-dinner-dj-set/
+URL:https://eventibergamo.it/evento/2027-01-07-di-giovedi-dinner-dj-set/
 END:VEVENT
 END:VCALENDAR

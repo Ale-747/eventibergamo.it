@@ -8,17 +8,6 @@ X-WR-TIMEZONE:Europe/Rome
 REFRESH-INTERVAL;VALUE=DURATION:PT12H
 X-PUBLISHED-TTL:PT12H
 BEGIN:VEVENT
-UID:2026-11-24-tela-libera-live@eventibergamo.it
-DTSTAMP:20261124T000000Z
-DTSTART:20261124T200000Z
-DTEND:20261124T220000Z
-SUMMARY:Tela Libera live
-LOCATION:Ink Club\, Bergamo
-DESCRIPTION:Ingresso gratis. Orari e fonte: https://eventibergamo.it/2026/
- 11/24-martedi/
-URL:https://eventibergamo.it/2026/11/24-martedi/
-END:VEVENT
-BEGIN:VEVENT
 UID:2026-11-27-hello-weekend@eventibergamo.it
 DTSTAMP:20261127T000000Z
 DTSTART;VALUE=DATE:20261127
@@ -2400,6 +2389,17 @@ DESCRIPTION:Prezzo n.d.. Orari e fonte: https://eventibergamo.it/evento/20
 URL:https://eventibergamo.it/evento/2026-12-25-alla-cafeteria-a-treviolo/
 END:VEVENT
 BEGIN:VEVENT
+UID:2026-12-25-4us@eventibergamo.it
+DTSTAMP:20261225T121400Z
+DTSTART:20261225T183000Z
+DTEND:20261225T203000Z
+SUMMARY:4us
+LOCATION:S. Pietro in Boccaleone\, Bergamo
+DESCRIPTION:Prezzo n.d.. Orari e fonte: https://eventibergamo.it/evento/20
+ 26-12-25-4us/
+URL:https://eventibergamo.it/evento/2026-12-25-4us/
+END:VEVENT
+BEGIN:VEVENT
 UID:2026-12-25-bentornati-al-sud@eventibergamo.it
 DTSTAMP:20261221T121100Z
 DTSTART:20261225T200000Z
@@ -2431,6 +2431,17 @@ LOCATION:Piazza Orologio\, Clusone
 DESCRIPTION:Prezzo n.d.. Orari e fonte: https://eventibergamo.it/evento/20
  26-12-26-i-grandi-classici/
 URL:https://eventibergamo.it/evento/2026-12-26-i-grandi-classici/
+END:VEVENT
+BEGIN:VEVENT
+UID:2026-12-26-gnu-vision@eventibergamo.it
+DTSTAMP:20261225T121400Z
+DTSTART:20261226T180000Z
+DTEND:20261226T230000Z
+SUMMARY:Gnu Vision
+LOCATION:San Pietro in Boccaleone\, Bergamo
+DESCRIPTION:Prezzo n.d.. Orari e fonte: https://eventibergamo.it/evento/20
+ 26-12-26-gnu-vision/
+URL:https://eventibergamo.it/evento/2026-12-26-gnu-vision/
 END:VEVENT
 BEGIN:VEVENT
 UID:2026-12-26-nella-gioia-e-nel-dolore@eventibergamo.it
@@ -2760,5 +2771,17 @@ LOCATION:Chiesa Cenacolo\, Osio Sotto
 DESCRIPTION:Ingresso gratis. Orari e fonte: https://eventibergamo.it/event
  o/2027-01-06-l-infinitamente-piccolo/
 URL:https://eventibergamo.it/evento/2027-01-06-l-infinitamente-piccolo/
+END:VEVENT
+BEGIN:VEVENT
+UID:2027-01-07-made-in-bergamo-gli-artisti-di-bergamo@eventibergamo.it
+DTSTAMP:20261225T121400Z
+DTSTART:20270107T194500Z
+DTEND:20270107T214500Z
+SUMMARY:Made in Bergamo gli artisti di Bergamo
+LOCATION:Biblioteca Civica Rita Levi Montalcini\, Dalmine
+DESCRIPTION:Ingresso gratis. Orari e fonte: https://eventibergamo.it/event
+ o/2027-01-07-made-in-bergamo-gli-artisti-di-bergamo/
+URL:https://eventibergamo.it/evento/2027-01-07-made-in-bergamo-gli-artisti
+ -di-bergamo/
 END:VEVENT
 END:VCALENDAR

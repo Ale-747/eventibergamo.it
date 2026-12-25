@@ -8,17 +8,6 @@ X-WR-TIMEZONE:Europe/Rome
 REFRESH-INTERVAL;VALUE=DURATION:PT12H
 X-PUBLISHED-TTL:PT12H
 BEGIN:VEVENT
-UID:2026-11-24-gioia-mia@eventibergamo.it
-DTSTAMP:20261124T000000Z
-DTSTART:20261124T200000Z
-DTEND:20261124T220000Z
-SUMMARY:Gioia mia
-LOCATION:Nuovo CineTeatro Albino\, Albino
-DESCRIPTION:5€. Orari e fonte: https://eventibergamo.it/2026/11/24-marte
- di/
-URL:https://eventibergamo.it/2026/11/24-martedi/
-END:VEVENT
-BEGIN:VEVENT
 UID:2026-11-25-riflessioni-e-testimonianze@eventibergamo.it
 DTSTAMP:20261125T000000Z
 DTSTART:20261125T193000Z
@@ -10293,27 +10282,119 @@ DESCRIPTION:60€. Orari e fonte: https://eventibergamo.it/evento/2026-12-
 URL:https://eventibergamo.it/evento/2026-12-25-pranzo-di-natale-villongo/
 END:VEVENT
 BEGIN:VEVENT
+UID:2026-12-25-mostra-francesco-un-seme-che-rinasce@eventibergamo.it
+DTSTAMP:20261225T121400Z
+DTSTART;VALUE=DATE:20261225
+DTEND;VALUE=DATE:20261226
+SUMMARY:Mostra “Francesco\, un seme che rinasce”
+LOCATION:Clusone
+DESCRIPTION:Prezzo n.d.. Orari e fonte: https://eventibergamo.it/evento/20
+ 26-12-25-mostra-francesco-un-seme-che-rinasce/
+URL:https://eventibergamo.it/evento/2026-12-25-mostra-francesco-un-seme-ch
+ e-rinasce/
+END:VEVENT
+BEGIN:VEVENT
+UID:2026-12-25-gaza-trauma-canti-nel-sole@eventibergamo.it
+DTSTAMP:20261225T121400Z
+DTSTART:20261225T080000Z
+DTEND:20261225T100000Z
+SUMMARY:Gaza Trauma -  Canti nel Sole?
+LOCATION:BACS - Artists.Sociologists\, Leffe
+DESCRIPTION:Prezzo n.d.. Orari e fonte: https://eventibergamo.it/evento/20
+ 26-12-25-gaza-trauma-canti-nel-sole/
+URL:https://eventibergamo.it/evento/2026-12-25-gaza-trauma-canti-nel-sole/
+END:VEVENT
+BEGIN:VEVENT
+UID:2026-12-25-luigi-angelini-ingegnere-e-architetto@eventibergamo.it
+DTSTAMP:20261225T121400Z
+DTSTART:20261225T080000Z
+DTEND:20261225T100000Z
+SUMMARY:Luigi Angelini. Ingegnere e architetto
+LOCATION:MAP - Museo delle Armi bianche e delle Pergamene\, Gromo
+DESCRIPTION:Prezzo n.d.. Orari e fonte: https://eventibergamo.it/evento/20
+ 26-12-25-luigi-angelini-ingegnere-e-architetto/
+URL:https://eventibergamo.it/evento/2026-12-25-luigi-angelini-ingegnere-e-
+ architetto/
+END:VEVENT
+BEGIN:VEVENT
+UID:2026-12-25-multipla@eventibergamo.it
+DTSTAMP:20261225T121400Z
+DTSTART:20261225T083000Z
+DTEND:20261225T103000Z
+SUMMARY:Multipla
+LOCATION:Palazzo Milesi\, Gromo
+DESCRIPTION:Prezzo n.d.. Orari e fonte: https://eventibergamo.it/evento/20
+ 26-12-25-multipla/
+URL:https://eventibergamo.it/evento/2026-12-25-multipla/
+END:VEVENT
+BEGIN:VEVENT
 UID:2026-12-25-mercatino-di-natale@eventibergamo.it
 DTSTAMP:20261212T121000Z
 DTSTART:20261225T090000Z
 DTEND:20261225T180000Z
-SUMMARY:Mercatino di Natale
+SUMMARY:Mercatino di Natale\, Centro paese
 LOCATION:Piazza dell’Orologio\, Clusone
 DESCRIPTION:Prezzo n.d.. Orari e fonte: https://eventibergamo.it/evento/20
  26-12-25-mercatino-di-natale/
 URL:https://eventibergamo.it/evento/2026-12-25-mercatino-di-natale/
 END:VEVENT
 BEGIN:VEVENT
-UID:2026-12-25-mercatino-di-natale-sarnico@eventibergamo.it
-DTSTAMP:20261212T121000Z
+UID:2026-12-25-mercatino-di-natale-lungolago@eventibergamo.it
+DTSTAMP:20261224T145700Z
 DTSTART:20261225T090000Z
 DTEND:20261225T180000Z
-SUMMARY:Mercatino di Natale
+SUMMARY:Mercatino di Natale\, Lungolago
 LOCATION:Lungolago Sarnico\, Sarnico
 DESCRIPTION:Prezzo n.d.. Orari e fonte: https://eventibergamo.it/evento/20
- 26-12-25-mercatino-di-natale-sarnico/
-URL:https://eventibergamo.it/evento/2026-12-25-mercatino-di-natale-sarnico
- /
+ 26-12-25-mercatino-di-natale-lungolago/
+URL:https://eventibergamo.it/evento/2026-12-25-mercatino-di-natale-lungola
+ go/
+END:VEVENT
+BEGIN:VEVENT
+UID:2026-12-25-il-giardino-nascosto-di-caterina@eventibergamo.it
+DTSTAMP:20261225T121400Z
+DTSTART:20261225T090000Z
+DTEND:20261225T110000Z
+SUMMARY:Il Giardino nascosto di Caterina
+LOCATION:Museo d'arte Sacra San Martino\, Alzano Lombardo
+DESCRIPTION:Prezzo n.d.. Orari e fonte: https://eventibergamo.it/evento/20
+ 26-12-25-il-giardino-nascosto-di-caterina/
+URL:https://eventibergamo.it/evento/2026-12-25-il-giardino-nascosto-di-cat
+ erina/
+END:VEVENT
+BEGIN:VEVENT
+UID:2026-12-25-mostra-i-baschenis-de-averaria@eventibergamo.it
+DTSTAMP:20261225T121400Z
+DTSTART:20261225T090000Z
+DTEND:20261225T110000Z
+SUMMARY:Mostra: “I Baschenis de’ Averaria”
+LOCATION:Olmo al Brembo
+DESCRIPTION:Prezzo n.d.. Orari e fonte: https://eventibergamo.it/evento/20
+ 26-12-25-mostra-i-baschenis-de-averaria/
+URL:https://eventibergamo.it/evento/2026-12-25-mostra-i-baschenis-de-avera
+ ria/
+END:VEVENT
+BEGIN:VEVENT
+UID:2026-12-25-strada-facendo@eventibergamo.it
+DTSTAMP:20261225T121400Z
+DTSTART:20261225T090000Z
+DTEND:20261225T110000Z
+SUMMARY:Strada facendo
+LOCATION:Casa Matteo\, Fino del Monte
+DESCRIPTION:Prezzo n.d.. Orari e fonte: https://eventibergamo.it/evento/20
+ 26-12-25-strada-facendo/
+URL:https://eventibergamo.it/evento/2026-12-25-strada-facendo/
+END:VEVENT
+BEGIN:VEVENT
+UID:2026-12-25-trame-alpine@eventibergamo.it
+DTSTAMP:20261225T121400Z
+DTSTART:20261225T090000Z
+DTEND:20261225T110000Z
+SUMMARY:Trame alpine
+LOCATION:Sala Portec\, Clusone
+DESCRIPTION:Ingresso gratis. Orari e fonte: https://eventibergamo.it/event
+ o/2026-12-25-trame-alpine/
+URL:https://eventibergamo.it/evento/2026-12-25-trame-alpine/
 END:VEVENT
 BEGIN:VEVENT
 UID:2026-12-25-visita-guidata@eventibergamo.it
@@ -10327,11 +10408,80 @@ DESCRIPTION:Prezzo n.d.. Orari e fonte: https://eventibergamo.it/evento/20
 URL:https://eventibergamo.it/evento/2026-12-25-visita-guidata/
 END:VEVENT
 BEGIN:VEVENT
+UID:2026-12-25-simeone-tra-la-culla-e-la-croce@eventibergamo.it
+DTSTAMP:20261225T121400Z
+DTSTART:20261225T130000Z
+DTEND:20261225T150000Z
+SUMMARY:Simeone tra la culla e la croce
+LOCATION:Museo dei Presepi\, Gandino
+DESCRIPTION:Prezzo n.d.. Orari e fonte: https://eventibergamo.it/evento/20
+ 26-12-25-simeone-tra-la-culla-e-la-croce/
+URL:https://eventibergamo.it/evento/2026-12-25-simeone-tra-la-culla-e-la-c
+ roce/
+END:VEVENT
+BEGIN:VEVENT
+UID:2026-12-25-gromo-il-borgo-dei-presepi@eventibergamo.it
+DTSTAMP:20261225T121400Z
+DTSTART:20261225T133000Z
+DTEND:20261225T153000Z
+SUMMARY:Gromo\, il borgo dei presepi
+LOCATION:Centro storico\, Gromo
+DESCRIPTION:Prezzo n.d.. Orari e fonte: https://eventibergamo.it/evento/20
+ 26-12-25-gromo-il-borgo-dei-presepi/
+URL:https://eventibergamo.it/evento/2026-12-25-gromo-il-borgo-dei-presepi/
+END:VEVENT
+BEGIN:VEVENT
+UID:2026-12-25-mail-art-in-action@eventibergamo.it
+DTSTAMP:20261225T121400Z
+DTSTART:20261225T140000Z
+DTEND:20261225T160000Z
+SUMMARY:Mail Art in action
+LOCATION:Museo dei Tasso e della Storia postale\, Camerata Cornello
+DESCRIPTION:Ingresso gratis. Orari e fonte: https://eventibergamo.it/event
+ o/2026-12-25-mail-art-in-action/
+URL:https://eventibergamo.it/evento/2026-12-25-mail-art-in-action/
+END:VEVENT
+BEGIN:VEVENT
+UID:2026-12-25-presepi-in-strada@eventibergamo.it
+DTSTAMP:20261225T121400Z
+DTSTART:20261225T140000Z
+DTEND:20261225T160000Z
+SUMMARY:Presepi in strada
+LOCATION:Centro storico di Castione\, Castione della Presolana
+DESCRIPTION:Prezzo n.d.. Orari e fonte: https://eventibergamo.it/evento/20
+ 26-12-25-presepi-in-strada/
+URL:https://eventibergamo.it/evento/2026-12-25-presepi-in-strada/
+END:VEVENT
+BEGIN:VEVENT
+UID:2026-12-25-l-attesa@eventibergamo.it
+DTSTAMP:20261225T121400Z
+DTSTART:20261225T150000Z
+DTEND:20261225T170000Z
+SUMMARY:L'attesa
+LOCATION:Biblioteca Centro Cultura Tullio Carrara\, Nembro
+DESCRIPTION:Ingresso gratis. Orari e fonte: https://eventibergamo.it/event
+ o/2026-12-25-l-attesa/
+URL:https://eventibergamo.it/evento/2026-12-25-l-attesa/
+END:VEVENT
+BEGIN:VEVENT
+UID:2026-12-25-segni-del-territorio-mostra-di-mappe-e-abiti-storici@eventi
+ bergamo.it
+DTSTAMP:20261225T121400Z
+DTSTART:20261225T150000Z
+DTEND:20261225T170000Z
+SUMMARY:Segni del territorio. Mostra di mappe e abiti storici
+LOCATION:Salone della Valle\, Gandino
+DESCRIPTION:Prezzo n.d.. Orari e fonte: https://eventibergamo.it/evento/20
+ 26-12-25-segni-del-territorio-mostra-di-mappe-e-abiti-storici/
+URL:https://eventibergamo.it/evento/2026-12-25-segni-del-territorio-mostra
+ -di-mappe-e-abiti-storici/
+END:VEVENT
+BEGIN:VEVENT
 UID:2026-12-25-musica-con-dj-fun@eventibergamo.it
 DTSTAMP:20261219T122000Z
 DTSTART:20261225T170000Z
 DTEND:20261225T225900Z
-SUMMARY:Musica con Dj Fun
+SUMMARY:Musica con Dj Fun\, Iride
 LOCATION:Caffetteria Iride di Boni Erika\, Ponte Nossa
 DESCRIPTION:Prezzo n.d.. Orari e fonte: https://eventibergamo.it/evento/20
  26-12-25-musica-con-dj-fun/
@@ -10342,11 +10492,24 @@ UID:2026-12-25-jam-session-di-natale@eventibergamo.it
 DTSTAMP:20261211T160700Z
 DTSTART:20261225T190000Z
 DTEND:20261225T210000Z
-SUMMARY:Jam session di Natale
+SUMMARY:Jam Session di Natale\, Druso
 LOCATION:Druso\, Ranica
 DESCRIPTION:Ingresso gratis. Orari e fonte: https://eventibergamo.it/event
  o/2026-12-25-jam-session-di-natale/
 URL:https://eventibergamo.it/evento/2026-12-25-jam-session-di-natale/
+END:VEVENT
+BEGIN:VEVENT
+UID:2026-12-25-esposizione-fotografica-natale-2026-passioni-parallele@even
+ tibergamo.it
+DTSTAMP:20261225T121400Z
+DTSTART:20261225T193000Z
+DTEND:20261225T213000Z
+SUMMARY:Esposizione fotografica Natale 2026 - Passioni parallele.
+LOCATION:Municipio\, Cene
+DESCRIPTION:Ingresso gratis. Orari e fonte: https://eventibergamo.it/event
+ o/2026-12-25-esposizione-fotografica-natale-2026-passioni-parallele/
+URL:https://eventibergamo.it/evento/2026-12-25-esposizione-fotografica-nat
+ ale-2026-passioni-parallele/
 END:VEVENT
 BEGIN:VEVENT
 UID:2026-12-25-bentornati-al-sud@eventibergamo.it
@@ -10360,11 +10523,24 @@ DESCRIPTION:Prezzo n.d.. Orari e fonte: https://eventibergamo.it/evento/20
 URL:https://eventibergamo.it/evento/2026-12-25-bentornati-al-sud/
 END:VEVENT
 BEGIN:VEVENT
+UID:2026-12-25-animazione-e-karaoke-con-paolo-winner-oasi-fiorita@eventibe
+ rgamo.it
+DTSTAMP:20261225T121400Z
+DTSTART:20261225T203000Z
+DTEND:20261225T223000Z
+SUMMARY:Animazione e Karaoke con Paolo Winner\, Oasi Fiorita
+LOCATION:Oasi Fiorita\, Villongo
+DESCRIPTION:Prezzo n.d.. Orari e fonte: https://eventibergamo.it/evento/20
+ 26-12-25-animazione-e-karaoke-con-paolo-winner-oasi-fiorita/
+URL:https://eventibergamo.it/evento/2026-12-25-animazione-e-karaoke-con-pa
+ olo-winner-oasi-fiorita/
+END:VEVENT
+BEGIN:VEVENT
 UID:2026-12-25-afro-con-djs-vavi-valo@eventibergamo.it
 DTSTAMP:20261219T122000Z
 DTSTART:20261225T210000Z
 DTEND:20261225T225900Z
-SUMMARY:Afro con Dj’s Vavi Valo
+SUMMARY:Afro con Dj’s Vavi Valo\, Miri
 LOCATION:Miri – Sant’Omobono Terme\, Sant'Omobono Terme
 DESCRIPTION:Prezzo n.d.. Orari e fonte: https://eventibergamo.it/evento/20
  26-12-25-afro-con-djs-vavi-valo/
@@ -10451,17 +10627,15 @@ URL:https://eventibergamo.it/evento/2026-12-26-serata-con-carne-alla-brace
  /
 END:VEVENT
 BEGIN:VEVENT
-UID:2026-12-26-serata-karaoke-e-musica-con-stefania-e-luca@eventibergamo.i
- t
-DTSTAMP:20261220T121100Z
+UID:2026-12-26-winter-holidays-apres-ski@eventibergamo.it
+DTSTAMP:20261225T121400Z
 DTSTART;VALUE=DATE:20261226
 DTEND;VALUE=DATE:20261227
-SUMMARY:Serata Karaoke e Musica con Stefania e Luca
-LOCATION:Oasi Fiorita\, Villongo
+SUMMARY:Winter Holidays Apres-Ski
+LOCATION:Baita Belfud\, Foppolo
 DESCRIPTION:Prezzo n.d.. Orari e fonte: https://eventibergamo.it/evento/20
- 26-12-26-serata-karaoke-e-musica-con-stefania-e-luca/
-URL:https://eventibergamo.it/evento/2026-12-26-serata-karaoke-e-musica-con
- -stefania-e-luca/
+ 26-12-26-winter-holidays-apres-ski/
+URL:https://eventibergamo.it/evento/2026-12-26-winter-holidays-apres-ski/
 END:VEVENT
 BEGIN:VEVENT
 UID:2026-12-26-il-bello-il-buono-e-il-bio@eventibergamo.it
@@ -10475,11 +10649,24 @@ DESCRIPTION:Ingresso gratis. Orari e fonte: https://eventibergamo.it/event
 URL:https://eventibergamo.it/evento/2026-12-26-il-bello-il-buono-e-il-bio/
 END:VEVENT
 BEGIN:VEVENT
+UID:2026-12-26-mercatino-agricolo-km-0-san-pellegrino-terme@eventibergamo.
+ it
+DTSTAMP:20261213T120700Z
+DTSTART:20261226T080000Z
+DTEND:20261226T100000Z
+SUMMARY:Mercatino Agricolo Km 0\, Viale Papa Giovanni
+LOCATION:San Pellegrino Terme
+DESCRIPTION:Prezzo n.d.. Orari e fonte: https://eventibergamo.it/evento/20
+ 26-12-26-mercatino-agricolo-km-0-san-pellegrino-terme/
+URL:https://eventibergamo.it/evento/2026-12-26-mercatino-agricolo-km-0-san
+ -pellegrino-terme/
+END:VEVENT
+BEGIN:VEVENT
 UID:2026-12-26-mercatino-di-natale@eventibergamo.it
 DTSTAMP:20261211T160700Z
 DTSTART:20261226T090000Z
 DTEND:20261226T173000Z
-SUMMARY:Mercatino di Natale
+SUMMARY:Mercatino di Natale\, Piazza Genieri d’Italia
 LOCATION:Piazza Genieri d’ Italia\, Zogno
 DESCRIPTION:Prezzo n.d.. Orari e fonte: https://eventibergamo.it/evento/20
  26-12-26-mercatino-di-natale/
@@ -10490,7 +10677,7 @@ UID:2026-12-26-mercatino-di-natale-selvino@eventibergamo.it
 DTSTAMP:20261211T160700Z
 DTSTART:20261226T090000Z
 DTEND:20261226T170000Z
-SUMMARY:Mercatino di Natale
+SUMMARY:Mercatino di Natale\, Centro paese
 LOCATION:Comune di Selvino\, Selvino
 DESCRIPTION:Prezzo n.d.. Orari e fonte: https://eventibergamo.it/evento/20
  26-12-26-mercatino-di-natale-selvino/
@@ -10502,7 +10689,7 @@ UID:2026-12-26-mercatino-di-natale-clusone@eventibergamo.it
 DTSTAMP:20261213T120700Z
 DTSTART:20261226T090000Z
 DTEND:20261226T180000Z
-SUMMARY:Mercatino di Natale
+SUMMARY:Mercatino di Natale\, Centro paese
 LOCATION:Piazza dell’Orologio\, Clusone
 DESCRIPTION:Prezzo n.d.. Orari e fonte: https://eventibergamo.it/evento/20
  26-12-26-mercatino-di-natale-clusone/
@@ -10514,7 +10701,7 @@ UID:2026-12-26-mercatino-di-natale-sarnico@eventibergamo.it
 DTSTAMP:20261213T120700Z
 DTSTART:20261226T090000Z
 DTEND:20261226T180000Z
-SUMMARY:Mercatino di Natale
+SUMMARY:Mercatino di Natale\, Lungolago
 LOCATION:Lungolago Sarnico\, Sarnico
 DESCRIPTION:Prezzo n.d.. Orari e fonte: https://eventibergamo.it/evento/20
  26-12-26-mercatino-di-natale-sarnico/
@@ -10548,7 +10735,7 @@ UID:2026-12-26-la-casa-bergamasca-di-babbo-natale@eventibergamo.it
 DTSTAMP:20261213T120700Z
 DTSTART:20261226T130000Z
 DTEND:20261226T170000Z
-SUMMARY:La Casa Bergamasca di Babbo Natale
+SUMMARY:La Casa Bergamasca di Babbo Natale\, Palazzo Gorra
 LOCATION:Piazza dell’Orologio\, Clusone
 DESCRIPTION:Prezzo n.d.. Orari e fonte: https://eventibergamo.it/evento/20
  26-12-26-la-casa-bergamasca-di-babbo-natale/
@@ -10565,6 +10752,18 @@ LOCATION:Museo Basilica di Gandino\, Gandino
 DESCRIPTION:Prezzo n.d.. Orari e fonte: https://eventibergamo.it/evento/20
  26-12-26-visita-guidata/
 URL:https://eventibergamo.it/evento/2026-12-26-visita-guidata/
+END:VEVENT
+BEGIN:VEVENT
+UID:2026-12-26-visita-guidata-museo-dei-presepi@eventibergamo.it
+DTSTAMP:20261225T121400Z
+DTSTART:20261226T130000Z
+DTEND:20261226T150000Z
+SUMMARY:Visita guidata\, Museo dei Presepi
+LOCATION:Museo dei Presepi\, Gandino
+DESCRIPTION:Prezzo n.d.. Orari e fonte: https://eventibergamo.it/evento/20
+ 26-12-26-visita-guidata-museo-dei-presepi/
+URL:https://eventibergamo.it/evento/2026-12-26-visita-guidata-museo-dei-pr
+ esepi/
 END:VEVENT
 BEGIN:VEVENT
 UID:2026-12-26-tour-dei-presepi-in-valseriana@eventibergamo.it
@@ -10659,6 +10858,30 @@ DESCRIPTION:Prezzo n.d.. Orari e fonte: https://eventibergamo.it/evento/20
 URL:https://eventibergamo.it/evento/2026-12-26-bancarella-di-natale/
 END:VEVENT
 BEGIN:VEVENT
+UID:2026-12-26-corpo-musicale-cene-in-concerto-via-fermi@eventibergamo.it
+DTSTAMP:20261225T121400Z
+DTSTART:20261226T150000Z
+DTEND:20261226T170000Z
+SUMMARY:Corpo Musicale Cene in concerto\, Via Fermi
+LOCATION:Cene
+DESCRIPTION:Prezzo n.d.. Orari e fonte: https://eventibergamo.it/evento/20
+ 26-12-26-corpo-musicale-cene-in-concerto-via-fermi/
+URL:https://eventibergamo.it/evento/2026-12-26-corpo-musicale-cene-in-conc
+ erto-via-fermi/
+END:VEVENT
+BEGIN:VEVENT
+UID:2026-12-26-corpo-musicale-s-pio-x-in-concerto@eventibergamo.it
+DTSTAMP:20261219T122000Z
+DTSTART:20261226T150000Z
+DTEND:20261226T170000Z
+SUMMARY:Corpo Musicale S. Pio X in concerto\, Sede Banda
+LOCATION:Cene
+DESCRIPTION:Prezzo n.d.. Orari e fonte: https://eventibergamo.it/evento/20
+ 26-12-26-corpo-musicale-s-pio-x-in-concerto/
+URL:https://eventibergamo.it/evento/2026-12-26-corpo-musicale-s-pio-x-in-c
+ oncerto/
+END:VEVENT
+BEGIN:VEVENT
 UID:2026-12-26-natale-in-grotta@eventibergamo.it
 DTSTAMP:20261217T121300Z
 DTSTART:20261226T151500Z
@@ -10670,15 +10893,16 @@ DESCRIPTION:Ingresso gratis. Orari e fonte: https://eventibergamo.it/event
 URL:https://eventibergamo.it/evento/2026-12-26-natale-in-grotta/
 END:VEVENT
 BEGIN:VEVENT
-UID:2026-12-26-festa-apres-christmas@eventibergamo.it
-DTSTAMP:20261219T122000Z
+UID:2026-12-26-festa-apres-christmas-piazza@eventibergamo.it
+DTSTAMP:20261225T121400Z
 DTSTART:20261226T160000Z
 DTEND:20261226T180000Z
-SUMMARY:Festa Apres Christmas
+SUMMARY:Festa Apres Christmas\, Piazza
 LOCATION:Costa Valle Imagna
 DESCRIPTION:Prezzo n.d.. Orari e fonte: https://eventibergamo.it/evento/20
- 26-12-26-festa-apres-christmas/
-URL:https://eventibergamo.it/evento/2026-12-26-festa-apres-christmas/
+ 26-12-26-festa-apres-christmas-piazza/
+URL:https://eventibergamo.it/evento/2026-12-26-festa-apres-christmas-piazz
+ a/
 END:VEVENT
 BEGIN:VEVENT
 UID:2026-12-26-apres-ski-mirko-e-mauri@eventibergamo.it
@@ -10687,17 +10911,17 @@ DTSTART:20261226T160000Z
 DTEND:20261226T220000Z
 SUMMARY:Après-ski: Mirko e Mauri
 LOCATION:Baita Belfud\, Foppolo
-DESCRIPTION:Prezzo n.d.. Orari e fonte: https://eventibergamo.it/evento/20
- 26-12-26-apres-ski-mirko-e-mauri/
+DESCRIPTION:Ingresso gratis. Orari e fonte: https://eventibergamo.it/event
+ o/2026-12-26-apres-ski-mirko-e-mauri/
 URL:https://eventibergamo.it/evento/2026-12-26-apres-ski-mirko-e-mauri/
 END:VEVENT
 BEGIN:VEVENT
 UID:2026-12-26-natale-in-balera-santo-stefano-special-edition@eventibergam
  o.it
 DTSTAMP:20261211T160700Z
-DTSTART:20261226T163000Z
-DTEND:20261227T000000Z
-SUMMARY:Natale in Balera: Santo Stefano Special Edition
+DTSTART:20261226T160000Z
+DTEND:20261226T180000Z
+SUMMARY:Balera di Natale\, Druso
 LOCATION:Druso\, Ranica
 DESCRIPTION:Ingresso gratis. Orari e fonte: https://eventibergamo.it/event
  o/2026-12-26-natale-in-balera-santo-stefano-special-edition/
@@ -10720,7 +10944,7 @@ UID:2026-12-26-orchestra-musicalmenno-in-concerto@eventibergamo.it
 DTSTAMP:20261213T120700Z
 DTSTART:20261226T193000Z
 DTEND:20261226T225900Z
-SUMMARY:Orchestra MusicAlmenno in concerto
+SUMMARY:Orchestra MusicAlmenno in concerto\, Chiesa
 LOCATION:Chiesa Parrocchiale di San Bartolomeo\, Almenno San Bartolomeo
 DESCRIPTION:Prezzo n.d.. Orari e fonte: https://eventibergamo.it/evento/20
  26-12-26-orchestra-musicalmenno-in-concerto/
@@ -10763,6 +10987,19 @@ URL:https://eventibergamo.it/evento/2026-12-26-concerto-augurale-costa-vol
  pino/
 END:VEVENT
 BEGIN:VEVENT
+UID:2026-12-26-brass-christmas-e-corpo-musicale-in-concerto-palacbl@eventi
+ bergamo.it
+DTSTAMP:20261225T121400Z
+DTSTART:20261226T194500Z
+DTEND:20261226T214500Z
+SUMMARY:Brass Christmas e Corpo Musicale in concerto\, PalaCbl
+LOCATION:Costa Volpino
+DESCRIPTION:Prezzo n.d.. Orari e fonte: https://eventibergamo.it/evento/20
+ 26-12-26-brass-christmas-e-corpo-musicale-in-concerto-palacbl/
+URL:https://eventibergamo.it/evento/2026-12-26-brass-christmas-e-corpo-mus
+ icale-in-concerto-palacbl/
+END:VEVENT
+BEGIN:VEVENT
 UID:2026-12-26-nella-gioia-e-nel-dolore@eventibergamo.it
 DTSTAMP:20261221T121100Z
 DTSTART:20261226T200000Z
@@ -10772,6 +11009,18 @@ LOCATION:Cinema di Branzi\, Branzi
 DESCRIPTION:Prezzo n.d.. Orari e fonte: https://eventibergamo.it/evento/20
  26-12-26-nella-gioia-e-nel-dolore/
 URL:https://eventibergamo.it/evento/2026-12-26-nella-gioia-e-nel-dolore/
+END:VEVENT
+BEGIN:VEVENT
+UID:2026-12-26-karaoke-con-luisa-e-mauro-lucerosa@eventibergamo.it
+DTSTAMP:20261225T121400Z
+DTSTART:20261226T200000Z
+DTEND:20261226T220000Z
+SUMMARY:Karaoke con Luisa e Mauro\, Lucerosa
+LOCATION:Zandobbio
+DESCRIPTION:Prezzo n.d.. Orari e fonte: https://eventibergamo.it/evento/20
+ 26-12-26-karaoke-con-luisa-e-mauro-lucerosa/
+URL:https://eventibergamo.it/evento/2026-12-26-karaoke-con-luisa-e-mauro-l
+ ucerosa/
 END:VEVENT
 BEGIN:VEVENT
 UID:2026-12-26-radio-80-cover-band-anni-80@eventibergamo.it
@@ -10801,13 +11050,50 @@ BEGIN:VEVENT
 UID:2026-12-26-il-sabato-sera-firmato-oronero@eventibergamo.it
 DTSTAMP:20261221T121100Z
 DTSTART:20261226T203000Z
-DTEND:20261226T223000Z
+DTEND:20261227T010000Z
 SUMMARY:Christmas Edition
 LOCATION:Oronero\, Nembro
-DESCRIPTION:Prezzo n.d.. Orari e fonte: https://eventibergamo.it/evento/20
- 26-12-26-il-sabato-sera-firmato-oronero/
+DESCRIPTION:15€. Orari e fonte: https://eventibergamo.it/evento/2026-12-
+ 26-il-sabato-sera-firmato-oronero/
 URL:https://eventibergamo.it/evento/2026-12-26-il-sabato-sera-firmato-oron
  ero/
+END:VEVENT
+BEGIN:VEVENT
+UID:2026-12-26-serata-karaoke-e-musica-con-stefania-e-luca@eventibergamo.i
+ t
+DTSTAMP:20261220T121100Z
+DTSTART:20261226T203000Z
+DTEND:20261226T223000Z
+SUMMARY:Karaoke con Stefania e Luca\, Oasi Fiorita
+LOCATION:Oasi Fiorita\, Villongo
+DESCRIPTION:Prezzo n.d.. Orari e fonte: https://eventibergamo.it/evento/20
+ 26-12-26-serata-karaoke-e-musica-con-stefania-e-luca/
+URL:https://eventibergamo.it/evento/2026-12-26-serata-karaoke-e-musica-con
+ -stefania-e-luca/
+END:VEVENT
+BEGIN:VEVENT
+UID:2026-12-26-radio-80-in-concerto-torcios@eventibergamo.it
+DTSTAMP:20261225T121400Z
+DTSTART:20261226T203000Z
+DTEND:20261226T223000Z
+SUMMARY:Radio 80 in concerto\, Torcio’s
+LOCATION:Villa di Serio
+DESCRIPTION:Prezzo n.d.. Orari e fonte: https://eventibergamo.it/evento/20
+ 26-12-26-radio-80-in-concerto-torcios/
+URL:https://eventibergamo.it/evento/2026-12-26-radio-80-in-concerto-torcio
+ s/
+END:VEVENT
+BEGIN:VEVENT
+UID:2026-12-26-tributo-vasco-rossi-brivido-bar-mento@eventibergamo.it
+DTSTAMP:20261225T121400Z
+DTSTART:20261226T203000Z
+DTEND:20261226T223000Z
+SUMMARY:Tributo Vasco Rossi Brivido\, Bar Mento
+LOCATION:Roncola San Bernardo
+DESCRIPTION:Prezzo n.d.. Orari e fonte: https://eventibergamo.it/evento/20
+ 26-12-26-tributo-vasco-rossi-brivido-bar-mento/
+URL:https://eventibergamo.it/evento/2026-12-26-tributo-vasco-rossi-brivido
+ -bar-mento/
 END:VEVENT
 BEGIN:VEVENT
 UID:2026-12-26-iconik-and-rezen@eventibergamo.it
@@ -10841,6 +11127,17 @@ LOCATION:Jam Live Studio\, Nembro
 DESCRIPTION:Ingresso gratis. Orari e fonte: https://eventibergamo.it/event
  o/2026-12-26-djset-by-dj-dach/
 URL:https://eventibergamo.it/evento/2026-12-26-djset-by-dj-dach/
+END:VEVENT
+BEGIN:VEVENT
+UID:2026-12-26-afro-con-dj-nello-gas-beer@eventibergamo.it
+DTSTAMP:20261225T121400Z
+DTSTART:20261226T214500Z
+DTEND:20261227T014500Z
+SUMMARY:Afro con Dj Nello\, Gas Beer
+LOCATION:Gas Beer\, Fiorano al Serio
+DESCRIPTION:Prezzo n.d.. Orari e fonte: https://eventibergamo.it/evento/20
+ 26-12-26-afro-con-dj-nello-gas-beer/
+URL:https://eventibergamo.it/evento/2026-12-26-afro-con-dj-nello-gas-beer/
 END:VEVENT
 BEGIN:VEVENT
 UID:2026-12-26-after-christmas-night@eventibergamo.it
@@ -10922,18 +11219,6 @@ DESCRIPTION:Prezzo n.d.. Orari e fonte: https://eventibergamo.it/evento/20
  26-12-27-il-villaggio-e-la-fabbrica-di-babbo-natale/
 URL:https://eventibergamo.it/evento/2026-12-27-il-villaggio-e-la-fabbrica-
  di-babbo-natale/
-END:VEVENT
-BEGIN:VEVENT
-UID:2026-12-27-la-casa-bergamasca-di-babbo-natale@eventibergamo.it
-DTSTAMP:20261214T121100Z
-DTSTART:20261227T090000Z
-DTEND:20261227T110000Z
-SUMMARY:La Casa Bergamasca di Babbo Natale
-LOCATION:Piazza dell’Orologio\, Clusone
-DESCRIPTION:Prezzo n.d.. Orari e fonte: https://eventibergamo.it/evento/20
- 26-12-27-la-casa-bergamasca-di-babbo-natale/
-URL:https://eventibergamo.it/evento/2026-12-27-la-casa-bergamasca-di-babbo
- -natale/
 END:VEVENT
 BEGIN:VEVENT
 UID:2026-12-27-mercatino-di-natale@eventibergamo.it
@@ -11042,6 +11327,18 @@ URL:https://eventibergamo.it/evento/2026-12-27-c-era-una-volta-profumi-del
  -borgo-bagnella/
 END:VEVENT
 BEGIN:VEVENT
+UID:2026-12-27-pomeriggio-dedicato-ai-piu-piccoli@eventibergamo.it
+DTSTAMP:20261225T121400Z
+DTSTART:20261227T093000Z
+DTEND:20261227T113000Z
+SUMMARY:Pomeriggio dedicato ai più piccoli
+LOCATION:Lovere
+DESCRIPTION:Prezzo n.d.. Orari e fonte: https://eventibergamo.it/evento/20
+ 26-12-27-pomeriggio-dedicato-ai-piu-piccoli/
+URL:https://eventibergamo.it/evento/2026-12-27-pomeriggio-dedicato-ai-piu-
+ piccoli/
+END:VEVENT
+BEGIN:VEVENT
 UID:2026-12-27-visita-guidata-schilpario@eventibergamo.it
 DTSTAMP:20261214T121100Z
 DTSTART:20261227T100000Z
@@ -11062,6 +11359,18 @@ LOCATION:Centro Sportivo Rovetta\, Rovetta
 DESCRIPTION:Prezzo n.d.. Orari e fonte: https://eventibergamo.it/evento/20
  26-12-27-babbi-natale-volanti/
 URL:https://eventibergamo.it/evento/2026-12-27-babbi-natale-volanti/
+END:VEVENT
+BEGIN:VEVENT
+UID:2026-12-27-la-casa-bergamasca-di-babbo-natale@eventibergamo.it
+DTSTAMP:20261214T121100Z
+DTSTART:20261227T130000Z
+DTEND:20261227T150000Z
+SUMMARY:La Casa Bergamasca di Babbo Natale\, Palazzo Gorra
+LOCATION:Piazza dell’Orologio\, Clusone
+DESCRIPTION:Prezzo n.d.. Orari e fonte: https://eventibergamo.it/evento/20
+ 26-12-27-la-casa-bergamasca-di-babbo-natale/
+URL:https://eventibergamo.it/evento/2026-12-27-la-casa-bergamasca-di-babbo
+ -natale/
 END:VEVENT
 BEGIN:VEVENT
 UID:2026-12-27-visita-guidata-gandino@eventibergamo.it
@@ -11300,6 +11609,18 @@ DESCRIPTION:Prezzo n.d.. Orari e fonte: https://eventibergamo.it/evento/20
 URL:https://eventibergamo.it/evento/2026-12-27-la-cena-degli-auguri/
 END:VEVENT
 BEGIN:VEVENT
+UID:2026-12-27-tombola-burger-non-solo-burger@eventibergamo.it
+DTSTAMP:20261225T121400Z
+DTSTART:20261227T190000Z
+DTEND:20261227T210000Z
+SUMMARY:Tombola Burger\, Non Solo Burger
+LOCATION:Clusone
+DESCRIPTION:Prezzo n.d.. Orari e fonte: https://eventibergamo.it/evento/20
+ 26-12-27-tombola-burger-non-solo-burger/
+URL:https://eventibergamo.it/evento/2026-12-27-tombola-burger-non-solo-bur
+ ger/
+END:VEVENT
+BEGIN:VEVENT
 UID:2026-12-27-circ-xmas-spettacolo@eventibergamo.it
 DTSTAMP:20261211T160700Z
 DTSTART:20261227T193000Z
@@ -11345,6 +11666,18 @@ DESCRIPTION:Ingresso gratis. Orari e fonte: https://eventibergamo.it/event
  o/2026-12-27-concerto-la-magia-del-natale/
 URL:https://eventibergamo.it/evento/2026-12-27-concerto-la-magia-del-natal
  e/
+END:VEVENT
+BEGIN:VEVENT
+UID:2026-12-27-circ-xmas-spettacolo-palazzetto@eventibergamo.it
+DTSTAMP:20261225T121400Z
+DTSTART:20261227T193000Z
+DTEND:20261227T213000Z
+SUMMARY:Circ Xmas Spettacolo\, Palazzetto
+LOCATION:Villongo
+DESCRIPTION:Prezzo n.d.. Orari e fonte: https://eventibergamo.it/evento/20
+ 26-12-27-circ-xmas-spettacolo-palazzetto/
+URL:https://eventibergamo.it/evento/2026-12-27-circ-xmas-spettacolo-palazz
+ etto/
 END:VEVENT
 BEGIN:VEVENT
 UID:2026-12-27-silly-symphonies-candlelight@eventibergamo.it
@@ -11429,26 +11762,27 @@ DESCRIPTION:Prezzo n.d.. Orari e fonte: https://eventibergamo.it/evento/20
 URL:https://eventibergamo.it/evento/2026-12-27-salute/
 END:VEVENT
 BEGIN:VEVENT
+UID:2026-12-27-karaoke-con-massimo-aletti-kraken-factory@eventibergamo.it
+DTSTAMP:20261225T121400Z
+DTSTART:20261227T200000Z
+DTEND:20261227T220000Z
+SUMMARY:Karaoke con Massimo Aletti\, Kraken Factory
+LOCATION:Kraken Factory\, Alzano Lombardo
+DESCRIPTION:Prezzo n.d.. Orari e fonte: https://eventibergamo.it/evento/20
+ 26-12-27-karaoke-con-massimo-aletti-kraken-factory/
+URL:https://eventibergamo.it/evento/2026-12-27-karaoke-con-massimo-aletti-
+ kraken-factory/
+END:VEVENT
+BEGIN:VEVENT
 UID:2026-12-27-tributo-883-mondo-max@eventibergamo.it
 DTSTAMP:20261214T121100Z
 DTSTART:20261227T203000Z
 DTEND:20261227T225900Z
-SUMMARY:Mondo Max - tributo a Max Pezzali
+SUMMARY:Tributo 883 Mondo Max\, Torcio’s
 LOCATION:Torcio's Live\, Villa di Serio
 DESCRIPTION:Prezzo n.d.. Orari e fonte: https://eventibergamo.it/evento/20
  26-12-27-tributo-883-mondo-max/
 URL:https://eventibergamo.it/evento/2026-12-27-tributo-883-mondo-max/
-END:VEVENT
-BEGIN:VEVENT
-UID:2026-12-28-apres-ski-angiu-aglf@eventibergamo.it
-DTSTAMP:20261215T121400Z
-DTSTART;VALUE=DATE:20261228
-DTEND;VALUE=DATE:20261229
-SUMMARY:Après-ski: Angiū (AGLF)
-LOCATION:Baita Belfud\, Foppolo
-DESCRIPTION:Prezzo n.d.. Orari e fonte: https://eventibergamo.it/evento/20
- 26-12-28-apres-ski-angiu-aglf/
-URL:https://eventibergamo.it/evento/2026-12-28-apres-ski-angiu-aglf/
 END:VEVENT
 BEGIN:VEVENT
 UID:2026-12-28-grizzly-returns@eventibergamo.it
@@ -11554,6 +11888,17 @@ DESCRIPTION:45€. Orari e fonte: https://eventibergamo.it/evento/2026-12-
  28-escursione-notturna-e-cena-al-rifugio-magnolini/
 URL:https://eventibergamo.it/evento/2026-12-28-escursione-notturna-e-cena-
  al-rifugio-magnolini/
+END:VEVENT
+BEGIN:VEVENT
+UID:2026-12-28-apres-ski-angiu-aglf@eventibergamo.it
+DTSTAMP:20261215T121400Z
+DTSTART:20261228T160000Z
+DTEND:20261228T220000Z
+SUMMARY:Après-ski: Angiū (AGLF)
+LOCATION:Baita Belfud\, Foppolo
+DESCRIPTION:Prezzo n.d.. Orari e fonte: https://eventibergamo.it/evento/20
+ 26-12-28-apres-ski-angiu-aglf/
+URL:https://eventibergamo.it/evento/2026-12-28-apres-ski-angiu-aglf/
 END:VEVENT
 BEGIN:VEVENT
 UID:2026-12-28-il-prossimo-villaggio@eventibergamo.it
@@ -12045,6 +12390,18 @@ DESCRIPTION:135€. Orari e fonte: https://eventibergamo.it/evento/2026-12
 URL:https://eventibergamo.it/evento/2026-12-31-capodanno-a-podere-cavaga/
 END:VEVENT
 BEGIN:VEVENT
+UID:2026-12-31-festa-di-capodanno-area-feste@eventibergamo.it
+DTSTAMP:20261225T121400Z
+DTSTART:20261231T190000Z
+DTEND:20261231T210000Z
+SUMMARY:Festa di Capodanno\, Area feste
+LOCATION:Palazzago
+DESCRIPTION:Prezzo n.d.. Orari e fonte: https://eventibergamo.it/evento/20
+ 26-12-31-festa-di-capodanno-area-feste/
+URL:https://eventibergamo.it/evento/2026-12-31-festa-di-capodanno-area-fes
+ te/
+END:VEVENT
+BEGIN:VEVENT
 UID:2026-12-31-capodanno-al-like-it@eventibergamo.it
 DTSTAMP:20261218T121300Z
 DTSTART:20261231T193000Z
@@ -12096,7 +12453,7 @@ UID:2026-12-31-afro-con-dj-mauri@eventibergamo.it
 DTSTAMP:20261219T122000Z
 DTSTART:20261231T213000Z
 DTEND:20261231T225900Z
-SUMMARY:Afro con Dj Mauri
+SUMMARY:Afro con Dj Mauri\, Kraken Factory
 LOCATION:Kraken Factory\, Alzano Lombardo
 DESCRIPTION:Prezzo n.d.. Orari e fonte: https://eventibergamo.it/evento/20
  26-12-31-afro-con-dj-mauri/
@@ -12439,6 +12796,18 @@ URL:https://eventibergamo.it/evento/2027-01-02-so-pure-alanis-morissette-t
  ribute/
 END:VEVENT
 BEGIN:VEVENT
+UID:2027-01-02-le-bon-bon-in-concerto-torcios@eventibergamo.it
+DTSTAMP:20261225T121400Z
+DTSTART:20270102T203000Z
+DTEND:20270102T223000Z
+SUMMARY:Le Bon Bon in concerto\, Torcio’s
+LOCATION:Villa di Serio
+DESCRIPTION:Prezzo n.d.. Orari e fonte: https://eventibergamo.it/evento/20
+ 27-01-02-le-bon-bon-in-concerto-torcios/
+URL:https://eventibergamo.it/evento/2027-01-02-le-bon-bon-in-concerto-torc
+ ios/
+END:VEVENT
+BEGIN:VEVENT
 UID:2027-01-02-the-duo-that-kicks-off-the-year@eventibergamo.it
 DTSTAMP:20261220T121100Z
 DTSTART:20270102T220000Z
@@ -12560,7 +12929,7 @@ UID:2027-01-03-radio-laura-tributo-a-laura-pausini@eventibergamo.it
 DTSTAMP:20261221T121100Z
 DTSTART:20270103T203000Z
 DTEND:20270103T223000Z
-SUMMARY:Radio Laura - tributo a Laura Pausini
+SUMMARY:Tributo Laura Pausini Radio Laura\, Torcio’s
 LOCATION:Torcio's Live\, via P. Cavalli 53\, Villa di Serio
 DESCRIPTION:Prezzo n.d.. Orari e fonte: https://eventibergamo.it/evento/20
  27-01-03-radio-laura-tributo-a-laura-pausini/
@@ -12732,7 +13101,7 @@ UID:2027-01-05-medicina-crow@eventibergamo.it
 DTSTAMP:20261211T160700Z
 DTSTART:20270105T203000Z
 DTEND:20270105T223000Z
-SUMMARY:Medicina Crow
+SUMMARY:Medicina Crow in concerto\, Torcio’s
 LOCATION:Torcio's Live\, Villa di Serio
 DESCRIPTION:Prezzo n.d.. Orari e fonte: https://eventibergamo.it/evento/20
  27-01-05-medicina-crow/
@@ -12828,5 +13197,43 @@ DESCRIPTION:Ingresso gratis. Orari e fonte: https://eventibergamo.it/event
  o/2027-01-06-concerto-gran-gala-dell-epifania-con-l-orchestra-prelude/
 URL:https://eventibergamo.it/evento/2027-01-06-concerto-gran-gala-dell-epi
  fania-con-l-orchestra-prelude/
+END:VEVENT
+BEGIN:VEVENT
+UID:2027-01-07-alla-scoperta-del-casino-di-san-pellegrino-terme@eventiberg
+ amo.it
+DTSTAMP:20261225T121400Z
+DTSTART:20270107T083000Z
+DTEND:20270107T100000Z
+SUMMARY:Alla Scoperta del Casinò di San Pellegrino Terme
+LOCATION:Casinò Municipale\, San Pellegrino Terme
+DESCRIPTION:7€. Orari e fonte: https://eventibergamo.it/evento/2027-01-0
+ 7-alla-scoperta-del-casino-di-san-pellegrino-terme/
+URL:https://eventibergamo.it/evento/2027-01-07-alla-scoperta-del-casino-di
+ -san-pellegrino-terme/
+END:VEVENT
+BEGIN:VEVENT
+UID:2027-01-07-terza-universita-in-val-gandino-da-gennaio-corsi-di-arte-e@
+ eventibergamo.it
+DTSTAMP:20261225T121400Z
+DTSTART:20270107T085000Z
+DTEND:20270107T105000Z
+SUMMARY:Terza Università in Val Gandino\, da gennaio corsi di arte e 
+LOCATION:Biblioteca Comunale Gandino\, Gandino
+DESCRIPTION:28€. Orari e fonte: https://eventibergamo.it/evento/2027-01-
+ 07-terza-universita-in-val-gandino-da-gennaio-corsi-di-arte-e/
+URL:https://eventibergamo.it/evento/2027-01-07-terza-universita-in-val-gan
+ dino-da-gennaio-corsi-di-arte-e/
+END:VEVENT
+BEGIN:VEVENT
+UID:2027-01-07-tour-liberty-di-san-pellegrino-terme@eventibergamo.it
+DTSTAMP:20261225T121400Z
+DTSTART:20270107T133000Z
+DTEND:20270107T153000Z
+SUMMARY:Tour Liberty di San Pellegrino Terme
+LOCATION:Viale Papa Giovanni XXIII\, San Pellegrino Terme
+DESCRIPTION:15€. Orari e fonte: https://eventibergamo.it/evento/2027-01-
+ 07-tour-liberty-di-san-pellegrino-terme/
+URL:https://eventibergamo.it/evento/2027-01-07-tour-liberty-di-san-pellegr
+ ino-terme/
 END:VEVENT
 END:VCALENDAR

@@ -8,17 +8,6 @@ X-WR-TIMEZONE:Europe/Rome
 REFRESH-INTERVAL;VALUE=DURATION:PT12H
 X-PUBLISHED-TTL:PT12H
 BEGIN:VEVENT
-UID:2026-11-24-tributo-vasco-rossi-vascombriccola@eventibergamo.it
-DTSTAMP:20261124T000000Z
-DTSTART:20261124T203000Z
-DTEND:20261124T223000Z
-SUMMARY:Tributo Vasco Rossi Vascombriccola
-LOCATION:Beer Garden\, Barzana
-DESCRIPTION:Prezzo n.d.. Orari e fonte: https://eventibergamo.it/2026/11/2
- 4-martedi/
-URL:https://eventibergamo.it/2026/11/24-martedi/
-END:VEVENT
-BEGIN:VEVENT
 UID:2026-11-25-gigi-d-alessio-in-concerto@eventibergamo.it
 DTSTAMP:20261125T000000Z
 DTSTART:20261125T200000Z
@@ -3839,7 +3828,7 @@ UID:2026-12-25-jam-session-di-natale@eventibergamo.it
 DTSTAMP:20261211T160700Z
 DTSTART:20261225T190000Z
 DTEND:20261225T210000Z
-SUMMARY:Jam session di Natale
+SUMMARY:Jam Session di Natale\, Druso
 LOCATION:Druso\, Ranica
 DESCRIPTION:Ingresso gratis. Orari e fonte: https://eventibergamo.it/event
  o/2026-12-25-jam-session-di-natale/
@@ -3857,31 +3846,6 @@ DESCRIPTION:Ingresso gratis. Orari e fonte: https://eventibergamo.it/event
 URL:https://eventibergamo.it/evento/2026-12-25-dickies-to-the-party/
 END:VEVENT
 BEGIN:VEVENT
-UID:2026-12-26-serata-karaoke-e-musica-con-stefania-e-luca@eventibergamo.i
- t
-DTSTAMP:20261220T121100Z
-DTSTART;VALUE=DATE:20261226
-DTEND;VALUE=DATE:20261227
-SUMMARY:Serata Karaoke e Musica con Stefania e Luca
-LOCATION:Oasi Fiorita\, Villongo
-DESCRIPTION:Prezzo n.d.. Orari e fonte: https://eventibergamo.it/evento/20
- 26-12-26-serata-karaoke-e-musica-con-stefania-e-luca/
-URL:https://eventibergamo.it/evento/2026-12-26-serata-karaoke-e-musica-con
- -stefania-e-luca/
-END:VEVENT
-BEGIN:VEVENT
-UID:2026-12-26-liscio-con-orchestra-flu-band@eventibergamo.it
-DTSTAMP:20261223T123100Z
-DTSTART;VALUE=DATE:20261226
-DTEND;VALUE=DATE:20261227
-SUMMARY:Liscio con orchestra Flu Band
-LOCATION:Decibel Club\, Chignolo d'Isola
-DESCRIPTION:13€. Orari e fonte: https://eventibergamo.it/evento/2026-12-
- 26-liscio-con-orchestra-flu-band/
-URL:https://eventibergamo.it/evento/2026-12-26-liscio-con-orchestra-flu-ba
- nd/
-END:VEVENT
-BEGIN:VEVENT
 UID:2026-12-26-la-cena-cantata-con-teo@eventibergamo.it
 DTSTAMP:20261224T121600Z
 DTSTART;VALUE=DATE:20261226
@@ -3891,18 +3855,6 @@ LOCATION:Into The Woods\, Torre Boldone
 DESCRIPTION:Prezzo n.d.. Orari e fonte: https://eventibergamo.it/evento/20
  26-12-26-la-cena-cantata-con-teo/
 URL:https://eventibergamo.it/evento/2026-12-26-la-cena-cantata-con-teo/
-END:VEVENT
-BEGIN:VEVENT
-UID:2026-12-26-la-casa-bergamasca-di-babbo-natale@eventibergamo.it
-DTSTAMP:20261213T120700Z
-DTSTART:20261226T130000Z
-DTEND:20261226T170000Z
-SUMMARY:La Casa Bergamasca di Babbo Natale
-LOCATION:Piazza dell’Orologio\, Clusone
-DESCRIPTION:Prezzo n.d.. Orari e fonte: https://eventibergamo.it/evento/20
- 26-12-26-la-casa-bergamasca-di-babbo-natale/
-URL:https://eventibergamo.it/evento/2026-12-26-la-casa-bergamasca-di-babbo
- -natale/
 END:VEVENT
 BEGIN:VEVENT
 UID:2026-12-26-concerto-di-s-stefano@eventibergamo.it
@@ -3925,6 +3877,19 @@ LOCATION:Mercatini di Natale\, Dalmine
 DESCRIPTION:Ingresso gratis. Orari e fonte: https://eventibergamo.it/event
  o/2026-12-26-medicina-crow/
 URL:https://eventibergamo.it/evento/2026-12-26-medicina-crow/
+END:VEVENT
+BEGIN:VEVENT
+UID:2026-12-26-natale-in-balera-santo-stefano-special-edition@eventibergam
+ o.it
+DTSTAMP:20261211T160700Z
+DTSTART:20261226T160000Z
+DTEND:20261226T180000Z
+SUMMARY:Balera di Natale\, Druso
+LOCATION:Druso\, Ranica
+DESCRIPTION:Ingresso gratis. Orari e fonte: https://eventibergamo.it/event
+ o/2026-12-26-natale-in-balera-santo-stefano-special-edition/
+URL:https://eventibergamo.it/evento/2026-12-26-natale-in-balera-santo-stef
+ ano-special-edition/
 END:VEVENT
 BEGIN:VEVENT
 UID:2026-12-26-concerto-di-santo-stefano@eventibergamo.it
@@ -3998,6 +3963,17 @@ URL:https://eventibergamo.it/evento/2026-12-26-nxtmas-nights-the-bonebreak
  ers-e-the-goose-bumps/
 END:VEVENT
 BEGIN:VEVENT
+UID:2026-12-26-colpi-di-soul-discopasta@eventibergamo.it
+DTSTAMP:20261211T160700Z
+DTSTART:20261226T200000Z
+DTEND:20261226T220000Z
+SUMMARY:Colpi di Soul in concerto\, Ink Club
+LOCATION:Ink Club\, Bergamo
+DESCRIPTION:Ingresso gratis. Orari e fonte: https://eventibergamo.it/event
+ o/2026-12-26-colpi-di-soul-discopasta/
+URL:https://eventibergamo.it/evento/2026-12-26-colpi-di-soul-discopasta/
+END:VEVENT
+BEGIN:VEVENT
 UID:2026-12-26-radio-80-cover-band-anni-80@eventibergamo.it
 DTSTAMP:20261211T160700Z
 DTSTART:20261226T203000Z
@@ -4014,8 +3990,8 @@ UID:2026-12-26-tributo-883-cisco-band@eventibergamo.it
 DTSTAMP:20261211T160700Z
 DTSTART:20261226T203000Z
 DTEND:20261226T225900Z
-SUMMARY:Tributo 883 Cisco Band
-LOCATION:OFFICINA DEL LUPPOLO SERIATE (EX BISBOCCIA)\, Seriate
+SUMMARY:Tributo 883 Cisco Band\, Officina del Luppolo
+LOCATION:Officina del Luppolo\, Seriate
 DESCRIPTION:Ingresso gratis. Orari e fonte: https://eventibergamo.it/event
  o/2026-12-26-tributo-883-cisco-band/
 URL:https://eventibergamo.it/evento/2026-12-26-tributo-883-cisco-band/
@@ -4033,16 +4009,52 @@ URL:https://eventibergamo.it/evento/2026-12-26-tributo-vasco-rossi-brivido
  /
 END:VEVENT
 BEGIN:VEVENT
+UID:2026-12-26-radio-80-in-concerto-torcios@eventibergamo.it
+DTSTAMP:20261225T121400Z
+DTSTART:20261226T203000Z
+DTEND:20261226T223000Z
+SUMMARY:Radio 80 in concerto\, Torcio’s
+LOCATION:Villa di Serio
+DESCRIPTION:Prezzo n.d.. Orari e fonte: https://eventibergamo.it/evento/20
+ 26-12-26-radio-80-in-concerto-torcios/
+URL:https://eventibergamo.it/evento/2026-12-26-radio-80-in-concerto-torcio
+ s/
+END:VEVENT
+BEGIN:VEVENT
+UID:2026-12-26-tributo-vasco-rossi-brivido-bar-mento@eventibergamo.it
+DTSTAMP:20261225T121400Z
+DTSTART:20261226T203000Z
+DTEND:20261226T223000Z
+SUMMARY:Tributo Vasco Rossi Brivido\, Bar Mento
+LOCATION:Roncola San Bernardo
+DESCRIPTION:Prezzo n.d.. Orari e fonte: https://eventibergamo.it/evento/20
+ 26-12-26-tributo-vasco-rossi-brivido-bar-mento/
+URL:https://eventibergamo.it/evento/2026-12-26-tributo-vasco-rossi-brivido
+ -bar-mento/
+END:VEVENT
+BEGIN:VEVENT
 UID:2026-12-26-tributo-coldplay-speed-of-sound@eventibergamo.it
 DTSTAMP:20261211T160700Z
 DTSTART:20261226T210000Z
 DTEND:20261226T223000Z
-SUMMARY:Tributo Coldplay Speed of Sound
+SUMMARY:Tributo Coldplay Speed of Sound\, Keller Factory
 LOCATION:Keller Factory\, Curno
 DESCRIPTION:Ingresso gratis. Orari e fonte: https://eventibergamo.it/event
  o/2026-12-26-tributo-coldplay-speed-of-sound/
 URL:https://eventibergamo.it/evento/2026-12-26-tributo-coldplay-speed-of-s
  ound/
+END:VEVENT
+BEGIN:VEVENT
+UID:2026-12-26-liscio-con-orchestra-flu-band@eventibergamo.it
+DTSTAMP:20261223T123100Z
+DTSTART:20261226T210000Z
+DTEND:20261226T230000Z
+SUMMARY:Liscio con orchestra Flu Band
+LOCATION:Decibel Club\, Chignolo d'Isola
+DESCRIPTION:13€. Orari e fonte: https://eventibergamo.it/evento/2026-12-
+ 26-liscio-con-orchestra-flu-band/
+URL:https://eventibergamo.it/evento/2026-12-26-liscio-con-orchestra-flu-ba
+ nd/
 END:VEVENT
 BEGIN:VEVENT
 UID:2026-12-27-natale-che-spettacolo@eventibergamo.it
@@ -4054,18 +4066,6 @@ LOCATION:Dalmine
 DESCRIPTION:Prezzo n.d.. Orari e fonte: https://eventibergamo.it/evento/20
  26-12-27-natale-che-spettacolo/
 URL:https://eventibergamo.it/evento/2026-12-27-natale-che-spettacolo/
-END:VEVENT
-BEGIN:VEVENT
-UID:2026-12-27-la-casa-bergamasca-di-babbo-natale@eventibergamo.it
-DTSTAMP:20261214T121100Z
-DTSTART:20261227T090000Z
-DTEND:20261227T110000Z
-SUMMARY:La Casa Bergamasca di Babbo Natale
-LOCATION:Piazza dell’Orologio\, Clusone
-DESCRIPTION:Prezzo n.d.. Orari e fonte: https://eventibergamo.it/evento/20
- 26-12-27-la-casa-bergamasca-di-babbo-natale/
-URL:https://eventibergamo.it/evento/2026-12-27-la-casa-bergamasca-di-babbo
- -natale/
 END:VEVENT
 BEGIN:VEVENT
 UID:2026-12-27-concerto-di-natale@eventibergamo.it
@@ -4104,9 +4104,9 @@ END:VEVENT
 BEGIN:VEVENT
 UID:2026-12-27-tributo-raffaella-carra-show@eventibergamo.it
 DTSTAMP:20261214T121100Z
-DTSTART:20261227T153000Z
-DTEND:20261227T173000Z
-SUMMARY:Tributo Raffaella Carrà Show
+DTSTART:20261227T180000Z
+DTEND:20261227T200000Z
+SUMMARY:Tributo Raffaella Carrà Show\, Teatro Colognola
 LOCATION:Cineteatro Colognola\, Bergamo
 DESCRIPTION:Prezzo n.d.. Orari e fonte: https://eventibergamo.it/evento/20
  26-12-27-tributo-raffaella-carra-show/
@@ -4159,6 +4159,18 @@ DESCRIPTION:Ingresso gratis. Orari e fonte: https://eventibergamo.it/event
  o/2026-12-27-concerto-la-magia-del-natale/
 URL:https://eventibergamo.it/evento/2026-12-27-concerto-la-magia-del-natal
  e/
+END:VEVENT
+BEGIN:VEVENT
+UID:2026-12-27-circ-xmas-spettacolo-palazzetto@eventibergamo.it
+DTSTAMP:20261225T121400Z
+DTSTART:20261227T193000Z
+DTEND:20261227T213000Z
+SUMMARY:Circ Xmas Spettacolo\, Palazzetto
+LOCATION:Villongo
+DESCRIPTION:Prezzo n.d.. Orari e fonte: https://eventibergamo.it/evento/20
+ 26-12-27-circ-xmas-spettacolo-palazzetto/
+URL:https://eventibergamo.it/evento/2026-12-27-circ-xmas-spettacolo-palazz
+ etto/
 END:VEVENT
 BEGIN:VEVENT
 UID:2026-12-27-silly-symphonies-candlelight@eventibergamo.it
@@ -4236,7 +4248,7 @@ UID:2026-12-27-tributo-883-mondo-max@eventibergamo.it
 DTSTAMP:20261214T121100Z
 DTSTART:20261227T203000Z
 DTEND:20261227T225900Z
-SUMMARY:Mondo Max - tributo a Max Pezzali
+SUMMARY:Tributo 883 Mondo Max\, Torcio’s
 LOCATION:Torcio's Live\, Villa di Serio
 DESCRIPTION:Prezzo n.d.. Orari e fonte: https://eventibergamo.it/evento/20
  26-12-27-tributo-883-mondo-max/
@@ -4247,25 +4259,12 @@ UID:2026-12-27-tambourine-hotel-in-concerto@eventibergamo.it
 DTSTAMP:20261219T122000Z
 DTSTART:20261227T213000Z
 DTEND:20261227T225900Z
-SUMMARY:Tambourine Hotel in concerto
+SUMMARY:Tambourine Hotel in concerto\, Monangi Brew
 LOCATION:Monangi Brew Pub\, Dalmine
 DESCRIPTION:Prezzo n.d.. Orari e fonte: https://eventibergamo.it/evento/20
  26-12-27-tambourine-hotel-in-concerto/
 URL:https://eventibergamo.it/evento/2026-12-27-tambourine-hotel-in-concert
  o/
-END:VEVENT
-BEGIN:VEVENT
-UID:2026-12-28-paolo-winner-musica-anni-80-90-e-2000-karaoke-e-balli@event
- ibergamo.it
-DTSTAMP:20261215T121400Z
-DTSTART:20261228T203000Z
-DTEND:20261228T225900Z
-SUMMARY:Paolo Winner: musica anni 80\, 90 e 2000\, karaoke e balli
-LOCATION:Ranch Cascina del Sole\, via Carducci 6\, Carobbio degli Angeli
-DESCRIPTION:18€. Orari e fonte: https://eventibergamo.it/evento/2026-12-
- 28-paolo-winner-musica-anni-80-90-e-2000-karaoke-e-balli/
-URL:https://eventibergamo.it/evento/2026-12-28-paolo-winner-musica-anni-80
- -90-e-2000-karaoke-e-balli/
 END:VEVENT
 BEGIN:VEVENT
 UID:2026-12-29-cena-cantata-con-tributo-celentano@eventibergamo.it
@@ -4545,6 +4544,18 @@ URL:https://eventibergamo.it/evento/2027-01-02-so-pure-alanis-morissette-t
  ribute/
 END:VEVENT
 BEGIN:VEVENT
+UID:2027-01-02-le-bon-bon-in-concerto-torcios@eventibergamo.it
+DTSTAMP:20261225T121400Z
+DTSTART:20270102T203000Z
+DTEND:20270102T223000Z
+SUMMARY:Le Bon Bon in concerto\, Torcio’s
+LOCATION:Villa di Serio
+DESCRIPTION:Prezzo n.d.. Orari e fonte: https://eventibergamo.it/evento/20
+ 27-01-02-le-bon-bon-in-concerto-torcios/
+URL:https://eventibergamo.it/evento/2027-01-02-le-bon-bon-in-concerto-torc
+ ios/
+END:VEVENT
+BEGIN:VEVENT
 UID:2027-01-02-the-gang-band-live@eventibergamo.it
 DTSTAMP:20261224T121600Z
 DTSTART:20270102T210000Z
@@ -4595,7 +4606,7 @@ UID:2027-01-03-radio-laura-tributo-a-laura-pausini@eventibergamo.it
 DTSTAMP:20261221T121100Z
 DTSTART:20270103T203000Z
 DTEND:20270103T223000Z
-SUMMARY:Radio Laura - tributo a Laura Pausini
+SUMMARY:Tributo Laura Pausini Radio Laura\, Torcio’s
 LOCATION:Torcio's Live\, via P. Cavalli 53\, Villa di Serio
 DESCRIPTION:Prezzo n.d.. Orari e fonte: https://eventibergamo.it/evento/20
  27-01-03-radio-laura-tributo-a-laura-pausini/
@@ -4651,7 +4662,7 @@ UID:2027-01-05-medicina-crow@eventibergamo.it
 DTSTAMP:20261211T160700Z
 DTSTART:20270105T203000Z
 DTEND:20270105T223000Z
-SUMMARY:Medicina Crow
+SUMMARY:Medicina Crow in concerto\, Torcio’s
 LOCATION:Torcio's Live\, Villa di Serio
 DESCRIPTION:Prezzo n.d.. Orari e fonte: https://eventibergamo.it/evento/20
  27-01-05-medicina-crow/

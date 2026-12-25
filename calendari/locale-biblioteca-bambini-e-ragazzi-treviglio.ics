@@ -3,7 +3,7 @@ VERSION:2.0
 PRODID:-//eventibergamo.it//calendari//IT
 CALSCALE:GREGORIAN
 METHOD:PUBLISH
-X-WR-CALNAME:Biblioteca Bambini e Ragazzi\, Treviglio · Eventibergamo
+X-WR-CALNAME:Biblioteca bambini e ragazzi\, Treviglio · Eventibergamo
 X-WR-TIMEZONE:Europe/Rome
 REFRESH-INTERVAL;VALUE=DURATION:PT12H
 X-PUBLISHED-TTL:PT12H
@@ -157,6 +157,18 @@ LOCATION:Biblioteca bambini e ragazzi\, Treviglio
 DESCRIPTION:Ingresso gratis. Orari e fonte: https://eventibergamo.it/event
  o/2027-01-05-pronti-paint-via-digeducati-gennaio-2027/
 URL:https://eventibergamo.it/evento/2027-01-05-pronti-paint-via-digeducati
+ -gennaio-2027/
+END:VEVENT
+BEGIN:VEVENT
+UID:2027-01-07-pronti-paint-via-digeducati-gennaio-2027@eventibergamo.it
+DTSTAMP:20261225T121400Z
+DTSTART:20270107T150000Z
+DTEND:20270107T170000Z
+SUMMARY:Pronti\, Paint… via! | digEducati gennaio 2027
+LOCATION:Biblioteca bambini e ragazzi\, Treviglio
+DESCRIPTION:Ingresso gratis. Orari e fonte: https://eventibergamo.it/event
+ o/2027-01-07-pronti-paint-via-digeducati-gennaio-2027/
+URL:https://eventibergamo.it/evento/2027-01-07-pronti-paint-via-digeducati
  -gennaio-2027/
 END:VEVENT
 END:VCALENDAR

@@ -8,28 +8,6 @@ X-WR-TIMEZONE:Europe/Rome
 REFRESH-INTERVAL;VALUE=DURATION:PT12H
 X-PUBLISHED-TTL:PT12H
 BEGIN:VEVENT
-UID:2026-11-24-camminare-il-mondo@eventibergamo.it
-DTSTAMP:20261124T000000Z
-DTSTART:20261124T194500Z
-DTEND:20261124T214500Z
-SUMMARY:Camminare il mondo
-LOCATION:Sala Civica Mimmo Boninelli\, Mozzo
-DESCRIPTION:Ingresso gratis. Orari e fonte: https://eventibergamo.it/2026/
- 11/24-martedi/
-URL:https://eventibergamo.it/2026/11/24-martedi/
-END:VEVENT
-BEGIN:VEVENT
-UID:2026-11-24-tela-libera-live@eventibergamo.it
-DTSTAMP:20261124T000000Z
-DTSTART:20261124T200000Z
-DTEND:20261124T220000Z
-SUMMARY:Tela Libera live
-LOCATION:Ink Club\, Bergamo
-DESCRIPTION:Ingresso gratis. Orari e fonte: https://eventibergamo.it/2026/
- 11/24-martedi/
-URL:https://eventibergamo.it/2026/11/24-martedi/
-END:VEVENT
-BEGIN:VEVENT
 UID:2026-11-25-queen-latin-night@eventibergamo.it
 DTSTAMP:20261125T000000Z
 DTSTART;VALUE=DATE:20261125
@@ -8999,6 +8977,84 @@ URL:https://eventibergamo.it/evento/2026-12-24-la-banda-dei-babbi-natale-2
  -0/
 END:VEVENT
 BEGIN:VEVENT
+UID:2026-12-25-mostra-natale-all-uncinetto@eventibergamo.it
+DTSTAMP:20261225T121400Z
+DTSTART;VALUE=DATE:20261225
+DTEND;VALUE=DATE:20261226
+SUMMARY:Mostra "Natale all'uncinetto"
+LOCATION:Pro Loco Grumello Del Monte\, Grumello del Monte
+DESCRIPTION:Ingresso gratis. Orari e fonte: https://eventibergamo.it/event
+ o/2026-12-25-mostra-natale-all-uncinetto/
+URL:https://eventibergamo.it/evento/2026-12-25-mostra-natale-all-uncinetto
+ /
+END:VEVENT
+BEGIN:VEVENT
+UID:2026-12-25-mostra-dei-presepi@eventibergamo.it
+DTSTAMP:20261225T121400Z
+DTSTART:20261225T063000Z
+DTEND:20261225T083000Z
+SUMMARY:Mostra dei presepi
+LOCATION:Basilica di San Martino\, Treviglio
+DESCRIPTION:Ingresso gratis. Orari e fonte: https://eventibergamo.it/event
+ o/2026-12-25-mostra-dei-presepi/
+URL:https://eventibergamo.it/evento/2026-12-25-mostra-dei-presepi/
+END:VEVENT
+BEGIN:VEVENT
+UID:2026-12-25-mostra-calendario-d-arte@eventibergamo.it
+DTSTAMP:20261225T121400Z
+DTSTART:20261225T080000Z
+DTEND:20261225T100000Z
+SUMMARY:Mostra Calendario d' Arte
+LOCATION:Palazzo Gallavresi\, Caravaggio
+DESCRIPTION:Ingresso gratis. Orari e fonte: https://eventibergamo.it/event
+ o/2026-12-25-mostra-calendario-d-arte/
+URL:https://eventibergamo.it/evento/2026-12-25-mostra-calendario-d-arte/
+END:VEVENT
+BEGIN:VEVENT
+UID:2026-12-25-trame-alpine@eventibergamo.it
+DTSTAMP:20261225T121400Z
+DTSTART:20261225T090000Z
+DTEND:20261225T110000Z
+SUMMARY:Trame alpine
+LOCATION:Sala Portec\, Clusone
+DESCRIPTION:Ingresso gratis. Orari e fonte: https://eventibergamo.it/event
+ o/2026-12-25-trame-alpine/
+URL:https://eventibergamo.it/evento/2026-12-25-trame-alpine/
+END:VEVENT
+BEGIN:VEVENT
+UID:2026-12-25-mail-art-in-action@eventibergamo.it
+DTSTAMP:20261225T121400Z
+DTSTART:20261225T140000Z
+DTEND:20261225T160000Z
+SUMMARY:Mail Art in action
+LOCATION:Museo dei Tasso e della Storia postale\, Camerata Cornello
+DESCRIPTION:Ingresso gratis. Orari e fonte: https://eventibergamo.it/event
+ o/2026-12-25-mail-art-in-action/
+URL:https://eventibergamo.it/evento/2026-12-25-mail-art-in-action/
+END:VEVENT
+BEGIN:VEVENT
+UID:2026-12-25-l-attesa@eventibergamo.it
+DTSTAMP:20261225T121400Z
+DTSTART:20261225T150000Z
+DTEND:20261225T170000Z
+SUMMARY:L'attesa
+LOCATION:Biblioteca Centro Cultura Tullio Carrara\, Nembro
+DESCRIPTION:Ingresso gratis. Orari e fonte: https://eventibergamo.it/event
+ o/2026-12-25-l-attesa/
+URL:https://eventibergamo.it/evento/2026-12-25-l-attesa/
+END:VEVENT
+BEGIN:VEVENT
+UID:2026-12-25-through-her-lens@eventibergamo.it
+DTSTAMP:20261225T121400Z
+DTSTART:20261225T160000Z
+DTEND:20261225T180000Z
+SUMMARY:Through Her Lens
+LOCATION:The Place\, Bergamo
+DESCRIPTION:Ingresso gratis. Orari e fonte: https://eventibergamo.it/event
+ o/2026-12-25-through-her-lens/
+URL:https://eventibergamo.it/evento/2026-12-25-through-her-lens/
+END:VEVENT
+BEGIN:VEVENT
 UID:2026-12-25-christmas-trash@eventibergamo.it
 DTSTAMP:20261222T121300Z
 DTSTART:20261225T170000Z
@@ -9010,15 +9066,50 @@ DESCRIPTION:Ingresso gratis. Orari e fonte: https://eventibergamo.it/event
 URL:https://eventibergamo.it/evento/2026-12-25-christmas-trash/
 END:VEVENT
 BEGIN:VEVENT
+UID:2026-12-25-krizia@eventibergamo.it
+DTSTAMP:20261225T121400Z
+DTSTART:20261225T170000Z
+DTEND:20261225T190000Z
+SUMMARY:Krizia
+LOCATION:Ex Ateneo - Città Alta\, Bergamo
+DESCRIPTION:Ingresso gratis. Orari e fonte: https://eventibergamo.it/event
+ o/2026-12-25-krizia/
+URL:https://eventibergamo.it/evento/2026-12-25-krizia/
+END:VEVENT
+BEGIN:VEVENT
+UID:2026-12-25-abitare-linverno@eventibergamo.it
+DTSTAMP:20261225T121400Z
+DTSTART:20261225T180000Z
+DTEND:20261225T200000Z
+SUMMARY:Abitare l’inverno
+LOCATION:Amoarte Sofi Gallery\, Bergamo
+DESCRIPTION:Ingresso gratis. Orari e fonte: https://eventibergamo.it/event
+ o/2026-12-25-abitare-linverno/
+URL:https://eventibergamo.it/evento/2026-12-25-abitare-linverno/
+END:VEVENT
+BEGIN:VEVENT
 UID:2026-12-25-jam-session-di-natale@eventibergamo.it
 DTSTAMP:20261211T160700Z
 DTSTART:20261225T190000Z
 DTEND:20261225T210000Z
-SUMMARY:Jam session di Natale
+SUMMARY:Jam Session di Natale\, Druso
 LOCATION:Druso\, Ranica
 DESCRIPTION:Ingresso gratis. Orari e fonte: https://eventibergamo.it/event
  o/2026-12-25-jam-session-di-natale/
 URL:https://eventibergamo.it/evento/2026-12-25-jam-session-di-natale/
+END:VEVENT
+BEGIN:VEVENT
+UID:2026-12-25-esposizione-fotografica-natale-2026-passioni-parallele@even
+ tibergamo.it
+DTSTAMP:20261225T121400Z
+DTSTART:20261225T193000Z
+DTEND:20261225T213000Z
+SUMMARY:Esposizione fotografica Natale 2026 - Passioni parallele.
+LOCATION:Municipio\, Cene
+DESCRIPTION:Ingresso gratis. Orari e fonte: https://eventibergamo.it/event
+ o/2026-12-25-esposizione-fotografica-natale-2026-passioni-parallele/
+URL:https://eventibergamo.it/evento/2026-12-25-esposizione-fotografica-nat
+ ale-2026-passioni-parallele/
 END:VEVENT
 BEGIN:VEVENT
 UID:2026-12-25-dickies-to-the-party@eventibergamo.it
@@ -9035,9 +9126,9 @@ BEGIN:VEVENT
 UID:2026-12-25-il-natale-con-salimei@eventibergamo.it
 DTSTAMP:20261217T121300Z
 DTSTART:20261225T200000Z
-DTEND:20261226T000000Z
-SUMMARY:Il Natale con Salimei
-LOCATION:Mint Lounge\, Chiuduno
+DTEND:20261225T220000Z
+SUMMARY:Serata di Natale
+LOCATION:Mint\, Chiuduno
 DESCRIPTION:Ingresso gratis. Orari e fonte: https://eventibergamo.it/event
  o/2026-12-25-il-natale-con-salimei/
 URL:https://eventibergamo.it/evento/2026-12-25-il-natale-con-salimei/
@@ -9066,16 +9157,15 @@ URL:https://eventibergamo.it/evento/2026-12-25-dopocena-di-natale-con-mium
  iuu-official/
 END:VEVENT
 BEGIN:VEVENT
-UID:2026-12-25-afrodylan-afroraduno-di-natale@eventibergamo.it
-DTSTAMP:20261222T121300Z
+UID:2026-12-25-afro-con-dj-mauri@eventibergamo.it
+DTSTAMP:20261219T122000Z
 DTSTART:20261225T213000Z
 DTEND:20261225T225900Z
-SUMMARY:Afrodylan: Afroraduno di Natale
+SUMMARY:Afro con Dj Mauri\, Discoteca Queen
 LOCATION:Discoteca Queen\, Seriate
 DESCRIPTION:Ingresso gratis. Orari e fonte: https://eventibergamo.it/event
- o/2026-12-25-afrodylan-afroraduno-di-natale/
-URL:https://eventibergamo.it/evento/2026-12-25-afrodylan-afroraduno-di-nat
- ale/
+ o/2026-12-25-afro-con-dj-mauri/
+URL:https://eventibergamo.it/evento/2026-12-25-afro-con-dj-mauri/
 END:VEVENT
 BEGIN:VEVENT
 UID:2026-12-25-djset-by-dj-pazzini-con-andre-scrooge-natale@eventibergamo.
@@ -9089,17 +9179,6 @@ DESCRIPTION:Ingresso gratis. Orari e fonte: https://eventibergamo.it/event
  o/2026-12-25-djset-by-dj-pazzini-con-andre-scrooge-natale/
 URL:https://eventibergamo.it/evento/2026-12-25-djset-by-dj-pazzini-con-and
  re-scrooge-natale/
-END:VEVENT
-BEGIN:VEVENT
-UID:2026-12-26-saturday-vibes@eventibergamo.it
-DTSTAMP:20261224T121600Z
-DTSTART;VALUE=DATE:20261226
-DTEND;VALUE=DATE:20261227
-SUMMARY:Saturday Vibes
-LOCATION:Cafeteria\, Treviolo
-DESCRIPTION:Ingresso gratis. Orari e fonte: https://eventibergamo.it/event
- o/2026-12-26-saturday-vibes/
-URL:https://eventibergamo.it/evento/2026-12-26-saturday-vibes/
 END:VEVENT
 BEGIN:VEVENT
 UID:2026-12-26-il-bello-il-buono-e-il-bio@eventibergamo.it
@@ -9169,12 +9248,23 @@ DESCRIPTION:Ingresso gratis. Orari e fonte: https://eventibergamo.it/event
 URL:https://eventibergamo.it/evento/2026-12-26-medicina-crow/
 END:VEVENT
 BEGIN:VEVENT
+UID:2026-12-26-apres-ski-mirko-e-mauri@eventibergamo.it
+DTSTAMP:20261212T121000Z
+DTSTART:20261226T160000Z
+DTEND:20261226T220000Z
+SUMMARY:Après-ski: Mirko e Mauri
+LOCATION:Baita Belfud\, Foppolo
+DESCRIPTION:Ingresso gratis. Orari e fonte: https://eventibergamo.it/event
+ o/2026-12-26-apres-ski-mirko-e-mauri/
+URL:https://eventibergamo.it/evento/2026-12-26-apres-ski-mirko-e-mauri/
+END:VEVENT
+BEGIN:VEVENT
 UID:2026-12-26-natale-in-balera-santo-stefano-special-edition@eventibergam
  o.it
 DTSTAMP:20261211T160700Z
-DTSTART:20261226T163000Z
-DTEND:20261227T000000Z
-SUMMARY:Natale in Balera: Santo Stefano Special Edition
+DTSTART:20261226T160000Z
+DTEND:20261226T180000Z
+SUMMARY:Balera di Natale\, Druso
 LOCATION:Druso\, Ranica
 DESCRIPTION:Ingresso gratis. Orari e fonte: https://eventibergamo.it/event
  o/2026-12-26-natale-in-balera-santo-stefano-special-edition/
@@ -9242,6 +9332,17 @@ URL:https://eventibergamo.it/evento/2026-12-26-santo-stefano-con-joebalo-e
  -toolab/
 END:VEVENT
 BEGIN:VEVENT
+UID:2026-12-26-colpi-di-soul-discopasta@eventibergamo.it
+DTSTAMP:20261211T160700Z
+DTSTART:20261226T200000Z
+DTEND:20261226T220000Z
+SUMMARY:Colpi di Soul in concerto\, Ink Club
+LOCATION:Ink Club\, Bergamo
+DESCRIPTION:Ingresso gratis. Orari e fonte: https://eventibergamo.it/event
+ o/2026-12-26-colpi-di-soul-discopasta/
+URL:https://eventibergamo.it/evento/2026-12-26-colpi-di-soul-discopasta/
+END:VEVENT
+BEGIN:VEVENT
 UID:2026-12-26-radio-80-cover-band-anni-80@eventibergamo.it
 DTSTAMP:20261211T160700Z
 DTSTART:20261226T203000Z
@@ -9258,8 +9359,8 @@ UID:2026-12-26-tributo-883-cisco-band@eventibergamo.it
 DTSTAMP:20261211T160700Z
 DTSTART:20261226T203000Z
 DTEND:20261226T225900Z
-SUMMARY:Tributo 883 Cisco Band
-LOCATION:OFFICINA DEL LUPPOLO SERIATE (EX BISBOCCIA)\, Seriate
+SUMMARY:Tributo 883 Cisco Band\, Officina del Luppolo
+LOCATION:Officina del Luppolo\, Seriate
 DESCRIPTION:Ingresso gratis. Orari e fonte: https://eventibergamo.it/event
  o/2026-12-26-tributo-883-cisco-band/
 URL:https://eventibergamo.it/evento/2026-12-26-tributo-883-cisco-band/
@@ -9274,17 +9375,6 @@ LOCATION:Street 89\, Bolgare
 DESCRIPTION:Ingresso gratis. Orari e fonte: https://eventibergamo.it/event
  o/2026-12-26-afro-music-con-dj-pedros/
 URL:https://eventibergamo.it/evento/2026-12-26-afro-music-con-dj-pedros/
-END:VEVENT
-BEGIN:VEVENT
-UID:2026-12-26-colpi-di-soul-discopasta@eventibergamo.it
-DTSTAMP:20261211T160700Z
-DTSTART:20261226T210000Z
-DTEND:20261227T010000Z
-SUMMARY:Colpi di Soul & Discopasta
-LOCATION:Ink Club\, Bergamo
-DESCRIPTION:Ingresso gratis. Orari e fonte: https://eventibergamo.it/event
- o/2026-12-26-colpi-di-soul-discopasta/
-URL:https://eventibergamo.it/evento/2026-12-26-colpi-di-soul-discopasta/
 END:VEVENT
 BEGIN:VEVENT
 UID:2026-12-26-side-a-vinyl-sessions-alexc@eventibergamo.it
@@ -9303,7 +9393,7 @@ UID:2026-12-26-tributo-coldplay-speed-of-sound@eventibergamo.it
 DTSTAMP:20261211T160700Z
 DTSTART:20261226T210000Z
 DTEND:20261226T223000Z
-SUMMARY:Tributo Coldplay Speed of Sound
+SUMMARY:Tributo Coldplay Speed of Sound\, Keller Factory
 LOCATION:Keller Factory\, Curno
 DESCRIPTION:Ingresso gratis. Orari e fonte: https://eventibergamo.it/event
  o/2026-12-26-tributo-coldplay-speed-of-sound/
@@ -9322,12 +9412,34 @@ DESCRIPTION:Ingresso gratis. Orari e fonte: https://eventibergamo.it/event
 URL:https://eventibergamo.it/evento/2026-12-26-iconik-and-rezen/
 END:VEVENT
 BEGIN:VEVENT
+UID:2026-12-26-saturday-vibes@eventibergamo.it
+DTSTAMP:20261224T121600Z
+DTSTART:20261226T210000Z
+DTEND:20261227T010000Z
+SUMMARY:Saturday Vibes
+LOCATION:Cafeteria\, Treviolo
+DESCRIPTION:Ingresso gratis. Orari e fonte: https://eventibergamo.it/event
+ o/2026-12-26-saturday-vibes/
+URL:https://eventibergamo.it/evento/2026-12-26-saturday-vibes/
+END:VEVENT
+BEGIN:VEVENT
+UID:2026-12-26-talk@eventibergamo.it
+DTSTAMP:20261225T121400Z
+DTSTART:20261226T210000Z
+DTEND:20261227T000000Z
+SUMMARY:Talk
+LOCATION:Karma Lounge\, Treviolo
+DESCRIPTION:Ingresso gratis. Orari e fonte: https://eventibergamo.it/event
+ o/2026-12-26-talk/
+URL:https://eventibergamo.it/evento/2026-12-26-talk/
+END:VEVENT
+BEGIN:VEVENT
 UID:2026-12-26-erci-dj@eventibergamo.it
 DTSTAMP:20261216T121400Z
 DTSTART:20261226T213000Z
 DTEND:20261226T225900Z
-SUMMARY:Erci DJ
-LOCATION:Baia\, Brignano Gera d'Adda
+SUMMARY:Musica Hit Commerciale con Dj Erci\, Baia del Re
+LOCATION:Baia del Re\, Brignano Gera d'Adda
 DESCRIPTION:Ingresso gratis. Orari e fonte: https://eventibergamo.it/event
  o/2026-12-26-erci-dj/
 URL:https://eventibergamo.it/evento/2026-12-26-erci-dj/
@@ -9389,6 +9501,17 @@ DESCRIPTION:Ingresso gratis. Orari e fonte: https://eventibergamo.it/event
  o/2026-12-27-mercatino-dell-antiquariato-e-dell-ingegno-italiano/
 URL:https://eventibergamo.it/evento/2026-12-27-mercatino-dell-antiquariato
  -e-dell-ingegno-italiano/
+END:VEVENT
+BEGIN:VEVENT
+UID:2026-12-27-brunch-dj-set@eventibergamo.it
+DTSTAMP:20261225T121400Z
+DTSTART:20261227T100000Z
+DTEND:20261227T140000Z
+SUMMARY:Brunch & dj set
+LOCATION:Brina Bistrot\, Brignano Gera d'Adda
+DESCRIPTION:Ingresso gratis. Orari e fonte: https://eventibergamo.it/event
+ o/2026-12-27-brunch-dj-set/
+URL:https://eventibergamo.it/evento/2026-12-27-brunch-dj-set/
 END:VEVENT
 BEGIN:VEVENT
 UID:2026-12-27-almenno-san-bartolomeo-nell-atmosfera-del-natale-tra-storia
@@ -10211,5 +10334,29 @@ LOCATION:Chiesa Cenacolo\, Osio Sotto
 DESCRIPTION:Ingresso gratis. Orari e fonte: https://eventibergamo.it/event
  o/2027-01-06-l-infinitamente-piccolo/
 URL:https://eventibergamo.it/evento/2027-01-06-l-infinitamente-piccolo/
+END:VEVENT
+BEGIN:VEVENT
+UID:2027-01-07-pronti-paint-via-digeducati-gennaio-2027@eventibergamo.it
+DTSTAMP:20261225T121400Z
+DTSTART:20270107T150000Z
+DTEND:20270107T170000Z
+SUMMARY:Pronti\, Paint… via! | digEducati gennaio 2027
+LOCATION:Biblioteca bambini e ragazzi\, Treviglio
+DESCRIPTION:Ingresso gratis. Orari e fonte: https://eventibergamo.it/event
+ o/2027-01-07-pronti-paint-via-digeducati-gennaio-2027/
+URL:https://eventibergamo.it/evento/2027-01-07-pronti-paint-via-digeducati
+ -gennaio-2027/
+END:VEVENT
+BEGIN:VEVENT
+UID:2027-01-07-made-in-bergamo-gli-artisti-di-bergamo@eventibergamo.it
+DTSTAMP:20261225T121400Z
+DTSTART:20270107T194500Z
+DTEND:20270107T214500Z
+SUMMARY:Made in Bergamo gli artisti di Bergamo
+LOCATION:Biblioteca Civica Rita Levi Montalcini\, Dalmine
+DESCRIPTION:Ingresso gratis. Orari e fonte: https://eventibergamo.it/event
+ o/2027-01-07-made-in-bergamo-gli-artisti-di-bergamo/
+URL:https://eventibergamo.it/evento/2027-01-07-made-in-bergamo-gli-artisti
+ -di-bergamo/
 END:VEVENT
 END:VCALENDAR

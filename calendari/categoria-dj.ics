@@ -8,17 +8,6 @@ X-WR-TIMEZONE:Europe/Rome
 REFRESH-INTERVAL;VALUE=DURATION:PT12H
 X-PUBLISHED-TTL:PT12H
 BEGIN:VEVENT
-UID:2026-11-24-martedi-latino-americano@eventibergamo.it
-DTSTAMP:20261124T000000Z
-DTSTART;VALUE=DATE:20261124
-DTEND;VALUE=DATE:20261125
-SUMMARY:Martedì latino americano
-LOCATION:OpenSpace Discoteque\, Curno
-DESCRIPTION:Prezzo n.d.. Orari e fonte: https://eventibergamo.it/2026/11/2
- 4-martedi/
-URL:https://eventibergamo.it/2026/11/24-martedi/
-END:VEVENT
-BEGIN:VEVENT
 UID:2026-11-25-queen-latin-night@eventibergamo.it
 DTSTAMP:20261125T000000Z
 DTSTART;VALUE=DATE:20261125
@@ -5017,6 +5006,18 @@ DESCRIPTION:Prezzo n.d.. Orari e fonte: https://eventibergamo.it/evento/20
 URL:https://eventibergamo.it/evento/2026-12-25-miu-miuu/
 END:VEVENT
 BEGIN:VEVENT
+UID:2026-12-25-afrodylan-afroraduno-di-natale@eventibergamo.it
+DTSTAMP:20261222T121300Z
+DTSTART;VALUE=DATE:20261225
+DTEND;VALUE=DATE:20261226
+SUMMARY:Afrodylan: Afroraduno di Natale
+LOCATION:Discoteca Queen\, Seriate
+DESCRIPTION:Prezzo n.d.. Orari e fonte: https://eventibergamo.it/evento/20
+ 26-12-25-afrodylan-afroraduno-di-natale/
+URL:https://eventibergamo.it/evento/2026-12-25-afrodylan-afroraduno-di-nat
+ ale/
+END:VEVENT
+BEGIN:VEVENT
 UID:2026-12-25-hidden-hell@eventibergamo.it
 DTSTAMP:20261211T160700Z
 DTSTART:20261225T230000Z
@@ -5032,7 +5033,7 @@ UID:2026-12-25-musica-con-dj-fun@eventibergamo.it
 DTSTAMP:20261219T122000Z
 DTSTART:20261225T170000Z
 DTEND:20261225T225900Z
-SUMMARY:Musica con Dj Fun
+SUMMARY:Musica con Dj Fun\, Iride
 LOCATION:Caffetteria Iride di Boni Erika\, Ponte Nossa
 DESCRIPTION:Prezzo n.d.. Orari e fonte: https://eventibergamo.it/evento/20
  26-12-25-musica-con-dj-fun/
@@ -5050,15 +5051,16 @@ DESCRIPTION:Ingresso gratis. Orari e fonte: https://eventibergamo.it/event
 URL:https://eventibergamo.it/evento/2026-12-25-christmas-trash/
 END:VEVENT
 BEGIN:VEVENT
-UID:2026-12-25-il-natale-con-salimei@eventibergamo.it
-DTSTAMP:20261217T121300Z
-DTSTART:20261225T200000Z
-DTEND:20261226T000000Z
-SUMMARY:Il Natale con Salimei
-LOCATION:Mint Lounge\, Chiuduno
-DESCRIPTION:Ingresso gratis. Orari e fonte: https://eventibergamo.it/event
- o/2026-12-25-il-natale-con-salimei/
-URL:https://eventibergamo.it/evento/2026-12-25-il-natale-con-salimei/
+UID:2026-12-25-musica-con-dj-albert-do-siciliano@eventibergamo.it
+DTSTAMP:20261225T121400Z
+DTSTART:20261225T203000Z
+DTEND:20261226T003000Z
+SUMMARY:Musica con Dj Albert\, Do Siciliano
+LOCATION:Dó Siciliano\, Pontirolo Nuovo
+DESCRIPTION:Prezzo n.d.. Orari e fonte: https://eventibergamo.it/evento/20
+ 26-12-25-musica-con-dj-albert-do-siciliano/
+URL:https://eventibergamo.it/evento/2026-12-25-musica-con-dj-albert-do-sic
+ iliano/
 END:VEVENT
 BEGIN:VEVENT
 UID:2026-12-25-revival-con-dj-stefanone@eventibergamo.it
@@ -5076,7 +5078,7 @@ UID:2026-12-25-afro-con-djs-vavi-valo@eventibergamo.it
 DTSTAMP:20261219T122000Z
 DTSTART:20261225T210000Z
 DTEND:20261225T225900Z
-SUMMARY:Afro con Dj’s Vavi Valo
+SUMMARY:Afro con Dj’s Vavi Valo\, Miri
 LOCATION:Miri – Sant’Omobono Terme\, Sant'Omobono Terme
 DESCRIPTION:Prezzo n.d.. Orari e fonte: https://eventibergamo.it/evento/20
  26-12-25-afro-con-djs-vavi-valo/
@@ -5130,16 +5132,40 @@ URL:https://eventibergamo.it/evento/2026-12-25-dopocena-di-natale-con-mium
  iuu-official/
 END:VEVENT
 BEGIN:VEVENT
-UID:2026-12-25-afrodylan-afroraduno-di-natale@eventibergamo.it
-DTSTAMP:20261222T121300Z
+UID:2026-12-25-latinoamericano-con-dj-valerio-e-negrito-discoteca-decibel@
+ eventibergamo.it
+DTSTAMP:20261225T121400Z
+DTSTART:20261225T210000Z
+DTEND:20261226T010000Z
+SUMMARY:LatinoAmericano con Dj Valerio e Negrito\, Discoteca Decibel
+LOCATION:Chignolo d'Isola
+DESCRIPTION:Prezzo n.d.. Orari e fonte: https://eventibergamo.it/evento/20
+ 26-12-25-latinoamericano-con-dj-valerio-e-negrito-discoteca-decibel/
+URL:https://eventibergamo.it/evento/2026-12-25-latinoamericano-con-dj-vale
+ rio-e-negrito-discoteca-decibel/
+END:VEVENT
+BEGIN:VEVENT
+UID:2026-12-25-musica-con-dj-paolo-security-punto-di-fuga@eventibergamo.it
+DTSTAMP:20261225T121400Z
+DTSTART:20261225T210000Z
+DTEND:20261226T010000Z
+SUMMARY:Musica con Dj Paolo Security\, Punto di Fuga
+LOCATION:Bergamo
+DESCRIPTION:Prezzo n.d.. Orari e fonte: https://eventibergamo.it/evento/20
+ 26-12-25-musica-con-dj-paolo-security-punto-di-fuga/
+URL:https://eventibergamo.it/evento/2026-12-25-musica-con-dj-paolo-securit
+ y-punto-di-fuga/
+END:VEVENT
+BEGIN:VEVENT
+UID:2026-12-25-afro-con-dj-mauri@eventibergamo.it
+DTSTAMP:20261219T122000Z
 DTSTART:20261225T213000Z
 DTEND:20261225T225900Z
-SUMMARY:Afrodylan: Afroraduno di Natale
+SUMMARY:Afro con Dj Mauri\, Discoteca Queen
 LOCATION:Discoteca Queen\, Seriate
 DESCRIPTION:Ingresso gratis. Orari e fonte: https://eventibergamo.it/event
- o/2026-12-25-afrodylan-afroraduno-di-natale/
-URL:https://eventibergamo.it/evento/2026-12-25-afrodylan-afroraduno-di-nat
- ale/
+ o/2026-12-25-afro-con-dj-mauri/
+URL:https://eventibergamo.it/evento/2026-12-25-afro-con-dj-mauri/
 END:VEVENT
 BEGIN:VEVENT
 UID:2026-12-25-djset-by-dj-pazzini-con-andre-scrooge-natale@eventibergamo.
@@ -5155,10 +5181,22 @@ URL:https://eventibergamo.it/evento/2026-12-25-djset-by-dj-pazzini-con-and
  re-scrooge-natale/
 END:VEVENT
 BEGIN:VEVENT
+UID:2026-12-25-latinoamericano-christmas-party-khale@eventibergamo.it
+DTSTAMP:20261225T121400Z
+DTSTART:20261225T213000Z
+DTEND:20261226T013000Z
+SUMMARY:LatinoAmericano Christmas Party\, Khalè
+LOCATION:Curno
+DESCRIPTION:Prezzo n.d.. Orari e fonte: https://eventibergamo.it/evento/20
+ 26-12-25-latinoamericano-christmas-party-khale/
+URL:https://eventibergamo.it/evento/2026-12-25-latinoamericano-christmas-p
+ arty-khale/
+END:VEVENT
+BEGIN:VEVENT
 UID:2026-12-25-christmas-night-curno@eventibergamo.it
 DTSTAMP:20261221T121100Z
 DTSTART:20261225T220000Z
-DTEND:20261226T020000Z
+DTEND:20261226T030000Z
 SUMMARY:Christmas Night
 LOCATION:CaPoGiRo Joy Club\, Curno
 DESCRIPTION:Da 20€. Orari e fonte: https://eventibergamo.it/evento/2026-
@@ -5180,7 +5218,7 @@ BEGIN:VEVENT
 UID:2026-12-25-viper@eventibergamo.it
 DTSTAMP:20261211T160700Z
 DTSTART:20261225T220000Z
-DTEND:20261226T020000Z
+DTEND:20261226T030000Z
 SUMMARY:Viper
 LOCATION:Bobadilla\, Dalmine
 DESCRIPTION:Da 10€. Orari e fonte: https://eventibergamo.it/evento/2026-
@@ -5288,17 +5326,6 @@ DESCRIPTION:Prezzo n.d.. Orari e fonte: https://eventibergamo.it/evento/20
 URL:https://eventibergamo.it/evento/2026-12-26-aperi-single/
 END:VEVENT
 BEGIN:VEVENT
-UID:2026-12-26-saturday-vibes@eventibergamo.it
-DTSTAMP:20261224T121600Z
-DTSTART;VALUE=DATE:20261226
-DTEND;VALUE=DATE:20261227
-SUMMARY:Saturday Vibes
-LOCATION:Cafeteria\, Treviolo
-DESCRIPTION:Ingresso gratis. Orari e fonte: https://eventibergamo.it/event
- o/2026-12-26-saturday-vibes/
-URL:https://eventibergamo.it/evento/2026-12-26-saturday-vibes/
-END:VEVENT
-BEGIN:VEVENT
 UID:2026-12-26-trap-hip-hop-ultima-serata-dell-anno@eventibergamo.it
 DTSTAMP:20261224T121600Z
 DTSTART;VALUE=DATE:20261226
@@ -5320,6 +5347,17 @@ LOCATION:Nikita\, Grumello del Monte
 DESCRIPTION:Prezzo n.d.. Orari e fonte: https://eventibergamo.it/evento/20
  26-12-26-maracaibo-official/
 URL:https://eventibergamo.it/evento/2026-12-26-maracaibo-official/
+END:VEVENT
+BEGIN:VEVENT
+UID:2026-12-26-winter-holidays-apres-ski@eventibergamo.it
+DTSTAMP:20261225T121400Z
+DTSTART;VALUE=DATE:20261226
+DTEND;VALUE=DATE:20261227
+SUMMARY:Winter Holidays Apres-Ski
+LOCATION:Baita Belfud\, Foppolo
+DESCRIPTION:Prezzo n.d.. Orari e fonte: https://eventibergamo.it/evento/20
+ 26-12-26-winter-holidays-apres-ski/
+URL:https://eventibergamo.it/evento/2026-12-26-winter-holidays-apres-ski/
 END:VEVENT
 BEGIN:VEVENT
 UID:2026-12-26-alla-discoteca-nikita@eventibergamo.it
@@ -5355,28 +5393,26 @@ DESCRIPTION:Da 15€. Orari e fonte: https://eventibergamo.it/evento/2026-
 URL:https://eventibergamo.it/evento/2026-12-26-cheri/
 END:VEVENT
 BEGIN:VEVENT
+UID:2026-12-26-crma@eventibergamo.it
+DTSTAMP:20261225T121400Z
+DTSTART:20261226T230000Z
+DTEND:20261227T030000Z
+SUMMARY:Crøma
+LOCATION:Zero Club\, Bergamo
+DESCRIPTION:Prezzo n.d.. Orari e fonte: https://eventibergamo.it/evento/20
+ 26-12-26-crma/
+URL:https://eventibergamo.it/evento/2026-12-26-crma/
+END:VEVENT
+BEGIN:VEVENT
 UID:2026-12-26-apres-ski-mirko-e-mauri@eventibergamo.it
 DTSTAMP:20261212T121000Z
 DTSTART:20261226T160000Z
 DTEND:20261226T220000Z
 SUMMARY:Après-ski: Mirko e Mauri
 LOCATION:Baita Belfud\, Foppolo
-DESCRIPTION:Prezzo n.d.. Orari e fonte: https://eventibergamo.it/evento/20
- 26-12-26-apres-ski-mirko-e-mauri/
-URL:https://eventibergamo.it/evento/2026-12-26-apres-ski-mirko-e-mauri/
-END:VEVENT
-BEGIN:VEVENT
-UID:2026-12-26-natale-in-balera-santo-stefano-special-edition@eventibergam
- o.it
-DTSTAMP:20261211T160700Z
-DTSTART:20261226T163000Z
-DTEND:20261227T000000Z
-SUMMARY:Natale in Balera: Santo Stefano Special Edition
-LOCATION:Druso\, Ranica
 DESCRIPTION:Ingresso gratis. Orari e fonte: https://eventibergamo.it/event
- o/2026-12-26-natale-in-balera-santo-stefano-special-edition/
-URL:https://eventibergamo.it/evento/2026-12-26-natale-in-balera-santo-stef
- ano-special-edition/
+ o/2026-12-26-apres-ski-mirko-e-mauri/
+URL:https://eventibergamo.it/evento/2026-12-26-apres-ski-mirko-e-mauri/
 END:VEVENT
 BEGIN:VEVENT
 UID:2026-12-26-utopia-x-tassino@eventibergamo.it
@@ -5414,6 +5450,17 @@ URL:https://eventibergamo.it/evento/2026-12-26-pull-up-saturday-night-mode
  /
 END:VEVENT
 BEGIN:VEVENT
+UID:2026-12-26-brina-pasticceria-dj-set@eventibergamo.it
+DTSTAMP:20261225T121400Z
+DTSTART:20261226T200000Z
+DTEND:20261227T000000Z
+SUMMARY:Brina Pasticceria: Dj set
+LOCATION:Brina Pasticceria\, Cologno al Serio
+DESCRIPTION:Prezzo n.d.. Orari e fonte: https://eventibergamo.it/evento/20
+ 26-12-26-brina-pasticceria-dj-set/
+URL:https://eventibergamo.it/evento/2026-12-26-brina-pasticceria-dj-set/
+END:VEVENT
+BEGIN:VEVENT
 UID:2026-12-26-afro-music-con-dj-pedros@eventibergamo.it
 DTSTAMP:20261219T122000Z
 DTSTART:20261226T203000Z
@@ -5425,22 +5472,11 @@ DESCRIPTION:Ingresso gratis. Orari e fonte: https://eventibergamo.it/event
 URL:https://eventibergamo.it/evento/2026-12-26-afro-music-con-dj-pedros/
 END:VEVENT
 BEGIN:VEVENT
-UID:2026-12-26-colpi-di-soul-discopasta@eventibergamo.it
-DTSTAMP:20261211T160700Z
-DTSTART:20261226T210000Z
-DTEND:20261227T010000Z
-SUMMARY:Colpi di Soul & Discopasta
-LOCATION:Ink Club\, Bergamo
-DESCRIPTION:Ingresso gratis. Orari e fonte: https://eventibergamo.it/event
- o/2026-12-26-colpi-di-soul-discopasta/
-URL:https://eventibergamo.it/evento/2026-12-26-colpi-di-soul-discopasta/
-END:VEVENT
-BEGIN:VEVENT
 UID:2026-12-26-afro-story-con-dj-mauri@eventibergamo.it
 DTSTAMP:20261211T160700Z
 DTSTART:20261226T210000Z
 DTEND:20261226T225900Z
-SUMMARY:Afro story con Dj Mauri
+SUMMARY:Afro story con Dj Mauri\, Punto di Fuga
 LOCATION:PDF Motociclette\, Bergamo
 DESCRIPTION:Prezzo n.d.. Orari e fonte: https://eventibergamo.it/evento/20
  26-12-26-afro-story-con-dj-mauri/
@@ -5504,12 +5540,72 @@ DESCRIPTION:Da 10€. Orari e fonte: https://eventibergamo.it/evento/2026-
 URL:https://eventibergamo.it/evento/2026-12-26-christmas-is-over/
 END:VEVENT
 BEGIN:VEVENT
+UID:2026-12-26-saturday-vibes@eventibergamo.it
+DTSTAMP:20261224T121600Z
+DTSTART:20261226T210000Z
+DTEND:20261227T010000Z
+SUMMARY:Saturday Vibes
+LOCATION:Cafeteria\, Treviolo
+DESCRIPTION:Ingresso gratis. Orari e fonte: https://eventibergamo.it/event
+ o/2026-12-26-saturday-vibes/
+URL:https://eventibergamo.it/evento/2026-12-26-saturday-vibes/
+END:VEVENT
+BEGIN:VEVENT
+UID:2026-12-26-latinoamericano-con-dj-silva-amadeus@eventibergamo.it
+DTSTAMP:20261225T121400Z
+DTSTART:20261226T210000Z
+DTEND:20261227T010000Z
+SUMMARY:LatinoAmericano con Dj Silva\, Amadeus
+LOCATION:Urgnano
+DESCRIPTION:Prezzo n.d.. Orari e fonte: https://eventibergamo.it/evento/20
+ 26-12-26-latinoamericano-con-dj-silva-amadeus/
+URL:https://eventibergamo.it/evento/2026-12-26-latinoamericano-con-dj-silv
+ a-amadeus/
+END:VEVENT
+BEGIN:VEVENT
+UID:2026-12-26-latinoamericano-con-dj-steve-romei-discoteca-decibel@eventi
+ bergamo.it
+DTSTAMP:20261225T121400Z
+DTSTART:20261226T210000Z
+DTEND:20261227T010000Z
+SUMMARY:LatinoAmericano con Dj Steve Romei\, Discoteca Decibel
+LOCATION:Chignolo d'Isola
+DESCRIPTION:Prezzo n.d.. Orari e fonte: https://eventibergamo.it/evento/20
+ 26-12-26-latinoamericano-con-dj-steve-romei-discoteca-decibel/
+URL:https://eventibergamo.it/evento/2026-12-26-latinoamericano-con-dj-stev
+ e-romei-discoteca-decibel/
+END:VEVENT
+BEGIN:VEVENT
+UID:2026-12-26-musica-vinile-con-dj-alexc-croissanteria-lab@eventibergamo.
+ it
+DTSTAMP:20261225T121400Z
+DTSTART:20261226T210000Z
+DTEND:20261227T010000Z
+SUMMARY:Musica Vinile con Dj AlexC\, Croissanteria Lab
+LOCATION:Carobbio degli Angeli
+DESCRIPTION:Prezzo n.d.. Orari e fonte: https://eventibergamo.it/evento/20
+ 26-12-26-musica-vinile-con-dj-alexc-croissanteria-lab/
+URL:https://eventibergamo.it/evento/2026-12-26-musica-vinile-con-dj-alexc-
+ croissanteria-lab/
+END:VEVENT
+BEGIN:VEVENT
+UID:2026-12-26-talk@eventibergamo.it
+DTSTAMP:20261225T121400Z
+DTSTART:20261226T210000Z
+DTEND:20261227T000000Z
+SUMMARY:Talk
+LOCATION:Karma Lounge\, Treviolo
+DESCRIPTION:Ingresso gratis. Orari e fonte: https://eventibergamo.it/event
+ o/2026-12-26-talk/
+URL:https://eventibergamo.it/evento/2026-12-26-talk/
+END:VEVENT
+BEGIN:VEVENT
 UID:2026-12-26-erci-dj@eventibergamo.it
 DTSTAMP:20261216T121400Z
 DTSTART:20261226T213000Z
 DTEND:20261226T225900Z
-SUMMARY:Erci DJ
-LOCATION:Baia\, Brignano Gera d'Adda
+SUMMARY:Musica Hit Commerciale con Dj Erci\, Baia del Re
+LOCATION:Baia del Re\, Brignano Gera d'Adda
 DESCRIPTION:Ingresso gratis. Orari e fonte: https://eventibergamo.it/event
  o/2026-12-26-erci-dj/
 URL:https://eventibergamo.it/evento/2026-12-26-erci-dj/
@@ -5524,6 +5620,17 @@ LOCATION:Jam Live Studio\, Nembro
 DESCRIPTION:Ingresso gratis. Orari e fonte: https://eventibergamo.it/event
  o/2026-12-26-djset-by-dj-dach/
 URL:https://eventibergamo.it/evento/2026-12-26-djset-by-dj-dach/
+END:VEVENT
+BEGIN:VEVENT
+UID:2026-12-26-afro-con-dj-nello-gas-beer@eventibergamo.it
+DTSTAMP:20261225T121400Z
+DTSTART:20261226T214500Z
+DTEND:20261227T014500Z
+SUMMARY:Afro con Dj Nello\, Gas Beer
+LOCATION:Gas Beer\, Fiorano al Serio
+DESCRIPTION:Prezzo n.d.. Orari e fonte: https://eventibergamo.it/evento/20
+ 26-12-26-afro-con-dj-nello-gas-beer/
+URL:https://eventibergamo.it/evento/2026-12-26-afro-con-dj-nello-gas-beer/
 END:VEVENT
 BEGIN:VEVENT
 UID:2026-12-26-after-christmas-night@eventibergamo.it
@@ -5562,7 +5669,7 @@ BEGIN:VEVENT
 UID:2026-12-26-urban-og@eventibergamo.it
 DTSTAMP:20261211T160700Z
 DTSTART:20261226T220000Z
-DTEND:20261227T020000Z
+DTEND:20261227T030000Z
 SUMMARY:Urban OG
 LOCATION:Bobadilla\, Dalmine
 DESCRIPTION:Da 15€. Orari e fonte: https://eventibergamo.it/evento/2026-
@@ -5607,7 +5714,7 @@ BEGIN:VEVENT
 UID:2026-12-26-shrek-party@eventibergamo.it
 DTSTAMP:20261221T121100Z
 DTSTART:20261226T223000Z
-DTEND:20261227T023000Z
+DTEND:20261227T030000Z
 SUMMARY:Shrek Party
 LOCATION:VIBE CLUB\, Treviolo
 DESCRIPTION:18€. Orari e fonte: https://eventibergamo.it/evento/2026-12-
@@ -5618,7 +5725,7 @@ BEGIN:VEVENT
 UID:2026-12-26-pleasure-italy@eventibergamo.it
 DTSTAMP:20261222T121300Z
 DTSTART:20261226T223000Z
-DTEND:20261227T023000Z
+DTEND:20261227T030000Z
 SUMMARY:pleasure.italy
 LOCATION:Thanka\, Seriate
 DESCRIPTION:Da 15€. Orari e fonte: https://eventibergamo.it/evento/2026-
@@ -5636,6 +5743,17 @@ DESCRIPTION:Ingresso gratis. Orari e fonte: https://eventibergamo.it/event
  o/2026-12-27-djset-by-dj-chicco-no-filter/
 URL:https://eventibergamo.it/evento/2026-12-27-djset-by-dj-chicco-no-filte
  r/
+END:VEVENT
+BEGIN:VEVENT
+UID:2026-12-27-brunch-dj-set@eventibergamo.it
+DTSTAMP:20261225T121400Z
+DTSTART:20261227T100000Z
+DTEND:20261227T140000Z
+SUMMARY:Brunch & dj set
+LOCATION:Brina Bistrot\, Brignano Gera d'Adda
+DESCRIPTION:Ingresso gratis. Orari e fonte: https://eventibergamo.it/event
+ o/2026-12-27-brunch-dj-set/
+URL:https://eventibergamo.it/evento/2026-12-27-brunch-dj-set/
 END:VEVENT
 BEGIN:VEVENT
 UID:2026-12-27-country-con-country-killers@eventibergamo.it
@@ -5706,17 +5824,6 @@ DESCRIPTION:10€. Orari e fonte: https://eventibergamo.it/evento/2026-12-
 URL:https://eventibergamo.it/evento/2026-12-27-latino-360/
 END:VEVENT
 BEGIN:VEVENT
-UID:2026-12-28-apres-ski-angiu-aglf@eventibergamo.it
-DTSTAMP:20261215T121400Z
-DTSTART;VALUE=DATE:20261228
-DTEND;VALUE=DATE:20261229
-SUMMARY:Après-ski: Angiū (AGLF)
-LOCATION:Baita Belfud\, Foppolo
-DESCRIPTION:Prezzo n.d.. Orari e fonte: https://eventibergamo.it/evento/20
- 26-12-28-apres-ski-angiu-aglf/
-URL:https://eventibergamo.it/evento/2026-12-28-apres-ski-angiu-aglf/
-END:VEVENT
-BEGIN:VEVENT
 UID:2026-12-28-grizzly-returns@eventibergamo.it
 DTSTAMP:20261217T121300Z
 DTSTART:20261228T230000Z
@@ -5726,6 +5833,17 @@ LOCATION:Grizzly Disco Club\, Foppolo
 DESCRIPTION:10€. Orari e fonte: https://eventibergamo.it/evento/2026-12-
  28-grizzly-returns/
 URL:https://eventibergamo.it/evento/2026-12-28-grizzly-returns/
+END:VEVENT
+BEGIN:VEVENT
+UID:2026-12-28-apres-ski-angiu-aglf@eventibergamo.it
+DTSTAMP:20261215T121400Z
+DTSTART:20261228T160000Z
+DTEND:20261228T220000Z
+SUMMARY:Après-ski: Angiū (AGLF)
+LOCATION:Baita Belfud\, Foppolo
+DESCRIPTION:Prezzo n.d.. Orari e fonte: https://eventibergamo.it/evento/20
+ 26-12-28-apres-ski-angiu-aglf/
+URL:https://eventibergamo.it/evento/2026-12-28-apres-ski-angiu-aglf/
 END:VEVENT
 BEGIN:VEVENT
 UID:2026-12-29-apres-ski-simonello-e-rowe@eventibergamo.it
@@ -5754,8 +5872,8 @@ UID:2026-12-29-latinoamericano-con-dj-steve-romei@eventibergamo.it
 DTSTAMP:20261217T121300Z
 DTSTART:20261229T210000Z
 DTEND:20261229T225900Z
-SUMMARY:LatinoAmericano con Dj Steve Romei
-LOCATION:Cascina Del Sole\, Carobbio degli Angeli
+SUMMARY:LatinoAmericano con Dj Steve Romei\, Cascina del Sole
+LOCATION:Cascina del Sole\, Carobbio degli Angeli
 DESCRIPTION:Prezzo n.d.. Orari e fonte: https://eventibergamo.it/evento/20
  26-12-29-latinoamericano-con-dj-steve-romei/
 URL:https://eventibergamo.it/evento/2026-12-29-latinoamericano-con-dj-stev
@@ -5859,6 +5977,18 @@ LOCATION:Dieci10\, Grassobbio
 DESCRIPTION:90€. Orari e fonte: https://eventibergamo.it/evento/2026-12-
  31-dj-set-revival/
 URL:https://eventibergamo.it/evento/2026-12-31-dj-set-revival/
+END:VEVENT
+BEGIN:VEVENT
+UID:2026-12-31-happy-new-year-romano-di-lombardia@eventibergamo.it
+DTSTAMP:20261225T121400Z
+DTSTART;VALUE=DATE:20261231
+DTEND;VALUE=DATE:20270101
+SUMMARY:Happy New Year
+LOCATION:Arya Lounge Bar\, Romano di Lombardia
+DESCRIPTION:Prezzo n.d.. Orari e fonte: https://eventibergamo.it/evento/20
+ 26-12-31-happy-new-year-romano-di-lombardia/
+URL:https://eventibergamo.it/evento/2026-12-31-happy-new-year-romano-di-lo
+ mbardia/
 END:VEVENT
 BEGIN:VEVENT
 UID:2026-12-31-happy-new-year@eventibergamo.it
@@ -6039,7 +6169,7 @@ UID:2026-12-31-afro-con-dj-mauri@eventibergamo.it
 DTSTAMP:20261219T122000Z
 DTSTART:20261231T213000Z
 DTEND:20261231T225900Z
-SUMMARY:Afro con Dj Mauri
+SUMMARY:Afro con Dj Mauri\, Kraken Factory
 LOCATION:Kraken Factory\, Alzano Lombardo
 DESCRIPTION:Prezzo n.d.. Orari e fonte: https://eventibergamo.it/evento/20
  26-12-31-afro-con-dj-mauri/
