@@ -85,6 +85,17 @@ DESCRIPTION:Ingresso gratis. Orari e fonte: https://eventibergamo.it/event
 URL:https://eventibergamo.it/evento/2026-12-12-arya-saturday-night/
 END:VEVENT
 BEGIN:VEVENT
+UID:2026-12-18-on-repeat@eventibergamo.it
+DTSTAMP:20261215T121400Z
+DTSTART:20261218T210000Z
+DTEND:20261219T010000Z
+SUMMARY:On Repeat
+LOCATION:Arya Lounge Bar\, Romano di Lombardia
+DESCRIPTION:Ingresso gratis. Orari e fonte: https://eventibergamo.it/event
+ o/2026-12-18-on-repeat/
+URL:https://eventibergamo.it/evento/2026-12-18-on-repeat/
+END:VEVENT
+BEGIN:VEVENT
 UID:2026-12-19-arya-saturday-night-reggaeton@eventibergamo.it
 DTSTAMP:20261216T121400Z
 DTSTART:20261219T210000Z
@@ -166,5 +177,17 @@ DESCRIPTION:Prezzo n.d.. Orari e fonte: https://eventibergamo.it/evento/20
  26-12-26-pull-up-saturday-night-mode/
 URL:https://eventibergamo.it/evento/2026-12-26-pull-up-saturday-night-mode
  /
+END:VEVENT
+BEGIN:VEVENT
+UID:2026-12-31-happy-new-year-romano-di-lombardia@eventibergamo.it
+DTSTAMP:20261225T121400Z
+DTSTART;VALUE=DATE:20261231
+DTEND;VALUE=DATE:20270101
+SUMMARY:Happy New Year
+LOCATION:Arya Lounge Bar\, Romano di Lombardia
+DESCRIPTION:Prezzo n.d.. Orari e fonte: https://eventibergamo.it/evento/20
+ 26-12-31-happy-new-year-romano-di-lombardia/
+URL:https://eventibergamo.it/evento/2026-12-31-happy-new-year-romano-di-lo
+ mbardia/
 END:VEVENT
 END:VCALENDAR
