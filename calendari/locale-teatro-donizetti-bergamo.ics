@@ -8,17 +8,6 @@ X-WR-TIMEZONE:Europe/Rome
 REFRESH-INTERVAL;VALUE=DURATION:PT12H
 X-PUBLISHED-TTL:PT12H
 BEGIN:VEVENT
-UID:2026-11-25-le-convenienze-e-inconvenienze-aziendali@eventibergamo.it
-DTSTAMP:20261125T000000Z
-DTSTART:20261125T183000Z
-DTEND:20261125T203000Z
-SUMMARY:Le convenienze e inconvenienze aziendali
-LOCATION:Teatro Donizetti\, Bergamo
-DESCRIPTION:Ingresso gratis. Orari e fonte: https://eventibergamo.it/2026/
- 11/25-mercoledi/
-URL:https://eventibergamo.it/2026/11/25-mercoledi/
-END:VEVENT
-BEGIN:VEVENT
 UID:2026-11-28-tornado-agata@eventibergamo.it
 DTSTAMP:20261128T000000Z
 DTSTART:20261128T140000Z
@@ -303,5 +292,16 @@ LOCATION:Teatro Donizetti\, Bergamo
 DESCRIPTION:Da 12€. Orari e fonte: https://eventibergamo.it/evento/2027-
  01-03-stagione-di-operette/
 URL:https://eventibergamo.it/evento/2027-01-03-stagione-di-operette/
+END:VEVENT
+BEGIN:VEVENT
+UID:2027-01-08-turandot@eventibergamo.it
+DTSTAMP:20261226T121500Z
+DTSTART:20270108T190000Z
+DTEND:20270108T210000Z
+SUMMARY:Turandot
+LOCATION:Teatro Donizetti\, Bergamo
+DESCRIPTION:Da 12€. Orari e fonte: https://eventibergamo.it/evento/2027-
+ 01-08-turandot/
+URL:https://eventibergamo.it/evento/2027-01-08-turandot/
 END:VEVENT
 END:VCALENDAR

@@ -8,17 +8,6 @@ X-WR-TIMEZONE:Europe/Rome
 REFRESH-INTERVAL;VALUE=DURATION:PT12H
 X-PUBLISHED-TTL:PT12H
 BEGIN:VEVENT
-UID:2026-11-25-massimo-recalcati-il-seme-santo@eventibergamo.it
-DTSTAMP:20261125T000000Z
-DTSTART:20261125T173000Z
-DTEND:20261125T193000Z
-SUMMARY:Massimo Recalcati: Il seme santo
-LOCATION:Gres art 671\, Bergamo
-DESCRIPTION:Prezzo n.d.. Orari e fonte: https://eventibergamo.it/2026/11/2
- 5-mercoledi/
-URL:https://eventibergamo.it/2026/11/25-mercoledi/
-END:VEVENT
-BEGIN:VEVENT
 UID:2026-11-27-il-libro-salvato-i-33-finalisti@eventibergamo.it
 DTSTAMP:20261127T000000Z
 DTSTART:20261127T173000Z
@@ -248,6 +237,17 @@ LOCATION:Gres art 671\, Bergamo
 DESCRIPTION:Prezzo n.d.. Orari e fonte: https://eventibergamo.it/evento/20
  26-12-25-museum-dreams/
 URL:https://eventibergamo.it/evento/2026-12-25-museum-dreams/
+END:VEVENT
+BEGIN:VEVENT
+UID:2026-12-26-museum-dreams@eventibergamo.it
+DTSTAMP:20261226T121500Z
+DTSTART:20261226T150000Z
+DTEND:20261226T170000Z
+SUMMARY:Museum Dreams
+LOCATION:Gres art 671\, Bergamo
+DESCRIPTION:Prezzo n.d.. Orari e fonte: https://eventibergamo.it/evento/20
+ 26-12-26-museum-dreams/
+URL:https://eventibergamo.it/evento/2026-12-26-museum-dreams/
 END:VEVENT
 BEGIN:VEVENT
 UID:2026-12-26-pinocchio-di-qua-e-di-la@eventibergamo.it

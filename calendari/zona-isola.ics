@@ -8,17 +8,6 @@ X-WR-TIMEZONE:Europe/Rome
 REFRESH-INTERVAL;VALUE=DURATION:PT12H
 X-PUBLISHED-TTL:PT12H
 BEGIN:VEVENT
-UID:2026-11-25-le-cure-palliative-servono-poco@eventibergamo.it
-DTSTAMP:20261125T000000Z
-DTSTART:20261125T193000Z
-DTEND:20261125T213000Z
-SUMMARY:Le cure palliative servono poco?
-LOCATION:Auditorium Silvio Benigno Crespi\, Capriate San Gervasio
-DESCRIPTION:Ingresso gratis. Orari e fonte: https://eventibergamo.it/2026/
- 11/25-mercoledi/
-URL:https://eventibergamo.it/2026/11/25-mercoledi/
-END:VEVENT
-BEGIN:VEVENT
 UID:2026-11-26-thor-e-il-mondo-di-glatar@eventibergamo.it
 DTSTAMP:20261126T000000Z
 DTSTART:20261126T160000Z
@@ -3143,6 +3132,40 @@ DESCRIPTION:Prezzo n.d.. Orari e fonte: https://eventibergamo.it/evento/20
 URL:https://eventibergamo.it/evento/2026-12-25-festeggia-con-noi/
 END:VEVENT
 BEGIN:VEVENT
+UID:2026-12-26-appuntamento-al-cinema@eventibergamo.it
+DTSTAMP:20261226T121500Z
+DTSTART;VALUE=DATE:20261226
+DTEND;VALUE=DATE:20261227
+SUMMARY:Appuntamento al cinema
+LOCATION:Calusco d'Adda
+DESCRIPTION:Prezzo n.d.. Orari e fonte: https://eventibergamo.it/evento/20
+ 26-12-26-appuntamento-al-cinema/
+URL:https://eventibergamo.it/evento/2026-12-26-appuntamento-al-cinema/
+END:VEVENT
+BEGIN:VEVENT
+UID:2026-12-26-mandala-e-benessere@eventibergamo.it
+DTSTAMP:20261226T121500Z
+DTSTART;VALUE=DATE:20261226
+DTEND;VALUE=DATE:20261227
+SUMMARY:Mandala e benessere
+LOCATION:Biblioteca Calusco\, Calusco d'Adda
+DESCRIPTION:Prezzo n.d.. Orari e fonte: https://eventibergamo.it/evento/20
+ 26-12-26-mandala-e-benessere/
+URL:https://eventibergamo.it/evento/2026-12-26-mandala-e-benessere/
+END:VEVENT
+BEGIN:VEVENT
+UID:2026-12-26-servire-la-vita-servire-la-pace@eventibergamo.it
+DTSTAMP:20261226T121500Z
+DTSTART;VALUE=DATE:20261226
+DTEND;VALUE=DATE:20261227
+SUMMARY:Servire la vita\, servire la pace
+LOCATION:Cineteatro San Fedele\, Calusco d'Adda
+DESCRIPTION:Ingresso gratis. Orari e fonte: https://eventibergamo.it/event
+ o/2026-12-26-servire-la-vita-servire-la-pace/
+URL:https://eventibergamo.it/evento/2026-12-26-servire-la-vita-servire-la-
+ pace/
+END:VEVENT
+BEGIN:VEVENT
 UID:2026-12-26-mercatino-agricolo-km-0@eventibergamo.it
 DTSTAMP:20261211T160700Z
 DTSTART:20261226T070000Z
@@ -3152,6 +3175,40 @@ LOCATION:Piazza Vittorio Emanuele II\, Bonate Sopra
 DESCRIPTION:Prezzo n.d.. Orari e fonte: https://eventibergamo.it/evento/20
  26-12-26-mercatino-agricolo-km-0/
 URL:https://eventibergamo.it/evento/2026-12-26-mercatino-agricolo-km-0/
+END:VEVENT
+BEGIN:VEVENT
+UID:2026-12-26-mostra-di-presepi@eventibergamo.it
+DTSTAMP:20261226T121500Z
+DTSTART:20261226T080000Z
+DTEND:20261226T100000Z
+SUMMARY:Mostra di presepi
+LOCATION:chiesa parrocchiale\, Medolago
+DESCRIPTION:Prezzo n.d.. Orari e fonte: https://eventibergamo.it/evento/20
+ 26-12-26-mostra-di-presepi/
+URL:https://eventibergamo.it/evento/2026-12-26-mostra-di-presepi/
+END:VEVENT
+BEGIN:VEVENT
+UID:2026-12-26-mostra-presepi-in-chiesa-vecchia@eventibergamo.it
+DTSTAMP:20261226T121500Z
+DTSTART:20261226T083000Z
+DTEND:20261226T103000Z
+SUMMARY:Mostra Presepi in Chiesa Vecchia
+LOCATION:Chiesa vecchia\, Ponte San Pietro
+DESCRIPTION:Prezzo n.d.. Orari e fonte: https://eventibergamo.it/evento/20
+ 26-12-26-mostra-presepi-in-chiesa-vecchia/
+URL:https://eventibergamo.it/evento/2026-12-26-mostra-presepi-in-chiesa-ve
+ cchia/
+END:VEVENT
+BEGIN:VEVENT
+UID:2026-12-26-la-magia-dell-inverno@eventibergamo.it
+DTSTAMP:20261226T121500Z
+DTSTART:20261226T090000Z
+DTEND:20261226T110000Z
+SUMMARY:La magia dell'inverno
+LOCATION:Sala Cesare Manzoni\, Ponte San Pietro
+DESCRIPTION:Prezzo n.d.. Orari e fonte: https://eventibergamo.it/evento/20
+ 26-12-26-la-magia-dell-inverno/
+URL:https://eventibergamo.it/evento/2026-12-26-la-magia-dell-inverno/
 END:VEVENT
 BEGIN:VEVENT
 UID:2026-12-26-corpo-musicale-e-cor-ardens-in-concerto-chiesa-parrocchiale
@@ -3749,5 +3806,16 @@ DESCRIPTION:15€. Orari e fonte: https://eventibergamo.it/evento/2027-01-
  06-il-sole-i-meravigliosi-segreti-della-nostra-stella-al-plane/
 URL:https://eventibergamo.it/evento/2027-01-06-il-sole-i-meravigliosi-segr
  eti-della-nostra-stella-al-plane/
+END:VEVENT
+BEGIN:VEVENT
+UID:2027-01-08-osservazione-in-montagna@eventibergamo.it
+DTSTAMP:20261226T121500Z
+DTSTART:20270108T200000Z
+DTEND:20270108T223000Z
+SUMMARY:Osservazione in montagna
+LOCATION:Parco Astronomico La Torre del Sole\, Brembate di Sopra
+DESCRIPTION:Prezzo n.d.. Orari e fonte: https://eventibergamo.it/evento/20
+ 27-01-08-osservazione-in-montagna/
+URL:https://eventibergamo.it/evento/2027-01-08-osservazione-in-montagna/
 END:VEVENT
 END:VCALENDAR

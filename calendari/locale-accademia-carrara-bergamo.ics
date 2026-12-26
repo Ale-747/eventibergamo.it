@@ -8,17 +8,6 @@ X-WR-TIMEZONE:Europe/Rome
 REFRESH-INTERVAL;VALUE=DURATION:PT12H
 X-PUBLISHED-TTL:PT12H
 BEGIN:VEVENT
-UID:2026-11-25-custodire-memorie-al-museo@eventibergamo.it
-DTSTAMP:20261125T000000Z
-DTSTART:20261125T140000Z
-DTEND:20261125T160000Z
-SUMMARY:Custodire Memorie al Museo
-LOCATION:Accademia Carrara\, Bergamo
-DESCRIPTION:Ingresso gratis. Orari e fonte: https://eventibergamo.it/2026/
- 11/25-mercoledi/
-URL:https://eventibergamo.it/2026/11/25-mercoledi/
-END:VEVENT
-BEGIN:VEVENT
 UID:2026-12-08-s-o-s-museo@eventibergamo.it
 DTSTAMP:20261207T152000Z
 DTSTART:20261208T093000Z
@@ -530,6 +519,41 @@ DESCRIPTION:Prezzo n.d.. Orari e fonte: https://eventibergamo.it/evento/20
  26-12-26-vista-da-vicino-santapollonia-accecata-e-santapollonia-p/
 URL:https://eventibergamo.it/evento/2026-12-26-vista-da-vicino-santapollon
  ia-accecata-e-santapollonia-p/
+END:VEVENT
+BEGIN:VEVENT
+UID:2026-12-26-detective-dell-arte@eventibergamo.it
+DTSTAMP:20261226T121500Z
+DTSTART;VALUE=DATE:20261226
+DTEND;VALUE=DATE:20261227
+SUMMARY:Detective dell'Arte
+LOCATION:Accademia Carrara\, Bergamo
+DESCRIPTION:Prezzo n.d.. Orari e fonte: https://eventibergamo.it/evento/20
+ 26-12-26-detective-dell-arte/
+URL:https://eventibergamo.it/evento/2026-12-26-detective-dell-arte/
+END:VEVENT
+BEGIN:VEVENT
+UID:2026-12-26-federico-zeri-un-diario-personale@eventibergamo.it
+DTSTAMP:20261226T121500Z
+DTSTART;VALUE=DATE:20261226
+DTEND;VALUE=DATE:20261227
+SUMMARY:Federico Zeri Un diario personale
+LOCATION:Accademia Carrara\, Bergamo
+DESCRIPTION:Prezzo n.d.. Orari e fonte: https://eventibergamo.it/evento/20
+ 26-12-26-federico-zeri-un-diario-personale/
+URL:https://eventibergamo.it/evento/2026-12-26-federico-zeri-un-diario-per
+ sonale/
+END:VEVENT
+BEGIN:VEVENT
+UID:2026-12-26-le-feste-in-accademia-carrara@eventibergamo.it
+DTSTAMP:20261226T121500Z
+DTSTART:20261226T080000Z
+DTEND:20261226T100000Z
+SUMMARY:Le feste in Accademia Carrara
+LOCATION:Accademia Carrara\, Bergamo
+DESCRIPTION:15€. Orari e fonte: https://eventibergamo.it/evento/2026-12-
+ 26-le-feste-in-accademia-carrara/
+URL:https://eventibergamo.it/evento/2026-12-26-le-feste-in-accademia-carra
+ ra/
 END:VEVENT
 BEGIN:VEVENT
 UID:2026-12-27-detective-dellarte@eventibergamo.it

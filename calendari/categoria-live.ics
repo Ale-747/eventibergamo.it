@@ -8,39 +8,6 @@ X-WR-TIMEZONE:Europe/Rome
 REFRESH-INTERVAL;VALUE=DURATION:PT12H
 X-PUBLISHED-TTL:PT12H
 BEGIN:VEVENT
-UID:2026-11-25-gigi-d-alessio-in-concerto@eventibergamo.it
-DTSTAMP:20261125T000000Z
-DTSTART:20261125T200000Z
-DTEND:20261125T220000Z
-SUMMARY:Gigi D'Alessio in concerto
-LOCATION:ChorusLife Arena\, Bergamo
-DESCRIPTION:Da 39€. Orari e fonte: https://eventibergamo.it/2026/11/25-m
- ercoledi/
-URL:https://eventibergamo.it/2026/11/25-mercoledi/
-END:VEVENT
-BEGIN:VEVENT
-UID:2026-11-25-tributo-pink-floyd-shine-on-project@eventibergamo.it
-DTSTAMP:20261125T000000Z
-DTSTART:20261125T200000Z
-DTEND:20261125T220000Z
-SUMMARY:Tributo Pink Floyd: Shine on Project
-LOCATION:Seminario Vescovile\, Bergamo
-DESCRIPTION:Prezzo n.d.. Orari e fonte: https://eventibergamo.it/2026/11/2
- 5-mercoledi/
-URL:https://eventibergamo.it/2026/11/25-mercoledi/
-END:VEVENT
-BEGIN:VEVENT
-UID:2026-11-25-nicholas-lecchi-trio-in-concerto@eventibergamo.it
-DTSTAMP:20261125T000000Z
-DTSTART:20261125T200000Z
-DTEND:20261125T220000Z
-SUMMARY:Nicholas Lecchi Trio in concerto
-LOCATION:Marien Platz\, Bergamo
-DESCRIPTION:Prezzo n.d.. Orari e fonte: https://eventibergamo.it/2026/11/2
- 5-mercoledi/
-URL:https://eventibergamo.it/2026/11/25-mercoledi/
-END:VEVENT
-BEGIN:VEVENT
 UID:2026-11-26-fermenti-sonori@eventibergamo.it
 DTSTAMP:20261126T000000Z
 DTSTART;VALUE=DATE:20261126
@@ -3857,6 +3824,17 @@ DESCRIPTION:Prezzo n.d.. Orari e fonte: https://eventibergamo.it/evento/20
 URL:https://eventibergamo.it/evento/2026-12-26-la-cena-cantata-con-teo/
 END:VEVENT
 BEGIN:VEVENT
+UID:2026-12-26-concerto-di-s-stefano@eventibergamo.it
+DTSTAMP:20261216T121400Z
+DTSTART:20261226T150000Z
+DTEND:20261226T170000Z
+SUMMARY:Concerto di S. Stefano
+LOCATION:Corpo musicale San Pio X\, Cene
+DESCRIPTION:Prezzo n.d.. Orari e fonte: https://eventibergamo.it/evento/20
+ 26-12-26-concerto-di-s-stefano/
+URL:https://eventibergamo.it/evento/2026-12-26-concerto-di-s-stefano/
+END:VEVENT
+BEGIN:VEVENT
 UID:2026-12-26-medicina-crow@eventibergamo.it
 DTSTAMP:20261211T160700Z
 DTSTART:20261226T160000Z
@@ -4243,6 +4221,18 @@ URL:https://eventibergamo.it/evento/2026-12-29-cena-cantata-con-tributo-ce
  lentano/
 END:VEVENT
 BEGIN:VEVENT
+UID:2026-12-29-karaoke-night-con-massimo-aletti@eventibergamo.it
+DTSTAMP:20261226T121500Z
+DTSTART:20261229T180000Z
+DTEND:20261229T200000Z
+SUMMARY:Karaoke Night con Massimo Aletti
+LOCATION:Ninfea Social Club\, Sorisole
+DESCRIPTION:Prezzo n.d.. Orari e fonte: https://eventibergamo.it/evento/20
+ 26-12-29-karaoke-night-con-massimo-aletti/
+URL:https://eventibergamo.it/evento/2026-12-29-karaoke-night-con-massimo-a
+ letti/
+END:VEVENT
+BEGIN:VEVENT
 UID:2026-12-29-nella-notte-la-luce@eventibergamo.it
 DTSTAMP:20261216T121400Z
 DTSTART:20261229T193000Z
@@ -4559,7 +4549,7 @@ DTSTAMP:20261221T121100Z
 DTSTART:20270103T203000Z
 DTEND:20270103T223000Z
 SUMMARY:Tributo Laura Pausini Radio Laura
-LOCATION:Torcio's Live\, via P. Cavalli 53\, Villa di Serio
+LOCATION:Torcio's Live\, Villa di Serio
 DESCRIPTION:Prezzo n.d.. Orari e fonte: https://eventibergamo.it/evento/20
  27-01-03-radio-laura-tributo-a-laura-pausini/
 URL:https://eventibergamo.it/evento/2027-01-03-radio-laura-tributo-a-laura
@@ -4643,5 +4633,28 @@ LOCATION:Chiesa Parrocchiale\, Peia
 DESCRIPTION:Prezzo n.d.. Orari e fonte: https://eventibergamo.it/evento/20
  27-01-06-cantiamo-il-natale/
 URL:https://eventibergamo.it/evento/2027-01-06-cantiamo-il-natale/
+END:VEVENT
+BEGIN:VEVENT
+UID:2027-01-08-anarchy-in-bg@eventibergamo.it
+DTSTAMP:20261226T121500Z
+DTSTART;VALUE=DATE:20270108
+DTEND;VALUE=DATE:20270109
+SUMMARY:Anarchy in BG
+LOCATION:Druso\, Ranica
+DESCRIPTION:15€. Orari e fonte: https://eventibergamo.it/evento/2027-01-
+ 08-anarchy-in-bg/
+URL:https://eventibergamo.it/evento/2027-01-08-anarchy-in-bg/
+END:VEVENT
+BEGIN:VEVENT
+UID:2027-01-08-tributo-moda-senzazione-moda@eventibergamo.it
+DTSTAMP:20261226T121500Z
+DTSTART:20270108T203000Z
+DTEND:20270108T223000Z
+SUMMARY:Tributo Modà Senzazione Modà
+LOCATION:Torcio's Live\, Villa di Serio
+DESCRIPTION:Prezzo n.d.. Orari e fonte: https://eventibergamo.it/evento/20
+ 27-01-08-tributo-moda-senzazione-moda/
+URL:https://eventibergamo.it/evento/2027-01-08-tributo-moda-senzazione-mod
+ a/
 END:VEVENT
 END:VCALENDAR

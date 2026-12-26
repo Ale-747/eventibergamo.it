@@ -8,50 +8,6 @@ X-WR-TIMEZONE:Europe/Rome
 REFRESH-INTERVAL;VALUE=DURATION:PT12H
 X-PUBLISHED-TTL:PT12H
 BEGIN:VEVENT
-UID:2026-11-25-queen-latin-night@eventibergamo.it
-DTSTAMP:20261125T000000Z
-DTSTART;VALUE=DATE:20261125
-DTEND;VALUE=DATE:20261126
-SUMMARY:Queen Latin Night
-LOCATION:Queen Club\, Seriate
-DESCRIPTION:Ingresso gratis. Orari e fonte: https://eventibergamo.it/2026/
- 11/25-mercoledi/
-URL:https://eventibergamo.it/2026/11/25-mercoledi/
-END:VEVENT
-BEGIN:VEVENT
-UID:2026-11-25-single-party@eventibergamo.it
-DTSTAMP:20261125T000000Z
-DTSTART;VALUE=DATE:20261125
-DTEND;VALUE=DATE:20261126
-SUMMARY:Single Party
-LOCATION:Zero Club\, Bergamo
-DESCRIPTION:Prezzo n.d.. Orari e fonte: https://eventibergamo.it/2026/11/2
- 5-mercoledi/
-URL:https://eventibergamo.it/2026/11/25-mercoledi/
-END:VEVENT
-BEGIN:VEVENT
-UID:2026-11-25-face2face-party@eventibergamo.it
-DTSTAMP:20261125T000000Z
-DTSTART;VALUE=DATE:20261125
-DTEND;VALUE=DATE:20261126
-SUMMARY:Face2Face Party
-LOCATION:Setai Club\, Orio al Serio
-DESCRIPTION:Prezzo n.d.. Orari e fonte: https://eventibergamo.it/2026/11/2
- 5-mercoledi/
-URL:https://eventibergamo.it/2026/11/25-mercoledi/
-END:VEVENT
-BEGIN:VEVENT
-UID:2026-11-25-tiky-klub-del-mercoledi@eventibergamo.it
-DTSTAMP:20261125T000000Z
-DTSTART;VALUE=DATE:20261125
-DTEND;VALUE=DATE:20261126
-SUMMARY:Tiky Klub del mercoledì
-LOCATION:Tiky Klub\, Seriate
-DESCRIPTION:Prezzo n.d.. Orari e fonte: https://eventibergamo.it/2026/11/2
- 5-mercoledi/
-URL:https://eventibergamo.it/2026/11/25-mercoledi/
-END:VEVENT
-BEGIN:VEVENT
 UID:2026-11-26-ogni-giovedi-we-dance@eventibergamo.it
 DTSTAMP:20261126T000000Z
 DTSTART;VALUE=DATE:20261126
@@ -5314,6 +5270,17 @@ DESCRIPTION:Prezzo n.d.. Orari e fonte: https://eventibergamo.it/evento/20
 URL:https://eventibergamo.it/evento/2026-12-26-winter-holidays-apres-ski/
 END:VEVENT
 BEGIN:VEVENT
+UID:2026-12-26-og-urbannight-al-bobadilla@eventibergamo.it
+DTSTAMP:20261226T121500Z
+DTSTART;VALUE=DATE:20261226
+DTEND;VALUE=DATE:20261227
+SUMMARY:og_urbannight al Bobadilla
+LOCATION:Bobadilla Feeling Club\, Dalmine
+DESCRIPTION:Prezzo n.d.. Orari e fonte: https://eventibergamo.it/evento/20
+ 26-12-26-og-urbannight-al-bobadilla/
+URL:https://eventibergamo.it/evento/2026-12-26-og-urbannight-al-bobadilla/
+END:VEVENT
+BEGIN:VEVENT
 UID:2026-12-26-alla-discoteca-nikita@eventibergamo.it
 DTSTAMP:20261221T121100Z
 DTSTART:20261226T230000Z
@@ -5441,23 +5408,22 @@ UID:2026-12-26-afro-story-con-dj-mauri@eventibergamo.it
 DTSTAMP:20261211T160700Z
 DTSTART:20261226T210000Z
 DTEND:20261226T225900Z
-SUMMARY:Afro story con Dj Mauri\, Punto di Fuga
-LOCATION:PDF Motociclette\, Bergamo
+SUMMARY:Afro story con Dj Mauri
+LOCATION:Punto di Fuga\, Bergamo
 DESCRIPTION:Prezzo n.d.. Orari e fonte: https://eventibergamo.it/evento/20
  26-12-26-afro-story-con-dj-mauri/
 URL:https://eventibergamo.it/evento/2026-12-26-afro-story-con-dj-mauri/
 END:VEVENT
 BEGIN:VEVENT
-UID:2026-12-26-side-a-vinyl-sessions-alexc@eventibergamo.it
-DTSTAMP:20261211T160700Z
+UID:2026-12-26-musica-vinile-con-dj-alexc@eventibergamo.it
+DTSTAMP:20261226T121500Z
 DTSTART:20261226T210000Z
 DTEND:20261226T225900Z
-SUMMARY:Side A Vinyl Sessions: AlexC.
+SUMMARY:Musica Vinile con Dj AlexC
 LOCATION:In Croissanteria Lab\, Carobbio degli Angeli
 DESCRIPTION:Ingresso gratis. Orari e fonte: https://eventibergamo.it/event
- o/2026-12-26-side-a-vinyl-sessions-alexc/
-URL:https://eventibergamo.it/evento/2026-12-26-side-a-vinyl-sessions-alexc
- /
+ o/2026-12-26-musica-vinile-con-dj-alexc/
+URL:https://eventibergamo.it/evento/2026-12-26-musica-vinile-con-dj-alexc/
 END:VEVENT
 BEGIN:VEVENT
 UID:2026-12-26-video-killed-the-radio-star@eventibergamo.it
@@ -5470,6 +5436,18 @@ DESCRIPTION:10€. Orari e fonte: https://eventibergamo.it/evento/2026-12-
  26-video-killed-the-radio-star/
 URL:https://eventibergamo.it/evento/2026-12-26-video-killed-the-radio-star
  /
+END:VEVENT
+BEGIN:VEVENT
+UID:2026-12-26-latinoamericano-con-dj-silva-urgnano@eventibergamo.it
+DTSTAMP:20261226T121500Z
+DTSTART:20261226T210000Z
+DTEND:20261226T225900Z
+SUMMARY:LatinoAmericano con Dj Silva
+LOCATION:Amadeus\, Urgnano
+DESCRIPTION:13€. Orari e fonte: https://eventibergamo.it/evento/2026-12-
+ 26-latinoamericano-con-dj-silva-urgnano/
+URL:https://eventibergamo.it/evento/2026-12-26-latinoamericano-con-dj-silv
+ a-urgnano/
 END:VEVENT
 BEGIN:VEVENT
 UID:2026-12-26-iconik-and-rezen@eventibergamo.it
@@ -5916,6 +5894,18 @@ DESCRIPTION:Prezzo n.d.. Orari e fonte: https://eventibergamo.it/evento/20
  26-12-31-happy-new-year-romano-di-lombardia/
 URL:https://eventibergamo.it/evento/2026-12-31-happy-new-year-romano-di-lo
  mbardia/
+END:VEVENT
+BEGIN:VEVENT
+UID:2026-12-31-capodanno-con-dj-alfonso-priore@eventibergamo.it
+DTSTAMP:20261226T121500Z
+DTSTART;VALUE=DATE:20261231
+DTEND;VALUE=DATE:20270101
+SUMMARY:Capodanno con DJ Alfonso Priore
+LOCATION:Ranch Cascina del Sole\, Carobbio degli Angeli
+DESCRIPTION:Prezzo n.d.. Orari e fonte: https://eventibergamo.it/evento/20
+ 26-12-31-capodanno-con-dj-alfonso-priore/
+URL:https://eventibergamo.it/evento/2026-12-31-capodanno-con-dj-alfonso-pr
+ iore/
 END:VEVENT
 BEGIN:VEVENT
 UID:2026-12-31-happy-new-year@eventibergamo.it
