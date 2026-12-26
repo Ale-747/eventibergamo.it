@@ -1,34 +1,34 @@
 {
  "_generato_da": "tools/meteo.py",
- "aggiornato": "2026-12-26T12:13+01:00",
+ "aggiornato": "2026-12-26T18:13+01:00",
  "fonte": "Open-Meteo.com (CC BY 4.0)",
  "giorni": {
   "2026-12-26": {
-   "icona": "🌫️",
-   "testo": "nebbia",
-   "max": 9,
-   "min": 2,
+   "icona": "🌦️",
+   "testo": "pioviggine",
+   "max": 10,
+   "min": 1,
    "pioggia": 0
   },
   "2026-12-27": {
    "icona": "🌦️",
    "testo": "pioviggine",
-   "max": 6,
+   "max": 5,
    "min": 1,
-   "pioggia": 10
+   "pioggia": 8
   },
   "2026-12-28": {
    "icona": "🌫️",
    "testo": "nebbia",
    "max": 8,
-   "min": -1,
+   "min": 0,
    "pioggia": 3
   },
   "2026-12-29": {
    "icona": "🌫️",
    "testo": "nebbia",
-   "max": 6,
-   "min": 1,
+   "max": 4,
+   "min": 2,
    "pioggia": 0
   },
   "2026-12-30": {
@@ -36,28 +36,28 @@
    "testo": "pioggia",
    "max": 4,
    "min": 2,
-   "pioggia": 68
+   "pioggia": 62
   },
   "2026-12-31": {
    "icona": "🌧️",
    "testo": "pioggia",
    "max": 7,
    "min": 0,
-   "pioggia": 92
+   "pioggia": 90
   },
   "2027-01-01": {
    "icona": "🌧️",
    "testo": "pioggia",
    "max": 8,
    "min": 0,
-   "pioggia": 39
+   "pioggia": 43
   },
   "2027-01-02": {
    "icona": "🌧️",
    "testo": "pioggia",
    "max": 5,
    "min": -1,
-   "pioggia": 40
+   "pioggia": 23
   },
   "2027-01-03": {
    "icona": "🌨️",
@@ -111,8 +111,8 @@
   "2027-01-10": {
    "icona": "☁️",
    "testo": "nuvoloso",
-   "max": 5,
-   "min": 1,
+   "max": 7,
+   "min": 2,
    "pioggia": null
   }
  }
