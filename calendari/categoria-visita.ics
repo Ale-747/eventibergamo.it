@@ -1288,15 +1288,16 @@ DESCRIPTION:Prezzo n.d.. Orari e fonte: https://eventibergamo.it/evento/20
 URL:https://eventibergamo.it/evento/2026-12-27-visita-guidata/
 END:VEVENT
 BEGIN:VEVENT
-UID:2026-12-27-visita-guidata-schilpario@eventibergamo.it
-DTSTAMP:20261214T121100Z
-DTSTART:20261227T100000Z
-DTEND:20261227T130000Z
-SUMMARY:Visita guidata
-LOCATION:Miniera Gaffione\, Schilpario
+UID:2026-12-27-visita-guidata-museo-militare@eventibergamo.it
+DTSTAMP:20261227T121400Z
+DTSTART:20261227T090000Z
+DTEND:20261227T110000Z
+SUMMARY:Visita guidata\, Museo Militare
+LOCATION:Schilpario
 DESCRIPTION:Prezzo n.d.. Orari e fonte: https://eventibergamo.it/evento/20
- 26-12-27-visita-guidata-schilpario/
-URL:https://eventibergamo.it/evento/2026-12-27-visita-guidata-schilpario/
+ 26-12-27-visita-guidata-museo-militare/
+URL:https://eventibergamo.it/evento/2026-12-27-visita-guidata-museo-milita
+ re/
 END:VEVENT
 BEGIN:VEVENT
 UID:2026-12-27-visita-guidata-gandino@eventibergamo.it
@@ -1308,6 +1309,17 @@ LOCATION:Museo Basilica di Gandino\, Gandino
 DESCRIPTION:Prezzo n.d.. Orari e fonte: https://eventibergamo.it/evento/20
  26-12-27-visita-guidata-gandino/
 URL:https://eventibergamo.it/evento/2026-12-27-visita-guidata-gandino/
+END:VEVENT
+BEGIN:VEVENT
+UID:2026-12-27-visita-guidata-schilpario@eventibergamo.it
+DTSTAMP:20261214T121100Z
+DTSTART:20261227T133000Z
+DTEND:20261227T153000Z
+SUMMARY:Visita guidata
+LOCATION:Miniera Gaffione\, Schilpario
+DESCRIPTION:Prezzo n.d.. Orari e fonte: https://eventibergamo.it/evento/20
+ 26-12-27-visita-guidata-schilpario/
+URL:https://eventibergamo.it/evento/2026-12-27-visita-guidata-schilpario/
 END:VEVENT
 BEGIN:VEVENT
 UID:2026-12-27-i-tessuti-della-collezione-sul-filo-di-una-storia@eventiber
@@ -1489,19 +1501,6 @@ LOCATION:Basilica di Santa Maria Maggiore\, Bergamo
 DESCRIPTION:10€. Orari e fonte: https://eventibergamo.it/evento/2026-12-
  28-cavagna-by-night/
 URL:https://eventibergamo.it/evento/2026-12-28-cavagna-by-night/
-END:VEVENT
-BEGIN:VEVENT
-UID:2026-12-29-cavagna-by-night-visita-serale-alla-basilica-di-santa-maria
- @eventibergamo.it
-DTSTAMP:20261216T121400Z
-DTSTART;VALUE=DATE:20261229
-DTEND;VALUE=DATE:20261230
-SUMMARY:CAVAGNA BY NIGHT. Visita serale alla Basilica di Santa Maria
-LOCATION:Basilica di Santa Maria Maggiore\, Città Alta\, Bergamo
-DESCRIPTION:Prezzo n.d.. Orari e fonte: https://eventibergamo.it/evento/20
- 26-12-29-cavagna-by-night-visita-serale-alla-basilica-di-santa-maria/
-URL:https://eventibergamo.it/evento/2026-12-29-cavagna-by-night-visita-ser
- ale-alla-basilica-di-santa-maria/
 END:VEVENT
 BEGIN:VEVENT
 UID:2026-12-29-visita-guidata@eventibergamo.it
@@ -1688,7 +1687,7 @@ UID:2027-01-02-visite-al-museo-moto-e-motori-ottobre-1-appuntamento@eventi
 DTSTAMP:20261220T121100Z
 DTSTART:20270102T150000Z
 DTEND:20270102T170000Z
-SUMMARY:Visite al Museo Moto e Motori – ottobre 1° appuntamento
+SUMMARY:Visite al Museo Moto e Motori – gennaio 1° appuntamento
 LOCATION:Museo Moto e Motori\, Clusone
 DESCRIPTION:Prezzo n.d.. Orari e fonte: https://eventibergamo.it/evento/20
  27-01-02-visite-al-museo-moto-e-motori-ottobre-1-appuntamento/
@@ -1998,5 +1997,30 @@ LOCATION:Parco Astronomico La Torre del Sole\, Brembate di Sopra
 DESCRIPTION:Prezzo n.d.. Orari e fonte: https://eventibergamo.it/evento/20
  27-01-08-osservazione-in-montagna/
 URL:https://eventibergamo.it/evento/2027-01-08-osservazione-in-montagna/
+END:VEVENT
+BEGIN:VEVENT
+UID:2027-01-09-santa-grata-arte-e-preghiera-nel-cuore-della-citta@eventibe
+ rgamo.it
+DTSTAMP:20261227T121400Z
+DTSTART:20270109T140000Z
+DTEND:20270109T160000Z
+SUMMARY:Santa Grata. Arte e preghiera nel cuore della città
+LOCATION:Museo Diocesano Adriano Bernareggi\, Bergamo
+DESCRIPTION:5€. Orari e fonte: https://eventibergamo.it/evento/2027-01-0
+ 9-santa-grata-arte-e-preghiera-nel-cuore-della-citta/
+URL:https://eventibergamo.it/evento/2027-01-09-santa-grata-arte-e-preghier
+ a-nel-cuore-della-citta/
+END:VEVENT
+BEGIN:VEVENT
+UID:2027-01-09-saturno-e-il-cielo-dinverno@eventibergamo.it
+DTSTAMP:20261227T121400Z
+DTSTART:20270109T170000Z
+DTEND:20270109T213000Z
+SUMMARY:Saturno e il Cielo d’Inverno
+LOCATION:Parco Astronomico La Torre del Sole\, Brembate di Sopra
+DESCRIPTION:Prezzo n.d.. Orari e fonte: https://eventibergamo.it/evento/20
+ 27-01-09-saturno-e-il-cielo-dinverno/
+URL:https://eventibergamo.it/evento/2027-01-09-saturno-e-il-cielo-dinverno
+ /
 END:VEVENT
 END:VCALENDAR

@@ -9,17 +9,6 @@ X-WR-TIMEZONE:Europe/Rome
 REFRESH-INTERVAL;VALUE=DURATION:PT12H
 X-PUBLISHED-TTL:PT12H
 BEGIN:VEVENT
-UID:2026-11-26-origini-dal-big-bang-a-noi@eventibergamo.it
-DTSTAMP:20261126T000000Z
-DTSTART:20261126T200000Z
-DTEND:20261126T220000Z
-SUMMARY:Origini: dal Big Bang a noi
-LOCATION:Parco Astronomico Torre del Sole\, Brembate di Sopra
-DESCRIPTION:Prezzo n.d.. Orari e fonte: https://eventibergamo.it/2026/11/2
- 6-giovedi/
-URL:https://eventibergamo.it/2026/11/26-giovedi/
-END:VEVENT
-BEGIN:VEVENT
 UID:2026-11-29-dalla-rampa-di-lancio-voliamo-nello-spaz@eventibergamo.it
 DTSTAMP:20261129T000000Z
 DTSTART:20261129T151500Z
@@ -377,5 +366,17 @@ LOCATION:Parco Astronomico La Torre del Sole\, Brembate di Sopra
 DESCRIPTION:Prezzo n.d.. Orari e fonte: https://eventibergamo.it/evento/20
  27-01-08-osservazione-in-montagna/
 URL:https://eventibergamo.it/evento/2027-01-08-osservazione-in-montagna/
+END:VEVENT
+BEGIN:VEVENT
+UID:2027-01-09-saturno-e-il-cielo-dinverno@eventibergamo.it
+DTSTAMP:20261227T121400Z
+DTSTART:20270109T170000Z
+DTEND:20270109T213000Z
+SUMMARY:Saturno e il Cielo d’Inverno
+LOCATION:Parco Astronomico La Torre del Sole\, Brembate di Sopra
+DESCRIPTION:Prezzo n.d.. Orari e fonte: https://eventibergamo.it/evento/20
+ 27-01-09-saturno-e-il-cielo-dinverno/
+URL:https://eventibergamo.it/evento/2027-01-09-saturno-e-il-cielo-dinverno
+ /
 END:VEVENT
 END:VCALENDAR

@@ -8,17 +8,6 @@ X-WR-TIMEZONE:Europe/Rome
 REFRESH-INTERVAL;VALUE=DURATION:PT12H
 X-PUBLISHED-TTL:PT12H
 BEGIN:VEVENT
-UID:2026-11-26-bubusettete@eventibergamo.it
-DTSTAMP:20261126T000000Z
-DTSTART:20261126T203000Z
-DTEND:20261126T223000Z
-SUMMARY:Bubusettete
-LOCATION:Ink Club\, Bergamo
-DESCRIPTION:Ingresso gratis. Orari e fonte: https://eventibergamo.it/2026/
- 11/26-giovedi/
-URL:https://eventibergamo.it/2026/11/26-giovedi/
-END:VEVENT
-BEGIN:VEVENT
 UID:2026-11-27-safiye-corinna@eventibergamo.it
 DTSTAMP:20261127T000000Z
 DTSTART:20261127T200000Z
@@ -226,7 +215,7 @@ UID:2026-12-27-overdrive-release-party-sisma@eventibergamo.it
 DTSTAMP:20261214T121100Z
 DTSTART:20261227T200000Z
 DTEND:20261227T225900Z
-SUMMARY:Overdrive: release party Sisma
+SUMMARY:The Apes in concerto
 LOCATION:Ink Club\, Bergamo
 DESCRIPTION:Prezzo n.d.. Orari e fonte: https://eventibergamo.it/evento/20
  26-12-27-overdrive-release-party-sisma/
@@ -244,5 +233,17 @@ DESCRIPTION:Ingresso gratis. Orari e fonte: https://eventibergamo.it/event
  o/2026-12-29-whitegirlmusic-karaoke-edition/
 URL:https://eventibergamo.it/evento/2026-12-29-whitegirlmusic-karaoke-edit
  ion/
+END:VEVENT
+BEGIN:VEVENT
+UID:2027-01-09-festival-della-musica-colta@eventibergamo.it
+DTSTAMP:20261227T121400Z
+DTSTART:20270109T210000Z
+DTEND:20270109T230000Z
+SUMMARY:Festival della musica colta
+LOCATION:Ink Club\, Bergamo
+DESCRIPTION:Prezzo n.d.. Orari e fonte: https://eventibergamo.it/evento/20
+ 27-01-09-festival-della-musica-colta/
+URL:https://eventibergamo.it/evento/2027-01-09-festival-della-musica-colta
+ /
 END:VEVENT
 END:VCALENDAR

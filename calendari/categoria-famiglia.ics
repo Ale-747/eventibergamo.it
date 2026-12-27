@@ -8,17 +8,6 @@ X-WR-TIMEZONE:Europe/Rome
 REFRESH-INTERVAL;VALUE=DURATION:PT12H
 X-PUBLISHED-TTL:PT12H
 BEGIN:VEVENT
-UID:2026-11-26-thor-e-il-mondo-di-glatar@eventibergamo.it
-DTSTAMP:20261126T000000Z
-DTSTART:20261126T160000Z
-DTEND:20261126T180000Z
-SUMMARY:Thor e il mondo di Glatar
-LOCATION:Sala Fallaci\, Ponte San Pietro
-DESCRIPTION:Ingresso gratis. Orari e fonte: https://eventibergamo.it/2026/
- 11/26-giovedi/
-URL:https://eventibergamo.it/2026/11/26-giovedi/
-END:VEVENT
-BEGIN:VEVENT
 UID:2026-11-28-la-casa-di-babbo-natale@eventibergamo.it
 DTSTAMP:20261128T000000Z
 DTSTART:20261128T090000Z
@@ -1624,5 +1613,44 @@ LOCATION:ChorusLife\, Bergamo
 DESCRIPTION:Prezzo n.d.. Orari e fonte: https://eventibergamo.it/evento/20
  27-01-06-la-vostra-befana/
 URL:https://eventibergamo.it/evento/2027-01-06-la-vostra-befana/
+END:VEVENT
+BEGIN:VEVENT
+UID:2027-01-09-sabato-alla-cascina-del-sole-gusto-e-divertimento@eventiber
+ gamo.it
+DTSTAMP:20261227T121400Z
+DTSTART;VALUE=DATE:20270109
+DTEND;VALUE=DATE:20270110
+SUMMARY:Sabato alla Cascina del Sole: gusto e divertimento
+LOCATION:Cascina del Sole\, Carobbio degli Angeli
+DESCRIPTION:Prezzo n.d.. Orari e fonte: https://eventibergamo.it/evento/20
+ 27-01-09-sabato-alla-cascina-del-sole-gusto-e-divertimento/
+URL:https://eventibergamo.it/evento/2027-01-09-sabato-alla-cascina-del-sol
+ e-gusto-e-divertimento/
+END:VEVENT
+BEGIN:VEVENT
+UID:2027-01-09-19-dicembre-piccolini-in-biblioteca-rinviato-al-9-gennai@ev
+ entibergamo.it
+DTSTAMP:20261227T121400Z
+DTSTART:20270109T093000Z
+DTEND:20270109T113000Z
+SUMMARY:19 dicembre - Piccolini in biblioteca - RINVIATO AL 9 gennai
+LOCATION:Biblioteca\, Albino
+DESCRIPTION:Ingresso gratis. Orari e fonte: https://eventibergamo.it/event
+ o/2027-01-09-19-dicembre-piccolini-in-biblioteca-rinviato-al-9-gennai/
+URL:https://eventibergamo.it/evento/2027-01-09-19-dicembre-piccolini-in-bi
+ blioteca-rinviato-al-9-gennai/
+END:VEVENT
+BEGIN:VEVENT
+UID:2027-01-09-piccoli-commedianti-alla-scoperta-di-citta-alta@eventiberga
+ mo.it
+DTSTAMP:20261227T121400Z
+DTSTART:20270109T140000Z
+DTEND:20270109T153000Z
+SUMMARY:PICCOLI COMMEDIANTI ALLA SCOPERTA DI CITTÀ ALTA
+LOCATION:Monastero del Carmine\, Bergamo
+DESCRIPTION:Prezzo n.d.. Orari e fonte: https://eventibergamo.it/evento/20
+ 27-01-09-piccoli-commedianti-alla-scoperta-di-citta-alta/
+URL:https://eventibergamo.it/evento/2027-01-09-piccoli-commedianti-alla-sc
+ operta-di-citta-alta/
 END:VEVENT
 END:VCALENDAR

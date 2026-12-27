@@ -611,7 +611,7 @@ DTSTAMP:20261219T122000Z
 DTSTART:20261227T140000Z
 DTEND:20261227T170000Z
 SUMMARY:Liscio con Orchestra I Marea
-LOCATION:Amadeus Dancing\, Urgnano
+LOCATION:Amadeus\, Urgnano
 DESCRIPTION:Prezzo n.d.. Orari e fonte: https://eventibergamo.it/evento/20
  26-12-27-liscio-con-orchestra-i-marea/
 URL:https://eventibergamo.it/evento/2026-12-27-liscio-con-orchestra-i-mare
@@ -627,17 +627,6 @@ LOCATION:NXT Station\, Bergamo
 DESCRIPTION:Ingresso gratis. Orari e fonte: https://eventibergamo.it/event
  o/2026-12-29-milonga-di-fine-anno/
 URL:https://eventibergamo.it/evento/2026-12-29-milonga-di-fine-anno/
-END:VEVENT
-BEGIN:VEVENT
-UID:2026-12-31-ritrovo-brasil@eventibergamo.it
-DTSTAMP:20261222T121300Z
-DTSTART;VALUE=DATE:20261231
-DTEND;VALUE=DATE:20270101
-SUMMARY:Ritrovo Brasil
-LOCATION:Ritrovo Brasil\, Ponte San Pietro
-DESCRIPTION:Prezzo n.d.. Orari e fonte: https://eventibergamo.it/evento/20
- 26-12-31-ritrovo-brasil/
-URL:https://eventibergamo.it/evento/2026-12-31-ritrovo-brasil/
 END:VEVENT
 BEGIN:VEVENT
 UID:2026-12-31-capodanno-latinoamericano-con-dj-steve-romei@eventibergamo.
@@ -673,6 +662,17 @@ LOCATION:Garota de Ipanema\, Curno
 DESCRIPTION:Prezzo n.d.. Orari e fonte: https://eventibergamo.it/evento/20
  26-12-31-mundo-latino/
 URL:https://eventibergamo.it/evento/2026-12-31-mundo-latino/
+END:VEVENT
+BEGIN:VEVENT
+UID:2026-12-31-ritrovo-brasil@eventibergamo.it
+DTSTAMP:20261222T121300Z
+DTSTART:20261231T220000Z
+DTEND:20270101T000000Z
+SUMMARY:Ritrovo Brasil
+LOCATION:Ritrovo Brasil\, Ponte San Pietro
+DESCRIPTION:Prezzo n.d.. Orari e fonte: https://eventibergamo.it/evento/20
+ 26-12-31-ritrovo-brasil/
+URL:https://eventibergamo.it/evento/2026-12-31-ritrovo-brasil/
 END:VEVENT
 BEGIN:VEVENT
 UID:2027-01-06-concerto-gran-gala-dell-epifania-con-l-orchestra-prelude@ev

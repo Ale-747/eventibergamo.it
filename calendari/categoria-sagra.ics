@@ -8,17 +8,6 @@ X-WR-TIMEZONE:Europe/Rome
 REFRESH-INTERVAL;VALUE=DURATION:PT12H
 X-PUBLISHED-TTL:PT12H
 BEGIN:VEVENT
-UID:2026-11-26-sagra-zola-taleggio-e-bollito@eventibergamo.it
-DTSTAMP:20261126T000000Z
-DTSTART:20261126T200000Z
-DTEND:20261126T220000Z
-SUMMARY:Sagra Zola\, Taleggio e Bollito
-LOCATION:NXT Piazzale Alpini\, Bergamo
-DESCRIPTION:Prezzo n.d.. Orari e fonte: https://eventibergamo.it/2026/11/2
- 6-giovedi/
-URL:https://eventibergamo.it/2026/11/26-giovedi/
-END:VEVENT
-BEGIN:VEVENT
 UID:2026-11-27-val-del-riso-fest@eventibergamo.it
 DTSTAMP:20261127T000000Z
 DTSTART:20261127T160000Z
@@ -2273,17 +2262,6 @@ DESCRIPTION:Prezzo n.d.. Orari e fonte: https://eventibergamo.it/evento/20
 URL:https://eventibergamo.it/evento/2026-12-27-gli-antichi-mestieri/
 END:VEVENT
 BEGIN:VEVENT
-UID:2026-12-27-72-la-meraviglia@eventibergamo.it
-DTSTAMP:20261216T121400Z
-DTSTART:20261227T150000Z
-DTEND:20261227T170000Z
-SUMMARY:72 la meraviglia!
-LOCATION:Museo Diocesano Adriano Bernareggi\, Bergamo
-DESCRIPTION:7€. Orari e fonte: https://eventibergamo.it/evento/2026-12-2
- 7-72-la-meraviglia/
-URL:https://eventibergamo.it/evento/2026-12-27-72-la-meraviglia/
-END:VEVENT
-BEGIN:VEVENT
 UID:2026-12-27-torneo-di-briscola-alla-memoria-di-belingheri-calisto-e-bel
  i@eventibergamo.it
 DTSTAMP:20261218T121300Z
@@ -2295,6 +2273,18 @@ DESCRIPTION:Prezzo n.d.. Orari e fonte: https://eventibergamo.it/evento/20
  26-12-27-torneo-di-briscola-alla-memoria-di-belingheri-calisto-e-beli/
 URL:https://eventibergamo.it/evento/2026-12-27-torneo-di-briscola-alla-mem
  oria-di-belingheri-calisto-e-beli/
+END:VEVENT
+BEGIN:VEVENT
+UID:2026-12-27-sagra-della-carbonara-cacio-pepe@eventibergamo.it
+DTSTAMP:20261227T121400Z
+DTSTART:20261227T183000Z
+DTEND:20261227T203000Z
+SUMMARY:Sagra della Carbonara Cacio & Pepe
+LOCATION:NXT Station\, Bergamo
+DESCRIPTION:Prezzo n.d.. Orari e fonte: https://eventibergamo.it/evento/20
+ 26-12-27-sagra-della-carbonara-cacio-pepe/
+URL:https://eventibergamo.it/evento/2026-12-27-sagra-della-carbonara-cacio
+ -pepe/
 END:VEVENT
 BEGIN:VEVENT
 UID:2026-12-27-tombola-burger-non-solo-burger@eventibergamo.it
@@ -2562,5 +2552,16 @@ LOCATION:Santuario della Santissima Trinità\, Casnigo
 DESCRIPTION:Prezzo n.d.. Orari e fonte: https://eventibergamo.it/evento/20
  27-01-05-re-magi-corteo/
 URL:https://eventibergamo.it/evento/2027-01-05-re-magi-corteo/
+END:VEVENT
+BEGIN:VEVENT
+UID:2027-01-09-in-nativitate-domini@eventibergamo.it
+DTSTAMP:20261227T121400Z
+DTSTART:20270109T200000Z
+DTEND:20270109T213000Z
+SUMMARY:In Nativitate Domini
+LOCATION:Chiesa di San Bartolomeo\, Albino
+DESCRIPTION:Prezzo n.d.. Orari e fonte: https://eventibergamo.it/evento/20
+ 27-01-09-in-nativitate-domini/
+URL:https://eventibergamo.it/evento/2027-01-09-in-nativitate-domini/
 END:VEVENT
 END:VCALENDAR

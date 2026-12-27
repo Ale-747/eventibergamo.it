@@ -8,28 +8,6 @@ X-WR-TIMEZONE:Europe/Rome
 REFRESH-INTERVAL;VALUE=DURATION:PT12H
 X-PUBLISHED-TTL:PT12H
 BEGIN:VEVENT
-UID:2026-11-26-fermenti-sonori@eventibergamo.it
-DTSTAMP:20261126T000000Z
-DTSTART;VALUE=DATE:20261126
-DTEND;VALUE=DATE:20261127
-SUMMARY:Fermenti Sonori
-LOCATION:Totem Brewing\, Scanzorosciate
-DESCRIPTION:Prezzo n.d.. Orari e fonte: https://eventibergamo.it/2026/11/2
- 6-giovedi/
-URL:https://eventibergamo.it/2026/11/26-giovedi/
-END:VEVENT
-BEGIN:VEVENT
-UID:2026-11-26-back-in-bad@eventibergamo.it
-DTSTAMP:20261126T000000Z
-DTSTART:20261126T200000Z
-DTEND:20261126T220000Z
-SUMMARY:Back in Bad
-LOCATION:Ninfea Social Club\, Sorisole
-DESCRIPTION:Ingresso gratis. Orari e fonte: https://eventibergamo.it/2026/
- 11/26-giovedi/
-URL:https://eventibergamo.it/2026/11/26-giovedi/
-END:VEVENT
-BEGIN:VEVENT
 UID:2026-11-27-tributo-band-dj-set@eventibergamo.it
 DTSTAMP:20261127T000000Z
 DTSTART:20261127T180000Z
@@ -4044,6 +4022,18 @@ DESCRIPTION:Ingresso gratis. Orari e fonte: https://eventibergamo.it/event
 URL:https://eventibergamo.it/evento/2026-12-27-nella-notte-la-luce/
 END:VEVENT
 BEGIN:VEVENT
+UID:2026-12-27-country-con-country-killers@eventibergamo.it
+DTSTAMP:20261219T122000Z
+DTSTART:20261227T170000Z
+DTEND:20261227T210000Z
+SUMMARY:Country con Country Killers
+LOCATION:L'Oasi\, Terno d'Isola
+DESCRIPTION:Prezzo n.d.. Orari e fonte: https://eventibergamo.it/evento/20
+ 26-12-27-country-con-country-killers/
+URL:https://eventibergamo.it/evento/2026-12-27-country-con-country-killers
+ /
+END:VEVENT
+BEGIN:VEVENT
 UID:2026-12-27-tributo-raffaella-carra-show@eventibergamo.it
 DTSTAMP:20261214T121100Z
 DTSTART:20261227T180000Z
@@ -4115,6 +4105,17 @@ URL:https://eventibergamo.it/evento/2026-12-27-circ-xmas-spettacolo-palazz
  etto/
 END:VEVENT
 BEGIN:VEVENT
+UID:2026-12-27-concerto-di-natale-cusio@eventibergamo.it
+DTSTAMP:20261227T121400Z
+DTSTART:20261227T193000Z
+DTEND:20261227T213000Z
+SUMMARY:Concerto di Natale – Cusio
+LOCATION:Cusio
+DESCRIPTION:Prezzo n.d.. Orari e fonte: https://eventibergamo.it/evento/20
+ 26-12-27-concerto-di-natale-cusio/
+URL:https://eventibergamo.it/evento/2026-12-27-concerto-di-natale-cusio/
+END:VEVENT
+BEGIN:VEVENT
 UID:2026-12-27-silly-symphonies-candlelight@eventibergamo.it
 DTSTAMP:20261223T123100Z
 DTSTART:20261227T194500Z
@@ -4127,11 +4128,23 @@ URL:https://eventibergamo.it/evento/2026-12-27-silly-symphonies-candleligh
  t/
 END:VEVENT
 BEGIN:VEVENT
+UID:2026-12-27-salvi-previtali-alinovi-in-concerto@eventibergamo.it
+DTSTAMP:20261217T121300Z
+DTSTART:20261227T194500Z
+DTEND:20261227T214500Z
+SUMMARY:Salvi Previtali Alinovi in concerto\, Teatro
+LOCATION:Costa Valle Imagna
+DESCRIPTION:Prezzo n.d.. Orari e fonte: https://eventibergamo.it/evento/20
+ 26-12-27-salvi-previtali-alinovi-in-concerto/
+URL:https://eventibergamo.it/evento/2026-12-27-salvi-previtali-alinovi-in-
+ concerto/
+END:VEVENT
+BEGIN:VEVENT
 UID:2026-12-27-cifarelli-co-in-concerto@eventibergamo.it
 DTSTAMP:20261214T121100Z
 DTSTART:20261227T200000Z
 DTEND:20261227T220000Z
-SUMMARY:Cifarelli & Co. in concerto
+SUMMARY:Cifarelli & Co. in concerto\, Auditorium Scuole
 LOCATION:Via Vallini\, Stezzano
 DESCRIPTION:Prezzo n.d.. Orari e fonte: https://eventibergamo.it/evento/20
  26-12-27-cifarelli-co-in-concerto/
@@ -4154,7 +4167,7 @@ UID:2026-12-27-overdrive-release-party-sisma@eventibergamo.it
 DTSTAMP:20261214T121100Z
 DTSTART:20261227T200000Z
 DTEND:20261227T225900Z
-SUMMARY:Overdrive: release party Sisma
+SUMMARY:The Apes in concerto
 LOCATION:Ink Club\, Bergamo
 DESCRIPTION:Prezzo n.d.. Orari e fonte: https://eventibergamo.it/evento/20
  26-12-27-overdrive-release-party-sisma/
@@ -4255,17 +4268,6 @@ DESCRIPTION:Ingresso gratis. Orari e fonte: https://eventibergamo.it/event
  o/2026-12-30-serata-brasiliana-con-ricardo-janotto-e-federico-duende/
 URL:https://eventibergamo.it/evento/2026-12-30-serata-brasiliana-con-ricar
  do-janotto-e-federico-duende/
-END:VEVENT
-BEGIN:VEVENT
-UID:2026-12-30-hi-fi-fever-raregems@eventibergamo.it
-DTSTAMP:20261217T121300Z
-DTSTART:20261230T203000Z
-DTEND:20261231T000000Z
-SUMMARY:Hi-Fi Fever: Raregems
-LOCATION:Sprint\, Bergamo
-DESCRIPTION:Prezzo n.d.. Orari e fonte: https://eventibergamo.it/evento/20
- 26-12-30-hi-fi-fever-raregems/
-URL:https://eventibergamo.it/evento/2026-12-30-hi-fi-fever-raregems/
 END:VEVENT
 BEGIN:VEVENT
 UID:2026-12-30-mega-grup-albania@eventibergamo.it
@@ -4656,5 +4658,75 @@ DESCRIPTION:Prezzo n.d.. Orari e fonte: https://eventibergamo.it/evento/20
  27-01-08-tributo-moda-senzazione-moda/
 URL:https://eventibergamo.it/evento/2027-01-08-tributo-moda-senzazione-mod
  a/
+END:VEVENT
+BEGIN:VEVENT
+UID:2027-01-09-sera-italiana-cena-cantata@eventibergamo.it
+DTSTAMP:20261227T121400Z
+DTSTART;VALUE=DATE:20270109
+DTEND;VALUE=DATE:20270110
+SUMMARY:Sera Italiana: cena cantata
+LOCATION:Into The Woods\, Torre Boldone
+DESCRIPTION:Prezzo n.d.. Orari e fonte: https://eventibergamo.it/evento/20
+ 27-01-09-sera-italiana-cena-cantata/
+URL:https://eventibergamo.it/evento/2027-01-09-sera-italiana-cena-cantata/
+END:VEVENT
+BEGIN:VEVENT
+UID:2027-01-09-bepi-the-prismas-in-concerto@eventibergamo.it
+DTSTAMP:20261227T121400Z
+DTSTART:20270109T203000Z
+DTEND:20270109T223000Z
+SUMMARY:Bepi & The Prismas in concerto
+LOCATION:Druso\, Ranica
+DESCRIPTION:15€. Orari e fonte: https://eventibergamo.it/evento/2027-01-
+ 09-bepi-the-prismas-in-concerto/
+URL:https://eventibergamo.it/evento/2027-01-09-bepi-the-prismas-in-concert
+ o/
+END:VEVENT
+BEGIN:VEVENT
+UID:2027-01-09-medicina-crow@eventibergamo.it
+DTSTAMP:20261227T121400Z
+DTSTART:20270109T203000Z
+DTEND:20270109T223000Z
+SUMMARY:Medicina Crow
+LOCATION:HOG\, Curno
+DESCRIPTION:Prezzo n.d.. Orari e fonte: https://eventibergamo.it/evento/20
+ 27-01-09-medicina-crow/
+URL:https://eventibergamo.it/evento/2027-01-09-medicina-crow/
+END:VEVENT
+BEGIN:VEVENT
+UID:2027-01-09-tributo-vasco-rossi-blascover@eventibergamo.it
+DTSTAMP:20261227T121400Z
+DTSTART:20270109T203000Z
+DTEND:20270109T223000Z
+SUMMARY:Tributo Vasco Rossi Blascover
+LOCATION:Torcio's Live\, Villa di Serio
+DESCRIPTION:Prezzo n.d.. Orari e fonte: https://eventibergamo.it/evento/20
+ 27-01-09-tributo-vasco-rossi-blascover/
+URL:https://eventibergamo.it/evento/2027-01-09-tributo-vasco-rossi-blascov
+ er/
+END:VEVENT
+BEGIN:VEVENT
+UID:2027-01-09-festival-della-musica-colta@eventibergamo.it
+DTSTAMP:20261227T121400Z
+DTSTART:20270109T210000Z
+DTEND:20270109T230000Z
+SUMMARY:Festival della musica colta
+LOCATION:Ink Club\, Bergamo
+DESCRIPTION:Prezzo n.d.. Orari e fonte: https://eventibergamo.it/evento/20
+ 27-01-09-festival-della-musica-colta/
+URL:https://eventibergamo.it/evento/2027-01-09-festival-della-musica-colta
+ /
+END:VEVENT
+BEGIN:VEVENT
+UID:2027-01-09-psycho-sys-system-of-a-down-tribute@eventibergamo.it
+DTSTAMP:20261227T121400Z
+DTSTART:20270109T210000Z
+DTEND:20270109T230000Z
+SUMMARY:Psycho-Sys - System of a Down Tribute
+LOCATION:UFO Rock Pub\, Mozzo
+DESCRIPTION:Ingresso gratis. Orari e fonte: https://eventibergamo.it/event
+ o/2027-01-09-psycho-sys-system-of-a-down-tribute/
+URL:https://eventibergamo.it/evento/2027-01-09-psycho-sys-system-of-a-down
+ -tribute/
 END:VEVENT
 END:VCALENDAR

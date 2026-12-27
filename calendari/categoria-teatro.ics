@@ -8,17 +8,6 @@ X-WR-TIMEZONE:Europe/Rome
 REFRESH-INTERVAL;VALUE=DURATION:PT12H
 X-PUBLISHED-TTL:PT12H
 BEGIN:VEVENT
-UID:2026-11-26-bubusettete@eventibergamo.it
-DTSTAMP:20261126T000000Z
-DTSTART:20261126T203000Z
-DTEND:20261126T223000Z
-SUMMARY:Bubusettete
-LOCATION:Ink Club\, Bergamo
-DESCRIPTION:Ingresso gratis. Orari e fonte: https://eventibergamo.it/2026/
- 11/26-giovedi/
-URL:https://eventibergamo.it/2026/11/26-giovedi/
-END:VEVENT
-BEGIN:VEVENT
 UID:2026-11-27-alahor-in-granata@eventibergamo.it
 DTSTAMP:20261127T000000Z
 DTSTART:20261127T190000Z
@@ -2084,6 +2073,30 @@ URL:https://eventibergamo.it/evento/2026-12-26-un-bambino-diventato-papa-s
  pettacolo/
 END:VEVENT
 BEGIN:VEVENT
+UID:2026-12-27-26-rassegna-teatrale-dell-isola-bergamasca@eventibergamo.it
+DTSTAMP:20261227T121400Z
+DTSTART;VALUE=DATE:20261227
+DTEND;VALUE=DATE:20261228
+SUMMARY:26° RASSEGNA TEATRALE DELL'ISOLA BERGAMASCA
+LOCATION:Terno d'Isola
+DESCRIPTION:Prezzo n.d.. Orari e fonte: https://eventibergamo.it/evento/20
+ 26-12-27-26-rassegna-teatrale-dell-isola-bergamasca/
+URL:https://eventibergamo.it/evento/2026-12-27-26-rassegna-teatrale-dell-i
+ sola-bergamasca/
+END:VEVENT
+BEGIN:VEVENT
+UID:2026-12-27-una-valle-di-artisti-sculture-di-neve@eventibergamo.it
+DTSTAMP:20261227T121400Z
+DTSTART:20261227T080000Z
+DTEND:20261227T100000Z
+SUMMARY:Una Valle di Artisti Sculture di neve
+LOCATION:Località Santa Elisabetta \, Schilpario
+DESCRIPTION:Prezzo n.d.. Orari e fonte: https://eventibergamo.it/evento/20
+ 26-12-27-una-valle-di-artisti-sculture-di-neve/
+URL:https://eventibergamo.it/evento/2026-12-27-una-valle-di-artisti-scultu
+ re-di-neve/
+END:VEVENT
+BEGIN:VEVENT
 UID:2026-12-27-la-casa-bergamasca-di-babbo-natale@eventibergamo.it
 DTSTAMP:20261214T121100Z
 DTSTART:20261227T130000Z
@@ -2100,7 +2113,7 @@ UID:2026-12-27-burattini-baraca-e-borati@eventibergamo.it
 DTSTAMP:20261214T121100Z
 DTSTART:20261227T133000Z
 DTEND:20261227T150000Z
-SUMMARY:Burattini Baraca e Boratì
+SUMMARY:Burattini Baraca e Boratì\, Comune
 LOCATION:Comune di Medolago\, Medolago
 DESCRIPTION:Prezzo n.d.. Orari e fonte: https://eventibergamo.it/evento/20
  26-12-27-burattini-baraca-e-borati/
@@ -2159,7 +2172,7 @@ UID:2026-12-27-tutto-gratis-al-primo-commedia@eventibergamo.it
 DTSTAMP:20261219T122000Z
 DTSTART:20261227T200000Z
 DTEND:20261227T225900Z
-SUMMARY:Tutto gratis al primo Commedia
+SUMMARY:Tutto gratis al primo Commedia\, Palestra
 LOCATION:Via Papa Giovanni XXIII\, Valtorta
 DESCRIPTION:Prezzo n.d.. Orari e fonte: https://eventibergamo.it/evento/20
  26-12-27-tutto-gratis-al-primo-commedia/
@@ -2532,5 +2545,28 @@ DESCRIPTION:7€. Orari e fonte: https://eventibergamo.it/evento/2027-01-0
  8-quella-dimenticabile-galleria-commedia-brillante-sull-art/
 URL:https://eventibergamo.it/evento/2027-01-08-quella-dimenticabile-galler
  ia-commedia-brillante-sull-art/
+END:VEVENT
+BEGIN:VEVENT
+UID:2027-01-09-artaban-la-leggenda-del-quarto-re-mago@eventibergamo.it
+DTSTAMP:20261227T121400Z
+DTSTART:20270109T193000Z
+DTEND:20270109T203000Z
+SUMMARY:Artaban. La leggenda del quarto Re Mago.
+LOCATION:Teatro Renzo Vescovi\, Bergamo
+DESCRIPTION:10€. Orari e fonte: https://eventibergamo.it/evento/2027-01-
+ 09-artaban-la-leggenda-del-quarto-re-mago/
+URL:https://eventibergamo.it/evento/2027-01-09-artaban-la-leggenda-del-qua
+ rto-re-mago/
+END:VEVENT
+BEGIN:VEVENT
+UID:2027-01-09-madre-per-sempre@eventibergamo.it
+DTSTAMP:20261227T121400Z
+DTSTART:20270109T194500Z
+DTEND:20270109T224500Z
+SUMMARY:Madre per sempre
+LOCATION:Cinema Teatro Crystal\, Lovere
+DESCRIPTION:Prezzo n.d.. Orari e fonte: https://eventibergamo.it/evento/20
+ 27-01-09-madre-per-sempre/
+URL:https://eventibergamo.it/evento/2027-01-09-madre-per-sempre/
 END:VEVENT
 END:VCALENDAR

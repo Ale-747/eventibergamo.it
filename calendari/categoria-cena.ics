@@ -8,17 +8,6 @@ X-WR-TIMEZONE:Europe/Rome
 REFRESH-INTERVAL;VALUE=DURATION:PT12H
 X-PUBLISHED-TTL:PT12H
 BEGIN:VEVENT
-UID:2026-11-26-sapori-d-altura@eventibergamo.it
-DTSTAMP:20261126T000000Z
-DTSTART:20261126T094500Z
-DTEND:20261126T114500Z
-SUMMARY:Sapori d'altura
-LOCATION:Infopoint Monte Farno\, Gandino
-DESCRIPTION:25€. Orari e fonte: https://eventibergamo.it/2026/11/26-giov
- edi/
-URL:https://eventibergamo.it/2026/11/26-giovedi/
-END:VEVENT
-BEGIN:VEVENT
 UID:2026-11-27-cena-con-angy@eventibergamo.it
 DTSTAMP:20261127T000000Z
 DTSTART;VALUE=DATE:20261127
@@ -1325,6 +1314,18 @@ LOCATION:Ninfea\, Sorisole
 DESCRIPTION:Ingresso gratis. Orari e fonte: https://eventibergamo.it/event
  o/2026-12-31-mataphora/
 URL:https://eventibergamo.it/evento/2026-12-31-mataphora/
+END:VEVENT
+BEGIN:VEVENT
+UID:2026-12-31-capodanno-con-dj-alfonso-priore@eventibergamo.it
+DTSTAMP:20261226T121500Z
+DTSTART:20261231T220000Z
+DTEND:20270101T030000Z
+SUMMARY:Capodanno con DJ Alfonso Priore
+LOCATION:Cascina del Sole\, Carobbio degli Angeli
+DESCRIPTION:Prezzo n.d.. Orari e fonte: https://eventibergamo.it/evento/20
+ 26-12-31-capodanno-con-dj-alfonso-priore/
+URL:https://eventibergamo.it/evento/2026-12-31-capodanno-con-dj-alfonso-pr
+ iore/
 END:VEVENT
 BEGIN:VEVENT
 UID:2027-01-07-di-giovedi-dinner-dj-set@eventibergamo.it
