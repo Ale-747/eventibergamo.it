@@ -8,17 +8,6 @@ X-WR-TIMEZONE:Europe/Rome
 REFRESH-INTERVAL;VALUE=DURATION:PT12H
 X-PUBLISHED-TTL:PT12H
 BEGIN:VEVENT
-UID:2026-11-27-mercatino-villaggio-di-natale@eventibergamo.it
-DTSTAMP:20261127T000000Z
-DTSTART:20261127T083000Z
-DTEND:20261127T103000Z
-SUMMARY:Mercatino Villaggio di Natale
-LOCATION:Piazzale degli Alpini\, Bergamo
-DESCRIPTION:Prezzo n.d.. Orari e fonte: https://eventibergamo.it/2026/11/2
- 7-venerdi/
-URL:https://eventibergamo.it/2026/11/27-venerdi/
-END:VEVENT
-BEGIN:VEVENT
 UID:2026-11-28-mercatino-dell-antiquariato@eventibergamo.it
 DTSTAMP:20261128T000000Z
 DTSTART:20261128T070000Z
@@ -2000,11 +1989,23 @@ UID:2026-12-28-mercatino-di-natale@eventibergamo.it
 DTSTAMP:20261211T160700Z
 DTSTART:20261228T090000Z
 DTEND:20261228T170000Z
-SUMMARY:Mercatino di Natale
+SUMMARY:Mercatino di Natale\, Centro paese
 LOCATION:Comune di Selvino\, Selvino
 DESCRIPTION:Prezzo n.d.. Orari e fonte: https://eventibergamo.it/evento/20
  26-12-28-mercatino-di-natale/
 URL:https://eventibergamo.it/evento/2026-12-28-mercatino-di-natale/
+END:VEVENT
+BEGIN:VEVENT
+UID:2026-12-28-mercatino-di-natale-centro-paese@eventibergamo.it
+DTSTAMP:20261228T121500Z
+DTSTART:20261228T090000Z
+DTEND:20261228T110000Z
+SUMMARY:Mercatino di Natale\, Centro paese
+LOCATION:Clusone
+DESCRIPTION:Prezzo n.d.. Orari e fonte: https://eventibergamo.it/evento/20
+ 26-12-28-mercatino-di-natale-centro-paese/
+URL:https://eventibergamo.it/evento/2026-12-28-mercatino-di-natale-centro-
+ paese/
 END:VEVENT
 BEGIN:VEVENT
 UID:2026-12-29-mercatini-di-natale-alla-nona@eventibergamo.it
@@ -2023,11 +2024,22 @@ UID:2026-12-29-mercatino-di-natale@eventibergamo.it
 DTSTAMP:20261216T121400Z
 DTSTART:20261229T090000Z
 DTEND:20261229T180000Z
-SUMMARY:Mercatino di Natale
+SUMMARY:Mercatino di Natale\, Centro paese
 LOCATION:Piazza dell’Orologio\, Clusone
 DESCRIPTION:Prezzo n.d.. Orari e fonte: https://eventibergamo.it/evento/20
  26-12-29-mercatino-di-natale/
 URL:https://eventibergamo.it/evento/2026-12-29-mercatino-di-natale/
+END:VEVENT
+BEGIN:VEVENT
+UID:2026-12-29-mercatini-di-natale@eventibergamo.it
+DTSTAMP:20261228T121500Z
+DTSTART:20261229T100000Z
+DTEND:20261229T120000Z
+SUMMARY:Mercatini di Natale
+LOCATION:Piazzatorre
+DESCRIPTION:Prezzo n.d.. Orari e fonte: https://eventibergamo.it/evento/20
+ 26-12-29-mercatini-di-natale/
+URL:https://eventibergamo.it/evento/2026-12-29-mercatini-di-natale/
 END:VEVENT
 BEGIN:VEVENT
 UID:2026-12-30-mercatino-di-natale@eventibergamo.it
@@ -2087,6 +2099,19 @@ URL:https://eventibergamo.it/evento/2027-01-01-mercatino-di-natale-sarnico
  /
 END:VEVENT
 BEGIN:VEVENT
+UID:2027-01-02-mercatino-dell-antiquariato-e-dell-oggettistica@eventiberga
+ mo.it
+DTSTAMP:20261228T121500Z
+DTSTART:20270102T070000Z
+DTEND:20270102T090000Z
+SUMMARY:Mercatino dell'antiquariato e dell'oggettistica
+LOCATION:Piazza della Libertà\, Nembro
+DESCRIPTION:Ingresso gratis. Orari e fonte: https://eventibergamo.it/event
+ o/2027-01-02-mercatino-dell-antiquariato-e-dell-oggettistica/
+URL:https://eventibergamo.it/evento/2027-01-02-mercatino-dell-antiquariato
+ -e-dell-oggettistica/
+END:VEVENT
+BEGIN:VEVENT
 UID:2027-01-02-mercato-agricolo-linea-verde@eventibergamo.it
 DTSTAMP:20261220T121100Z
 DTSTART:20270102T073000Z
@@ -2114,12 +2139,23 @@ BEGIN:VEVENT
 UID:2027-01-05-mercato-agricolo-di-gandino@eventibergamo.it
 DTSTAMP:20261224T121600Z
 DTSTART:20270105T080000Z
-DTEND:20270105T100000Z
+DTEND:20270105T110000Z
 SUMMARY:Mercato Agricolo di Gandino
 LOCATION:Piazza Vittorio Veneto\, Gandino
 DESCRIPTION:Prezzo n.d.. Orari e fonte: https://eventibergamo.it/evento/20
  27-01-05-mercato-agricolo-di-gandino/
 URL:https://eventibergamo.it/evento/2027-01-05-mercato-agricolo-di-gandino
  /
+END:VEVENT
+BEGIN:VEVENT
+UID:2027-01-10-mercato-campagna-amica@eventibergamo.it
+DTSTAMP:20261228T121500Z
+DTSTART:20270110T083000Z
+DTEND:20270110T103000Z
+SUMMARY:Mercato “Campagna Amica”
+LOCATION:Piazza Tredici Martiri – Lovere\, Lovere
+DESCRIPTION:Prezzo n.d.. Orari e fonte: https://eventibergamo.it/evento/20
+ 27-01-10-mercato-campagna-amica/
+URL:https://eventibergamo.it/evento/2027-01-10-mercato-campagna-amica/
 END:VEVENT
 END:VCALENDAR

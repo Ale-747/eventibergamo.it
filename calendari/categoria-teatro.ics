@@ -8,28 +8,6 @@ X-WR-TIMEZONE:Europe/Rome
 REFRESH-INTERVAL;VALUE=DURATION:PT12H
 X-PUBLISHED-TTL:PT12H
 BEGIN:VEVENT
-UID:2026-11-27-alahor-in-granata@eventibergamo.it
-DTSTAMP:20261127T000000Z
-DTSTART:20261127T190000Z
-DTEND:20261127T210000Z
-SUMMARY:Alahor in Granata
-LOCATION:Teatro Sociale\, Bergamo
-DESCRIPTION:Da 65€. Orari e fonte: https://eventibergamo.it/2026/11/27-v
- enerdi/
-URL:https://eventibergamo.it/2026/11/27-venerdi/
-END:VEVENT
-BEGIN:VEVENT
-UID:2026-11-27-il-bollito-commedia-tenera@eventibergamo.it
-DTSTAMP:20261127T000000Z
-DTSTART:20261127T200000Z
-DTEND:20261127T220000Z
-SUMMARY:Il Bollito\, commedia tenera
-LOCATION:Teatro Filodrammatici\, Treviglio
-DESCRIPTION:Prezzo n.d.. Orari e fonte: https://eventibergamo.it/2026/11/2
- 7-venerdi/
-URL:https://eventibergamo.it/2026/11/27-venerdi/
-END:VEVENT
-BEGIN:VEVENT
 UID:2026-11-28-le-convenienze-ed-inconvenienze-teatrali@eventibergamo.it
 DTSTAMP:20261128T000000Z
 DTSTART:20261128T190000Z
@@ -2180,6 +2158,18 @@ URL:https://eventibergamo.it/evento/2026-12-27-tutto-gratis-al-primo-comme
  dia/
 END:VEVENT
 BEGIN:VEVENT
+UID:2026-12-28-26-rassegna-teatrale-dell-isola-bergamasca@eventibergamo.it
+DTSTAMP:20261228T121500Z
+DTSTART;VALUE=DATE:20261228
+DTEND;VALUE=DATE:20261229
+SUMMARY:26° RASSEGNA TEATRALE DELL'ISOLA BERGAMASCA
+LOCATION:Terno d'Isola
+DESCRIPTION:Prezzo n.d.. Orari e fonte: https://eventibergamo.it/evento/20
+ 26-12-28-26-rassegna-teatrale-dell-isola-bergamasca/
+URL:https://eventibergamo.it/evento/2026-12-28-26-rassegna-teatrale-dell-i
+ sola-bergamasca/
+END:VEVENT
+BEGIN:VEVENT
 UID:2026-12-28-il-sistema-solare-al-planetario@eventibergamo.it
 DTSTAMP:20261216T121400Z
 DTSTART:20261228T140000Z
@@ -2228,15 +2218,38 @@ URL:https://eventibergamo.it/evento/2026-12-28-arrivederci-amore-ciao-lani
  ma-e-il-gelato/
 END:VEVENT
 BEGIN:VEVENT
+UID:2026-12-28-il-cervellone@eventibergamo.it
+DTSTAMP:20261217T121300Z
+DTSTART:20261228T193000Z
+DTEND:20261228T213000Z
+SUMMARY:Quiz Il Cervellone
+LOCATION:Bombonera Social Pub\, Bergamo
+DESCRIPTION:Ingresso gratis. Orari e fonte: https://eventibergamo.it/event
+ o/2026-12-28-il-cervellone/
+URL:https://eventibergamo.it/evento/2026-12-28-il-cervellone/
+END:VEVENT
+BEGIN:VEVENT
 UID:2026-12-28-la-notte-dei-miracoli@eventibergamo.it
 DTSTAMP:20261217T121300Z
 DTSTART:20261228T194500Z
 DTEND:20261228T220000Z
-SUMMARY:La Notte dei Miracoli
+SUMMARY:La Notte dei Miracoli Spettacolo
 LOCATION:Cinema Teatro Centrale\, Leffe
 DESCRIPTION:Prezzo n.d.. Orari e fonte: https://eventibergamo.it/evento/20
  26-12-28-la-notte-dei-miracoli/
 URL:https://eventibergamo.it/evento/2026-12-28-la-notte-dei-miracoli/
+END:VEVENT
+BEGIN:VEVENT
+UID:2026-12-28-gran-gala-ardesiano-spettacolo-oratorio@eventibergamo.it
+DTSTAMP:20261228T121500Z
+DTSTART:20261228T194500Z
+DTEND:20261228T214500Z
+SUMMARY:Gran Galà Ardesiano Spettacolo\, Oratorio
+LOCATION:Ardesio
+DESCRIPTION:Prezzo n.d.. Orari e fonte: https://eventibergamo.it/evento/20
+ 26-12-28-gran-gala-ardesiano-spettacolo-oratorio/
+URL:https://eventibergamo.it/evento/2026-12-28-gran-gala-ardesiano-spettac
+ olo-oratorio/
 END:VEVENT
 BEGIN:VEVENT
 UID:2026-12-29-with-the-beatles-collezionismo-tra-storia-e-amore-per-la-mu
@@ -2298,6 +2311,28 @@ DESCRIPTION:Prezzo n.d.. Orari e fonte: https://eventibergamo.it/evento/20
  26-12-29-teatro-di-natale-martedi-29-dicembre-ore-16-30-teatro-dell/
 URL:https://eventibergamo.it/evento/2026-12-29-teatro-di-natale-martedi-29
  -dicembre-ore-16-30-teatro-dell/
+END:VEVENT
+BEGIN:VEVENT
+UID:2026-12-29-quiz-il-cervellone@eventibergamo.it
+DTSTAMP:20261228T121500Z
+DTSTART:20261229T200000Z
+DTEND:20261229T220000Z
+SUMMARY:Quiz Il Cervellone
+LOCATION:Binario Magic Pub\, Palazzago
+DESCRIPTION:Prezzo n.d.. Orari e fonte: https://eventibergamo.it/evento/20
+ 26-12-29-quiz-il-cervellone/
+URL:https://eventibergamo.it/evento/2026-12-29-quiz-il-cervellone/
+END:VEVENT
+BEGIN:VEVENT
+UID:2026-12-29-quiz-il-cervellone-bergamo@eventibergamo.it
+DTSTAMP:20261228T121500Z
+DTSTART:20261229T203000Z
+DTEND:20261229T223000Z
+SUMMARY:Quiz Il Cervellone
+LOCATION:Edonè\, Bergamo
+DESCRIPTION:Prezzo n.d.. Orari e fonte: https://eventibergamo.it/evento/20
+ 26-12-29-quiz-il-cervellone-bergamo/
+URL:https://eventibergamo.it/evento/2026-12-29-quiz-il-cervellone-bergamo/
 END:VEVENT
 BEGIN:VEVENT
 UID:2026-12-30-te-ndo-gna-u@eventibergamo.it
@@ -2511,6 +2546,17 @@ URL:https://eventibergamo.it/evento/2027-01-06-lo-schiaccianoci-spettacolo
  /
 END:VEVENT
 BEGIN:VEVENT
+UID:2027-01-07-un-inossidabile-frammento@eventibergamo.it
+DTSTAMP:20261228T121500Z
+DTSTART:20270107T170000Z
+DTEND:20270107T190000Z
+SUMMARY:Un inossidabile frammento
+LOCATION:Bergamo
+DESCRIPTION:Prezzo n.d.. Orari e fonte: https://eventibergamo.it/evento/20
+ 27-01-07-un-inossidabile-frammento/
+URL:https://eventibergamo.it/evento/2027-01-07-un-inossidabile-frammento/
+END:VEVENT
+BEGIN:VEVENT
 UID:2027-01-08-turandot@eventibergamo.it
 DTSTAMP:20261226T121500Z
 DTSTART:20270108T190000Z
@@ -2568,5 +2614,132 @@ LOCATION:Cinema Teatro Crystal\, Lovere
 DESCRIPTION:Prezzo n.d.. Orari e fonte: https://eventibergamo.it/evento/20
  27-01-09-madre-per-sempre/
 URL:https://eventibergamo.it/evento/2027-01-09-madre-per-sempre/
+END:VEVENT
+BEGIN:VEVENT
+UID:2027-01-10-alla-choruslife-arena-in-scena-il-nuovo-musical-delle-winx@
+ eventibergamo.it
+DTSTAMP:20261228T121500Z
+DTSTART;VALUE=DATE:20270110
+DTEND;VALUE=DATE:20270111
+SUMMARY:Alla ChorusLife Arena in scena il nuovo musical delle Winx
+LOCATION:ChorusLife Arena\, Bergamo
+DESCRIPTION:Prezzo n.d.. Orari e fonte: https://eventibergamo.it/evento/20
+ 27-01-10-alla-choruslife-arena-in-scena-il-nuovo-musical-delle-winx/
+URL:https://eventibergamo.it/evento/2027-01-10-alla-choruslife-arena-in-sc
+ ena-il-nuovo-musical-delle-winx/
+END:VEVENT
+BEGIN:VEVENT
+UID:2027-01-10-turandot@eventibergamo.it
+DTSTAMP:20261228T121500Z
+DTSTART:20270110T143000Z
+DTEND:20270110T170000Z
+SUMMARY:Turandot
+LOCATION:Teatro Donizetti\, Bergamo
+DESCRIPTION:Da 12€. Orari e fonte: https://eventibergamo.it/evento/2027-
+ 01-10-turandot/
+URL:https://eventibergamo.it/evento/2027-01-10-turandot/
+END:VEVENT
+BEGIN:VEVENT
+UID:2027-01-10-winx-club-the-magic-is-back-spettacolo@eventibergamo.it
+DTSTAMP:20261228T121500Z
+DTSTART:20270110T143000Z
+DTEND:20270110T163000Z
+SUMMARY:Winx Club: The Magic is Back Spettacolo
+LOCATION:ChorusLife Arena\, Bergamo
+DESCRIPTION:Da 32\,2€. Orari e fonte: https://eventibergamo.it/evento/20
+ 27-01-10-winx-club-the-magic-is-back-spettacolo/
+URL:https://eventibergamo.it/evento/2027-01-10-winx-club-the-magic-is-back
+ -spettacolo/
+END:VEVENT
+BEGIN:VEVENT
+UID:2027-01-10-madre-per-sempre@eventibergamo.it
+DTSTAMP:20261228T121500Z
+DTSTART:20270110T150000Z
+DTEND:20270110T180000Z
+SUMMARY:Madre per sempre
+LOCATION:Cinema Teatro Crystal\, Lovere
+DESCRIPTION:Prezzo n.d.. Orari e fonte: https://eventibergamo.it/evento/20
+ 27-01-10-madre-per-sempre/
+URL:https://eventibergamo.it/evento/2027-01-10-madre-per-sempre/
+END:VEVENT
+BEGIN:VEVENT
+UID:2027-01-10-favole-e-animali-del-cielo-al-planetario@eventibergamo.it
+DTSTAMP:20261228T121500Z
+DTSTART:20270110T151500Z
+DTEND:20270110T161000Z
+SUMMARY:Favole e Animali del Cielo al Planetario
+LOCATION:Parco Astronomico La Torre del Sole\, Brembate di Sopra
+DESCRIPTION:15€. Orari e fonte: https://eventibergamo.it/evento/2027-01-
+ 10-favole-e-animali-del-cielo-al-planetario/
+URL:https://eventibergamo.it/evento/2027-01-10-favole-e-animali-del-cielo-
+ al-planetario/
+END:VEVENT
+BEGIN:VEVENT
+UID:2027-01-10-cappuccetti-matti@eventibergamo.it
+DTSTAMP:20261228T121500Z
+DTSTART:20270110T153000Z
+DTEND:20270110T163000Z
+SUMMARY:Cappuccetti Matti
+LOCATION:Teatro degli Storti\, Alzano Lombardo
+DESCRIPTION:7€. Orari e fonte: https://eventibergamo.it/evento/2027-01-1
+ 0-cappuccetti-matti/
+URL:https://eventibergamo.it/evento/2027-01-10-cappuccetti-matti/
+END:VEVENT
+BEGIN:VEVENT
+UID:2027-01-10-il-tenace-soldatino-di-stagno@eventibergamo.it
+DTSTAMP:20261228T121500Z
+DTSTART:20270110T153000Z
+DTEND:20270110T163000Z
+SUMMARY:Il tenace soldatino di stagno
+LOCATION:Spazio Caverna\, Bergamo
+DESCRIPTION:2€. Orari e fonte: https://eventibergamo.it/evento/2027-01-1
+ 0-il-tenace-soldatino-di-stagno/
+URL:https://eventibergamo.it/evento/2027-01-10-il-tenace-soldatino-di-stag
+ no/
+END:VEVENT
+BEGIN:VEVENT
+UID:2027-01-10-neve@eventibergamo.it
+DTSTAMP:20261228T121500Z
+DTSTART:20270110T153000Z
+DTEND:20270110T173000Z
+SUMMARY:NEVE
+LOCATION:Teatro San Giorgio\, Bergamo
+DESCRIPTION:Prezzo n.d.. Orari e fonte: https://eventibergamo.it/evento/20
+ 27-01-10-neve/
+URL:https://eventibergamo.it/evento/2027-01-10-neve/
+END:VEVENT
+BEGIN:VEVENT
+UID:2027-01-10-peluche-spettacolo@eventibergamo.it
+DTSTAMP:20261228T121500Z
+DTSTART:20270110T153000Z
+DTEND:20270110T173000Z
+SUMMARY:Peluche Spettacolo
+LOCATION:Teatro di Loreto\, Bergamo
+DESCRIPTION:7€. Orari e fonte: https://eventibergamo.it/evento/2027-01-1
+ 0-peluche-spettacolo/
+URL:https://eventibergamo.it/evento/2027-01-10-peluche-spettacolo/
+END:VEVENT
+BEGIN:VEVENT
+UID:2027-01-10-storiella-e-storiellina@eventibergamo.it
+DTSTAMP:20261228T121500Z
+DTSTART:20270110T153000Z
+DTEND:20270110T170000Z
+SUMMARY:Storiella e storiellina
+LOCATION:Spazio Polivalente\, Ambivere
+DESCRIPTION:5€. Orari e fonte: https://eventibergamo.it/evento/2027-01-1
+ 0-storiella-e-storiellina/
+URL:https://eventibergamo.it/evento/2027-01-10-storiella-e-storiellina/
+END:VEVENT
+BEGIN:VEVENT
+UID:2027-01-10-le-storie-di-pulcinella-e-della-gegia@eventibergamo.it
+DTSTAMP:20261228T121500Z
+DTSTART:20270110T160000Z
+DTEND:20270110T180000Z
+SUMMARY:Le storie di Pulcinella e della Gegia
+LOCATION:Sala civica "Sant'Agata" - Circolino di Città Alta\, Bergamo
+DESCRIPTION:Ingresso gratis. Orari e fonte: https://eventibergamo.it/event
+ o/2027-01-10-le-storie-di-pulcinella-e-della-gegia/
+URL:https://eventibergamo.it/evento/2027-01-10-le-storie-di-pulcinella-e-d
+ ella-gegia/
 END:VEVENT
 END:VCALENDAR

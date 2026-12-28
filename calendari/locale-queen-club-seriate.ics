@@ -8,17 +8,6 @@ X-WR-TIMEZONE:Europe/Rome
 REFRESH-INTERVAL;VALUE=DURATION:PT12H
 X-PUBLISHED-TTL:PT12H
 BEGIN:VEVENT
-UID:2026-11-27-disco-dance-history@eventibergamo.it
-DTSTAMP:20261127T000000Z
-DTSTART:20261127T213000Z
-DTEND:20261128T013000Z
-SUMMARY:Disco Dance History
-LOCATION:Discoteca Queen\, Seriate
-DESCRIPTION:13€. Orari e fonte: https://eventibergamo.it/2026/11/27-vene
- rdi/
-URL:https://eventibergamo.it/2026/11/27-venerdi/
-END:VEVENT
-BEGIN:VEVENT
 UID:2026-11-28-boomer-90-2000-party-il-super-show@eventibergamo.it
 DTSTAMP:20261128T000000Z
 DTSTART:20261128T213000Z
@@ -197,5 +186,27 @@ LOCATION:Discoteca Queen\, Seriate
 DESCRIPTION:Prezzo n.d.. Orari e fonte: https://eventibergamo.it/evento/20
  26-12-31-capodanno/
 URL:https://eventibergamo.it/evento/2026-12-31-capodanno/
+END:VEVENT
+BEGIN:VEVENT
+UID:2027-01-02-all-in-tutto-in-una-notte@eventibergamo.it
+DTSTAMP:20261228T121500Z
+DTSTART:20270102T213000Z
+DTEND:20270103T030000Z
+SUMMARY:All In\, tutto in una notte
+LOCATION:Queen Club\, Seriate
+DESCRIPTION:Ingresso gratis. Orari e fonte: https://eventibergamo.it/event
+ o/2027-01-02-all-in-tutto-in-una-notte/
+URL:https://eventibergamo.it/evento/2027-01-02-all-in-tutto-in-una-notte/
+END:VEVENT
+BEGIN:VEVENT
+UID:2027-01-10-la-domenica-del-segno@eventibergamo.it
+DTSTAMP:20261228T121500Z
+DTSTART:20270110T180000Z
+DTEND:20270110T220000Z
+SUMMARY:La Domenica del Segno
+LOCATION:Queen Club\, Seriate
+DESCRIPTION:Da 10€. Orari e fonte: https://eventibergamo.it/evento/2027-
+ 01-10-la-domenica-del-segno/
+URL:https://eventibergamo.it/evento/2027-01-10-la-domenica-del-segno/
 END:VEVENT
 END:VCALENDAR

@@ -8,17 +8,6 @@ X-WR-TIMEZONE:Europe/Rome
 REFRESH-INTERVAL;VALUE=DURATION:PT12H
 X-PUBLISHED-TTL:PT12H
 BEGIN:VEVENT
-UID:2026-11-27-filagosto-band-battle@eventibergamo.it
-DTSTAMP:20261127T000000Z
-DTSTART:20261127T200000Z
-DTEND:20261127T220000Z
-SUMMARY:Filagosto Band Battle
-LOCATION:Druso\, Ranica
-DESCRIPTION:Ingresso gratis. Orari e fonte: https://eventibergamo.it/2026/
- 11/27-venerdi/
-URL:https://eventibergamo.it/2026/11/27-venerdi/
-END:VEVENT
-BEGIN:VEVENT
 UID:2026-11-28-savana-funk@eventibergamo.it
 DTSTAMP:20261128T000000Z
 DTSTART:20261128T210000Z
@@ -268,5 +257,16 @@ DESCRIPTION:15€. Orari e fonte: https://eventibergamo.it/evento/2027-01-
  09-bepi-the-prismas-in-concerto/
 URL:https://eventibergamo.it/evento/2027-01-09-bepi-the-prismas-in-concert
  o/
+END:VEVENT
+BEGIN:VEVENT
+UID:2027-01-10-il-suono-del-diritto@eventibergamo.it
+DTSTAMP:20261228T121500Z
+DTSTART:20270110T133000Z
+DTEND:20270110T230000Z
+SUMMARY:Il suono del diritto
+LOCATION:Druso\, Ranica
+DESCRIPTION:Prezzo n.d.. Orari e fonte: https://eventibergamo.it/evento/20
+ 27-01-10-il-suono-del-diritto/
+URL:https://eventibergamo.it/evento/2027-01-10-il-suono-del-diritto/
 END:VEVENT
 END:VCALENDAR

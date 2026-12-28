@@ -8,39 +8,6 @@ X-WR-TIMEZONE:Europe/Rome
 REFRESH-INTERVAL;VALUE=DURATION:PT12H
 X-PUBLISHED-TTL:PT12H
 BEGIN:VEVENT
-UID:2026-11-27-val-del-riso-fest@eventibergamo.it
-DTSTAMP:20261127T000000Z
-DTSTART:20261127T160000Z
-DTEND:20261127T180000Z
-SUMMARY:Val del Riso Fest
-LOCATION:Area Feste\, Gorno
-DESCRIPTION:Prezzo n.d.. Orari e fonte: https://eventibergamo.it/2026/11/2
- 7-venerdi/
-URL:https://eventibergamo.it/2026/11/27-venerdi/
-END:VEVENT
-BEGIN:VEVENT
-UID:2026-11-27-festa-di-sant-andrea@eventibergamo.it
-DTSTAMP:20261127T000000Z
-DTSTART:20261127T183000Z
-DTEND:20261127T203000Z
-SUMMARY:Festa di Sant'Andrea
-LOCATION:Sede Alpini\, Gorlago
-DESCRIPTION:Prezzo n.d.. Orari e fonte: https://eventibergamo.it/2026/11/2
- 7-venerdi/
-URL:https://eventibergamo.it/2026/11/27-venerdi/
-END:VEVENT
-BEGIN:VEVENT
-UID:2026-11-27-zola-taleggio-bollito@eventibergamo.it
-DTSTAMP:20261127T000000Z
-DTSTART:20261127T190000Z
-DTEND:20261127T210000Z
-SUMMARY:Zola\, Taleggio\, Bollito
-LOCATION:Nxt\, Bergamo
-DESCRIPTION:Ingresso gratis. Orari e fonte: https://eventibergamo.it/2026/
- 11/27-venerdi/
-URL:https://eventibergamo.it/2026/11/27-venerdi/
-END:VEVENT
-BEGIN:VEVENT
 UID:2026-11-28-festa-di-sant-andrea@eventibergamo.it
 DTSTAMP:20261128T000000Z
 DTSTART:20261128T183000Z
@@ -2299,15 +2266,52 @@ URL:https://eventibergamo.it/evento/2026-12-27-tombola-burger-non-solo-bur
  ger/
 END:VEVENT
 BEGIN:VEVENT
-UID:2026-12-28-il-cervellone@eventibergamo.it
-DTSTAMP:20261217T121300Z
-DTSTART:20261228T200000Z
-DTEND:20261228T220000Z
-SUMMARY:Il cervellone
-LOCATION:Bombonera Social Pub\, Bergamo
+UID:2026-12-28-nati-per-leggere-in-festa-2026-fa-tappa-alla-biblioteca-di-
+ g@eventibergamo.it
+DTSTAMP:20261228T121500Z
+DTSTART;VALUE=DATE:20261228
+DTEND;VALUE=DATE:20261229
+SUMMARY:Nati per Leggere in Festa 2026 fa tappa alla Biblioteca di G
+LOCATION:Biblioteca di Grumello Del Monte\, Grumello del Monte
 DESCRIPTION:Ingresso gratis. Orari e fonte: https://eventibergamo.it/event
- o/2026-12-28-il-cervellone/
-URL:https://eventibergamo.it/evento/2026-12-28-il-cervellone/
+ o/2026-12-28-nati-per-leggere-in-festa-2026-fa-tappa-alla-biblioteca-di-g
+ /
+URL:https://eventibergamo.it/evento/2026-12-28-nati-per-leggere-in-festa-2
+ 026-fa-tappa-alla-biblioteca-di-g/
+END:VEVENT
+BEGIN:VEVENT
+UID:2026-12-28-sagra-della-carbonara-cacio-pepe@eventibergamo.it
+DTSTAMP:20261228T121500Z
+DTSTART:20261228T183000Z
+DTEND:20261228T203000Z
+SUMMARY:Sagra della Carbonara Cacio & Pepe
+LOCATION:NXT Station\, Bergamo
+DESCRIPTION:Prezzo n.d.. Orari e fonte: https://eventibergamo.it/evento/20
+ 26-12-28-sagra-della-carbonara-cacio-pepe/
+URL:https://eventibergamo.it/evento/2026-12-28-sagra-della-carbonara-cacio
+ -pepe/
+END:VEVENT
+BEGIN:VEVENT
+UID:2026-12-29-memorie-n-dialet@eventibergamo.it
+DTSTAMP:20261228T121500Z
+DTSTART:20261229T160000Z
+DTEND:20261229T173000Z
+SUMMARY:Memorie 'n Dialèt
+LOCATION:Biblioteca e Museo Etnografico\, Schilpario
+DESCRIPTION:Ingresso gratis. Orari e fonte: https://eventibergamo.it/event
+ o/2026-12-29-memorie-n-dialet/
+URL:https://eventibergamo.it/evento/2026-12-29-memorie-n-dialet/
+END:VEVENT
+BEGIN:VEVENT
+UID:2026-12-29-milonga-di-fine-anno@eventibergamo.it
+DTSTAMP:20261216T121400Z
+DTSTART:20261229T183000Z
+DTEND:20261229T203000Z
+SUMMARY:Sagra della Carbonara Cacio & Pepe
+LOCATION:NXT Station\, Bergamo
+DESCRIPTION:Ingresso gratis. Orari e fonte: https://eventibergamo.it/event
+ o/2026-12-29-milonga-di-fine-anno/
+URL:https://eventibergamo.it/evento/2026-12-29-milonga-di-fine-anno/
 END:VEVENT
 BEGIN:VEVENT
 UID:2026-12-29-mario-nel-cuore-25-anni-dalla-sua-prima-ascensione-all-eve@
@@ -2333,6 +2337,18 @@ DESCRIPTION:Ingresso gratis. Orari e fonte: https://eventibergamo.it/event
  o/2026-12-30-tombola-di-natale-a-schilpario/
 URL:https://eventibergamo.it/evento/2026-12-30-tombola-di-natale-a-schilpa
  rio/
+END:VEVENT
+BEGIN:VEVENT
+UID:2026-12-30-alla-scoperta-delle-opere-fantoniane@eventibergamo.it
+DTSTAMP:20261228T121500Z
+DTSTART:20261230T150000Z
+DTEND:20261230T170000Z
+SUMMARY:Alla scoperta delle opere fantoniane
+LOCATION:Chiesa sant'Alessandro\, Castione della Presolana
+DESCRIPTION:Ingresso gratis. Orari e fonte: https://eventibergamo.it/event
+ o/2026-12-30-alla-scoperta-delle-opere-fantoniane/
+URL:https://eventibergamo.it/evento/2026-12-30-alla-scoperta-delle-opere-f
+ antoniane/
 END:VEVENT
 BEGIN:VEVENT
 UID:2026-12-31-capodanno-in-oratorio-a-gandino@eventibergamo.it
@@ -2483,6 +2499,19 @@ DESCRIPTION:Da 5€. Orari e fonte: https://eventibergamo.it/evento/2027-0
 URL:https://eventibergamo.it/evento/2027-01-02-giochi-in-fiera/
 END:VEVENT
 BEGIN:VEVENT
+UID:2027-01-02-presentazione-decimo-quaderno-del-museo-etnografico@eventib
+ ergamo.it
+DTSTAMP:20261228T121500Z
+DTSTART:20270102T160000Z
+DTEND:20270102T180000Z
+SUMMARY:Presentazione decimo quaderno del Museo Etnografico
+LOCATION:Aula consiliare comune di Schilpario\, Schilpario
+DESCRIPTION:Prezzo n.d.. Orari e fonte: https://eventibergamo.it/evento/20
+ 27-01-02-presentazione-decimo-quaderno-del-museo-etnografico/
+URL:https://eventibergamo.it/evento/2027-01-02-presentazione-decimo-quader
+ no-del-museo-etnografico/
+END:VEVENT
+BEGIN:VEVENT
 UID:2027-01-03-apertura-del-museo-storico-militare@eventibergamo.it
 DTSTAMP:20261221T121100Z
 DTSTART:20270103T090000Z
@@ -2543,17 +2572,6 @@ DESCRIPTION:Prezzo n.d.. Orari e fonte: https://eventibergamo.it/evento/20
 URL:https://eventibergamo.it/evento/2027-01-05-la-notte-dei-krampus/
 END:VEVENT
 BEGIN:VEVENT
-UID:2027-01-05-re-magi-corteo@eventibergamo.it
-DTSTAMP:20261211T160700Z
-DTSTART:20270105T163000Z
-DTEND:20270105T180000Z
-SUMMARY:L’arrivo in paese dei Re Magi
-LOCATION:Santuario della Santissima Trinità\, Casnigo
-DESCRIPTION:Prezzo n.d.. Orari e fonte: https://eventibergamo.it/evento/20
- 27-01-05-re-magi-corteo/
-URL:https://eventibergamo.it/evento/2027-01-05-re-magi-corteo/
-END:VEVENT
-BEGIN:VEVENT
 UID:2027-01-09-in-nativitate-domini@eventibergamo.it
 DTSTAMP:20261227T121400Z
 DTSTART:20270109T200000Z
@@ -2563,5 +2581,28 @@ LOCATION:Chiesa di San Bartolomeo\, Albino
 DESCRIPTION:Prezzo n.d.. Orari e fonte: https://eventibergamo.it/evento/20
  27-01-09-in-nativitate-domini/
 URL:https://eventibergamo.it/evento/2027-01-09-in-nativitate-domini/
+END:VEVENT
+BEGIN:VEVENT
+UID:2027-01-10-voci-di-natale@eventibergamo.it
+DTSTAMP:20261228T121500Z
+DTSTART:20270110T160000Z
+DTEND:20270110T173000Z
+SUMMARY:Voci di Natale
+LOCATION:Auditorium Modernissimo\, Nembro
+DESCRIPTION:Ingresso gratis. Orari e fonte: https://eventibergamo.it/event
+ o/2027-01-10-voci-di-natale/
+URL:https://eventibergamo.it/evento/2027-01-10-voci-di-natale/
+END:VEVENT
+BEGIN:VEVENT
+UID:2027-01-10-emozioni-del-cinema-in-musica@eventibergamo.it
+DTSTAMP:20261228T121500Z
+DTSTART:20270110T170000Z
+DTEND:20270110T190000Z
+SUMMARY:Emozioni del Cinema in Musica
+LOCATION:Chiesa parrocchiale di San Bartolomeo\, Songavazzo
+DESCRIPTION:Prezzo n.d.. Orari e fonte: https://eventibergamo.it/evento/20
+ 27-01-10-emozioni-del-cinema-in-musica/
+URL:https://eventibergamo.it/evento/2027-01-10-emozioni-del-cinema-in-musi
+ ca/
 END:VEVENT
 END:VCALENDAR

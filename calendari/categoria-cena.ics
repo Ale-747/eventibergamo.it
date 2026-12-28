@@ -8,72 +8,6 @@ X-WR-TIMEZONE:Europe/Rome
 REFRESH-INTERVAL;VALUE=DURATION:PT12H
 X-PUBLISHED-TTL:PT12H
 BEGIN:VEVENT
-UID:2026-11-27-cena-con-angy@eventibergamo.it
-DTSTAMP:20261127T000000Z
-DTSTART;VALUE=DATE:20261127
-DTEND;VALUE=DATE:20261128
-SUMMARY:Cena Con Angy
-LOCATION:Officina del Luppolo\, Dalmine
-DESCRIPTION:Ingresso gratis. Orari e fonte: https://eventibergamo.it/2026/
- 11/27-venerdi/
-URL:https://eventibergamo.it/2026/11/27-venerdi/
-END:VEVENT
-BEGIN:VEVENT
-UID:2026-11-27-serata-con-il-produttore-tartufo-bianco@eventibergamo.it
-DTSTAMP:20261127T000000Z
-DTSTART:20261127T190000Z
-DTEND:20261127T210000Z
-SUMMARY:Serata con il produttore: tartufo bianco
-LOCATION:Bolle Restaurant\, Lallio
-DESCRIPTION:150€. Orari e fonte: https://eventibergamo.it/2026/11/27-ven
- erdi/
-URL:https://eventibergamo.it/2026/11/27-venerdi/
-END:VEVENT
-BEGIN:VEVENT
-UID:2026-11-27-karaoke-dinner-show@eventibergamo.it
-DTSTAMP:20261127T000000Z
-DTSTART:20261127T190000Z
-DTEND:20261127T210000Z
-SUMMARY:Karaoke Dinner Show
-LOCATION:Into the Woods\, Torre Boldone
-DESCRIPTION:Ingresso gratis. Orari e fonte: https://eventibergamo.it/2026/
- 11/27-venerdi/
-URL:https://eventibergamo.it/2026/11/27-venerdi/
-END:VEVENT
-BEGIN:VEVENT
-UID:2026-11-27-live-dinner-show@eventibergamo.it
-DTSTAMP:20261127T000000Z
-DTSTART:20261127T200000Z
-DTEND:20261127T220000Z
-SUMMARY:Live Dinner Show
-LOCATION:Casa Costez\, Bergamo
-DESCRIPTION:Prezzo n.d.. Orari e fonte: https://eventibergamo.it/2026/11/2
- 7-venerdi/
-URL:https://eventibergamo.it/2026/11/27-venerdi/
-END:VEVENT
-BEGIN:VEVENT
-UID:2026-11-27-rudy-smaila@eventibergamo.it
-DTSTAMP:20261127T000000Z
-DTSTART:20261127T200000Z
-DTEND:20261127T220000Z
-SUMMARY:Rudy Smaila
-LOCATION:Bro'\, Bergamo
-DESCRIPTION:Ingresso gratis. Orari e fonte: https://eventibergamo.it/2026/
- 11/27-venerdi/
-URL:https://eventibergamo.it/2026/11/27-venerdi/
-END:VEVENT
-BEGIN:VEVENT
-UID:2026-11-27-euphoria@eventibergamo.it
-DTSTAMP:20261127T000000Z
-DTSTART:20261127T220000Z
-DTEND:20261128T000000Z
-SUMMARY:Euphoria
-LOCATION:Iama\, Bergamo
-DESCRIPTION:Ingresso gratis. Orari e fonte: https://eventibergamo.it/2026/
- 11/27-venerdi/
-URL:https://eventibergamo.it/2026/11/27-venerdi/
-END:VEVENT
-BEGIN:VEVENT
 UID:2026-11-28-cena-cantata-dj-set@eventibergamo.it
 DTSTAMP:20261128T000000Z
 DTSTART:20261128T180000Z
@@ -1055,6 +989,17 @@ URL:https://eventibergamo.it/evento/2026-12-28-monday-club-dinner-vinyl-se
  t/
 END:VEVENT
 BEGIN:VEVENT
+UID:2026-12-29-mangiare-bene-ad-albino@eventibergamo.it
+DTSTAMP:20261228T121500Z
+DTSTART:20261229T193000Z
+DTEND:20261229T213000Z
+SUMMARY:Mangiare bene ad Albino
+LOCATION:Biblioteca di Albino\, Albino
+DESCRIPTION:Ingresso gratis. Orari e fonte: https://eventibergamo.it/event
+ o/2026-12-29-mangiare-bene-ad-albino/
+URL:https://eventibergamo.it/evento/2026-12-29-mangiare-bene-ad-albino/
+END:VEVENT
+BEGIN:VEVENT
 UID:2026-12-31-capodanno-all-oasi-di-terno@eventibergamo.it
 DTSTAMP:20261218T121300Z
 DTSTART;VALUE=DATE:20261231
@@ -1145,6 +1090,17 @@ LOCATION:Officina Panarari\, Treviglio
 DESCRIPTION:Prezzo n.d.. Orari e fonte: https://eventibergamo.it/evento/20
  26-12-31-capodanno-in-officina/
 URL:https://eventibergamo.it/evento/2026-12-31-capodanno-in-officina/
+END:VEVENT
+BEGIN:VEVENT
+UID:2026-12-31-capodanno-con-cenone-e-dj@eventibergamo.it
+DTSTAMP:20261218T121300Z
+DTSTART;VALUE=DATE:20261231
+DTEND;VALUE=DATE:20270101
+SUMMARY:Capodanno con cenone e dj
+LOCATION:Cascina del Sole\, Carobbio degli Angeli
+DESCRIPTION:Prezzo n.d.. Orari e fonte: https://eventibergamo.it/evento/20
+ 26-12-31-capodanno-con-cenone-e-dj/
+URL:https://eventibergamo.it/evento/2026-12-31-capodanno-con-cenone-e-dj/
 END:VEVENT
 BEGIN:VEVENT
 UID:2026-12-31-new-year-night@eventibergamo.it

@@ -8,61 +8,6 @@ X-WR-TIMEZONE:Europe/Rome
 REFRESH-INTERVAL;VALUE=DURATION:PT12H
 X-PUBLISHED-TTL:PT12H
 BEGIN:VEVENT
-UID:2026-11-27-karaoke@eventibergamo.it
-DTSTAMP:20261127T000000Z
-DTSTART;VALUE=DATE:20261127
-DTEND;VALUE=DATE:20261128
-SUMMARY:Karaoke
-LOCATION:Oasi Fiorita\, Villongo
-DESCRIPTION:Ingresso gratis. Orari e fonte: https://eventibergamo.it/2026/
- 11/27-venerdi/
-URL:https://eventibergamo.it/2026/11/27-venerdi/
-END:VEVENT
-BEGIN:VEVENT
-UID:2026-11-27-l-aperitivo-musicale@eventibergamo.it
-DTSTAMP:20261127T000000Z
-DTSTART:20261127T190000Z
-DTEND:20261127T210000Z
-SUMMARY:L'Aperitivo Musicale
-LOCATION:Cantina Magri Sereno\, Scanzorosciate
-DESCRIPTION:35€. Orari e fonte: https://eventibergamo.it/2026/11/27-vene
- rdi/
-URL:https://eventibergamo.it/2026/11/27-venerdi/
-END:VEVENT
-BEGIN:VEVENT
-UID:2026-11-27-universitime@eventibergamo.it
-DTSTAMP:20261127T000000Z
-DTSTART:20261127T190000Z
-DTEND:20261127T210000Z
-SUMMARY:Universitime
-LOCATION:Charleston\, Treviglio
-DESCRIPTION:Prezzo n.d.. Orari e fonte: https://eventibergamo.it/2026/11/2
- 7-venerdi/
-URL:https://eventibergamo.it/2026/11/27-venerdi/
-END:VEVENT
-BEGIN:VEVENT
-UID:2026-11-27-karaoke-night@eventibergamo.it
-DTSTAMP:20261127T000000Z
-DTSTART:20261127T200000Z
-DTEND:20261127T220000Z
-SUMMARY:Karaoke night
-LOCATION:Eleven 11\, Bonate Sotto
-DESCRIPTION:Ingresso gratis. Orari e fonte: https://eventibergamo.it/2026/
- 11/27-venerdi/
-URL:https://eventibergamo.it/2026/11/27-venerdi/
-END:VEVENT
-BEGIN:VEVENT
-UID:2026-11-27-unusual-cocktail-bar@eventibergamo.it
-DTSTAMP:20261127T000000Z
-DTSTART:20261127T200000Z
-DTEND:20261127T220000Z
-SUMMARY:Unusual Cocktail Bar
-LOCATION:Mint Lounge\, Chiuduno
-DESCRIPTION:Ingresso gratis. Orari e fonte: https://eventibergamo.it/2026/
- 11/27-venerdi/
-URL:https://eventibergamo.it/2026/11/27-venerdi/
-END:VEVENT
-BEGIN:VEVENT
 UID:2026-11-28-karaoke-con-karaoby@eventibergamo.it
 DTSTAMP:20261128T000000Z
 DTSTART:20261128T170000Z
@@ -1742,5 +1687,29 @@ LOCATION:Bar Mister P\, Bergamo
 DESCRIPTION:Prezzo n.d.. Orari e fonte: https://eventibergamo.it/evento/20
  27-01-09-karaoke-con-seba/
 URL:https://eventibergamo.it/evento/2027-01-09-karaoke-con-seba/
+END:VEVENT
+BEGIN:VEVENT
+UID:2027-01-10-p-tch-aperitivo-a-buffet-e-dj-set@eventibergamo.it
+DTSTAMP:20261228T121500Z
+DTSTART;VALUE=DATE:20270110
+DTEND;VALUE=DATE:20270111
+SUMMARY:P!TCH: aperitivo a buffet e DJ set
+LOCATION:Into The Woods\, Torre Boldone
+DESCRIPTION:Prezzo n.d.. Orari e fonte: https://eventibergamo.it/evento/20
+ 27-01-10-p-tch-aperitivo-a-buffet-e-dj-set/
+URL:https://eventibergamo.it/evento/2027-01-10-p-tch-aperitivo-a-buffet-e-
+ dj-set/
+END:VEVENT
+BEGIN:VEVENT
+UID:2027-01-10-whisky-sigari-dall-irlanda-alla-scozia@eventibergamo.it
+DTSTAMP:20261228T121500Z
+DTSTART:20270110T170000Z
+DTEND:20270110T190000Z
+SUMMARY:Whisky & Sigari: dall'Irlanda alla Scozia
+LOCATION:Déjà Vu\, Bergamo
+DESCRIPTION:Prezzo n.d.. Orari e fonte: https://eventibergamo.it/evento/20
+ 27-01-10-whisky-sigari-dall-irlanda-alla-scozia/
+URL:https://eventibergamo.it/evento/2027-01-10-whisky-sigari-dall-irlanda-
+ alla-scozia/
 END:VEVENT
 END:VCALENDAR

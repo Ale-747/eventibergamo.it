@@ -8,17 +8,6 @@ X-WR-TIMEZONE:Europe/Rome
 REFRESH-INTERVAL;VALUE=DURATION:PT12H
 X-PUBLISHED-TTL:PT12H
 BEGIN:VEVENT
-UID:2026-11-27-special-performance-dj-charlie@eventibergamo.it
-DTSTAMP:20261127T000000Z
-DTSTART:20261127T213000Z
-DTEND:20261128T013000Z
-SUMMARY:Special performance DJ Charlie
-LOCATION:Cascina del Sole\, Carobbio degli Angeli
-DESCRIPTION:Ingresso gratis. Orari e fonte: https://eventibergamo.it/2026/
- 11/27-venerdi/
-URL:https://eventibergamo.it/2026/11/27-venerdi/
-END:VEVENT
-BEGIN:VEVENT
 UID:2026-11-28-sabato-alla-cascina-cena-musica-e-ballo@eventibergamo.it
 DTSTAMP:20261128T000000Z
 DTSTART:20261128T213000Z
@@ -466,6 +455,17 @@ DESCRIPTION:35€. Orari e fonte: https://eventibergamo.it/evento/2026-12-
 URL:https://eventibergamo.it/evento/2026-12-31-campus-invernale/
 END:VEVENT
 BEGIN:VEVENT
+UID:2026-12-31-capodanno-con-cenone-e-dj@eventibergamo.it
+DTSTAMP:20261218T121300Z
+DTSTART;VALUE=DATE:20261231
+DTEND;VALUE=DATE:20270101
+SUMMARY:Capodanno con cenone e dj
+LOCATION:Cascina del Sole\, Carobbio degli Angeli
+DESCRIPTION:Prezzo n.d.. Orari e fonte: https://eventibergamo.it/evento/20
+ 26-12-31-capodanno-con-cenone-e-dj/
+URL:https://eventibergamo.it/evento/2026-12-31-capodanno-con-cenone-e-dj/
+END:VEVENT
+BEGIN:VEVENT
 UID:2026-12-31-capodanno-con-dj-alfonso-priore@eventibergamo.it
 DTSTAMP:20261226T121500Z
 DTSTART:20261231T220000Z
@@ -569,5 +569,17 @@ DESCRIPTION:Ingresso gratis. Orari e fonte: https://eventibergamo.it/event
  o/2027-01-09-cena-musica-e-ballo-con-alfonso-priore/
 URL:https://eventibergamo.it/evento/2027-01-09-cena-musica-e-ballo-con-alf
  onso-priore/
+END:VEVENT
+BEGIN:VEVENT
+UID:2027-01-10-pranzo-con-giro-pony-e-animazione-bimbi@eventibergamo.it
+DTSTAMP:20261228T121500Z
+DTSTART;VALUE=DATE:20270110
+DTEND;VALUE=DATE:20270111
+SUMMARY:Pranzo con giro pony e animazione bimbi
+LOCATION:Cascina del Sole\, Carobbio degli Angeli
+DESCRIPTION:Prezzo n.d.. Orari e fonte: https://eventibergamo.it/evento/20
+ 27-01-10-pranzo-con-giro-pony-e-animazione-bimbi/
+URL:https://eventibergamo.it/evento/2027-01-10-pranzo-con-giro-pony-e-anim
+ azione-bimbi/
 END:VEVENT
 END:VCALENDAR

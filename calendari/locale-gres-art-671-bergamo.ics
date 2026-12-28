@@ -8,17 +8,6 @@ X-WR-TIMEZONE:Europe/Rome
 REFRESH-INTERVAL;VALUE=DURATION:PT12H
 X-PUBLISHED-TTL:PT12H
 BEGIN:VEVENT
-UID:2026-11-27-il-libro-salvato-i-33-finalisti@eventibergamo.it
-DTSTAMP:20261127T000000Z
-DTSTART:20261127T173000Z
-DTEND:20261127T193000Z
-SUMMARY:Il libro salvato: i 33 finalisti
-LOCATION:Gres Art 671\, Bergamo
-DESCRIPTION:Prezzo n.d.. Orari e fonte: https://eventibergamo.it/2026/11/2
- 7-venerdi/
-URL:https://eventibergamo.it/2026/11/27-venerdi/
-END:VEVENT
-BEGIN:VEVENT
 UID:2026-12-05-e-vissero-felici-e-contenti@eventibergamo.it
 DTSTAMP:20261205T000000Z
 DTSTART:20261205T153000Z
@@ -281,5 +270,16 @@ LOCATION:Gres art 671\, Bergamo
 DESCRIPTION:Prezzo n.d.. Orari e fonte: https://eventibergamo.it/evento/20
  26-12-27-museum-dreams/
 URL:https://eventibergamo.it/evento/2026-12-27-museum-dreams/
+END:VEVENT
+BEGIN:VEVENT
+UID:2026-12-28-museum-dreams@eventibergamo.it
+DTSTAMP:20261228T121500Z
+DTSTART:20261228T150000Z
+DTEND:20261228T170000Z
+SUMMARY:Museum Dreams
+LOCATION:Gres art 671\, Bergamo
+DESCRIPTION:Prezzo n.d.. Orari e fonte: https://eventibergamo.it/evento/20
+ 26-12-28-museum-dreams/
+URL:https://eventibergamo.it/evento/2026-12-28-museum-dreams/
 END:VEVENT
 END:VCALENDAR

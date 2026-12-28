@@ -8,50 +8,6 @@ X-WR-TIMEZONE:Europe/Rome
 REFRESH-INTERVAL;VALUE=DURATION:PT12H
 X-PUBLISHED-TTL:PT12H
 BEGIN:VEVENT
-UID:2026-11-27-mercatino-villaggio-di-natale@eventibergamo.it
-DTSTAMP:20261127T000000Z
-DTSTART:20261127T083000Z
-DTEND:20261127T103000Z
-SUMMARY:Mercatino Villaggio di Natale
-LOCATION:Piazzale degli Alpini\, Bergamo
-DESCRIPTION:Prezzo n.d.. Orari e fonte: https://eventibergamo.it/2026/11/2
- 7-venerdi/
-URL:https://eventibergamo.it/2026/11/27-venerdi/
-END:VEVENT
-BEGIN:VEVENT
-UID:2026-11-27-bergamo-on-ice-star-garden@eventibergamo.it
-DTSTAMP:20261127T000000Z
-DTSTART:20261127T120000Z
-DTEND:20261127T140000Z
-SUMMARY:Bergamo On Ice & Star Garden
-LOCATION:NXT Station\, Bergamo
-DESCRIPTION:Prezzo n.d.. Orari e fonte: https://eventibergamo.it/2026/11/2
- 7-venerdi/
-URL:https://eventibergamo.it/2026/11/27-venerdi/
-END:VEVENT
-BEGIN:VEVENT
-UID:2026-11-27-zola-taleggio-bollito@eventibergamo.it
-DTSTAMP:20261127T000000Z
-DTSTART:20261127T190000Z
-DTEND:20261127T210000Z
-SUMMARY:Zola\, Taleggio\, Bollito
-LOCATION:Nxt\, Bergamo
-DESCRIPTION:Ingresso gratis. Orari e fonte: https://eventibergamo.it/2026/
- 11/27-venerdi/
-URL:https://eventibergamo.it/2026/11/27-venerdi/
-END:VEVENT
-BEGIN:VEVENT
-UID:2026-11-27-ibr-jam-zonca-legramandi@eventibergamo.it
-DTSTAMP:20261127T000000Z
-DTSTART:20261127T203000Z
-DTEND:20261127T223000Z
-SUMMARY:IBR Jam\, Zonca Legramandi
-LOCATION:NXT Bergamo\, Bergamo
-DESCRIPTION:Ingresso gratis. Orari e fonte: https://eventibergamo.it/2026/
- 11/27-venerdi/
-URL:https://eventibergamo.it/2026/11/27-venerdi/
-END:VEVENT
-BEGIN:VEVENT
 UID:2026-11-28-zola-taleggio-bollito@eventibergamo.it
 DTSTAMP:20261128T000000Z
 DTSTART:20261128T190000Z
@@ -572,6 +528,18 @@ URL:https://eventibergamo.it/evento/2026-12-28-pattinaggio-in-piazzale-deg
  li-alpini/
 END:VEVENT
 BEGIN:VEVENT
+UID:2026-12-28-sagra-della-carbonara-cacio-pepe@eventibergamo.it
+DTSTAMP:20261228T121500Z
+DTSTART:20261228T183000Z
+DTEND:20261228T203000Z
+SUMMARY:Sagra della Carbonara Cacio & Pepe
+LOCATION:NXT Station\, Bergamo
+DESCRIPTION:Prezzo n.d.. Orari e fonte: https://eventibergamo.it/evento/20
+ 26-12-28-sagra-della-carbonara-cacio-pepe/
+URL:https://eventibergamo.it/evento/2026-12-28-sagra-della-carbonara-cacio
+ -pepe/
+END:VEVENT
+BEGIN:VEVENT
 UID:2026-12-29-pattinaggio-in-piazzale-degli-alpini@eventibergamo.it
 DTSTAMP:20261227T121400Z
 DTSTART:20261229T093000Z
@@ -586,9 +554,9 @@ END:VEVENT
 BEGIN:VEVENT
 UID:2026-12-29-milonga-di-fine-anno@eventibergamo.it
 DTSTAMP:20261216T121400Z
-DTSTART:20261229T190000Z
-DTEND:20261229T210000Z
-SUMMARY:Milonga di fine anno
+DTSTART:20261229T183000Z
+DTEND:20261229T203000Z
+SUMMARY:Sagra della Carbonara Cacio & Pepe
 LOCATION:NXT Station\, Bergamo
 DESCRIPTION:Ingresso gratis. Orari e fonte: https://eventibergamo.it/event
  o/2026-12-29-milonga-di-fine-anno/

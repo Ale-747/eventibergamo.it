@@ -8,17 +8,6 @@ X-WR-TIMEZONE:Europe/Rome
 REFRESH-INTERVAL;VALUE=DURATION:PT12H
 X-PUBLISHED-TTL:PT12H
 BEGIN:VEVENT
-UID:2026-11-27-karaoke-dinner-show@eventibergamo.it
-DTSTAMP:20261127T000000Z
-DTSTART:20261127T190000Z
-DTEND:20261127T210000Z
-SUMMARY:Karaoke Dinner Show
-LOCATION:Into the Woods\, Torre Boldone
-DESCRIPTION:Ingresso gratis. Orari e fonte: https://eventibergamo.it/2026/
- 11/27-venerdi/
-URL:https://eventibergamo.it/2026/11/27-venerdi/
-END:VEVENT
-BEGIN:VEVENT
 UID:2026-11-28-cena-cantata@eventibergamo.it
 DTSTAMP:20261128T000000Z
 DTSTART:20261128T190000Z
@@ -241,5 +230,17 @@ LOCATION:Into The Woods\, Torre Boldone
 DESCRIPTION:Prezzo n.d.. Orari e fonte: https://eventibergamo.it/evento/20
  27-01-09-sera-italiana-cena-cantata/
 URL:https://eventibergamo.it/evento/2027-01-09-sera-italiana-cena-cantata/
+END:VEVENT
+BEGIN:VEVENT
+UID:2027-01-10-p-tch-aperitivo-a-buffet-e-dj-set@eventibergamo.it
+DTSTAMP:20261228T121500Z
+DTSTART;VALUE=DATE:20270110
+DTEND;VALUE=DATE:20270111
+SUMMARY:P!TCH: aperitivo a buffet e DJ set
+LOCATION:Into The Woods\, Torre Boldone
+DESCRIPTION:Prezzo n.d.. Orari e fonte: https://eventibergamo.it/evento/20
+ 27-01-10-p-tch-aperitivo-a-buffet-e-dj-set/
+URL:https://eventibergamo.it/evento/2027-01-10-p-tch-aperitivo-a-buffet-e-
+ dj-set/
 END:VEVENT
 END:VCALENDAR
