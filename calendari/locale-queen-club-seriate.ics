@@ -8,17 +8,6 @@ X-WR-TIMEZONE:Europe/Rome
 REFRESH-INTERVAL;VALUE=DURATION:PT12H
 X-PUBLISHED-TTL:PT12H
 BEGIN:VEVENT
-UID:2026-11-28-boomer-90-2000-party-il-super-show@eventibergamo.it
-DTSTAMP:20261128T000000Z
-DTSTART:20261128T213000Z
-DTEND:20261129T013000Z
-SUMMARY:Boomer 90/2000 Party - Il Super Show
-LOCATION:Discoteca Queen\, Seriate
-DESCRIPTION:Prezzo n.d.. Orari e fonte: https://eventibergamo.it/2026/11/2
- 8-sabato/
-URL:https://eventibergamo.it/2026/11/28-sabato/
-END:VEVENT
-BEGIN:VEVENT
 UID:2026-12-04-discodance-revival-80-90-2000@eventibergamo.it
 DTSTAMP:20261204T000000Z
 DTSTART:20261204T213000Z
@@ -188,6 +177,17 @@ DESCRIPTION:Prezzo n.d.. Orari e fonte: https://eventibergamo.it/evento/20
 URL:https://eventibergamo.it/evento/2026-12-31-capodanno/
 END:VEVENT
 BEGIN:VEVENT
+UID:2027-01-02-sabato-a-ingresso-omaggio@eventibergamo.it
+DTSTAMP:20261229T121400Z
+DTSTART;VALUE=DATE:20270102
+DTEND;VALUE=DATE:20270103
+SUMMARY:Sabato a ingresso omaggio
+LOCATION:Queen Club\, Seriate
+DESCRIPTION:Ingresso gratis. Orari e fonte: https://eventibergamo.it/event
+ o/2027-01-02-sabato-a-ingresso-omaggio/
+URL:https://eventibergamo.it/evento/2027-01-02-sabato-a-ingresso-omaggio/
+END:VEVENT
+BEGIN:VEVENT
 UID:2027-01-02-all-in-tutto-in-una-notte@eventibergamo.it
 DTSTAMP:20261228T121500Z
 DTSTART:20270102T213000Z
@@ -197,6 +197,17 @@ LOCATION:Queen Club\, Seriate
 DESCRIPTION:Ingresso gratis. Orari e fonte: https://eventibergamo.it/event
  o/2027-01-02-all-in-tutto-in-una-notte/
 URL:https://eventibergamo.it/evento/2027-01-02-all-in-tutto-in-una-notte/
+END:VEVENT
+BEGIN:VEVENT
+UID:2027-01-06-aperitivo-latino@eventibergamo.it
+DTSTAMP:20261229T121400Z
+DTSTART;VALUE=DATE:20270106
+DTEND;VALUE=DATE:20270107
+SUMMARY:Aperitivo latino
+LOCATION:Queen Club\, Seriate
+DESCRIPTION:Prezzo n.d.. Orari e fonte: https://eventibergamo.it/evento/20
+ 27-01-06-aperitivo-latino/
+URL:https://eventibergamo.it/evento/2027-01-06-aperitivo-latino/
 END:VEVENT
 BEGIN:VEVENT
 UID:2027-01-10-la-domenica-del-segno@eventibergamo.it

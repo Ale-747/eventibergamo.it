@@ -8,39 +8,6 @@ X-WR-TIMEZONE:Europe/Rome
 REFRESH-INTERVAL;VALUE=DURATION:PT12H
 X-PUBLISHED-TTL:PT12H
 BEGIN:VEVENT
-UID:2026-11-28-mercatino-dell-antiquariato@eventibergamo.it
-DTSTAMP:20261128T000000Z
-DTSTART:20261128T070000Z
-DTEND:20261128T090000Z
-SUMMARY:Mercatino dell'antiquariato
-LOCATION:Piazza Libertà\, Albino
-DESCRIPTION:Prezzo n.d.. Orari e fonte: https://eventibergamo.it/2026/11/2
- 8-sabato/
-URL:https://eventibergamo.it/2026/11/28-sabato/
-END:VEVENT
-BEGIN:VEVENT
-UID:2026-11-28-mercatino-di-natale@eventibergamo.it
-DTSTAMP:20261128T000000Z
-DTSTART:20261128T090000Z
-DTEND:20261128T110000Z
-SUMMARY:Mercatino di Natale
-LOCATION:Centro paese\, Selvino
-DESCRIPTION:Prezzo n.d.. Orari e fonte: https://eventibergamo.it/2026/11/2
- 8-sabato/
-URL:https://eventibergamo.it/2026/11/28-sabato/
-END:VEVENT
-BEGIN:VEVENT
-UID:2026-11-28-mercatino-vintage-di-baroneostu@eventibergamo.it
-DTSTAMP:20261128T000000Z
-DTSTART:20261128T130000Z
-DTEND:20261128T150000Z
-SUMMARY:Mercatino vintage di Baroneostu
-LOCATION:Daste Bergamo\, Bergamo
-DESCRIPTION:Ingresso gratis. Orari e fonte: https://eventibergamo.it/2026/
- 11/28-sabato/
-URL:https://eventibergamo.it/2026/11/28-sabato/
-END:VEVENT
-BEGIN:VEVENT
 UID:2026-11-29-mercatino-dell-antiquariato@eventibergamo.it
 DTSTAMP:20261129T000000Z
 DTSTART:20261129T080000Z
@@ -2103,6 +2070,17 @@ URL:https://eventibergamo.it/evento/2027-01-03-il-mercato-da-forte-dei-mar
  mi/
 END:VEVENT
 BEGIN:VEVENT
+UID:2027-01-03-mercatini-di-natale@eventibergamo.it
+DTSTAMP:20261228T155900Z
+DTSTART:20270103T100000Z
+DTEND:20270103T120000Z
+SUMMARY:Mercatini di Natale
+LOCATION:Piazzatorre
+DESCRIPTION:Prezzo n.d.. Orari e fonte: https://eventibergamo.it/evento/20
+ 27-01-03-mercatini-di-natale/
+URL:https://eventibergamo.it/evento/2027-01-03-mercatini-di-natale/
+END:VEVENT
+BEGIN:VEVENT
 UID:2027-01-05-mercato-agricolo-di-gandino@eventibergamo.it
 DTSTAMP:20261224T121600Z
 DTSTART:20270105T080000Z
@@ -2115,12 +2093,23 @@ URL:https://eventibergamo.it/evento/2027-01-05-mercato-agricolo-di-gandino
  /
 END:VEVENT
 BEGIN:VEVENT
+UID:2027-01-05-mercatini-di-natale@eventibergamo.it
+DTSTAMP:20261228T155900Z
+DTSTART:20270105T100000Z
+DTEND:20270105T120000Z
+SUMMARY:Mercatini di Natale
+LOCATION:Piazzatorre
+DESCRIPTION:Prezzo n.d.. Orari e fonte: https://eventibergamo.it/evento/20
+ 27-01-05-mercatini-di-natale/
+URL:https://eventibergamo.it/evento/2027-01-05-mercatini-di-natale/
+END:VEVENT
+BEGIN:VEVENT
 UID:2027-01-10-mercato-campagna-amica@eventibergamo.it
 DTSTAMP:20261228T121500Z
 DTSTART:20270110T083000Z
-DTEND:20270110T103000Z
-SUMMARY:Mercato “Campagna Amica”
-LOCATION:Piazza Tredici Martiri – Lovere\, Lovere
+DTEND:20270110T163000Z
+SUMMARY:Mercato «Campagna Amica»
+LOCATION:Piazza Tredici Martiri\, Lovere
 DESCRIPTION:Prezzo n.d.. Orari e fonte: https://eventibergamo.it/evento/20
  27-01-10-mercato-campagna-amica/
 URL:https://eventibergamo.it/evento/2027-01-10-mercato-campagna-amica/

@@ -8,17 +8,6 @@ X-WR-TIMEZONE:Europe/Rome
 REFRESH-INTERVAL;VALUE=DURATION:PT12H
 X-PUBLISHED-TTL:PT12H
 BEGIN:VEVENT
-UID:2026-11-28-berghem-arena@eventibergamo.it
-DTSTAMP:20261128T000000Z
-DTSTART:20261128T200000Z
-DTEND:20261129T000000Z
-SUMMARY:Berghem Arena
-LOCATION:Arya Lounge\, Romano di Lombardia
-DESCRIPTION:10€. Orari e fonte: https://eventibergamo.it/2026/11/28-saba
- to/
-URL:https://eventibergamo.it/2026/11/28-sabato/
-END:VEVENT
-BEGIN:VEVENT
 UID:2026-12-04-arya-friday-night@eventibergamo.it
 DTSTAMP:20261204T000000Z
 DTSTART:20261204T200000Z
@@ -178,5 +167,16 @@ DESCRIPTION:Prezzo n.d.. Orari e fonte: https://eventibergamo.it/evento/20
  26-12-31-happy-new-year-romano-di-lombardia/
 URL:https://eventibergamo.it/evento/2026-12-31-happy-new-year-romano-di-lo
  mbardia/
+END:VEVENT
+BEGIN:VEVENT
+UID:2027-01-02-arya-loca@eventibergamo.it
+DTSTAMP:20261229T121400Z
+DTSTART:20270102T210000Z
+DTEND:20270103T010000Z
+SUMMARY:Arya Loca
+LOCATION:Arya Lounge\, Romano di Lombardia
+DESCRIPTION:Prezzo n.d.. Orari e fonte: https://eventibergamo.it/evento/20
+ 27-01-02-arya-loca/
+URL:https://eventibergamo.it/evento/2027-01-02-arya-loca/
 END:VEVENT
 END:VCALENDAR

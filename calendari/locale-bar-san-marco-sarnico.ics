@@ -8,17 +8,6 @@ X-WR-TIMEZONE:Europe/Rome
 REFRESH-INTERVAL;VALUE=DURATION:PT12H
 X-PUBLISHED-TTL:PT12H
 BEGIN:VEVENT
-UID:2026-11-28-over-time@eventibergamo.it
-DTSTAMP:20261128T000000Z
-DTSTART:20261128T210000Z
-DTEND:20261129T010000Z
-SUMMARY:Over Time
-LOCATION:Bar San Marco\, Sarnico
-DESCRIPTION:Ingresso gratis. Orari e fonte: https://eventibergamo.it/2026/
- 11/28-sabato/
-URL:https://eventibergamo.it/2026/11/28-sabato/
-END:VEVENT
-BEGIN:VEVENT
 UID:2026-11-29-san-day@eventibergamo.it
 DTSTAMP:20261129T000000Z
 DTSTART:20261129T190000Z
@@ -161,5 +150,17 @@ LOCATION:Bar San Marco\, Sarnico
 DESCRIPTION:Ingresso gratis. Orari e fonte: https://eventibergamo.it/event
  o/2026-12-26-iconik-and-rezen/
 URL:https://eventibergamo.it/evento/2026-12-26-iconik-and-rezen/
+END:VEVENT
+BEGIN:VEVENT
+UID:2027-01-03-san-day-con-daniele-berardi@eventibergamo.it
+DTSTAMP:20261229T121400Z
+DTSTART:20270103T190000Z
+DTEND:20270104T000000Z
+SUMMARY:San-Day con Daniele Berardi
+LOCATION:Bar San Marco\, Sarnico
+DESCRIPTION:Prezzo n.d.. Orari e fonte: https://eventibergamo.it/evento/20
+ 27-01-03-san-day-con-daniele-berardi/
+URL:https://eventibergamo.it/evento/2027-01-03-san-day-con-daniele-berardi
+ /
 END:VEVENT
 END:VCALENDAR

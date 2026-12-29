@@ -8,28 +8,6 @@ X-WR-TIMEZONE:Europe/Rome
 REFRESH-INTERVAL;VALUE=DURATION:PT12H
 X-PUBLISHED-TTL:PT12H
 BEGIN:VEVENT
-UID:2026-11-28-le-convenienze-ed-inconvenienze-teatrali@eventibergamo.it
-DTSTAMP:20261128T000000Z
-DTSTART:20261128T190000Z
-DTEND:20261128T210000Z
-SUMMARY:Le convenienze ed inconvenienze teatrali
-LOCATION:Teatro Donizetti\, Bergamo
-DESCRIPTION:Da 38€. Orari e fonte: https://eventibergamo.it/2026/11/28-s
- abato/
-URL:https://eventibergamo.it/2026/11/28-sabato/
-END:VEVENT
-BEGIN:VEVENT
-UID:2026-11-28-sister-act@eventibergamo.it
-DTSTAMP:20261128T000000Z
-DTSTART:20261128T200000Z
-DTEND:20261128T220000Z
-SUMMARY:Sister Act
-LOCATION:Teatro Serassi\, Villa d'Almè
-DESCRIPTION:10€. Orari e fonte: https://eventibergamo.it/2026/11/28-saba
- to/
-URL:https://eventibergamo.it/2026/11/28-sabato/
-END:VEVENT
-BEGIN:VEVENT
 UID:2026-11-29-l-esule-di-roma@eventibergamo.it
 DTSTAMP:20261129T000000Z
 DTSTART:20261129T143000Z
@@ -2240,13 +2218,25 @@ URL:https://eventibergamo.it/evento/2026-12-28-gran-gala-ardesiano-spettac
  olo-oratorio/
 END:VEVENT
 BEGIN:VEVENT
+UID:2026-12-29-26-rassegna-teatrale-dell-isola-bergamasca@eventibergamo.it
+DTSTAMP:20261229T121400Z
+DTSTART;VALUE=DATE:20261229
+DTEND;VALUE=DATE:20261230
+SUMMARY:26° RASSEGNA TEATRALE DELL'ISOLA BERGAMASCA
+LOCATION:Terno d'Isola
+DESCRIPTION:Prezzo n.d.. Orari e fonte: https://eventibergamo.it/evento/20
+ 26-12-29-26-rassegna-teatrale-dell-isola-bergamasca/
+URL:https://eventibergamo.it/evento/2026-12-29-26-rassegna-teatrale-dell-i
+ sola-bergamasca/
+END:VEVENT
+BEGIN:VEVENT
 UID:2026-12-29-with-the-beatles-collezionismo-tra-storia-e-amore-per-la-mu
  @eventibergamo.it
 DTSTAMP:20261218T121300Z
 DTSTART:20261229T140000Z
-DTEND:20261229T160000Z
+DTEND:20261229T170000Z
 SUMMARY:WITH THE BEATLES. Collezionismo tra storia e amore per la mu
-LOCATION:Bergamo
+LOCATION:Donizetti Studio\, Bergamo
 DESCRIPTION:Ingresso gratis. Orari e fonte: https://eventibergamo.it/event
  o/2026-12-29-with-the-beatles-collezionismo-tra-storia-e-amore-per-la-mu/
 URL:https://eventibergamo.it/evento/2026-12-29-with-the-beatles-collezioni
@@ -2312,17 +2302,6 @@ DESCRIPTION:Prezzo n.d.. Orari e fonte: https://eventibergamo.it/evento/20
 URL:https://eventibergamo.it/evento/2026-12-29-quiz-il-cervellone/
 END:VEVENT
 BEGIN:VEVENT
-UID:2026-12-29-quiz-il-cervellone-bergamo@eventibergamo.it
-DTSTAMP:20261228T121500Z
-DTSTART:20261229T203000Z
-DTEND:20261229T223000Z
-SUMMARY:Quiz Il Cervellone
-LOCATION:Edonè\, Bergamo
-DESCRIPTION:Prezzo n.d.. Orari e fonte: https://eventibergamo.it/evento/20
- 26-12-29-quiz-il-cervellone-bergamo/
-URL:https://eventibergamo.it/evento/2026-12-29-quiz-il-cervellone-bergamo/
-END:VEVENT
-BEGIN:VEVENT
 UID:2026-12-30-te-ndo-gna-u@eventibergamo.it
 DTSTAMP:20261217T121300Z
 DTSTART:20261230T194500Z
@@ -2343,6 +2322,17 @@ LOCATION:Daste\, Bergamo
 DESCRIPTION:Ingresso gratis. Orari e fonte: https://eventibergamo.it/event
  o/2026-12-30-stand-up-comedy-open-mic/
 URL:https://eventibergamo.it/evento/2026-12-30-stand-up-comedy-open-mic/
+END:VEVENT
+BEGIN:VEVENT
+UID:2026-12-31-katioska-no-vabbe-mi-adoro@eventibergamo.it
+DTSTAMP:20261229T121400Z
+DTSTART;VALUE=DATE:20261231
+DTEND;VALUE=DATE:20270101
+SUMMARY:Katioska - No vabbè mi adoro
+LOCATION:ChorusLife Arena\, Bergamo
+DESCRIPTION:Prezzo n.d.. Orari e fonte: https://eventibergamo.it/evento/20
+ 26-12-31-katioska-no-vabbe-mi-adoro/
+URL:https://eventibergamo.it/evento/2026-12-31-katioska-no-vabbe-mi-adoro/
 END:VEVENT
 BEGIN:VEVENT
 UID:2026-12-31-katia-follesa-speciale-capodanno@eventibergamo.it
@@ -2402,6 +2392,29 @@ DESCRIPTION:15€. Orari e fonte: https://eventibergamo.it/evento/2027-01-
  03-il-mistero-della-stella-di-natale-al-planetario/
 URL:https://eventibergamo.it/evento/2027-01-03-il-mistero-della-stella-di-
  natale-al-planetario/
+END:VEVENT
+BEGIN:VEVENT
+UID:2027-01-03-caravan-orkestar-sarnico-magic-christmas@eventibergamo.it
+DTSTAMP:20261229T121400Z
+DTSTART:20270103T143000Z
+DTEND:20270103T163000Z
+SUMMARY:Caravan Orkestar – Sarnico Magic Christmas
+LOCATION:Sarnico
+DESCRIPTION:Prezzo n.d.. Orari e fonte: https://eventibergamo.it/evento/20
+ 27-01-03-caravan-orkestar-sarnico-magic-christmas/
+URL:https://eventibergamo.it/evento/2027-01-03-caravan-orkestar-sarnico-ma
+ gic-christmas/
+END:VEVENT
+BEGIN:VEVENT
+UID:2027-01-03-la-pergamena-perduta@eventibergamo.it
+DTSTAMP:20261221T121100Z
+DTSTART:20270103T153000Z
+DTEND:20270103T170000Z
+SUMMARY:La pergamena perduta
+LOCATION:Piazza Tredici Martiri\, Lovere
+DESCRIPTION:Prezzo n.d.. Orari e fonte: https://eventibergamo.it/evento/20
+ 27-01-03-la-pergamena-perduta/
+URL:https://eventibergamo.it/evento/2027-01-03-la-pergamena-perduta/
 END:VEVENT
 BEGIN:VEVENT
 UID:2027-01-03-la-duchessa-di-chicago@eventibergamo.it

@@ -8,39 +8,6 @@ X-WR-TIMEZONE:Europe/Rome
 REFRESH-INTERVAL;VALUE=DURATION:PT12H
 X-PUBLISHED-TTL:PT12H
 BEGIN:VEVENT
-UID:2026-11-28-karaoke-con-karaoby@eventibergamo.it
-DTSTAMP:20261128T000000Z
-DTSTART:20261128T170000Z
-DTEND:20261128T190000Z
-SUMMARY:Karaoke con Karaoby
-LOCATION:Le Pupe Bistrò\, via Marconi 44\, Ambivere
-DESCRIPTION:20€. Orari e fonte: https://eventibergamo.it/2026/11/28-saba
- to/
-URL:https://eventibergamo.it/2026/11/28-sabato/
-END:VEVENT
-BEGIN:VEVENT
-UID:2026-11-28-unusual-cocktail-bar@eventibergamo.it
-DTSTAMP:20261128T000000Z
-DTSTART:20261128T200000Z
-DTEND:20261128T220000Z
-SUMMARY:Unusual Cocktail Bar
-LOCATION:Mint Lounge\, Chiuduno
-DESCRIPTION:Ingresso gratis. Orari e fonte: https://eventibergamo.it/2026/
- 11/28-sabato/
-URL:https://eventibergamo.it/2026/11/28-sabato/
-END:VEVENT
-BEGIN:VEVENT
-UID:2026-11-28-karaoke-night@eventibergamo.it
-DTSTAMP:20261128T000000Z
-DTSTART:20261128T203000Z
-DTEND:20261128T223000Z
-SUMMARY:Karaoke night
-LOCATION:Eleven 11\, Bonate Sotto
-DESCRIPTION:Ingresso gratis. Orari e fonte: https://eventibergamo.it/2026/
- 11/28-sabato/
-URL:https://eventibergamo.it/2026/11/28-sabato/
-END:VEVENT
-BEGIN:VEVENT
 UID:2026-11-29-karaoke-con-paolo-winner@eventibergamo.it
 DTSTAMP:20261129T000000Z
 DTSTART;VALUE=DATE:20261129
@@ -1640,6 +1607,17 @@ DESCRIPTION:Prezzo n.d.. Orari e fonte: https://eventibergamo.it/evento/20
  26-12-31-capodanno-con-tiziano-matiz/
 URL:https://eventibergamo.it/evento/2026-12-31-capodanno-con-tiziano-matiz
  /
+END:VEVENT
+BEGIN:VEVENT
+UID:2027-01-06-aperitivo-latino@eventibergamo.it
+DTSTAMP:20261229T121400Z
+DTSTART;VALUE=DATE:20270106
+DTEND;VALUE=DATE:20270107
+SUMMARY:Aperitivo latino
+LOCATION:Queen Club\, Seriate
+DESCRIPTION:Prezzo n.d.. Orari e fonte: https://eventibergamo.it/evento/20
+ 27-01-06-aperitivo-latino/
+URL:https://eventibergamo.it/evento/2027-01-06-aperitivo-latino/
 END:VEVENT
 BEGIN:VEVENT
 UID:2027-01-06-super-mega-apericena-della-befana@eventibergamo.it

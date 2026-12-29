@@ -8,17 +8,6 @@ X-WR-TIMEZONE:Europe/Rome
 REFRESH-INTERVAL;VALUE=DURATION:PT12H
 X-PUBLISHED-TTL:PT12H
 BEGIN:VEVENT
-UID:2026-11-28-bazzooka@eventibergamo.it
-DTSTAMP:20261128T000000Z
-DTSTART;VALUE=DATE:20261128
-DTEND;VALUE=DATE:20261129
-SUMMARY:Bazzooka
-LOCATION:Oasi Fiorita\, Villongo
-DESCRIPTION:Ingresso gratis. Orari e fonte: https://eventibergamo.it/2026/
- 11/28-sabato/
-URL:https://eventibergamo.it/2026/11/28-sabato/
-END:VEVENT
-BEGIN:VEVENT
 UID:2026-12-04-karaoke@eventibergamo.it
 DTSTAMP:20261204T000000Z
 DTSTART;VALUE=DATE:20261204
@@ -133,5 +122,30 @@ LOCATION:Oasi Fiorita\, Villongo
 DESCRIPTION:30€. Orari e fonte: https://eventibergamo.it/evento/2026-12-
  31-capodanno-con-noi/
 URL:https://eventibergamo.it/evento/2026-12-31-capodanno-con-noi/
+END:VEVENT
+BEGIN:VEVENT
+UID:2027-01-01-super-karaoke-con-paolo-winner@eventibergamo.it
+DTSTAMP:20261229T121400Z
+DTSTART;VALUE=DATE:20270101
+DTEND;VALUE=DATE:20270102
+SUMMARY:Super Karaoke con Paolo Winner
+LOCATION:Oasi Fiorita\, Villongo
+DESCRIPTION:Prezzo n.d.. Orari e fonte: https://eventibergamo.it/evento/20
+ 27-01-01-super-karaoke-con-paolo-winner/
+URL:https://eventibergamo.it/evento/2027-01-01-super-karaoke-con-paolo-win
+ ner/
+END:VEVENT
+BEGIN:VEVENT
+UID:2027-01-02-seratona-dagli-anni-80-a-oggi-con-bazzooka-production-s@eve
+ ntibergamo.it
+DTSTAMP:20261229T121400Z
+DTSTART;VALUE=DATE:20270102
+DTEND;VALUE=DATE:20270103
+SUMMARY:Seratona dagli anni '80 a oggi con Bazzooka Production's
+LOCATION:Oasi Fiorita\, Villongo
+DESCRIPTION:Ingresso gratis. Orari e fonte: https://eventibergamo.it/event
+ o/2027-01-02-seratona-dagli-anni-80-a-oggi-con-bazzooka-production-s/
+URL:https://eventibergamo.it/evento/2027-01-02-seratona-dagli-anni-80-a-og
+ gi-con-bazzooka-production-s/
 END:VEVENT
 END:VCALENDAR

@@ -8,28 +8,6 @@ X-WR-TIMEZONE:Europe/Rome
 REFRESH-INTERVAL;VALUE=DURATION:PT12H
 X-PUBLISHED-TTL:PT12H
 BEGIN:VEVENT
-UID:2026-11-28-momento-lab@eventibergamo.it
-DTSTAMP:20261128T000000Z
-DTSTART:20261128T230000Z
-DTEND:20261129T030000Z
-SUMMARY:Momento Lab
-LOCATION:Vibe Club\, Treviolo
-DESCRIPTION:Prezzo n.d.. Orari e fonte: https://eventibergamo.it/2026/11/2
- 8-sabato/
-URL:https://eventibergamo.it/2026/11/28-sabato/
-END:VEVENT
-BEGIN:VEVENT
-UID:2026-11-28-preset-by-vibe-logic@eventibergamo.it
-DTSTAMP:20261128T000000Z
-DTSTART:20261128T203000Z
-DTEND:20261129T003000Z
-SUMMARY:Preset by Vibe - Logic
-LOCATION:Vibe Club\, Treviolo
-DESCRIPTION:Prezzo n.d.. Orari e fonte: https://eventibergamo.it/2026/11/2
- 8-sabato/
-URL:https://eventibergamo.it/2026/11/28-sabato/
-END:VEVENT
-BEGIN:VEVENT
 UID:2026-12-04-el-barrio@eventibergamo.it
 DTSTAMP:20261204T000000Z
 DTSTART:20261204T223000Z
@@ -173,5 +151,27 @@ LOCATION:VIBE CLUB\, Treviolo
 DESCRIPTION:18€. Orari e fonte: https://eventibergamo.it/evento/2026-12-
  26-shrek-party/
 URL:https://eventibergamo.it/evento/2026-12-26-shrek-party/
+END:VEVENT
+BEGIN:VEVENT
+UID:2027-01-05-offline@eventibergamo.it
+DTSTAMP:20261229T121400Z
+DTSTART;VALUE=DATE:20270105
+DTEND;VALUE=DATE:20270106
+SUMMARY:Offline
+LOCATION:Vibe Club\, Treviolo
+DESCRIPTION:Prezzo n.d.. Orari e fonte: https://eventibergamo.it/evento/20
+ 27-01-05-offline/
+URL:https://eventibergamo.it/evento/2027-01-05-offline/
+END:VEVENT
+BEGIN:VEVENT
+UID:2027-01-09-premiere-con-trap-kartel@eventibergamo.it
+DTSTAMP:20261229T121400Z
+DTSTART;VALUE=DATE:20270109
+DTEND;VALUE=DATE:20270110
+SUMMARY:Premiere con Trap Kartel
+LOCATION:Vibe Club\, Treviolo
+DESCRIPTION:Prezzo n.d.. Orari e fonte: https://eventibergamo.it/evento/20
+ 27-01-09-premiere-con-trap-kartel/
+URL:https://eventibergamo.it/evento/2027-01-09-premiere-con-trap-kartel/
 END:VEVENT
 END:VCALENDAR

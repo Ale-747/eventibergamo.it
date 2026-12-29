@@ -8,17 +8,6 @@ X-WR-TIMEZONE:Europe/Rome
 REFRESH-INTERVAL;VALUE=DURATION:PT12H
 X-PUBLISHED-TTL:PT12H
 BEGIN:VEVENT
-UID:2026-11-28-cena-cantata-dj-set@eventibergamo.it
-DTSTAMP:20261128T000000Z
-DTSTART:20261128T180000Z
-DTEND:20261128T200000Z
-SUMMARY:Cena Cantata + Dj Set
-LOCATION:Like It\, Cenate Sotto
-DESCRIPTION:Ingresso gratis. Orari e fonte: https://eventibergamo.it/2026/
- 11/28-sabato/
-URL:https://eventibergamo.it/2026/11/28-sabato/
-END:VEVENT
-BEGIN:VEVENT
 UID:2026-12-03-cena-con-delitto@eventibergamo.it
 DTSTAMP:20261203T000000Z
 DTSTART:20261203T193000Z
@@ -116,5 +105,27 @@ LOCATION:Like It\, Cenate Sotto
 DESCRIPTION:100€. Orari e fonte: https://eventibergamo.it/evento/2026-12
  -31-capodanno-al-like-it/
 URL:https://eventibergamo.it/evento/2026-12-31-capodanno-al-like-it/
+END:VEVENT
+BEGIN:VEVENT
+UID:2027-01-08-radio-80-in-concerto@eventibergamo.it
+DTSTAMP:20261229T121400Z
+DTSTART:20270108T203000Z
+DTEND:20270108T223000Z
+SUMMARY:Radio 80 in concerto
+LOCATION:Like It\, Cenate Sotto
+DESCRIPTION:Prezzo n.d.. Orari e fonte: https://eventibergamo.it/evento/20
+ 27-01-08-radio-80-in-concerto/
+URL:https://eventibergamo.it/evento/2027-01-08-radio-80-in-concerto/
+END:VEVENT
+BEGIN:VEVENT
+UID:2027-01-09-jam-band-in-concerto@eventibergamo.it
+DTSTAMP:20261229T121400Z
+DTSTART:20270109T203000Z
+DTEND:20270109T223000Z
+SUMMARY:Jam Band in concerto
+LOCATION:Like It\, Cenate Sotto
+DESCRIPTION:Prezzo n.d.. Orari e fonte: https://eventibergamo.it/evento/20
+ 27-01-09-jam-band-in-concerto/
+URL:https://eventibergamo.it/evento/2027-01-09-jam-band-in-concerto/
 END:VEVENT
 END:VCALENDAR

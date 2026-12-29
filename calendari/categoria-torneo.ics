@@ -8,17 +8,6 @@ X-WR-TIMEZONE:Europe/Rome
 REFRESH-INTERVAL;VALUE=DURATION:PT12H
 X-PUBLISHED-TTL:PT12H
 BEGIN:VEVENT
-UID:2026-11-28-smart-pong@eventibergamo.it
-DTSTAMP:20261128T000000Z
-DTSTART:20261128T210000Z
-DTEND:20261128T230000Z
-SUMMARY:Smart Pong
-LOCATION:Smart24\, Nembro
-DESCRIPTION:Ingresso gratis. Orari e fonte: https://eventibergamo.it/2026/
- 11/28-sabato/
-URL:https://eventibergamo.it/2026/11/28-sabato/
-END:VEVENT
-BEGIN:VEVENT
 UID:2026-11-29-torneo-dilettanti@eventibergamo.it
 DTSTAMP:20261129T000000Z
 DTSTART:20261129T080000Z
@@ -274,6 +263,40 @@ LOCATION:Daste\, Bergamo
 DESCRIPTION:Prezzo n.d.. Orari e fonte: https://eventibergamo.it/evento/20
  26-12-29-il-cervellone/
 URL:https://eventibergamo.it/evento/2026-12-29-il-cervellone/
+END:VEVENT
+BEGIN:VEVENT
+UID:2026-12-29-quiz-il-cervellone-bergamo@eventibergamo.it
+DTSTAMP:20261228T121500Z
+DTSTART:20261229T203000Z
+DTEND:20261229T223000Z
+SUMMARY:Quiz Il Cervellone
+LOCATION:Edonè\, Bergamo
+DESCRIPTION:Prezzo n.d.. Orari e fonte: https://eventibergamo.it/evento/20
+ 26-12-29-quiz-il-cervellone-bergamo/
+URL:https://eventibergamo.it/evento/2026-12-29-quiz-il-cervellone-bergamo/
+END:VEVENT
+BEGIN:VEVENT
+UID:2026-12-30-calcetto-boaro@eventibergamo.it
+DTSTAMP:20261229T121400Z
+DTSTART:20261230T200000Z
+DTEND:20261230T220000Z
+SUMMARY:Calcetto Boaro
+LOCATION:Ninfea Social Club\, Sorisole
+DESCRIPTION:Prezzo n.d.. Orari e fonte: https://eventibergamo.it/evento/20
+ 26-12-30-calcetto-boaro/
+URL:https://eventibergamo.it/evento/2026-12-30-calcetto-boaro/
+END:VEVENT
+BEGIN:VEVENT
+UID:2026-12-30-freccette-e-mondiale-di-freccette@eventibergamo.it
+DTSTAMP:20261229T121400Z
+DTSTART:20261230T200000Z
+DTEND:20261230T220000Z
+SUMMARY:Freccette e Mondiale di freccette
+LOCATION:Ninfea Social Club\, Sorisole
+DESCRIPTION:Prezzo n.d.. Orari e fonte: https://eventibergamo.it/evento/20
+ 26-12-30-freccette-e-mondiale-di-freccette/
+URL:https://eventibergamo.it/evento/2026-12-30-freccette-e-mondiale-di-fre
+ ccette/
 END:VEVENT
 BEGIN:VEVENT
 UID:2027-01-10-torneo-entry-level@eventibergamo.it

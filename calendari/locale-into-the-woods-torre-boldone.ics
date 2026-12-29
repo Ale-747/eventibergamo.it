@@ -8,17 +8,6 @@ X-WR-TIMEZONE:Europe/Rome
 REFRESH-INTERVAL;VALUE=DURATION:PT12H
 X-PUBLISHED-TTL:PT12H
 BEGIN:VEVENT
-UID:2026-11-28-cena-cantata@eventibergamo.it
-DTSTAMP:20261128T000000Z
-DTSTART:20261128T190000Z
-DTEND:20261128T210000Z
-SUMMARY:Cena Cantata
-LOCATION:Into the Woods\, Torre Boldone
-DESCRIPTION:Ingresso gratis. Orari e fonte: https://eventibergamo.it/2026/
- 11/28-sabato/
-URL:https://eventibergamo.it/2026/11/28-sabato/
-END:VEVENT
-BEGIN:VEVENT
 UID:2026-12-04-karaoke-dinner-show@eventibergamo.it
 DTSTAMP:20261204T000000Z
 DTSTART:20261204T190000Z
@@ -242,5 +231,17 @@ DESCRIPTION:Prezzo n.d.. Orari e fonte: https://eventibergamo.it/evento/20
  27-01-10-p-tch-aperitivo-a-buffet-e-dj-set/
 URL:https://eventibergamo.it/evento/2027-01-10-p-tch-aperitivo-a-buffet-e-
  dj-set/
+END:VEVENT
+BEGIN:VEVENT
+UID:2027-01-11-monday-club-dinner-vinyl-set@eventibergamo.it
+DTSTAMP:20261229T121400Z
+DTSTART;VALUE=DATE:20270111
+DTEND;VALUE=DATE:20270112
+SUMMARY:Monday Club: dinner & vinyl set
+LOCATION:Into The Woods\, Torre Boldone
+DESCRIPTION:Prezzo n.d.. Orari e fonte: https://eventibergamo.it/evento/20
+ 27-01-11-monday-club-dinner-vinyl-set/
+URL:https://eventibergamo.it/evento/2027-01-11-monday-club-dinner-vinyl-se
+ t/
 END:VEVENT
 END:VCALENDAR

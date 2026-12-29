@@ -8,17 +8,6 @@ X-WR-TIMEZONE:Europe/Rome
 REFRESH-INTERVAL;VALUE=DURATION:PT12H
 X-PUBLISHED-TTL:PT12H
 BEGIN:VEVENT
-UID:2026-11-28-gloss@eventibergamo.it
-DTSTAMP:20261128T000000Z
-DTSTART:20261128T223000Z
-DTEND:20261129T023000Z
-SUMMARY:Gloss
-LOCATION:Thanka\, Seriate
-DESCRIPTION:Prezzo n.d.. Orari e fonte: https://eventibergamo.it/2026/11/2
- 8-sabato/
-URL:https://eventibergamo.it/2026/11/28-sabato/
-END:VEVENT
-BEGIN:VEVENT
 UID:2026-12-04-latinoamericano-con-dj-steve-romei@eventibergamo.it
 DTSTAMP:20261204T000000Z
 DTSTART:20261204T210000Z
@@ -106,5 +95,38 @@ LOCATION:Thanka\, Seriate
 DESCRIPTION:Da 15€. Orari e fonte: https://eventibergamo.it/evento/2026-
  12-26-pleasure-italy/
 URL:https://eventibergamo.it/evento/2026-12-26-pleasure-italy/
+END:VEVENT
+BEGIN:VEVENT
+UID:2027-01-05-extra-date@eventibergamo.it
+DTSTAMP:20261229T121400Z
+DTSTART;VALUE=DATE:20270105
+DTEND;VALUE=DATE:20270106
+SUMMARY:Extra date
+LOCATION:Thanka\, Seriate
+DESCRIPTION:Prezzo n.d.. Orari e fonte: https://eventibergamo.it/evento/20
+ 27-01-05-extra-date/
+URL:https://eventibergamo.it/evento/2027-01-05-extra-date/
+END:VEVENT
+BEGIN:VEVENT
+UID:2027-01-08-noche-latina@eventibergamo.it
+DTSTAMP:20261229T121400Z
+DTSTART;VALUE=DATE:20270108
+DTEND;VALUE=DATE:20270109
+SUMMARY:Noche Latina
+LOCATION:Thanka\, Seriate
+DESCRIPTION:Prezzo n.d.. Orari e fonte: https://eventibergamo.it/evento/20
+ 27-01-08-noche-latina/
+URL:https://eventibergamo.it/evento/2027-01-08-noche-latina/
+END:VEVENT
+BEGIN:VEVENT
+UID:2027-01-09-sabato-al-thanka@eventibergamo.it
+DTSTAMP:20261229T121400Z
+DTSTART;VALUE=DATE:20270109
+DTEND;VALUE=DATE:20270110
+SUMMARY:Sabato al Thanka
+LOCATION:Thanka\, Seriate
+DESCRIPTION:Prezzo n.d.. Orari e fonte: https://eventibergamo.it/evento/20
+ 27-01-09-sabato-al-thanka/
+URL:https://eventibergamo.it/evento/2027-01-09-sabato-al-thanka/
 END:VEVENT
 END:VCALENDAR

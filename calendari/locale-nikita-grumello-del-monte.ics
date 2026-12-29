@@ -8,17 +8,6 @@ X-WR-TIMEZONE:Europe/Rome
 REFRESH-INTERVAL;VALUE=DURATION:PT12H
 X-PUBLISHED-TTL:PT12H
 BEGIN:VEVENT
-UID:2026-11-28-nikita@eventibergamo.it
-DTSTAMP:20261128T000000Z
-DTSTART:20261128T230000Z
-DTEND:20261129T030000Z
-SUMMARY:Nikita
-LOCATION:Nikita\, Grumello del Monte
-DESCRIPTION:Prezzo n.d.. Orari e fonte: https://eventibergamo.it/2026/11/2
- 8-sabato/
-URL:https://eventibergamo.it/2026/11/28-sabato/
-END:VEVENT
-BEGIN:VEVENT
 UID:2026-12-04-icks@eventibergamo.it
 DTSTAMP:20261204T000000Z
 DTSTART:20261204T213000Z
@@ -149,5 +138,16 @@ LOCATION:Nikita\, Grumello del Monte
 DESCRIPTION:Da 15€. Orari e fonte: https://eventibergamo.it/evento/2026-
  12-26-alla-discoteca-nikita/
 URL:https://eventibergamo.it/evento/2026-12-26-alla-discoteca-nikita/
+END:VEVENT
+BEGIN:VEVENT
+UID:2027-01-02-enter-the-void@eventibergamo.it
+DTSTAMP:20261229T121400Z
+DTSTART:20270102T230000Z
+DTEND:20270103T030000Z
+SUMMARY:Enter the Void
+LOCATION:Nikita\, Grumello del Monte
+DESCRIPTION:Prezzo n.d.. Orari e fonte: https://eventibergamo.it/evento/20
+ 27-01-02-enter-the-void/
+URL:https://eventibergamo.it/evento/2027-01-02-enter-the-void/
 END:VEVENT
 END:VCALENDAR
