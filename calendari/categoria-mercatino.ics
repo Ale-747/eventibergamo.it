@@ -8,72 +8,6 @@ X-WR-TIMEZONE:Europe/Rome
 REFRESH-INTERVAL;VALUE=DURATION:PT12H
 X-PUBLISHED-TTL:PT12H
 BEGIN:VEVENT
-UID:2026-11-29-mercatino-dell-antiquariato@eventibergamo.it
-DTSTAMP:20261129T000000Z
-DTSTART:20261129T080000Z
-DTEND:20261129T100000Z
-SUMMARY:Mercatino dell'antiquariato
-LOCATION:Viale Papa Giovanni XXIII\, San Pellegrino Terme
-DESCRIPTION:Prezzo n.d.. Orari e fonte: https://eventibergamo.it/2026/11/2
- 9-domenica/
-URL:https://eventibergamo.it/2026/11/29-domenica/
-END:VEVENT
-BEGIN:VEVENT
-UID:2026-11-29-fiera-di-sant-andrea@eventibergamo.it
-DTSTAMP:20261129T000000Z
-DTSTART:20261129T090000Z
-DTEND:20261129T110000Z
-SUMMARY:Fiera di Sant'Andrea
-LOCATION:Centro paese\, Gorlago
-DESCRIPTION:Prezzo n.d.. Orari e fonte: https://eventibergamo.it/2026/11/2
- 9-domenica/
-URL:https://eventibergamo.it/2026/11/29-domenica/
-END:VEVENT
-BEGIN:VEVENT
-UID:2026-11-29-mercatini-di-natale@eventibergamo.it
-DTSTAMP:20261129T000000Z
-DTSTART:20261129T090000Z
-DTEND:20261129T110000Z
-SUMMARY:Mercatini di Natale
-LOCATION:Lungolago Garibaldi\, Sarnico
-DESCRIPTION:Prezzo n.d.. Orari e fonte: https://eventibergamo.it/2026/11/2
- 9-domenica/
-URL:https://eventibergamo.it/2026/11/29-domenica/
-END:VEVENT
-BEGIN:VEVENT
-UID:2026-11-29-mercatino-di-natale@eventibergamo.it
-DTSTAMP:20261129T000000Z
-DTSTART:20261129T090000Z
-DTEND:20261129T110000Z
-SUMMARY:Mercatino di Natale
-LOCATION:Centro paese\, Selvino
-DESCRIPTION:Prezzo n.d.. Orari e fonte: https://eventibergamo.it/2026/11/2
- 9-domenica/
-URL:https://eventibergamo.it/2026/11/29-domenica/
-END:VEVENT
-BEGIN:VEVENT
-UID:2026-11-29-domenichissima@eventibergamo.it
-DTSTAMP:20261129T000000Z
-DTSTART:20261129T100000Z
-DTEND:20261129T120000Z
-SUMMARY:Domenichissima
-LOCATION:Bombonera Social Pub\, Bergamo
-DESCRIPTION:Ingresso gratis. Orari e fonte: https://eventibergamo.it/2026/
- 11/29-domenica/
-URL:https://eventibergamo.it/2026/11/29-domenica/
-END:VEVENT
-BEGIN:VEVENT
-UID:2026-11-29-cibi-e-cultura-del-territorio@eventibergamo.it
-DTSTAMP:20261129T000000Z
-DTSTART:20261129T130000Z
-DTEND:20261129T150000Z
-SUMMARY:Cibi e Cultura Del Territorio
-LOCATION:Sapori & Cultura\, Zogno
-DESCRIPTION:Ingresso gratis. Orari e fonte: https://eventibergamo.it/2026/
- 11/29-domenica/
-URL:https://eventibergamo.it/2026/11/29-domenica/
-END:VEVENT
-BEGIN:VEVENT
 UID:2026-12-03-mercatino-villaggio-di-natale@eventibergamo.it
 DTSTAMP:20261203T000000Z
 DTSTART:20261203T083000Z
@@ -1968,11 +1902,36 @@ UID:2026-12-30-mercatino-di-natale@eventibergamo.it
 DTSTAMP:20261211T160700Z
 DTSTART:20261230T090000Z
 DTEND:20261230T170000Z
-SUMMARY:Mercatino di Natale
+SUMMARY:Mercatino di Natale\, Centro paese
 LOCATION:Comune di Selvino\, Selvino
 DESCRIPTION:Prezzo n.d.. Orari e fonte: https://eventibergamo.it/evento/20
  26-12-30-mercatino-di-natale/
 URL:https://eventibergamo.it/evento/2026-12-30-mercatino-di-natale/
+END:VEVENT
+BEGIN:VEVENT
+UID:2026-12-30-mercatino-di-natale-centro-paese@eventibergamo.it
+DTSTAMP:20261230T121500Z
+DTSTART:20261230T090000Z
+DTEND:20261230T110000Z
+SUMMARY:Mercatino di Natale\, Centro paese
+LOCATION:Clusone
+DESCRIPTION:Prezzo n.d.. Orari e fonte: https://eventibergamo.it/evento/20
+ 26-12-30-mercatino-di-natale-centro-paese/
+URL:https://eventibergamo.it/evento/2026-12-30-mercatino-di-natale-centro-
+ paese/
+END:VEVENT
+BEGIN:VEVENT
+UID:2026-12-30-mercatino-di-natale-piazza-san-giovanni-battista@eventiberg
+ amo.it
+DTSTAMP:20261230T121500Z
+DTSTART:20261230T090000Z
+DTEND:20261230T110000Z
+SUMMARY:Mercatino di Natale\, Piazza San Giovanni Battista
+LOCATION:Fuipiano Valle Imagna
+DESCRIPTION:Prezzo n.d.. Orari e fonte: https://eventibergamo.it/evento/20
+ 26-12-30-mercatino-di-natale-piazza-san-giovanni-battista/
+URL:https://eventibergamo.it/evento/2026-12-30-mercatino-di-natale-piazza-
+ san-giovanni-battista/
 END:VEVENT
 BEGIN:VEVENT
 UID:2026-12-30-mercatino-di-prodotti-tipici@eventibergamo.it
@@ -1996,6 +1955,18 @@ LOCATION:Lungolago Sarnico\, Sarnico
 DESCRIPTION:Prezzo n.d.. Orari e fonte: https://eventibergamo.it/evento/20
  26-12-31-mercatino-di-natale/
 URL:https://eventibergamo.it/evento/2026-12-31-mercatino-di-natale/
+END:VEVENT
+BEGIN:VEVENT
+UID:2026-12-31-mercatino-di-natale-clusone@eventibergamo.it
+DTSTAMP:20261228T155900Z
+DTSTART:20261231T090000Z
+DTEND:20261231T110000Z
+SUMMARY:Mercatino di Natale\, Centro paese
+LOCATION:Clusone
+DESCRIPTION:Prezzo n.d.. Orari e fonte: https://eventibergamo.it/evento/20
+ 26-12-31-mercatino-di-natale-clusone/
+URL:https://eventibergamo.it/evento/2026-12-31-mercatino-di-natale-clusone
+ /
 END:VEVENT
 BEGIN:VEVENT
 UID:2027-01-01-mercatino-di-natale@eventibergamo.it
@@ -2070,6 +2041,18 @@ URL:https://eventibergamo.it/evento/2027-01-03-il-mercato-da-forte-dei-mar
  mi/
 END:VEVENT
 BEGIN:VEVENT
+UID:2027-01-03-mercatini-nelle-vecchie-stalle-di-azzone@eventibergamo.it
+DTSTAMP:20261230T121500Z
+DTSTART:20270103T090000Z
+DTEND:20270103T110000Z
+SUMMARY:Mercatini nelle vecchie stalle di Azzone
+LOCATION:Centro storico\, Azzone
+DESCRIPTION:Prezzo n.d.. Orari e fonte: https://eventibergamo.it/evento/20
+ 27-01-03-mercatini-nelle-vecchie-stalle-di-azzone/
+URL:https://eventibergamo.it/evento/2027-01-03-mercatini-nelle-vecchie-sta
+ lle-di-azzone/
+END:VEVENT
+BEGIN:VEVENT
 UID:2027-01-03-mercatini-di-natale@eventibergamo.it
 DTSTAMP:20261228T155900Z
 DTSTART:20270103T100000Z
@@ -2104,12 +2087,24 @@ DESCRIPTION:Prezzo n.d.. Orari e fonte: https://eventibergamo.it/evento/20
 URL:https://eventibergamo.it/evento/2027-01-05-mercatini-di-natale/
 END:VEVENT
 BEGIN:VEVENT
+UID:2027-01-06-mercatini-di-natale-a-clusone@eventibergamo.it
+DTSTAMP:20261230T121500Z
+DTSTART:20270106T090000Z
+DTEND:20270106T110000Z
+SUMMARY:Mercatini di Natale a Clusone
+LOCATION:Piazza Sant'Anna\, Clusone
+DESCRIPTION:Ingresso gratis. Orari e fonte: https://eventibergamo.it/event
+ o/2027-01-06-mercatini-di-natale-a-clusone/
+URL:https://eventibergamo.it/evento/2027-01-06-mercatini-di-natale-a-cluso
+ ne/
+END:VEVENT
+BEGIN:VEVENT
 UID:2027-01-10-mercato-campagna-amica@eventibergamo.it
 DTSTAMP:20261228T121500Z
 DTSTART:20270110T083000Z
 DTEND:20270110T163000Z
-SUMMARY:Mercato «Campagna Amica»
-LOCATION:Piazza Tredici Martiri\, Lovere
+SUMMARY:Mercato “Campagna Amica”
+LOCATION:Piazza Tredici Martiri – Lovere\, Lovere
 DESCRIPTION:Prezzo n.d.. Orari e fonte: https://eventibergamo.it/evento/20
  27-01-10-mercato-campagna-amica/
 URL:https://eventibergamo.it/evento/2027-01-10-mercato-campagna-amica/

@@ -8,17 +8,6 @@ X-WR-TIMEZONE:Europe/Rome
 REFRESH-INTERVAL;VALUE=DURATION:PT12H
 X-PUBLISHED-TTL:PT12H
 BEGIN:VEVENT
-UID:2026-11-29-visita-al-villaggio-operaio-di-crespi-d-@eventibergamo.it
-DTSTAMP:20261129T000000Z
-DTSTART:20261129T100000Z
-DTEND:20261129T120000Z
-SUMMARY:Visita al Villaggio operaio di Crespi d'Adda
-LOCATION:Crespi d'Adda\, Capriate San Gervasio
-DESCRIPTION:8€. Orari e fonte: https://eventibergamo.it/2026/11/29-domen
- ica/
-URL:https://eventibergamo.it/2026/11/29-domenica/
-END:VEVENT
-BEGIN:VEVENT
 UID:2026-12-03-visita-guidata@eventibergamo.it
 DTSTAMP:20261203T000000Z
 DTSTART:20261203T083000Z
@@ -1564,6 +1553,18 @@ DESCRIPTION:15€. Orari e fonte: https://eventibergamo.it/evento/2026-12-
 URL:https://eventibergamo.it/evento/2026-12-29-occhi-al-cielo/
 END:VEVENT
 BEGIN:VEVENT
+UID:2026-12-30-visita-guidata-alla-citta-di-padova@eventibergamo.it
+DTSTAMP:20261230T121500Z
+DTSTART;VALUE=DATE:20261230
+DTEND;VALUE=DATE:20261231
+SUMMARY:Visita guidata alla Città di Padova
+LOCATION:Bariano
+DESCRIPTION:Prezzo n.d.. Orari e fonte: https://eventibergamo.it/evento/20
+ 26-12-30-visita-guidata-alla-citta-di-padova/
+URL:https://eventibergamo.it/evento/2026-12-30-visita-guidata-alla-citta-d
+ i-padova/
+END:VEVENT
+BEGIN:VEVENT
 UID:2026-12-30-visita-guidata@eventibergamo.it
 DTSTAMP:20261219T122000Z
 DTSTART:20261230T100000Z
@@ -1587,6 +1588,17 @@ URL:https://eventibergamo.it/evento/2026-12-30-tour-liberty-di-san-pellegr
  ino-terme/
 END:VEVENT
 BEGIN:VEVENT
+UID:2026-12-30-visita-guidata-schilpario@eventibergamo.it
+DTSTAMP:20261230T121500Z
+DTSTART:20261230T133000Z
+DTEND:20261230T153000Z
+SUMMARY:Visita guidata
+LOCATION:Miniera Gaffione\, Schilpario
+DESCRIPTION:Prezzo n.d.. Orari e fonte: https://eventibergamo.it/evento/20
+ 26-12-30-visita-guidata-schilpario/
+URL:https://eventibergamo.it/evento/2026-12-30-visita-guidata-schilpario/
+END:VEVENT
+BEGIN:VEVENT
 UID:2026-12-30-santa-grata-arte-e-preghiera-nel-cuore-della-citta@eventibe
  rgamo.it
 DTSTAMP:20261217T121300Z
@@ -1598,6 +1610,17 @@ DESCRIPTION:5€. Orari e fonte: https://eventibergamo.it/evento/2026-12-3
  0-santa-grata-arte-e-preghiera-nel-cuore-della-citta/
 URL:https://eventibergamo.it/evento/2026-12-30-santa-grata-arte-e-preghier
  a-nel-cuore-della-citta/
+END:VEVENT
+BEGIN:VEVENT
+UID:2026-12-30-visita-guidata-museo-mast@eventibergamo.it
+DTSTAMP:20261230T121500Z
+DTSTART:20261230T140000Z
+DTEND:20261230T160000Z
+SUMMARY:Visita guidata\, Museo Mast
+LOCATION:Treviglio
+DESCRIPTION:Prezzo n.d.. Orari e fonte: https://eventibergamo.it/evento/20
+ 26-12-30-visita-guidata-museo-mast/
+URL:https://eventibergamo.it/evento/2026-12-30-visita-guidata-museo-mast/
 END:VEVENT
 BEGIN:VEVENT
 UID:2026-12-30-saturno-e-il-cielo-dinverno@eventibergamo.it
@@ -1816,6 +1839,18 @@ DESCRIPTION:20€. Orari e fonte: https://eventibergamo.it/evento/2027-01-
  03-i-capolavori-della-collezione-di-palazzo-moroni/
 URL:https://eventibergamo.it/evento/2027-01-03-i-capolavori-della-collezio
  ne-di-palazzo-moroni/
+END:VEVENT
+BEGIN:VEVENT
+UID:2027-01-03-alla-scoperta-delle-opere-fantoniane@eventibergamo.it
+DTSTAMP:20261230T121500Z
+DTSTART:20270103T150000Z
+DTEND:20270103T170000Z
+SUMMARY:Alla scoperta delle opere fantoniane
+LOCATION:via San Bernardo\, 2\, Castione della Presolana
+DESCRIPTION:Prezzo n.d.. Orari e fonte: https://eventibergamo.it/evento/20
+ 27-01-03-alla-scoperta-delle-opere-fantoniane/
+URL:https://eventibergamo.it/evento/2027-01-03-alla-scoperta-delle-opere-f
+ antoniane/
 END:VEVENT
 BEGIN:VEVENT
 UID:2027-01-03-christmas-design@eventibergamo.it

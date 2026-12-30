@@ -8,28 +8,6 @@ X-WR-TIMEZONE:Europe/Rome
 REFRESH-INTERVAL;VALUE=DURATION:PT12H
 X-PUBLISHED-TTL:PT12H
 BEGIN:VEVENT
-UID:2026-11-29-festa-di-sant-andrea@eventibergamo.it
-DTSTAMP:20261129T000000Z
-DTSTART:20261129T183000Z
-DTEND:20261129T203000Z
-SUMMARY:Festa di Sant'Andrea
-LOCATION:Sede Alpini\, Gorlago
-DESCRIPTION:Prezzo n.d.. Orari e fonte: https://eventibergamo.it/2026/11/2
- 9-domenica/
-URL:https://eventibergamo.it/2026/11/29-domenica/
-END:VEVENT
-BEGIN:VEVENT
-UID:2026-11-29-zola-taleggio-e-bollito@eventibergamo.it
-DTSTAMP:20261129T000000Z
-DTSTART:20261129T190000Z
-DTEND:20261129T210000Z
-SUMMARY:Zola\, Taleggio e bollito
-LOCATION:Nxt\, Bergamo
-DESCRIPTION:Ingresso gratis. Orari e fonte: https://eventibergamo.it/2026/
- 11/29-domenica/
-URL:https://eventibergamo.it/2026/11/29-domenica/
-END:VEVENT
-BEGIN:VEVENT
 UID:2026-12-03-sagra-zola-taleggio-e-bollito@eventibergamo.it
 DTSTAMP:20261203T000000Z
 DTSTART:20261203T170000Z
@@ -2308,6 +2286,33 @@ URL:https://eventibergamo.it/evento/2026-12-29-mario-nel-cuore-25-anni-dal
  la-sua-prima-ascensione-all-eve/
 END:VEVENT
 BEGIN:VEVENT
+UID:2026-12-30-manifestazione-pubblica-per-il-completamento-tangenziale-su
+ d@eventibergamo.it
+DTSTAMP:20261230T121500Z
+DTSTART;VALUE=DATE:20261230
+DTEND;VALUE=DATE:20261231
+SUMMARY:Manifestazione pubblica per il completamento tangenziale Sud
+LOCATION:Villa d'Almè
+DESCRIPTION:Prezzo n.d.. Orari e fonte: https://eventibergamo.it/evento/20
+ 26-12-30-manifestazione-pubblica-per-il-completamento-tangenziale-sud/
+URL:https://eventibergamo.it/evento/2026-12-30-manifestazione-pubblica-per
+ -il-completamento-tangenziale-sud/
+END:VEVENT
+BEGIN:VEVENT
+UID:2026-12-30-nati-per-leggere-in-festa-2026-fa-tappa-alla-biblioteca-di-
+ g@eventibergamo.it
+DTSTAMP:20261230T121500Z
+DTSTART;VALUE=DATE:20261230
+DTEND;VALUE=DATE:20261231
+SUMMARY:Nati per Leggere in Festa 2026 fa tappa alla Biblioteca di G
+LOCATION:Biblioteca di Grumello Del Monte\, Grumello del Monte
+DESCRIPTION:Ingresso gratis. Orari e fonte: https://eventibergamo.it/event
+ o/2026-12-30-nati-per-leggere-in-festa-2026-fa-tappa-alla-biblioteca-di-g
+ /
+URL:https://eventibergamo.it/evento/2026-12-30-nati-per-leggere-in-festa-2
+ 026-fa-tappa-alla-biblioteca-di-g/
+END:VEVENT
+BEGIN:VEVENT
 UID:2026-12-30-tombola-di-natale-a-schilpario@eventibergamo.it
 DTSTAMP:20261211T160700Z
 DTSTART:20261230T143000Z
@@ -2332,6 +2337,18 @@ URL:https://eventibergamo.it/evento/2026-12-30-alla-scoperta-delle-opere-f
  antoniane/
 END:VEVENT
 BEGIN:VEVENT
+UID:2026-12-30-sagra-della-carbonara-cacio-pepe@eventibergamo.it
+DTSTAMP:20261230T121500Z
+DTSTART:20261230T183000Z
+DTEND:20261230T203000Z
+SUMMARY:Sagra della Carbonara Cacio & Pepe
+LOCATION:NXT Station\, Bergamo
+DESCRIPTION:Prezzo n.d.. Orari e fonte: https://eventibergamo.it/evento/20
+ 26-12-30-sagra-della-carbonara-cacio-pepe/
+URL:https://eventibergamo.it/evento/2026-12-30-sagra-della-carbonara-cacio
+ -pepe/
+END:VEVENT
+BEGIN:VEVENT
 UID:2026-12-31-capodanno-in-oratorio-a-gandino@eventibergamo.it
 DTSTAMP:20261218T121300Z
 DTSTART:20261231T183000Z
@@ -2354,6 +2371,29 @@ DESCRIPTION:Ingresso gratis. Orari e fonte: https://eventibergamo.it/event
  o/2026-12-31-notte-di-san-silvestro-a-colere/
 URL:https://eventibergamo.it/evento/2026-12-31-notte-di-san-silvestro-a-co
  lere/
+END:VEVENT
+BEGIN:VEVENT
+UID:2026-12-31-festa-di-capodanno@eventibergamo.it
+DTSTAMP:20261218T121300Z
+DTSTART:20261231T183000Z
+DTEND:20261231T203000Z
+SUMMARY:Festa di Capodanno\, Area Fiera
+LOCATION:Treviglio
+DESCRIPTION:Prezzo n.d.. Orari e fonte: https://eventibergamo.it/evento/20
+ 26-12-31-festa-di-capodanno/
+URL:https://eventibergamo.it/evento/2026-12-31-festa-di-capodanno/
+END:VEVENT
+BEGIN:VEVENT
+UID:2026-12-31-sagra-della-carbonara-cacio-pepe@eventibergamo.it
+DTSTAMP:20261230T121500Z
+DTSTART:20261231T183000Z
+DTEND:20261231T203000Z
+SUMMARY:Sagra della Carbonara Cacio & Pepe
+LOCATION:NXT Station\, Bergamo
+DESCRIPTION:Ingresso gratis. Orari e fonte: https://eventibergamo.it/event
+ o/2026-12-31-sagra-della-carbonara-cacio-pepe/
+URL:https://eventibergamo.it/evento/2026-12-31-sagra-della-carbonara-cacio
+ -pepe/
 END:VEVENT
 BEGIN:VEVENT
 UID:2026-12-31-capodanno-nerazzurro@eventibergamo.it
@@ -2402,15 +2442,38 @@ URL:https://eventibergamo.it/evento/2026-12-31-festa-di-capodanno-area-fes
  te/
 END:VEVENT
 BEGIN:VEVENT
+UID:2026-12-31-festa-di-capodanno-cazzano-sant-andrea@eventibergamo.it
+DTSTAMP:20261218T121300Z
+DTSTART:20261231T190000Z
+DTEND:20261231T210000Z
+SUMMARY:Festa di Capodanno\, Oratorio
+LOCATION:Cazzano Sant'Andrea
+DESCRIPTION:Prezzo n.d.. Orari e fonte: https://eventibergamo.it/evento/20
+ 26-12-31-festa-di-capodanno-cazzano-sant-andrea/
+URL:https://eventibergamo.it/evento/2026-12-31-festa-di-capodanno-cazzano-
+ sant-andrea/
+END:VEVENT
+BEGIN:VEVENT
 UID:2026-12-31-festa-di-capodanno-spirano@eventibergamo.it
 DTSTAMP:20261218T121300Z
 DTSTART:20261231T200000Z
 DTEND:20261231T225900Z
-SUMMARY:Festa di Capodanno
+SUMMARY:Festa di Capodanno\, PalaSpirà
 LOCATION:PalaSpirà\, Spirano
 DESCRIPTION:Prezzo n.d.. Orari e fonte: https://eventibergamo.it/evento/20
  26-12-31-festa-di-capodanno-spirano/
 URL:https://eventibergamo.it/evento/2026-12-31-festa-di-capodanno-spirano/
+END:VEVENT
+BEGIN:VEVENT
+UID:2026-12-31-festa-di-capodanno-daste@eventibergamo.it
+DTSTAMP:20261230T121500Z
+DTSTART:20261231T200000Z
+DTEND:20261231T220000Z
+SUMMARY:Festa di Capodanno\, Daste
+LOCATION:Bergamo
+DESCRIPTION:Prezzo n.d.. Orari e fonte: https://eventibergamo.it/evento/20
+ 26-12-31-festa-di-capodanno-daste/
+URL:https://eventibergamo.it/evento/2026-12-31-festa-di-capodanno-daste/
 END:VEVENT
 BEGIN:VEVENT
 UID:2026-12-31-festa-di-capodanno-piazzatorre@eventibergamo.it

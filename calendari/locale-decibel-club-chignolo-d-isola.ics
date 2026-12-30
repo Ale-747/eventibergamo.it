@@ -8,39 +8,6 @@ X-WR-TIMEZONE:Europe/Rome
 REFRESH-INTERVAL;VALUE=DURATION:PT12H
 X-PUBLISHED-TTL:PT12H
 BEGIN:VEVENT
-UID:2026-11-29-liscio-con-la-mauri-band@eventibergamo.it
-DTSTAMP:20261129T000000Z
-DTSTART:20261129T140000Z
-DTEND:20261129T160000Z
-SUMMARY:Liscio con la Mauri Band
-LOCATION:Decibel Club\, Chignolo d'Isola
-DESCRIPTION:Prezzo n.d.. Orari e fonte: https://eventibergamo.it/2026/11/2
- 9-domenica/
-URL:https://eventibergamo.it/2026/11/29-domenica/
-END:VEVENT
-BEGIN:VEVENT
-UID:2026-11-29-bachata-sensual@eventibergamo.it
-DTSTAMP:20261129T000000Z
-DTSTART:20261129T203000Z
-DTEND:20261130T003000Z
-SUMMARY:Bachata Sensual
-LOCATION:Decibel Club\, Chignolo d'Isola
-DESCRIPTION:10€. Orari e fonte: https://eventibergamo.it/2026/11/29-dome
- nica/
-URL:https://eventibergamo.it/2026/11/29-domenica/
-END:VEVENT
-BEGIN:VEVENT
-UID:2026-11-29-latino-360@eventibergamo.it
-DTSTAMP:20261129T000000Z
-DTSTART:20261129T203000Z
-DTEND:20261130T003000Z
-SUMMARY:Latino 360°
-LOCATION:Decibel Club\, Chignolo d'Isola
-DESCRIPTION:Prezzo n.d.. Orari e fonte: https://eventibergamo.it/2026/11/2
- 9-domenica/
-URL:https://eventibergamo.it/2026/11/29-domenica/
-END:VEVENT
-BEGIN:VEVENT
 UID:2026-12-04-latin-night@eventibergamo.it
 DTSTAMP:20261204T000000Z
 DTSTART:20261204T210000Z
@@ -237,16 +204,70 @@ URL:https://eventibergamo.it/evento/2026-12-27-latinoamericano-con-dj-vale
  rio-e-negrito/
 END:VEVENT
 BEGIN:VEVENT
-UID:2026-12-31-capodanno-latinoamericano-con-dj-steve-romei@eventibergamo.
- it
-DTSTAMP:20261218T121300Z
-DTSTART:20261231T210000Z
-DTEND:20270101T030000Z
-SUMMARY:Capodanno 2027 - Latin Night
+UID:2027-01-02-latin-night@eventibergamo.it
+DTSTAMP:20261230T121500Z
+DTSTART;VALUE=DATE:20270102
+DTEND;VALUE=DATE:20270103
+SUMMARY:Latin Night
 LOCATION:Decibel Club\, Chignolo d'Isola
-DESCRIPTION:Da 15€. Orari e fonte: https://eventibergamo.it/evento/2026-
- 12-31-capodanno-latinoamericano-con-dj-steve-romei/
-URL:https://eventibergamo.it/evento/2026-12-31-capodanno-latinoamericano-c
- on-dj-steve-romei/
+DESCRIPTION:13€. Orari e fonte: https://eventibergamo.it/evento/2027-01-
+ 02-latin-night/
+URL:https://eventibergamo.it/evento/2027-01-02-latin-night/
+END:VEVENT
+BEGIN:VEVENT
+UID:2027-01-02-liscio-con-l-orchestra-devis-ballerini@eventibergamo.it
+DTSTAMP:20261230T121500Z
+DTSTART;VALUE=DATE:20270102
+DTEND;VALUE=DATE:20270103
+SUMMARY:Liscio con l'orchestra Devis Ballerini
+LOCATION:Decibel Club\, Chignolo d'Isola
+DESCRIPTION:13€. Orari e fonte: https://eventibergamo.it/evento/2027-01-
+ 02-liscio-con-l-orchestra-devis-ballerini/
+URL:https://eventibergamo.it/evento/2027-01-02-liscio-con-l-orchestra-devi
+ s-ballerini/
+END:VEVENT
+BEGIN:VEVENT
+UID:2027-01-03-bachata-sensual@eventibergamo.it
+DTSTAMP:20261230T121500Z
+DTSTART:20270103T203000Z
+DTEND:20270104T003000Z
+SUMMARY:Bachata Sensual
+LOCATION:Decibel Club\, Chignolo d'Isola
+DESCRIPTION:Prezzo n.d.. Orari e fonte: https://eventibergamo.it/evento/20
+ 27-01-03-bachata-sensual/
+URL:https://eventibergamo.it/evento/2027-01-03-bachata-sensual/
+END:VEVENT
+BEGIN:VEVENT
+UID:2027-01-03-latino-360@eventibergamo.it
+DTSTAMP:20261230T121500Z
+DTSTART:20270103T203000Z
+DTEND:20270104T003000Z
+SUMMARY:Latino 360
+LOCATION:Decibel Club\, Chignolo d'Isola
+DESCRIPTION:Prezzo n.d.. Orari e fonte: https://eventibergamo.it/evento/20
+ 27-01-03-latino-360/
+URL:https://eventibergamo.it/evento/2027-01-03-latino-360/
+END:VEVENT
+BEGIN:VEVENT
+UID:2027-01-05-100-bachata@eventibergamo.it
+DTSTAMP:20261230T121500Z
+DTSTART:20270105T210000Z
+DTEND:20270106T010000Z
+SUMMARY:100% Bachata
+LOCATION:Decibel Club\, Chignolo d'Isola
+DESCRIPTION:13€. Orari e fonte: https://eventibergamo.it/evento/2027-01-
+ 05-100-bachata/
+URL:https://eventibergamo.it/evento/2027-01-05-100-bachata/
+END:VEVENT
+BEGIN:VEVENT
+UID:2027-01-05-latino-360@eventibergamo.it
+DTSTAMP:20261230T121500Z
+DTSTART:20270105T210000Z
+DTEND:20270106T010000Z
+SUMMARY:Latino 360
+LOCATION:Decibel Club\, Chignolo d'Isola
+DESCRIPTION:13€. Orari e fonte: https://eventibergamo.it/evento/2027-01-
+ 05-latino-360/
+URL:https://eventibergamo.it/evento/2027-01-05-latino-360/
 END:VEVENT
 END:VCALENDAR

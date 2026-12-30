@@ -8,17 +8,6 @@ X-WR-TIMEZONE:Europe/Rome
 REFRESH-INTERVAL;VALUE=DURATION:PT12H
 X-PUBLISHED-TTL:PT12H
 BEGIN:VEVENT
-UID:2026-11-29-torneo-dilettanti@eventibergamo.it
-DTSTAMP:20261129T000000Z
-DTSTART:20261129T080000Z
-DTEND:20261129T100000Z
-SUMMARY:Torneo Dilettanti
-LOCATION:Crazy Padel\, Treviolo
-DESCRIPTION:25€. Orari e fonte: https://eventibergamo.it/2026/11/29-dome
- nica/
-URL:https://eventibergamo.it/2026/11/29-domenica/
-END:VEVENT
-BEGIN:VEVENT
 UID:2026-12-04-bullpadel-cup-master-intermedi@eventibergamo.it
 DTSTAMP:20261204T000000Z
 DTSTART:20261204T190000Z
@@ -297,6 +286,18 @@ DESCRIPTION:Prezzo n.d.. Orari e fonte: https://eventibergamo.it/evento/20
  26-12-30-freccette-e-mondiale-di-freccette/
 URL:https://eventibergamo.it/evento/2026-12-30-freccette-e-mondiale-di-fre
  ccette/
+END:VEVENT
+BEGIN:VEVENT
+UID:2027-01-02-tornei-di-ping-pong-biliardo-e-calcetto@eventibergamo.it
+DTSTAMP:20261230T121500Z
+DTSTART:20270102T190000Z
+DTEND:20270102T210000Z
+SUMMARY:Tornei di ping pong\, biliardo e calcetto
+LOCATION:Ink Pub\, Bergamo
+DESCRIPTION:Prezzo n.d.. Orari e fonte: https://eventibergamo.it/evento/20
+ 27-01-02-tornei-di-ping-pong-biliardo-e-calcetto/
+URL:https://eventibergamo.it/evento/2027-01-02-tornei-di-ping-pong-biliard
+ o-e-calcetto/
 END:VEVENT
 BEGIN:VEVENT
 UID:2027-01-10-torneo-entry-level@eventibergamo.it

@@ -8,17 +8,6 @@ X-WR-TIMEZONE:Europe/Rome
 REFRESH-INTERVAL;VALUE=DURATION:PT12H
 X-PUBLISHED-TTL:PT12H
 BEGIN:VEVENT
-UID:2026-11-29-serata-latina@eventibergamo.it
-DTSTAMP:20261129T000000Z
-DTSTART:20261129T180000Z
-DTEND:20261129T200000Z
-SUMMARY:Serata Latina
-LOCATION:Dieci10\, Grassobbio
-DESCRIPTION:Prezzo n.d.. Orari e fonte: https://eventibergamo.it/2026/11/2
- 9-domenica/
-URL:https://eventibergamo.it/2026/11/29-domenica/
-END:VEVENT
-BEGIN:VEVENT
 UID:2026-12-04-stand-up@eventibergamo.it
 DTSTAMP:20261204T000000Z
 DTSTART:20261204T193000Z
@@ -198,16 +187,5 @@ LOCATION:Dieci10\, Grassobbio
 DESCRIPTION:90€. Orari e fonte: https://eventibergamo.it/evento/2026-12-
  31-dj-set-revival/
 URL:https://eventibergamo.it/evento/2026-12-31-dj-set-revival/
-END:VEVENT
-BEGIN:VEVENT
-UID:2026-12-31-karaoke-con-alba-project@eventibergamo.it
-DTSTAMP:20261218T121300Z
-DTSTART:20261231T203000Z
-DTEND:20261231T225900Z
-SUMMARY:Karaoke con AlBa Project
-LOCATION:Dieci10 Grassobbio\, Grassobbio
-DESCRIPTION:Prezzo n.d.. Orari e fonte: https://eventibergamo.it/evento/20
- 26-12-31-karaoke-con-alba-project/
-URL:https://eventibergamo.it/evento/2026-12-31-karaoke-con-alba-project/
 END:VEVENT
 END:VCALENDAR

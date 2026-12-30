@@ -8,50 +8,6 @@ X-WR-TIMEZONE:Europe/Rome
 REFRESH-INTERVAL;VALUE=DURATION:PT12H
 X-PUBLISHED-TTL:PT12H
 BEGIN:VEVENT
-UID:2026-11-29-le-vie-del-riso-carnaroli@eventibergamo.it
-DTSTAMP:20261129T000000Z
-DTSTART;VALUE=DATE:20261129
-DTEND;VALUE=DATE:20261130
-SUMMARY:Le vie del riso Carnaroli
-LOCATION:Frontemura\, Bergamo
-DESCRIPTION:Prezzo n.d.. Orari e fonte: https://eventibergamo.it/2026/11/2
- 9-domenica/
-URL:https://eventibergamo.it/2026/11/29-domenica/
-END:VEVENT
-BEGIN:VEVENT
-UID:2026-11-29-festa-vinanima@eventibergamo.it
-DTSTAMP:20261129T000000Z
-DTSTART:20261129T110000Z
-DTEND:20261129T130000Z
-SUMMARY:Festa VinAnima
-LOCATION:Convento dei Neveri\, Bariano
-DESCRIPTION:35€. Orari e fonte: https://eventibergamo.it/2026/11/29-dome
- nica/
-URL:https://eventibergamo.it/2026/11/29-domenica/
-END:VEVENT
-BEGIN:VEVENT
-UID:2026-11-29-pranzo-e-degustazione-di-panettoni@eventibergamo.it
-DTSTAMP:20261129T000000Z
-DTSTART:20261129T110000Z
-DTEND:20261129T130000Z
-SUMMARY:Pranzo e degustazione di panettoni
-LOCATION:Badaboom\, via Francesca 20\, Verdellino
-DESCRIPTION:10€. Orari e fonte: https://eventibergamo.it/2026/11/29-dome
- nica/
-URL:https://eventibergamo.it/2026/11/29-domenica/
-END:VEVENT
-BEGIN:VEVENT
-UID:2026-11-29-pranzo-della-domenica@eventibergamo.it
-DTSTAMP:20261129T000000Z
-DTSTART:20261129T113000Z
-DTEND:20261129T133000Z
-SUMMARY:Pranzo della domenica
-LOCATION:Retrobottega\, Curno
-DESCRIPTION:36€. Orari e fonte: https://eventibergamo.it/2026/11/29-dome
- nica/
-URL:https://eventibergamo.it/2026/11/29-domenica/
-END:VEVENT
-BEGIN:VEVENT
 UID:2026-12-02-oggi-roero-percorso-vegetale-e-vini@eventibergamo.it
 DTSTAMP:20261202T000000Z
 DTSTART:20261202T193000Z
@@ -991,6 +947,17 @@ LOCATION:Officina Panarari\, Treviglio
 DESCRIPTION:Prezzo n.d.. Orari e fonte: https://eventibergamo.it/evento/20
  26-12-31-capodanno-in-officina/
 URL:https://eventibergamo.it/evento/2026-12-31-capodanno-in-officina/
+END:VEVENT
+BEGIN:VEVENT
+UID:2026-12-31-capodanno-con-cenone-e-dj@eventibergamo.it
+DTSTAMP:20261218T121300Z
+DTSTART;VALUE=DATE:20261231
+DTEND;VALUE=DATE:20270101
+SUMMARY:Capodanno con cenone e dj
+LOCATION:Cascina del Sole\, Carobbio degli Angeli
+DESCRIPTION:Prezzo n.d.. Orari e fonte: https://eventibergamo.it/evento/20
+ 26-12-31-capodanno-con-cenone-e-dj/
+URL:https://eventibergamo.it/evento/2026-12-31-capodanno-con-cenone-e-dj/
 END:VEVENT
 BEGIN:VEVENT
 UID:2026-12-31-new-year-night@eventibergamo.it

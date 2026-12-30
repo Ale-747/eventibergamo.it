@@ -8,50 +8,6 @@ X-WR-TIMEZONE:Europe/Rome
 REFRESH-INTERVAL;VALUE=DURATION:PT12H
 X-PUBLISHED-TTL:PT12H
 BEGIN:VEVENT
-UID:2026-11-29-ratablott@eventibergamo.it
-DTSTAMP:20261129T000000Z
-DTSTART:20261129T094500Z
-DTEND:20261129T114500Z
-SUMMARY:Ratablòtt
-LOCATION:Teatro Prova\, Albino
-DESCRIPTION:7€. Orari e fonte: https://eventibergamo.it/2026/11/29-domen
- ica/
-URL:https://eventibergamo.it/2026/11/29-domenica/
-END:VEVENT
-BEGIN:VEVENT
-UID:2026-11-29-the-donizetti-brunch-songs-iii@eventibergamo.it
-DTSTAMP:20261129T000000Z
-DTSTART:20261129T100000Z
-DTEND:20261129T120000Z
-SUMMARY:The Donizetti Brunch: Songs III
-LOCATION:Teatro Donizetti\, Bergamo
-DESCRIPTION:Da 15€. Orari e fonte: https://eventibergamo.it/2026/11/29-d
- omenica/
-URL:https://eventibergamo.it/2026/11/29-domenica/
-END:VEVENT
-BEGIN:VEVENT
-UID:2026-11-29-cappuccetto-rosso@eventibergamo.it
-DTSTAMP:20261129T000000Z
-DTSTART:20261129T150000Z
-DTEND:20261129T170000Z
-SUMMARY:Cappuccetto Rosso
-LOCATION:Teatro Nuovo\, Treviglio
-DESCRIPTION:7€. Orari e fonte: https://eventibergamo.it/2026/11/29-domen
- ica/
-URL:https://eventibergamo.it/2026/11/29-domenica/
-END:VEVENT
-BEGIN:VEVENT
-UID:2026-11-29-baci-abbracci@eventibergamo.it
-DTSTAMP:20261129T000000Z
-DTSTART:20261129T160000Z
-DTEND:20261129T180000Z
-SUMMARY:Baci&Abbracci
-LOCATION:Caffe' del Colleoni\, Bergamo
-DESCRIPTION:Prezzo n.d.. Orari e fonte: https://eventibergamo.it/2026/11/2
- 9-domenica/
-URL:https://eventibergamo.it/2026/11/29-domenica/
-END:VEVENT
-BEGIN:VEVENT
 UID:2026-12-03-we-dance-batik-orio-by-juice@eventibergamo.it
 DTSTAMP:20261203T000000Z
 DTSTART;VALUE=DATE:20261203
@@ -2331,6 +2287,31 @@ DESCRIPTION:Prezzo n.d.. Orari e fonte: https://eventibergamo.it/evento/20
 URL:https://eventibergamo.it/evento/2026-12-30-serata-con-i-tarocchi/
 END:VEVENT
 BEGIN:VEVENT
+UID:2026-12-30-invecchiamento-attivo-tre-pomeriggi-di-informazione-e-preve
+ @eventibergamo.it
+DTSTAMP:20261230T121500Z
+DTSTART;VALUE=DATE:20261230
+DTEND;VALUE=DATE:20261231
+SUMMARY:Invecchiamento Attivo: Tre pomeriggi di informazione e preve
+LOCATION:Grumello del Monte
+DESCRIPTION:Ingresso gratis. Orari e fonte: https://eventibergamo.it/event
+ o/2026-12-30-invecchiamento-attivo-tre-pomeriggi-di-informazione-e-preve/
+URL:https://eventibergamo.it/evento/2026-12-30-invecchiamento-attivo-tre-p
+ omeriggi-di-informazione-e-preve/
+END:VEVENT
+BEGIN:VEVENT
+UID:2026-12-30-viaggio-con-le-lingue-del-mondo@eventibergamo.it
+DTSTAMP:20261230T121500Z
+DTSTART;VALUE=DATE:20261230
+DTEND;VALUE=DATE:20261231
+SUMMARY:Viaggio con le lingue del mondo
+LOCATION:Bariano
+DESCRIPTION:Ingresso gratis. Orari e fonte: https://eventibergamo.it/event
+ o/2026-12-30-viaggio-con-le-lingue-del-mondo/
+URL:https://eventibergamo.it/evento/2026-12-30-viaggio-con-le-lingue-del-m
+ ondo/
+END:VEVENT
+BEGIN:VEVENT
 UID:2026-12-30-giochi-invernali-a-colere@eventibergamo.it
 DTSTAMP:20261229T121400Z
 DTSTART:20261230T130000Z
@@ -2466,6 +2447,29 @@ DESCRIPTION:Prezzo n.d.. Orari e fonte: https://eventibergamo.it/evento/20
 URL:https://eventibergamo.it/evento/2026-12-31-capodanno-in-piazza/
 END:VEVENT
 BEGIN:VEVENT
+UID:2027-01-01-angry-birds-3-terremoto-in-famiglia@eventibergamo.it
+DTSTAMP:20261230T121500Z
+DTSTART:20270101T140000Z
+DTEND:20270101T160000Z
+SUMMARY:Angry Birds 3 – Terremoto in famiglia
+LOCATION:Via Follo\, 7\, Branzi
+DESCRIPTION:Prezzo n.d.. Orari e fonte: https://eventibergamo.it/evento/20
+ 27-01-01-angry-birds-3-terremoto-in-famiglia/
+URL:https://eventibergamo.it/evento/2027-01-01-angry-birds-3-terremoto-in-
+ famiglia/
+END:VEVENT
+BEGIN:VEVENT
+UID:2027-01-01-bentornati-al-sud-branzi@eventibergamo.it
+DTSTAMP:20261230T121500Z
+DTSTART:20270101T170000Z
+DTEND:20270101T190000Z
+SUMMARY:Bentornati al sud
+LOCATION:Via Follo\, 7\, Branzi
+DESCRIPTION:Prezzo n.d.. Orari e fonte: https://eventibergamo.it/evento/20
+ 27-01-01-bentornati-al-sud-branzi/
+URL:https://eventibergamo.it/evento/2027-01-01-bentornati-al-sud-branzi/
+END:VEVENT
+BEGIN:VEVENT
 UID:2027-01-02-bask-in-sieme-2027-a-grumello-del-monte-il-2-torneo-intern@
  eventibergamo.it
 DTSTAMP:20261220T121100Z
@@ -2490,6 +2494,17 @@ DESCRIPTION:5€. Orari e fonte: https://eventibergamo.it/evento/2027-01-0
 URL:https://eventibergamo.it/evento/2027-01-02-80-nostalgia-di-lucio/
 END:VEVENT
 BEGIN:VEVENT
+UID:2027-01-02-avengers-doomsday@eventibergamo.it
+DTSTAMP:20261230T121500Z
+DTSTART:20270102T200000Z
+DTEND:20270102T220000Z
+SUMMARY:Avengers: Doomsday
+LOCATION:Via Follo\, 7\, Branzi
+DESCRIPTION:Prezzo n.d.. Orari e fonte: https://eventibergamo.it/evento/20
+ 27-01-02-avengers-doomsday/
+URL:https://eventibergamo.it/evento/2027-01-02-avengers-doomsday/
+END:VEVENT
+BEGIN:VEVENT
 UID:2027-01-03-robin-hood@eventibergamo.it
 DTSTAMP:20261221T121100Z
 DTSTART:20270103T140000Z
@@ -2499,6 +2514,17 @@ LOCATION:Sala della comunità\, Bottanuco
 DESCRIPTION:Ingresso gratis. Orari e fonte: https://eventibergamo.it/event
  o/2027-01-03-robin-hood/
 URL:https://eventibergamo.it/evento/2027-01-03-robin-hood/
+END:VEVENT
+BEGIN:VEVENT
+UID:2027-01-03-la-pergamena-perduta@eventibergamo.it
+DTSTAMP:20261221T121100Z
+DTSTART:20270103T153000Z
+DTEND:20270103T170000Z
+SUMMARY:La pergamena perduta
+LOCATION:Piazza Tredici Martiri – Lovere\, Lovere
+DESCRIPTION:Prezzo n.d.. Orari e fonte: https://eventibergamo.it/evento/20
+ 27-01-03-la-pergamena-perduta/
+URL:https://eventibergamo.it/evento/2027-01-03-la-pergamena-perduta/
 END:VEVENT
 BEGIN:VEVENT
 UID:2027-01-03-proiezione-del-documentario-sulla-via-decia@eventibergamo.i
@@ -2537,6 +2563,18 @@ DESCRIPTION:Prezzo n.d.. Orari e fonte: https://eventibergamo.it/evento/20
 URL:https://eventibergamo.it/evento/2027-01-04-i-racconti-del-focolare/
 END:VEVENT
 BEGIN:VEVENT
+UID:2027-01-04-alberi-e-arbusti-della-valle-di-scalve@eventibergamo.it
+DTSTAMP:20261230T121500Z
+DTSTART:20270104T170000Z
+DTEND:20270104T190000Z
+SUMMARY:Alberi e arbusti della Valle di Scalve
+LOCATION:Via per Oltrepovo\, \, Vilminore\, Vilminore di Scalve
+DESCRIPTION:Prezzo n.d.. Orari e fonte: https://eventibergamo.it/evento/20
+ 27-01-04-alberi-e-arbusti-della-valle-di-scalve/
+URL:https://eventibergamo.it/evento/2027-01-04-alberi-e-arbusti-della-vall
+ e-di-scalve/
+END:VEVENT
+BEGIN:VEVENT
 UID:2027-01-04-amazing-christmas@eventibergamo.it
 DTSTAMP:20261228T121500Z
 DTSTART:20270104T193000Z
@@ -2570,6 +2608,17 @@ DESCRIPTION:Ingresso gratis. Orari e fonte: https://eventibergamo.it/event
 URL:https://eventibergamo.it/evento/2027-01-05-re-magi-a-casnigo/
 END:VEVENT
 BEGIN:VEVENT
+UID:2027-01-05-gaudium-in-terra@eventibergamo.it
+DTSTAMP:20261230T121500Z
+DTSTART;VALUE=DATE:20270105
+DTEND;VALUE=DATE:20270106
+SUMMARY:Gaudium in Terra
+LOCATION:Chiesa di San Giovanni Battista\, Fornovo San Giovanni
+DESCRIPTION:Ingresso gratis. Orari e fonte: https://eventibergamo.it/event
+ o/2027-01-05-gaudium-in-terra/
+URL:https://eventibergamo.it/evento/2027-01-05-gaudium-in-terra/
+END:VEVENT
+BEGIN:VEVENT
 UID:2027-01-05-torneo-di-biliardino-invernale@eventibergamo.it
 DTSTAMP:20261229T121400Z
 DTSTART:20270105T130000Z
@@ -2592,6 +2641,31 @@ DESCRIPTION:Prezzo n.d.. Orari e fonte: https://eventibergamo.it/evento/20
  27-01-06-38-trofeo-autoghinzani-trofeo-mtb-calusco/
 URL:https://eventibergamo.it/evento/2027-01-06-38-trofeo-autoghinzani-trof
  eo-mtb-calusco/
+END:VEVENT
+BEGIN:VEVENT
+UID:2027-01-06-ciaspolata-e-yoga-al-cospetto-della-regina-delle-orobie@eve
+ ntibergamo.it
+DTSTAMP:20261230T121500Z
+DTSTART;VALUE=DATE:20270106
+DTEND;VALUE=DATE:20270107
+SUMMARY:Ciaspolata e Yoga al cospetto della Regina delle Orobie
+LOCATION:Località Lago di Polzone\, Colere\, Colere
+DESCRIPTION:Prezzo n.d.. Orari e fonte: https://eventibergamo.it/evento/20
+ 27-01-06-ciaspolata-e-yoga-al-cospetto-della-regina-delle-orobie/
+URL:https://eventibergamo.it/evento/2027-01-06-ciaspolata-e-yoga-al-cospet
+ to-della-regina-delle-orobie/
+END:VEVENT
+BEGIN:VEVENT
+UID:2027-01-06-santuario-della-santissima-trinita@eventibergamo.it
+DTSTAMP:20261230T121500Z
+DTSTART;VALUE=DATE:20270106
+DTEND;VALUE=DATE:20270107
+SUMMARY:Santuario della Santissima Trinità
+LOCATION:Santuario della Santissima Trinità di Casnigo\, Casnigo
+DESCRIPTION:Ingresso gratis. Orari e fonte: https://eventibergamo.it/event
+ o/2027-01-06-santuario-della-santissima-trinita/
+URL:https://eventibergamo.it/evento/2027-01-06-santuario-della-santissima-
+ trinita/
 END:VEVENT
 BEGIN:VEVENT
 UID:2027-01-06-il-bello-il-buono-e-il-bio@eventibergamo.it
@@ -2688,6 +2762,17 @@ URL:https://eventibergamo.it/evento/2027-01-10-trofeo-bebbe-barzasi-citta-
  di-clusone/
 END:VEVENT
 BEGIN:VEVENT
+UID:2027-01-10-robin-hood@eventibergamo.it
+DTSTAMP:20261230T121500Z
+DTSTART:20270110T150000Z
+DTEND:20270110T170000Z
+SUMMARY:ROBIN HOOD
+LOCATION:Sotto il Monte Giovanni XXIII
+DESCRIPTION:Ingresso gratis. Orari e fonte: https://eventibergamo.it/event
+ o/2027-01-10-robin-hood/
+URL:https://eventibergamo.it/evento/2027-01-10-robin-hood/
+END:VEVENT
+BEGIN:VEVENT
 UID:2027-01-10-domenica-in-scena-2027@eventibergamo.it
 DTSTAMP:20261228T121500Z
 DTSTART:20270110T160000Z
@@ -2709,5 +2794,29 @@ DESCRIPTION:Ingresso gratis. Orari e fonte: https://eventibergamo.it/event
  o/2027-01-10-voci-d-inverno-canti-di-luce/
 URL:https://eventibergamo.it/evento/2027-01-10-voci-d-inverno-canti-di-luc
  e/
+END:VEVENT
+BEGIN:VEVENT
+UID:2027-01-12-scoperte-di-pace@eventibergamo.it
+DTSTAMP:20261230T121500Z
+DTSTART;VALUE=DATE:20270112
+DTEND;VALUE=DATE:20270113
+SUMMARY:SCOPERTE DI PACE
+LOCATION:Villa d'Almè
+DESCRIPTION:Ingresso gratis. Orari e fonte: https://eventibergamo.it/event
+ o/2027-01-12-scoperte-di-pace/
+URL:https://eventibergamo.it/evento/2027-01-12-scoperte-di-pace/
+END:VEVENT
+BEGIN:VEVENT
+UID:2027-01-12-orizzonti-condivisi-zaini-leggeri-storia-di-amicizia-e-di@e
+ ventibergamo.it
+DTSTAMP:20261230T121500Z
+DTSTART:20270112T194500Z
+DTEND:20270112T214500Z
+SUMMARY:Orizzonti condivisi\, zaini leggeri. Storia di amicizia e di 
+LOCATION:Sede GAN\, Nembro
+DESCRIPTION:Ingresso gratis. Orari e fonte: https://eventibergamo.it/event
+ o/2027-01-12-orizzonti-condivisi-zaini-leggeri-storia-di-amicizia-e-di/
+URL:https://eventibergamo.it/evento/2027-01-12-orizzonti-condivisi-zaini-l
+ eggeri-storia-di-amicizia-e-di/
 END:VEVENT
 END:VCALENDAR

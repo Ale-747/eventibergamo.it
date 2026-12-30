@@ -8,39 +8,6 @@ X-WR-TIMEZONE:Europe/Rome
 REFRESH-INTERVAL;VALUE=DURATION:PT12H
 X-PUBLISHED-TTL:PT12H
 BEGIN:VEVENT
-UID:2026-11-29-l-esule-di-roma@eventibergamo.it
-DTSTAMP:20261129T000000Z
-DTSTART:20261129T143000Z
-DTEND:20261129T163000Z
-SUMMARY:L'esule di Roma
-LOCATION:Teatro Donizetti\, Bergamo
-DESCRIPTION:Da 38€. Orari e fonte: https://eventibergamo.it/2026/11/29-d
- omenica/
-URL:https://eventibergamo.it/2026/11/29-domenica/
-END:VEVENT
-BEGIN:VEVENT
-UID:2026-11-29-e-vietato-piangere@eventibergamo.it
-DTSTAMP:20261129T000000Z
-DTSTART:20261129T153000Z
-DTEND:20261129T173000Z
-SUMMARY:È vietato piangere
-LOCATION:Teatro degli Storti\, Alzano Lombardo
-DESCRIPTION:7€. Orari e fonte: https://eventibergamo.it/2026/11/29-domen
- ica/
-URL:https://eventibergamo.it/2026/11/29-domenica/
-END:VEVENT
-BEGIN:VEVENT
-UID:2026-11-29-ti-amo-da-morire@eventibergamo.it
-DTSTAMP:20261129T000000Z
-DTSTART:20261129T160000Z
-DTEND:20261129T180000Z
-SUMMARY:Ti Amo Da Morire
-LOCATION:Biblioteca Comunale\, Pontida
-DESCRIPTION:Ingresso gratis. Orari e fonte: https://eventibergamo.it/2026/
- 11/29-domenica/
-URL:https://eventibergamo.it/2026/11/29-domenica/
-END:VEVENT
-BEGIN:VEVENT
 UID:2026-12-01-benvenuto-nell-ai-di-alessandro-cattelan@eventibergamo.it
 DTSTAMP:20261201T000000Z
 DTSTART:20261201T200000Z
@@ -2324,6 +2291,17 @@ DESCRIPTION:Ingresso gratis. Orari e fonte: https://eventibergamo.it/event
 URL:https://eventibergamo.it/evento/2026-12-30-stand-up-comedy-open-mic/
 END:VEVENT
 BEGIN:VEVENT
+UID:2026-12-30-quiz-il-cervellone@eventibergamo.it
+DTSTAMP:20261230T121500Z
+DTSTART:20261230T200000Z
+DTEND:20261230T220000Z
+SUMMARY:Quiz Il Cervellone
+LOCATION:ALT Stazione del Gusto\, Bergamo
+DESCRIPTION:Prezzo n.d.. Orari e fonte: https://eventibergamo.it/evento/20
+ 26-12-30-quiz-il-cervellone/
+URL:https://eventibergamo.it/evento/2026-12-30-quiz-il-cervellone/
+END:VEVENT
+BEGIN:VEVENT
 UID:2026-12-31-katioska-no-vabbe-mi-adoro@eventibergamo.it
 DTSTAMP:20261229T121400Z
 DTSTART;VALUE=DATE:20261231
@@ -2333,6 +2311,17 @@ LOCATION:ChorusLife Arena\, Bergamo
 DESCRIPTION:Prezzo n.d.. Orari e fonte: https://eventibergamo.it/evento/20
  26-12-31-katioska-no-vabbe-mi-adoro/
 URL:https://eventibergamo.it/evento/2026-12-31-katioska-no-vabbe-mi-adoro/
+END:VEVENT
+BEGIN:VEVENT
+UID:2026-12-31-quiz-il-cervellone@eventibergamo.it
+DTSTAMP:20261230T121500Z
+DTSTART:20261231T203000Z
+DTEND:20261231T223000Z
+SUMMARY:Quiz Il Cervellone
+LOCATION:Baita dello Sciatore\, Castione della Presolana
+DESCRIPTION:Prezzo n.d.. Orari e fonte: https://eventibergamo.it/evento/20
+ 26-12-31-quiz-il-cervellone/
+URL:https://eventibergamo.it/evento/2026-12-31-quiz-il-cervellone/
 END:VEVENT
 BEGIN:VEVENT
 UID:2026-12-31-katia-follesa-speciale-capodanno@eventibergamo.it
@@ -2347,6 +2336,18 @@ URL:https://eventibergamo.it/evento/2026-12-31-katia-follesa-speciale-capo
  danno/
 END:VEVENT
 BEGIN:VEVENT
+UID:2027-01-01-fiaccolata-di-fine-anno-a-schilpario@eventibergamo.it
+DTSTAMP:20261230T121500Z
+DTSTART:20270101T174500Z
+DTEND:20270101T194500Z
+SUMMARY:Fiaccolata di fine anno a Schilpario
+LOCATION:Piazzale degli Alpini\, Schilpario \, Schilpario
+DESCRIPTION:Prezzo n.d.. Orari e fonte: https://eventibergamo.it/evento/20
+ 27-01-01-fiaccolata-di-fine-anno-a-schilpario/
+URL:https://eventibergamo.it/evento/2027-01-01-fiaccolata-di-fine-anno-a-s
+ chilpario/
+END:VEVENT
+BEGIN:VEVENT
 UID:2027-01-01-pirotecnico-musicale-spettacolo@eventibergamo.it
 DTSTAMP:20261219T122000Z
 DTSTART:20270101T183000Z
@@ -2359,15 +2360,16 @@ URL:https://eventibergamo.it/evento/2027-01-01-pirotecnico-musicale-spetta
  colo/
 END:VEVENT
 BEGIN:VEVENT
-UID:2027-01-02-carmen@eventibergamo.it
-DTSTAMP:20261223T123100Z
-DTSTART:20270102T160000Z
-DTEND:20270102T180000Z
-SUMMARY:CARMEN
-LOCATION:Teatro Donizetti\, Bergamo
+UID:2027-01-01-notte-di-san-silvestro-a-colere@eventibergamo.it
+DTSTAMP:20261230T121500Z
+DTSTART:20270101T183000Z
+DTEND:20270101T203000Z
+SUMMARY:Notte di san Silvestro a Colere
+LOCATION:Via Valle\, Via Valzella\, Colere
 DESCRIPTION:Prezzo n.d.. Orari e fonte: https://eventibergamo.it/evento/20
- 27-01-02-carmen/
-URL:https://eventibergamo.it/evento/2027-01-02-carmen/
+ 27-01-01-notte-di-san-silvestro-a-colere/
+URL:https://eventibergamo.it/evento/2027-01-01-notte-di-san-silvestro-a-co
+ lere/
 END:VEVENT
 BEGIN:VEVENT
 UID:2027-01-02-te-ndo-gna-u@eventibergamo.it
@@ -2404,17 +2406,6 @@ DESCRIPTION:Prezzo n.d.. Orari e fonte: https://eventibergamo.it/evento/20
  27-01-03-caravan-orkestar-sarnico-magic-christmas/
 URL:https://eventibergamo.it/evento/2027-01-03-caravan-orkestar-sarnico-ma
  gic-christmas/
-END:VEVENT
-BEGIN:VEVENT
-UID:2027-01-03-la-pergamena-perduta@eventibergamo.it
-DTSTAMP:20261221T121100Z
-DTSTART:20270103T153000Z
-DTEND:20270103T170000Z
-SUMMARY:La pergamena perduta
-LOCATION:Piazza Tredici Martiri\, Lovere
-DESCRIPTION:Prezzo n.d.. Orari e fonte: https://eventibergamo.it/evento/20
- 27-01-03-la-pergamena-perduta/
-URL:https://eventibergamo.it/evento/2027-01-03-la-pergamena-perduta/
 END:VEVENT
 BEGIN:VEVENT
 UID:2027-01-03-la-duchessa-di-chicago@eventibergamo.it
@@ -2486,6 +2477,17 @@ LOCATION:Teatro Renzo Vescovi\, Bergamo
 DESCRIPTION:Ingresso gratis. Orari e fonte: https://eventibergamo.it/event
  o/2027-01-05-pinocchio/
 URL:https://eventibergamo.it/evento/2027-01-05-pinocchio/
+END:VEVENT
+BEGIN:VEVENT
+UID:2027-01-06-presolana-apres-ski@eventibergamo.it
+DTSTAMP:20261211T160700Z
+DTSTART:20270106T090000Z
+DTEND:20270106T110000Z
+SUMMARY:Presolana Après Ski
+LOCATION:via Andrea Fantoni\, 24\, Castione della Presolana
+DESCRIPTION:Prezzo n.d.. Orari e fonte: https://eventibergamo.it/evento/20
+ 27-01-06-presolana-apres-ski/
+URL:https://eventibergamo.it/evento/2027-01-06-presolana-apres-ski/
 END:VEVENT
 BEGIN:VEVENT
 UID:2027-01-06-dalla-rampa-di-lancio-voliamo-nello-spazio-al-planetario@ev

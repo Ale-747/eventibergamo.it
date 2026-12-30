@@ -8,17 +8,6 @@ X-WR-TIMEZONE:Europe/Rome
 REFRESH-INTERVAL;VALUE=DURATION:PT12H
 X-PUBLISHED-TTL:PT12H
 BEGIN:VEVENT
-UID:2026-11-29-liscio-con-gianni-cosmai@eventibergamo.it
-DTSTAMP:20261129T000000Z
-DTSTART:20261129T140000Z
-DTEND:20261129T160000Z
-SUMMARY:Liscio con Gianni Cosmai
-LOCATION:Amadeus Dancing\, Urgnano
-DESCRIPTION:Prezzo n.d.. Orari e fonte: https://eventibergamo.it/2026/11/2
- 9-domenica/
-URL:https://eventibergamo.it/2026/11/29-domenica/
-END:VEVENT
-BEGIN:VEVENT
 UID:2026-12-04-raf-benzoni-e-la-sua-orchestra@eventibergamo.it
 DTSTAMP:20261204T000000Z
 DTSTART:20261204T200000Z
@@ -126,11 +115,22 @@ UID:2026-12-31-capodanno-ritmo-latino-notte-latina-di-fine-anno@eventiberg
 DTSTAMP:20261218T121300Z
 DTSTART:20261231T210000Z
 DTEND:20270101T030000Z
-SUMMARY:Capodanno Ritmo Latino: Notte Latina di Fine Anno
-LOCATION:Amadeus Dancing\, Urgnano
+SUMMARY:LatinoAmericano con Dj Silva
+LOCATION:Amadeus\, Urgnano
 DESCRIPTION:28€. Orari e fonte: https://eventibergamo.it/evento/2026-12-
  31-capodanno-ritmo-latino-notte-latina-di-fine-anno/
 URL:https://eventibergamo.it/evento/2026-12-31-capodanno-ritmo-latino-nott
  e-latina-di-fine-anno/
+END:VEVENT
+BEGIN:VEVENT
+UID:2027-01-02-ritmo-latino@eventibergamo.it
+DTSTAMP:20261230T121500Z
+DTSTART:20270102T210000Z
+DTEND:20270103T010000Z
+SUMMARY:Ritmo Latino
+LOCATION:Amadeus\, Urgnano
+DESCRIPTION:13€. Orari e fonte: https://eventibergamo.it/evento/2027-01-
+ 02-ritmo-latino/
+URL:https://eventibergamo.it/evento/2027-01-02-ritmo-latino/
 END:VEVENT
 END:VCALENDAR

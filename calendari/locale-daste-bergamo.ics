@@ -8,28 +8,6 @@ X-WR-TIMEZONE:Europe/Rome
 REFRESH-INTERVAL;VALUE=DURATION:PT12H
 X-PUBLISHED-TTL:PT12H
 BEGIN:VEVENT
-UID:2026-11-29-in-mezzo-ai-villaggi-d-europa@eventibergamo.it
-DTSTAMP:20261129T000000Z
-DTSTART:20261129T093000Z
-DTEND:20261129T113000Z
-SUMMARY:In mezzo ai villaggi d'Europa
-LOCATION:Daste\, Bergamo
-DESCRIPTION:Prezzo n.d.. Orari e fonte: https://eventibergamo.it/2026/11/2
- 9-domenica/
-URL:https://eventibergamo.it/2026/11/29-domenica/
-END:VEVENT
-BEGIN:VEVENT
-UID:2026-11-29-aperitivo-con-lab-di-macrame@eventibergamo.it
-DTSTAMP:20261129T000000Z
-DTSTART:20261129T183000Z
-DTEND:20261129T203000Z
-SUMMARY:Aperitivo con lab di macramè
-LOCATION:Daste\, Bergamo
-DESCRIPTION:31€. Orari e fonte: https://eventibergamo.it/2026/11/29-dome
- nica/
-URL:https://eventibergamo.it/2026/11/29-domenica/
-END:VEVENT
-BEGIN:VEVENT
 UID:2026-12-05-pau-amma-release-party@eventibergamo.it
 DTSTAMP:20261205T000000Z
 DTSTART:20261205T203000Z
@@ -285,5 +263,16 @@ LOCATION:Daste\, Bergamo
 DESCRIPTION:Ingresso gratis. Orari e fonte: https://eventibergamo.it/event
  o/2026-12-31-new-year-s-eve-party/
 URL:https://eventibergamo.it/evento/2026-12-31-new-year-s-eve-party/
+END:VEVENT
+BEGIN:VEVENT
+UID:2027-01-09-conejo-night@eventibergamo.it
+DTSTAMP:20261230T121500Z
+DTSTART:20270109T210000Z
+DTEND:20270110T010000Z
+SUMMARY:Conejo Night
+LOCATION:Daste\, Bergamo
+DESCRIPTION:10€. Orari e fonte: https://eventibergamo.it/evento/2027-01-
+ 09-conejo-night/
+URL:https://eventibergamo.it/evento/2027-01-09-conejo-night/
 END:VEVENT
 END:VCALENDAR

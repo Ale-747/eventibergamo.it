@@ -8,17 +8,6 @@ X-WR-TIMEZONE:Europe/Rome
 REFRESH-INTERVAL;VALUE=DURATION:PT12H
 X-PUBLISHED-TTL:PT12H
 BEGIN:VEVENT
-UID:2026-11-29-top-events-ginnastica-ritmica@eventibergamo.it
-DTSTAMP:20261129T000000Z
-DTSTART:20261129T200000Z
-DTEND:20261129T220000Z
-SUMMARY:Top Events\, ginnastica ritmica
-LOCATION:ChorusLife Arena\, Bergamo
-DESCRIPTION:Prezzo n.d.. Orari e fonte: https://eventibergamo.it/2026/11/2
- 9-domenica/
-URL:https://eventibergamo.it/2026/11/29-domenica/
-END:VEVENT
-BEGIN:VEVENT
 UID:2026-12-03-social-night-run@eventibergamo.it
 DTSTAMP:20261203T000000Z
 DTSTART:20261203T180000Z
@@ -545,6 +534,18 @@ DESCRIPTION:Prezzo n.d.. Orari e fonte: https://eventibergamo.it/evento/20
  26-12-30-pattinaggio-in-piazzale-degli-alpini/
 URL:https://eventibergamo.it/evento/2026-12-30-pattinaggio-in-piazzale-deg
  li-alpini/
+END:VEVENT
+BEGIN:VEVENT
+UID:2026-12-30-fiaccolata-di-fine-anno-al-monte-pora@eventibergamo.it
+DTSTAMP:20261229T121400Z
+DTSTART:20261230T163000Z
+DTEND:20261230T183000Z
+SUMMARY:Fiaccolata di fine anno al Monte Pora
+LOCATION:via Malga Alta\, Castione della Presolana
+DESCRIPTION:Prezzo n.d.. Orari e fonte: https://eventibergamo.it/evento/20
+ 26-12-30-fiaccolata-di-fine-anno-al-monte-pora/
+URL:https://eventibergamo.it/evento/2026-12-30-fiaccolata-di-fine-anno-al-
+ monte-pora/
 END:VEVENT
 BEGIN:VEVENT
 UID:2026-12-31-pattinaggio-in-piazzale-degli-alpini@eventibergamo.it

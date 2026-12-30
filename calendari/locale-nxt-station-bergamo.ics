@@ -8,28 +8,6 @@ X-WR-TIMEZONE:Europe/Rome
 REFRESH-INTERVAL;VALUE=DURATION:PT12H
 X-PUBLISHED-TTL:PT12H
 BEGIN:VEVENT
-UID:2026-11-29-gli-attimi-non-i-giorni@eventibergamo.it
-DTSTAMP:20261129T000000Z
-DTSTART:20261129T173000Z
-DTEND:20261129T193000Z
-SUMMARY:Gli attimi\, non i giorni
-LOCATION:NXT Bergamo\, Bergamo
-DESCRIPTION:Prezzo n.d.. Orari e fonte: https://eventibergamo.it/2026/11/2
- 9-domenica/
-URL:https://eventibergamo.it/2026/11/29-domenica/
-END:VEVENT
-BEGIN:VEVENT
-UID:2026-11-29-zola-taleggio-e-bollito@eventibergamo.it
-DTSTAMP:20261129T000000Z
-DTSTART:20261129T190000Z
-DTEND:20261129T210000Z
-SUMMARY:Zola\, Taleggio e bollito
-LOCATION:Nxt\, Bergamo
-DESCRIPTION:Ingresso gratis. Orari e fonte: https://eventibergamo.it/2026/
- 11/29-domenica/
-URL:https://eventibergamo.it/2026/11/29-domenica/
-END:VEVENT
-BEGIN:VEVENT
 UID:2026-12-02-tango-argentino-el-ultimo-tren@eventibergamo.it
 DTSTAMP:20261202T000000Z
 DTSTART:20261202T190000Z
@@ -564,6 +542,18 @@ DESCRIPTION:Ingresso gratis. Orari e fonte: https://eventibergamo.it/event
 URL:https://eventibergamo.it/evento/2026-12-30-giulia-santori-dj-set/
 END:VEVENT
 BEGIN:VEVENT
+UID:2026-12-30-sagra-della-carbonara-cacio-pepe@eventibergamo.it
+DTSTAMP:20261230T121500Z
+DTSTART:20261230T183000Z
+DTEND:20261230T203000Z
+SUMMARY:Sagra della Carbonara Cacio & Pepe
+LOCATION:NXT Station\, Bergamo
+DESCRIPTION:Prezzo n.d.. Orari e fonte: https://eventibergamo.it/evento/20
+ 26-12-30-sagra-della-carbonara-cacio-pepe/
+URL:https://eventibergamo.it/evento/2026-12-30-sagra-della-carbonara-cacio
+ -pepe/
+END:VEVENT
+BEGIN:VEVENT
 UID:2026-12-31-pattinaggio-in-piazzale-degli-alpini@eventibergamo.it
 DTSTAMP:20261227T121400Z
 DTSTART:20261231T093000Z
@@ -574,6 +564,18 @@ DESCRIPTION:Prezzo n.d.. Orari e fonte: https://eventibergamo.it/evento/20
  26-12-31-pattinaggio-in-piazzale-degli-alpini/
 URL:https://eventibergamo.it/evento/2026-12-31-pattinaggio-in-piazzale-deg
  li-alpini/
+END:VEVENT
+BEGIN:VEVENT
+UID:2026-12-31-sagra-della-carbonara-cacio-pepe@eventibergamo.it
+DTSTAMP:20261230T121500Z
+DTSTART:20261231T183000Z
+DTEND:20261231T203000Z
+SUMMARY:Sagra della Carbonara Cacio & Pepe
+LOCATION:NXT Station\, Bergamo
+DESCRIPTION:Ingresso gratis. Orari e fonte: https://eventibergamo.it/event
+ o/2026-12-31-sagra-della-carbonara-cacio-pepe/
+URL:https://eventibergamo.it/evento/2026-12-31-sagra-della-carbonara-cacio
+ -pepe/
 END:VEVENT
 BEGIN:VEVENT
 UID:2026-12-31-voglio-tornare-negli-anni-90-capodanno-2027@eventibergamo.i

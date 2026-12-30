@@ -8,28 +8,6 @@ X-WR-TIMEZONE:Europe/Rome
 REFRESH-INTERVAL;VALUE=DURATION:PT12H
 X-PUBLISHED-TTL:PT12H
 BEGIN:VEVENT
-UID:2026-11-29-karaoke-con-paolo-winner@eventibergamo.it
-DTSTAMP:20261129T000000Z
-DTSTART;VALUE=DATE:20261129
-DTEND;VALUE=DATE:20261130
-SUMMARY:Karaoke con Paolo Winner
-LOCATION:Ranch Cascina del Sole\, Carobbio degli Angeli
-DESCRIPTION:Prezzo n.d.. Orari e fonte: https://eventibergamo.it/2026/11/2
- 9-domenica/
-URL:https://eventibergamo.it/2026/11/29-domenica/
-END:VEVENT
-BEGIN:VEVENT
-UID:2026-11-29-karaoke-e-latin-night@eventibergamo.it
-DTSTAMP:20261129T000000Z
-DTSTART:20261129T183000Z
-DTEND:20261129T223000Z
-SUMMARY:Karaoke e Latin Night
-LOCATION:Cascina del Sole\, Carobbio degli Angeli
-DESCRIPTION:Ingresso gratis. Orari e fonte: https://eventibergamo.it/2026/
- 11/29-domenica/
-URL:https://eventibergamo.it/2026/11/29-domenica/
-END:VEVENT
-BEGIN:VEVENT
 UID:2026-12-04-alex-pinna@eventibergamo.it
 DTSTAMP:20261204T000000Z
 DTSTART:20261204T213000Z
@@ -444,6 +422,17 @@ DESCRIPTION:35€. Orari e fonte: https://eventibergamo.it/evento/2026-12-
 URL:https://eventibergamo.it/evento/2026-12-31-campus-invernale/
 END:VEVENT
 BEGIN:VEVENT
+UID:2026-12-31-capodanno-con-cenone-e-dj@eventibergamo.it
+DTSTAMP:20261218T121300Z
+DTSTART;VALUE=DATE:20261231
+DTEND;VALUE=DATE:20270101
+SUMMARY:Capodanno con cenone e dj
+LOCATION:Cascina del Sole\, Carobbio degli Angeli
+DESCRIPTION:Prezzo n.d.. Orari e fonte: https://eventibergamo.it/evento/20
+ 26-12-31-capodanno-con-cenone-e-dj/
+URL:https://eventibergamo.it/evento/2026-12-31-capodanno-con-cenone-e-dj/
+END:VEVENT
+BEGIN:VEVENT
 UID:2026-12-31-capodanno-con-dj-alfonso-priore@eventibergamo.it
 DTSTAMP:20261226T121500Z
 DTSTART:20261231T220000Z
@@ -487,6 +476,17 @@ LOCATION:Cascina del Sole\, Carobbio degli Angeli
 DESCRIPTION:35€. Orari e fonte: https://eventibergamo.it/evento/2027-01-
  05-campus-invernale/
 URL:https://eventibergamo.it/evento/2027-01-05-campus-invernale/
+END:VEVENT
+BEGIN:VEVENT
+UID:2027-01-05-martedi-latin-night@eventibergamo.it
+DTSTAMP:20261230T121500Z
+DTSTART:20270105T193000Z
+DTEND:20270105T233000Z
+SUMMARY:Martedì Latin Night
+LOCATION:Cascina del Sole\, Carobbio degli Angeli
+DESCRIPTION:Prezzo n.d.. Orari e fonte: https://eventibergamo.it/evento/20
+ 27-01-05-martedi-latin-night/
+URL:https://eventibergamo.it/evento/2027-01-05-martedi-latin-night/
 END:VEVENT
 BEGIN:VEVENT
 UID:2027-01-06-arriva-la-befana@eventibergamo.it
@@ -559,5 +559,27 @@ DESCRIPTION:Prezzo n.d.. Orari e fonte: https://eventibergamo.it/evento/20
  27-01-10-pranzo-con-giro-pony-e-animazione-bimbi/
 URL:https://eventibergamo.it/evento/2027-01-10-pranzo-con-giro-pony-e-anim
  azione-bimbi/
+END:VEVENT
+BEGIN:VEVENT
+UID:2027-01-10-karaoke-con-paolo-winner@eventibergamo.it
+DTSTAMP:20261230T121500Z
+DTSTART;VALUE=DATE:20270110
+DTEND;VALUE=DATE:20270111
+SUMMARY:Karaoke con Paolo Winner
+LOCATION:Cascina del Sole\, Carobbio degli Angeli
+DESCRIPTION:Prezzo n.d.. Orari e fonte: https://eventibergamo.it/evento/20
+ 27-01-10-karaoke-con-paolo-winner/
+URL:https://eventibergamo.it/evento/2027-01-10-karaoke-con-paolo-winner/
+END:VEVENT
+BEGIN:VEVENT
+UID:2027-01-10-latin-night@eventibergamo.it
+DTSTAMP:20261230T121500Z
+DTSTART;VALUE=DATE:20270110
+DTEND;VALUE=DATE:20270111
+SUMMARY:Latin Night
+LOCATION:Cascina del Sole\, Carobbio degli Angeli
+DESCRIPTION:Prezzo n.d.. Orari e fonte: https://eventibergamo.it/evento/20
+ 27-01-10-latin-night/
+URL:https://eventibergamo.it/evento/2027-01-10-latin-night/
 END:VEVENT
 END:VCALENDAR
