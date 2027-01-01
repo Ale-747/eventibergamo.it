@@ -1,35 +1,28 @@
 {
  "_generato_da": "tools/meteo.py",
- "aggiornato": "2026-12-31T12:14+01:00",
+ "aggiornato": "2027-01-01T12:08+01:00",
  "fonte": "Open-Meteo.com (CC BY 4.0)",
  "giorni": {
-  "2026-12-31": {
-   "icona": "🌧️",
-   "testo": "pioggia",
-   "max": 7,
-   "min": 1,
-   "pioggia": 100
-  },
   "2027-01-01": {
    "icona": "🌧️",
    "testo": "pioggia",
-   "max": 6,
-   "min": 0,
-   "pioggia": 13
+   "max": 7,
+   "min": -1,
+   "pioggia": 15
   },
   "2027-01-02": {
-   "icona": "🌧️",
-   "testo": "pioggia",
-   "max": 6,
+   "icona": "☁️",
+   "testo": "nuvoloso",
+   "max": 9,
    "min": 1,
-   "pioggia": 18
+   "pioggia": 25
   },
   "2027-01-03": {
-   "icona": "🌫️",
-   "testo": "nebbia",
-   "max": 9,
+   "icona": "☁️",
+   "testo": "nuvoloso",
+   "max": 8,
    "min": 0,
-   "pioggia": 10
+   "pioggia": 5
   },
   "2027-01-04": {
    "icona": "☁️",
@@ -39,80 +32,87 @@
    "pioggia": 0
   },
   "2027-01-05": {
-   "icona": "🌤️",
-   "testo": "poco nuvoloso",
-   "max": 6,
-   "min": -3,
+   "icona": "☁️",
+   "testo": "nuvoloso",
+   "max": 5,
+   "min": -1,
    "pioggia": 0
   },
   "2027-01-06": {
-   "icona": "☁️",
-   "testo": "nuvoloso",
+   "icona": "⛅",
+   "testo": "parzialmente nuvoloso",
    "max": 6,
-   "min": -1,
+   "min": -2,
    "pioggia": 0
   },
   "2027-01-07": {
-   "icona": "🌫️",
-   "testo": "nebbia",
-   "max": 3,
-   "min": -4,
-   "pioggia": 9
-  },
-  "2027-01-08": {
-   "icona": "🌫️",
-   "testo": "nebbia",
-   "max": 5,
-   "min": -2,
-   "pioggia": 8
-  },
-  "2027-01-09": {
    "icona": "☁️",
    "testo": "nuvoloso",
-   "max": 8,
+   "max": 6,
    "min": 0,
+   "pioggia": 3
+  },
+  "2027-01-08": {
+   "icona": "☁️",
+   "testo": "nuvoloso",
+   "max": 6,
+   "min": -2,
+   "pioggia": 7
+  },
+  "2027-01-09": {
+   "icona": "🌫️",
+   "testo": "nebbia",
+   "max": 7,
+   "min": -4,
    "pioggia": 4
   },
   "2027-01-10": {
-   "icona": "🌦️",
-   "testo": "pioviggine",
+   "icona": "☁️",
+   "testo": "nuvoloso",
    "max": 7,
-   "min": 4,
-   "pioggia": 3
+   "min": -4,
+   "pioggia": 2
   },
   "2027-01-11": {
-   "icona": "🌦️",
-   "testo": "pioviggine",
+   "icona": "☁️",
+   "testo": "nuvoloso",
    "max": 6,
-   "min": 3,
-   "pioggia": 11
+   "min": -1,
+   "pioggia": 1
   },
   "2027-01-12": {
-   "icona": "🌦️",
-   "testo": "pioviggine",
-   "max": 8,
-   "min": -1,
-   "pioggia": 14
-  },
-  "2027-01-13": {
-   "icona": "🌤️",
-   "testo": "poco nuvoloso",
+   "icona": "🌫️",
+   "testo": "nebbia",
    "max": 6,
    "min": -3,
-   "pioggia": 18
+   "pioggia": 4
+  },
+  "2027-01-13": {
+   "icona": "🌫️",
+   "testo": "nebbia",
+   "max": 5,
+   "min": -3,
+   "pioggia": 5
   },
   "2027-01-14": {
-   "icona": "🌤️",
-   "testo": "poco nuvoloso",
-   "max": 8,
+   "icona": "⛅",
+   "testo": "parzialmente nuvoloso",
+   "max": 4,
    "min": -3,
-   "pioggia": 16
+   "pioggia": 12
   },
   "2027-01-15": {
    "icona": "☁️",
    "testo": "nuvoloso",
-   "max": 5,
-   "min": 0,
+   "max": 4,
+   "min": -4,
+   "pioggia": 10
+  },
+  "2027-01-16": {
+   "icona": "☁️",
+   "testo": "nuvoloso",
+   "max": 10,
+   "min": 6,
    "pioggia": null
   }
  }

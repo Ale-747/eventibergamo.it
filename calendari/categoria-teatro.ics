@@ -8,17 +8,6 @@ X-WR-TIMEZONE:Europe/Rome
 REFRESH-INTERVAL;VALUE=DURATION:PT12H
 X-PUBLISHED-TTL:PT12H
 BEGIN:VEVENT
-UID:2026-12-01-benvenuto-nell-ai-di-alessandro-cattelan@eventibergamo.it
-DTSTAMP:20261201T000000Z
-DTSTART:20261201T200000Z
-DTEND:20261201T220000Z
-SUMMARY:Benvenuto nell'AI! di Alessandro Cattelan
-LOCATION:ChorusLife Arena\, Bergamo
-DESCRIPTION:Prezzo n.d.. Orari e fonte: https://eventibergamo.it/2026/12/0
- 1-martedi/
-URL:https://eventibergamo.it/2026/12/01-martedi/
-END:VEVENT
-BEGIN:VEVENT
 UID:2026-12-03-sfa-stezzano-spettacolo@eventibergamo.it
 DTSTAMP:20261203T000000Z
 DTSTART:20261203T170000Z
@@ -2396,6 +2385,17 @@ DESCRIPTION:Prezzo n.d.. Orari e fonte: https://eventibergamo.it/evento/20
 URL:https://eventibergamo.it/evento/2027-01-02-carmen/
 END:VEVENT
 BEGIN:VEVENT
+UID:2027-01-02-carmen-spettacolo@eventibergamo.it
+DTSTAMP:20270101T121100Z
+DTSTART:20270102T193000Z
+DTEND:20270102T213000Z
+SUMMARY:Carmen Spettacolo
+LOCATION:Teatro Donizetti\, Bergamo
+DESCRIPTION:Prezzo n.d.. Orari e fonte: https://eventibergamo.it/evento/20
+ 27-01-02-carmen-spettacolo/
+URL:https://eventibergamo.it/evento/2027-01-02-carmen-spettacolo/
+END:VEVENT
+BEGIN:VEVENT
 UID:2027-01-02-te-ndo-gna-u@eventibergamo.it
 DTSTAMP:20261221T121100Z
 DTSTART:20270102T200000Z
@@ -2405,6 +2405,17 @@ LOCATION:Cinema Prealpi Schilpario\, Schilpario
 DESCRIPTION:Prezzo n.d.. Orari e fonte: https://eventibergamo.it/evento/20
  27-01-02-te-ndo-gna-u/
 URL:https://eventibergamo.it/evento/2027-01-02-te-ndo-gna-u/
+END:VEVENT
+BEGIN:VEVENT
+UID:2027-01-03-into-the-woods@eventibergamo.it
+DTSTAMP:20270101T121100Z
+DTSTART;VALUE=DATE:20270103
+DTEND;VALUE=DATE:20270104
+SUMMARY:Into the Woods
+LOCATION:Into the Woods\, Torre Boldone
+DESCRIPTION:Prezzo n.d.. Orari e fonte: https://eventibergamo.it/evento/20
+ 27-01-03-into-the-woods/
+URL:https://eventibergamo.it/evento/2027-01-03-into-the-woods/
 END:VEVENT
 BEGIN:VEVENT
 UID:2027-01-03-il-mistero-della-stella-di-natale-al-planetario@eventiberga
@@ -2430,17 +2441,6 @@ DESCRIPTION:Prezzo n.d.. Orari e fonte: https://eventibergamo.it/evento/20
  27-01-03-caravan-orkestar-sarnico-magic-christmas/
 URL:https://eventibergamo.it/evento/2027-01-03-caravan-orkestar-sarnico-ma
  gic-christmas/
-END:VEVENT
-BEGIN:VEVENT
-UID:2027-01-03-la-pergamena-perduta@eventibergamo.it
-DTSTAMP:20261221T121100Z
-DTSTART:20270103T153000Z
-DTEND:20270103T170000Z
-SUMMARY:La pergamena perduta
-LOCATION:Piazza Tredici Martiri\, Lovere
-DESCRIPTION:Prezzo n.d.. Orari e fonte: https://eventibergamo.it/evento/20
- 27-01-03-la-pergamena-perduta/
-URL:https://eventibergamo.it/evento/2027-01-03-la-pergamena-perduta/
 END:VEVENT
 BEGIN:VEVENT
 UID:2027-01-03-la-duchessa-di-chicago@eventibergamo.it
@@ -2597,13 +2597,24 @@ END:VEVENT
 BEGIN:VEVENT
 UID:2027-01-08-turandot@eventibergamo.it
 DTSTAMP:20261226T121500Z
+DTSTART;VALUE=DATE:20270108
+DTEND;VALUE=DATE:20270109
+SUMMARY:Turandot
+LOCATION:Bergamo
+DESCRIPTION:Prezzo n.d.. Orari e fonte: https://eventibergamo.it/evento/20
+ 27-01-08-turandot/
+URL:https://eventibergamo.it/evento/2027-01-08-turandot/
+END:VEVENT
+BEGIN:VEVENT
+UID:2027-01-08-turandot-spettacolo@eventibergamo.it
+DTSTAMP:20270101T121100Z
 DTSTART:20270108T190000Z
 DTEND:20270108T210000Z
-SUMMARY:Turandot
+SUMMARY:Turandot Spettacolo
 LOCATION:Teatro Donizetti\, Bergamo
 DESCRIPTION:Da 12€. Orari e fonte: https://eventibergamo.it/evento/2027-
- 01-08-turandot/
-URL:https://eventibergamo.it/evento/2027-01-08-turandot/
+ 01-08-turandot-spettacolo/
+URL:https://eventibergamo.it/evento/2027-01-08-turandot-spettacolo/
 END:VEVENT
 BEGIN:VEVENT
 UID:2027-01-08-artaban-la-leggenda-del-quarto-re-mago@eventibergamo.it
@@ -2671,7 +2682,7 @@ UID:2027-01-10-turandot@eventibergamo.it
 DTSTAMP:20261228T121500Z
 DTSTART:20270110T143000Z
 DTEND:20270110T170000Z
-SUMMARY:Turandot
+SUMMARY:Turandot Spettacolo
 LOCATION:Teatro Donizetti\, Bergamo
 DESCRIPTION:Da 12€. Orari e fonte: https://eventibergamo.it/evento/2027-
  01-10-turandot/
@@ -2779,5 +2790,63 @@ DESCRIPTION:Ingresso gratis. Orari e fonte: https://eventibergamo.it/event
  o/2027-01-10-le-storie-di-pulcinella-e-della-gegia/
 URL:https://eventibergamo.it/evento/2027-01-10-le-storie-di-pulcinella-e-d
  ella-gegia/
+END:VEVENT
+BEGIN:VEVENT
+UID:2027-01-14-altri-percorsi@eventibergamo.it
+DTSTAMP:20270101T121100Z
+DTSTART:20270114T193000Z
+DTEND:20270114T213000Z
+SUMMARY:Altri Percorsi
+LOCATION:Varie sedi\, Bergamo
+DESCRIPTION:Prezzo n.d.. Orari e fonte: https://eventibergamo.it/evento/20
+ 27-01-14-altri-percorsi/
+URL:https://eventibergamo.it/evento/2027-01-14-altri-percorsi/
+END:VEVENT
+BEGIN:VEVENT
+UID:2027-01-14-l-ombra-perduta-di-peter-schlemihl@eventibergamo.it
+DTSTAMP:20270101T121100Z
+DTSTART:20270114T193000Z
+DTEND:20270114T213000Z
+SUMMARY:L'ombra perduta di Peter Schlemihl
+LOCATION:Teatro Sociale\, Città Alta\, Bergamo
+DESCRIPTION:Da 16€. Orari e fonte: https://eventibergamo.it/evento/2027-
+ 01-14-l-ombra-perduta-di-peter-schlemihl/
+URL:https://eventibergamo.it/evento/2027-01-14-l-ombra-perduta-di-peter-sc
+ hlemihl/
+END:VEVENT
+BEGIN:VEVENT
+UID:2027-01-14-gli-innamorati@eventibergamo.it
+DTSTAMP:20270101T121100Z
+DTSTART:20270114T200000Z
+DTEND:20270114T220000Z
+SUMMARY:Gli innamorati
+LOCATION:TNT - Teatro Nuovo Treviglio\, Treviglio
+DESCRIPTION:18€. Orari e fonte: https://eventibergamo.it/evento/2027-01-
+ 14-gli-innamorati/
+URL:https://eventibergamo.it/evento/2027-01-14-gli-innamorati/
+END:VEVENT
+BEGIN:VEVENT
+UID:2027-01-14-heimi-games-adventure-show-teatrale@eventibergamo.it
+DTSTAMP:20270101T121100Z
+DTSTART:20270114T200000Z
+DTEND:20270114T220000Z
+SUMMARY:Heimi Games Adventure Show Teatrale
+LOCATION:Cineteatro Colognola\, Bergamo
+DESCRIPTION:Prezzo n.d.. Orari e fonte: https://eventibergamo.it/evento/20
+ 27-01-14-heimi-games-adventure-show-teatrale/
+URL:https://eventibergamo.it/evento/2027-01-14-heimi-games-adventure-show-
+ teatrale/
+END:VEVENT
+BEGIN:VEVENT
+UID:2027-01-14-impro-comedy-show-spettacolo@eventibergamo.it
+DTSTAMP:20270101T121100Z
+DTSTART:20270114T200000Z
+DTEND:20270114T220000Z
+SUMMARY:Impro Comedy Show Spettacolo
+LOCATION:Sala della Comunità\, Osio Sotto
+DESCRIPTION:Prezzo n.d.. Orari e fonte: https://eventibergamo.it/evento/20
+ 27-01-14-impro-comedy-show-spettacolo/
+URL:https://eventibergamo.it/evento/2027-01-14-impro-comedy-show-spettacol
+ o/
 END:VEVENT
 END:VCALENDAR

@@ -8,17 +8,6 @@ X-WR-TIMEZONE:Europe/Rome
 REFRESH-INTERVAL;VALUE=DURATION:PT12H
 X-PUBLISHED-TTL:PT12H
 BEGIN:VEVENT
-UID:2026-12-01-vieni-ad-accendere-l-albero-di-natale@eventibergamo.it
-DTSTAMP:20261201T000000Z
-DTSTART:20261201T150000Z
-DTEND:20261201T170000Z
-SUMMARY:Vieni ad accendere l'albero di Natale
-LOCATION:Sede Bcc\, Zanica
-DESCRIPTION:Prezzo n.d.. Orari e fonte: https://eventibergamo.it/2026/12/0
- 1-martedi/
-URL:https://eventibergamo.it/2026/12/01-martedi/
-END:VEVENT
-BEGIN:VEVENT
 UID:2026-12-05-il-giardino-di-natale-del-circolino@eventibergamo.it
 DTSTAMP:20261205T000000Z
 DTSTART;VALUE=DATE:20261205
@@ -1627,8 +1616,8 @@ DTSTART;VALUE=DATE:20270109
 DTEND;VALUE=DATE:20270110
 SUMMARY:Sabato alla Cascina del Sole: gusto e divertimento
 LOCATION:Cascina del Sole\, Carobbio degli Angeli
-DESCRIPTION:Prezzo n.d.. Orari e fonte: https://eventibergamo.it/evento/20
- 27-01-09-sabato-alla-cascina-del-sole-gusto-e-divertimento/
+DESCRIPTION:Da 18€. Orari e fonte: https://eventibergamo.it/evento/2027-
+ 01-09-sabato-alla-cascina-del-sole-gusto-e-divertimento/
 URL:https://eventibergamo.it/evento/2027-01-09-sabato-alla-cascina-del-sol
  e-gusto-e-divertimento/
 END:VEVENT
@@ -1656,15 +1645,16 @@ URL:https://eventibergamo.it/evento/2027-01-09-attivita-libere-digeducati-
  del-sabato/
 END:VEVENT
 BEGIN:VEVENT
-UID:2027-01-09-piccolini-in-biblioteca@eventibergamo.it
-DTSTAMP:20261230T180700Z
+UID:2027-01-09-9-gennaio-2027-piccolini-in-biblioteca@eventibergamo.it
+DTSTAMP:20261230T121500Z
 DTSTART:20270109T093000Z
 DTEND:20270109T113000Z
-SUMMARY:Piccolini in biblioteca
+SUMMARY:9 gennaio 2027 - Piccolini in biblioteca
 LOCATION:Biblioteca\, Albino
 DESCRIPTION:Ingresso gratis. Orari e fonte: https://eventibergamo.it/event
- o/2027-01-09-piccolini-in-biblioteca/
-URL:https://eventibergamo.it/evento/2027-01-09-piccolini-in-biblioteca/
+ o/2027-01-09-9-gennaio-2027-piccolini-in-biblioteca/
+URL:https://eventibergamo.it/evento/2027-01-09-9-gennaio-2027-piccolini-in
+ -biblioteca/
 END:VEVENT
 BEGIN:VEVENT
 UID:2027-01-09-piccoli-commedianti-alla-scoperta-di-citta-alta@eventiberga
@@ -1725,6 +1715,29 @@ LOCATION:Biblioteca Bambini e Ragazzi\, Treviglio
 DESCRIPTION:Ingresso gratis. Orari e fonte: https://eventibergamo.it/event
  o/2027-01-12-pronti-paint-via-digeducati-gennaio-2027/
 URL:https://eventibergamo.it/evento/2027-01-12-pronti-paint-via-digeducati
+ -gennaio-2027/
+END:VEVENT
+BEGIN:VEVENT
+UID:2027-01-14-leggimi-piano@eventibergamo.it
+DTSTAMP:20270101T121100Z
+DTSTART:20270114T093000Z
+DTEND:20270114T113000Z
+SUMMARY:Leggimi Piano
+LOCATION:Biblioteca Civica Rita Levi Montalcini\, Dalmine
+DESCRIPTION:Ingresso gratis. Orari e fonte: https://eventibergamo.it/event
+ o/2027-01-14-leggimi-piano/
+URL:https://eventibergamo.it/evento/2027-01-14-leggimi-piano/
+END:VEVENT
+BEGIN:VEVENT
+UID:2027-01-14-pronti-paint-via-digeducati-gennaio-2027@eventibergamo.it
+DTSTAMP:20270101T121100Z
+DTSTART:20270114T150000Z
+DTEND:20270114T170000Z
+SUMMARY:Pronti\, Paint… via! | digEducati gennaio 2027
+LOCATION:Biblioteca Bambini e Ragazzi\, Treviglio
+DESCRIPTION:Ingresso gratis. Orari e fonte: https://eventibergamo.it/event
+ o/2027-01-14-pronti-paint-via-digeducati-gennaio-2027/
+URL:https://eventibergamo.it/evento/2027-01-14-pronti-paint-via-digeducati
  -gennaio-2027/
 END:VEVENT
 END:VCALENDAR
