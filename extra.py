@@ -720,7 +720,7 @@ def calendari(radice, tutti, dati, base, oggi, cat_ok, zone_ok, per_locale, etic
     vivi = lambda ev: sorted((e for e in ev if e["_data"] >= da), key=lambda e: (e["_data"], e.get("ora") or ""))
     gruppi = [("Cosa", "gratis", "Eventi gratis", [e for e in tutti if (e.get("prezzo") or {}).get("tipo") == "gratis"], "/gratis/")]
     gruppi += [("Categoria", f"categoria-{c}", et, ev, f"/categoria/{c}/") for c, et, ev in cat_ok]
-    gruppi += [("Zona", f"zona-{s}", f"Eventi in {z}", ev, f"/zona/{s}/") for s, z, ev in zone_ok]
+    gruppi += [("Zona", f"zona-{s}", f"Eventi {S.zone_mod.EM[z]}", ev, f"/zona/{s}/") for s, z, ev in zone_ok]
     gruppi += [("Locale", f"locale-{s}", l, per_locale[l], f"/locale/{s}/") for l, s in S.PAGINE_LOCALI.items()]
     cartella = radice / "calendari"
     cartella.mkdir(exist_ok=True)
@@ -743,6 +743,12 @@ def calendari(radice, tutti, dati, base, oggi, cat_ok, zone_ok, per_locale, etic
             f'''<li id="{nome_f}"><div class="cal-nome"><b>{S.esc(titolo)}</b><small>{prossimi} in arrivo · <a href="{pagina_url}">la pagina</a></small></div>
           <div class="cal-azioni"><a class="bott" href="{webcal}">iPhone, Mac, Outlook</a><a class="bott" href="{google}" rel="noopener nofollow">Google Calendar</a>
           <button type="button" class="bott" data-copia="{base}/calendari/{f}">Copia link</button></div></li>''')
+    # Chi si era abbonato alle zone di prima (fino al 2/1/2027) continua a riceverle: stesso file, comuni delle nuove.
+    for prima, nuove in S.zone_mod.VECCHIE.items():
+        f = f"zona-{prima.lower()}.ics"
+        tenuti.add(f)
+        S.scrivi(cartella / f, file_ics(f"Eventi: {' e '.join(nuove)} · Eventibergamo",
+                                        vivi([e for _, z, ev in zone_ok if z in nuove for e in ev]), base))
     for vecchio in cartella.glob("*.ics"):
         if vecchio.name not in tenuti:
             vecchio.unlink()
@@ -1096,7 +1102,8 @@ CAT_EN = {"dj": "DJ sets & parties", "live": "Live music", "sagra": "Village fes
           "sport": "Sport & outdoors", "teatro": "Theatre & shows", "laboratorio": "Workshops", "torneo": "Games & quizzes",
           "danza": "Dance", "visita": "Guided tours", "incontro": "Talks & books", "altro": "Other", "cena": "Dinners & tastings",
           "classica": "Classical, choirs & bands", "natale": "Christmas & Santa Lucia"}
-ZONE_EN = {"Centro": "Bergamo area", "Bassa": "Lowlands", "Valli": "Valleys & lakes", "Isola": "Isola"}
+ZONE_EN = {"Bergamo città": "Bergamo city", "Hinterland": "Around Bergamo", "Isola": "Isola", "Bassa": "Lowlands",
+           "Val Seriana": "Val Seriana", "Val Brembana e Imagna": "Val Brembana & Imagna"}
 
 
 def _prezzo_en(p):

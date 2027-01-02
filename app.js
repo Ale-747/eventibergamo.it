@@ -10,6 +10,9 @@
    "quando" di partenza, che statico.py scrive in `data-quando` su #app. I filtri
    finiscono anche nell'indirizzo (?quando=…&zona=…), così una ricerca si condivide.
 
+   Dal 2/1/2027 anche le pagine zona (/zona/val-seriana/): `data-zona-pagina` su #app, e tutto vale
+   sui soli eventi di quella zona.
+
    Dal 4/12/2026 anche le pagine giorno (/2026/12/04-venerdi/): statico.py scrive
    `data-giorno` su #app e qui si montano gli stessi filtri (categorie, Filtri con zona,
    orario, prezzo e parole chiave, ricerca, mappa, Salvati, Vicino a me), sugli eventi di
@@ -122,7 +125,14 @@ function fasciaDi(ora) {
   return "sera";
 }
 
-const ZONE = ["Centro", "Bassa", "Valli", "Isola"];
+/* Le sei zone (dal 2/1/2027) e la pagina di ognuna: stessi nomi e indirizzi di tools/zone.py
+   (`python3 tools/zone.py --prova` controlla che siano uguali). Un profilo salvato o un link
+   condiviso con le quattro di prima vale ancora: ZONE_PRIMA lo traduce. */
+const ZONE_PAGINE = { "Bergamo città": "bergamo-citta", "Hinterland": "hinterland", "Isola": "isola", "Bassa": "bassa",
+  "Val Seriana": "val-seriana", "Val Brembana e Imagna": "val-brembana-e-imagna" };
+const ZONE = Object.keys(ZONE_PAGINE);
+const ZONE_PRIMA = { Centro: ["Bergamo città", "Hinterland"], Valli: ["Val Seriana", "Val Brembana e Imagna"] };
+const zoneBuone = (lista) => [...new Set(lista.flatMap((z) => ZONE_PRIMA[z] ?? [z]))].filter((z) => ZONE.includes(z));
 
 /* Il sito ha due settimane di eventi. In «Tutto» se ne mostrano 7 giorni (il prossimo weekend c'è
    sempre dentro dal lunedì al venerdì), gli altri col bottone in fondo: la pagina resta leggera.
@@ -248,7 +258,7 @@ function leggiProfilo() {
     if (!riga) return null;
     const p = JSON.parse(decodeURIComponent(riga.slice(COOKIE.length + 1)));
     const arr = (x) => (Array.isArray(x) ? x.map(String) : []);
-    return { cat: arr(p.cat), zona: arr(p.zona).filter((z) => ZONE.includes(z)),
+    return { cat: arr(p.cat), zona: zoneBuone(arr(p.zona)),
              fascia: arr(p.fascia).filter((k) => FASCE.some(([f]) => f === k)),
              gratis: !!p.gratis, top: !!p.top,
              quando: QUANDO.some(([k]) => k === p.quando) ? p.quando : "", no: !!p.no };
@@ -272,7 +282,7 @@ function profiloAttivo() {
 // /oggi/ e /weekend/ dicono già da sé quando.
 function applicaProfilo(f, p) {
   f.cat = new Set(p.cat);
-  f.zona = new Set(p.zona);
+  f.zona = new Set(STATO.zona ? [] : p.zona);   // sulla pagina di una zona la zona non si sceglie
   f.fascia = new Set(p.fascia);
   f.gratis = p.gratis;
   f.top = false;   // "da non perdere" tolto dal sito (3/12/2026): un profilo vecchio non lo riaccende
@@ -381,7 +391,7 @@ function leggiIndirizzo(f) {
   if (u.get("quando")) f.quando = u.get("quando");
   if (u.get("q")) f.q = u.get("q");
   if (u.has("cat")) f.cat = new Set(lista("cat"));
-  f.zona = new Set(lista("zona").filter((z) => ZONE.includes(z)));
+  f.zona = new Set(zoneBuone(lista("zona")));
   f.fascia = new Set(lista("fascia"));
   f.gratis = u.get("gratis") === "1";
   f.top = false;
@@ -418,7 +428,7 @@ function chip(attr, val, testo, on, icona = "") {
 /* Bergamo in numeri: una porta sotto il titolo (stesse di porte_pagine() in statico.py). */
 const ICONA_NUM = '<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><path d="M4 20V10M10 20V4M16 20v-7M22 20H2"/></svg>';
 function portePagine(oggi) {
-  return `<nav class="tabs porte" aria-label="Altre viste"><a class="tab porta" href="/numeri/">${ICONA_NUM}Bergamo in numeri</a></nav>`;
+  return `<nav class="tabs porte" aria-label="Altre viste"><a class="tab porta" href="/numeri/">${ICONA_NUM}Bergamo in numeri</a><a class="tab porta" href="/zona/">${ICONA_POS}Scegli la zona</a></nav>`;
 }
 
 function linkSpeciali(dati, oggi) {
@@ -642,9 +652,9 @@ function render() {
           <button type="button" class="chiudi-pannello" data-azione="chiudi-filtri" aria-label="Chiudi">×</button></div>
         <div class="pannello-corpo">
       <div class="riga-opzioni" id="filtro-extra">
-        <h3>Dove e quando</h3>
-        ${ZONE.map((z) => `<button type="button" class="pill" data-zona="${z}" aria-pressed="false">${z}</button>`).join("")}
-        <span class="a-capo"></span>
+        <h3>${STATO.zona ? "Quando" : "Dove e quando"}</h3>
+        ${STATO.zona ? "" : `${ZONE.map((z) => `<button type="button" class="pill" data-zona="${z}" aria-pressed="false">${z}</button>`).join("")}
+        <span class="a-capo"></span>`}
         ${FASCE.map(([k, t, x]) => `<button type="button" class="pill" data-fascia="${k}" aria-pressed="false"
           title="${esc(x)}">${t} <small>${esc(x)}</small></button>`).join("")}
         <h3>Prezzo</h3>
@@ -1208,7 +1218,8 @@ function piede(dati) {
       <a href="/archivio/">Archivio</a> · <a href="/privacy/">Privacy e cookie</a></p>
     <p class="minuto piede-link"><a href="/stasera/">Stasera</a> · <a href="/gratis/">Gratis</a> · <a href="/concerti/">Concerti</a> ·
       <a href="/bambini/">Con i bambini</a> · <a href="/aperitivi/">Aperitivi</a> · <a href="/serate-fisse/">Serate fisse</a> ·
-      <a href="/locandine/">Locandine</a> · <a href="/artisti/">Dj e artisti</a> · <a href="/calendari/">Calendari</a> ·
+      <a href="/locandine/">Locandine</a> · <a href="/artisti/">Dj e artisti</a> · <a href="/zona/">Zone</a> ·
+      <a href="/comuni/">Comuni</a> · <a href="/calendari/">Calendari</a> ·
       <a href="/numeri/">Bergamo in numeri</a> · <a href="/per-i-locali/">Per i locali</a> · <a href="/segnala/">Segnala un locale o un sito</a></p>
     <p class="minuto aspetto">Aspetto: <button type="button" class="link" data-aspetto="g" aria-pressed="false">Testo più grande</button> ·
       <button type="button" class="link" data-aspetto="c" aria-pressed="false">Alto contrasto</button>${
@@ -1921,8 +1932,8 @@ const TOUR = [
     titolo: "Adesso e tra poco",
     testo: "In cima, quello che è in corso e quello che comincia nelle prossime tre ore, con «tra 40 min» o «fino alle 4». Si aggiorna da solo ogni minuto; con ricerca o filtri accesi si nasconde." },
   { cerca: [".testata .porte"],
-    titolo: "Bergamo in numeri",
-    testo: "Sotto il titolo, «Bergamo in numeri» mostra quanti eventi abbiamo pubblicato, per mese, giorno della settimana, zona, categoria e locale." },
+    titolo: "Scegli la zona e Bergamo in numeri",
+    testo: "Sotto il titolo, «Scegli la zona» apre le pagine di Bergamo città, Hinterland, Isola, Bassa, Val Seriana, Val Brembana e Imagna: gli stessi filtri e la mappa, coi soli eventi di lì. «Bergamo in numeri» mostra quanti eventi abbiamo pubblicato, per mese, giorno della settimana, zona, categoria e locale." },
   { cerca: ["#vetrine"], facoltativo: true,
     titolo: "Dj set e discoteche",
     testo: "In cima, le serate da ballare dei prossimi giorni, con la loro locandina. Scorri di lato e tocca una locandina per aprire la pagina della serata. Con ricerca o filtri accesi la fila si nasconde." },
@@ -2114,7 +2125,7 @@ function daRimettere() {
 }
 function rimettiFiltri(eb) {
   const f = { ...filtriVuoti(STATO.quandoPagina), ...eb.f, vicino: false,
-              cat: new Set(eb.f.cat), zona: new Set(eb.f.zona), fascia: new Set(eb.f.fascia), kw: new Set(eb.f.kw) };
+              cat: new Set(eb.f.cat), zona: new Set(STATO.zona ? [] : zoneBuone(eb.f.zona ?? [])), fascia: new Set(eb.f.fascia), kw: new Set(eb.f.kw) };
   if (STATO.giorno || (/^\d{4}-/.test(f.quando) && f.quando < STATO.oggi)) f.quando = STATO.quandoPagina;
   STATO.f = f;
   STATO.kwAperte = eb.kwAperte;
@@ -2560,6 +2571,21 @@ async function immagineSalvati() {
 
 /* ------------------------------------------------------------------ avvio */
 
+/* Pagina zona: la testata scritta da statico.py, da rimettere a ogni disegno, senza il selettore di lingua: quello
+   lo sposta rimettiLingua(), e nella copia ne uscirebbero due. */
+function testataPagina() {
+  const t = $("#app > header")?.cloneNode(true);
+  t?.querySelectorAll("nav.lingua").forEach((n) => n.remove());
+  return t?.outerHTML ?? null;
+}
+function soloZona(dati, zona) {
+  return { ...dati, sempre: [],
+    giorni: (dati.giorni ?? []).map((g) => ({ ...g, eventi: g.eventi.filter((e) => e.zona === zona) })).filter((g) => g.eventi.length),
+    cinema: (dati.cinema ?? []).map((c) => ({ ...c, film: (c.film ?? [])
+      .map((f) => ({ ...f, sale: (f.sale ?? []).filter((v) => v.zona === zona) })).filter((f) => f.sale.length) }))
+      .filter((c) => c.film.length) };
+}
+
 const LOCANDINE = fetch("/dati/locandine.json", { cache: "no-cache" })
   .then((r) => (r.ok ? r.json() : {})).catch(() => ({}));
 fetch("/dati/corrente.json", { cache: "no-cache" })
@@ -2569,6 +2595,12 @@ fetch("/dati/corrente.json", { cache: "no-cache" })
     const oggi = oggiRoma();
     // Pagina giorno: i filtri solo se la giornata è nella vetrina; se no resta l'HTML di statico.py.
     const giorno = $("#app")?.dataset.giorno || null;
+    // Pagina di una zona (/zona/<slug>/): la stessa pagina della home, coi soli eventi e cinema di lì.
+    const zona = $("#app")?.dataset.zonaPagina || null;
+    if (zona) {
+      dati = soloZona(dati, zona);
+      if (!dati.giorni.some((g) => g.data >= oggi)) return;   // niente in programma: resta l'HTML di statico.py
+    }
     if (giorno && !(dati.giorni ?? []).some((g) => g.data === giorno)) return;
     if (!giorno && !(dati.giorni ?? []).some((g) => g.data >= oggi)) return renderRiposo(dati);
     const quandoPagina = giorno || $("#app")?.dataset.quando || "tutto";
@@ -2578,18 +2610,19 @@ fetch("/dati/corrente.json", { cache: "no-cache" })
     scriviSalvati();
     STATO = { dati, oggi, quandoPagina, f: filtriVuoti(quandoPagina), profilo: leggiProfilo(),
               icone: Object.fromEntries(dati.categorie.map((c) => [c.chiave, c.icona])), generi,
-              righe: [], mappa: null, mappaAperta: false, locandine, giorno,
-              testa: giorno ? $("#app > header")?.outerHTML : null,
-              piede: giorno ? $("#app > footer")?.outerHTML : null };
+              righe: [], mappa: null, mappaAperta: false, locandine, giorno, zona,
+              testa: giorno ? $("#app > header")?.outerHTML : zona ? testataPagina() : null,
+              piede: giorno || zona ? [...document.querySelectorAll("#app > .zona-coda, #app > footer")].map((x) => x.outerHTML).join("") : null };
     // I filtri del profilo valgono all'arrivo, se l'indirizzo non ne dice altri.
     const daIndirizzo = leggiIndirizzo(STATO.f);
+    if (zona) STATO.f.zona.clear();
     if (giorno) STATO.f.quando = giorno;        // sulla pagina giorno il giorno non si cambia
     if (!daIndirizzo && profiloAttivo()) applicaProfilo(STATO.f, profiloAttivo());
     const prima = daRimettere();
     if (prima) rimettiFiltri(prima);
     render();
     if (prima) rimettiPosizione(prima);
-    if (!giorno && !prima && !tourVisto()) document.fonts.ready.then(() => requestAnimationFrame(avviaTour));
+    if (!giorno && !zona && !prima && !tourVisto()) document.fonts.ready.then(() => requestAnimationFrame(avviaTour));
   })
   /* Se il JSON non arriva non si cancella niente: in pagina c'è già quello che ha
      scritto statico.py, ed è più utile di un cartello di scuse. */
