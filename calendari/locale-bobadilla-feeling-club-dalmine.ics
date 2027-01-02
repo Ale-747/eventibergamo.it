@@ -227,11 +227,23 @@ BEGIN:VEVENT
 UID:2027-01-03-aperitivo-martini@eventibergamo.it
 DTSTAMP:20270101T121100Z
 DTSTART:20270103T180000Z
-DTEND:20270103T220000Z
-SUMMARY:Aperitivo Martini
+DTEND:20270104T020000Z
+SUMMARY:Aperitivo Martini - Befana Party
 LOCATION:Bobadilla\, Dalmine
 DESCRIPTION:Prezzo n.d.. Orari e fonte: https://eventibergamo.it/evento/20
  27-01-03-aperitivo-martini/
 URL:https://eventibergamo.it/evento/2027-01-03-aperitivo-martini/
+END:VEVENT
+BEGIN:VEVENT
+UID:2027-01-15-cena-cantata-anni-80-90-2000@eventibergamo.it
+DTSTAMP:20270102T121000Z
+DTSTART:20270115T203000Z
+DTEND:20270115T223000Z
+SUMMARY:Cena cantata anni 80-90-2000
+LOCATION:Bobadilla\, Dalmine
+DESCRIPTION:Prezzo n.d.. Orari e fonte: https://eventibergamo.it/evento/20
+ 27-01-15-cena-cantata-anni-80-90-2000/
+URL:https://eventibergamo.it/evento/2027-01-15-cena-cantata-anni-80-90-200
+ 0/
 END:VEVENT
 END:VCALENDAR

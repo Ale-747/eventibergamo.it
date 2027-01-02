@@ -8,28 +8,6 @@ X-WR-TIMEZONE:Europe/Rome
 REFRESH-INTERVAL;VALUE=DURATION:PT12H
 X-PUBLISHED-TTL:PT12H
 BEGIN:VEVENT
-UID:2026-12-02-elevazione-musicale-con-il-wind-queentet@eventibergamo.it
-DTSTAMP:20261202T000000Z
-DTSTART:20261202T194500Z
-DTEND:20261202T214500Z
-SUMMARY:Elevazione musicale con il Wind Queentet
-LOCATION:Chiesa dei Santi Filippo e Giacomo\, Selvino
-DESCRIPTION:Ingresso gratis. Orari e fonte: https://eventibergamo.it/2026/
- 12/02-mercoledi/
-URL:https://eventibergamo.it/2026/12/02-mercoledi/
-END:VEVENT
-BEGIN:VEVENT
-UID:2026-12-02-wild-roses-in-concerto@eventibergamo.it
-DTSTAMP:20261202T000000Z
-DTSTART:20261202T200000Z
-DTEND:20261202T220000Z
-SUMMARY:Wild Roses in concerto
-LOCATION:MarienPlatz\, Bergamo
-DESCRIPTION:Prezzo n.d.. Orari e fonte: https://eventibergamo.it/2026/12/0
- 2-mercoledi/
-URL:https://eventibergamo.it/2026/12/02-mercoledi/
-END:VEVENT
-BEGIN:VEVENT
 UID:2026-12-03-tributo-gem-boy-baraman@eventibergamo.it
 DTSTAMP:20261203T000000Z
 DTSTART:20261203T193000Z
@@ -4403,6 +4381,17 @@ DESCRIPTION:15€. Orari e fonte: https://eventibergamo.it/evento/2027-01-
 URL:https://eventibergamo.it/evento/2027-01-08-anarchy-in-bg/
 END:VEVENT
 BEGIN:VEVENT
+UID:2027-01-08-acqua-e-fuoco@eventibergamo.it
+DTSTAMP:20270102T121000Z
+DTSTART:20270108T200000Z
+DTEND:20270108T220000Z
+SUMMARY:Acqua e fuoco
+LOCATION:Albino\, BG\, Italia\, Albino
+DESCRIPTION:Ingresso gratis. Orari e fonte: https://eventibergamo.it/event
+ o/2027-01-08-acqua-e-fuoco/
+URL:https://eventibergamo.it/evento/2027-01-08-acqua-e-fuoco/
+END:VEVENT
+BEGIN:VEVENT
 UID:2027-01-08-tributo-moda-senzazione-moda@eventibergamo.it
 DTSTAMP:20261226T121500Z
 DTSTART:20270108T203000Z
@@ -4562,5 +4551,62 @@ LOCATION:Cineteatro Gavazzeni\, Seriate
 DESCRIPTION:Prezzo n.d.. Orari e fonte: https://eventibergamo.it/evento/20
  27-01-14-woman-in-rock/
 URL:https://eventibergamo.it/evento/2027-01-14-woman-in-rock/
+END:VEVENT
+BEGIN:VEVENT
+UID:2027-01-15-yuppi-band@eventibergamo.it
+DTSTAMP:20270102T121000Z
+DTSTART;VALUE=DATE:20270115
+DTEND;VALUE=DATE:20270116
+SUMMARY:Yuppi Band
+LOCATION:Like It\, Cenate Sotto
+DESCRIPTION:Prezzo n.d.. Orari e fonte: https://eventibergamo.it/evento/20
+ 27-01-15-yuppi-band/
+URL:https://eventibergamo.it/evento/2027-01-15-yuppi-band/
+END:VEVENT
+BEGIN:VEVENT
+UID:2027-01-15-in-viaggio-con-ulisse@eventibergamo.it
+DTSTAMP:20270102T121000Z
+DTSTART:20270115T201500Z
+DTEND:20270115T223000Z
+SUMMARY:In viaggio con Ulisse
+LOCATION:Cineteatro Gavazzeni\, Seriate
+DESCRIPTION:Prezzo n.d.. Orari e fonte: https://eventibergamo.it/evento/20
+ 27-01-15-in-viaggio-con-ulisse/
+URL:https://eventibergamo.it/evento/2027-01-15-in-viaggio-con-ulisse/
+END:VEVENT
+BEGIN:VEVENT
+UID:2027-01-15-2-mondi-tributo-a-lucio-battisti@eventibergamo.it
+DTSTAMP:20270102T121000Z
+DTSTART:20270115T203000Z
+DTEND:20270115T223000Z
+SUMMARY:2 Mondi - tributo a Lucio Battisti
+LOCATION:Torcio's Live\, via P. Cavalli 53\, Villa di Serio
+DESCRIPTION:Prezzo n.d.. Orari e fonte: https://eventibergamo.it/evento/20
+ 27-01-15-2-mondi-tributo-a-lucio-battisti/
+URL:https://eventibergamo.it/evento/2027-01-15-2-mondi-tributo-a-lucio-bat
+ tisti/
+END:VEVENT
+BEGIN:VEVENT
+UID:2027-01-15-cena-cantata-anni-80-90-2000@eventibergamo.it
+DTSTAMP:20270102T121000Z
+DTSTART:20270115T203000Z
+DTEND:20270115T223000Z
+SUMMARY:Cena cantata anni 80-90-2000
+LOCATION:Bobadilla\, Dalmine
+DESCRIPTION:Prezzo n.d.. Orari e fonte: https://eventibergamo.it/evento/20
+ 27-01-15-cena-cantata-anni-80-90-2000/
+URL:https://eventibergamo.it/evento/2027-01-15-cena-cantata-anni-80-90-200
+ 0/
+END:VEVENT
+BEGIN:VEVENT
+UID:2027-01-15-vipers-play-queen@eventibergamo.it
+DTSTAMP:20270102T121000Z
+DTSTART:20270115T210000Z
+DTEND:20270115T230000Z
+SUMMARY:Vipers play Queen
+LOCATION:Druso\, Ranica
+DESCRIPTION:15€. Orari e fonte: https://eventibergamo.it/evento/2027-01-
+ 15-vipers-play-queen/
+URL:https://eventibergamo.it/evento/2027-01-15-vipers-play-queen/
 END:VEVENT
 END:VCALENDAR

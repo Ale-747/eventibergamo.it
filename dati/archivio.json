@@ -88377,7 +88377,7 @@
             "discoteca",
             "dj set"
           ],
-          "rilevanza": 2
+          "rilevanza": 3
         },
         {
           "ora": "00:00",
@@ -88395,6 +88395,20 @@
             "discoteca"
           ],
           "ora_fine": "04:00",
+          "rilevanza": 1
+        },
+        {
+          "ora": "07:30",
+          "nome": "Mostra dei presepi",
+          "luogo": "Basilica di San Martino, Treviglio",
+          "sede": "Basilica di San Martino",
+          "comune": "Treviglio",
+          "zona": "Bassa",
+          "categoria": "mostra",
+          "prezzo": {
+            "tipo": "gratis"
+          },
+          "fonte": "https://www.ecodibergamo.it/eventi/eppen/dettaglio/incontri/treviglio/mostra-di-presepi_308707/",
           "rilevanza": 1
         },
         {
@@ -88438,6 +88452,119 @@
           },
           "fonte": "https://www.ecodibergamo.it/eventi/eppen/dettaglio/outdoor/castione-della-presolana/camminata-con-alberto_308643/",
           "ora_fine": "11:15",
+          "rilevanza": 1
+        },
+        {
+          "ora": "09:00",
+          "nome": "Le feste in Accademia Carrara",
+          "luogo": "Accademia Carrara, Bergamo",
+          "sede": "Accademia Carrara",
+          "comune": "Bergamo",
+          "zona": "Centro",
+          "categoria": "mostra",
+          "prezzo": {
+            "tipo": "fisso",
+            "valore": 15
+          },
+          "fonte": "https://www.ecodibergamo.it/eventi/eppen/dettaglio/arte/bergamo/le-feste-in-accademia-carrara_308997/",
+          "rilevanza": 1
+        },
+        {
+          "ora": "09:00",
+          "nome": "Mostra Calendario d' Arte",
+          "luogo": "Palazzo Gallavresi, Caravaggio",
+          "sede": "Palazzo Gallavresi",
+          "comune": "Caravaggio",
+          "zona": "Bassa",
+          "categoria": "mostra",
+          "prezzo": {
+            "tipo": "gratis"
+          },
+          "fonte": "https://www.comune.caravaggio.bg.it/it/eventi/mostra-calendario-d-arte-737420",
+          "rilevanza": 1
+        },
+        {
+          "ora": "09:00",
+          "nome": "Mostra di presepi",
+          "luogo": "chiesa parrocchiale, Medolago",
+          "sede": "chiesa parrocchiale",
+          "comune": "Medolago",
+          "zona": "Isola",
+          "categoria": "mostra",
+          "prezzo": {
+            "tipo": "nd"
+          },
+          "fonte": "https://www.ecodibergamo.it/eventi/eppen/dettaglio/manifestazioni/medolago/mostra-di-diorami-a-medolago_308903/",
+          "rilevanza": 1
+        },
+        {
+          "ora": "09:00",
+          "nome": "Mostra di presepi e diorami",
+          "luogo": "Chiesa Parrocchiale, Pedrengo",
+          "sede": "Chiesa Parrocchiale",
+          "comune": "Pedrengo",
+          "zona": "Centro",
+          "categoria": "mostra",
+          "prezzo": {
+            "tipo": "nd"
+          },
+          "fonte": "https://www.ecodibergamo.it/eventi/eppen/dettaglio/arte/pedrengo/mostra-di-presepi-e-diorami_308904/",
+          "rilevanza": 1
+        },
+        {
+          "ora": "09:00",
+          "nome": "Presepi... emozioni e tradizione",
+          "luogo": "Oratorio San Giovanni Bosco, Zanica",
+          "sede": "Oratorio San Giovanni Bosco",
+          "comune": "Zanica",
+          "zona": "Bassa",
+          "categoria": "mostra",
+          "prezzo": {
+            "tipo": "nd"
+          },
+          "fonte": "https://www.ecodibergamo.it/eventi/eppen/dettaglio/manifestazioni/zanica/presepi-emozioni-e-tradizione_308905/",
+          "rilevanza": 1
+        },
+        {
+          "ora": "09:00",
+          "nome": "Una notte a Betlemme",
+          "luogo": "Aula Picta, Bergamo",
+          "sede": "Aula Picta",
+          "comune": "Bergamo",
+          "zona": "Centro",
+          "categoria": "mostra",
+          "prezzo": {
+            "tipo": "nd"
+          },
+          "fonte": "https://www.ecodibergamo.it/eventi/eppen/dettaglio/arte/bergamo/una-notte-a-betlemme_307944/",
+          "rilevanza": 1
+        },
+        {
+          "ora": "09:30",
+          "nome": "Mostra Presepi in Chiesa Vecchia",
+          "luogo": "Chiesa vecchia, Ponte San Pietro",
+          "sede": "Chiesa vecchia",
+          "comune": "Ponte San Pietro",
+          "zona": "Isola",
+          "categoria": "mostra",
+          "prezzo": {
+            "tipo": "nd"
+          },
+          "fonte": "https://www.ecodibergamo.it/eventi/eppen/dettaglio/arte/ponte-san-pietro/mostra-presepi-in-chiesa-vecchia_308865/",
+          "rilevanza": 1
+        },
+        {
+          "ora": "09:30",
+          "nome": "Multipla",
+          "luogo": "Palazzo Milesi, Gromo",
+          "sede": "Palazzo Milesi",
+          "comune": "Gromo",
+          "zona": "Valli",
+          "categoria": "mostra",
+          "prezzo": {
+            "tipo": "nd"
+          },
+          "fonte": "https://www.ecodibergamo.it/eventi/eppen/dettaglio/arte/gromo/mostra-multipla_307938/",
           "rilevanza": 1
         },
         {
@@ -88498,6 +88625,76 @@
           "rilevanza": 1
         },
         {
+          "ora": "10:00",
+          "nome": "Il Giardino nascosto di Caterina",
+          "luogo": "Museo d'arte Sacra San Martino, Alzano Lombardo",
+          "sede": "Museo d'arte Sacra San Martino",
+          "comune": "Alzano Lombardo",
+          "zona": "Valli",
+          "categoria": "mostra",
+          "prezzo": {
+            "tipo": "nd"
+          },
+          "fonte": "https://www.ecodibergamo.it/eventi/eppen/dettaglio/arte/alzano-lombardo/il-giardino-nascosto-di-caterina_307154/",
+          "rilevanza": 1
+        },
+        {
+          "ora": "10:00",
+          "nome": "La magia dell'inverno",
+          "luogo": "Sala Cesare Manzoni, Ponte San Pietro",
+          "sede": "Sala Cesare Manzoni",
+          "comune": "Ponte San Pietro",
+          "zona": "Isola",
+          "categoria": "mostra",
+          "prezzo": {
+            "tipo": "nd"
+          },
+          "fonte": "https://www.ecodibergamo.it/eventi/eppen/dettaglio/arte/ponte-san-pietro/la-magia-dellinverno_307828/",
+          "rilevanza": 1
+        },
+        {
+          "ora": "10:00",
+          "nome": "Mostra: “I Baschenis de’ Averaria”",
+          "luogo": "Olmo al Brembo",
+          "sede": null,
+          "comune": "Olmo al Brembo",
+          "zona": "Valli",
+          "categoria": "mostra",
+          "prezzo": {
+            "tipo": "nd"
+          },
+          "fonte": "https://altobrembo.it/evento/mostra-i-baschenis-de-averaria-2/",
+          "rilevanza": 1
+        },
+        {
+          "ora": "10:00",
+          "nome": "Strada facendo",
+          "luogo": "Casa Matteo, Fino del Monte",
+          "sede": "Casa Matteo",
+          "comune": "Fino del Monte",
+          "zona": "Valli",
+          "categoria": "mostra",
+          "prezzo": {
+            "tipo": "nd"
+          },
+          "fonte": "https://www.ecodibergamo.it/eventi/eppen/dettaglio/arte/fino-del-monte/sensazioni_307948/",
+          "rilevanza": 1
+        },
+        {
+          "ora": "10:00",
+          "nome": "Trame alpine",
+          "luogo": "Sala Portec, Clusone",
+          "sede": "Sala Portec",
+          "comune": "Clusone",
+          "zona": "Valli",
+          "categoria": "mostra",
+          "prezzo": {
+            "tipo": "gratis"
+          },
+          "fonte": "https://www.ecodibergamo.it/eventi/eppen/dettaglio/arte/clusone/trame-alpine_308359/",
+          "rilevanza": 1
+        },
+        {
           "ora": "10:30",
           "nome": "Pattinaggio in Piazzale degli Alpini",
           "luogo": "NXT Station, Bergamo",
@@ -88514,6 +88711,20 @@
             "pattinaggio"
           ],
           "ora_fine": "23:30",
+          "rilevanza": 1
+        },
+        {
+          "ora": "14:00",
+          "nome": "Simeone tra la culla e la croce",
+          "luogo": "Museo dei Presepi, Gandino",
+          "sede": "Museo dei Presepi",
+          "comune": "Gandino",
+          "zona": "Valli",
+          "categoria": "mostra",
+          "prezzo": {
+            "tipo": "nd"
+          },
+          "fonte": "https://www.ecodibergamo.it/eventi/eppen/dettaglio/arte/gandino/mostra-simeone-tra-la-culla-e-la-croce_308563/",
           "rilevanza": 1
         },
         {
@@ -88544,6 +88755,48 @@
             "tipo": "nd"
           },
           "fonte": "https://altobrembo.it/evento/visita-il-polittico-di-antonio-boselli-a-cusio/",
+          "rilevanza": 1
+        },
+        {
+          "ora": "14:30",
+          "nome": "Fantoni for Christmas design",
+          "luogo": "Fantoni Hub, Bergamo",
+          "sede": "Fantoni Hub",
+          "comune": "Bergamo",
+          "zona": "Centro",
+          "categoria": "mostra",
+          "prezzo": {
+            "tipo": "nd"
+          },
+          "fonte": "https://www.ecodibergamo.it/eventi/eppen/dettaglio/arte/bergamo/fantoni-for-christmas-design_307629/",
+          "rilevanza": 1
+        },
+        {
+          "ora": "14:30",
+          "nome": "Gromo, il borgo dei presepi",
+          "luogo": "Centro storico, Gromo",
+          "sede": "Centro storico",
+          "comune": "Gromo",
+          "zona": "Valli",
+          "categoria": "mostra",
+          "prezzo": {
+            "tipo": "nd"
+          },
+          "fonte": "https://www.ecodibergamo.it/eventi/eppen/dettaglio/manifestazioni/gromo/gromo-il-borgo-dei-presepi_308735/",
+          "rilevanza": 1
+        },
+        {
+          "ora": "14:30",
+          "nome": "Letterine di Natale",
+          "luogo": "Museo del Presepio, Dalmine",
+          "sede": "Museo del Presepio",
+          "comune": "Dalmine",
+          "zona": "Bassa",
+          "categoria": "mostra",
+          "prezzo": {
+            "tipo": "nd"
+          },
+          "fonte": "https://www.ecodibergamo.it/eventi/eppen/dettaglio/arte/dalmine/letterine-di-natale_308952/",
           "rilevanza": 1
         },
         {
@@ -88621,6 +88874,49 @@
           "rilevanza": 1
         },
         {
+          "ora": "15:00",
+          "nome": "Mail Art in action",
+          "luogo": "Museo dei Tasso e della Storia postale, Camerata Cornello",
+          "sede": "Museo dei Tasso e della Storia postale",
+          "comune": "Camerata Cornello",
+          "zona": "Valli",
+          "categoria": "mostra",
+          "prezzo": {
+            "tipo": "gratis"
+          },
+          "fonte": "https://www.ecodibergamo.it/eventi/eppen/dettaglio/arte/camerata-cornello/mail-art-in-action-for-ruggero-maggi_304406/",
+          "rilevanza": 1
+        },
+        {
+          "ora": "15:00",
+          "nome": "Presepi in strada",
+          "luogo": "Centro storico di Castione, Castione della Presolana",
+          "sede": "Centro storico di Castione",
+          "comune": "Castione della Presolana",
+          "zona": "Valli",
+          "categoria": "mostra",
+          "prezzo": {
+            "tipo": "nd"
+          },
+          "fonte": "https://www.ecodibergamo.it/eventi/eppen/dettaglio/manifestazioni/castione-della-presolana/presepi-in-strada_308788/",
+          "rilevanza": 1
+        },
+        {
+          "ora": "15:00",
+          "nome": "Una galleria, tante collezioni",
+          "luogo": "GAMeC - Galleria d’Arte Moderna e Contemporanea, Bergamo",
+          "sede": "GAMeC - Galleria d’Arte Moderna e Contemporanea",
+          "comune": "Bergamo",
+          "zona": "Centro",
+          "categoria": "mostra",
+          "prezzo": {
+            "tipo": "fisso",
+            "valore": 10
+          },
+          "fonte": "https://www.ecodibergamo.it/eventi/eppen/dettaglio/arte/bergamo/una-galleria-tante-collezioni_296117/",
+          "rilevanza": 1
+        },
+        {
           "ora": "15:30",
           "nome": "La pienezza del tempo",
           "luogo": "Museo Diocesano Adriano Bernareggi, Bergamo",
@@ -88677,6 +88973,34 @@
             "tipo": "nd"
           },
           "fonte": "https://www.visitclusone.it/eventi/visite-al-museo-moto-e-motori-ottobre-1-appuntamento-2/",
+          "rilevanza": 1
+        },
+        {
+          "ora": "16:00",
+          "nome": "Museum Dreams",
+          "luogo": "Gres art 671, Bergamo",
+          "sede": "Gres art 671",
+          "comune": "Bergamo",
+          "zona": "Centro",
+          "categoria": "mostra",
+          "prezzo": {
+            "tipo": "nd"
+          },
+          "fonte": "https://www.ecodibergamo.it/eventi/eppen/dettaglio/arte/bergamo/museum-dreams_298178/",
+          "rilevanza": 1
+        },
+        {
+          "ora": "16:00",
+          "nome": "Segni del territorio. Mostra di mappe e abiti storici",
+          "luogo": "Salone della Valle, Gandino",
+          "sede": "Salone della Valle",
+          "comune": "Gandino",
+          "zona": "Valli",
+          "categoria": "mostra",
+          "prezzo": {
+            "tipo": "nd"
+          },
+          "fonte": "https://www.ecodibergamo.it/eventi/eppen/dettaglio/arte/gandino/segni-del-territorio-mostra-di-mappe-e-abiti-storici_308739/",
           "rilevanza": 1
         },
         {
@@ -88761,6 +89085,77 @@
           "rilevanza": 1
         },
         {
+          "ora": "17:00",
+          "nome": "Through Her Lens",
+          "luogo": "The Place, Bergamo",
+          "sede": "The Place",
+          "comune": "Bergamo",
+          "zona": "Centro",
+          "categoria": "mostra",
+          "prezzo": {
+            "tipo": "gratis"
+          },
+          "fonte": "https://www.ecodibergamo.it/eventi/eppen/dettaglio/arte/bergamo/through-her-lens_305030/",
+          "rilevanza": 1
+        },
+        {
+          "ora": "18:00",
+          "nome": "A Natale, regala la meraviglia",
+          "luogo": "Museo Diocesano Adriano Bernareggi, Bergamo",
+          "sede": "Museo Diocesano Adriano Bernareggi",
+          "comune": "Bergamo",
+          "zona": "Centro",
+          "categoria": "mostra",
+          "prezzo": {
+            "tipo": "fisso",
+            "valore": 10
+          },
+          "fonte": "https://www.ecodibergamo.it/eventi/eppen/dettaglio/arte/bergamo/a-natale-regala-la-meraviglia_308696/",
+          "rilevanza": 1
+        },
+        {
+          "ora": "18:00",
+          "nome": "Il prossimo villaggio",
+          "luogo": "Sala consiliare del comune di Capizzone, Capizzone",
+          "sede": "Sala consiliare del comune di Capizzone",
+          "comune": "Capizzone",
+          "zona": "Valli",
+          "categoria": "mostra",
+          "prezzo": {
+            "tipo": "gratis"
+          },
+          "fonte": "https://www.ecodibergamo.it/eventi/eppen/dettaglio/arte/capizzone/il-prossimo-villaggio-mostra-fotografica-di-dimitri-salvi_308836/",
+          "rilevanza": 1
+        },
+        {
+          "ora": "18:00",
+          "nome": "Krizia",
+          "luogo": "Ex Ateneo - Città Alta, Bergamo",
+          "sede": "Ex Ateneo - Città Alta",
+          "comune": "Bergamo",
+          "zona": "Centro",
+          "categoria": "mostra",
+          "prezzo": {
+            "tipo": "gratis"
+          },
+          "fonte": "https://www.ecodibergamo.it/eventi/eppen/dettaglio/arte/bergamo/krizia_308248/",
+          "rilevanza": 1
+        },
+        {
+          "ora": "18:00",
+          "nome": "«With the Beatles», in mostra dischi rari, autografi e memor",
+          "luogo": "Donizetti Studio, Bergamo",
+          "sede": "Donizetti Studio",
+          "comune": "Bergamo",
+          "zona": "Centro",
+          "categoria": "mostra",
+          "prezzo": {
+            "tipo": "gratis"
+          },
+          "fonte": "https://www.ecodibergamo.it/eventi/eppen/dettaglio/arte/bergamo/with-the-beatles-collezionismo-tra-storia-e-amore-per-la-musica_308400/",
+          "rilevanza": 1
+        },
+        {
           "ora": "18:30",
           "nome": "Bergamo Magica: malocchio, sortilegi, Superstizioni e simbol",
           "luogo": "Piazza Mascheroni, Bergamo",
@@ -88774,6 +89169,20 @@
           },
           "fonte": "https://www.ecodibergamo.it/eventi/eppen/dettaglio/visite_guidate/bergamo/bergamo-magica-malocchio-sortilegi-superstizioni-e-simboli-misteriosi_308894/",
           "ora_fine": "20:00",
+          "rilevanza": 1
+        },
+        {
+          "ora": "19:00",
+          "nome": "Abitare l’inverno",
+          "luogo": "Amoarte Sofi Gallery, Bergamo",
+          "sede": "Amoarte Sofi Gallery",
+          "comune": "Bergamo",
+          "zona": "Centro",
+          "categoria": "mostra",
+          "prezzo": {
+            "tipo": "gratis"
+          },
+          "fonte": "https://www.ecodibergamo.it/eventi/eppen/dettaglio/arte/bergamo/abitare-linverno_308323/",
           "rilevanza": 1
         },
         {
@@ -88822,6 +89231,20 @@
             "tipo": "nd"
           },
           "fonte": "https://www.eventi.bergamo.it/evento/%f0%9f%8e%aa-carmen-spettacolo-teatro-donizetti-bergamo-citta-biglietti-42-e-2/",
+          "rilevanza": 1
+        },
+        {
+          "ora": "20:30",
+          "nome": "Esposizione fotografica Natale 2026 - Passioni parallele.",
+          "luogo": "Municipio, Cene",
+          "sede": "Municipio",
+          "comune": "Cene",
+          "zona": "Valli",
+          "categoria": "mostra",
+          "prezzo": {
+            "tipo": "gratis"
+          },
+          "fonte": "https://www.comune.cene.bg.it/it/eventi/esposizione-fotografica-natale-2026-passioni-parallele",
           "rilevanza": 1
         },
         {
@@ -88993,7 +89416,7 @@
             "tribute band",
             "rock"
           ],
-          "rilevanza": 1
+          "rilevanza": 3
         },
         {
           "ora": "22:00",
@@ -89064,7 +89487,7 @@
           "keyword": [
             "latino"
           ],
-          "rilevanza": 1
+          "rilevanza": 3
         },
         {
           "ora": "22:00",
@@ -89317,10 +89740,262 @@
           },
           "fonte": "https://www.discotechebergamo.it/evento/thanka-seriate-bergamo",
           "rilevanza": 1
+        },
+        {
+          "ora": null,
+          "nome": "100x100 Colore",
+          "luogo": "Thomas Brambilla Gallery, Bergamo",
+          "sede": "Thomas Brambilla Gallery",
+          "comune": "Bergamo",
+          "zona": "Centro",
+          "categoria": "mostra",
+          "prezzo": {
+            "tipo": "nd"
+          },
+          "fonte": "https://www.thomasbrambilla.com/exhibitions/",
+          "rilevanza": 1
+        },
+        {
+          "ora": null,
+          "nome": "Apertura museo dei presepi",
+          "luogo": "Museo dei Presepi, Gandino",
+          "sede": "Museo dei Presepi",
+          "comune": "Gandino",
+          "zona": "Valli",
+          "categoria": "mostra",
+          "prezzo": {
+            "tipo": "nd"
+          },
+          "fonte": "https://www.comune.gandino.bg.it/it/eventi/apertura-museo-dei-presepi",
+          "rilevanza": 1
+        },
+        {
+          "ora": null,
+          "nome": "CENTO ZECCHINI PER LA VERITÀ",
+          "luogo": "Museo Diocesano Adriano Bernareggi, Bergamo",
+          "sede": "Museo Diocesano Adriano Bernareggi",
+          "comune": "Bergamo",
+          "zona": "Centro",
+          "categoria": "mostra",
+          "prezzo": {
+            "tipo": "nd"
+          },
+          "fonte": "https://fondazionebernareggi.it/",
+          "rilevanza": 1
+        },
+        {
+          "ora": null,
+          "nome": "Dance Well Bergamo",
+          "luogo": "Accademia Carrara, Bergamo",
+          "sede": "Accademia Carrara",
+          "comune": "Bergamo",
+          "zona": "Centro",
+          "categoria": "mostra",
+          "prezzo": {
+            "tipo": "nd"
+          },
+          "fonte": "https://lacarrara.it/",
+          "rilevanza": 1
+        },
+        {
+          "ora": null,
+          "nome": "Detective dell'Arte",
+          "luogo": "Accademia Carrara, Bergamo",
+          "sede": "Accademia Carrara",
+          "comune": "Bergamo",
+          "zona": "Centro",
+          "categoria": "mostra",
+          "prezzo": {
+            "tipo": "nd"
+          },
+          "fonte": "https://lacarrara.it/",
+          "rilevanza": 1
+        },
+        {
+          "ora": null,
+          "nome": "Federico Zeri. Un diario personale",
+          "luogo": "Accademia Carrara, Bergamo",
+          "sede": "Accademia Carrara",
+          "comune": "Bergamo",
+          "zona": "Centro",
+          "categoria": "mostra",
+          "prezzo": {
+            "tipo": "nd"
+          },
+          "fonte": "https://lacarrara.it/",
+          "rilevanza": 1
+        },
+        {
+          "ora": null,
+          "nome": "GIANNI GRIMALDI. La religione nel crogiolo della scultura",
+          "luogo": "Museo Diocesano Adriano Bernareggi, Bergamo",
+          "sede": "Museo Diocesano Adriano Bernareggi",
+          "comune": "Bergamo",
+          "zona": "Centro",
+          "categoria": "mostra",
+          "prezzo": {
+            "tipo": "nd"
+          },
+          "fonte": "https://fondazionebernareggi.it/",
+          "rilevanza": 1
+        },
+        {
+          "ora": null,
+          "nome": "Giuseppe Bartolini. Il tempo della pittura",
+          "luogo": "Galleria Ceribelli, Bergamo",
+          "sede": "Galleria Ceribelli",
+          "comune": "Bergamo",
+          "zona": "Centro",
+          "categoria": "mostra",
+          "prezzo": {
+            "tipo": "nd"
+          },
+          "fonte": "https://www.galleriaceribelli.com/it/mostre/",
+          "rilevanza": 1
+        },
+        {
+          "ora": null,
+          "nome": "Invecchiamento Attivo: Tre pomeriggi di informazione e preve",
+          "luogo": "Grumello del Monte",
+          "sede": "Grumello del Monte",
+          "comune": "Grumello del Monte",
+          "zona": "Bassa",
+          "categoria": "altro",
+          "prezzo": {
+            "tipo": "gratis"
+          },
+          "fonte": "https://www.comune.grumellodelmonte.bg.it/vivere-il-comune/eventi/invecchiamento-attivo-tre-pomeriggi-di-informazione-e-prevenzione-grumello-del-monte",
+          "rilevanza": 1
+        },
+        {
+          "ora": null,
+          "nome": "Joe Zucker - solo show",
+          "luogo": "Thomas Brambilla Gallery, Bergamo",
+          "sede": "Thomas Brambilla Gallery",
+          "comune": "Bergamo",
+          "zona": "Centro",
+          "categoria": "mostra",
+          "prezzo": {
+            "tipo": "nd"
+          },
+          "fonte": "https://www.thomasbrambilla.com/exhibitions/",
+          "rilevanza": 1
+        },
+        {
+          "ora": null,
+          "nome": "LOTTO A TU PER TU",
+          "luogo": "Chiesa di Santo Spirito, Bergamo",
+          "sede": "Chiesa di Santo Spirito",
+          "comune": "Bergamo",
+          "zona": "Centro",
+          "categoria": "mostra",
+          "prezzo": {
+            "tipo": "nd"
+          },
+          "fonte": "https://fondazionebernareggi.it/",
+          "rilevanza": 1
+        },
+        {
+          "ora": null,
+          "nome": "MOSTRA – Arte di ieri e di oggi",
+          "luogo": "Via Roma 2, Olmo al Brembo",
+          "sede": "Via Roma 2, Olmo al Brembo",
+          "comune": "Olmo al Brembo",
+          "zona": "Valli",
+          "categoria": "mostra",
+          "prezzo": {
+            "tipo": "nd"
+          },
+          "fonte": "https://altobrembo.it/evento/mostra-arte-di-ieri-e-di-oggi/",
+          "rilevanza": 1
+        },
+        {
+          "ora": null,
+          "nome": "Mostra \"Natale all'uncinetto\"",
+          "luogo": "Pro Loco Grumello Del Monte, Grumello del Monte",
+          "sede": "Pro Loco Grumello Del Monte",
+          "comune": "Grumello del Monte",
+          "zona": "Bassa",
+          "categoria": "mostra",
+          "prezzo": {
+            "tipo": "gratis"
+          },
+          "fonte": "https://www.comune.grumellodelmonte.bg.it/vivere-il-comune/eventi/mostra-natale-alluncinetto",
+          "rilevanza": 1
+        },
+        {
+          "ora": null,
+          "nome": "Mostra “Francesco, un seme che rinasce”",
+          "luogo": "Clusone",
+          "sede": null,
+          "comune": "Clusone",
+          "zona": "Valli",
+          "categoria": "mostra",
+          "prezzo": {
+            "tipo": "nd"
+          },
+          "fonte": "https://www.visitclusone.it/eventi/mostra-francesco-un-seme-che-rinasce/",
+          "rilevanza": 1
+        },
+        {
+          "ora": null,
+          "nome": "Nati per Leggere in Festa 2026 fa tappa alla Biblioteca di G",
+          "luogo": "Biblioteca di Grumello Del Monte, Grumello del Monte",
+          "sede": "Biblioteca di Grumello Del Monte",
+          "comune": "Grumello del Monte",
+          "zona": "Bassa",
+          "categoria": "sagra",
+          "prezzo": {
+            "tipo": "gratis"
+          },
+          "fonte": "https://www.comune.grumellodelmonte.bg.it/vivere-il-comune/eventi/nati-per-leggere-festa-2026-fa-tappa-alla-biblioteca-di-grumello-del-monte-con-due-appuntamenti-gratuiti-dedicati-ai-bambini-dai-2-ai-6-anni",
+          "rilevanza": 1
+        },
+        {
+          "ora": null,
+          "nome": "Public Program – Federico Zeri",
+          "luogo": "Accademia Carrara, Bergamo",
+          "sede": "Accademia Carrara",
+          "comune": "Bergamo",
+          "zona": "Centro",
+          "categoria": "mostra",
+          "prezzo": {
+            "tipo": "nd"
+          },
+          "fonte": "https://lacarrara.it/",
+          "rilevanza": 1
+        },
+        {
+          "ora": null,
+          "nome": "QUANTE STORIE PER UN BAMBINO!",
+          "luogo": "Museo Diocesano Adriano Bernareggi, Bergamo",
+          "sede": "Museo Diocesano Adriano Bernareggi",
+          "comune": "Bergamo",
+          "zona": "Centro",
+          "categoria": "mostra",
+          "prezzo": {
+            "tipo": "nd"
+          },
+          "fonte": "https://fondazionebernareggi.it/",
+          "rilevanza": 1
+        },
+        {
+          "ora": null,
+          "nome": "Selma Selman – 1000 Tears",
+          "luogo": "GAMeC, Bergamo",
+          "sede": "GAMeC",
+          "comune": "Bergamo",
+          "zona": "Centro",
+          "categoria": "mostra",
+          "prezzo": {
+            "tipo": "nd"
+          },
+          "fonte": "https://www.gamec.it/",
+          "rilevanza": 1
         }
       ],
       "altri": [],
-      "guida": "oggi-2027-01-01",
+      "guida": "oggi-2027-01-02",
       "formato": "giorno"
     },
     {
@@ -89739,16 +90414,22 @@
         },
         {
           "ora": "19:00",
-          "nome": "Aperitivo Martini",
+          "nome": "Aperitivo Martini - Befana Party",
           "luogo": "Bobadilla, Dalmine",
           "sede": "Bobadilla",
           "comune": "Dalmine",
           "zona": "Bassa",
-          "categoria": "dj",
+          "categoria": "aperitivo",
           "prezzo": {
             "tipo": "nd"
           },
-          "fonte": "https://www.discotechebergamo.it/evento/aperitivo-domenica-discoteca-bobadilla",
+          "fonte": "https://www.instagram.com/p/DhqLChbIGp8/",
+          "keyword": [
+            "befana",
+            "show cooking",
+            "dj set"
+          ],
+          "ora_fine": "03:00",
           "rilevanza": 1
         },
         {
@@ -90016,7 +90697,7 @@
         }
       ],
       "altri": [],
-      "guida": "oggi-2027-01-01",
+      "guida": "oggi-2027-01-02",
       "formato": "giorno"
     },
     {
@@ -90293,7 +90974,7 @@
         }
       ],
       "altri": [],
-      "guida": "oggi-2027-01-01",
+      "guida": "oggi-2027-01-02",
       "formato": "giorno"
     },
     {
@@ -90621,6 +91302,25 @@
           "rilevanza": 1
         },
         {
+          "ora": "17:00",
+          "nome": "Après-ski: Mirko e Mauri",
+          "luogo": "Baita Belfud, Foppolo",
+          "sede": "Baita Belfud",
+          "comune": "Foppolo",
+          "zona": "Valli",
+          "categoria": "dj",
+          "prezzo": {
+            "tipo": "nd"
+          },
+          "fonte": "https://www.instagram.com/p/Dg0LKWTJ1GW/",
+          "keyword": [
+            "après-ski",
+            "winter holidays"
+          ],
+          "ora_fine": "23:00",
+          "rilevanza": 2
+        },
+        {
           "ora": "17:30",
           "nome": "L'arrivo in paese dei Re Magi",
           "luogo": "Santuario della Santissima Trinità, Casnigo",
@@ -90881,22 +91581,42 @@
           "rilevanza": 1
         },
         {
-          "ora": null,
-          "nome": "Après-ski: Mirko e Mauri",
-          "luogo": "Baita Belfud, Foppolo",
-          "sede": "Baita Belfud",
-          "comune": "Foppolo",
-          "zona": "Valli",
+          "ora": "23:30",
+          "nome": "Hidden Hell - Epiphany Event",
+          "luogo": "Bolgia, Osio Sopra",
+          "sede": "Bolgia",
+          "comune": "Osio Sopra",
+          "zona": "Bassa",
+          "categoria": "dj",
+          "prezzo": {
+            "tipo": "fisso",
+            "valore": 10
+          },
+          "fonte": "https://www.instagram.com/reel/DhqYuuvBie4/",
+          "keyword": [
+            "dj set"
+          ],
+          "ora_fine": "06:00",
+          "rilevanza": 2
+        },
+        {
+          "ora": "23:30",
+          "nome": "Reggaeton Remix",
+          "luogo": "Sabbie Mobili, Chignolo d'Isola",
+          "sede": "Sabbie Mobili",
+          "comune": "Chignolo d'Isola",
+          "zona": "Isola",
           "categoria": "dj",
           "prezzo": {
             "tipo": "nd"
           },
-          "fonte": "https://www.instagram.com/p/Dg0LKWTJ1GW/",
+          "fonte": "https://www.instagram.com/p/Dhqn3f8quZ2/",
           "keyword": [
-            "après-ski",
-            "winter holidays"
+            "reggaeton",
+            "afro"
           ],
-          "rilevanza": 2
+          "ora_fine": "04:00",
+          "rilevanza": 1
         },
         {
           "ora": null,
@@ -91056,10 +91776,27 @@
             "rap battle"
           ],
           "rilevanza": 2
+        },
+        {
+          "ora": null,
+          "nome": "Vanity - The Divas Night",
+          "luogo": "CaPoGiRo Joy Club, Curno",
+          "sede": "CaPoGiRo Joy Club",
+          "comune": "Curno",
+          "zona": "Centro",
+          "categoria": "dj",
+          "prezzo": {
+            "tipo": "nd"
+          },
+          "fonte": "https://www.instagram.com/p/DhqFKmzOYJA/",
+          "keyword": [
+            "dj set"
+          ],
+          "rilevanza": 2
         }
       ],
       "altri": [],
-      "guida": "oggi-2027-01-01",
+      "guida": "oggi-2027-01-02",
       "formato": "giorno"
     },
     {
@@ -91710,7 +92447,7 @@
         }
       ],
       "altri": [],
-      "guida": "oggi-2027-01-01",
+      "guida": "oggi-2027-01-02",
       "formato": "giorno"
     },
     {
@@ -91862,10 +92599,24 @@
             "riapertura"
           ],
           "rilevanza": 1
+        },
+        {
+          "ora": null,
+          "nome": "Letture e narrazioni per bambine e bambini dai 4 agli 8 anni",
+          "luogo": "Bergamo",
+          "sede": null,
+          "comune": "Bergamo",
+          "zona": "Centro",
+          "categoria": "incontro",
+          "prezzo": {
+            "tipo": "gratis"
+          },
+          "fonte": "https://biblioteche.comune.bergamo.it/events",
+          "rilevanza": 1
         }
       ],
       "altri": [],
-      "guida": "oggi-2027-01-01",
+      "guida": "oggi-2027-01-02",
       "formato": "giorno"
     },
     {
@@ -91953,6 +92704,20 @@
           },
           "fonte": "https://www.ecodibergamo.it/eventi/eppen/dettaglio/scienza/brembate-di-sopra/osservazione-in-montagna-passo-pertus_308830/",
           "ora_fine": "23:30",
+          "rilevanza": 1
+        },
+        {
+          "ora": "21:00",
+          "nome": "Acqua e fuoco",
+          "luogo": "Albino, BG, Italia, Albino",
+          "sede": "Albino, BG, Italia",
+          "comune": "Albino",
+          "zona": "Valli",
+          "categoria": "live",
+          "prezzo": {
+            "tipo": "gratis"
+          },
+          "fonte": "https://www.valseriana.eu/eventi/acqua-e-fuoco/",
           "rilevanza": 1
         },
         {
@@ -92153,10 +92918,24 @@
             "dj set"
           ],
           "rilevanza": 2
+        },
+        {
+          "ora": null,
+          "nome": "Letture e narrazioni per bambine e bambini dai 4 agli 8 anni",
+          "luogo": "Bergamo",
+          "sede": null,
+          "comune": "Bergamo",
+          "zona": "Centro",
+          "categoria": "incontro",
+          "prezzo": {
+            "tipo": "gratis"
+          },
+          "fonte": "https://biblioteche.comune.bergamo.it/events",
+          "rilevanza": 1
         }
       ],
       "altri": [],
-      "guida": "oggi-2027-01-01",
+      "guida": "oggi-2027-01-02",
       "formato": "giorno"
     },
     {
@@ -92296,6 +93075,20 @@
           },
           "fonte": "https://www.ecodibergamo.it/eventi/eppen/dettaglio/visite_guidate/bergamo/santa-grata-arte-e-preghiera-nel-cuore-della-citta-visita-guidata_308437/",
           "ora_fine": "17:00",
+          "rilevanza": 1
+        },
+        {
+          "ora": "15:00",
+          "nome": "Il passo falso di",
+          "luogo": "Bergamo",
+          "sede": null,
+          "comune": "Bergamo",
+          "zona": "Centro",
+          "categoria": "incontro",
+          "prezzo": {
+            "tipo": "nd"
+          },
+          "fonte": "https://biblioteche.comune.bergamo.it/events",
           "rilevanza": 1
         },
         {
@@ -92764,10 +93557,24 @@
             "dj set"
           ],
           "rilevanza": 2
+        },
+        {
+          "ora": null,
+          "nome": "Letture e narrazioni per bambine e bambini dai 4 agli 8 anni",
+          "luogo": "Bergamo",
+          "sede": null,
+          "comune": "Bergamo",
+          "zona": "Centro",
+          "categoria": "incontro",
+          "prezzo": {
+            "tipo": "gratis"
+          },
+          "fonte": "https://biblioteche.comune.bergamo.it/events",
+          "rilevanza": 1
         }
       ],
       "altri": [],
-      "guida": "oggi-2027-01-01",
+      "guida": "oggi-2027-01-02",
       "formato": "giorno"
     },
     {
@@ -92948,6 +93755,20 @@
           "rilevanza": 1
         },
         {
+          "ora": "15:00",
+          "nome": "Alla scoperta dei tesori di San Giuliano",
+          "luogo": "Piazza San Giuliano, Albino",
+          "sede": "Piazza San Giuliano, Albino",
+          "comune": "Albino",
+          "zona": "Valli",
+          "categoria": "visita",
+          "prezzo": {
+            "tipo": "nd"
+          },
+          "fonte": "https://www.valseriana.eu/eventi/alla-scoperta-dei-tesori-di-san-giuliano/",
+          "rilevanza": 1
+        },
+        {
           "ora": "15:30",
           "nome": "Turandot Spettacolo",
           "luogo": "Teatro Donizetti, Bergamo",
@@ -92969,7 +93790,7 @@
         },
         {
           "ora": "15:30",
-          "nome": "Winx Club: The Magic is Back Spettacolo",
+          "nome": "Winx Club: The Magic is Back – Il Musical",
           "luogo": "ChorusLife Arena, Bergamo",
           "sede": "ChorusLife Arena",
           "comune": "Bergamo",
@@ -92979,10 +93800,11 @@
             "tipo": "da",
             "valore": 32.2
           },
-          "fonte": "https://www.awin1.com/cread.php?awinmid=9567&awinaffid=356931&ued=https%3A%2F%2Fwww.ticketone.it%2Fevent%2Fwinx-club-the-magic-is-back-il-musical-choruslife-arena-21952373%2F",
+          "fonte": "https://www.ecodibergamo.it/eventi/eppen/dettaglio/spettacoli/bergamo/winx-club-the-magic-is-back-il-musical_305631/",
           "keyword": [
             "musical"
           ],
+          "ora_fine": "17:00",
           "rilevanza": 1
         },
         {
@@ -93109,7 +93931,7 @@
         },
         {
           "ora": "16:30",
-          "nome": "Peluche Spettacolo",
+          "nome": "Peluche",
           "luogo": "Teatro di Loreto, Bergamo",
           "sede": "Teatro di Loreto",
           "comune": "Bergamo",
@@ -93119,7 +93941,8 @@
             "tipo": "fisso",
             "valore": 7
           },
-          "fonte": "https://www.awin1.com/cread.php?awinmid=32283&awinaffid=356931&ued=https%3A%2F%2Fwww.vivaticket.com%2Fit%2Fticket%2Fpeluche%2F313300",
+          "fonte": "https://www.ecodibergamo.it/eventi/eppen/dettaglio/spettacoli/bergamo/peluche_304976/",
+          "ora_fine": "17:30",
           "rilevanza": 1
         },
         {
@@ -93416,7 +94239,7 @@
         }
       ],
       "altri": [],
-      "guida": "oggi-2027-01-01",
+      "guida": "oggi-2027-01-02",
       "formato": "giorno"
     },
     {
@@ -93472,10 +94295,24 @@
             "dinner"
           ],
           "rilevanza": 1
+        },
+        {
+          "ora": null,
+          "nome": "Letture e narrazioni per bambine e bambini dai 4 agli 8 anni",
+          "luogo": "Bergamo",
+          "sede": null,
+          "comune": "Bergamo",
+          "zona": "Centro",
+          "categoria": "incontro",
+          "prezzo": {
+            "tipo": "gratis"
+          },
+          "fonte": "https://biblioteche.comune.bergamo.it/events",
+          "rilevanza": 1
         }
       ],
       "altri": [],
-      "guida": "oggi-2027-01-01",
+      "guida": "oggi-2027-01-02",
       "formato": "giorno"
     },
     {
@@ -93540,10 +94377,24 @@
           },
           "fonte": "https://www.comune.villadalme.bg.it/vivere-il-comune/eventi/scoperte-di-pace",
           "rilevanza": 1
+        },
+        {
+          "ora": null,
+          "nome": "Confronti",
+          "luogo": "Biblioteca Tiraboschi, Bergamo",
+          "sede": "Biblioteca Tiraboschi",
+          "comune": "Bergamo",
+          "zona": "Centro",
+          "categoria": "incontro",
+          "prezzo": {
+            "tipo": "nd"
+          },
+          "fonte": "https://biblioteche.comune.bergamo.it/events",
+          "rilevanza": 1
         }
       ],
       "altri": [],
-      "guida": "oggi-2027-01-01",
+      "guida": "oggi-2027-01-02",
       "formato": "giorno"
     },
     {
@@ -93667,7 +94518,7 @@
         }
       ],
       "altri": [],
-      "guida": "oggi-2027-01-01",
+      "guida": "oggi-2027-01-02",
       "formato": "giorno"
     },
     {
@@ -93917,7 +94768,377 @@
         }
       ],
       "altri": [],
-      "guida": "oggi-2027-01-01",
+      "guida": "oggi-2027-01-02",
+      "formato": "giorno"
+    },
+    {
+      "data": "2027-01-15",
+      "etichetta": "Venerdì 15 gennaio",
+      "breve": "Venerdì 15",
+      "nota": null,
+      "eventi": [
+        {
+          "ora": "09:00",
+          "nome": "IFA – Italian Fine Art",
+          "luogo": "Fiera, Bergamo",
+          "sede": "Fiera",
+          "comune": "Bergamo",
+          "zona": "Centro",
+          "categoria": "mostra",
+          "prezzo": {
+            "tipo": "nd"
+          },
+          "fonte": "https://www.ecodibergamo.it/eventi/eppen/dettaglio/arte/bergamo/ifa-italian-fine-art-fiera-dalto-antiquariato-e-arte-antica_305041/",
+          "rilevanza": 1
+        },
+        {
+          "ora": "16:00",
+          "nome": "Gruppo di lettura del venerdì",
+          "luogo": "Spazio Hub, Treviglio",
+          "sede": "Spazio Hub",
+          "comune": "Treviglio",
+          "zona": "Bassa",
+          "categoria": "incontro",
+          "prezzo": {
+            "tipo": "gratis"
+          },
+          "fonte": "https://www.comune.treviglio.bg.it/it/eventi/gruppo-di-lettura-del-venerdi-739181",
+          "rilevanza": 1
+        },
+        {
+          "ora": "18:30",
+          "nome": "Gianni Riotta",
+          "luogo": "Gres art 671, Bergamo",
+          "sede": "Gres art 671",
+          "comune": "Bergamo",
+          "zona": "Centro",
+          "categoria": "incontro",
+          "prezzo": {
+            "tipo": "nd"
+          },
+          "fonte": "https://www.ecodibergamo.it/eventi/eppen/dettaglio/incontri/bergamo/gianni-riotta_306192/",
+          "ora_fine": "20:30",
+          "rilevanza": 1
+        },
+        {
+          "ora": "19:00",
+          "nome": "Oltre il sacro e il profano",
+          "luogo": "Amoarte Sofi Gallery, Bergamo",
+          "sede": "Amoarte Sofi Gallery",
+          "comune": "Bergamo",
+          "zona": "Centro",
+          "categoria": "mostra",
+          "prezzo": {
+            "tipo": "gratis"
+          },
+          "fonte": "https://www.ecodibergamo.it/eventi/eppen/dettaglio/arte/bergamo/oltre-il-sacro-e-il-profano_308826/",
+          "rilevanza": 1
+        },
+        {
+          "ora": "20:30",
+          "nome": "Corso di teatro livello base",
+          "luogo": "Oratorio San Tomaso, Bergamo",
+          "sede": "Oratorio San Tomaso",
+          "comune": "Bergamo",
+          "zona": "Centro",
+          "categoria": "laboratorio",
+          "prezzo": {
+            "tipo": "fisso",
+            "valore": 480
+          },
+          "fonte": "https://www.ecodibergamo.it/eventi/eppen/dettaglio/corsi/bergamo/corso-di-teatro-livello-base_304440/",
+          "ora_fine": "23:00",
+          "rilevanza": 1
+        },
+        {
+          "ora": "20:30",
+          "nome": "Festa dello sportivo 15 gennaio 2027",
+          "luogo": "Auditorium, Albino",
+          "sede": "Auditorium",
+          "comune": "Albino",
+          "zona": "Valli",
+          "categoria": "sagra",
+          "prezzo": {
+            "tipo": "gratis"
+          },
+          "fonte": "https://www.comune.albino.bg.it/it/eventi/festa-dello-sportivo-15-gennaio-2027",
+          "rilevanza": 1
+        },
+        {
+          "ora": "20:30",
+          "nome": "Incontro con l'autore: Raul Montanari presenta «I morti hann",
+          "luogo": "Sala consiliare, Albano Sant'Alessandro",
+          "sede": "Sala consiliare",
+          "comune": "Albano Sant'Alessandro",
+          "zona": "Centro",
+          "categoria": "incontro",
+          "prezzo": {
+            "tipo": "nd"
+          },
+          "fonte": "https://www.ecodibergamo.it/eventi/eppen/dettaglio/letteratura/albano-santalessandro/incontro-con-lautore-raul-montanari-presenta-i-morti-hanno-sempre-ragione_308963/",
+          "ora_fine": "22:00",
+          "rilevanza": 1
+        },
+        {
+          "ora": "20:30",
+          "nome": "Radio Linetti live in tour",
+          "luogo": "Teatro Donizetti, Bergamo",
+          "sede": "Teatro Donizetti",
+          "comune": "Bergamo",
+          "zona": "Centro",
+          "categoria": "teatro",
+          "prezzo": {
+            "tipo": "fisso",
+            "valore": 50
+          },
+          "fonte": "https://www.instagram.com/p/DhpieimFerd/",
+          "keyword": [
+            "comicità"
+          ],
+          "ora_fine": "22:30",
+          "rilevanza": 1
+        },
+        {
+          "ora": "20:30",
+          "nome": "Tisana d'autore",
+          "luogo": "Biblioteca comunale, Cologno al Serio",
+          "sede": "Biblioteca comunale",
+          "comune": "Cologno al Serio",
+          "zona": "Bassa",
+          "categoria": "altro",
+          "prezzo": {
+            "tipo": "nd"
+          },
+          "fonte": "https://www.comune.colognoalserio.bg.it/vivere-il-comune/eventi/tisana-dautore-2",
+          "rilevanza": 1
+        },
+        {
+          "ora": "20:45",
+          "nome": "Atalanta vs Roma",
+          "luogo": "New Balance Arena Bergamo, Bergamo",
+          "sede": "New Balance Arena Bergamo",
+          "comune": "Bergamo",
+          "zona": "Centro",
+          "categoria": "sport",
+          "prezzo": {
+            "tipo": "nd"
+          },
+          "fonte": "https://www.atalanta.it/partite-e-risultati/prima-squadra/index",
+          "rilevanza": 1
+        },
+        {
+          "ora": "21:00",
+          "nome": "Crocevia: Marco Albino Ferrari ospite a Nembro con Gli altri",
+          "luogo": "Auditorium \"Modernissimo\", Nembro",
+          "sede": "Auditorium \"Modernissimo\"",
+          "comune": "Nembro",
+          "zona": "Valli",
+          "categoria": "altro",
+          "prezzo": {
+            "tipo": "gratis"
+          },
+          "fonte": "https://www.comune.nembro.bg.it/it/eventi/crocevia-marco-albino-ferrari-ospite-a-nembro-con-gli-altri-sentieri",
+          "rilevanza": 1
+        },
+        {
+          "ora": "21:00",
+          "nome": "Oltre i sentieri: avventure in bici in alta quota",
+          "luogo": "Sede CAI, Albino",
+          "sede": "Sede CAI",
+          "comune": "Albino",
+          "zona": "Valli",
+          "categoria": "incontro",
+          "prezzo": {
+            "tipo": "gratis"
+          },
+          "fonte": "https://www.ecodibergamo.it/eventi/eppen/dettaglio/incontri/albino/india-un-viaggio-con-i-libri_306246/",
+          "ora_fine": "22:30",
+          "rilevanza": 1
+        },
+        {
+          "ora": "21:15",
+          "nome": "In viaggio con Ulisse",
+          "luogo": "Cineteatro Gavazzeni, Seriate",
+          "sede": "Cineteatro Gavazzeni",
+          "comune": "Seriate",
+          "zona": "Centro",
+          "categoria": "live",
+          "prezzo": {
+            "tipo": "nd"
+          },
+          "fonte": "https://www.ecodibergamo.it/eventi/eppen/dettaglio/musica/seriate/woman-in-rock_308799/",
+          "ora_fine": "23:30",
+          "rilevanza": 1
+        },
+        {
+          "ora": "21:30",
+          "nome": "2 Mondi - tributo a Lucio Battisti",
+          "luogo": "Torcio's Live, via P. Cavalli 53, Villa di Serio",
+          "sede": "Torcio's Live, via P. Cavalli 53",
+          "comune": "Villa di Serio",
+          "zona": "Valli",
+          "categoria": "live",
+          "prezzo": {
+            "tipo": "nd"
+          },
+          "fonte": "https://www.instagram.com/p/DhL4e2FhTgR/",
+          "keyword": [
+            "tribute band",
+            "cena con musica"
+          ],
+          "rilevanza": 1
+        },
+        {
+          "ora": "21:30",
+          "nome": "Cena cantata anni 80-90-2000",
+          "luogo": "Bobadilla, Dalmine",
+          "sede": "Bobadilla",
+          "comune": "Dalmine",
+          "zona": "Bassa",
+          "categoria": "live",
+          "prezzo": {
+            "tipo": "nd"
+          },
+          "fonte": "https://www.instagram.com/reel/DhqCwIyOAp_/",
+          "keyword": [
+            "cena cantata",
+            "anni 80"
+          ],
+          "rilevanza": 1
+        },
+        {
+          "ora": "22:00",
+          "nome": "Vipers play Queen",
+          "luogo": "Druso, Ranica",
+          "sede": "Druso",
+          "comune": "Ranica",
+          "zona": "Valli",
+          "categoria": "live",
+          "prezzo": {
+            "tipo": "fisso",
+            "valore": 15
+          },
+          "fonte": "https://www.instagram.com/p/DhAkWq8MmWs/",
+          "keyword": [
+            "tributo",
+            "queen",
+            "rock"
+          ],
+          "rilevanza": 1
+        },
+        {
+          "ora": "22:30",
+          "nome": "Party Night - cena e musica",
+          "luogo": "Ranch Cascina del Sole, Carobbio degli Angeli",
+          "sede": "Ranch Cascina del Sole",
+          "comune": "Carobbio degli Angeli",
+          "zona": "Bassa",
+          "categoria": "dj",
+          "prezzo": {
+            "tipo": "gratis"
+          },
+          "fonte": "https://www.instagram.com/p/DhVYWWZiJ0k/",
+          "keyword": [
+            "cena",
+            "dj set"
+          ],
+          "rilevanza": 1
+        },
+        {
+          "ora": null,
+          "nome": "Chèri",
+          "luogo": "MINT Lounge Bar, Chiuduno",
+          "sede": "MINT Lounge Bar",
+          "comune": "Chiuduno",
+          "zona": "Bassa",
+          "categoria": "altro",
+          "prezzo": {
+            "tipo": "nd"
+          },
+          "fonte": "https://www.instagram.com/p/DhnqWMOiWB9/",
+          "rilevanza": 2
+        },
+        {
+          "ora": null,
+          "nome": "Festa Santo Patrono",
+          "luogo": "Municipio, Sarnico",
+          "sede": "Municipio",
+          "comune": "Sarnico",
+          "zona": "Valli",
+          "categoria": "sagra",
+          "prezzo": {
+            "tipo": "gratis"
+          },
+          "fonte": "https://www.comune.sarnico.bg.it/it/eventi/festa-santo-patrono-736790",
+          "rilevanza": 1
+        },
+        {
+          "ora": null,
+          "nome": "GENEROSE ANIME DI EROI",
+          "luogo": "gres art 671, Bergamo",
+          "sede": "gres art 671",
+          "comune": "Bergamo",
+          "zona": "Centro",
+          "categoria": "mostra",
+          "prezzo": {
+            "tipo": "nd"
+          },
+          "fonte": "https://gresart671.org/calendario/",
+          "rilevanza": 1
+        },
+        {
+          "ora": null,
+          "nome": "L'occhio indiziario",
+          "luogo": "Salone Furietti, Bergamo",
+          "sede": "Salone Furietti",
+          "comune": "Bergamo",
+          "zona": "Centro",
+          "categoria": "incontro",
+          "prezzo": {
+            "tipo": "nd"
+          },
+          "fonte": "https://www.bibliotecamai.org/",
+          "rilevanza": 1
+        },
+        {
+          "ora": null,
+          "nome": "La Cena da Cantare",
+          "luogo": "Into the Woods, Torre Boldone",
+          "sede": "Into the Woods",
+          "comune": "Torre Boldone",
+          "zona": "Centro",
+          "categoria": "cena",
+          "prezzo": {
+            "tipo": "nd"
+          },
+          "fonte": "https://www.instagram.com/p/DhkYNPoChoL/",
+          "keyword": [
+            "cena cantata",
+            "sing along"
+          ],
+          "rilevanza": 1
+        },
+        {
+          "ora": null,
+          "nome": "Yuppi Band",
+          "luogo": "Like It, Cenate Sotto",
+          "sede": "Like It",
+          "comune": "Cenate Sotto",
+          "zona": "Valli",
+          "categoria": "live",
+          "prezzo": {
+            "tipo": "nd"
+          },
+          "fonte": "https://www.instagram.com/p/DhfVmKlg4iJ/",
+          "keyword": [
+            "tributo",
+            "celentano"
+          ],
+          "rilevanza": 1
+        }
+      ],
+      "altri": [],
+      "guida": "oggi-2027-01-02",
       "formato": "giorno"
     }
   ],

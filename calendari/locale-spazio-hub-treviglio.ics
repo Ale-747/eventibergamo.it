@@ -8,17 +8,6 @@ X-WR-TIMEZONE:Europe/Rome
 REFRESH-INTERVAL;VALUE=DURATION:PT12H
 X-PUBLISHED-TTL:PT12H
 BEGIN:VEVENT
-UID:2026-12-02-donne-al-sicuro-conosci-previeni@eventibergamo.it
-DTSTAMP:20261202T000000Z
-DTSTART:20261202T170000Z
-DTEND:20261202T190000Z
-SUMMARY:Donne al sicuro: conosci\, previeni
-LOCATION:Spazio HUB\, Treviglio
-DESCRIPTION:Prezzo n.d.. Orari e fonte: https://eventibergamo.it/2026/12/0
- 2-mercoledi/
-URL:https://eventibergamo.it/2026/12/02-mercoledi/
-END:VEVENT
-BEGIN:VEVENT
 UID:2026-12-05-la-voleva-chiamare-iago@eventibergamo.it
 DTSTAMP:20261205T000000Z
 DTSTART:20261205T160000Z
@@ -75,5 +64,17 @@ DESCRIPTION:Ingresso gratis. Orari e fonte: https://eventibergamo.it/event
  o/2027-01-11-gruppo-di-lettura-del-lunedi/
 URL:https://eventibergamo.it/evento/2027-01-11-gruppo-di-lettura-del-luned
  i/
+END:VEVENT
+BEGIN:VEVENT
+UID:2027-01-15-gruppo-di-lettura-del-venerdi@eventibergamo.it
+DTSTAMP:20270102T121000Z
+DTSTART:20270115T150000Z
+DTEND:20270115T170000Z
+SUMMARY:Gruppo di lettura del venerdì
+LOCATION:Spazio Hub\, Treviglio
+DESCRIPTION:Ingresso gratis. Orari e fonte: https://eventibergamo.it/event
+ o/2027-01-15-gruppo-di-lettura-del-venerdi/
+URL:https://eventibergamo.it/evento/2027-01-15-gruppo-di-lettura-del-vener
+ di/
 END:VEVENT
 END:VCALENDAR

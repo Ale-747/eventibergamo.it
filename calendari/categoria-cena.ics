@@ -8,17 +8,6 @@ X-WR-TIMEZONE:Europe/Rome
 REFRESH-INTERVAL;VALUE=DURATION:PT12H
 X-PUBLISHED-TTL:PT12H
 BEGIN:VEVENT
-UID:2026-12-02-oggi-roero-percorso-vegetale-e-vini@eventibergamo.it
-DTSTAMP:20261202T000000Z
-DTSTART:20261202T193000Z
-DTEND:20261202T213000Z
-SUMMARY:Oggi Roero: percorso vegetale e vini
-LOCATION:Enoteca numero 14\, Pedrengo
-DESCRIPTION:40€. Orari e fonte: https://eventibergamo.it/2026/12/02-merc
- oledi/
-URL:https://eventibergamo.it/2026/12/02-mercoledi/
-END:VEVENT
-BEGIN:VEVENT
 UID:2026-12-03-la-disfida-del-calice@eventibergamo.it
 DTSTAMP:20261203T000000Z
 DTSTART:20261203T183000Z
@@ -1163,5 +1152,16 @@ DESCRIPTION:Prezzo n.d.. Orari e fonte: https://eventibergamo.it/evento/20
  27-01-11-monday-club-dinner-vinyl-set/
 URL:https://eventibergamo.it/evento/2027-01-11-monday-club-dinner-vinyl-se
  t/
+END:VEVENT
+BEGIN:VEVENT
+UID:2027-01-15-la-cena-da-cantare@eventibergamo.it
+DTSTAMP:20270102T121000Z
+DTSTART;VALUE=DATE:20270115
+DTEND;VALUE=DATE:20270116
+SUMMARY:La Cena da Cantare
+LOCATION:Into the Woods\, Torre Boldone
+DESCRIPTION:Prezzo n.d.. Orari e fonte: https://eventibergamo.it/evento/20
+ 27-01-15-la-cena-da-cantare/
+URL:https://eventibergamo.it/evento/2027-01-15-la-cena-da-cantare/
 END:VEVENT
 END:VCALENDAR
